@@ -33,7 +33,7 @@ python training/merge_lora.py --adapter_path runs/grpo_7b_av \
 
 A YAML file given as first argument provides all arguments; arguments after it override them.
 The scripts need the annotations, the videos in `data/videos/` and the frames extracted at
-0.2 fps in `data/frames/` *(download and extraction scripts coming with the preprocessing)*.
+0.2 fps in `data/frames/` (see [`preprocessing/`](../preprocessing/README.md)).
 
 ## Configurations
 

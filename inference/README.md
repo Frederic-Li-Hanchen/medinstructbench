@@ -15,8 +15,9 @@ python eval/score.py --gt_dir data/medinstructbench/test --pred_dir output/grpo_
   merged with its LoRA adapters *(merge script coming with the training code)*.
 - `--modality`: `av` (audio and video), `a` (audio only) or `v` (video only). It selects the
   prompt variant of [`training/prompts.py`](../training/prompts.py) and the model inputs.
-- `--frames_dir`: frames extracted at 0.2 fps *(extraction script coming with the
-  preprocessing)*. Clips without extracted frames are read from the video file at `--fps`.
+- `--frames_dir`: frames extracted at 0.2 fps with
+  [`preprocessing/extract_frames.py`](../preprocessing/README.md). Clips without extracted
+  frames are read from the video file at `--fps`.
 - `--sample_ids`: run only some clips; existing outputs are kept unless `--overwrite` is given.
 
 The paper's settings are the defaults:
