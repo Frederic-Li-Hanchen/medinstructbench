@@ -1,0 +1,2 @@
+# Unix line endings everywhere (Windows line endings break the shell scripts)
+* text=auto eol=lf

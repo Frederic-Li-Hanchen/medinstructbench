@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv*/
+venv/
+
+# Large or derived files, never committed: videos, frames, model weights, training runs,
+# model outputs and metric files (published on Hugging Face and downloaded into results/)
+data/videos/
+data/frames/
+hf_weights/
+runs/
+output/
+results/
+third_party/
+logs/
+*.log
+
+# Archives and media
+*.zip
+*.tar
+*.tar.gz
+*.sqsh
+*.mp4
+*.mkv
+*.webm
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+.env
