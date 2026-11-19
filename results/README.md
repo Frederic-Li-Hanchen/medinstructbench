@@ -1,0 +1,45 @@
+# Released results
+
+- `predictions/<run>.zip`: the outputs of each evaluated run on the 1,974 test clips, one file
+  per clip (`<run>/sample_<id>_output.json`) in the format the scorer reads.
+- `metrics/<run>.json`: the scorer's results for each run (default tokenization), with the
+  per-clip scores.
+
+Rebuild all result tables of the paper and the supplementary from the metric files:
+
+```bash
+python analysis/make_tables.py --output tables.tex
+```
+
+Re-score a run from its outputs:
+
+```bash
+unzip results/predictions/grpo_7b_av.zip -d /tmp/predictions
+python eval/score.py --gt_dir data/medinstructbench/test --pred_dir /tmp/predictions/grpo_7b_av \
+    --output grpo_7b_av.json
+```
+
+The result equals `metrics/grpo_7b_av.json` (apart from the recorded package versions).
+
+## Runs
+
+| Run | Model | Input | Prompt | Paper |
+| --- | --- | --- | --- | --- |
+| `base_7b_av` | Qwen2.5-Omni-7B, zero-shot | A+V | ours | Table 2, F.1, D.3, D.4 |
+| `base_7b_a` | Qwen2.5-Omni-7B, zero-shot | A | ours (audio) | F.1 |
+| `base_7b_v` | Qwen2.5-Omni-7B, zero-shot | V | ours (video) | F.1 |
+| `sft_7b_av` | Qwen2.5-Omni-7B, SFT | A+V | ours | Table 2, F.1, D.3, D.4 |
+| `sft_7b_a` | Qwen2.5-Omni-7B, SFT | A | ours (audio) | F.1 |
+| `sft_7b_v` | Qwen2.5-Omni-7B, SFT | V | ours (video) | F.1 |
+| `grpo_7b_av` | Qwen2.5-Omni-7B, SFT + GRPO | A+V | ours | Table 2, F.1, D.3, D.4 |
+| `grpo_7b_a` | Qwen2.5-Omni-7B, SFT + GRPO | A | ours (audio) | F.1 |
+| `grpo_7b_v` | Qwen2.5-Omni-7B, SFT + GRPO | V | ours (video) | F.1 |
+| `cascade_qwen2.5-7b` | WhisperX large-v3 + Qwen2.5-7B-Instruct | T | ours (transcript) | Table 2, D.3, D.4 |
+| `cascade_qwen3-32b` | WhisperX large-v3 + Qwen3-32B | T | ours (transcript) | Table 2, D.3, D.4 |
+| `trace` | TRACE, checkpoint trace-ft-youcook2 | V | native + question | Table 2, D.3, D.4 |
+| `chronusomni` | ChronusOmni | A+V | native | Table 2, D.3, D.4 |
+| `timechat-captioner` | TimeChat-Captioner-GRPO-7B | A+V | native | Table 2, D.3, D.4 |
+| `medgrpo` | MedGRPO (uAI-NEXUS-MedVLM-1.0a-7B-RL) | V | ours | Table 2, D.3, D.4 |
+
+Still to be added: the Qwen2.5-Omni-3B runs (zero-shot, SFT, SFT + GRPO) of Table 2 and the
+reward ablation (F.2). Their rows are shown as `--` until then.

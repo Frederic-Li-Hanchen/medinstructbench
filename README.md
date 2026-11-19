@@ -37,16 +37,21 @@ python eval/score.py --gt_dir data/medinstructbench/test --pred_dir <predictions
 The prediction format, the metrics and their settings are described in
 [`eval/README.md`](eval/README.md).
 
-## Released models and results
+## Released results and models
 
-The fine-tuned Qwen2.5-Omni adapters, the outputs of every evaluated model, the metric files and the
-WhisperX transcripts will be published as Hugging Face repositories *(coming)*.
+- [`results/`](results/README.md): the outputs of every evaluated model on the test set (one zip
+  archive per run) and their metric files. `python analysis/make_tables.py` rebuilds the result
+  tables of the paper and the supplementary from the metric files.
+- `data/transcripts_whisperx.zip`: the WhisperX large-v3 transcripts of the 737 test videos, used
+  by the ASR + LLM cascade baselines.
+- The fine-tuned Qwen2.5-Omni adapters will be published on Hugging Face *(coming)*.
 
 ## Repository layout
 
 | Folder | Content |
 | --- | --- |
-| `data/` | Annotations of MedInstructBench and MedInstruct10K, video list |
+| `data/` | Annotations of MedInstructBench and MedInstruct10K, transcripts, video list |
+| `results/` | Model outputs and metric files |
 | `eval/` | Standalone scorer |
 | `preprocessing/` | Video download, re-encoding, frame extraction, audio checks |
 | `training/` | Prompts, supervised fine-tuning, GRPO, run configurations |

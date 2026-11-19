@@ -7,19 +7,20 @@ __pycache__/
 venv/
 
 # Large or derived files, never committed: videos, frames, model weights, training runs,
-# model outputs and metric files (published on Hugging Face and downloaded into results/)
+# new model outputs (the released ones are the archives of results/predictions/)
 data/videos/
 data/frames/
 hf_weights/
 runs/
 output/
-results/
 third_party/
 logs/
 *.log
 
-# Archives and media
+# Archives and media, except the released outputs and transcripts
 *.zip
+!results/predictions/*.zip
+!data/transcripts_whisperx.zip
 *.tar
 *.tar.gz
 *.sqsh
