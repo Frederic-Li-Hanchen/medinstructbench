@@ -1,0 +1,30 @@
+{
+  "sample_id": 61967,
+  "video_id": "urUo3o-Cyvs",
+  "question": "How to measure lumbar flexion with a goniometer?",
+  "segment_start": "01:33",
+  "segment_end": "03:09",
+  "steps_list": [
+    {
+      "step_caption": "Find the iliac crest on the patient's hip.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Find the anterior superior iliac spine (ASIS) and posterior superior iliac spine (PSIS).",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Place the goniometer on the patient's side with the axis on the iliac crest.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Ask the patient to bend forward and take the measurement.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "03:09"
+    }
+  ],
+  "video_length": 190
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 7298,
+  "video_id": "Qpef6bGrfJs",
+  "question": "how to perform dental polishing, rinsing, and flossing on a patient",
+  "segment_start": "00:00",
+  "segment_end": "01:48",
+  "steps_list": [
+    {
+      "step_caption": "Polish the teeth.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Rinse and suction the mouth.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Floss the teeth.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:48"
+    }
+  ],
+  "video_length": 108
+}

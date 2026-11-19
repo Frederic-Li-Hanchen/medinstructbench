@@ -1,0 +1,25 @@
+{
+  "sample_id": 65847,
+  "video_id": "odXT5kCmqjI",
+  "question": "how to apply a contact on the eye?",
+  "segment_start": "01:05",
+  "segment_end": "02:27",
+  "steps_list": [
+    {
+      "step_caption": "Take the contact lens out from the solution using forceps.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Put the contact lens on the spoon.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Open up the eye to place the contact lens in the eye.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:27"
+    }
+  ],
+  "video_length": 182
+}

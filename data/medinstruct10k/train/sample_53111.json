@@ -1,0 +1,20 @@
+{
+  "sample_id": 53111,
+  "video_id": "LSrD38iDPPQ",
+  "question": "how to dispose of a used syringe?",
+  "segment_start": "01:12",
+  "segment_end": "01:39",
+  "steps_list": [
+    {
+      "step_caption": "Discard the used syringe into a home medical sharps container.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Apply gentle pressure over the injection area if slight bleeding occurs.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:39"
+    }
+  ],
+  "video_length": 104
+}

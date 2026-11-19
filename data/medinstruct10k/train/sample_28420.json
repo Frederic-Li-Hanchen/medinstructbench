@@ -1,0 +1,25 @@
+{
+  "sample_id": 28420,
+  "video_id": "OaUzTNdrGpE",
+  "question": "how to check a person's airway, breathing and circulation?",
+  "segment_start": "00:00",
+  "segment_end": "01:03",
+  "steps_list": [
+    {
+      "step_caption": "Place your fingers underneath the person's chin, the other hand on their forehead, and gently tilt the head back.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Bring your ear close to their mouth and nose to listen and feel for breaths while watching for chest rise and fall.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Place two fingers on the Adam's apple and slide down to the side of the neck to feel for a pulse.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "01:03"
+    }
+  ],
+  "video_length": 70
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 28547,
+  "video_id": "fZWH7Qp_10Q",
+  "question": "how to prepare a patient for an ultrasound",
+  "segment_start": "03:42",
+  "segment_end": "04:01",
+  "steps_list": [
+    {
+      "step_caption": "Tell the patient to lay down on the table.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "03:53"
+    },
+    {
+      "step_caption": "Get the conducting gel ready.",
+      "step_caption_start": "03:53",
+      "step_caption_end": "04:01"
+    }
+  ],
+  "video_length": 285
+}

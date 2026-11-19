@@ -1,0 +1,40 @@
+{
+  "sample_id": 62637,
+  "video_id": "SW9YOdZGd0k",
+  "question": "how to inject glucagon into the body?",
+  "segment_start": "01:18",
+  "segment_end": "02:17",
+  "steps_list": [
+    {
+      "step_caption": "Remove the flip cap seal from the vial of glucagon and wipe the top with an alcohol wipe.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Remove the cap from the needle and pierce the needle into the seal of the vial.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Inject the contents of the syringe into the vial and swirl the contents until the solution becomes clear.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Turn the bottle upside down and pull back on the plunger to withdraw the glucagon.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Hold the vial upright and carefully remove the needle.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Expose the injection site.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:17"
+    }
+  ],
+  "video_length": 278
+}

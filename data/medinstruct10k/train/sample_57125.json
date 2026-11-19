@@ -1,0 +1,30 @@
+{
+  "sample_id": 57125,
+  "video_id": "PsDNx-Hya1I",
+  "question": "how to remove earwax from the ear?",
+  "segment_start": "00:36",
+  "segment_end": "03:02",
+  "steps_list": [
+    {
+      "step_caption": "Examine the ear canal to identify the location of the earwax.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Use a curette to gently remove earwax from the ear canal.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Use a suction device to remove the majority of the earwax.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Use alligator forceps to grasp and completely remove the remaining earwax.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "03:02"
+    }
+  ],
+  "video_length": 188
+}

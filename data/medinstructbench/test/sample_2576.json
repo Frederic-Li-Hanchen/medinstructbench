@@ -1,0 +1,37 @@
+{
+  "sample_id": 2576,
+  "question": "How can i relieve shoulder pain using resistance bands?",
+  "video_id": "Ggpvl0XagW4",
+  "segment_start": "03:46",
+  "segment_end": "05:19",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Choose the lightest resistance band to start with if you are new to resistive bands.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "04:02"
+    },
+    {
+      "step_caption": "Sit holding the band with your elbows kept at your sides for external rotation.",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:09"
+    },
+    {
+      "step_caption": "Turn your hands so the thumbs point up.",
+      "step_caption_start": "04:09",
+      "step_caption_end": "04:15"
+    },
+    {
+      "step_caption": "Keep your wrists locked in a neutral position.",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:34"
+    },
+    {
+      "step_caption": "Pull the band outward by rotating the shoulders externally, then slowly control it back in, keeping elbows at your sides.",
+      "step_caption_start": "04:34",
+      "step_caption_end": "05:19"
+    }
+  ],
+  "video_length": 513
+}

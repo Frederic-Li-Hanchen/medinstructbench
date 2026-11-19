@@ -1,0 +1,40 @@
+{
+  "sample_id": 55723,
+  "video_id": "f1hraQ52JsQ",
+  "question": "how to treat a bee sting?",
+  "segment_start": "00:17",
+  "segment_end": "01:17",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands with mild soap and water.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Wash the affected area with soap and water or antiseptic foam.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Disinfect tweezers and remove the stinger.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Soak the area in a cool bath with baking soda.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Apply itch-stopping cream using gauze.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Cover the area with an adhesive bandage.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:17"
+    }
+  ],
+  "video_length": 76
+}

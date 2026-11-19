@@ -1,0 +1,32 @@
+{
+  "sample_id": 2768,
+  "question": "How to improve blood circulation with a shoulder stand pose?",
+  "video_id": "x3YFqBzO5Uw",
+  "segment_start": "00:09",
+  "segment_end": "00:40",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back and, inhaling, bring both legs up.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:14"
+    },
+    {
+      "step_caption": "Support your back with your hands and push your hips all the way forward.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:17"
+    },
+    {
+      "step_caption": "Bring your chest closer to your chin.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:21"
+    },
+    {
+      "step_caption": "Elongate your lower body upward into the inversion and hold the shoulder stand as long as you can while breathing normally.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:40"
+    }
+  ],
+  "video_length": 149
+}

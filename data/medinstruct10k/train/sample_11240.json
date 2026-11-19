@@ -1,0 +1,35 @@
+{
+  "sample_id": 11240,
+  "video_id": "Q5_cZMvKioA",
+  "question": "how to wrap the arch of the foot to fix heel pain?",
+  "segment_start": "03:20",
+  "segment_end": "06:17",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the tape around the arch of the foot",
+      "step_caption_start": "03:20",
+      "step_caption_end": "04:06"
+    },
+    {
+      "step_caption": "Apply the first anchor strip low around the heel",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:30"
+    },
+    {
+      "step_caption": "Apply a second strip around the heel slightly higher than the first",
+      "step_caption_start": "04:30",
+      "step_caption_end": "05:02"
+    },
+    {
+      "step_caption": "Apply a third strip around the heel slightly higher than the second",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:23"
+    },
+    {
+      "step_caption": "Re-wrap the arch of the foot to anchor the heel strips",
+      "step_caption_start": "05:23",
+      "step_caption_end": "06:17"
+    }
+  ],
+  "video_length": 461
+}

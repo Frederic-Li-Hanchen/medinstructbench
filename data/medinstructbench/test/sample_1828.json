@@ -1,0 +1,32 @@
+{
+  "sample_id": 1828,
+  "question": "How to treat stiff shoulders with a long stick?",
+  "video_id": "TIvREhFgho0",
+  "segment_start": "03:40",
+  "segment_end": "06:31",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Choose a solid stick, such as a PVC pipe, broomstick or cane, for active assisted shoulder range of motion.",
+      "step_caption_start": "03:40",
+      "step_caption_end": "04:25"
+    },
+    {
+      "step_caption": "Perform shoulder flexion with the stick, pushing the affected arm up with the other arm and pausing at the top.",
+      "step_caption_start": "04:25",
+      "step_caption_end": "05:06"
+    },
+    {
+      "step_caption": "Perform shoulder abduction with the stick, pushing the affected arm out to the side with the thumb up.",
+      "step_caption_start": "05:06",
+      "step_caption_end": "05:55"
+    },
+    {
+      "step_caption": "Perform shoulder external rotation with the stick, keeping the elbow by the side and pushing the forearm outward.",
+      "step_caption_start": "05:55",
+      "step_caption_end": "06:31"
+    }
+  ],
+  "video_length": 714
+}

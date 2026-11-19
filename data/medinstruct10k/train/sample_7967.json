@@ -1,0 +1,30 @@
+{
+  "sample_id": 7967,
+  "video_id": "kgJJzSXHVDI",
+  "question": "how to do i walk and stairs?",
+  "segment_start": "04:44",
+  "segment_end": "05:30",
+  "steps_list": [
+    {
+      "step_caption": "Hold onto the handrails on both sides of the stairs.",
+      "step_caption_start": "04:44",
+      "step_caption_end": "05:00"
+    },
+    {
+      "step_caption": "Step up with your good leg, then follow with your iWALK leg.",
+      "step_caption_start": "05:00",
+      "step_caption_end": "05:08"
+    },
+    {
+      "step_caption": "Step down with your iWALK leg, then follow with your good leg.",
+      "step_caption_start": "05:08",
+      "step_caption_end": "05:17"
+    },
+    {
+      "step_caption": "Turn slightly sideways when descending to avoid catching your foot on the step.",
+      "step_caption_start": "05:17",
+      "step_caption_end": "05:30"
+    }
+  ],
+  "video_length": 345
+}

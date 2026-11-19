@@ -1,0 +1,25 @@
+{
+  "sample_id": 56362,
+  "video_id": "SjrIit0fYgo",
+  "question": "how to inject the needle at a 45-degree angle to the skin?",
+  "segment_start": "04:20",
+  "segment_end": "04:49",
+  "steps_list": [
+    {
+      "step_caption": "Inject the needle into the pinched skin at a 45-degree angle.",
+      "step_caption_start": "04:20",
+      "step_caption_end": "04:32"
+    },
+    {
+      "step_caption": "Slowly push the plunger to inject the medication.",
+      "step_caption_start": "04:32",
+      "step_caption_end": "04:40"
+    },
+    {
+      "step_caption": "Withdraw the needle and place it in a container.",
+      "step_caption_start": "04:40",
+      "step_caption_end": "04:49"
+    }
+  ],
+  "video_length": 293
+}

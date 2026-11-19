@@ -1,0 +1,30 @@
+{
+  "sample_id": 57974,
+  "video_id": "9mPG2r6HS54",
+  "question": "how to put a contact lens on your eye?",
+  "segment_start": "01:00",
+  "segment_end": "01:25",
+  "steps_list": [
+    {
+      "step_caption": "Check if the contact lens is inside out.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Pull down your lower eyelid and hold your upper eyelid.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Place the lens on your eye.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Release your upper eyelid and close your eye.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:25"
+    }
+  ],
+  "video_length": 198
+}

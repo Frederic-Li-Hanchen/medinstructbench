@@ -1,0 +1,20 @@
+{
+  "sample_id": 7794,
+  "video_id": "vRO0qNI-Cnk",
+  "question": "how to treat a bleeding nose?",
+  "segment_start": "00:52",
+  "segment_end": "01:09",
+  "steps_list": [
+    {
+      "step_caption": "Lean forward and pinch your nose for 10 minutes.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Repeat the process if the bleeding continues.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:09"
+    }
+  ],
+  "video_length": 123
+}

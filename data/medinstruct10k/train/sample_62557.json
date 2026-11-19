@@ -1,0 +1,35 @@
+{
+  "sample_id": 62557,
+  "video_id": "WnQCzpTQUwc",
+  "question": "how to apply lemon oil to the band-aid?",
+  "segment_start": "00:12",
+  "segment_end": "00:50",
+  "steps_list": [
+    {
+      "step_caption": "Soak each side of the band-aid with a few drops of lemon oil.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Rub the oil thoroughly into the band-aid.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Begin peeling the band-aid off the skin.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Add a little more oil if the band-aid gets stuck.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Peel the rest of the band-aid off.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:50"
+    }
+  ],
+  "video_length": 64
+}

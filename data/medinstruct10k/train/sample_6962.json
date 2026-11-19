@@ -1,0 +1,35 @@
+{
+  "sample_id": 6962,
+  "video_id": "WIDZLY-zlW8",
+  "question": "how to use a nebulizer?",
+  "segment_start": "00:06",
+  "segment_end": "00:43",
+  "steps_list": [
+    {
+      "step_caption": "Gather the necessary equipment for the nebulizer treatment",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Insert the tubing into the front of the compressor",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Pick up the nebulizer cup",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Insert the bubbler piece into the post inside the nebulizer cup",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Obtain the prescribed dose of medication",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:43"
+    }
+  ],
+  "video_length": 169
+}

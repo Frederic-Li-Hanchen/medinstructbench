@@ -1,0 +1,32 @@
+{
+  "sample_id": 1856,
+  "question": "How to mobilize the upper spine to treat muscle knots in the upper back?",
+  "video_id": "1CbUPfDyEtI",
+  "segment_start": "05:28",
+  "segment_end": "06:16",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get down from the treatment table to perform the stretch with a chair instead of a foam roller.",
+      "step_caption_start": "05:28",
+      "step_caption_end": "05:39"
+    },
+    {
+      "step_caption": "Sit in a sturdy chair with a firm back that does not swivel or recline.",
+      "step_caption_start": "05:39",
+      "step_caption_end": "05:42"
+    },
+    {
+      "step_caption": "Place your hands behind your head.",
+      "step_caption_start": "05:42",
+      "step_caption_end": "05:44"
+    },
+    {
+      "step_caption": "Extend your upper back backward over the top of the chair repeatedly for about two minutes.",
+      "step_caption_start": "05:44",
+      "step_caption_end": "06:16"
+    }
+  ],
+  "video_length": 704
+}

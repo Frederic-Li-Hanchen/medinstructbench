@@ -1,0 +1,40 @@
+{
+  "sample_id": 48227,
+  "video_id": "f4AIBtKEDYA",
+  "question": "how to remove a gastrostomy tube (G-tube) button by deflating the internal balloon?",
+  "segment_start": "05:16",
+  "segment_end": "07:58",
+  "steps_list": [
+    {
+      "step_caption": "Remove the extension tube by aligning the lines on the port and pulling it out.",
+      "step_caption_start": "05:16",
+      "step_caption_end": "05:39"
+    },
+    {
+      "step_caption": "Wipe the stoma area clean and close the cap on the G-tube button.",
+      "step_caption_start": "05:39",
+      "step_caption_end": "05:54"
+    },
+    {
+      "step_caption": "Insert a syringe into the balloon valve (side port) and push it in completely.",
+      "step_caption_start": "05:54",
+      "step_caption_end": "06:08"
+    },
+    {
+      "step_caption": "Pull back on the syringe plunger to extract water and deflate the internal balloon.",
+      "step_caption_start": "06:08",
+      "step_caption_end": "06:52"
+    },
+    {
+      "step_caption": "Roll the patient onto their side to draw out any remaining water, then detach the syringe.",
+      "step_caption_start": "06:52",
+      "step_caption_end": "07:43"
+    },
+    {
+      "step_caption": "Gently pull the deflated G-tube button out of the stoma.",
+      "step_caption_start": "07:43",
+      "step_caption_end": "07:58"
+    }
+  ],
+  "video_length": 829
+}

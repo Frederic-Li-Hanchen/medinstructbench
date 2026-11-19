@@ -1,0 +1,30 @@
+{
+  "sample_id": 4687,
+  "video_id": "wtOlKVAYoUI",
+  "question": "how to prepare a saline solution for nasal irrigation?",
+  "segment_start": "04:57",
+  "segment_end": "05:30",
+  "steps_list": [
+    {
+      "step_caption": "Prepare a bottle of warm water.",
+      "step_caption_start": "04:57",
+      "step_caption_end": "05:06"
+    },
+    {
+      "step_caption": "Take a saline packet.",
+      "step_caption_start": "05:06",
+      "step_caption_end": "05:20"
+    },
+    {
+      "step_caption": "Open the saline packet.",
+      "step_caption_start": "05:20",
+      "step_caption_end": "05:25"
+    },
+    {
+      "step_caption": "Pour the packet contents into the bottle.",
+      "step_caption_start": "05:25",
+      "step_caption_end": "05:30"
+    }
+  ],
+  "video_length": 551
+}

@@ -1,0 +1,32 @@
+{
+  "sample_id": 1110,
+  "question": "How to do a clunk test for shoulder labral tear?",
+  "video_id": "GsWLzIdLXiQ",
+  "segment_start": "01:17",
+  "segment_end": "02:40",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place your hand underneath the patient's glenohumeral joint to feel for the clunk.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Bring the patient's arm into abduction.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Grasp the elbow and externally rotate the arm while pushing the humeral head anteriorly to elicit a clunk or grinding.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Continue externally rotating while pushing up anteriorly, and treat a felt clunk or grinding as a positive test for a labral tear.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:40"
+    }
+  ],
+  "video_length": 193
+}

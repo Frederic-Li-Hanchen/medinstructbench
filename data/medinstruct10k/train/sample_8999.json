@@ -1,0 +1,30 @@
+{
+  "sample_id": 8999,
+  "video_id": "BKBbQhl-8V0",
+  "question": "how to install a check valve on an enema tubing?",
+  "segment_start": "02:26",
+  "segment_end": "03:29",
+  "steps_list": [
+    {
+      "step_caption": "Remove the enema nozzle from the end of the enema tubing.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:49"
+    },
+    {
+      "step_caption": "Attach the clear side of the check valve to the main tubing pointing towards the bucket.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Connect an additional short piece of tubing to the black side of the check valve.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:09"
+    },
+    {
+      "step_caption": "Attach the enema nozzle to the end of the short tubing piece.",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:29"
+    }
+  ],
+  "video_length": 238
+}

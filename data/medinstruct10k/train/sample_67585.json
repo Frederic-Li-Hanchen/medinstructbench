@@ -1,0 +1,35 @@
+{
+  "sample_id": 67585,
+  "video_id": "S60aOwgztv0",
+  "question": "how to measure thumb CMC abduction using a goniometer?",
+  "segment_start": "11:41",
+  "segment_end": "12:25",
+  "steps_list": [
+    {
+      "step_caption": "Have the patient seated with the forearm in a neutral position and resting on a table.",
+      "step_caption_start": "11:41",
+      "step_caption_end": "11:51"
+    },
+    {
+      "step_caption": "Place the axis of the goniometer over the CMC joint, with the stationary arm in line with the forearm and the movable arm in line with the first metacarpal.",
+      "step_caption_start": "11:51",
+      "step_caption_end": "12:04"
+    },
+    {
+      "step_caption": "Measure the starting position.",
+      "step_caption_start": "12:04",
+      "step_caption_end": "12:10"
+    },
+    {
+      "step_caption": "Ask the patient to move their thumb away from their hand.",
+      "step_caption_start": "12:10",
+      "step_caption_end": "12:15"
+    },
+    {
+      "step_caption": "Record the ending position.",
+      "step_caption_start": "12:15",
+      "step_caption_end": "12:25"
+    }
+  ],
+  "video_length": 786
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 24180,
+  "video_id": "RDtgzNWmYBw",
+  "question": "how to perform an infraclavicular approach?",
+  "segment_start": "08:58",
+  "segment_end": "10:32",
+  "steps_list": [
+    {
+      "step_caption": "Inject local anesthesia 1-2 cm inferior to the junction of the proximal and middle thirds of the clavicle using a 3 ml syringe with a 25g needle.",
+      "step_caption_start": "08:58",
+      "step_caption_end": "09:30"
+    },
+    {
+      "step_caption": "Anesthetize the subcutaneous tissues and the periosteum of the inferior border of the clavicle using a 22g needle.",
+      "step_caption_start": "09:30",
+      "step_caption_end": "09:44"
+    },
+    {
+      "step_caption": "Place your index finger in the suprasternal notch and your thumb on the bend of the clavicle.",
+      "step_caption_start": "09:44",
+      "step_caption_end": "09:52"
+    },
+    {
+      "step_caption": "Insert an 18g introducer needle attached to a 5 ml syringe 1-2 cm inferior to the junction of the proximal and middle thirds of the clavicle at a 5-10 degree angle until it hits the clavicle.",
+      "step_caption_start": "09:52",
+      "step_caption_end": "10:15"
+    },
+    {
+      "step_caption": "Walk the needle down the bone towards the subclavian vein, and pull back on the plunger to apply negative pressure.",
+      "step_caption_start": "10:15",
+      "step_caption_end": "10:32"
+    }
+  ],
+  "video_length": 862
+}

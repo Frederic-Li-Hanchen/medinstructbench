@@ -1,0 +1,35 @@
+{
+  "sample_id": 27721,
+  "video_id": "SsvYXEjeMvw",
+  "question": "how to apply adhesive pads to the patient?",
+  "segment_start": "04:53",
+  "segment_end": "05:35",
+  "steps_list": [
+    {
+      "step_caption": "Peel one pad from the yellow plastic liner.",
+      "step_caption_start": "04:53",
+      "step_caption_end": "05:01"
+    },
+    {
+      "step_caption": "Place the pad on the patient's chest and press firmly.",
+      "step_caption_start": "05:01",
+      "step_caption_end": "05:08"
+    },
+    {
+      "step_caption": "Peel the second pad from the yellow plastic liner.",
+      "step_caption_start": "05:08",
+      "step_caption_end": "05:17"
+    },
+    {
+      "step_caption": "Place the second pad on the patient's chest and press firmly.",
+      "step_caption_start": "05:17",
+      "step_caption_end": "05:25"
+    },
+    {
+      "step_caption": "Stand clear of the patient and follow the AED prompts.",
+      "step_caption_start": "05:25",
+      "step_caption_end": "05:35"
+    }
+  ],
+  "video_length": 375
+}

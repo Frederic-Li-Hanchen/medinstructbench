@@ -1,0 +1,47 @@
+{
+  "sample_id": 2386,
+  "question": "How to treat a winged scapula with a subscapular stretch?",
+  "video_id": "0x67u3QLQnQ",
+  "segment_start": "05:54",
+  "segment_end": "07:23",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit cross-legged on the mat to prepare for the subscapularis stretch.",
+      "step_caption_start": "05:54",
+      "step_caption_end": "06:05"
+    },
+    {
+      "step_caption": "Pick up a stick, cane, PVC pipe or broomstick to use for the stretch.",
+      "step_caption_start": "06:05",
+      "step_caption_end": "06:24"
+    },
+    {
+      "step_caption": "Place the stick behind the elbow of the arm being stretched.",
+      "step_caption_start": "06:24",
+      "step_caption_end": "06:31"
+    },
+    {
+      "step_caption": "Grab the top of the pipe with the hand, keeping a slight bend in the wrist.",
+      "step_caption_start": "06:31",
+      "step_caption_end": "06:42"
+    },
+    {
+      "step_caption": "Rotate the forearm backward with the stick to stretch the subscapularis.",
+      "step_caption_start": "06:42",
+      "step_caption_end": "06:54"
+    },
+    {
+      "step_caption": "Put the stick down and wrap the opposite hand around the stretching hand.",
+      "step_caption_start": "06:54",
+      "step_caption_end": "06:56"
+    },
+    {
+      "step_caption": "Pull the hand backward to rotate the forearm and hold the stretch 20 to 30 seconds, three times.",
+      "step_caption_start": "06:56",
+      "step_caption_end": "07:23"
+    }
+  ],
+  "video_length": 835
+}

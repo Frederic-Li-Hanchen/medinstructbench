@@ -1,0 +1,27 @@
+{
+  "sample_id": 1163,
+  "question": "What chin tuck and side-to-side exercises will relieve jaw pain? ",
+  "video_id": "RYYkd74EhHo",
+  "segment_start": "01:24",
+  "segment_end": "01:42",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Perform a chin tuck: with good posture, pull your chin back and hold for five seconds, repeating five times.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Place a popsicle stick or tongue depressor between your teeth.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Gently move your jaw side to side while biting the stick.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:42"
+    }
+  ],
+  "video_length": 160
+}

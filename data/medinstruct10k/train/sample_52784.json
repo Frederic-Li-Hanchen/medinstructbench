@@ -1,0 +1,35 @@
+{
+  "sample_id": 52784,
+  "video_id": "eOLfcFXTKIY",
+  "question": "how to give drew a bolus feed?",
+  "segment_start": "00:00",
+  "segment_end": "02:29",
+  "steps_list": [
+    {
+      "step_caption": "Get the extension tube ready",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Prepare a water flush",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Pour the can of formula in a clean cup",
+      "step_caption_start": "00:43",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Connect the extension tube to the g-tube",
+      "step_caption_start": "01:21",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Pour the formula down the syringe",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:29"
+    }
+  ],
+  "video_length": 373
+}

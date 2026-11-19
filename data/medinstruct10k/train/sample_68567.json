@@ -1,0 +1,45 @@
+{
+  "sample_id": 68567,
+  "video_id": "c4kmQGsO058",
+  "question": "how to perform a sterile abdominal dressing change",
+  "segment_start": "02:15",
+  "segment_end": "08:44",
+  "steps_list": [
+    {
+      "step_caption": "Remove the old dressing.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Take off dirty gloves, perform hand hygiene, and inspect the wound.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:33"
+    },
+    {
+      "step_caption": "Open the supplies and prepare the sterile field.",
+      "step_caption_start": "03:33",
+      "step_caption_end": "04:59"
+    },
+    {
+      "step_caption": "Pour sterile normal saline solution into the plastic bowl.",
+      "step_caption_start": "04:59",
+      "step_caption_end": "05:15"
+    },
+    {
+      "step_caption": "Wear a clean pair of gloves and clean the wound.",
+      "step_caption_start": "05:15",
+      "step_caption_end": "06:19"
+    },
+    {
+      "step_caption": "Apply the new dressing.",
+      "step_caption_start": "06:19",
+      "step_caption_end": "07:37"
+    },
+    {
+      "step_caption": "Secure the dressing.",
+      "step_caption_start": "07:37",
+      "step_caption_end": "08:44"
+    }
+  ],
+  "video_length": 720
+}

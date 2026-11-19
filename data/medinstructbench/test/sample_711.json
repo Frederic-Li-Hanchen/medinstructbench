@@ -1,0 +1,37 @@
+{
+  "sample_id": 711,
+  "question": "How to fix the anterior pelvic tilt using foam rolling?",
+  "video_id": "sOGyQ0sLk6c",
+  "segment_start": "01:11",
+  "segment_end": "02:05",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get a foam roller (or a PVC pipe if you tolerate more pressure) to roll the quadriceps and hip flexors.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Place the foam roller on the ground and lie with the muscle belly of your thigh on top of it.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Roll slowly up and down the thigh, working from just above the kneecap to the top of the quadriceps just below the hip bone.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Roll over the inner and outer parts of the thigh as well.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Move on and foam roll the other thigh.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:05"
+    }
+  ],
+  "video_length": 699
+}

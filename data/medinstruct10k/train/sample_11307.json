@@ -1,0 +1,25 @@
+{
+  "sample_id": 11307,
+  "video_id": "CiAac9ZSMD8",
+  "question": "how to tape the foot to prevent blisters?",
+  "segment_start": "00:55",
+  "segment_end": "01:39",
+  "steps_list": [
+    {
+      "step_caption": "Apply a strip of tape across the bottom of the foot to form an X.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Wrap the extra tape up the side of the foot.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Apply the next piece of tape, overlapping the previous piece by half.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:39"
+    }
+  ],
+  "video_length": 199
+}

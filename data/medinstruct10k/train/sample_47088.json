@@ -1,0 +1,40 @@
+{
+  "sample_id": 47088,
+  "video_id": "DXHM_zDjd1A",
+  "question": "how to insert a spinal needle?",
+  "segment_start": "03:27",
+  "segment_end": "06:14",
+  "steps_list": [
+    {
+      "step_caption": "Identify landmarks for needle insertion",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Clean the skin with antiseptic solution and cover the skin with a drape",
+      "step_caption_start": "03:50",
+      "step_caption_end": "03:54"
+    },
+    {
+      "step_caption": "Anesthetize the skin and subcutaneous tissue",
+      "step_caption_start": "03:54",
+      "step_caption_end": "04:05"
+    },
+    {
+      "step_caption": "Set up a manometer and attach a spinal needle to a three-way stopcock",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:43"
+    },
+    {
+      "step_caption": "Prepare the spinal needle for insertion",
+      "step_caption_start": "04:43",
+      "step_caption_end": "04:57"
+    },
+    {
+      "step_caption": "Insert the spinal needle into the body to draw fluid",
+      "step_caption_start": "04:57",
+      "step_caption_end": "06:14"
+    }
+  ],
+  "video_length": 607
+}

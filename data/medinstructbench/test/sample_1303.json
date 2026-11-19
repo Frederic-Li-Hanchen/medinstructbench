@@ -1,0 +1,27 @@
+{
+  "sample_id": 1303,
+  "question": "How to add a brace to a swollen ankle?",
+  "video_id": "lw0yREGwbQ0",
+  "segment_start": "09:42",
+  "segment_end": "10:57",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Place the air-bladder ankle brace around the ankle, with a bladder on each side.",
+      "step_caption_start": "09:42",
+      "step_caption_end": "09:56"
+    },
+    {
+      "step_caption": "Position the brace snugly against both sides of the ankle.",
+      "step_caption_start": "09:56",
+      "step_caption_end": "09:58"
+    },
+    {
+      "step_caption": "Fasten the Velcro straps around the leg to secure the brace and stabilize the ankle.",
+      "step_caption_start": "09:58",
+      "step_caption_end": "10:57"
+    }
+  ],
+  "video_length": 778
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 68519,
+  "video_id": "4G5DG8XV_SE",
+  "question": "how to assess the lungs before and after an oxygenation procedure?",
+  "segment_start": "09:20",
+  "segment_end": "10:14",
+  "steps_list": [
+    {
+      "step_caption": "Assess the lungs.",
+      "step_caption_start": "09:20",
+      "step_caption_end": "09:44"
+    },
+    {
+      "step_caption": "Look at the capillary refill, skin color, and nail bed color.",
+      "step_caption_start": "09:44",
+      "step_caption_end": "10:06"
+    },
+    {
+      "step_caption": "Evaluate the color, consistency, and odor of the sputum.",
+      "step_caption_start": "10:06",
+      "step_caption_end": "10:14"
+    }
+  ],
+  "video_length": 735
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 20365,
+  "video_id": "y37ai6So-oc",
+  "question": "how to open a baby's airway?",
+  "segment_start": "03:36",
+  "segment_end": "04:20",
+  "steps_list": [
+    {
+      "step_caption": "Check the baby's airway for any obstructions",
+      "step_caption_start": "03:36",
+      "step_caption_end": "03:40"
+    },
+    {
+      "step_caption": "Tip the baby's head back slightly",
+      "step_caption_start": "03:40",
+      "step_caption_end": "03:43"
+    },
+    {
+      "step_caption": "Check if the baby is breathing by listening near the mouth and observing the chest",
+      "step_caption_start": "03:43",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Tip the baby's chin up to fully open the airway",
+      "step_caption_start": "03:50",
+      "step_caption_end": "04:01"
+    },
+    {
+      "step_caption": "Place two fingers on the baby's chest between the nipples",
+      "step_caption_start": "04:01",
+      "step_caption_end": "04:06"
+    },
+    {
+      "step_caption": "Perform thirty firm and fast chest compressions",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:20"
+    }
+  ],
+  "video_length": 543
+}

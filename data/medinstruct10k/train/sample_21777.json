@@ -1,0 +1,35 @@
+{
+  "sample_id": 21777,
+  "video_id": "ftQ6Objq14E",
+  "question": "how to inject insulin into the body?",
+  "segment_start": "01:04",
+  "segment_end": "01:55",
+  "steps_list": [
+    {
+      "step_caption": "Dial the dosage on the insulin pen.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Identify the injection site on the abdomen.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Pinch the skin at the injection site.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Inject the needle, push the button, and wait before removing.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Discard the used needle in a sharps container.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "01:55"
+    }
+  ],
+  "video_length": 121
+}

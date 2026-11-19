@@ -1,0 +1,35 @@
+{
+  "sample_id": 26003,
+  "video_id": "OVaImhnTKKE",
+  "question": "how to check the fit of crutches?",
+  "segment_start": "03:24",
+  "segment_end": "05:53",
+  "steps_list": [
+    {
+      "step_caption": "Have the patient stand up and place the crutches under their armpits.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "04:05"
+    },
+    {
+      "step_caption": "Position the tips of the crutches 2 to 4 inches forward and 4 to 6 inches outward from the toes.",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:34"
+    },
+    {
+      "step_caption": "Check for a space of about two fingers between the armpit and the top of the crutch.",
+      "step_caption_start": "04:34",
+      "step_caption_end": "05:00"
+    },
+    {
+      "step_caption": "Verify that the elbows have a slight bend of 15 to 30 degrees when holding the handgrips.",
+      "step_caption_start": "05:00",
+      "step_caption_end": "05:18"
+    },
+    {
+      "step_caption": "Adjust the handgrips up or down if the elbow angle needs correction.",
+      "step_caption_start": "05:18",
+      "step_caption_end": "05:53"
+    }
+  ],
+  "video_length": 359
+}

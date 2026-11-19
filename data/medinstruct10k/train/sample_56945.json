@@ -1,0 +1,45 @@
+{
+  "sample_id": 56945,
+  "video_id": "7qM9oLrX-ZE",
+  "question": "how to apply AED pads to a patient's chest",
+  "segment_start": "00:37",
+  "segment_end": "01:21",
+  "steps_list": [
+    {
+      "step_caption": "Turn on the AED",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Remove clothing from the patient's chest",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Pull the green tab to remove the pads",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Peel the pads from the liner",
+      "step_caption_start": "00:56",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Apply pads to the patient's bare chest",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Shave hair from the patient's chest if necessary",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Do not touch the patient while the AED assesses the heart rhythm",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:21"
+    }
+  ],
+  "video_length": 215
+}

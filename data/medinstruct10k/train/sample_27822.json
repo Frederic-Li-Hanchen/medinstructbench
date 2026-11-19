@@ -1,0 +1,35 @@
+{
+  "sample_id": 27822,
+  "video_id": "rj4-e1BC4qU",
+  "question": "how to perform chest compressions?",
+  "segment_start": "00:50",
+  "segment_end": "02:41",
+  "steps_list": [
+    {
+      "step_caption": "Place the heel of your dominant hand on the lower portion of the breastbone.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Place your other hand on top and lock your arms and elbows.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Push straight down, providing 30 compressions.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Open the airway and give two rescue breaths.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Repeat the process of 30 compressions and two breaths.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:41"
+    }
+  ],
+  "video_length": 190
+}

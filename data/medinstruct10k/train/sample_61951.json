@@ -1,0 +1,25 @@
+{
+  "sample_id": 61951,
+  "video_id": "OUdgMe8K_rc",
+  "question": "how to perform a self-injection of B12 into the thigh",
+  "segment_start": "00:17",
+  "segment_end": "02:11",
+  "steps_list": [
+    {
+      "step_caption": "Clean your thigh using alcohol.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Flick the injection to get rid of air bubbles and clear out the air from the injection using a tissue.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Put the injection at a 90 degree angle and push the liquid inside.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "02:11"
+    }
+  ],
+  "video_length": 187
+}

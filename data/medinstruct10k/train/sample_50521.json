@@ -1,0 +1,40 @@
+{
+  "sample_id": 50521,
+  "video_id": "c4kmQGsO058",
+  "question": "how to clean a wound?",
+  "segment_start": "05:16",
+  "segment_end": "06:21",
+  "steps_list": [
+    {
+      "step_caption": "Put on a pair of gloves.",
+      "step_caption_start": "05:16",
+      "step_caption_end": "05:37"
+    },
+    {
+      "step_caption": "Use a cotton swab to clean one side of the wound.",
+      "step_caption_start": "05:37",
+      "step_caption_end": "05:46"
+    },
+    {
+      "step_caption": "Use a new cotton swab to clean the other side of the wound.",
+      "step_caption_start": "05:46",
+      "step_caption_end": "05:53"
+    },
+    {
+      "step_caption": "Clean the center of the wound with a new swab.",
+      "step_caption_start": "05:53",
+      "step_caption_end": "06:00"
+    },
+    {
+      "step_caption": "Pat one side of the wound dry using a gauze pad.",
+      "step_caption_start": "06:00",
+      "step_caption_end": "06:13"
+    },
+    {
+      "step_caption": "Use a new gauze pad to pat the other side of the wound dry.",
+      "step_caption_start": "06:13",
+      "step_caption_end": "06:21"
+    }
+  ],
+  "video_length": 720
+}

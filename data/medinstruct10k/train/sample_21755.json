@@ -1,0 +1,35 @@
+{
+  "sample_id": 21755,
+  "video_id": "zZqj1fnv0Sw",
+  "question": "how to adjust the C-clasp on a dental appliance?",
+  "segment_start": "06:35",
+  "segment_end": "07:22",
+  "steps_list": [
+    {
+      "step_caption": "Evaluate the position of the C-clasp on the dental model.",
+      "step_caption_start": "06:35",
+      "step_caption_end": "06:53"
+    },
+    {
+      "step_caption": "Remove the appliance from the dental model.",
+      "step_caption_start": "06:53",
+      "step_caption_end": "06:56"
+    },
+    {
+      "step_caption": "Curl the tips of the C-clasp inward using pliers.",
+      "step_caption_start": "06:56",
+      "step_caption_end": "07:08"
+    },
+    {
+      "step_caption": "Fold the C-clasp downward using pliers.",
+      "step_caption_start": "07:08",
+      "step_caption_end": "07:14"
+    },
+    {
+      "step_caption": "Return the appliance to the model to verify the adjustment.",
+      "step_caption_start": "07:14",
+      "step_caption_end": "07:22"
+    }
+  ],
+  "video_length": 679
+}

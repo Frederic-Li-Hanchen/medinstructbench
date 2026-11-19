@@ -1,0 +1,25 @@
+{
+  "sample_id": 16042,
+  "video_id": "N1A8aj7n6ac",
+  "question": "how to use a goniometer?",
+  "segment_start": "01:11",
+  "segment_end": "01:32",
+  "steps_list": [
+    {
+      "step_caption": "Press the \"enter\" button to zero the goniometer.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Align the goniometer arms and press the control stick to accept the value.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Perform the motion in question, align the arms, and press the enter button to accept the measurement.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:32"
+    }
+  ],
+  "video_length": 110
+}

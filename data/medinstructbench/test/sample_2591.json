@@ -1,0 +1,32 @@
+{
+  "sample_id": 2591,
+  "question": "How to self-massage the leg to treat quadriceps tendonitis or tear?",
+  "video_id": "tOylClH4_9w",
+  "segment_start": "04:36",
+  "segment_end": "07:18",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Locate the painful spot of the quadriceps tendon just above the kneecap.",
+      "step_caption_start": "04:36",
+      "step_caption_end": "05:13"
+    },
+    {
+      "step_caption": "Press firmly into the painful spot and rub back and forth across the fibers with your fingers.",
+      "step_caption_start": "05:13",
+      "step_caption_end": "05:51"
+    },
+    {
+      "step_caption": "If the spot is too painful, hold off and massage the muscle above it instead to help it relax.",
+      "step_caption_start": "05:51",
+      "step_caption_end": "06:24"
+    },
+    {
+      "step_caption": "Resume cross-friction massage on the injured spot and continue if the pain eases within 15 to 30 seconds.",
+      "step_caption_start": "06:24",
+      "step_caption_end": "07:18"
+    }
+  ],
+  "video_length": 728
+}

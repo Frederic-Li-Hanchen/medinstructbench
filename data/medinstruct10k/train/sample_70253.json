@@ -1,0 +1,40 @@
+{
+  "sample_id": 70253,
+  "video_id": "VlOVnfN3vSE",
+  "question": "how to apply secure seal to a wound?",
+  "segment_start": "00:16",
+  "segment_end": "01:40",
+  "steps_list": [
+    {
+      "step_caption": "Press the copper colored ampule in to activate the adhesive.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Squeeze the ridged portion of the applicator to prime the tip.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Ensure the wound is clean and dry and appose the skin edges.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Glide the applicator tip along the wound to apply the adhesive evenly.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Maintain manual approximation of the wound edges for 60 seconds.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Apply a protective dressing over the wound if needed.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:40"
+    }
+  ],
+  "video_length": 125
+}

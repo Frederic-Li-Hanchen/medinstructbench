@@ -1,0 +1,32 @@
+{
+  "sample_id": 2660,
+  "question": "How to lift the head while lying down to treat cervical herniated discs?",
+  "video_id": "IOKNxhzJ1Tg",
+  "segment_start": "09:18",
+  "segment_end": "10:06",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie down on your side with the side you want to work facing up.",
+      "step_caption_start": "09:18",
+      "step_caption_end": "09:27"
+    },
+    {
+      "step_caption": "Extend your lower arm out on the mat and rest your head on it to keep the neck neutral.",
+      "step_caption_start": "09:27",
+      "step_caption_end": "09:36"
+    },
+    {
+      "step_caption": "Lift your head sideways, bringing your ear toward your shoulder, then lower it back down; repeat 10 to 15 times.",
+      "step_caption_start": "09:36",
+      "step_caption_end": "10:03"
+    },
+    {
+      "step_caption": "Switch sides and repeat the exercise on the other side.",
+      "step_caption_start": "10:03",
+      "step_caption_end": "10:06"
+    }
+  ],
+  "video_length": 698
+}

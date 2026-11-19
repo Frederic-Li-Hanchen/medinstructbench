@@ -1,0 +1,45 @@
+{
+  "sample_id": 54769,
+  "video_id": "Mn9QbX-jID4",
+  "question": "how to apply monomer to the appliance?",
+  "segment_start": "02:03",
+  "segment_end": "07:00",
+  "steps_list": [
+    {
+      "step_caption": "Apply monomer to the appliance",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Apply polymer to the appliance",
+      "step_caption_start": "02:38",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Apply clear coat to the appliance",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:55"
+    },
+    {
+      "step_caption": "Sprinkle powder to avoid slump",
+      "step_caption_start": "03:55",
+      "step_caption_end": "05:05"
+    },
+    {
+      "step_caption": "Apply clear coat to the appliance",
+      "step_caption_start": "05:05",
+      "step_caption_end": "05:55"
+    },
+    {
+      "step_caption": "Remove the excess material",
+      "step_caption_start": "05:55",
+      "step_caption_end": "06:28"
+    },
+    {
+      "step_caption": "Apply clear coat to the appliance",
+      "step_caption_start": "06:28",
+      "step_caption_end": "07:00"
+    }
+  ],
+  "video_length": 424
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 2347,
+  "question": "How to do partial wall squats?",
+  "video_id": "XMfZT9Hysnc",
+  "segment_start": "04:26",
+  "segment_end": "05:05",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Stand with your back against the wall and feet positioned about one foot away from it.",
+      "step_caption_start": "04:26",
+      "step_caption_end": "04:34"
+    },
+    {
+      "step_caption": "Slowly slide down the wall until your knees are bent about 45 degrees.",
+      "step_caption_start": "04:34",
+      "step_caption_end": "04:39"
+    },
+    {
+      "step_caption": "Slide back up the wall, keeping your knees in line with your feet and hips, and repeat for 10 repetitions and 3 sets.",
+      "step_caption_start": "04:39",
+      "step_caption_end": "05:05"
+    }
+  ],
+  "video_length": 562
+}

@@ -1,0 +1,32 @@
+{
+  "sample_id": 2113,
+  "question": "How to do treat pill swallowing difficulty using the soft food treatment method?",
+  "video_id": "JThiKkplH9k",
+  "segment_start": "02:10",
+  "segment_end": "02:30",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Scoop a spoonful of applesauce, pudding, or other soft food with a teaspoon.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Place the pill on the tip of the spoonful of food.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Cover the pill completely with more of the fruit puree or pudding.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Swallow the spoonful of food with the pill.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:30"
+    }
+  ],
+  "video_length": 176
+}

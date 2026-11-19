@@ -1,0 +1,30 @@
+{
+  "sample_id": 65735,
+  "video_id": "s2wI73oI6po",
+  "question": "how to treat calluses and corns with a sock?",
+  "segment_start": "09:29",
+  "segment_end": "11:27",
+  "steps_list": [
+    {
+      "step_caption": "Apply foot cream on feet.",
+      "step_caption_start": "09:29",
+      "step_caption_end": "09:37"
+    },
+    {
+      "step_caption": "Put on socks on your feet.",
+      "step_caption_start": "09:37",
+      "step_caption_end": "09:52"
+    },
+    {
+      "step_caption": "Avoid walking barefoot and sleep with the socks covered feet.",
+      "step_caption_start": "09:52",
+      "step_caption_end": "11:10"
+    },
+    {
+      "step_caption": "Reuse the clean socks the following evening.",
+      "step_caption_start": "11:10",
+      "step_caption_end": "11:27"
+    }
+  ],
+  "video_length": 754
+}

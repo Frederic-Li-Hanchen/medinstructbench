@@ -1,0 +1,25 @@
+{
+  "sample_id": 64984,
+  "video_id": "P29UJm33GKE",
+  "question": "how to identify and prepare medical kit components like drapes and antiseptic?",
+  "segment_start": "03:47",
+  "segment_end": "04:35",
+  "steps_list": [
+    {
+      "step_caption": "Note the proper time to put on the sterile gloves and use the drape",
+      "step_caption_start": "03:47",
+      "step_caption_end": "04:02"
+    },
+    {
+      "step_caption": "Notice another drape to put beneath the patient",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:17"
+    },
+    {
+      "step_caption": "Take note of the antiseptic and tweezers inside the package",
+      "step_caption_start": "04:17",
+      "step_caption_end": "04:35"
+    }
+  ],
+  "video_length": 643
+}

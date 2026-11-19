@@ -1,0 +1,20 @@
+{
+  "sample_id": 11814,
+  "video_id": "71ciePI5KHc",
+  "question": "how to analyze the heart rhythm using an AED?",
+  "segment_start": "01:45",
+  "segment_end": "02:00",
+  "steps_list": [
+    {
+      "step_caption": "Attach the AED pads to the patient's bare chest.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Do not touch the patient while the AED is analyzing.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:00"
+    }
+  ],
+  "video_length": 195
+}

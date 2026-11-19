@@ -1,0 +1,25 @@
+{
+  "sample_id": 65023,
+  "video_id": "NXw5rLsp5LM",
+  "question": "how to clean an oral thermometer?",
+  "segment_start": "07:10",
+  "segment_end": "08:20",
+  "steps_list": [
+    {
+      "step_caption": "Hold the thermometer and an alcohol swab.",
+      "step_caption_start": "07:10",
+      "step_caption_end": "07:23"
+    },
+    {
+      "step_caption": "Wipe the thermometer from the clean end to the dirty end with an alcohol swab.",
+      "step_caption_start": "07:23",
+      "step_caption_end": "07:47"
+    },
+    {
+      "step_caption": "Apply a plastic sheath over the thermometer.",
+      "step_caption_start": "07:47",
+      "step_caption_end": "08:20"
+    }
+  ],
+  "video_length": 857
+}

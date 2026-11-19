@@ -1,0 +1,20 @@
+{
+  "sample_id": 5259,
+  "video_id": "HvaU7W635to",
+  "question": "how to apply saline solution to the wound?",
+  "segment_start": "01:42",
+  "segment_end": "02:08",
+  "steps_list": [
+    {
+      "step_caption": "Get the normal saline solution.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Pour the saline solution all over the top of the wound.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:08"
+    }
+  ],
+  "video_length": 890
+}

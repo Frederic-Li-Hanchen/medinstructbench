@@ -1,0 +1,25 @@
+{
+  "sample_id": 68384,
+  "video_id": "toStEtTx5zo",
+  "question": "how to check if a child is breathing properly?",
+  "segment_start": "01:06",
+  "segment_end": "01:36",
+  "steps_list": [
+    {
+      "step_caption": "Tilt the head back to open the airway.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Look, listen, and feel for breathing.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Place a face mask over the victim's mouth.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:36"
+    }
+  ],
+  "video_length": 297
+}

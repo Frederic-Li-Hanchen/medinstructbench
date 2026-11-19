@@ -1,0 +1,25 @@
+{
+  "sample_id": 69441,
+  "video_id": "ZJlhZkmJqwA",
+  "question": "how to insert the contact lens into the eye?",
+  "segment_start": "01:08",
+  "segment_end": "01:27",
+  "steps_list": [
+    {
+      "step_caption": "Verify that the contact lens is shaped like a cup to ensure it is not inside out.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Rinse the contact lens with sterile saline or a multi-purpose solution.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Place the contact lens onto the tip of the index finger of your dominant hand.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:27"
+    }
+  ],
+  "video_length": 254
+}

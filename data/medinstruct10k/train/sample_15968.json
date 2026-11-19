@@ -1,0 +1,40 @@
+{
+  "sample_id": 15968,
+  "video_id": "3w1XiJWQVx4",
+  "question": "how to measure knee flexion using a goniometer?",
+  "segment_start": "02:09",
+  "segment_end": "04:34",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient in a standing posture and instruct them to actively flex their knee.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Observe the patient's active knee flexion at eye level and monitor for compensatory movements.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Align the goniometer over the lateral epicondyle to measure the active range of motion.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Position the patient supine and use a towel under the ankle to confirm full knee extension.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Passively flex the patient's knee while palpating the pelvis to prevent compensatory movements.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "04:00"
+    },
+    {
+      "step_caption": "Align the goniometer to measure passive knee flexion and assess the joint's end feel.",
+      "step_caption_start": "04:00",
+      "step_caption_end": "04:34"
+    }
+  ],
+  "video_length": 417
+}

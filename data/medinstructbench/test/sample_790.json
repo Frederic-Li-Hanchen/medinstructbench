@@ -1,0 +1,32 @@
+{
+  "sample_id": 790,
+  "question": "How to use a massage gun on the tensor fasciae latae muscle?",
+  "video_id": "ADIutkIxQFM",
+  "segment_start": "06:31",
+  "segment_end": "08:36",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the massage gun just below the bony point of the hip on the tensor fasciae latae and massage it while letting the hip relax and the foot fall out.",
+      "step_caption_start": "06:31",
+      "step_caption_end": "06:53"
+    },
+    {
+      "step_caption": "Move the massage gun just medial to the hip bump onto the iliacus muscle and massage it, avoiding the femoral triangle.",
+      "step_caption_start": "06:53",
+      "step_caption_end": "07:29"
+    },
+    {
+      "step_caption": "Angle the massage gun slightly inward above the hip and press it lightly into the psoas muscle.",
+      "step_caption_start": "07:29",
+      "step_caption_end": "08:34"
+    },
+    {
+      "step_caption": "Turn the massage gun off.",
+      "step_caption_start": "08:34",
+      "step_caption_end": "08:36"
+    }
+  ],
+  "video_length": 744
+}

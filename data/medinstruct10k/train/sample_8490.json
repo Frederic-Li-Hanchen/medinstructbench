@@ -1,0 +1,45 @@
+{
+  "sample_id": 8490,
+  "video_id": "dcGj3uvOQ90",
+  "question": "how to apply contact lenses?",
+  "segment_start": "00:40",
+  "segment_end": "01:53",
+  "steps_list": [
+    {
+      "step_caption": "Place the contact lens in the palm of your hand.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Rinse the lens with multipurpose solution to remove any debris.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Place the lens on the tip of your index finger and ensure the edges are facing right side up.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Pull down your lower eyelid, lift your top eyelid, and place the lens on your eye.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Release your eyelids, close your eyes gently, and blink to center the lens.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Repeat the application process for your other eye.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Empty the liquid from your lens case and rinse it.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:53"
+    }
+  ],
+  "video_length": 141
+}

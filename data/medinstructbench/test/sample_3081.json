@@ -1,0 +1,32 @@
+{
+  "sample_id": 3081,
+  "question": "How to sleep properly for pain relief from shoulder bursitis?",
+  "video_id": "m9ml29HVKH4",
+  "segment_start": "06:09",
+  "segment_end": "06:46",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Avoid sleeping on the affected shoulder.",
+      "step_caption_start": "06:09",
+      "step_caption_end": "06:17"
+    },
+    {
+      "step_caption": "Lie on your side on the unaffected shoulder.",
+      "step_caption_start": "06:17",
+      "step_caption_end": "06:27"
+    },
+    {
+      "step_caption": "Place one pillow in front of your body to hug.",
+      "step_caption_start": "06:27",
+      "step_caption_end": "06:30"
+    },
+    {
+      "step_caption": "Place a second pillow under the top arm to support it.",
+      "step_caption_start": "06:30",
+      "step_caption_end": "06:46"
+    }
+  ],
+  "video_length": 731
+}

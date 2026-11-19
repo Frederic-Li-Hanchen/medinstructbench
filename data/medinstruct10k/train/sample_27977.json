@@ -1,0 +1,25 @@
+{
+  "sample_id": 27977,
+  "video_id": "DdGvug9zpOg",
+  "question": "how to change the filter on a hearing aid?",
+  "segment_start": "01:06",
+  "segment_end": "01:25",
+  "steps_list": [
+    {
+      "step_caption": "Flip the stick around.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Insert a new filter.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Replace the dome on the hearing aid.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:25"
+    }
+  ],
+  "video_length": 85
+}

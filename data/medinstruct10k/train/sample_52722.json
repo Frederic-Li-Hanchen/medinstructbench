@@ -1,0 +1,25 @@
+{
+  "sample_id": 52722,
+  "video_id": "fJRQJZBzEsE",
+  "question": "how to apply KT tape on the foot for pain relief?",
+  "segment_start": "00:05",
+  "segment_end": "02:57",
+  "steps_list": [
+    {
+      "step_caption": "Apply a strip of tape to the bottom of the foot.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Apply a second strip of tape around the foot.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Apply a final strip of tape across the top of the foot.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:57"
+    }
+  ],
+  "video_length": 177
+}

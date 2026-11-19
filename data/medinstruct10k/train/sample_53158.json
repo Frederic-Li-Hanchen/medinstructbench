@@ -1,0 +1,30 @@
+{
+  "sample_id": 53158,
+  "video_id": "-cQawl1w5zw",
+  "question": "how to insert a catheter into the body?",
+  "segment_start": "04:23",
+  "segment_end": "06:59",
+  "steps_list": [
+    {
+      "step_caption": "Open the packaging.",
+      "step_caption_start": "04:23",
+      "step_caption_end": "04:49"
+    },
+    {
+      "step_caption": "Remove the cap from the bag.",
+      "step_caption_start": "04:49",
+      "step_caption_end": "05:09"
+    },
+    {
+      "step_caption": "Advance the catheter into your body.",
+      "step_caption_start": "05:09",
+      "step_caption_end": "06:38"
+    },
+    {
+      "step_caption": "Take the cap off the bag to drain it.",
+      "step_caption_start": "06:38",
+      "step_caption_end": "06:59"
+    }
+  ],
+  "video_length": 474
+}

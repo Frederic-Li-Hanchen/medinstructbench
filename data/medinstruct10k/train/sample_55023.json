@@ -1,0 +1,20 @@
+{
+  "sample_id": 55023,
+  "video_id": "DXHM_zDjd1A",
+  "question": "how to prepare for a spinal tap?",
+  "segment_start": "03:03",
+  "segment_end": "03:32",
+  "steps_list": [
+    {
+      "step_caption": "Have the patient sit upright, arching their back and flexing at the hip.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Instruct the patient to rest their feet on a stool and their head and arms on a table, and consider giving them a benzodiazepine.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:32"
+    }
+  ],
+  "video_length": 607
+}

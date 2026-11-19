@@ -1,0 +1,30 @@
+{
+  "sample_id": 67521,
+  "video_id": "69ueAY5uAvk",
+  "question": "how to make ice packs for children?",
+  "segment_start": "02:14",
+  "segment_end": "03:07",
+  "steps_list": [
+    {
+      "step_caption": "Remove the filling cup from the sock",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Tie a knot at the open end of the sock",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Place the cold sock around the neck",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Remove the sock to use it as a heated pack",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:07"
+    }
+  ],
+  "video_length": 196
+}

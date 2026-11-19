@@ -1,0 +1,45 @@
+{
+  "sample_id": 57066,
+  "video_id": "vGQAh32rU5c",
+  "question": "how to apply a splint to an injured extremity?",
+  "segment_start": "02:56",
+  "segment_end": "05:02",
+  "steps_list": [
+    {
+      "step_caption": "Fold the splint back on itself if it is too wide",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:22"
+    },
+    {
+      "step_caption": "Cradle the suspected fracture site by releasing the support of the extremity",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Equalize the air pressure in the splint",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:47"
+    },
+    {
+      "step_caption": "Connect the vacuum pump hose to the maxi valve",
+      "step_caption_start": "03:47",
+      "step_caption_end": "04:21"
+    },
+    {
+      "step_caption": "Evacuate the air from the splint",
+      "step_caption_start": "04:21",
+      "step_caption_end": "04:33"
+    },
+    {
+      "step_caption": "Remove the pump hose from the maxi valve and place the red cap back on",
+      "step_caption_start": "04:33",
+      "step_caption_end": "04:42"
+    },
+    {
+      "step_caption": "Extend and secure the splint straps around the splint",
+      "step_caption_start": "04:42",
+      "step_caption_end": "05:02"
+    }
+  ],
+  "video_length": 586
+}

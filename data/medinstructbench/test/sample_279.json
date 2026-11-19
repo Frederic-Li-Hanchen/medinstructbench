@@ -1,0 +1,32 @@
+{
+  "sample_id": 279,
+  "question": "How to heal tennis elbow with self-massage?",
+  "video_id": "OfMZ3mm-334",
+  "segment_start": "01:37",
+  "segment_end": "02:50",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Locate the tender spot on the forearm just below the lateral epicondyle (the elbow bump), toward the hand.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Gently massage across the tender spot with your fingertips.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Place one finger over the top of another finger for extra leverage while massaging.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "If the spot is too tender, massage the muscle away from it and gradually work toward it, continuing up to 15 minutes if pain does not worsen after 30 seconds.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:50"
+    }
+  ],
+  "video_length": 747
+}

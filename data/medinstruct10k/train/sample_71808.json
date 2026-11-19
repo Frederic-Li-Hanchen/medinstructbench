@@ -1,0 +1,20 @@
+{
+  "sample_id": 71808,
+  "video_id": "rqBiByEbMHc",
+  "question": "how to operate the power switch and unplug a nebulizer?",
+  "segment_start": "03:04",
+  "segment_end": "03:36",
+  "steps_list": [
+    {
+      "step_caption": "Turn the unit on by turning the power switch to the I position.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Turn the power switch to the O position to turn it off and immediately unplug the compressor nebulizer.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:36"
+    }
+  ],
+  "video_length": 408
+}

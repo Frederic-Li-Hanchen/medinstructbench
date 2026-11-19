@@ -1,0 +1,20 @@
+{
+  "sample_id": 68665,
+  "video_id": "KoduPsDdfSU",
+  "question": "how to perform adult cpr using an automated external defibrillator",
+  "segment_start": "01:08",
+  "segment_end": "01:22",
+  "steps_list": [
+    {
+      "step_caption": "Use an automated external defibrillator as soon as it is available.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Perform thirty chest compressions to two rescue breaths.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:22"
+    }
+  ],
+  "video_length": 97
+}

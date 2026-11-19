@@ -1,0 +1,25 @@
+{
+  "sample_id": 59504,
+  "video_id": "xeJV2v6qQCU",
+  "question": "how to clean the hearing aid?",
+  "segment_start": "02:11",
+  "segment_end": "03:24",
+  "steps_list": [
+    {
+      "step_caption": "Brush over the wax guard to clean it.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Pull off the dome from the hearing aid tip and clean the tip.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Detach the open fit tube and insert a long narrow tube inside it.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "03:24"
+    }
+  ],
+  "video_length": 295
+}

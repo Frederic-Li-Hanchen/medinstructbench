@@ -1,0 +1,35 @@
+{
+  "sample_id": 61540,
+  "video_id": "r-9OxwOQX9c",
+  "question": "how to walk with a walker with a sore foot?",
+  "segment_start": "10:33",
+  "segment_end": "10:58",
+  "steps_list": [
+    {
+      "step_caption": "Move the walker forward to initiate toe-touch weight-bearing walking.",
+      "step_caption_start": "10:33",
+      "step_caption_end": "10:35"
+    },
+    {
+      "step_caption": "Place the ball of the affected foot forward half the distance.",
+      "step_caption_start": "10:35",
+      "step_caption_end": "10:38"
+    },
+    {
+      "step_caption": "Lock your elbows, stay tall, and step through with the unaffected foot.",
+      "step_caption_start": "10:38",
+      "step_caption_end": "10:48"
+    },
+    {
+      "step_caption": "Lift the affected foot completely off the ground for non-weight-bearing walking.",
+      "step_caption_start": "10:48",
+      "step_caption_end": "10:52"
+    },
+    {
+      "step_caption": "Place the walker forward, ensuring all four legs are on the ground.",
+      "step_caption_start": "10:52",
+      "step_caption_end": "10:58"
+    }
+  ],
+  "video_length": 730
+}

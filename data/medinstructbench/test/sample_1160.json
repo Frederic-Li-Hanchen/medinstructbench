@@ -1,0 +1,42 @@
+{
+  "sample_id": 1160,
+  "question": "How can i get rid of pain in my jaw with resisted open and close exercises? ",
+  "video_id": "RYYkd74EhHo",
+  "segment_start": "00:36",
+  "segment_end": "01:01",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place your tongue on the roof of your mouth behind your front teeth.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Place your thumb under your chin.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Open your mouth against light thumb resistance, hold for five seconds, and repeat five times.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "For the resisted close, place your tongue on the roof of your mouth behind your front teeth.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Grip your chin with your forefingers on top and your thumbs underneath.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Gently resist with your fingers while opening your mouth and hold for five seconds.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:01"
+    }
+  ],
+  "video_length": 160
+}

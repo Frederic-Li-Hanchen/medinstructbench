@@ -1,0 +1,27 @@
+{
+  "sample_id": 1370,
+  "question": "How to treat long-lasting foot pain by performing zig-zags?",
+  "video_id": "aQ4R8E6m-VY",
+  "segment_start": "05:32",
+  "segment_end": "06:30",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Wearing grippy shoes, zig-zag sideways by pivoting the feet back and forth for about 5 to 10 feet in one direction.",
+      "step_caption_start": "05:32",
+      "step_caption_end": "06:02"
+    },
+    {
+      "step_caption": "Zig-zag back in the opposite direction.",
+      "step_caption_start": "06:02",
+      "step_caption_end": "06:10"
+    },
+    {
+      "step_caption": "Perform the zig-zags on one foot, holding a cane or stick for balance if needed.",
+      "step_caption_start": "06:10",
+      "step_caption_end": "06:30"
+    }
+  ],
+  "video_length": 590
+}

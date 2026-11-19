@@ -1,0 +1,20 @@
+{
+  "sample_id": 15913,
+  "video_id": "Dvl9-BuDXCQ",
+  "question": "how to measure thumb range of motion with a goniometer?",
+  "segment_start": "02:18",
+  "segment_end": "02:36",
+  "steps_list": [
+    {
+      "step_caption": "Ask the patient to keep their wrist steady and form a thumbs up position.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Instruct the patient to turn their palm face down and align the goniometer along the line of the thumb.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:36"
+    }
+  ],
+  "video_length": 157
+}

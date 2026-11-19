@@ -1,0 +1,27 @@
+{
+  "sample_id": 1116,
+  "question": "How to combat your addiction to cracking your neck by performing chin tucks with shoulder blade squeezes?",
+  "video_id": "yPm8Fftp4Dk",
+  "segment_start": "04:21",
+  "segment_end": "06:38",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Tuck the chin straight back, keeping it level with the floor, to make a double chin.",
+      "step_caption_start": "04:21",
+      "step_caption_end": "04:47"
+    },
+    {
+      "step_caption": "Squeeze the shoulder blades back together toward the spine while sticking the chest out.",
+      "step_caption_start": "04:47",
+      "step_caption_end": "04:58"
+    },
+    {
+      "step_caption": "Perform the chin tuck combined with the shoulder blade squeeze, holding each about three seconds, for 10 to 12 repetitions.",
+      "step_caption_start": "04:58",
+      "step_caption_end": "06:38"
+    }
+  ],
+  "video_length": 468
+}

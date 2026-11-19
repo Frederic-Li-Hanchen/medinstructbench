@@ -1,0 +1,30 @@
+{
+  "sample_id": 67111,
+  "video_id": "3w1XiJWQVx4",
+  "question": "how to measure knee flexion using a goniometer?",
+  "segment_start": "02:09",
+  "segment_end": "02:54",
+  "steps_list": [
+    {
+      "step_caption": "Review anatomical landmarks and assess if the patient can safely stand on one leg.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Position the patient standing with their hips against the table to prevent hip flexion.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Instruct the patient to actively flex their knee by bringing their heel toward their glutes.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "02:49"
+    },
+    {
+      "step_caption": "Position yourself at eye level with the patient's knee joint.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "02:54"
+    }
+  ],
+  "video_length": 417
+}

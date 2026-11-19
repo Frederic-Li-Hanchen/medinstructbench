@@ -1,0 +1,27 @@
+{
+  "sample_id": 2001,
+  "question": "How to strengthen the bones with isometric holds?",
+  "video_id": "xvlHyEsSx0A",
+  "segment_start": "00:22",
+  "segment_end": "00:34",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Perform isometric holds by pulling or pressing against a bar anchored to a floor board with a chain and spring.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Hold an archer position against a small tree, pushing with one arm and pulling with the other as hard as you can for about 9 seconds.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Switch arms and repeat the hold.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:34"
+    }
+  ],
+  "video_length": 59
+}

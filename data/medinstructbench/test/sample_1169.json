@@ -1,0 +1,52 @@
+{
+  "sample_id": 1169,
+  "question": "How do I go up stairs with crutches?",
+  "video_id": "hu0nq4hax0o",
+  "segment_start": "01:28",
+  "segment_end": "01:58",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Position yourself close to the bottom step before going upstairs non-weight bearing with crutches.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Push down on the hand grips and step up with your healthy leg.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Bring the crutches up onto the step.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Check your balance before continuing to the next step.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Place both crutches under one arm when a sturdy handrail is available.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Hold the handrail with the opposite arm.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Step up with the healthy leg first.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Bring the crutches up after the healthy leg.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "01:58"
+    }
+  ],
+  "video_length": 168
+}

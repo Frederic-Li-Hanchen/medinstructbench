@@ -1,0 +1,30 @@
+{
+  "sample_id": 17933,
+  "video_id": "euiE-pYsB6Q",
+  "question": "how to use an ultrasonic cleaner to clean medical instruments?",
+  "segment_start": "01:04",
+  "segment_end": "01:54",
+  "steps_list": [
+    {
+      "step_caption": "Pour two capfuls of ultrasonic cleaning solution into the ultrasonic cleaner.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Place the dirty medical instruments into the ultrasonic cleaner.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Close the cover of the ultrasonic cleaner.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Set the timer on the ultrasonic cleaner to the required duration.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:54"
+    }
+  ],
+  "video_length": 131
+}

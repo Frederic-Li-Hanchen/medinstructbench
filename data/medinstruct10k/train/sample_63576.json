@@ -1,0 +1,25 @@
+{
+  "sample_id": 63576,
+  "video_id": "MEL8plRHyno",
+  "question": "how to use the crutches?",
+  "segment_start": "00:15",
+  "segment_end": "00:51",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the crutches to your correct height.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Ensure there is space between your armpit and the crutches.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Put your uninjured foot down and lunge forward to walk.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:51"
+    }
+  ],
+  "video_length": 106
+}

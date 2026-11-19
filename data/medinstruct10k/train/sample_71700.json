@@ -1,0 +1,30 @@
+{
+  "sample_id": 71700,
+  "video_id": "jfSRoP5m5Wg",
+  "question": "how to perform a midline catheter dressing change?",
+  "segment_start": "09:35",
+  "segment_end": "10:26",
+  "steps_list": [
+    {
+      "step_caption": "Apply a Guardiva dressing.",
+      "step_caption_start": "09:35",
+      "step_caption_end": "10:01"
+    },
+    {
+      "step_caption": "Apply a skin protectant.",
+      "step_caption_start": "10:01",
+      "step_caption_end": "10:05"
+    },
+    {
+      "step_caption": "Apply a statlock securement device.",
+      "step_caption_start": "10:05",
+      "step_caption_end": "10:10"
+    },
+    {
+      "step_caption": "Place a tegaderm over the insertion site.",
+      "step_caption_start": "10:10",
+      "step_caption_end": "10:26"
+    }
+  ],
+  "video_length": 626
+}

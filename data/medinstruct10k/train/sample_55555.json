@@ -1,0 +1,30 @@
+{
+  "sample_id": 55555,
+  "video_id": "OfCzzQeR-9Q",
+  "question": "how to apply tape to treat plantar fasciitis and Achilles tendonitis",
+  "segment_start": "00:16",
+  "segment_end": "01:15",
+  "steps_list": [
+    {
+      "step_caption": "Anchor the tape with no tension just below the toes.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Stretch the tape along the sole of the foot by 25 percent.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Stretch the tape up the leg by 25 percent and anchor with no tension.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Rub the tape to activate the adhesive.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:15"
+    }
+  ],
+  "video_length": 128
+}

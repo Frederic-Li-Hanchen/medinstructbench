@@ -1,0 +1,30 @@
+{
+  "sample_id": 10776,
+  "video_id": "yEw_m0vCP8o",
+  "question": "how to clean an assistive hygiene wand",
+  "segment_start": "06:33",
+  "segment_end": "07:21",
+  "steps_list": [
+    {
+      "step_caption": "Rinse the wand head by running water through the access hole.",
+      "step_caption_start": "06:33",
+      "step_caption_end": "06:46"
+    },
+    {
+      "step_caption": "Wash the wand components with mild soap and water.",
+      "step_caption_start": "06:46",
+      "step_caption_end": "06:54"
+    },
+    {
+      "step_caption": "Dry the washed components with a paper towel.",
+      "step_caption_start": "06:54",
+      "step_caption_end": "07:01"
+    },
+    {
+      "step_caption": "Place the components into the breathable cotton bag to air dry.",
+      "step_caption_start": "07:01",
+      "step_caption_end": "07:21"
+    }
+  ],
+  "video_length": 576
+}

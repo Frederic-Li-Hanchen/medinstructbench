@@ -1,0 +1,25 @@
+{
+  "sample_id": 48257,
+  "video_id": "A5TLBEzulcE",
+  "question": "how to give medication through the g-tube?",
+  "segment_start": "08:33",
+  "segment_end": "08:55",
+  "steps_list": [
+    {
+      "step_caption": "Open the flap on the button.",
+      "step_caption_start": "08:33",
+      "step_caption_end": "08:39"
+    },
+    {
+      "step_caption": "Insert the extension set into the button and turn clockwise.",
+      "step_caption_start": "08:39",
+      "step_caption_end": "08:46"
+    },
+    {
+      "step_caption": "Administer medication through the separate medication port.",
+      "step_caption_start": "08:46",
+      "step_caption_end": "08:55"
+    }
+  ],
+  "video_length": 834
+}

@@ -1,0 +1,37 @@
+{
+  "sample_id": 1473,
+  "question": "How can I do exercise for stretching the wrist extensors?",
+  "video_id": "c0-urMVG8xw",
+  "segment_start": "17:26",
+  "segment_end": "20:06",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stretch the right wrist extensors by straightening the elbow, bending the wrist down, and pulling the hand toward you with the other hand, curling the fingers for more stretch, for 30 seconds.",
+      "step_caption_start": "17:26",
+      "step_caption_end": "18:15"
+    },
+    {
+      "step_caption": "Stretch the left wrist extensors by straightening the elbow, bending the wrist down, and pulling the hand toward you for 30 seconds.",
+      "step_caption_start": "18:15",
+      "step_caption_end": "18:51"
+    },
+    {
+      "step_caption": "Shake out the hands between stretches.",
+      "step_caption_start": "18:51",
+      "step_caption_end": "18:58"
+    },
+    {
+      "step_caption": "Repeat the right wrist extensor stretch across the body, starting with the fingers down and then curling them in, for 30 seconds.",
+      "step_caption_start": "18:58",
+      "step_caption_end": "19:31"
+    },
+    {
+      "step_caption": "Repeat the left wrist extensor stretch across the body with the fingers down for 30 seconds, without forcing into pain.",
+      "step_caption_start": "19:31",
+      "step_caption_end": "20:06"
+    }
+  ],
+  "video_length": 1596
+}

@@ -1,0 +1,42 @@
+{
+  "sample_id": 223,
+  "question": "How to use Pulse Oximeter?",
+  "video_id": "uXuM2rgQ3Ao",
+  "segment_start": "00:35",
+  "segment_end": "01:45",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Take the pulse oximeter out of its box.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Press the button to turn on the pulse oximeter.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Clip the pulse oximeter onto your fingertip.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Breathe deeply, in through the nose for about 5 seconds and out through the mouth for 7 seconds.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Check the oxygen saturation and heart rate on the oximeter display.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Repeat the deep breath, in through the nose for 5 seconds and out through the mouth for 7 seconds.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:45"
+    }
+  ],
+  "video_length": 173
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 24591,
+  "video_id": "7O85r-lwkKM",
+  "question": "how to close a wound using a liquid adhesive?",
+  "segment_start": "00:22",
+  "segment_end": "00:58",
+  "steps_list": [
+    {
+      "step_caption": "Make an incision to create a gaping wound.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Tape up the wound with a sticky mesh.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Paint the liquid adhesive onto the mesh.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:58"
+    }
+  ],
+  "video_length": 230
+}

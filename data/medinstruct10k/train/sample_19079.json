@@ -1,0 +1,30 @@
+{
+  "sample_id": 19079,
+  "video_id": "2OPCpleom60",
+  "question": "how to evaluate if your finger is taped too tightly or not moving properly?",
+  "segment_start": "01:00",
+  "segment_end": "01:42",
+  "steps_list": [
+    {
+      "step_caption": "Observe the color of the taped finger compared to the other fingers.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Note that a different color indicates the tape is too tight or there is insufficient motion for fluid circulation.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "If engaging in an activity like climbing, actively move the taped finger and then re-evaluate its color.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "If resting and the finger remains discolored, recognize that the tape has been applied too tightly.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:42"
+    }
+  ],
+  "video_length": 236
+}

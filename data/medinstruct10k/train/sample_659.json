@@ -1,0 +1,20 @@
+{
+  "sample_id": 659,
+  "video_id": "Km7XuZXhH6A",
+  "question": "how to assess if a person is unable to open their mouth?",
+  "segment_start": "05:21",
+  "segment_end": "05:37",
+  "steps_list": [
+    {
+      "step_caption": "Ask the patient to demonstrate opening their mouth as wide as possible.",
+      "step_caption_start": "05:21",
+      "step_caption_end": "05:31"
+    },
+    {
+      "step_caption": "Observe the patient's attempt to open their mouth to assess the limitation.",
+      "step_caption_start": "05:31",
+      "step_caption_end": "05:37"
+    }
+  ],
+  "video_length": 482
+}

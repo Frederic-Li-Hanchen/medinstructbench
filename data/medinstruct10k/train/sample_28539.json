@@ -1,0 +1,20 @@
+{
+  "sample_id": 28539,
+  "video_id": "Z4li6d5rjnQ",
+  "question": "how to perform rescue breaths and check for a pulse?",
+  "segment_start": "01:34",
+  "segment_end": "02:08",
+  "steps_list": [
+    {
+      "step_caption": "Give rescue breaths.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Check for a pulse.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:08"
+    }
+  ],
+  "video_length": 182
+}

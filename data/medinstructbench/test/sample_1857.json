@@ -1,0 +1,37 @@
+{
+  "sample_id": 1857,
+  "question": "How to perform cat/camel exercises to treat muscle knots in the upper back?",
+  "video_id": "1CbUPfDyEtI",
+  "segment_start": "06:16",
+  "segment_end": "07:25",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get up on the table on all fours to begin the cat/camel exercise.",
+      "step_caption_start": "06:16",
+      "step_caption_end": "06:42"
+    },
+    {
+      "step_caption": "Round the back up toward the ceiling and tuck the chin to the chest, holding the flexion for 3-5 seconds.",
+      "step_caption_start": "06:42",
+      "step_caption_end": "07:01"
+    },
+    {
+      "step_caption": "Arch the back the opposite way into extension and hold for 3-5 seconds.",
+      "step_caption_start": "07:01",
+      "step_caption_end": "07:10"
+    },
+    {
+      "step_caption": "Round the back into flexion again and hold for 3-5 seconds.",
+      "step_caption_start": "07:10",
+      "step_caption_end": "07:19"
+    },
+    {
+      "step_caption": "Arch the back into extension again, continuing to alternate for about 30 repetitions.",
+      "step_caption_start": "07:19",
+      "step_caption_end": "07:25"
+    }
+  ],
+  "video_length": 704
+}

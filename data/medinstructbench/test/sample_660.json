@@ -1,0 +1,27 @@
+{
+  "sample_id": 660,
+  "question": "How to do wrist pronation and supination exercise for tennis elbow?",
+  "video_id": "BXAzcjxIHMg",
+  "segment_start": "05:15",
+  "segment_end": "05:31",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Sit and place your elbow against your side.",
+      "step_caption_start": "05:15",
+      "step_caption_end": "05:19"
+    },
+    {
+      "step_caption": "Extend your fingers out in front of you.",
+      "step_caption_start": "05:19",
+      "step_caption_end": "05:21"
+    },
+    {
+      "step_caption": "Turn your wrist palm-up into supination, then back palm-down into pronation.",
+      "step_caption_start": "05:21",
+      "step_caption_end": "05:31"
+    }
+  ],
+  "video_length": 437
+}

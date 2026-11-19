@@ -1,0 +1,25 @@
+{
+  "sample_id": 68160,
+  "video_id": "QFayyCIMO-c",
+  "question": "how to sterilize instruments in an autoclave?",
+  "segment_start": "03:24",
+  "segment_end": "04:23",
+  "steps_list": [
+    {
+      "step_caption": "Place instruments in pouches and cassettes",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:48"
+    },
+    {
+      "step_caption": "Slide cassette into the opening in the front of the autoclave",
+      "step_caption_start": "03:48",
+      "step_caption_end": "03:57"
+    },
+    {
+      "step_caption": "Choose the proper cycle on the autoclave",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:23"
+    }
+  ],
+  "video_length": 391
+}

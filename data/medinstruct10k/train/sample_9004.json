@@ -1,0 +1,25 @@
+{
+  "sample_id": 9004,
+  "video_id": "D3USx5AVxc8",
+  "question": "how to operate the valve and prepare enema tubing?",
+  "segment_start": "02:12",
+  "segment_end": "02:34",
+  "steps_list": [
+    {
+      "step_caption": "Slide the valve along the tube.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Squeeze the valve to shut off the water supply.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Remove the cap from the end of the tube.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:34"
+    }
+  ],
+  "video_length": 362
+}

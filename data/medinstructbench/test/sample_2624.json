@@ -1,0 +1,37 @@
+{
+  "sample_id": 2624,
+  "question": "How to adjust the height of the handpads of the crutches?",
+  "video_id": "9XkvmpNJ-X8",
+  "segment_start": "01:12",
+  "segment_end": "01:42",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Unscrew the wing nut on the crutch handpad.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Remove the screw from the handpad.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Slide the handpad to the appropriate height.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Reinsert the screw through the handpad and crutch holes.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Screw the wing nut back on and tighten it to secure the handpad.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:42"
+    }
+  ],
+  "video_length": 321
+}

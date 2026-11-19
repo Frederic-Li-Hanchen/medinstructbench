@@ -1,0 +1,37 @@
+{
+  "sample_id": 955,
+  "question": "How to clean the area around the drain insertion site?",
+  "video_id": "khhgqXuZk2g",
+  "segment_start": "06:53",
+  "segment_end": "07:14",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Gently clean the drain insertion site with soap and water in the shower, letting the soapy water run over it.",
+      "step_caption_start": "06:53",
+      "step_caption_end": "07:02"
+    },
+    {
+      "step_caption": "Rinse the area well.",
+      "step_caption_start": "07:02",
+      "step_caption_end": "07:04"
+    },
+    {
+      "step_caption": "Pat the area dry with a clean towel.",
+      "step_caption_start": "07:04",
+      "step_caption_end": "07:07"
+    },
+    {
+      "step_caption": "Allow the area to air dry for a few minutes.",
+      "step_caption_start": "07:07",
+      "step_caption_end": "07:11"
+    },
+    {
+      "step_caption": "If unable to shower, clean the area around the drain with a washcloth.",
+      "step_caption_start": "07:11",
+      "step_caption_end": "07:14"
+    }
+  ],
+  "video_length": 1011
+}

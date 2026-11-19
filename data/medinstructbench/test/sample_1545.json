@@ -1,0 +1,22 @@
+{
+  "sample_id": 1545,
+  "question": "How to identify arthritis by examining pain in the front of the body and arm?",
+  "video_id": "kH334xC4yKk",
+  "segment_start": "02:01",
+  "segment_end": "02:27",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Check for arthritis pain in the front, side, and back of the shoulder.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Check whether the pain refers down the upper arm without extending into the forearm, hand, or fingers.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:27"
+    }
+  ],
+  "video_length": 436
+}

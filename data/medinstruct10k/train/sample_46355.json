@@ -1,0 +1,25 @@
+{
+  "sample_id": 46355,
+  "video_id": "YxuPCb2cews",
+  "question": "how to apply a lice prevention treatment to hair",
+  "segment_start": "12:15",
+  "segment_end": "12:43",
+  "steps_list": [
+    {
+      "step_caption": "Spray the treatment on the hair.",
+      "step_caption_start": "12:15",
+      "step_caption_end": "12:18"
+    },
+    {
+      "step_caption": "Wrap a towel around the person's shoulders.",
+      "step_caption_start": "12:18",
+      "step_caption_end": "12:24"
+    },
+    {
+      "step_caption": "Continue to spray the treatment on the hair.",
+      "step_caption_start": "12:24",
+      "step_caption_end": "12:43"
+    }
+  ],
+  "video_length": 1045
+}

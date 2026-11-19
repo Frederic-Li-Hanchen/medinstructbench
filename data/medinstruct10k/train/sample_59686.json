@@ -1,0 +1,35 @@
+{
+  "sample_id": 59686,
+  "video_id": "Qvv-8_EqGvs",
+  "question": "how to make a cold pack from rubbing alcohol and water?",
+  "segment_start": "01:28",
+  "segment_end": "03:41",
+  "steps_list": [
+    {
+      "step_caption": "Pour water into a ziplock bag.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Pour rubbing alcohol into the ziplock bag.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Seal the ziplock bag, squeezing out as much air as possible.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Place the bag into a second ziplock bag and seal it.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Place the bag in the freezer until cold, then wrap it in a towel.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:41"
+    }
+  ],
+  "video_length": 230
+}

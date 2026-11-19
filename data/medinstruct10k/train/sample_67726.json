@@ -1,0 +1,60 @@
+{
+  "sample_id": 67726,
+  "video_id": "gniu7JUTmnY",
+  "question": "how to drape and insert the catheter?",
+  "segment_start": "00:08",
+  "segment_end": "04:53",
+  "steps_list": [
+    {
+      "step_caption": "Apply the white drape.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Apply the blue drape.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Bring the sterile field over and grasp the penis to see the urinary meatus.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Clean the penis with the cotton swabs.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Hold the catheter to insert it.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Ask the patient to bear down and insert the catheter.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Inflate the balloon.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:38"
+    },
+    {
+      "step_caption": "Attach the catheter bag.",
+      "step_caption_start": "03:38",
+      "step_caption_end": "03:55"
+    },
+    {
+      "step_caption": "Remove the drapes.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:13"
+    },
+    {
+      "step_caption": "Tape the catheter to the leg.",
+      "step_caption_start": "04:13",
+      "step_caption_end": "04:53"
+    }
+  ],
+  "video_length": 294
+}

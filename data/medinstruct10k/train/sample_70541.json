@@ -1,0 +1,30 @@
+{
+  "sample_id": 70541,
+  "video_id": "T3yGy0qfKAs",
+  "question": "how to use a butterfly stitch to seal a wound?",
+  "segment_start": "00:01",
+  "segment_end": "02:37",
+  "steps_list": [
+    {
+      "step_caption": "Pinch the edges of the wound together to seal.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Peel the wrapper back to open the butterfly stitch.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Take the backing off the end of the stitch and place it near the edge of the wound.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Peel the backing off the other side of the stitch, stick it on the other side of the wound, and push down to seal.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:37"
+    }
+  ],
+  "video_length": 241
+}

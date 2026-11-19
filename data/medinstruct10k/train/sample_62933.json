@@ -1,0 +1,30 @@
+{
+  "sample_id": 62933,
+  "video_id": "ziaYBkgEZNU",
+  "question": "how to examine someone for thyroid disease?",
+  "segment_start": "05:02",
+  "segment_end": "06:15",
+  "steps_list": [
+    {
+      "step_caption": "Test the patient's reflexes.",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:22"
+    },
+    {
+      "step_caption": "Inspect the patient's shins for pre-tibial myxedema.",
+      "step_caption_start": "05:22",
+      "step_caption_end": "05:35"
+    },
+    {
+      "step_caption": "Assess the patient for proximal myopathy by having them stand from a seated position with crossed arms.",
+      "step_caption_start": "05:35",
+      "step_caption_end": "05:46"
+    },
+    {
+      "step_caption": "Thank the patient, wash your hands, and summarize the examination findings.",
+      "step_caption_start": "05:46",
+      "step_caption_end": "06:15"
+    }
+  ],
+  "video_length": 389
+}

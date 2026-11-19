@@ -1,0 +1,25 @@
+{
+  "sample_id": 24431,
+  "video_id": "A29MvzV4TC0",
+  "question": "how to insert the indwelling catheter?",
+  "segment_start": "00:09",
+  "segment_end": "00:48",
+  "steps_list": [
+    {
+      "step_caption": "Identify the patient and check for relevant allergies such as latex or iodine.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Explain the catheter insertion procedure to the patient.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Raise the patient's bed to a comfortable working height.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:48"
+    }
+  ],
+  "video_length": 630
+}

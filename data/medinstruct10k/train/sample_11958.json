@@ -1,0 +1,20 @@
+{
+  "sample_id": 11958,
+  "video_id": "9rMsmEL0VL4",
+  "question": "how to move away from the individual and stop CPR during AED use?",
+  "segment_start": "01:26",
+  "segment_end": "01:32",
+  "steps_list": [
+    {
+      "step_caption": "Ensure that the wires are attached to the AED box.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Move away from the individual, stop CPR, and instruct others not to touch the individual.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:32"
+    }
+  ],
+  "video_length": 143
+}

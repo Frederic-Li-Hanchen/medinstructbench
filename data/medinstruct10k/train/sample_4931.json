@@ -1,0 +1,30 @@
+{
+  "sample_id": 4931,
+  "video_id": "FhgQ0Rc1chI",
+  "question": "how to put on a waterproof clear bandage?",
+  "segment_start": "02:34",
+  "segment_end": "04:16",
+  "steps_list": [
+    {
+      "step_caption": "Peel the paper backing off the bandage.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Place the bandage pad over the wound and gently wrap it around the skin.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:38"
+    },
+    {
+      "step_caption": "Remove the paper frame from the outside of the bandage.",
+      "step_caption_start": "03:38",
+      "step_caption_end": "03:59"
+    },
+    {
+      "step_caption": "Smooth down the edges of the bandage to ensure a waterproof seal.",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:16"
+    }
+  ],
+  "video_length": 257
+}

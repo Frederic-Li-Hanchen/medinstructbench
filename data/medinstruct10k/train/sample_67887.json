@@ -1,0 +1,30 @@
+{
+  "sample_id": 67887,
+  "video_id": "U_8TZNYqrs4",
+  "question": "how to apply tape to the gastroc?",
+  "segment_start": "01:24",
+  "segment_end": "03:07",
+  "steps_list": [
+    {
+      "step_caption": "Apply a strip of tape along the medial side of the calf.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Anchor the tape with zero stretch and activate the glue.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Apply a second strip of tape horizontally over the point of pain with 50% stretch.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Anchor the ends with zero stretch and activate the glue.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "03:07"
+    }
+  ],
+  "video_length": 189
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 26011,
+  "video_id": "mfKRHhMYpaM",
+  "question": "how to walk with elbow crutches?",
+  "segment_start": "00:13",
+  "segment_end": "02:50",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the elbow crutch height.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Walk safely with the elbow crutches.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Ascend stairs with a bannister.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Ascend stairs without a bannister.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Descend stairs with a bannister.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Descend stairs without a bannister.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:50"
+    }
+  ],
+  "video_length": 169
+}

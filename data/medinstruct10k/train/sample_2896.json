@@ -1,0 +1,30 @@
+{
+  "sample_id": 2896,
+  "video_id": "-6QJTTsp0_o",
+  "question": "how to apply a stretch-and-wrap tourniquet to the arm",
+  "segment_start": "03:15",
+  "segment_end": "04:20",
+  "steps_list": [
+    {
+      "step_caption": "Position the tourniquet high on the arm and pull it tight for the first wrap",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Secure the initial wrap by making a half-turn with the tourniquet",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "Repeatedly stretch and wrap the tourniquet around the arm to apply pressure",
+      "step_caption_start": "03:41",
+      "step_caption_end": "04:17"
+    },
+    {
+      "step_caption": "Tuck the end of the tourniquet under the band to secure it in place",
+      "step_caption_start": "04:17",
+      "step_caption_end": "04:20"
+    }
+  ],
+  "video_length": 418
+}

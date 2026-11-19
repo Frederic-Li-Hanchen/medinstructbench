@@ -1,0 +1,50 @@
+{
+  "sample_id": 7060,
+  "video_id": "HGahbLOFewM",
+  "question": "how to use a nebulizer?",
+  "segment_start": "04:33",
+  "segment_end": "05:46",
+  "steps_list": [
+    {
+      "step_caption": "Connect the tubing to the air outlet of the compressor.",
+      "step_caption_start": "04:33",
+      "step_caption_end": "04:43"
+    },
+    {
+      "step_caption": "Pour the prescribed medication into the nebulizer cup.",
+      "step_caption_start": "04:43",
+      "step_caption_end": "04:49"
+    },
+    {
+      "step_caption": "Attach the other end of the tubing to the air intake of the nebulizer cup.",
+      "step_caption_start": "04:49",
+      "step_caption_end": "04:59"
+    },
+    {
+      "step_caption": "Sit in an upright position and turn the power switch on.",
+      "step_caption_start": "04:59",
+      "step_caption_end": "05:04"
+    },
+    {
+      "step_caption": "Place the mouthpiece on top of your tongue and close your lips around it.",
+      "step_caption_start": "05:04",
+      "step_caption_end": "05:09"
+    },
+    {
+      "step_caption": "Take slow deep breaths to inhale the aerosol and exhale slowly.",
+      "step_caption_start": "05:09",
+      "step_caption_end": "05:16"
+    },
+    {
+      "step_caption": "If using a mask, place it over the nose and mouth to inhale and exhale slowly.",
+      "step_caption_start": "05:16",
+      "step_caption_end": "05:23"
+    },
+    {
+      "step_caption": "Ensure the inspiratory valve cap is closed or in the down position when using masks.",
+      "step_caption_start": "05:23",
+      "step_caption_end": "05:46"
+    }
+  ],
+  "video_length": 430
+}

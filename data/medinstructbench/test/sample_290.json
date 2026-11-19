@@ -1,0 +1,42 @@
+{
+  "sample_id": 290,
+  "question": "How to stretch while in bed to relieve lower back and sciatica pain?",
+  "video_id": "JyBw2EhRZ6U",
+  "segment_start": "00:53",
+  "segment_end": "01:58",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie flat on your back in bed with your knees bent and feet flat.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Bring your legs together.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Spread your arms out at your sides to anchor yourself to the bed.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Slowly rotate both knees to one side, keeping your hips flat, and hold the stretch for three seconds.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Bring your knees back up to the middle.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Repeat the knee rotation to the other side, doing 10 repetitions on each side.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:58"
+    }
+  ],
+  "video_length": 353
+}

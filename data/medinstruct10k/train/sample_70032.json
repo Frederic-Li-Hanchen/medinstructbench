@@ -1,0 +1,30 @@
+{
+  "sample_id": 70032,
+  "video_id": "EEoK8IcujVU",
+  "question": "how to apply a bandage on the muscle belly?",
+  "segment_start": "02:06",
+  "segment_end": "02:50",
+  "steps_list": [
+    {
+      "step_caption": "Prepare a small piece of tape to apply on the lateral part of the muscle belly.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Anchor the tape to the lateral side of the muscle belly.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Apply both tails of the tape with 90% tension.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Rub the tape to activate the adhesive.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:50"
+    }
+  ],
+  "video_length": 208
+}

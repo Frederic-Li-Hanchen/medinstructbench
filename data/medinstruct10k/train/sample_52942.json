@@ -1,0 +1,30 @@
+{
+  "sample_id": 52942,
+  "video_id": "i-prMigMM2k",
+  "question": "how to perform intraoral massage of the masseter and temporalis muscles for jaw tension?",
+  "segment_start": "02:04",
+  "segment_end": "04:06",
+  "steps_list": [
+    {
+      "step_caption": "Insert a finger inside the cheek and have the patient clench their teeth.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Make broad contact with the masseter muscle using the back of your hand to feel the muscle.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Use a pincer grip palpation to work successively down through the masseter muscle.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Access the bony attachment point of the temporalis muscle on the coronoid process.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "04:06"
+    }
+  ],
+  "video_length": 407
+}

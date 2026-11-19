@@ -1,0 +1,22 @@
+{
+  "sample_id": 1840,
+  "question": "How to remove tartar from teeth using sesame seeds?",
+  "video_id": "CChuqOX449w",
+  "segment_start": "04:17",
+  "segment_end": "04:46",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Chew one tablespoon of sesame seeds into a paste without swallowing it.",
+      "step_caption_start": "04:17",
+      "step_caption_end": "04:28"
+    },
+    {
+      "step_caption": "Brush your teeth with the sesame paste using a dry toothbrush.",
+      "step_caption_start": "04:28",
+      "step_caption_end": "04:46"
+    }
+  ],
+  "video_length": 535
+}

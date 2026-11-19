@@ -1,0 +1,27 @@
+{
+  "sample_id": 1520,
+  "question": "How to treat patellofemoral pain by performing single leg deadlifts?",
+  "video_id": "UTEJd55VfIU",
+  "segment_start": "02:42",
+  "segment_end": "03:48",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Move the plyo box out of the way to clear space.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Stand with your weight on the left leg.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Hinge forward at the hips while extending the right leg behind you, keeping the standing knee stable, then return upright.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:48"
+    }
+  ],
+  "video_length": 325
+}

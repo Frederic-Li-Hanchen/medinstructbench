@@ -1,0 +1,25 @@
+{
+  "sample_id": 7713,
+  "video_id": "MPfY5WOZNzQ",
+  "question": "how to remove the bandage from the wound?",
+  "segment_start": "00:16",
+  "segment_end": "00:44",
+  "steps_list": [
+    {
+      "step_caption": "Soak the tape of the bandage in a cleaning solution.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Remove the tape of the bandage.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Cut the peeled tape with scissors.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:44"
+    }
+  ],
+  "video_length": 246
+}

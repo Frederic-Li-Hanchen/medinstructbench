@@ -1,0 +1,30 @@
+{
+  "sample_id": 62707,
+  "video_id": "BD6FTkePNVM",
+  "question": "how to perform a postural symmetry assessment and lateral trunk flexion test?",
+  "segment_start": "02:04",
+  "segment_end": "02:26",
+  "steps_list": [
+    {
+      "step_caption": "Examine the level of the hands from behind.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Check the level of the ears.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Have the patient perform lateral trunk flexion to one side.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Instruct the patient to perform lateral trunk flexion to the opposite side.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:26"
+    }
+  ],
+  "video_length": 491
+}

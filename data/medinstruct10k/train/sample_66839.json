@@ -1,0 +1,35 @@
+{
+  "sample_id": 66839,
+  "video_id": "-ag9ik0K2Vk",
+  "question": "how to apply KT tape for rib pain relief?",
+  "segment_start": "00:10",
+  "segment_end": "03:51",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient by raising the arm overhead to stretch the rib area.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Apply the first strip of KT tape horizontally above the painful area.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Apply the second strip of KT tape horizontally below the painful area.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Apply the third strip of KT tape vertically to start forming a box around the pain.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Apply the fourth strip of KT tape vertically to complete the box and rub the entire application.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:51"
+    }
+  ],
+  "video_length": 288
+}

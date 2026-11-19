@@ -1,0 +1,32 @@
+{
+  "sample_id": 180,
+  "question": "How to perform wrist extensions to fix wrist pain?",
+  "video_id": "OLV03UgOLRE",
+  "segment_start": "02:04",
+  "segment_end": "03:21",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stretch one wrist into extension by pulling back over the fingers and base knuckles with the other hand, holding and relaxing.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Stretch the wrist into extension by pressing palm on palm, keeping the fingers free to isolate the wrist.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Stretch the wrist into flexion by pressing the palm on the back of the hand downward.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "For a more aggressive flexion stretch, curl the fingers and press them down so the wrist and fingers bend fully, holding and relaxing three to five times.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:21"
+    }
+  ],
+  "video_length": 432
+}

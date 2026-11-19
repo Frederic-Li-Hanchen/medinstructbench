@@ -1,0 +1,20 @@
+{
+  "sample_id": 10854,
+  "video_id": "UD1PtzLDHx8",
+  "question": "how to treat a herniated disc with ice and heat?",
+  "segment_start": "01:45",
+  "segment_end": "02:03",
+  "steps_list": [
+    {
+      "step_caption": "Apply ice or heat to the affected area.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Rest in a comfortable position during the treatment.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:03"
+    }
+  ],
+  "video_length": 224
+}

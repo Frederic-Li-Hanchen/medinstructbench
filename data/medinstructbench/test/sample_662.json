@@ -1,0 +1,27 @@
+{
+  "sample_id": 662,
+  "question": "How to do towel twist with wrist extension for tennis elbow?",
+  "video_id": "BXAzcjxIHMg",
+  "segment_start": "06:38",
+  "segment_end": "06:50",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Roll up a towel.",
+      "step_caption_start": "06:38",
+      "step_caption_end": "06:42"
+    },
+    {
+      "step_caption": "Hold the rolled towel out in front with both hands, turning your hands into position.",
+      "step_caption_start": "06:42",
+      "step_caption_end": "06:45"
+    },
+    {
+      "step_caption": "Twist the towel to bend the wrist back into extension.",
+      "step_caption_start": "06:45",
+      "step_caption_end": "06:50"
+    }
+  ],
+  "video_length": 437
+}

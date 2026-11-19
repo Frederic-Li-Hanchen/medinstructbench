@@ -1,0 +1,25 @@
+{
+  "sample_id": 30937,
+  "video_id": "CO-CTNmpLc8",
+  "question": "how to scrub dental instruments and trays before sterilization",
+  "segment_start": "02:54",
+  "segment_end": "03:34",
+  "steps_list": [
+    {
+      "step_caption": "Scrub the instrument thoroughly.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Place the instrument on a sterile wipe.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Scrub the tray with the sterile instrument brush.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:34"
+    }
+  ],
+  "video_length": 212
+}

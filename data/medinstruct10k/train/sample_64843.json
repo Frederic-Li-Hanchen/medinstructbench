@@ -1,0 +1,30 @@
+{
+  "sample_id": 64843,
+  "video_id": "QbgsMTUWKKs",
+  "question": "how to check and tighten a tourniquet to stop bleeding?",
+  "segment_start": "02:38",
+  "segment_end": "03:20",
+  "steps_list": [
+    {
+      "step_caption": "Tighten the tourniquet as much as possible",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Check the wound to see if the bleeding has stopped",
+      "step_caption_start": "02:52",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Check for a pulse distal to the tourniquet",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Retighten the tourniquet if there is still a pulse or bleeding",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:20"
+    }
+  ],
+  "video_length": 342
+}

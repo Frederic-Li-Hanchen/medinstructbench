@@ -1,0 +1,50 @@
+{
+  "sample_id": 70014,
+  "video_id": "P4xeyw_6P1c",
+  "question": "how to measure trunk side bending?",
+  "segment_start": "00:00",
+  "segment_end": "02:52",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient standing with feet shoulder-width apart to prepare for side bending.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Instruct the patient to perform trunk side bending as far as possible.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Check for compensatory motions like foot lifting, forward flexion, or knee bending.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Measure the distance from the distal end of the long finger to the floor using a tape measure.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Palpate the spine to place the goniometer fulcrum on the S1 spinous process.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Align the goniometer's moving arm with the C7 spinous process as the patient bends.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Read the goniometer to record the trunk side bending measurement.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Position the patient seated in a chair for trunk rotation measurement.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:52"
+    }
+  ],
+  "video_length": 269
+}

@@ -1,0 +1,45 @@
+{
+  "sample_id": 46658,
+  "video_id": "4NLOEK1_Bbs",
+  "question": "how to prepare a specimen for analysis?",
+  "segment_start": "15:33",
+  "segment_end": "16:32",
+  "steps_list": [
+    {
+      "step_caption": "Disconnect the syringe from the sampling port.",
+      "step_caption_start": "15:33",
+      "step_caption_end": "15:37"
+    },
+    {
+      "step_caption": "Transfer the specimen into a sterile container.",
+      "step_caption_start": "15:37",
+      "step_caption_end": "15:46"
+    },
+    {
+      "step_caption": "Clean the sampling port with an alcohol swab.",
+      "step_caption_start": "15:46",
+      "step_caption_end": "15:50"
+    },
+    {
+      "step_caption": "Remove and discard the underpad.",
+      "step_caption_start": "15:50",
+      "step_caption_end": "15:59"
+    },
+    {
+      "step_caption": "Unclamp the catheter tubing.",
+      "step_caption_start": "15:59",
+      "step_caption_end": "16:04"
+    },
+    {
+      "step_caption": "Redrape the patient and ensure their comfort.",
+      "step_caption_start": "16:04",
+      "step_caption_end": "16:14"
+    },
+    {
+      "step_caption": "Remove gloves, wash hands, and label the specimen container.",
+      "step_caption_start": "16:14",
+      "step_caption_end": "16:32"
+    }
+  ],
+  "video_length": 1259
+}

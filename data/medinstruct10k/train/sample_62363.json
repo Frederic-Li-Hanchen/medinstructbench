@@ -1,0 +1,20 @@
+{
+  "sample_id": 62363,
+  "video_id": "7USfIbhaA6Q",
+  "question": "how to open a defibrillator?",
+  "segment_start": "02:39",
+  "segment_end": "02:59",
+  "steps_list": [
+    {
+      "step_caption": "Unlatch the defibrillator.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Open the defibrillator and take out the pads.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "02:59"
+    }
+  ],
+  "video_length": 312
+}

@@ -1,0 +1,50 @@
+{
+  "sample_id": 63891,
+  "video_id": "d-kwJADWkFM",
+  "question": "how to prepare a sterile field for a male patient?",
+  "segment_start": "05:02",
+  "segment_end": "09:50",
+  "steps_list": [
+    {
+      "step_caption": "Move the sterile wrapper by grabbing the center and dropping it.",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:23"
+    },
+    {
+      "step_caption": "Place the flat sheet under the patient's legs and bottom.",
+      "step_caption_start": "05:23",
+      "step_caption_end": "06:02"
+    },
+    {
+      "step_caption": "Move the catheter kit closer to the patient.",
+      "step_caption_start": "06:02",
+      "step_caption_end": "06:14"
+    },
+    {
+      "step_caption": "Place the fenestrated drape over the patient's genitalia.",
+      "step_caption_start": "06:14",
+      "step_caption_end": "06:43"
+    },
+    {
+      "step_caption": "Open the cleaning swab sticks and place them in the catheter kit.",
+      "step_caption_start": "06:43",
+      "step_caption_end": "07:24"
+    },
+    {
+      "step_caption": "Attach the syringe to the Foley catheter.",
+      "step_caption_start": "07:24",
+      "step_caption_end": "07:51"
+    },
+    {
+      "step_caption": "Lubricate the Foley catheter tubing.",
+      "step_caption_start": "07:51",
+      "step_caption_end": "08:45"
+    },
+    {
+      "step_caption": "Clean the patient's meatus with the swab sticks.",
+      "step_caption_start": "08:45",
+      "step_caption_end": "09:50"
+    }
+  ],
+  "video_length": 868
+}

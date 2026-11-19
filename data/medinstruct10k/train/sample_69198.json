@@ -1,0 +1,25 @@
+{
+  "sample_id": 69198,
+  "video_id": "MGD8L5JhSSQ",
+  "question": "how to properly hug the tooth with the floss?",
+  "segment_start": "03:01",
+  "segment_end": "03:29",
+  "steps_list": [
+    {
+      "step_caption": "Insert the floss between the teeth.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Hug the tooth with the floss.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Scrape up and down along the tooth.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:29"
+    }
+  ],
+  "video_length": 319
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 61529,
+  "video_id": "Nk5azpof60Q",
+  "question": "how to raise the head of the bed for a patient",
+  "segment_start": "17:18",
+  "segment_end": "17:50",
+  "steps_list": [
+    {
+      "step_caption": "Ensure you are wearing gloves and inform the patient that you are going to raise the head of their bed.",
+      "step_caption_start": "17:18",
+      "step_caption_end": "17:41"
+    },
+    {
+      "step_caption": "Use the remote to raise the head of the bed to at least 60 degrees.",
+      "step_caption_start": "17:41",
+      "step_caption_end": "17:50"
+    }
+  ],
+  "video_length": 1516
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 53445,
+  "video_id": "3w1XiJWQVx4",
+  "question": "how to measure the active range of the knee?",
+  "segment_start": "02:50",
+  "segment_end": "03:09",
+  "steps_list": [
+    {
+      "step_caption": "Position yourself at eye level with the knee joint.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Have the patient perform active knee flexion.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Instruct the patient to avoid excessive lumbar lordosis or anterior pelvic tilt.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:09"
+    }
+  ],
+  "video_length": 417
+}

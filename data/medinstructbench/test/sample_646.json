@@ -1,0 +1,22 @@
+{
+  "sample_id": 646,
+  "question": "How to do some light exercise that strengthens the hamstring muscles in case of an injured hamstring?",
+  "video_id": "wr7x8468te8",
+  "segment_start": "06:22",
+  "segment_end": "07:05",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Lie face down on the mat, propped up on your forearms with your legs straight.",
+      "step_caption_start": "06:22",
+      "step_caption_end": "06:26"
+    },
+    {
+      "step_caption": "Actively curl the heel toward your buttock, then lower it slowly with control, repeating through a comfortable range.",
+      "step_caption_start": "06:26",
+      "step_caption_end": "07:05"
+    }
+  ],
+  "video_length": 773
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 1459,
+  "question": "How to  stretch by lowering your hands and arching your back?",
+  "video_id": "QBzwQRcTRIA",
+  "segment_start": "03:51",
+  "segment_end": "04:42",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Extend your arms forward with hands clasped, round your shoulders and lean into the stretch to open the shoulder blades, holding 10\u201315 seconds and repeating three times.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "04:11"
+    },
+    {
+      "step_caption": "Lower your clasped hands slightly and let your eyes and head follow your hands down.",
+      "step_caption_start": "04:11",
+      "step_caption_end": "04:24"
+    },
+    {
+      "step_caption": "Repeat the rounded-shoulder stretch at each lower hand position, working progressively down toward the floor to find the tight spot.",
+      "step_caption_start": "04:24",
+      "step_caption_end": "04:42"
+    }
+  ],
+  "video_length": 652
+}

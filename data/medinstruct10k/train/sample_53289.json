@@ -1,0 +1,35 @@
+{
+  "sample_id": 53289,
+  "video_id": "zrXXkl3oMxU",
+  "question": "how to perform chest compressions?",
+  "segment_start": "01:07",
+  "segment_end": "02:22",
+  "steps_list": [
+    {
+      "step_caption": "Call 911 for an unconscious victim.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Interlock your fingers and hands.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Place hands on the mid-sternum.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Perform 100 compressions per minute.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Have someone take over compressions if you get tired.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:22"
+    }
+  ],
+  "video_length": 215
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 68232,
+  "video_id": "m9ONkFUsn7I",
+  "question": "how to make herbal tea?",
+  "segment_start": "08:56",
+  "segment_end": "11:38",
+  "steps_list": [
+    {
+      "step_caption": "Place the herbs into a glass jar",
+      "step_caption_start": "08:56",
+      "step_caption_end": "10:00"
+    },
+    {
+      "step_caption": "Pour boiling water into the jar",
+      "step_caption_start": "10:00",
+      "step_caption_end": "10:20"
+    },
+    {
+      "step_caption": "Secure the lid tightly onto the jar",
+      "step_caption_start": "10:20",
+      "step_caption_end": "10:27"
+    },
+    {
+      "step_caption": "Let the herbal tea steep",
+      "step_caption_start": "10:27",
+      "step_caption_end": "11:38"
+    }
+  ],
+  "video_length": 778
+}

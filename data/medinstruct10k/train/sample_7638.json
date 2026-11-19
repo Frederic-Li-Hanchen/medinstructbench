@@ -1,0 +1,45 @@
+{
+  "sample_id": 7638,
+  "video_id": "EYd7OnCt7ug",
+  "question": "how to do a bone marrow smear?",
+  "segment_start": "01:46",
+  "segment_end": "03:05",
+  "steps_list": [
+    {
+      "step_caption": "Insert and rotate the needle through the cortex.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Remove the trocar, attach a syringe, and aspirate the bone marrow.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Dispense the aspirate onto slides, tilt them, and remove excess blood.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Spread the aspirate using another slide to create smears.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Dry the smears using a fan.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Insert a new aspiration needle and attach a syringe pre-filled with anticoagulant.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Aspirate additional bone marrow and transfer it into a specimen glass.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:05"
+    }
+  ],
+  "video_length": 276
+}

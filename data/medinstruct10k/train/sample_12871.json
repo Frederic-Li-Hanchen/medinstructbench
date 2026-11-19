@@ -1,0 +1,30 @@
+{
+  "sample_id": 12871,
+  "video_id": "eOLfcFXTKIY",
+  "question": "how to finish a gastrostomy tube (G-tube) feed and flush the tubing",
+  "segment_start": "05:09",
+  "segment_end": "06:09",
+  "steps_list": [
+    {
+      "step_caption": "Wait for the feeding solution to completely drain from the syringe.",
+      "step_caption_start": "05:09",
+      "step_caption_end": "05:24"
+    },
+    {
+      "step_caption": "Clamp the G-tube, remove the feeding syringe, and close the main port.",
+      "step_caption_start": "05:24",
+      "step_caption_end": "05:32"
+    },
+    {
+      "step_caption": "Open the smaller port, attach a syringe filled with water, and push the plunger to flush the tubing. Close the port when done.",
+      "step_caption_start": "05:32",
+      "step_caption_end": "05:57"
+    },
+    {
+      "step_caption": "Adjust the patient's clothing and ensure they are comfortable.",
+      "step_caption_start": "05:57",
+      "step_caption_end": "06:09"
+    }
+  ],
+  "video_length": 373
+}

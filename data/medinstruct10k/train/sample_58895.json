@@ -1,0 +1,30 @@
+{
+  "sample_id": 58895,
+  "video_id": "Owf08fiikJ4",
+  "question": "how to clean your retainer?",
+  "segment_start": "00:02",
+  "segment_end": "00:58",
+  "steps_list": [
+    {
+      "step_caption": "rinse toothbrush and retainer",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:17"
+    },
+    {
+      "step_caption": "clean the roof of your retainer",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "clean the tongue area of the retainer",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "brush the side area of the retainer",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:58"
+    }
+  ],
+  "video_length": 108
+}

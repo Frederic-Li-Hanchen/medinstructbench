@@ -1,0 +1,37 @@
+{
+  "sample_id": 197,
+  "question": "How to attempt breathe in the choking unconscious adult?",
+  "video_id": "5kmsKNvKAvU",
+  "segment_start": "02:29",
+  "segment_end": "02:43",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Open the mouth and look for a visible obstruction.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Place the pocket mask over the mouth and nose and seal it.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Attempt a rescue breath through the mask and check whether it goes in.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Reposition the head to reopen the airway.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Attempt a second rescue breath through the mask.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:43"
+    }
+  ],
+  "video_length": 217
+}

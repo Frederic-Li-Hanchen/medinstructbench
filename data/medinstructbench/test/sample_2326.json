@@ -1,0 +1,22 @@
+{
+  "sample_id": 2326,
+  "question": "How to practice proper positioning while eating?",
+  "video_id": "wPglPlhpR-g",
+  "segment_start": "01:47",
+  "segment_end": "02:10",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit upright while eating so gravity helps food travel down the esophagus to the stomach.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Prop your arms on the table to support an upright posture while eating.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:10"
+    }
+  ],
+  "video_length": 184
+}

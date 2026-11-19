@@ -1,0 +1,22 @@
+{
+  "sample_id": 846,
+  "question": "How to use traction to aid jammed fingers?",
+  "video_id": "-UtPZqNQuHU",
+  "segment_start": "06:06",
+  "segment_end": "06:33",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Apply gentle traction to the jammed finger by pulling it lengthwise.",
+      "step_caption_start": "06:06",
+      "step_caption_end": "06:12"
+    },
+    {
+      "step_caption": "Bend the finger while maintaining the traction.",
+      "step_caption_start": "06:12",
+      "step_caption_end": "06:33"
+    }
+  ],
+  "video_length": 690
+}

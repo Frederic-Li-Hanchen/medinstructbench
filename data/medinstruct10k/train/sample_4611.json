@@ -1,0 +1,20 @@
+{
+  "sample_id": 4611,
+  "video_id": "nUnig5EJBoE",
+  "question": "how to perform nasal irrigation with a squeeze bottle",
+  "segment_start": "00:19",
+  "segment_end": "01:58",
+  "steps_list": [
+    {
+      "step_caption": "Lean forward, place the tip of the squeeze bottle into one nostril, and squeeze the bottle to push the solution into the nose.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Tilt your head sideways, insert the tip of the bottle into the other nostril, and squeeze the bottle until the solution drains from the opposite nostril.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:58"
+    }
+  ],
+  "video_length": 188
+}

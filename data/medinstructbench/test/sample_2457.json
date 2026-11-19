@@ -1,0 +1,22 @@
+{
+  "sample_id": 2457,
+  "question": "How to perform ankle abc exercises to rehabilitate an ankle sprain?",
+  "video_id": "Ehan_VI7p4c",
+  "segment_start": "06:47",
+  "segment_end": "07:28",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit on the table with the injured foot hanging unsupported.",
+      "step_caption_start": "06:47",
+      "step_caption_end": "06:53"
+    },
+    {
+      "step_caption": "Trace the capital letters of the alphabet with the big toe to move the ankle through its full range of motion.",
+      "step_caption_start": "06:53",
+      "step_caption_end": "07:28"
+    }
+  ],
+  "video_length": 723
+}

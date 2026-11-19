@@ -1,0 +1,30 @@
+{
+  "sample_id": 4923,
+  "video_id": "WKNo_VoRLNE",
+  "question": "how to assemble and prepare an injection pen",
+  "segment_start": "00:54",
+  "segment_end": "01:46",
+  "steps_list": [
+    {
+      "step_caption": "Clean the injection site with a cleansing wipe.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Open the injection pen case.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Attach the pen body to the glass cartridge by turning it clockwise and remove the assembled pen from the case.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Remove the cap from the assembled injection pen.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:46"
+    }
+  ],
+  "video_length": 194
+}

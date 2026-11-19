@@ -1,0 +1,25 @@
+{
+  "sample_id": 28404,
+  "video_id": "mYiEQaAQFxY",
+  "question": "how to create a good lather while washing your hands?",
+  "segment_start": "00:29",
+  "segment_end": "00:49",
+  "steps_list": [
+    {
+      "step_caption": "Wet hands.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Apply liquid soap to hands.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Rub hands together using friction.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:49"
+    }
+  ],
+  "video_length": 150
+}

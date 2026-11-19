@@ -1,0 +1,27 @@
+{
+  "sample_id": 367,
+  "question": "How to perform hip abductions for peripheral neuropathy in the legs?",
+  "video_id": "loUuq7rPTH0",
+  "segment_start": "04:03",
+  "segment_end": "04:52",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your side with the bottom leg slightly bent and your whole body in a straight line.",
+      "step_caption_start": "04:03",
+      "step_caption_end": "04:25"
+    },
+    {
+      "step_caption": "Pull your toes up tight on the top leg.",
+      "step_caption_start": "04:25",
+      "step_caption_end": "04:27"
+    },
+    {
+      "step_caption": "Kick the top leg up and slightly back, leading with the heel, for about 10 repetitions.",
+      "step_caption_start": "04:27",
+      "step_caption_end": "04:52"
+    }
+  ],
+  "video_length": 423
+}

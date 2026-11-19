@@ -1,0 +1,22 @@
+{
+  "sample_id": 564,
+  "question": "How to perform scapular retractions to treat a pinched nerve or neck pain?",
+  "video_id": "i3Pvv1FbD7o",
+  "segment_start": "03:15",
+  "segment_end": "04:05",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Squeeze the shoulder blades together and down for scapular retractions, seated or standing, 5 to 10 times.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:55"
+    },
+    {
+      "step_caption": "Perform chin tucks by drawing the chin straight in and back.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:05"
+    }
+  ],
+  "video_length": 798
+}

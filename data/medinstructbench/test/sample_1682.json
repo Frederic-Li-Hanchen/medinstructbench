@@ -1,0 +1,32 @@
+{
+  "sample_id": 1682,
+  "question": "How can I do a pendulum movement exercise for treating frozen shoulder?",
+  "video_id": "wmVM9YxxqQE",
+  "segment_start": "02:25",
+  "segment_end": "03:51",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand beside a table and place your unaffected hand on it for support.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Bend forward at the hips and let the affected arm hang down relaxed.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Sway your body gently to swing the relaxed affected arm, letting the body movement drive the shoulder motion.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:57"
+    },
+    {
+      "step_caption": "Swing the hanging arm in small circles clockwise or anticlockwise, gradually enlarging them, for 30 seconds to 1 minute over 3\u20134 sets.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:51"
+    }
+  ],
+  "video_length": 970
+}

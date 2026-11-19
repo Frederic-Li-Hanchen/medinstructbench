@@ -1,0 +1,32 @@
+{
+  "sample_id": 2538,
+  "question": "How to use towel to pull foot for knee arthritic pain relief?",
+  "video_id": "F_oVq75vL1s",
+  "segment_start": "03:22",
+  "segment_end": "04:18",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit on the floor with your legs extended, or sit in a chair with the leg propped on another chair.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Place a rolled towel under the heel to elevate the foot slightly.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Loop a sheet, strap or belt around the foot.",
+      "step_caption_start": "03:37",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Gently pull the foot up with the sheet while pressing down just above the kneecap to straighten the knee, then release.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "04:18"
+    }
+  ],
+  "video_length": 386
+}

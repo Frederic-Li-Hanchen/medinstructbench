@@ -1,0 +1,37 @@
+{
+  "sample_id": 570,
+  "question": "How to perform chin tucks with a side bend to treat a pinched nerve or neck pain?",
+  "video_id": "i3Pvv1FbD7o",
+  "segment_start": "10:34",
+  "segment_end": "11:38",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Tuck your chin straight back when pain radiates down one arm.",
+      "step_caption_start": "10:34",
+      "step_caption_end": "10:55"
+    },
+    {
+      "step_caption": "Bend your head to the side from the chin-tuck position, repeating sets of 10 about every hour.",
+      "step_caption_start": "10:55",
+      "step_caption_end": "11:27"
+    },
+    {
+      "step_caption": "Get a six-inch foam roller for a postural exercise on the floor.",
+      "step_caption_start": "11:27",
+      "step_caption_end": "11:34"
+    },
+    {
+      "step_caption": "Place the foam roller lengthwise on the floor.",
+      "step_caption_start": "11:34",
+      "step_caption_end": "11:35"
+    },
+    {
+      "step_caption": "Sit down on the floor at the end of the foam roller to prepare to lie back on it.",
+      "step_caption_start": "11:35",
+      "step_caption_end": "11:38"
+    }
+  ],
+  "video_length": 798
+}

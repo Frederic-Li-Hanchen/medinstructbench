@@ -1,0 +1,35 @@
+{
+  "sample_id": 27756,
+  "video_id": "U8Jc1WFn84U",
+  "question": "how to perform cpr on an unconscious person?",
+  "segment_start": "04:40",
+  "segment_end": "05:28",
+  "steps_list": [
+    {
+      "step_caption": "Ensure you wear gloves, check if the scene is safe, and check the patient's responsiveness.",
+      "step_caption_start": "04:40",
+      "step_caption_end": "04:49"
+    },
+    {
+      "step_caption": "Open the airway with a head tilt-chin lift, look, listen, and feel for breathing, and deliver two rescue breaths.",
+      "step_caption_start": "04:49",
+      "step_caption_end": "05:02"
+    },
+    {
+      "step_caption": "Check for a carotid pulse on the side of the neck closest to you.",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:07"
+    },
+    {
+      "step_caption": "Perform smooth, consistent chest compressions at a rate of 100 per minute.",
+      "step_caption_start": "05:07",
+      "step_caption_end": "05:17"
+    },
+    {
+      "step_caption": "After 30 compressions, provide two breaths, observe chest rise and fall, and resume compressions.",
+      "step_caption_start": "05:17",
+      "step_caption_end": "05:28"
+    }
+  ],
+  "video_length": 414
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 52388,
+  "video_id": "hue_HkIpxKU",
+  "question": "how to remove the needle from a pen injector",
+  "segment_start": "09:15",
+  "segment_end": "09:33",
+  "steps_list": [
+    {
+      "step_caption": "Place the outer needle cap back onto the needle",
+      "step_caption_start": "09:15",
+      "step_caption_end": "09:23"
+    },
+    {
+      "step_caption": "Unscrew the cap and needle by turning them counter-clockwise",
+      "step_caption_start": "09:23",
+      "step_caption_end": "09:30"
+    },
+    {
+      "step_caption": "Dispose of the needle",
+      "step_caption_start": "09:30",
+      "step_caption_end": "09:33"
+    }
+  ],
+  "video_length": 752
+}

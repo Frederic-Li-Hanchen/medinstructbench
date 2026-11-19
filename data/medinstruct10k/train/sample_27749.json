@@ -1,0 +1,45 @@
+{
+  "sample_id": 27749,
+  "video_id": "c5K4CQZNEg8",
+  "question": "how to perform chest compressions?",
+  "segment_start": "04:20",
+  "segment_end": "05:30",
+  "steps_list": [
+    {
+      "step_caption": "Open the airway.",
+      "step_caption_start": "04:20",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Check for breathing.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:31"
+    },
+    {
+      "step_caption": "Place your hands on the center of the chest.",
+      "step_caption_start": "04:31",
+      "step_caption_end": "04:39"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "04:39",
+      "step_caption_end": "04:56"
+    },
+    {
+      "step_caption": "Give two rescue breaths.",
+      "step_caption_start": "04:56",
+      "step_caption_end": "05:03"
+    },
+    {
+      "step_caption": "Resume chest compressions.",
+      "step_caption_start": "05:03",
+      "step_caption_end": "05:09"
+    },
+    {
+      "step_caption": "Perform continuous chest compressions if unable to give rescue breaths.",
+      "step_caption_start": "05:09",
+      "step_caption_end": "05:30"
+    }
+  ],
+  "video_length": 346
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 21856,
+  "video_id": "cHmdBMJe1Pg",
+  "question": "how to perform an insulin injection using a pen?",
+  "segment_start": "05:13",
+  "segment_end": "05:43",
+  "steps_list": [
+    {
+      "step_caption": "Insert the pen straight into the skin.",
+      "step_caption_start": "05:13",
+      "step_caption_end": "05:21"
+    },
+    {
+      "step_caption": "Press the injection button all the way in and hold for 10 seconds.",
+      "step_caption_start": "05:21",
+      "step_caption_end": "05:30"
+    },
+    {
+      "step_caption": "Check the dose window to ensure it shows zero.",
+      "step_caption_start": "05:30",
+      "step_caption_end": "05:40"
+    },
+    {
+      "step_caption": "Pull the needle straight out.",
+      "step_caption_start": "05:40",
+      "step_caption_end": "05:43"
+    }
+  ],
+  "video_length": 458
+}

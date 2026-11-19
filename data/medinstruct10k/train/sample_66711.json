@@ -1,0 +1,40 @@
+{
+  "sample_id": 66711,
+  "video_id": "GYVrHCylwOA",
+  "question": "how to check the fit of crutches?",
+  "segment_start": "00:13",
+  "segment_end": "03:34",
+  "steps_list": [
+    {
+      "step_caption": "Check the fit between the armpit and the axillary pad",
+      "step_caption_start": "00:13",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Adjust the height of the crutches",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Re-assess the fit between the armpit and the axillary pad",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Check the elbow flexion angle",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Adjust the height of the crutches",
+      "step_caption_start": "02:47",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Re-assess the elbow flexion angle",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:34"
+    }
+  ],
+  "video_length": 240
+}

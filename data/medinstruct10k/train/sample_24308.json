@@ -1,0 +1,20 @@
+{
+  "sample_id": 24308,
+  "video_id": "Pb9qS_x5-nE",
+  "question": "how to inflate the balloon of a urinary catheter to secure it in the bladder",
+  "segment_start": "01:22",
+  "segment_end": "02:09",
+  "steps_list": [
+    {
+      "step_caption": "Insert the catheter into the bladder.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Inject sterile water into the port using a syringe to inflate the balloon.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "02:09"
+    }
+  ],
+  "video_length": 211
+}

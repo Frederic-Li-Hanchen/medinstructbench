@@ -1,0 +1,27 @@
+{
+  "sample_id": 2854,
+  "question": "How can I do a low doorway stretch to help improve mobility in my shoulder?",
+  "video_id": "1PdyCdtkcGk",
+  "segment_start": "10:15",
+  "segment_end": "10:34",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Stand facing a doorway.",
+      "step_caption_start": "10:15",
+      "step_caption_end": "10:16"
+    },
+    {
+      "step_caption": "Place both hands low at about hip height on either side of the door frame.",
+      "step_caption_start": "10:16",
+      "step_caption_end": "10:21"
+    },
+    {
+      "step_caption": "Step forward into the doorway until a comfortable stretch is felt across the front of the chest and shoulder, and hold.",
+      "step_caption_start": "10:21",
+      "step_caption_end": "10:34"
+    }
+  ],
+  "video_length": 824
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 1764,
+  "question": "How should you do dumbbell chest press cardio exercise?",
+  "video_id": "Q5OrS80j_uU",
+  "segment_start": "08:48",
+  "segment_end": "09:27",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back with the dumbbells.",
+      "step_caption_start": "08:48",
+      "step_caption_end": "08:50"
+    },
+    {
+      "step_caption": "Bend your knees and position your elbows out to the sides with the dumbbells at chest level.",
+      "step_caption_start": "08:50",
+      "step_caption_end": "08:52"
+    },
+    {
+      "step_caption": "Press the dumbbells straight up and lower them back down repeatedly, using this instead of push-ups if you have diastasis recti.",
+      "step_caption_start": "08:52",
+      "step_caption_end": "09:27"
+    }
+  ],
+  "video_length": 1643
+}

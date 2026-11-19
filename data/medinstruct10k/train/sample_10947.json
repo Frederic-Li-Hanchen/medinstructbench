@@ -1,0 +1,20 @@
+{
+  "sample_id": 10947,
+  "video_id": "6PYwAk0FVss",
+  "question": "how to apply an ice pack to the shoulder?",
+  "segment_start": "00:09",
+  "segment_end": "00:27",
+  "steps_list": [
+    {
+      "step_caption": "Place the wrapped ice pack on top of the shoulder.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:21"
+    },
+    {
+      "step_caption": "Press and adjust the ice pack to ensure proper compression.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:27"
+    }
+  ],
+  "video_length": 80
+}

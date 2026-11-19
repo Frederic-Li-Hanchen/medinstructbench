@@ -1,0 +1,35 @@
+{
+  "sample_id": 57316,
+  "video_id": "EYd7OnCt7ug",
+  "question": "how to take a biopsy from the upper iliac crest?",
+  "segment_start": "00:05",
+  "segment_end": "01:31",
+  "steps_list": [
+    {
+      "step_caption": "Find the correct level for the biopsy by identifying the midline of the spinous process and locating the iliac crest by palpation.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Mark the puncture point using a straw.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Wash the area around the puncture point with colored chlorhexidine.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Inject local anesthesia, angling the needle in four directions once the periosteum is reached.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Make a small incision in the skin with a scalpel blade to prevent trauma from the aspiration needle.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:31"
+    }
+  ],
+  "video_length": 276
+}

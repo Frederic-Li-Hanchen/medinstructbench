@@ -1,0 +1,25 @@
+{
+  "sample_id": 37982,
+  "video_id": "cpHls1r4_0U",
+  "question": "how to clean and insert a prosthetic eye",
+  "segment_start": "12:06",
+  "segment_end": "14:02",
+  "steps_list": [
+    {
+      "step_caption": "Clean the prosthetic eye in a hydrogen peroxide solution.",
+      "step_caption_start": "12:06",
+      "step_caption_end": "13:09"
+    },
+    {
+      "step_caption": "Take the prosthetic eye out of the solution and determine the correct orientation.",
+      "step_caption_start": "13:09",
+      "step_caption_end": "13:18"
+    },
+    {
+      "step_caption": "Pull your upper eyelid back to insert the eye, then pull the lower eyelid down to secure it.",
+      "step_caption_start": "13:18",
+      "step_caption_end": "14:02"
+    }
+  ],
+  "video_length": 901
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 72612,
+  "video_id": "Hcs2F_nZsW0",
+  "question": "how to test if the Achilles tendon is torn?",
+  "segment_start": "00:00",
+  "segment_end": "01:27",
+  "steps_list": [
+    {
+      "step_caption": "Squeeze the calf on the normal leg and notice the foot go up and down.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Squeeze the calf on the bad leg and notice that the foot does not move.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Check the back of the leg to see if the tendon is balled up.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:27"
+    }
+  ],
+  "video_length": 86
+}

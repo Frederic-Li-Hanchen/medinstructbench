@@ -1,0 +1,25 @@
+{
+  "sample_id": 62826,
+  "video_id": "YSmr8KRNyUU",
+  "question": "how to perform cpr on an unconscious person?",
+  "segment_start": "01:03",
+  "segment_end": "01:55",
+  "steps_list": [
+    {
+      "step_caption": "Check if the person is breathing.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Put the mask on the person's face.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Perform chest compressions.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:55"
+    }
+  ],
+  "video_length": 154
+}

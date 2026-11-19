@@ -1,0 +1,52 @@
+{
+  "sample_id": 2052,
+  "question": "How can I do a popliteal stretch for strengthening the knees?",
+  "video_id": "MNbwlsqgKLc",
+  "segment_start": "24:57",
+  "segment_end": "26:21",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Find a wall, door jamb or stable post to use for the stretch.",
+      "step_caption_start": "24:57",
+      "step_caption_end": "25:03"
+    },
+    {
+      "step_caption": "Point the toes straight ahead.",
+      "step_caption_start": "25:03",
+      "step_caption_end": "25:06"
+    },
+    {
+      "step_caption": "Place the heel close to the door jamb with the toes up against it.",
+      "step_caption_start": "25:06",
+      "step_caption_end": "25:10"
+    },
+    {
+      "step_caption": "Straighten both legs.",
+      "step_caption_start": "25:10",
+      "step_caption_end": "25:12"
+    },
+    {
+      "step_caption": "Lift the chest up.",
+      "step_caption_start": "25:12",
+      "step_caption_end": "25:13"
+    },
+    {
+      "step_caption": "Arch the back and lean forward to stretch behind the knee, breathing into it without rounding the back.",
+      "step_caption_start": "25:13",
+      "step_caption_end": "25:49"
+    },
+    {
+      "step_caption": "Switch to the other leg, placing its toes against the post.",
+      "step_caption_start": "25:49",
+      "step_caption_end": "25:54"
+    },
+    {
+      "step_caption": "Lift the chest and lean forward to stretch the other knee, keeping the hip square and the shoulders down.",
+      "step_caption_start": "25:54",
+      "step_caption_end": "26:21"
+    }
+  ],
+  "video_length": 1601
+}

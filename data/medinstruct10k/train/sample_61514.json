@@ -1,0 +1,30 @@
+{
+  "sample_id": 61514,
+  "video_id": "paL7IDBmlGw",
+  "question": "how to draw urine from a needle system?",
+  "segment_start": "03:51",
+  "segment_end": "05:37",
+  "steps_list": [
+    {
+      "step_caption": "Clean the extraction port with an alcohol wipe.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "04:06"
+    },
+    {
+      "step_caption": "Insert the needle into the extraction port and pull the plunger to collect urine.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:35"
+    },
+    {
+      "step_caption": "Transfer the collected urine into a specimen cup and securely cap it.",
+      "step_caption_start": "04:35",
+      "step_caption_end": "05:09"
+    },
+    {
+      "step_caption": "Label the specimen cup with relevant patient information according to facility policy.",
+      "step_caption_start": "05:09",
+      "step_caption_end": "05:37"
+    }
+  ],
+  "video_length": 350
+}

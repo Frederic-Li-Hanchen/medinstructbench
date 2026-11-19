@@ -1,0 +1,20 @@
+{
+  "sample_id": 24103,
+  "video_id": "-cQawl1w5zw",
+  "question": "how to remove the cap from a urinary catheter?",
+  "segment_start": "00:58",
+  "segment_end": "01:13",
+  "steps_list": [
+    {
+      "step_caption": "Hold the catheter in one hand.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Remove the cap from the catheter tip.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:13"
+    }
+  ],
+  "video_length": 474
+}

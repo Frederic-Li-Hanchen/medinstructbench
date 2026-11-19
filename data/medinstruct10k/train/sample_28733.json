@@ -1,0 +1,25 @@
+{
+  "sample_id": 28733,
+  "video_id": "qq5Dv-zlLFs",
+  "question": "how to use the small diaphragm?",
+  "segment_start": "03:57",
+  "segment_end": "04:11",
+  "steps_list": [
+    {
+      "step_caption": "Check the large diaphragm to see if it is active.",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:03"
+    },
+    {
+      "step_caption": "Turn the chest piece 180 degrees to activate the small diaphragm.",
+      "step_caption_start": "04:03",
+      "step_caption_end": "04:06"
+    },
+    {
+      "step_caption": "Test the small diaphragm by tapping it.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:11"
+    }
+  ],
+  "video_length": 344
+}

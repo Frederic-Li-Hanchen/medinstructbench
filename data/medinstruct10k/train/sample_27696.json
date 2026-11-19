@@ -1,0 +1,40 @@
+{
+  "sample_id": 27696,
+  "video_id": "Vvy0NCLtynM",
+  "question": "how to perform chest compressions?",
+  "segment_start": "00:33",
+  "segment_end": "02:08",
+  "steps_list": [
+    {
+      "step_caption": "Check the victim's pulse for no more than 10 seconds.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Place the heel of one hand on the lower half of the sternum.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Put your other hand on top of the first hand.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Straighten your arms and perform chest compressions.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Open the airway using the head tilt-chin lift or jaw thrust maneuver.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Give two breaths and resume chest compressions.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:08"
+    }
+  ],
+  "video_length": 140
+}

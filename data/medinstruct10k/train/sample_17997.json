@@ -1,0 +1,25 @@
+{
+  "sample_id": 17997,
+  "video_id": "aZFdn_-fqxk",
+  "question": "how to load dental instruments into an autoclave for sterilization",
+  "segment_start": "05:56",
+  "segment_end": "06:30",
+  "steps_list": [
+    {
+      "step_caption": "Gather packaged dental instruments and place them onto the autoclave racks.",
+      "step_caption_start": "05:56",
+      "step_caption_end": "06:09"
+    },
+    {
+      "step_caption": "Pull out an autoclave tray to load additional instrument packages, then slide it back inside.",
+      "step_caption_start": "06:09",
+      "step_caption_end": "06:20"
+    },
+    {
+      "step_caption": "Retrieve the remaining instrument packages and load them onto the upper rack.",
+      "step_caption_start": "06:20",
+      "step_caption_end": "06:30"
+    }
+  ],
+  "video_length": 467
+}

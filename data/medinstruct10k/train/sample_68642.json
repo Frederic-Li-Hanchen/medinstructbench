@@ -1,0 +1,25 @@
+{
+  "sample_id": 68642,
+  "video_id": "lMcGLACHhTk",
+  "question": "how to clean a cut?",
+  "segment_start": "01:30",
+  "segment_end": "02:04",
+  "steps_list": [
+    {
+      "step_caption": "Put on latex gloves.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Look at the area and decide where to start cleaning.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Use a syringe to clean excess debris.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:04"
+    }
+  ],
+  "video_length": 505
+}

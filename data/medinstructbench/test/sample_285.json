@@ -1,0 +1,62 @@
+{
+  "sample_id": 285,
+  "question": "How to bandage a hand?",
+  "video_id": "fKzdiuseEIw",
+  "segment_start": "00:11",
+  "segment_end": "01:21",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the end of the bandage on the inside of the wrist, just below the thumb.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:13"
+    },
+    {
+      "step_caption": "Wrap the bandage straight around the wrist twice.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:20"
+    },
+    {
+      "step_caption": "Wrap the bandage diagonally from the inside of the wrist across the back of the hand up to the little fingernail.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Wrap the bandage straight across underneath the fingers.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Bring the bandage diagonally back across the back of the hand to the outside of the wrist.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Pass the bandage under the wrist.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Repeat the diagonal pass over the back of the hand, across the fingers and back again.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Continue bandaging diagonally across the hand in a figure-of-eight, overlapping each layer by two-thirds.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Wrap the bandage straight around the wrist a couple of times.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Secure the end of the bandage with a safety pin or tape.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:21"
+    }
+  ],
+  "video_length": 120
+}

@@ -1,0 +1,37 @@
+{
+  "sample_id": 2020,
+  "question": "How to go downstairs with a handrail using the crutches?",
+  "video_id": "Za2-OVjaTPc",
+  "segment_start": "04:26",
+  "segment_end": "04:50",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Place one crutch under one arm.",
+      "step_caption_start": "04:26",
+      "step_caption_end": "04:32"
+    },
+    {
+      "step_caption": "Hold the handrail with the other arm for support.",
+      "step_caption_start": "04:32",
+      "step_caption_end": "04:36"
+    },
+    {
+      "step_caption": "Lower the crutch down to the step below.",
+      "step_caption_start": "04:36",
+      "step_caption_end": "04:38"
+    },
+    {
+      "step_caption": "Move the injured leg down to the step.",
+      "step_caption_start": "04:38",
+      "step_caption_end": "04:41"
+    },
+    {
+      "step_caption": "Bring the stronger leg down to the same step.",
+      "step_caption_start": "04:41",
+      "step_caption_end": "04:50"
+    }
+  ],
+  "video_length": 409
+}

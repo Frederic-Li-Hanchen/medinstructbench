@@ -1,0 +1,30 @@
+{
+  "sample_id": 27787,
+  "video_id": "AYfgM374lBY",
+  "question": "how to use an automated external defibrillator?",
+  "segment_start": "05:34",
+  "segment_end": "06:10",
+  "steps_list": [
+    {
+      "step_caption": "Wait for the AED to analyze and charge",
+      "step_caption_start": "05:34",
+      "step_caption_end": "05:37"
+    },
+    {
+      "step_caption": "Stand clear of the victim",
+      "step_caption_start": "05:37",
+      "step_caption_end": "05:44"
+    },
+    {
+      "step_caption": "Press the shock button when prompted",
+      "step_caption_start": "05:44",
+      "step_caption_end": "05:49"
+    },
+    {
+      "step_caption": "Resume CPR immediately after the shock",
+      "step_caption_start": "05:49",
+      "step_caption_end": "06:10"
+    }
+  ],
+  "video_length": 375
+}

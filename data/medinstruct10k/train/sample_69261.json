@@ -1,0 +1,30 @@
+{
+  "sample_id": 69261,
+  "video_id": "ZJqFEBvyfqI",
+  "question": "how to check if a person is alive?",
+  "segment_start": "00:31",
+  "segment_end": "01:10",
+  "steps_list": [
+    {
+      "step_caption": "Lay the person on a flat surface on their back.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Check if the person is breathing by observing their chest for normal movements.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Observe for signs of life for no more than 10 seconds.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "If there are no signs of life, begin cardiopulmonary resuscitation (CPR) by placing your hands on the center of their chest.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:10"
+    }
+  ],
+  "video_length": 181
+}

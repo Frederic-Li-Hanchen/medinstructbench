@@ -1,0 +1,25 @@
+{
+  "sample_id": 56569,
+  "video_id": "Llae42gRjDA",
+  "question": "how to measure the mandibular depression?",
+  "segment_start": "00:24",
+  "segment_end": "00:53",
+  "steps_list": [
+    {
+      "step_caption": "Use a ruler to measure the mandibular depression.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Measure the distance between the top teeth and the bottom teeth.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Find the TMJ joints to measure the mandibular depression.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:53"
+    }
+  ],
+  "video_length": 265
+}

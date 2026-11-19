@@ -1,0 +1,35 @@
+{
+  "sample_id": 71331,
+  "video_id": "A0Cqoqa4Rno",
+  "question": "how to measure the dorsiflexion and plantarflexion of the foot?",
+  "segment_start": "00:00",
+  "segment_end": "02:55",
+  "steps_list": [
+    {
+      "step_caption": "Explain the landmarks for placing the goniometer.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Place the goniometer on the foot using the landmarks.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Move the foot to neutral position.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Move the foot in dorsiflexion and record the angles.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Move the foot in plantar flexion and record the angles.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:55"
+    }
+  ],
+  "video_length": 181
+}

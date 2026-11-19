@@ -1,0 +1,32 @@
+{
+  "sample_id": 1007,
+  "question": "How to stretch the calf leg muscle for heel pain relief?",
+  "video_id": "JVeNUGCXDV0",
+  "segment_start": "10:09",
+  "segment_end": "11:26",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand in a scissored stance with the affected foot in back.",
+      "step_caption_start": "10:09",
+      "step_caption_end": "10:23"
+    },
+    {
+      "step_caption": "Place a small rolled towel under the toes and ball of the affected foot, keeping the heel flat.",
+      "step_caption_start": "10:23",
+      "step_caption_end": "10:33"
+    },
+    {
+      "step_caption": "Keep the knee straight and lunge forward with the foot flat, holding the calf stretch for 20 seconds and repeating up to five times.",
+      "step_caption_start": "10:33",
+      "step_caption_end": "11:13"
+    },
+    {
+      "step_caption": "Bend the knee slightly and repeat the lunge stretch with the foot flat, holding 20 seconds for five repetitions.",
+      "step_caption_start": "11:13",
+      "step_caption_end": "11:26"
+    }
+  ],
+  "video_length": 789
+}

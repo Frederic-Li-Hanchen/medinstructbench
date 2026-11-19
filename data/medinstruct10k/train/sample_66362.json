@@ -1,0 +1,25 @@
+{
+  "sample_id": 66362,
+  "video_id": "r-9OxwOQX9c",
+  "question": "how to stand up with the crutches?",
+  "segment_start": "03:47",
+  "segment_end": "04:22",
+  "steps_list": [
+    {
+      "step_caption": "Ask an assistant to hold the crutches, push up from the chair with both arms to stand, and then take the crutches.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "04:02"
+    },
+    {
+      "step_caption": "Hand the crutches back to the assistant, grasp the armrests with both hands, and lower yourself into the chair.",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:11"
+    },
+    {
+      "step_caption": "Hold both crutches in the hand on the injured side and grip the chair's armrest with your other hand.",
+      "step_caption_start": "04:11",
+      "step_caption_end": "04:22"
+    }
+  ],
+  "video_length": 730
+}

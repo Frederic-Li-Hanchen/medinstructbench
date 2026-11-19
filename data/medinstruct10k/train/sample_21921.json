@@ -1,0 +1,30 @@
+{
+  "sample_id": 21921,
+  "video_id": "FANnQfTMkTg",
+  "question": "how to administer an insulin pen injection",
+  "segment_start": "01:49",
+  "segment_end": "02:32",
+  "steps_list": [
+    {
+      "step_caption": "Pinch the skin around the injection site.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Insert the needle and press the button to inject the insulin.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Hold the pen in place and count to 10.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Remove the needle.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:32"
+    }
+  ],
+  "video_length": 179
+}

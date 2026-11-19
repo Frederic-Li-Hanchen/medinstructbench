@@ -1,0 +1,22 @@
+{
+  "sample_id": 1918,
+  "question": "How to perform hip abductions to strengthen the hip and prevent arthritis?",
+  "video_id": "lZrZGmMsAMw",
+  "segment_start": "09:12",
+  "segment_end": "09:37",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Roll onto your side, keeping the bottom leg bent and the top leg straight.",
+      "step_caption_start": "09:12",
+      "step_caption_end": "09:18"
+    },
+    {
+      "step_caption": "Repeatedly raise and lower the straight top leg to perform side-lying hip abduction, keeping the toes from pointing up.",
+      "step_caption_start": "09:18",
+      "step_caption_end": "09:37"
+    }
+  ],
+  "video_length": 630
+}

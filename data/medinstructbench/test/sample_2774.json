@@ -1,0 +1,32 @@
+{
+  "sample_id": 2774,
+  "question": "How to collect Nasopharyngeal Samples for Flu Testing? ",
+  "video_id": "kSpggqOLgaU",
+  "segment_start": "06:04",
+  "segment_end": "06:53",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Gently guide the swab into the nostril, up and over the skin ledge at the base of the nose.",
+      "step_caption_start": "06:04",
+      "step_caption_end": "06:19"
+    },
+    {
+      "step_caption": "Turn the swab horizontal and continue inserting it to the correct depth below the inferior turbinates.",
+      "step_caption_start": "06:19",
+      "step_caption_end": "06:43"
+    },
+    {
+      "step_caption": "Remove the swab from the nostril.",
+      "step_caption_start": "06:43",
+      "step_caption_end": "06:46"
+    },
+    {
+      "step_caption": "Inspect the swab for a coating of mucus.",
+      "step_caption_start": "06:46",
+      "step_caption_end": "06:53"
+    }
+  ],
+  "video_length": 450
+}

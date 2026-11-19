@@ -1,0 +1,20 @@
+{
+  "sample_id": 53032,
+  "video_id": "TcYBgS_UtCc",
+  "question": "how to perform chest compressions?",
+  "segment_start": "00:20",
+  "segment_end": "00:51",
+  "steps_list": [
+    {
+      "step_caption": "Interlock your hands on the center of the patient's chest.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Push on the chest with your arms slightly bent.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:51"
+    }
+  ],
+  "video_length": 52
+}

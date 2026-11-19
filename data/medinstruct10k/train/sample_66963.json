@@ -1,0 +1,40 @@
+{
+  "sample_id": 66963,
+  "video_id": "0pPVkAcwp7Q",
+  "question": "how to clean and insert contact lenses",
+  "segment_start": "01:22",
+  "segment_end": "02:21",
+  "steps_list": [
+    {
+      "step_caption": "Set up a clean working station.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Place the lens in the palm of your hand.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Clean the lens with contact solution.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Dry off your fingers.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Inspect the lens to ensure it is not inside out.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Hold open your eye, place the lens in your eye, and blink.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:21"
+    }
+  ],
+  "video_length": 193
+}

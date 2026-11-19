@@ -1,0 +1,35 @@
+{
+  "sample_id": 52721,
+  "video_id": "1Y8nrrMdTlo",
+  "question": "how to fit an exes wrist brace?",
+  "segment_start": "00:00",
+  "segment_end": "02:24",
+  "steps_list": [
+    {
+      "step_caption": "Heat the brace in a warm air heater to soften the thermoplastic material.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Wrap the softened brace around the patient's wrist and hand to mold it.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Use the BOA system to adjust and tighten the brace for a secure fit.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Allow the patient to self-adjust the BOA system to accommodate any swelling or temperature changes.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Verify the fit ensures full finger mobility while providing the necessary immobilization.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "02:24"
+    }
+  ],
+  "video_length": 328
+}

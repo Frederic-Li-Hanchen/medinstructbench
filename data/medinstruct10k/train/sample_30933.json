@@ -1,0 +1,30 @@
+{
+  "sample_id": 30933,
+  "video_id": "99sUJ9iU2SE",
+  "question": "how to clean the instruments?",
+  "segment_start": "05:15",
+  "segment_end": "06:39",
+  "steps_list": [
+    {
+      "step_caption": "Dispense cleaning solution into the basin.",
+      "step_caption_start": "05:15",
+      "step_caption_end": "05:30"
+    },
+    {
+      "step_caption": "Submerge the instruments in the cleaning solution.",
+      "step_caption_start": "05:30",
+      "step_caption_end": "05:53"
+    },
+    {
+      "step_caption": "Soak the instruments for 5 minutes.",
+      "step_caption_start": "05:53",
+      "step_caption_end": "06:03"
+    },
+    {
+      "step_caption": "Brush the instruments to remove debris and place them in a clean tray.",
+      "step_caption_start": "06:03",
+      "step_caption_end": "06:39"
+    }
+  ],
+  "video_length": 614
+}

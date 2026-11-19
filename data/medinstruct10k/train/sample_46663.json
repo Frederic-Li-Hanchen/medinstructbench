@@ -1,0 +1,40 @@
+{
+  "sample_id": 46663,
+  "video_id": "6GIRbisY0eU",
+  "question": "how to collect urine samples using a urine strip?",
+  "segment_start": "01:17",
+  "segment_end": "02:17",
+  "steps_list": [
+    {
+      "step_caption": "Urinate directly on the strip or dip it into a cup containing the urine sample.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Apply a label with your name and the collection time to the strip.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Hang the strip on a rack or counter edge to dry overnight.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Peel the sticker off the rack and fold it over the strip's handle.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Place the dried urine strips into the plastic bag, and put it in the return envelope with the requisition card.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Follow the provided schedule to collect subsequent urine samples at the specified times.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:17"
+    }
+  ],
+  "video_length": 612
+}

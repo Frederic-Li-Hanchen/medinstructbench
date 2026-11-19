@@ -1,0 +1,55 @@
+{
+  "sample_id": 68433,
+  "video_id": "xYQzh90Y5mw",
+  "question": "how to go down stairs using crutches?",
+  "segment_start": "01:25",
+  "segment_end": "02:03",
+  "steps_list": [
+    {
+      "step_caption": "Place the crutches down on the step below.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Step down with the injured leg.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Bring the uninjured leg down to the same step.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Move the crutches down to the next step.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Step down with the injured leg again.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Bring the uninjured leg down and ensure stability.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Move the crutches down to the next step once more.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Step down with the injured leg.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Bring the uninjured leg down to complete the sequence.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:03"
+    }
+  ],
+  "video_length": 170
+}

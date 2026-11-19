@@ -1,0 +1,25 @@
+{
+  "sample_id": 50518,
+  "video_id": "c4kmQGsO058",
+  "question": "how to remove and assess abdominal dressing pads",
+  "segment_start": "02:15",
+  "segment_end": "02:49",
+  "steps_list": [
+    {
+      "step_caption": "Remove the top abdominal dressing pad.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Assess the removed pad for drainage and dispose of it.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Remove the inner dressing pad.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:49"
+    }
+  ],
+  "video_length": 720
+}

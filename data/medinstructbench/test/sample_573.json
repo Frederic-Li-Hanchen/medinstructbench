@@ -1,0 +1,47 @@
+{
+  "sample_id": 573,
+  "question": "How to give vitamin B injection to the patient?",
+  "video_id": "YUTMRYIA3DI",
+  "segment_start": "05:35",
+  "segment_end": "07:25",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Form a C with the thumb and index finger on the skin at the injection site and pull the skin taut.",
+      "step_caption_start": "05:35",
+      "step_caption_end": "05:56"
+    },
+    {
+      "step_caption": "Pick up the syringe and hold it like a dart or a pencil.",
+      "step_caption_start": "05:56",
+      "step_caption_end": "06:10"
+    },
+    {
+      "step_caption": "Insert the needle straight in at a 90-degree angle all the way to the hub.",
+      "step_caption_start": "06:10",
+      "step_caption_end": "06:22"
+    },
+    {
+      "step_caption": "Stabilize the syringe by bracing the pinky against the skin and gripping it with the thumb and index finger.",
+      "step_caption_start": "06:22",
+      "step_caption_end": "06:49"
+    },
+    {
+      "step_caption": "Push the plunger with the free hand to inject the medication at a gentle pace.",
+      "step_caption_start": "06:49",
+      "step_caption_end": "07:02"
+    },
+    {
+      "step_caption": "Withdraw the needle straight back out of the skin.",
+      "step_caption_start": "07:02",
+      "step_caption_end": "07:08"
+    },
+    {
+      "step_caption": "Massage the injection site with the alcohol swab.",
+      "step_caption_start": "07:08",
+      "step_caption_end": "07:25"
+    }
+  ],
+  "video_length": 504
+}

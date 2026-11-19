@@ -1,0 +1,42 @@
+{
+  "sample_id": 1435,
+  "question": "How can I loosen the upper back to fix shoulder blade pain instantly?",
+  "video_id": "EX2fMtX3s3A",
+  "segment_start": "03:17",
+  "segment_end": "04:20",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit upright and place your hands behind your head.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Lean forward into flexion to stretch the upper back and hold for 5\u201310 seconds.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Sit back with your upper back against the chair and wing your elbows back into extension, holding for about 15 seconds.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "04:02"
+    },
+    {
+      "step_caption": "Come back up and lean forward into flexion again.",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:05"
+    },
+    {
+      "step_caption": "Slowly return to extension, winging your elbows back, and hold for about 15 seconds.",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:15"
+    },
+    {
+      "step_caption": "Relax and repeat the sequence three to five times.",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:20"
+    }
+  ],
+  "video_length": 282
+}

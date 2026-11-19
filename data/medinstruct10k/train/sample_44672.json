@@ -1,0 +1,25 @@
+{
+  "sample_id": 44672,
+  "video_id": "xz0eGJF6kh4",
+  "question": "how to walk with crutches?",
+  "segment_start": "00:28",
+  "segment_end": "01:22",
+  "steps_list": [
+    {
+      "step_caption": "Stand up from a chair by placing both crutches on your dominant side and pushing off the seat.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Sit down by holding both crutches on one side and reaching back for the chair.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Walk by supporting your weight on your hands and keeping your non-weight-bearing leg elevated.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:22"
+    }
+  ],
+  "video_length": 184
+}

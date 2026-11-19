@@ -1,0 +1,25 @@
+{
+  "sample_id": 60062,
+  "video_id": "Zi-T7pBrJbk",
+  "question": "how to treat a bleeding wound?",
+  "segment_start": "00:20",
+  "segment_end": "01:16",
+  "steps_list": [
+    {
+      "step_caption": "Control the bleeding.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Flush the wound and dry it.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Wrap the wound.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:16"
+    }
+  ],
+  "video_length": 76
+}

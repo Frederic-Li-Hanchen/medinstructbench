@@ -1,0 +1,30 @@
+{
+  "sample_id": 66912,
+  "video_id": "iLbtcqenECY",
+  "question": "how to measure radial and ulnar deviation?",
+  "segment_start": "02:10",
+  "segment_end": "04:15",
+  "steps_list": [
+    {
+      "step_caption": "Review wrist flexion and extension.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Find the capitate bone to use as a fulcrum.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "03:16"
+    },
+    {
+      "step_caption": "Identify the moving and stationary arms.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Align the goniometer and measure ulnar deviation.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "04:15"
+    }
+  ],
+  "video_length": 270
+}

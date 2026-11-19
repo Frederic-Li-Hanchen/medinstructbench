@@ -1,0 +1,20 @@
+{
+  "sample_id": 8296,
+  "video_id": "mQ6m4Q2b_P4",
+  "question": "how to evaluate contact lens fit using a slit lamp?",
+  "segment_start": "00:05",
+  "segment_end": "00:21",
+  "steps_list": [
+    {
+      "step_caption": "Observe the post blink movement in the primary position.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Observe the lens centration in the primary position.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:21"
+    }
+  ],
+  "video_length": 134
+}

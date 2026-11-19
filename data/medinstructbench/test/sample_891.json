@@ -1,0 +1,27 @@
+{
+  "sample_id": 891,
+  "question": "How to perform towel squeezes for knee pain relief from arthritis?",
+  "video_id": "uqbaBkyZSvY",
+  "segment_start": "01:01",
+  "segment_end": "01:19",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Sit in a chair and place a rolled towel between your knees.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Squeeze the rolled towel between your knees and hold for 5 seconds.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Relax your knees and repeat the squeeze 10 times.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:19"
+    }
+  ],
+  "video_length": 117
+}

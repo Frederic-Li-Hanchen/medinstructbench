@@ -1,0 +1,27 @@
+{
+  "sample_id": 1161,
+  "question": "How can i relax my jaw to reduce pain? ",
+  "video_id": "RYYkd74EhHo",
+  "segment_start": "01:02",
+  "segment_end": "01:11",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Place your tongue on the roof of your mouth behind your front teeth.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Relax your jaw.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Open and close your relaxed jaw repeatedly, keeping the tongue in place.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:11"
+    }
+  ],
+  "video_length": 160
+}

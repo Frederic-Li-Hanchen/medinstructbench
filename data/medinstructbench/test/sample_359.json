@@ -1,0 +1,27 @@
+{
+  "sample_id": 359,
+  "question": "How to cover the burn with cling film or a clean plastic bag?",
+  "video_id": "rqLbwfEZwQc",
+  "segment_start": "01:05",
+  "segment_end": "01:14",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Discard the first few centimetres of the cling film.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Place a single sheet of cling film over the burn.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Scrunch the edges of the film without wrapping it around the limb.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:14"
+    }
+  ],
+  "video_length": 131
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 8779,
+  "video_id": "tF4Tl56ntnE",
+  "question": "how to check if the contact lens is round?",
+  "segment_start": "00:21",
+  "segment_end": "00:40",
+  "steps_list": [
+    {
+      "step_caption": "Shake the lens pack before opening.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Peel back the foil lid of the container.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Pour the lens into the palm of your hand.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Slide the lens out of the container using your forefinger if necessary.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Place the lens on your fingertip and examine it to confirm it has a perfectly round edge.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:40"
+    }
+  ],
+  "video_length": 89
+}

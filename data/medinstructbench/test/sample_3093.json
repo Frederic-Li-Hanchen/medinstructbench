@@ -1,0 +1,22 @@
+{
+  "sample_id": 3093,
+  "question": "How do I do occipital lifts that relieve neck pain? ",
+  "video_id": "NLlb2KdLbVc",
+  "segment_start": "06:04",
+  "segment_end": "07:50",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Place both hands on the head with the knuckle against the bone behind each ear and the fingers running up the neck and head.",
+      "step_caption_start": "06:04",
+      "step_caption_end": "06:15"
+    },
+    {
+      "step_caption": "Perform occipital lifts by lifting the skull with one hand while pulling down with the other, alternating sides repeatedly.",
+      "step_caption_start": "06:15",
+      "step_caption_end": "07:50"
+    }
+  ],
+  "video_length": 1062
+}

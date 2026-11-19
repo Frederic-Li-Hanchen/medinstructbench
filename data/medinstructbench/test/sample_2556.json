@@ -1,0 +1,37 @@
+{
+  "sample_id": 2556,
+  "question": "How to hang down to treat shoulder impingement?",
+  "video_id": "24fh6lUG0yg",
+  "segment_start": "04:39",
+  "segment_end": "06:43",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Grab an overhead pull-up bar that is low enough to reach without jumping, once your shoulder can raise high enough.",
+      "step_caption_start": "04:39",
+      "step_caption_end": "05:38"
+    },
+    {
+      "step_caption": "Gently lower your body to hang from the bar.",
+      "step_caption_start": "05:38",
+      "step_caption_end": "05:40"
+    },
+    {
+      "step_caption": "Grab the overhead hanging handles instead of a pull-up bar.",
+      "step_caption_start": "05:40",
+      "step_caption_end": "05:47"
+    },
+    {
+      "step_caption": "Lean your back against the wall to keep good posture.",
+      "step_caption_start": "05:47",
+      "step_caption_end": "05:52"
+    },
+    {
+      "step_caption": "Slowly slide your body down the wall to hang pain-free for 15\u201330 seconds.",
+      "step_caption_start": "05:52",
+      "step_caption_end": "06:43"
+    }
+  ],
+  "video_length": 683
+}

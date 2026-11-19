@@ -1,0 +1,20 @@
+{
+  "sample_id": 11874,
+  "video_id": "7USfIbhaA6Q",
+  "question": "how to identify if a shock is needed?",
+  "segment_start": "01:59",
+  "segment_end": "02:15",
+  "steps_list": [
+    {
+      "step_caption": "Locate the blue button for additional information.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Look for the flashing orange button to identify if a shock is advised.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:15"
+    }
+  ],
+  "video_length": 312
+}

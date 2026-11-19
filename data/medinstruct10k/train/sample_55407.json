@@ -1,0 +1,30 @@
+{
+  "sample_id": 55407,
+  "video_id": "f5S1iT2rGEc",
+  "question": "how to mix peroxide and water for skin care?",
+  "segment_start": "00:12",
+  "segment_end": "01:26",
+  "steps_list": [
+    {
+      "step_caption": "Gather 35% food-grade hydrogen peroxide, distilled water, and an empty bottle.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Squeeze the hydrogen peroxide bottle to measure one ounce.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Place a funnel into the opening of the empty bottle.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Pour distilled water into the bottle through the funnel.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:26"
+    }
+  ],
+  "video_length": 179
+}

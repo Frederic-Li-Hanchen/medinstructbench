@@ -1,0 +1,25 @@
+{
+  "sample_id": 30966,
+  "video_id": "GAOCDMbDvRQ",
+  "question": "how to operate a medical steam sterilizer for surgical instruments",
+  "segment_start": "08:03",
+  "segment_end": "08:13",
+  "steps_list": [
+    {
+      "step_caption": "Load the sterilizer",
+      "step_caption_start": "08:03",
+      "step_caption_end": "08:05"
+    },
+    {
+      "step_caption": "Close the door of the sterilizer",
+      "step_caption_start": "08:05",
+      "step_caption_end": "08:09"
+    },
+    {
+      "step_caption": "Start the machine",
+      "step_caption_start": "08:09",
+      "step_caption_end": "08:13"
+    }
+  ],
+  "video_length": 733
+}

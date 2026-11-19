@@ -1,0 +1,25 @@
+{
+  "sample_id": 50902,
+  "video_id": "x6beq7kGZIw",
+  "question": "how to treat an ankle sprain?",
+  "segment_start": "05:48",
+  "segment_end": "06:15",
+  "steps_list": [
+    {
+      "step_caption": "Elevate your leg.",
+      "step_caption_start": "05:48",
+      "step_caption_end": "05:59"
+    },
+    {
+      "step_caption": "Place a cold pack on your ankle.",
+      "step_caption_start": "05:59",
+      "step_caption_end": "06:04"
+    },
+    {
+      "step_caption": "Use an ACE wrap to keep the cold pack in place.",
+      "step_caption_start": "06:04",
+      "step_caption_end": "06:15"
+    }
+  ],
+  "video_length": 832
+}

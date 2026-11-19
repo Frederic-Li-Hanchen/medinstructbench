@@ -1,0 +1,37 @@
+{
+  "sample_id": 2584,
+  "question": "How to visually identify melanoma?",
+  "video_id": "Okpu9CM8neM",
+  "segment_start": "02:15",
+  "segment_end": "02:43",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Check the lesion for asymmetry between its two halves.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Check the lesion for an irregular border.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Check the lesion for color variation.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Check whether the lesion's diameter is greater than a pencil eraser.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Assess the lesion for evolution, such as change, spread or new bumps.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:43"
+    }
+  ],
+  "video_length": 186
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 2701,
+  "question": "How to perform wall slides against the wall to fix poor posture?",
+  "video_id": "EnAyXA3_Mo4",
+  "segment_start": "05:58",
+  "segment_end": "06:37",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Stand with your back against the wall and place your arms against it in a goal-post position.",
+      "step_caption_start": "05:58",
+      "step_caption_end": "06:03"
+    },
+    {
+      "step_caption": "Perform wall angels by sliding your arms up and down the wall while keeping your buttocks, shoulder blades and head in contact with it.",
+      "step_caption_start": "06:03",
+      "step_caption_end": "06:37"
+    }
+  ],
+  "video_length": 600
+}

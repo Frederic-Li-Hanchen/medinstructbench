@@ -1,0 +1,20 @@
+{
+  "sample_id": 64328,
+  "video_id": "rj4-e1BC4qU",
+  "question": "how to perform chest compressions and rescue breaths during CPR?",
+  "segment_start": "01:37",
+  "segment_end": "02:05",
+  "steps_list": [
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Open the airway, pinch the victim's nose, and give two rescue breaths.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:05"
+    }
+  ],
+  "video_length": 190
+}

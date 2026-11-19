@@ -1,0 +1,32 @@
+{
+  "sample_id": 2541,
+  "question": "How to stretch this knee for knee pain relief?",
+  "video_id": "F_oVq75vL1s",
+  "segment_start": "05:06",
+  "segment_end": "05:40",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Step back into a staggered standing stance to stretch the hip flexor of the back leg.",
+      "step_caption_start": "05:06",
+      "step_caption_end": "05:18"
+    },
+    {
+      "step_caption": "Perform a pelvic tilt, pushing the hip forward, and lean forward to stretch the front of the hip.",
+      "step_caption_start": "05:18",
+      "step_caption_end": "05:26"
+    },
+    {
+      "step_caption": "Place the other foot up on a chair in front of you.",
+      "step_caption_start": "05:26",
+      "step_caption_end": "05:31"
+    },
+    {
+      "step_caption": "Add a pelvic tilt with the foot on the chair and hold the stretch for 30 seconds to a minute.",
+      "step_caption_start": "05:31",
+      "step_caption_end": "05:40"
+    }
+  ],
+  "video_length": 386
+}

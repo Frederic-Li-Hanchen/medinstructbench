@@ -1,0 +1,20 @@
+{
+  "sample_id": 52380,
+  "video_id": "6jOEKUTU-Ac",
+  "question": "how to prepare an insulin syringe for injection",
+  "segment_start": "01:32",
+  "segment_end": "01:46",
+  "steps_list": [
+    {
+      "step_caption": "Roll the insulin bottle between hands.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Pull back the plunger to the dose of insulin.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:46"
+    }
+  ],
+  "video_length": 246
+}

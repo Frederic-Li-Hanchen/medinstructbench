@@ -1,0 +1,30 @@
+{
+  "sample_id": 14470,
+  "video_id": "O9T25SMyz3A",
+  "question": "how to perform CPR using the CAB sequence?",
+  "segment_start": "01:28",
+  "segment_end": "02:36",
+  "steps_list": [
+    {
+      "step_caption": "Perform chest compressions.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Open the airway by tilting the head back and lifting the chin.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Give two mouth-to-mouth breaths.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Continue the CAB cycle until help arrives.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:36"
+    }
+  ],
+  "video_length": 172
+}

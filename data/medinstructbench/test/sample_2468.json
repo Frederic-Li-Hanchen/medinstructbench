@@ -1,0 +1,37 @@
+{
+  "sample_id": 2468,
+  "question": "How to massage the rhomboids with a lacrosse ball?",
+  "video_id": "E5UCkA4vfto",
+  "segment_start": "03:04",
+  "segment_end": "04:07",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the lacrosse ball on the upper back between the spine and the shoulder blade.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Lean back against the wall to apply pressure through the ball.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Hold the ball on tender spots and breathe through the discomfort for at least 60 seconds.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Rise out of the lean and step away from the wall to end the release.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:35"
+    },
+    {
+      "step_caption": "Round the shoulders slightly to better access the rhomboids.",
+      "step_caption_start": "03:35",
+      "step_caption_end": "04:07"
+    }
+  ],
+  "video_length": 275
+}

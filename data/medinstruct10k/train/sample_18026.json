@@ -1,0 +1,45 @@
+{
+  "sample_id": 18026,
+  "video_id": "GSfa88kfO7M",
+  "question": "how are surgical instruments inspected before being sterilized?",
+  "segment_start": "01:58",
+  "segment_end": "03:32",
+  "steps_list": [
+    {
+      "step_caption": "Wash the surgical instruments in an automatic thermo-disinfector.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Inspect the surgical instruments for conformity and condition.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Perform a traceability procedure and print CE marking labels.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Seal the packaged instruments using a sealing machine.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Load the containers and packets into the autoclave for sterilization.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Inspect the sterilization parameters and thermal indicators.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Store the sterilized instruments in the unloading area.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:32"
+    }
+  ],
+  "video_length": 237
+}

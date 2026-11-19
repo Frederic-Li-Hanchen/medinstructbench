@@ -1,0 +1,40 @@
+{
+  "sample_id": 54029,
+  "video_id": "UbBe3Dt7QaI",
+  "question": "how to listen to lung sounds with a stethoscope?",
+  "segment_start": "00:00",
+  "segment_end": "02:29",
+  "steps_list": [
+    {
+      "step_caption": "Locate the top of the lungs to listen to lung sounds.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Locate the middle of the lungs to listen to lung sounds.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Locate the bottom of the lungs to listen to lung sounds.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Locate the top front of the lungs to listen to lung sounds.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Locate the middle front of the lungs to listen to lung sounds.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Locate the bottom front of the lungs to listen to lung sounds.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:29"
+    }
+  ],
+  "video_length": 155
+}

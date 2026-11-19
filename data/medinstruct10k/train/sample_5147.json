@@ -1,0 +1,35 @@
+{
+  "sample_id": 5147,
+  "video_id": "U25kRylCg04",
+  "question": "how to apply an arm sling using a triangular bandage",
+  "segment_start": "07:51",
+  "segment_end": "08:45",
+  "steps_list": [
+    {
+      "step_caption": "Unroll the triangular bandage.",
+      "step_caption_start": "07:51",
+      "step_caption_end": "08:06"
+    },
+    {
+      "step_caption": "Place the bandage on the chest and pass the patient's arm through the bandage.",
+      "step_caption_start": "08:06",
+      "step_caption_end": "08:14"
+    },
+    {
+      "step_caption": "Pull the top end of the bandage over the patient's neck.",
+      "step_caption_start": "08:14",
+      "step_caption_end": "08:19"
+    },
+    {
+      "step_caption": "Tie the two ends of the bandage behind the patient's neck.",
+      "step_caption_start": "08:19",
+      "step_caption_end": "08:34"
+    },
+    {
+      "step_caption": "Secure the patient's arm within the sling.",
+      "step_caption_start": "08:34",
+      "step_caption_end": "08:45"
+    }
+  ],
+  "video_length": 1069
+}

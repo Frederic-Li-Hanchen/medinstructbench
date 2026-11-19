@@ -1,0 +1,30 @@
+{
+  "sample_id": 68658,
+  "video_id": "WKNo_VoRLNE",
+  "question": "how to use an injector pen?",
+  "segment_start": "00:08",
+  "segment_end": "02:25",
+  "steps_list": [
+    {
+      "step_caption": "Examine the injector pen and other materials.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Clean the injection site with an alcohol wipe.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Load the cartridge into the injector pen.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Press the pen against the skin and push the button to inject the medicine.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:25"
+    }
+  ],
+  "video_length": 194
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 2812,
+  "question": "How to self-diagnose shoulder pain as an injury from the AC joint with the pull apart test?",
+  "video_id": "4h3V6F4Rl_k",
+  "segment_start": "04:18",
+  "segment_end": "05:22",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Locate the AC joint on top of the shoulder by feeling from the upper arm for the bony end and moving in about half an inch to the dip.",
+      "step_caption_start": "04:18",
+      "step_caption_end": "05:05"
+    },
+    {
+      "step_caption": "Interlock your fingers in front of your chest to set up the pull apart test.",
+      "step_caption_start": "05:05",
+      "step_caption_end": "05:10"
+    },
+    {
+      "step_caption": "Pull your interlocked hands apart as hard as you can and check for an ache on top of the shoulder, which points to the AC joint.",
+      "step_caption_start": "05:10",
+      "step_caption_end": "05:22"
+    }
+  ],
+  "video_length": 405
+}

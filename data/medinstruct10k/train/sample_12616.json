@@ -1,0 +1,35 @@
+{
+  "sample_id": 12616,
+  "video_id": "qrmjDYhxuNQ",
+  "question": "how to use the steripen sidewinder water purifier?",
+  "segment_start": "01:08",
+  "segment_end": "01:48",
+  "steps_list": [
+    {
+      "step_caption": "Turn the handle for 90 seconds of purification.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Check for the green LEDs to flash, indicating the water is safe.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Flip the SteriPEN Sidewinder over.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Unscrew the bottle from the device.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Take a drink of the purified water.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:48"
+    }
+  ],
+  "video_length": 112
+}

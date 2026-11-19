@@ -1,0 +1,25 @@
+{
+  "sample_id": 69414,
+  "video_id": "dqkDF3JBiYo",
+  "question": "how to walk up and down stairs with crutches?",
+  "segment_start": "01:22",
+  "segment_end": "02:57",
+  "steps_list": [
+    {
+      "step_caption": "Walk up the stairs",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Learn how to come down stairs in reverse",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Walk down stairs",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:57"
+    }
+  ],
+  "video_length": 177
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 36884,
+  "video_id": "xEYJF6f6uQE",
+  "question": "how to prepare a green enema to treat constipation?",
+  "segment_start": "01:58",
+  "segment_end": "03:33",
+  "steps_list": [
+    {
+      "step_caption": "Take a quarter cup of green enema coffee.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Mix the coffee with water in a pot, bring to a rolling boil, simmer, and cover for 20 minutes.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Strain the solution through a fine mesh strainer into an enema bucket.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Dilute the concentrated hot solution by adding water until it reaches body temperature.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:33"
+    }
+  ],
+  "video_length": 592
+}

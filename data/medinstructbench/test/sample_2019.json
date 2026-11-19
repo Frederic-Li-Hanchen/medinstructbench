@@ -1,0 +1,32 @@
+{
+  "sample_id": 2019,
+  "question": "How to go upstairs without a handrail using the crutches?",
+  "video_id": "Za2-OVjaTPc",
+  "segment_start": "04:07",
+  "segment_end": "04:25",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Have someone help you climb stairs without a handrail, or avoid the stairs until you are stronger.",
+      "step_caption_start": "04:07",
+      "step_caption_end": "04:15"
+    },
+    {
+      "step_caption": "Place one crutch under each arm.",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:19"
+    },
+    {
+      "step_caption": "Step up onto the stair with the stronger leg.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:21"
+    },
+    {
+      "step_caption": "Bring the injured leg and both crutches up onto the stair together.",
+      "step_caption_start": "04:21",
+      "step_caption_end": "04:25"
+    }
+  ],
+  "video_length": 409
+}

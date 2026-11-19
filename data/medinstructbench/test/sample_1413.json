@@ -1,0 +1,32 @@
+{
+  "sample_id": 1413,
+  "question": "How to treat upper body pain from tight muscles with a theracane?",
+  "video_id": "bKnMOaeQ3ZY",
+  "segment_start": "09:22",
+  "segment_end": "09:50",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Pick up the Theracane massage tool.",
+      "step_caption_start": "09:22",
+      "step_caption_end": "09:31"
+    },
+    {
+      "step_caption": "Hook the Theracane over your shoulder to reach the tight upper back muscles.",
+      "step_caption_start": "09:31",
+      "step_caption_end": "09:34"
+    },
+    {
+      "step_caption": "Apply point pressure with the Theracane tip directly on the trigger point.",
+      "step_caption_start": "09:34",
+      "step_caption_end": "09:38"
+    },
+    {
+      "step_caption": "Massage the muscle by working the Theracane down along it to increase blood flow.",
+      "step_caption_start": "09:38",
+      "step_caption_end": "09:50"
+    }
+  ],
+  "video_length": 719
+}

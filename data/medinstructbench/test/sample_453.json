@@ -1,0 +1,27 @@
+{
+  "sample_id": 453,
+  "question": "How to perform chin tucks to treat cervical radiculopathy or pinched nerves near the neck?",
+  "video_id": "gZUNcfcdHW4",
+  "segment_start": "02:20",
+  "segment_end": "03:17",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Perform a chin tuck by drawing the chin straight back, not down toward the chest, to create a double chin.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Place a finger in front of the chin as a target.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Retract the chin straight back while keeping it level, hold 3\u20135 seconds, relax, and repeat about five times.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "03:17"
+    }
+  ],
+  "video_length": 268
+}

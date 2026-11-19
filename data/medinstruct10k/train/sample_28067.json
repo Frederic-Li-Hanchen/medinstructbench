@@ -1,0 +1,30 @@
+{
+  "sample_id": 28067,
+  "video_id": "gS_wsMAtDhE",
+  "question": "how to clean the ventilation hole in the speaker?",
+  "segment_start": "00:15",
+  "segment_end": "00:50",
+  "steps_list": [
+    {
+      "step_caption": "Remove the dome from the speaker.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:20"
+    },
+    {
+      "step_caption": "Brush the speaker with a toothbrush.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Clean the holes with a wax pick.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Ream through the ventilation hole.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:50"
+    }
+  ],
+  "video_length": 367
+}

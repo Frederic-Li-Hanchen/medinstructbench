@@ -1,0 +1,35 @@
+{
+  "sample_id": 44124,
+  "video_id": "bw__wWpHg-E",
+  "question": "how to remove the splint from the finger?",
+  "segment_start": "06:15",
+  "segment_end": "10:24",
+  "steps_list": [
+    {
+      "step_caption": "Hold the finger straight and remove the splint to wash the finger.",
+      "step_caption_start": "06:15",
+      "step_caption_end": "07:17"
+    },
+    {
+      "step_caption": "Return to the review clinic, and remove the splint from the finger.",
+      "step_caption_start": "07:17",
+      "step_caption_end": "07:40"
+    },
+    {
+      "step_caption": "Keep the DIP joint in extension and check if it is healed.",
+      "step_caption_start": "07:40",
+      "step_caption_end": "08:41"
+    },
+    {
+      "step_caption": "If the finger is healed, perform finger flexion exercise.",
+      "step_caption_start": "08:41",
+      "step_caption_end": "09:33"
+    },
+    {
+      "step_caption": "If the extension lag is present, the splint cannot be removed completely.",
+      "step_caption_start": "09:33",
+      "step_caption_end": "10:24"
+    }
+  ],
+  "video_length": 627
+}

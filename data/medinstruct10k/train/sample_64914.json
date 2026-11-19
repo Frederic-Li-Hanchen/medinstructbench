@@ -1,0 +1,30 @@
+{
+  "sample_id": 64914,
+  "video_id": "6OXCKjCapqI",
+  "question": "how to perform chest compressions during CPR?",
+  "segment_start": "04:02",
+  "segment_end": "04:50",
+  "steps_list": [
+    {
+      "step_caption": "Lace your fingers together.",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:07"
+    },
+    {
+      "step_caption": "Place the heel of your hand between the nipples.",
+      "step_caption_start": "04:07",
+      "step_caption_end": "04:11"
+    },
+    {
+      "step_caption": "Push down on the chest like a piston.",
+      "step_caption_start": "04:11",
+      "step_caption_end": "04:44"
+    },
+    {
+      "step_caption": "Form a right angle with your arm over the sternum.",
+      "step_caption_start": "04:44",
+      "step_caption_end": "04:50"
+    }
+  ],
+  "video_length": 547
+}

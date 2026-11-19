@@ -1,0 +1,35 @@
+{
+  "sample_id": 8067,
+  "video_id": "NZHoBx3Bhnc",
+  "question": "how to walk with crutches?",
+  "segment_start": "00:26",
+  "segment_end": "02:21",
+  "steps_list": [
+    {
+      "step_caption": "Check the condition of the rubber stoppers on the crutches",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Adjust the length of the crutches using the push buttons",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Ensure the crutch handles and elbow supports are at the correct height while standing",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Walk with the crutches using a non-weight bearing gait pattern",
+      "step_caption_start": "01:18",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Walk with the crutches using a partial weight bearing gait pattern",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:21"
+    }
+  ],
+  "video_length": 202
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 2475,
+  "video_id": "dFjV6WAaoGA",
+  "question": "how to tie the floss around the tooth?",
+  "segment_start": "00:24",
+  "segment_end": "01:00",
+  "steps_list": [
+    {
+      "step_caption": "Place the floss behind the tooth.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Bring the floss to the front of the tooth.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Tie a knot with the floss around the tooth.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:00"
+    }
+  ],
+  "video_length": 172
+}

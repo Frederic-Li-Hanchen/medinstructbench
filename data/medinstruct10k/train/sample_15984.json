@@ -1,0 +1,25 @@
+{
+  "sample_id": 15984,
+  "video_id": "XEZJWsHdDsM",
+  "question": "how to measure horizontal adduction of the arm?",
+  "segment_start": "00:59",
+  "segment_end": "01:19",
+  "steps_list": [
+    {
+      "step_caption": "Move the patient's arm into horizontal adduction.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Align the movement arm of the goniometer with the humerus while keeping the stable arm stationary.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Read the goniometer measurement.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:19"
+    }
+  ],
+  "video_length": 79
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 1317,
+  "question": "How to lock the T Scope post-op knee braces? ",
+  "video_id": "_1NofulQlHs",
+  "segment_start": "01:43",
+  "segment_end": "02:12",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Slide the locking slider on the hinge down to lock the brace at zero degrees.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Lock the hinge on the other side of the brace as well.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Fit the brace onto the patient's leg.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:12"
+    }
+  ],
+  "video_length": 418
+}

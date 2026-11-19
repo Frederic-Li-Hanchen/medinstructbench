@@ -1,0 +1,32 @@
+{
+  "sample_id": 2713,
+  "question": "How to perform corner stretches to treat neck pain?",
+  "video_id": "h5MvX50zTLM",
+  "segment_start": "02:12",
+  "segment_end": "03:01",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand facing an open corner with your arms on each wall and keep your eyes level.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Lean lightly into the corner.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "For a more advanced version, place your elbows at shoulder level with your forearms vertical at a 90-degree angle against the walls.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Lean into the corner until you feel a gentle stretch across the upper chest, and hold for 30 seconds.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:01"
+    }
+  ],
+  "video_length": 186
+}

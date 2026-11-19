@@ -1,0 +1,30 @@
+{
+  "sample_id": 11196,
+  "video_id": "7jVMBNL18Fk",
+  "question": "how to apply therapeutic tape for foot arch support?",
+  "segment_start": "01:44",
+  "segment_end": "03:34",
+  "steps_list": [
+    {
+      "step_caption": "Apply a piece of tape horizontally across the heel and up into the center arch.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Place three shorter strips of tape across the arch, pulling from the outside to the inside.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:49"
+    },
+    {
+      "step_caption": "Secure the strips with another piece of tape wrapped around the heel.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "03:09"
+    },
+    {
+      "step_caption": "Apply the final two pieces of tape under the foot and wrap them over the top while the foot is dorsiflexed.",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:34"
+    }
+  ],
+  "video_length": 252
+}

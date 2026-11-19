@@ -1,0 +1,40 @@
+{
+  "sample_id": 16989,
+  "video_id": "ZO7Y6l1GQBQ",
+  "question": "how to perform subgingival irrigation to treat gingival pockets?",
+  "segment_start": "00:04",
+  "segment_end": "02:01",
+  "steps_list": [
+    {
+      "step_caption": "Pour the subgingival irrigation solution into a cup.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Draw the solution into the syringe without the tip attached.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Attach an appropriate irrigation tip to the filled syringe.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Grip the syringe in the palm of your hand for optimal control.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Insert the tip gently into the gingival pocket.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Dispense the solution into the pocket using gentle walking strokes.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "02:01"
+    }
+  ],
+  "video_length": 124
+}

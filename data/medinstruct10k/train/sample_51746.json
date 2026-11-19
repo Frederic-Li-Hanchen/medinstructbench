@@ -1,0 +1,20 @@
+{
+  "sample_id": 51746,
+  "video_id": "hLbbwq9bchw",
+  "question": "how to perform CPR including chest compressions and rescue breathing?",
+  "segment_start": "05:35",
+  "segment_end": "06:15",
+  "steps_list": [
+    {
+      "step_caption": "Deliver rescue breathing.",
+      "step_caption_start": "05:35",
+      "step_caption_end": "05:55"
+    },
+    {
+      "step_caption": "Provide chest compressions.",
+      "step_caption_start": "05:55",
+      "step_caption_end": "06:15"
+    }
+  ],
+  "video_length": 768
+}

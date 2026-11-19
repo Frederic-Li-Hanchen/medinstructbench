@@ -1,0 +1,35 @@
+{
+  "sample_id": 71668,
+  "video_id": "zL6GPrVSdDE",
+  "question": "how to adjust the crutches?",
+  "segment_start": "04:05",
+  "segment_end": "05:30",
+  "steps_list": [
+    {
+      "step_caption": "Show the right position of arm with the crutches.",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:13"
+    },
+    {
+      "step_caption": "Unscrew the metal part to adjust the crutches.",
+      "step_caption_start": "04:13",
+      "step_caption_end": "04:33"
+    },
+    {
+      "step_caption": "Show the two pieces of metal.",
+      "step_caption_start": "04:33",
+      "step_caption_end": "04:48"
+    },
+    {
+      "step_caption": "Pull the metal part out.",
+      "step_caption_start": "04:48",
+      "step_caption_end": "05:08"
+    },
+    {
+      "step_caption": "Put the crutches at a hole where the user wants to adjust and test it.",
+      "step_caption_start": "05:08",
+      "step_caption_end": "05:30"
+    }
+  ],
+  "video_length": 464
+}

@@ -1,0 +1,52 @@
+{
+  "sample_id": 1884,
+  "question": "How can i massage my jaw to relieve TMJ pain?",
+  "video_id": "7b73yE0U2t0",
+  "segment_start": "02:20",
+  "segment_end": "05:10",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Press into the bottom of the masseter with your fingertips and roll the pressure upward along the muscle toward the top.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Press into the temporalis with your fingertips and push upward.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:16"
+    },
+    {
+      "step_caption": "Stroke straight down the masseter with three fingertips, starting below the zygomatic arch.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Apply the same stroke to the temporalis, pushing up.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:48"
+    },
+    {
+      "step_caption": "Massage the masseter in circles across the muscle fibers using fingertips or knuckles.",
+      "step_caption_start": "03:48",
+      "step_caption_end": "04:06"
+    },
+    {
+      "step_caption": "Make cross-fiber circles on the temporalis.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:18"
+    },
+    {
+      "step_caption": "Hold the jaw open and relaxed while massaging the masseter in circles.",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:44"
+    },
+    {
+      "step_caption": "With the jaw held open, massage the temporalis for 30 to 60 seconds per muscle.",
+      "step_caption_start": "04:44",
+      "step_caption_end": "05:10"
+    }
+  ],
+  "video_length": 348
+}

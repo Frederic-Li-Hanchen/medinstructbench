@@ -1,0 +1,30 @@
+{
+  "sample_id": 64116,
+  "video_id": "cF89IlYIMcg",
+  "question": "how to make an arm sling with a scarf",
+  "segment_start": "00:19",
+  "segment_end": "01:33",
+  "steps_list": [
+    {
+      "step_caption": "Fold the scarf into a triangle.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Place the scarf in front of the patient and put the injured arm on top of it.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Bring the other part of the triangle up and tie a knot behind the neck.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Twist the extra fabric near the elbow and tuck it in to secure the arm.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:33"
+    }
+  ],
+  "video_length": 102
+}

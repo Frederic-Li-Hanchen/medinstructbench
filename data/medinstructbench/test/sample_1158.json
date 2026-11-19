@@ -1,0 +1,62 @@
+{
+  "sample_id": 1158,
+  "question": "How to take your temperature?",
+  "video_id": "eHbGW9ot1v0",
+  "segment_start": "00:06",
+  "segment_end": "01:39",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Wait 15 minutes after eating, drinking, or smoking before taking your temperature.",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Wash your hands with soap and water.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Take the thermometer out of its case.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Clean the thermometer with warm soapy water or rubbing alcohol.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Press the button once to turn the thermometer on and wait until it reads Lo.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Place the silver tip under your tongue, close your lips, and hold still until it beeps.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Remove the thermometer and read the temperature.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Write down or photograph the temperature reading to share with your healthcare provider.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Clean the thermometer again.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Wash your hands again.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:39"
+    }
+  ],
+  "video_length": 100
+}

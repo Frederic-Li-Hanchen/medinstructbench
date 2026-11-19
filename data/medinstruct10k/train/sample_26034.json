@@ -1,0 +1,35 @@
+{
+  "sample_id": 26034,
+  "video_id": "1bFVngNSvUA",
+  "question": "how to adjust the height of crutches",
+  "segment_start": "00:12",
+  "segment_end": "01:53",
+  "steps_list": [
+    {
+      "step_caption": "Locate the adjustment buttons, pinch them, and slide the bottom leg out of the crutch.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Repeat the process to remove the bottom leg from the second crutch.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Test the adjusted height of the crutches by walking around.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "To reattach, pinch the buttons on the bottom leg and insert it back into the crutch.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Push the bottom leg up until the buttons click into the desired adjustment holes.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:53"
+    }
+  ],
+  "video_length": 133
+}

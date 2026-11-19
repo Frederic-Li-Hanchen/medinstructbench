@@ -1,0 +1,25 @@
+{
+  "sample_id": 64732,
+  "video_id": "J8E6SrRhBSs",
+  "question": "how to use a stethoscope?",
+  "segment_start": "01:39",
+  "segment_end": "03:41",
+  "steps_list": [
+    {
+      "step_caption": "Ensure the earpieces are angled forward to fit the ear canal.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Twist the chest piece to select either the bell or diaphragm side.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Place the stethoscope on the desired body part, such as the heart, neck, or belly, to listen to sounds.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:41"
+    }
+  ],
+  "video_length": 286
+}

@@ -1,0 +1,37 @@
+{
+  "sample_id": 125,
+  "question": "How to apply bandage on open wound?",
+  "video_id": "EppQNxRX6zs",
+  "segment_start": "00:17",
+  "segment_end": "00:43",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Place gauze or a clean cloth over the wound.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Hold the roller bandage with the roll facing upwards.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Wrap the bandage over the wound first, tucking in the starting end.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Bandage the area an inch above the wound, then below the wound.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Tuck in the end of the bandage once the wound is fully covered.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:43"
+    }
+  ],
+  "video_length": 48
+}

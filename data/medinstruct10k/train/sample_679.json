@@ -1,0 +1,30 @@
+{
+  "sample_id": 679,
+  "video_id": "GA9ubLFonN8",
+  "question": "how to treat neck pain by performing axial neck extensions?",
+  "segment_start": "03:12",
+  "segment_end": "03:58",
+  "steps_list": [
+    {
+      "step_caption": "Interlock fingers on the back of the neck and slowly nod the head forward.",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Perform an axial neck extension by nodding the head forward, gliding the neck backward, and tilting the head upward.",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Place fingers on the chin to help guide the movement.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:38"
+    },
+    {
+      "step_caption": "Return the neck to a neutral position after each repetition.",
+      "step_caption_start": "03:38",
+      "step_caption_end": "03:58"
+    }
+  ],
+  "video_length": 295
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 2668,
+  "question": "How to stretch the lower back while lying on your stomach?",
+  "video_id": "sUQlgaZm624",
+  "segment_start": "01:58",
+  "segment_end": "02:31",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie face down on a flat surface with a pillow under the chest to put the lower back into slight extension.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Prop yourself up on your elbows, keeping the hips and pelvis flat, to arch the lower back.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Push up by fully straightening the arms for an intense lower back stretch, holding 15 to 30 seconds and repeating 3 to 5 times.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:31"
+    }
+  ],
+  "video_length": 260
+}

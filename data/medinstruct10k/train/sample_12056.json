@@ -1,0 +1,25 @@
+{
+  "sample_id": 12056,
+  "video_id": "YDenf-JXhck",
+  "question": "how to use a defibrillator",
+  "segment_start": "00:20",
+  "segment_end": "00:36",
+  "steps_list": [
+    {
+      "step_caption": "Open the defibrillator case.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Open the defibrillator lid to turn it on.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Remove all clothing from the patient's chest.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:36"
+    }
+  ],
+  "video_length": 293
+}

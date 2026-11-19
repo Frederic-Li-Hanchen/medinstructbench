@@ -1,0 +1,30 @@
+{
+  "sample_id": 28953,
+  "video_id": "rpLTMWMS3G0",
+  "question": "how to make a rice heating pad using a cotton sock",
+  "segment_start": "00:15",
+  "segment_end": "01:46",
+  "steps_list": [
+    {
+      "step_caption": "Pour about two cups of rice into a cotton sock.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Tie a slip knot at the open end of the sock.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Place the sock in the microwave and heat it for 30 to 45 seconds.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Let the pad sit briefly, then remove it from the microwave, shake it, and apply it to your shoulder or neck.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:46"
+    }
+  ],
+  "video_length": 105
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 9,
+  "question": "How to do a lateral bound to prevent ACL injuries?",
+  "video_id": "xWBSf4BfKRk",
+  "segment_start": "01:43",
+  "segment_end": "02:08",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand on one leg with the hip, knee and foot aligned, as in the squat.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Load up and drive through the hip to bound laterally onto the opposite leg, decelerating on the landing.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Land softly, then bound back to the starting side while keeping hip control and pressure through the outside of the foot and heel.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:08"
+    }
+  ],
+  "video_length": 243
+}

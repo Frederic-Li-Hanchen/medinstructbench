@@ -1,0 +1,25 @@
+{
+  "sample_id": 62797,
+  "video_id": "U25kRylCg04",
+  "question": "how to splint a broken leg?",
+  "segment_start": "12:46",
+  "segment_end": "14:28",
+  "steps_list": [
+    {
+      "step_caption": "Tie the broken leg to the good leg.",
+      "step_caption_start": "12:46",
+      "step_caption_end": "13:34"
+    },
+    {
+      "step_caption": "Place a splint next to the broken leg.",
+      "step_caption_start": "13:34",
+      "step_caption_end": "13:52"
+    },
+    {
+      "step_caption": "Tie the splint below the break in the leg.",
+      "step_caption_start": "13:52",
+      "step_caption_end": "14:28"
+    }
+  ],
+  "video_length": 1069
+}

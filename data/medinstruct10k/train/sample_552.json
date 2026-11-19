@@ -1,0 +1,25 @@
+{
+  "sample_id": 552,
+  "video_id": "VjoZBDTQi4Q",
+  "question": "how to reposition the temporomandibular joint disk using an appliance",
+  "segment_start": "01:26",
+  "segment_end": "02:03",
+  "steps_list": [
+    {
+      "step_caption": "Open the mouth.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Keep pressure off the temporomandibular joint disk and bring it back into position.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Move the jaw to verify the temporomandibular joint disk functions smoothly without excessive clicking or noise.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "02:03"
+    }
+  ],
+  "video_length": 124
+}

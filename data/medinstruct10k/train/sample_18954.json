@@ -1,0 +1,30 @@
+{
+  "sample_id": 18954,
+  "video_id": "wPe5Xr86GWQ",
+  "question": "how to tape the anterior tibialis muscle?",
+  "segment_start": "00:27",
+  "segment_end": "01:46",
+  "steps_list": [
+    {
+      "step_caption": "Ask the patient to hold their foot up.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Apply the base of the tape at the ankle joint with no tension.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Locate the tibialis muscle lateral to the tibia and place the anchor tape.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Have the patient plantar flex their foot, lay the remaining tape down, and rub it to activate the adhesive.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:46"
+    }
+  ],
+  "video_length": 109
+}

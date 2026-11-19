@@ -1,0 +1,25 @@
+{
+  "sample_id": 59341,
+  "video_id": "YFiV5xAWoWA",
+  "question": "how to attach the strapping to the foot?",
+  "segment_start": "01:55",
+  "segment_end": "02:42",
+  "steps_list": [
+    {
+      "step_caption": "Place a piece of 2x2 gauze across the top of the foot.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Apply 2-inch tape over the gauze to hold everything together.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Show the completed strapping from the medial, lateral, dorsal, and plantar aspects.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:42"
+    }
+  ],
+  "video_length": 161
+}

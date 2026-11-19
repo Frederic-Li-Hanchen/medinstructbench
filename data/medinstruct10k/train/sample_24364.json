@@ -1,0 +1,30 @@
+{
+  "sample_id": 24364,
+  "video_id": "UZNwhN2ZQI4",
+  "question": "how to position a female patient for a foley catheter insertion",
+  "segment_start": "01:30",
+  "segment_end": "01:51",
+  "steps_list": [
+    {
+      "step_caption": "Pull the patient's covers down to the end of the bed.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Raise the patient's gown to expose the perineal area.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Assist the patient in bending her knees.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Prepare the Foley catheter package for use.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:51"
+    }
+  ],
+  "video_length": 598
+}

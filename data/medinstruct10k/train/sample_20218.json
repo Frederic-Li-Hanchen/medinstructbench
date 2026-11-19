@@ -1,0 +1,35 @@
+{
+  "sample_id": 20218,
+  "video_id": "Madpu5b777c",
+  "question": "how to perform cpr on an adult?",
+  "segment_start": "00:02",
+  "segment_end": "00:33",
+  "steps_list": [
+    {
+      "step_caption": "Ensure the surrounding area is safe.",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:08"
+    },
+    {
+      "step_caption": "Try to get a response from the casualty by shouting and shaking their shoulders.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:17"
+    },
+    {
+      "step_caption": "Check the casualty's airway for any obstructions.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Open the airway using the head tilt, chin lift method.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Check if the casualty is breathing.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:33"
+    }
+  ],
+  "video_length": 118
+}

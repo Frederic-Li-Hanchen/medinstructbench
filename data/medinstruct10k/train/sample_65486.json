@@ -1,0 +1,20 @@
+{
+  "sample_id": 65486,
+  "video_id": "EX7uv1k69vw",
+  "question": "how to provide post-resuscitation care and package a patient for transport",
+  "segment_start": "08:21",
+  "segment_end": "08:46",
+  "steps_list": [
+    {
+      "step_caption": "Provide a verbal report on the patient's post-resuscitation status.",
+      "step_caption_start": "08:21",
+      "step_caption_end": "08:37"
+    },
+    {
+      "step_caption": "Retrieve a backboard and prepare to package the patient for transport.",
+      "step_caption_start": "08:37",
+      "step_caption_end": "08:46"
+    }
+  ],
+  "video_length": 526
+}

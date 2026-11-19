@@ -1,0 +1,25 @@
+{
+  "sample_id": 51170,
+  "video_id": "hCi733zHvr8",
+  "question": "how to apply antiseptic to a leg wound",
+  "segment_start": "06:30",
+  "segment_end": "07:16",
+  "steps_list": [
+    {
+      "step_caption": "Apply antiseptic onto the wound.",
+      "step_caption_start": "06:30",
+      "step_caption_end": "06:49"
+    },
+    {
+      "step_caption": "Pour more antiseptic onto the hand.",
+      "step_caption_start": "06:49",
+      "step_caption_end": "06:54"
+    },
+    {
+      "step_caption": "Continue applying the antiseptic.",
+      "step_caption_start": "06:54",
+      "step_caption_end": "07:16"
+    }
+  ],
+  "video_length": 730
+}

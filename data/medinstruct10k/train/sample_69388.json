@@ -1,0 +1,35 @@
+{
+  "sample_id": 69388,
+  "video_id": "v2mY1h0BdTw",
+  "question": "how to apply a water gel dressing on a burn?",
+  "segment_start": "02:50",
+  "segment_end": "04:19",
+  "steps_list": [
+    {
+      "step_caption": "Get the water gel dressings from the first aid kit.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Tear the packet open and take the wet dressing.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Unfold the dressing.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:22"
+    },
+    {
+      "step_caption": "Lay the dressing over the area of the burn.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:40"
+    },
+    {
+      "step_caption": "Pour the spare gel left in the packet over the wound.",
+      "step_caption_start": "03:40",
+      "step_caption_end": "04:19"
+    }
+  ],
+  "video_length": 646
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 60658,
+  "video_id": "_EfIAceV-GM",
+  "question": "how to measure subtalar aversion?",
+  "segment_start": "01:27",
+  "segment_end": "03:32",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient prone with their opposite leg flexed.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Find subtalar neutral by pushing on the fifth metatarsal and palpating the talus.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Draw reference lines down the midline of the calf and calcaneus.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Stabilize the midtarsal joint and instruct the patient to evert their foot.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Align the goniometer over the drawn reference lines.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:12"
+    },
+    {
+      "step_caption": "Read the measurement on the goniometer to determine the angle of eversion.",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:32"
+    }
+  ],
+  "video_length": 301
+}

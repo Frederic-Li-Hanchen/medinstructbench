@@ -1,0 +1,25 @@
+{
+  "sample_id": 44042,
+  "video_id": "R9L6Vlknl20",
+  "question": "how to use a lancing device to draw blood for a glucose test?",
+  "segment_start": "01:53",
+  "segment_end": "02:09",
+  "steps_list": [
+    {
+      "step_caption": "Hold the lancing device.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Press the lancing device against the finger and push the button.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Squeeze the finger to draw a drop of blood.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:09"
+    }
+  ],
+  "video_length": 901
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 69216,
+  "video_id": "l0dA5KtwJsU",
+  "question": "how to properly brush the gums with a toothbrush?",
+  "segment_start": "00:50",
+  "segment_end": "01:29",
+  "steps_list": [
+    {
+      "step_caption": "Angle the bristles towards the gum of the top teeth at 45 degrees and let the toothbrush do the work.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Angle the bristles down towards the gum of the bottom teeth, let the brush head do the work, and avoid using a scrubbing motion.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:29"
+    }
+  ],
+  "video_length": 121
+}

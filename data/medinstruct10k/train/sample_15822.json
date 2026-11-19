@@ -1,0 +1,30 @@
+{
+  "sample_id": 15822,
+  "video_id": "iLbtcqenECY",
+  "question": "how to measure ulnar deviation of the wrist using a goniometer?",
+  "segment_start": "03:35",
+  "segment_end": "04:15",
+  "steps_list": [
+    {
+      "step_caption": "Place the axis of the goniometer over the capitate bone.",
+      "step_caption_start": "03:35",
+      "step_caption_end": "03:48"
+    },
+    {
+      "step_caption": "Align the moving arm along the third metacarpal.",
+      "step_caption_start": "03:48",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Align the stationary arm along the lateral epicondyle of the humerus.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "03:55"
+    },
+    {
+      "step_caption": "Perform ulnar deviation and measure the angle.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:15"
+    }
+  ],
+  "video_length": 270
+}

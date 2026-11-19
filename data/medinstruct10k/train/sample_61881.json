@@ -1,0 +1,30 @@
+{
+  "sample_id": 61881,
+  "video_id": "WJfNaEYui8Y",
+  "question": "how to use a manual defibrillator for shock and cardioversion?",
+  "segment_start": "04:12",
+  "segment_end": "05:40",
+  "steps_list": [
+    {
+      "step_caption": "Announce clear and simultaneously press the shock buttons on both paddles to deliver an unsynchronized defibrillation shock.",
+      "step_caption_start": "04:12",
+      "step_caption_end": "04:31"
+    },
+    {
+      "step_caption": "Position the paddles firmly on the patient's chest to allow the defibrillator to analyze the underlying EKG rhythm for synchronized cardioversion.",
+      "step_caption_start": "04:31",
+      "step_caption_end": "04:53"
+    },
+    {
+      "step_caption": "Press and continuously hold the shock buttons on both paddles until the machine synchronizes with the rhythm and delivers the shock.",
+      "step_caption_start": "04:53",
+      "step_caption_end": "05:14"
+    },
+    {
+      "step_caption": "Turn the selector dials on the defibrillator console in the proper sequence to configure the pacemaker settings.",
+      "step_caption_start": "05:14",
+      "step_caption_end": "05:40"
+    }
+  ],
+  "video_length": 407
+}

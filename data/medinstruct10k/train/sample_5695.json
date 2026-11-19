@@ -1,0 +1,25 @@
+{
+  "sample_id": 5695,
+  "video_id": "kGfBazudSf0",
+  "question": "how to make an arm sling using a cravat",
+  "segment_start": "00:08",
+  "segment_end": "00:58",
+  "steps_list": [
+    {
+      "step_caption": "Position the cravat underneath the injured arm.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Bring the ends of the cravat around the neck and tie a square knot.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Tie a knot at the elbow to create an elbow pocket.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:58"
+    }
+  ],
+  "video_length": 58
+}

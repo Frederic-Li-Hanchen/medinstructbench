@@ -1,0 +1,30 @@
+{
+  "sample_id": 56499,
+  "video_id": "R_gmNH-iE7s",
+  "question": "how to adjust an elastic bandage for chest binding",
+  "segment_start": "04:24",
+  "segment_end": "06:07",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the elastic bandage.",
+      "step_caption_start": "04:24",
+      "step_caption_end": "04:28"
+    },
+    {
+      "step_caption": "Put on a shirt.",
+      "step_caption_start": "04:28",
+      "step_caption_end": "04:47"
+    },
+    {
+      "step_caption": "Adjust the shirt to lay flat against your body.",
+      "step_caption_start": "04:47",
+      "step_caption_end": "04:58"
+    },
+    {
+      "step_caption": "Make any necessary final adjustments to the bandage underneath.",
+      "step_caption_start": "04:58",
+      "step_caption_end": "06:07"
+    }
+  ],
+  "video_length": 412
+}

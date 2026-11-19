@@ -1,0 +1,25 @@
+{
+  "sample_id": 5744,
+  "video_id": "d4OiGdVJPBs",
+  "question": "how to fit a sling around the neck?",
+  "segment_start": "00:30",
+  "segment_end": "01:07",
+  "steps_list": [
+    {
+      "step_caption": "Undo the velcro and unfold the sling.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Adjust the velcro attachment to the desired length to create a loop.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Place the loop over your head and slip your arm through.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:07"
+    }
+  ],
+  "video_length": 79
+}

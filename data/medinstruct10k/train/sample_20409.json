@@ -1,0 +1,35 @@
+{
+  "sample_id": 20409,
+  "video_id": "Xa6kta6O-Bk",
+  "question": "how to treat a child who is not breathing?",
+  "segment_start": "00:24",
+  "segment_end": "02:15",
+  "steps_list": [
+    {
+      "step_caption": "Try to wake the child up by asking a question, giving a command, and shaking their shoulders.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Tilt the head back to open the airway and check for breathing for 10 seconds.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Send for help and give the child five rescue breaths.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Give 30 chest compressions at a rate of 100-120 beats per minute.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Give two more rescue breaths and continue the cycle of 30 compressions and two breaths until help arrives.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "02:15"
+    }
+  ],
+  "video_length": 154
+}

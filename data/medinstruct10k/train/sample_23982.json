@@ -1,0 +1,25 @@
+{
+  "sample_id": 23982,
+  "video_id": "Spoz3T5D_SU",
+  "question": "how to prepare the injection site for an intramuscular injection?",
+  "segment_start": "03:08",
+  "segment_end": "03:32",
+  "steps_list": [
+    {
+      "step_caption": "Locate the anatomical landmark for the injection.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:12"
+    },
+    {
+      "step_caption": "Clean the site with an alcohol swab using an outward circular motion.",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Uncap the needle and ensure the bevel is facing up.",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:32"
+    }
+  ],
+  "video_length": 299
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 16019,
+  "video_id": "BKgl6tZZ7XA",
+  "question": "how to measure elbow flexion and extension range of motion using a goniometer",
+  "segment_start": "00:00",
+  "segment_end": "00:34",
+  "steps_list": [
+    {
+      "step_caption": "Align the stationary arm of the goniometer with the humerus.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:09"
+    },
+    {
+      "step_caption": "Align the movable arm of the goniometer with the radius.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Ask the patient to bend their elbow to measure flexion.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Ask the patient to straighten their elbow to measure extension.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:34"
+    }
+  ],
+  "video_length": 108
+}

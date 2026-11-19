@@ -1,0 +1,20 @@
+{
+  "sample_id": 71206,
+  "video_id": "L0H49IseGlE",
+  "question": "how to tape the wrist to treat wrist pain?",
+  "segment_start": "02:02",
+  "segment_end": "03:10",
+  "steps_list": [
+    {
+      "step_caption": "Apply the first strip of tape across the flexed wrist, stretching it 80% in the middle and applying the ends with zero stretch.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Apply a second strip of tape over the first one, stretching it 80% in the middle and applying the ends with zero stretch.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "03:10"
+    }
+  ],
+  "video_length": 194
+}

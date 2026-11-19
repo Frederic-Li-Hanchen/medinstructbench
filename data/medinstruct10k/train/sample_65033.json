@@ -1,0 +1,40 @@
+{
+  "sample_id": 65033,
+  "video_id": "2WdJVGSkdes",
+  "question": "how to treat an arm with an impaled object using a ring pad?",
+  "segment_start": "00:39",
+  "segment_end": "03:01",
+  "steps_list": [
+    {
+      "step_caption": "Roll a piece of cloth into a long bandage.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Wrap one end of the cloth around your hand twice.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Grab the other end and loop it repeatedly through the hole to complete the ring pad.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Wipe off the blood from the victim's arm around the impaled object.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Place the ring pad over the impaled object to keep it stable.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Use an extra piece of cloth to secure the ring pad in place and check the circulation in the victim's hand.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "03:01"
+    }
+  ],
+  "video_length": 189
+}

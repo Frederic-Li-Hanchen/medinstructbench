@@ -1,0 +1,30 @@
+{
+  "sample_id": 27733,
+  "video_id": "CYeGdqH9trM",
+  "question": "how to give two breaths to the victim?",
+  "segment_start": "03:31",
+  "segment_end": "04:33",
+  "steps_list": [
+    {
+      "step_caption": "Have your breathing barrier ready",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "Open the victim's airway and seal the mask",
+      "step_caption_start": "03:41",
+      "step_caption_end": "03:58"
+    },
+    {
+      "step_caption": "Give two breaths to the victim",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Go right back to 30 chest compressions",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:33"
+    }
+  ],
+  "video_length": 300
+}

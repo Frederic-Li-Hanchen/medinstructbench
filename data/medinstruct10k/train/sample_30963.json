@@ -1,0 +1,20 @@
+{
+  "sample_id": 30963,
+  "video_id": "GAOCDMbDvRQ",
+  "question": "how to match surgical instrument trays with sterilization containers",
+  "segment_start": "05:16",
+  "segment_end": "05:28",
+  "steps_list": [
+    {
+      "step_caption": "Check the name of the instrument tray.",
+      "step_caption_start": "05:16",
+      "step_caption_end": "05:25"
+    },
+    {
+      "step_caption": "Find the appropriate sterilization container that matches the tray name.",
+      "step_caption_start": "05:25",
+      "step_caption_end": "05:28"
+    }
+  ],
+  "video_length": 733
+}

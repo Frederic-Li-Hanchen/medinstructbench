@@ -1,0 +1,20 @@
+{
+  "sample_id": 45489,
+  "video_id": "RbKdATHa0hc",
+  "question": "how to wash the ear for the first time?",
+  "segment_start": "06:02",
+  "segment_end": "06:19",
+  "steps_list": [
+    {
+      "step_caption": "Place a towel around the patient's neck.",
+      "step_caption_start": "06:02",
+      "step_caption_end": "06:09"
+    },
+    {
+      "step_caption": "Wash the ear using a water spray device.",
+      "step_caption_start": "06:09",
+      "step_caption_end": "06:19"
+    }
+  ],
+  "video_length": 632
+}

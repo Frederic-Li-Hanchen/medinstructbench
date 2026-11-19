@@ -1,0 +1,40 @@
+{
+  "sample_id": 14435,
+  "video_id": "P9xMoWDihh8",
+  "question": "how to perform mouth-to-mouth rescue breathing",
+  "segment_start": "00:44",
+  "segment_end": "01:16",
+  "steps_list": [
+    {
+      "step_caption": "Open the airway by performing the head-tilt-chin-lift maneuver.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Pinch the nose shut to prevent air from escaping when delivering breaths.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Create a seal with your lips around the individual's mouth.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Blow into the individual's mouth and watch the chest.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Give an additional breath and make sure the breaths are a duration of a full second.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "If the chest doesn't rise in two breaths, continue giving chest compressions.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:16"
+    }
+  ],
+  "video_length": 154
+}

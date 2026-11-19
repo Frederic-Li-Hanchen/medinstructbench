@@ -1,0 +1,25 @@
+{
+  "sample_id": 48355,
+  "video_id": "EbNOZt5VQdY",
+  "question": "how to secure a nasogastric tube with medical tape",
+  "segment_start": "12:35",
+  "segment_end": "13:19",
+  "steps_list": [
+    {
+      "step_caption": "Obtain regular medical tape and prepare small pieces.",
+      "step_caption_start": "12:35",
+      "step_caption_end": "13:09"
+    },
+    {
+      "step_caption": "Apply the first piece of tape over the tube near the nose.",
+      "step_caption_start": "13:09",
+      "step_caption_end": "13:13"
+    },
+    {
+      "step_caption": "Apply a second piece of tape over the tube closer to the ear.",
+      "step_caption_start": "13:13",
+      "step_caption_end": "13:19"
+    }
+  ],
+  "video_length": 1115
+}

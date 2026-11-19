@@ -1,0 +1,47 @@
+{
+  "sample_id": 56,
+  "question": "What to do if a person is in shock?",
+  "video_id": "61urGQrmeNM",
+  "segment_start": "01:26",
+  "segment_end": "02:16",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Help the casualty lie down, ideally on a rug or blanket.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Raise and support the casualty's legs above heart level.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Call 999 or 112 and tell ambulance control you suspect shock.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Loosen any tight clothing around the neck, chest and waist.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Cover the casualty with a blanket or coats to keep them warm.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Reassure the casualty and keep them calm.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Monitor the casualty's level of response.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:16"
+    }
+  ],
+  "video_length": 175
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 893,
+  "question": "How should you do wrist extensor stretch for thumb pain?",
+  "video_id": "S_N7iKrxa_I",
+  "segment_start": "01:35",
+  "segment_end": "02:30",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Extend the arm straight out in front of you to lengthen the wrist extensor muscles.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Grasp the top of the hand and gently pull the wrist down into flexion, holding the stretch for 30\u201345 seconds, three times.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:30"
+    }
+  ],
+  "video_length": 456
+}

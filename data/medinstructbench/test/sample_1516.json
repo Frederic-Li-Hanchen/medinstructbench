@@ -1,0 +1,62 @@
+{
+  "sample_id": 1516,
+  "question": "How should you stretch the Median nerve to fix the arm pain?",
+  "video_id": "yBxMyhPYNzo",
+  "segment_start": "04:02",
+  "segment_end": "05:32",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand upright.",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:04"
+    },
+    {
+      "step_caption": "Straighten the arm out to the side with the elbow, wrist and hand straight.",
+      "step_caption_start": "04:04",
+      "step_caption_end": "04:10"
+    },
+    {
+      "step_caption": "Depress the shoulder and keep it down, using the other hand if needed.",
+      "step_caption_start": "04:10",
+      "step_caption_end": "04:18"
+    },
+    {
+      "step_caption": "Bend the wrist and point the fingers towards the floor.",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:30"
+    },
+    {
+      "step_caption": "Move the hand and arm backwards slightly.",
+      "step_caption_start": "04:30",
+      "step_caption_end": "04:41"
+    },
+    {
+      "step_caption": "Move the arm back and down while keeping the fingers pointing to the floor and the wrist tilted back.",
+      "step_caption_start": "04:41",
+      "step_caption_end": "04:51"
+    },
+    {
+      "step_caption": "Tilt the ear on the opposite side towards that shoulder to stretch the median nerve.",
+      "step_caption_start": "04:51",
+      "step_caption_end": "05:00"
+    },
+    {
+      "step_caption": "Floss the nerve by moving the head back to the middle and tilting it to the side again.",
+      "step_caption_start": "05:00",
+      "step_caption_end": "05:10"
+    },
+    {
+      "step_caption": "Alternatively keep the head tilted and bend and extend the elbow.",
+      "step_caption_start": "05:10",
+      "step_caption_end": "05:17"
+    },
+    {
+      "step_caption": "Alternatively keep the head and elbow still and bend and extend the wrist and fingers for 10 repetitions.",
+      "step_caption_start": "05:17",
+      "step_caption_end": "05:32"
+    }
+  ],
+  "video_length": 574
+}

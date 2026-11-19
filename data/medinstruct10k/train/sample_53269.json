@@ -1,0 +1,25 @@
+{
+  "sample_id": 53269,
+  "video_id": "2-0U3cpspzQ",
+  "question": "how to identify head lice?",
+  "segment_start": "00:01",
+  "segment_end": "01:01",
+  "steps_list": [
+    {
+      "step_caption": "Inspect the head by separating the hair at its roots.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Identify nits, which are very small, oval in shape, and tightly glued to the hair shaft.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Feel for nits, which will feel like a tiny grain of salt and vary in color from off-white to gray to brown.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:01"
+    }
+  ],
+  "video_length": 68
+}

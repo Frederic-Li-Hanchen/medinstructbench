@@ -1,0 +1,25 @@
+{
+  "sample_id": 12043,
+  "video_id": "jRfdcpVOQpo",
+  "question": "how to prepare the chest and turn on an AED?",
+  "segment_start": "01:41",
+  "segment_end": "02:23",
+  "steps_list": [
+    {
+      "step_caption": "Dry the patient's chest.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Remove any jewelry and medication patches.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Turn on the defibrillator.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:23"
+    }
+  ],
+  "video_length": 444
+}

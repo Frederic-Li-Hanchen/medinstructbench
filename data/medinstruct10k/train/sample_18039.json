@@ -1,0 +1,30 @@
+{
+  "sample_id": 18039,
+  "video_id": "pJU5IRwpMb4",
+  "question": "how to double wrap a surgical instrument pack?",
+  "segment_start": "00:55",
+  "segment_end": "03:35",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the instrument pack tightly using the first wrapper.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Place the single-wrapped pack in the center of a second wrapper.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Fold the corners of the second wrapper over the pack and tuck the final corner.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Secure the completely wrapped pack using a piece of indicator tape.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:35"
+    }
+  ],
+  "video_length": 213
+}

@@ -1,0 +1,37 @@
+{
+  "sample_id": 2746,
+  "question": "How to treat patellofemoral pain by performing clamshells?",
+  "video_id": "9s3geiwg1AA",
+  "segment_start": "10:32",
+  "segment_end": "11:01",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lower the raised top leg back down to finish the side-lying hip abduction leg raise.",
+      "step_caption_start": "10:32",
+      "step_caption_end": "10:33"
+    },
+    {
+      "step_caption": "Perform clamshells lying on your side with knees bent and together, lifting the top knee while keeping the feet together.",
+      "step_caption_start": "10:33",
+      "step_caption_end": "10:41"
+    },
+    {
+      "step_caption": "Turn over to lie on the other side.",
+      "step_caption_start": "10:41",
+      "step_caption_end": "10:48"
+    },
+    {
+      "step_caption": "Raise the top leg toward the ceiling on this side to work the hip abductors.",
+      "step_caption_start": "10:48",
+      "step_caption_end": "10:51"
+    },
+    {
+      "step_caption": "Perform clamshells on this side, normally lying flat with a pillow for comfort.",
+      "step_caption_start": "10:51",
+      "step_caption_end": "11:01"
+    }
+  ],
+  "video_length": 714
+}

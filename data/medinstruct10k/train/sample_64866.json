@@ -1,0 +1,45 @@
+{
+  "sample_id": 64866,
+  "video_id": "IHoE-jdZUqc",
+  "question": "how to change a gastrostomy tube (G-tube) button",
+  "segment_start": "00:36",
+  "segment_end": "03:44",
+  "steps_list": [
+    {
+      "step_caption": "Gather the supplies.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Position the patient.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Empty the old balloon.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Prepare a slip-tip syringe.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Take the button out.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Insert the new button.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Fill the new balloon with water.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:44"
+    }
+  ],
+  "video_length": 226
+}

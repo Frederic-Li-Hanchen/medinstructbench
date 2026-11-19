@@ -1,0 +1,30 @@
+{
+  "sample_id": 4690,
+  "video_id": "mYzg9xZKS1k",
+  "question": "how to use a neti pot for sinus relief?",
+  "segment_start": "00:00",
+  "segment_end": "01:13",
+  "steps_list": [
+    {
+      "step_caption": "Pour warm water into the neti pot.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:14"
+    },
+    {
+      "step_caption": "Add the sinus rinse packet and stir.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Place the spout in one nostril, tilt your head, and let the water flow out the other nostril, then blow your nose.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Repeat the process on the other nostril.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:13"
+    }
+  ],
+  "video_length": 73
+}

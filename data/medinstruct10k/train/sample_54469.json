@@ -1,0 +1,30 @@
+{
+  "sample_id": 54469,
+  "video_id": "w4PczDTP7Kk",
+  "question": "how to perform CPR on an adult",
+  "segment_start": "01:42",
+  "segment_end": "02:36",
+  "steps_list": [
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Place the mask over the nose and mouth, pinch the nose, and perform a head-tilt chin-lift.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Give two rescue breaths.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Continue the 30 compressions to two rescue breaths cycle.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:36"
+    }
+  ],
+  "video_length": 160
+}

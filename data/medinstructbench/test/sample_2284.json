@@ -1,0 +1,22 @@
+{
+  "sample_id": 2284,
+  "question": "How to tie a string around a leg?",
+  "video_id": "_6VFqX5i4M8",
+  "segment_start": "05:55",
+  "segment_end": "06:05",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Pass the string through the hole in the improvised tourniquet.",
+      "step_caption_start": "05:55",
+      "step_caption_end": "06:02"
+    },
+    {
+      "step_caption": "Tie the string around the leg to secure the tourniquet.",
+      "step_caption_start": "06:02",
+      "step_caption_end": "06:05"
+    }
+  ],
+  "video_length": 403
+}

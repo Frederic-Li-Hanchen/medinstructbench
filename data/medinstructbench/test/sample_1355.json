@@ -1,0 +1,22 @@
+{
+  "sample_id": 1355,
+  "question": "How to tell if a vein will roll?",
+  "video_id": "MbG_1-_mnoo",
+  "segment_start": "02:08",
+  "segment_end": "03:14",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Identify the large, engorged vein you plan to use for the blood draw or IV.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Gently push the vein sideways with your index finger to check whether it rolls.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "03:14"
+    }
+  ],
+  "video_length": 334
+}

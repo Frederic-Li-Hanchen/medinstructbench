@@ -1,0 +1,32 @@
+{
+  "sample_id": 612,
+  "question": "How to do heel toe raises for knee pain relief?",
+  "video_id": "VWMxjFuYHPc",
+  "segment_start": "10:34",
+  "segment_end": "11:29",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand with your feet about shoulder-width apart to begin heel-toe raises.",
+      "step_caption_start": "10:34",
+      "step_caption_end": "10:44"
+    },
+    {
+      "step_caption": "Hold on to the back of a chair for balance.",
+      "step_caption_start": "10:44",
+      "step_caption_end": "11:04"
+    },
+    {
+      "step_caption": "Rise up slowly onto your toes, lifting your heels.",
+      "step_caption_start": "11:04",
+      "step_caption_end": "11:09"
+    },
+    {
+      "step_caption": "Lower your heels slowly and lift your toes, rocking back without sticking your bottom out.",
+      "step_caption_start": "11:09",
+      "step_caption_end": "11:29"
+    }
+  ],
+  "video_length": 806
+}

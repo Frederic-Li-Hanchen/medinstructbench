@@ -1,0 +1,20 @@
+{
+  "sample_id": 67407,
+  "video_id": "fpux8j5JQkU",
+  "question": "how to apply pads to the chest?",
+  "segment_start": "02:22",
+  "segment_end": "02:48",
+  "steps_list": [
+    {
+      "step_caption": "Turn on the AED device and follow its instructions.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Tear open the pad packaging and place the pads onto the bare chest.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:48"
+    }
+  ],
+  "video_length": 307
+}

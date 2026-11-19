@@ -1,0 +1,35 @@
+{
+  "sample_id": 70732,
+  "video_id": "ncIGQahX8jA",
+  "question": "how to apply a Combat Application Tourniquet (CAT)?",
+  "segment_start": "00:00",
+  "segment_end": "01:44",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the combat application tourniquet (CAT).",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Apply the CAT about 5cm above the site of the wound.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Pull the strap through both loops of the buckle.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Twist the windlass until the bleeding stops.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Fasten the windlass inside the clip and write down the time of application.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 103
+}

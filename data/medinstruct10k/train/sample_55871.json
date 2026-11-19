@@ -1,0 +1,40 @@
+{
+  "sample_id": 55871,
+  "video_id": "LRGSDAwcvVU",
+  "question": "how to collect urine from a catheter?",
+  "segment_start": "02:30",
+  "segment_end": "06:13",
+  "steps_list": [
+    {
+      "step_caption": "Clamp the catheter tubing to collect urine.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Clean the collection port with an alcohol swab.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Insert a syringe into the port and withdraw the urine.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Transfer the urine into a specimen cup and secure the lid.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "04:16"
+    },
+    {
+      "step_caption": "Prepare for catheter removal by deflating the balloon with a syringe.",
+      "step_caption_start": "04:16",
+      "step_caption_end": "05:36"
+    },
+    {
+      "step_caption": "Instruct the patient to take a deep breath, carefully remove the catheter, and dispose of it.",
+      "step_caption_start": "05:36",
+      "step_caption_end": "06:13"
+    }
+  ],
+  "video_length": 374
+}

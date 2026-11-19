@@ -1,0 +1,37 @@
+{
+  "sample_id": 1846,
+  "question": "How to apply chest seal on the open wound?",
+  "video_id": "lhSsztkQnAA",
+  "segment_start": "03:57",
+  "segment_end": "04:37",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Wipe any dirt and fluid from the skin around the wound with a sterile gauze pad.",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:10"
+    },
+    {
+      "step_caption": "Grip the large white flap and peel the clear liner from the dressing.",
+      "step_caption_start": "04:10",
+      "step_caption_end": "04:20"
+    },
+    {
+      "step_caption": "Place the dressing adhesive side down, centered over the wound.",
+      "step_caption_start": "04:20",
+      "step_caption_end": "04:27"
+    },
+    {
+      "step_caption": "Peel and remove the small white flap.",
+      "step_caption_start": "04:27",
+      "step_caption_end": "04:30"
+    },
+    {
+      "step_caption": "Press the dressing firmly to the skin to form an effective seal.",
+      "step_caption_start": "04:30",
+      "step_caption_end": "04:37"
+    }
+  ],
+  "video_length": 332
+}

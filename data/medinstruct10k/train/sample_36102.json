@@ -1,0 +1,25 @@
+{
+  "sample_id": 36102,
+  "video_id": "QtH7lQrPoxU",
+  "question": "how can i relieve neck tension by opening my mouth wide and closing my teeth?",
+  "segment_start": "09:00",
+  "segment_end": "10:06",
+  "steps_list": [
+    {
+      "step_caption": "Open mouth wide",
+      "step_caption_start": "09:00",
+      "step_caption_end": "09:08"
+    },
+    {
+      "step_caption": "Tilt head back",
+      "step_caption_start": "09:08",
+      "step_caption_end": "09:13"
+    },
+    {
+      "step_caption": "Close the teeth, slowly",
+      "step_caption_start": "09:13",
+      "step_caption_end": "10:06"
+    }
+  ],
+  "video_length": 740
+}

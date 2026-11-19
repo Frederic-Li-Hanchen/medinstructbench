@@ -1,0 +1,25 @@
+{
+  "sample_id": 62033,
+  "video_id": "f7F1_by7JkQ",
+  "question": "how to brush your child's teeth",
+  "segment_start": "08:33",
+  "segment_end": "08:58",
+  "steps_list": [
+    {
+      "step_caption": "Use a knee-to-knee position with another adult.",
+      "step_caption_start": "08:33",
+      "step_caption_end": "08:40"
+    },
+    {
+      "step_caption": "Try other ways of holding your child.",
+      "step_caption_start": "08:40",
+      "step_caption_end": "08:50"
+    },
+    {
+      "step_caption": "Let children try brushing their own teeth.",
+      "step_caption_start": "08:50",
+      "step_caption_end": "08:58"
+    }
+  ],
+  "video_length": 906
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 4787,
+  "video_id": "0X38iKWQXTs",
+  "question": "how to use a neti pot to relieve nasal congestion?",
+  "segment_start": "05:14",
+  "segment_end": "06:15",
+  "steps_list": [
+    {
+      "step_caption": "Insert the neti pot spout into one nostril and tilt your head to allow water to flow out the other side.",
+      "step_caption_start": "05:14",
+      "step_caption_end": "05:29"
+    },
+    {
+      "step_caption": "Remove the neti pot and gently blow your nose into the sink to remove excess water.",
+      "step_caption_start": "05:29",
+      "step_caption_end": "05:48"
+    },
+    {
+      "step_caption": "Wipe your nose and dry your face with a towel.",
+      "step_caption_start": "05:48",
+      "step_caption_end": "06:00"
+    },
+    {
+      "step_caption": "Repeat the procedure on the opposite nostril.",
+      "step_caption_start": "06:00",
+      "step_caption_end": "06:15"
+    }
+  ],
+  "video_length": 512
+}

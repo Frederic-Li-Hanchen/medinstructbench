@@ -1,0 +1,27 @@
+{
+  "sample_id": 1432,
+  "question": "How to regain the balance sense on leg after surgery?",
+  "video_id": "7TAslg8p2Vo",
+  "segment_start": "04:20",
+  "segment_end": "04:48",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand and shift your weight front to back to begin regaining balance after surgery.",
+      "step_caption_start": "04:20",
+      "step_caption_end": "04:29"
+    },
+    {
+      "step_caption": "Shift your weight side to side while holding onto a table or chair.",
+      "step_caption_start": "04:29",
+      "step_caption_end": "04:40"
+    },
+    {
+      "step_caption": "Perform the weight shifts with your eyes closed.",
+      "step_caption_start": "04:40",
+      "step_caption_end": "04:48"
+    }
+  ],
+  "video_length": 304
+}

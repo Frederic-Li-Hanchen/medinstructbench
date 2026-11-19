@@ -1,0 +1,25 @@
+{
+  "sample_id": 52665,
+  "video_id": "sjOStXVvsGU",
+  "question": "how to prioritize actions for a wounded person during the care under fire phase?",
+  "segment_start": "00:23",
+  "segment_end": "00:51",
+  "steps_list": [
+    {
+      "step_caption": "Identify the care under fire scenario and the need for immediate action.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Prioritize returning fire to suppress the enemy.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Move yourself and the patient to cover or concealment.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:51"
+    }
+  ],
+  "video_length": 467
+}

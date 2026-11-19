@@ -1,0 +1,30 @@
+{
+  "sample_id": 27664,
+  "video_id": "jyFx1ohzNnI",
+  "question": "how to administer a shock to the patient?",
+  "segment_start": "00:38",
+  "segment_end": "02:56",
+  "steps_list": [
+    {
+      "step_caption": "Perform CPR until the AED arrives.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Attach the AED pads to the patient's bare chest.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Stand clear while the AED analyzes the rhythm and delivers a shock.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Resume CPR immediately after the shock is delivered.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "02:56"
+    }
+  ],
+  "video_length": 247
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 53432,
+  "video_id": "pXv_jhViUVo",
+  "question": "how to perform hip range of motion measurements using a goniometer",
+  "segment_start": "00:32",
+  "segment_end": "02:47",
+  "steps_list": [
+    {
+      "step_caption": "Assess hip flexion.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Assess hip flexion with the knee straight.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Perform hip abduction.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Measure hip adduction.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:47"
+    }
+  ],
+  "video_length": 264
+}

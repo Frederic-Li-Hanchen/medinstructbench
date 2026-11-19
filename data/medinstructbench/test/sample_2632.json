@@ -1,0 +1,27 @@
+{
+  "sample_id": 2632,
+  "question": "How can I do chin tucks with overpressure for neck pain and headache?",
+  "video_id": "4UTd2Ev8eYg",
+  "segment_start": "02:27",
+  "segment_end": "03:50",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Perform a chin tuck with overpressure, pushing the chin back with your fingers or the web of your hand and holding for 30 to 45 seconds, up to two minutes if it feels good.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Test your neck rotation to find the side that is limited or painful.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:48"
+    },
+    {
+      "step_caption": "Take a towel to use for the rotation exercise.",
+      "step_caption_start": "03:48",
+      "step_caption_end": "03:50"
+    }
+  ],
+  "video_length": 675
+}

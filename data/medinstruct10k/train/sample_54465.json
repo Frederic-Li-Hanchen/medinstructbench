@@ -1,0 +1,40 @@
+{
+  "sample_id": 54465,
+  "video_id": "crb-7DBbHFY",
+  "question": "how to perform a sinus rinse?",
+  "segment_start": "00:12",
+  "segment_end": "01:46",
+  "steps_list": [
+    {
+      "step_caption": "Warm the water.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Dissolve the mixture in the bottle.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Rinse the nasal passage.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Blow your nose gently.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Throw away leftover solution.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Air dry the bottle and cap.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:46"
+    }
+  ],
+  "video_length": 185
+}

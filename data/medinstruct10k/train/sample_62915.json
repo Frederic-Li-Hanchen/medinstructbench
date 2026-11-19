@@ -1,0 +1,30 @@
+{
+  "sample_id": 62915,
+  "video_id": "eP6A55R-HKc",
+  "question": "how to perform adult cpr if the person does not respond immediately?",
+  "segment_start": "00:04",
+  "segment_end": "00:22",
+  "steps_list": [
+    {
+      "step_caption": "Call 911 immediately if the person does not respond.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:12"
+    },
+    {
+      "step_caption": "Open the person's airway.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Check to see if the person is breathing.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:17"
+    },
+    {
+      "step_caption": "Give two slow breaths if the person is not breathing.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:22"
+    }
+  ],
+  "video_length": 100
+}

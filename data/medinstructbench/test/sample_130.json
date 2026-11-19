@@ -1,0 +1,22 @@
+{
+  "sample_id": 130,
+  "question": "How can I do a simple twist motion exercise to get rid of pelvic pain?",
+  "video_id": "qNmNLR4cCIg",
+  "segment_start": "03:26",
+  "segment_end": "04:11",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back with your knees bent and your feet flat against the wall.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Rock both knees from side to side while keeping your hips flat on the floor, holding each side for 2-3 seconds.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "04:11"
+    }
+  ],
+  "video_length": 669
+}

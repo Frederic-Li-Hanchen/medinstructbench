@@ -1,0 +1,27 @@
+{
+  "sample_id": 2366,
+  "question": "How to relieve sinus pressure at home?",
+  "video_id": "XuHksqGc1rQ",
+  "segment_start": "00:26",
+  "segment_end": "01:20",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Press the acupressure points at the inner margins of the eyebrows for 10 to 30 seconds until the forehead pressure eases.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Press the points where the cheek crease meets the sides of the nose for 10 to 30 seconds.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Apply mild to moderate pressure just beneath the cheekbones for 10 to 30 seconds, then release.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:20"
+    }
+  ],
+  "video_length": 102
+}

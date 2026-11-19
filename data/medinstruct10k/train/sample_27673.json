@@ -1,0 +1,25 @@
+{
+  "sample_id": 27673,
+  "video_id": "sXOfdMzJiaw",
+  "question": "how to treat an unconscious person?",
+  "segment_start": "00:11",
+  "segment_end": "00:26",
+  "steps_list": [
+    {
+      "step_caption": "Assess the situation and ensure the scene is safe.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Tap the victim's collarbone and shout to check for responsiveness.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Check for a pulse on the side of the victim's neck.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:26"
+    }
+  ],
+  "video_length": 173
+}

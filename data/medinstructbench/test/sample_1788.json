@@ -1,0 +1,37 @@
+{
+  "sample_id": 1788,
+  "question": "How to rotate and extend the arms to fix a pinched nerve in the shoulder blades?",
+  "video_id": "9kIPPMbuKfA",
+  "segment_start": "01:33",
+  "segment_end": "02:31",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "With one hand holding the opposite shoulder, raise the forearm and repeatedly rotate it back and inward.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Repeatedly extend the arm all the way forward and bring it back.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Hold the arm fully extended forward, then drop your hands down.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Raise both hands up with the elbows bent and palms facing forward.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Repeatedly rotate both arms backward in large circular motions.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:31"
+    }
+  ],
+  "video_length": 215
+}

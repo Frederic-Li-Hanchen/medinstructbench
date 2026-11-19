@@ -1,0 +1,25 @@
+{
+  "sample_id": 8121,
+  "video_id": "Snr6OhhoqL4",
+  "question": "how to walk with the crutches?",
+  "segment_start": "00:42",
+  "segment_end": "01:03",
+  "steps_list": [
+    {
+      "step_caption": "Swing forward between the crutches.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Move your crutches ahead when your non-injured leg is on the ground.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Use a weight-bearing gait if you can put weight on your injured limb.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:03"
+    }
+  ],
+  "video_length": 122
+}

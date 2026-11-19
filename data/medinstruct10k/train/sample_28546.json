@@ -1,0 +1,20 @@
+{
+  "sample_id": 28546,
+  "video_id": "fZWH7Qp_10Q",
+  "question": "how to check the carotid and radial pulse?",
+  "segment_start": "01:03",
+  "segment_end": "01:17",
+  "steps_list": [
+    {
+      "step_caption": "Place the first two fingers on the neck to find the carotid pulse.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Check the radial pulse on the wrist.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:17"
+    }
+  ],
+  "video_length": 285
+}

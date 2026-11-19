@@ -1,0 +1,25 @@
+{
+  "sample_id": 2868,
+  "video_id": "t78DeZDJDeM",
+  "question": "how to prepare a C-A-T tourniquet for storage",
+  "segment_start": "00:17",
+  "segment_end": "00:50",
+  "steps_list": [
+    {
+      "step_caption": "Pass the red tip through the inside slit in the buckle, pull six inches of band through, fold it back, and adhere the band to itself.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Flatten the loop formed by the band and place the buckle in the middle of the flattened band.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Fold the C-A-T in half, placing the buckle at one end.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:50"
+    }
+  ],
+  "video_length": 62
+}

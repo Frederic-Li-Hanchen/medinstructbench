@@ -1,0 +1,30 @@
+{
+  "sample_id": 60317,
+  "video_id": "laNLvkWYWBs",
+  "question": "how to remove ear wax at home?",
+  "segment_start": "01:15",
+  "segment_end": "02:30",
+  "steps_list": [
+    {
+      "step_caption": "Wash the outer ear out with a wash cloth",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Use mineral oil or baby oil to loosen up the wax",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Make a mixture of white vinegar and alcohol",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Do not flush fluid forcefully into the ear",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:30"
+    }
+  ],
+  "video_length": 150
+}

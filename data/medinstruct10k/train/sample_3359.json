@@ -1,0 +1,25 @@
+{
+  "sample_id": 3359,
+  "video_id": "E_P8NEHR0hE",
+  "question": "how to change a diaper?",
+  "segment_start": "00:41",
+  "segment_end": "00:58",
+  "steps_list": [
+    {
+      "step_caption": "Open a new diaper.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Place the new diaper under the baby.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Have a wipe ready in your hand.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "00:58"
+    }
+  ],
+  "video_length": 128
+}

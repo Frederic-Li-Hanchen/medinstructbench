@@ -1,0 +1,25 @@
+{
+  "sample_id": 64651,
+  "video_id": "0LdiHp4yDNQ",
+  "question": "how to use an instant cold pack?",
+  "segment_start": "00:01",
+  "segment_end": "01:30",
+  "steps_list": [
+    {
+      "step_caption": "Squeeze the cold pack until the inner bag pops.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Shake or rub the cold pack.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Place a cloth between the cold pack and the skin and apply it to the injured area.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "01:30"
+    }
+  ],
+  "video_length": 94
+}

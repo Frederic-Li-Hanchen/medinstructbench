@@ -1,0 +1,25 @@
+{
+  "sample_id": 2950,
+  "video_id": "42ULjmcc-E4",
+  "question": "how to operate the buckle and windlass mechanisms of a SAM extremity tourniquet?",
+  "segment_start": "00:32",
+  "segment_end": "01:12",
+  "steps_list": [
+    {
+      "step_caption": "Unlock the buckle by pushing up and releasing the tab.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Locate the time stamp and examine the back plate of the tourniquet.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Secure the strap and observe how the metal windlass tightens the mechanism.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:12"
+    }
+  ],
+  "video_length": 439
+}

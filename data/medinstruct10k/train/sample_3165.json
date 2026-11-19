@@ -1,0 +1,25 @@
+{
+  "sample_id": 3165,
+  "video_id": "F49-ESmbCuY",
+  "question": "how to perform a clinical examination of the hands?",
+  "segment_start": "00:57",
+  "segment_end": "01:06",
+  "steps_list": [
+    {
+      "step_caption": "Inspect the patient's hands and arms.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Inspect the patient's nails.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Ask the patient if they have any pain in their hands.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:06"
+    }
+  ],
+  "video_length": 584
+}

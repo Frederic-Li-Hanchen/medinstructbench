@@ -1,0 +1,32 @@
+{
+  "sample_id": 2547,
+  "question": "How to remove pain and aches using a tennis ball?",
+  "video_id": "nBhV9vA9jhc",
+  "segment_start": "00:47",
+  "segment_end": "00:53",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Roll the sole of your foot over a tennis ball.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Sit on the floor and roll your calf over the tennis ball.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Roll the outer thigh (IT band) over the tennis ball.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Sit on the tennis ball and roll your glutes over it.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:53"
+    }
+  ],
+  "video_length": 143
+}

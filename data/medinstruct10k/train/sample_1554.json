@@ -1,0 +1,45 @@
+{
+  "sample_id": 1554,
+  "video_id": "_XLFS_-BAvQ",
+  "question": "how to fill a vaginal applicator syringe from a medication syringe",
+  "segment_start": "00:13",
+  "segment_end": "01:51",
+  "steps_list": [
+    {
+      "step_caption": "Remove the cap from the medication syringe",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Lock the adapter into the medication syringe",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Remove the plunger from the small syringe",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Insert the small syringe into the adapter and fill it with medication",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Replace the plunger and push the medication back into the medication syringe",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Push the plunger to the desired dosage line",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Remove the small syringe from the adapter",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:51"
+    }
+  ],
+  "video_length": 144
+}

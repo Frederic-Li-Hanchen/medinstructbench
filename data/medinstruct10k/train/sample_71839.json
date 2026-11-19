@@ -1,0 +1,30 @@
+{
+  "sample_id": 71839,
+  "video_id": "s6cLMl6D1kY",
+  "question": "how to handle a 24-hour urine collection container",
+  "segment_start": "01:57",
+  "segment_end": "03:12",
+  "steps_list": [
+    {
+      "step_caption": "Keep the bottle standing upright to prevent contact with the preservative.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Do not urinate directly into the bottle and avoid rinsing it.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Observe the red label on the cap indicating the corrosive nature of the contents.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Carefully fill and securely recap the bottle evenly, keeping it away from children.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "03:12"
+    }
+  ],
+  "video_length": 236
+}

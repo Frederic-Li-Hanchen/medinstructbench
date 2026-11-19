@@ -1,0 +1,27 @@
+{
+  "sample_id": 267,
+  "question": "How can I massage my ear lobes for eustachian tubes draining?",
+  "video_id": "1-SZ1r1dnho",
+  "segment_start": "00:51",
+  "segment_end": "01:55",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Grasp your whole lower ear, not just the tip of the earlobe, with your fingers on both sides.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Massage the lower ears with continuous circular motions, working through any tenderness.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Pinch the earlobes and roll them between your fingers.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:55"
+    }
+  ],
+  "video_length": 614
+}

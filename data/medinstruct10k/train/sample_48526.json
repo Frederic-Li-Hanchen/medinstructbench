@@ -1,0 +1,25 @@
+{
+  "sample_id": 48526,
+  "video_id": "8YXglW9kvH4",
+  "question": "how to perform a single-leg knee-to-chest stretch?",
+  "segment_start": "14:52",
+  "segment_end": "15:16",
+  "steps_list": [
+    {
+      "step_caption": "Hold the knee-to-chest stretch on one side.",
+      "step_caption_start": "14:52",
+      "step_caption_end": "14:58"
+    },
+    {
+      "step_caption": "Switch legs by pulling the opposite knee to your chest.",
+      "step_caption_start": "14:58",
+      "step_caption_end": "15:02"
+    },
+    {
+      "step_caption": "Hold the knee-to-chest stretch on the other side.",
+      "step_caption_start": "15:02",
+      "step_caption_end": "15:16"
+    }
+  ],
+  "video_length": 1139
+}

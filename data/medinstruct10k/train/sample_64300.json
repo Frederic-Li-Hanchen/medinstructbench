@@ -1,0 +1,25 @@
+{
+  "sample_id": 64300,
+  "video_id": "qwnvjQCpU1k",
+  "question": "how to perform mouth-to-mouth rescue breathing?",
+  "segment_start": "12:49",
+  "segment_end": "13:32",
+  "steps_list": [
+    {
+      "step_caption": "Tilt the victim's head back and lift their jaw.",
+      "step_caption_start": "12:49",
+      "step_caption_end": "12:57"
+    },
+    {
+      "step_caption": "Pinch the nostrils together to prevent air leakage.",
+      "step_caption_start": "12:57",
+      "step_caption_end": "13:05"
+    },
+    {
+      "step_caption": "Breathe deeply into the victim's mouth and watch for their chest to rise.",
+      "step_caption_start": "13:05",
+      "step_caption_end": "13:32"
+    }
+  ],
+  "video_length": 1298
+}

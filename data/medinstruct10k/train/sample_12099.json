@@ -1,0 +1,20 @@
+{
+  "sample_id": 12099,
+  "video_id": "zKRib8of1SA",
+  "question": "how to perform chest compressions during CPR?",
+  "segment_start": "02:40",
+  "segment_end": "02:47",
+  "steps_list": [
+    {
+      "step_caption": "Position hands on the center of the chest.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:47"
+    }
+  ],
+  "video_length": 205
+}

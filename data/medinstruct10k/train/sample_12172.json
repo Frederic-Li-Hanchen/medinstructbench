@@ -1,0 +1,20 @@
+{
+  "sample_id": 12172,
+  "video_id": "Tqf6QI3ZWwk",
+  "question": "how to apply the second AED electrode pad during continuous CPR?",
+  "segment_start": "01:48",
+  "segment_end": "02:01",
+  "steps_list": [
+    {
+      "step_caption": "Peel the second AED pad off the blue plastic backing.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Slide the pad under the hands of the person performing CPR and apply it firmly to the patient's side.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:01"
+    }
+  ],
+  "video_length": 223
+}

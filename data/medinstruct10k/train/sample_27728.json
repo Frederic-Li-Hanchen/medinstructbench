@@ -1,0 +1,30 @@
+{
+  "sample_id": 27728,
+  "video_id": "BQNNOh8c8ks",
+  "question": "how to give chest compressions?",
+  "segment_start": "00:35",
+  "segment_end": "01:15",
+  "steps_list": [
+    {
+      "step_caption": "Kneel down beside the casualty's chest.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Place one hand in the center of the chest and the heel of the other hand on top, interlocking your fingers.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Lean over the casualty with straight arms, press down 5-6cm, and release the pressure.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Give 30 chest compressions at a rate of 100-120 beats per minute.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:15"
+    }
+  ],
+  "video_length": 235
+}

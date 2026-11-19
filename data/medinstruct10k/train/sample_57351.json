@@ -1,0 +1,25 @@
+{
+  "sample_id": 57351,
+  "video_id": "NQMsylFA9g4",
+  "question": "how to check if someone is breathing properly?",
+  "segment_start": "01:22",
+  "segment_end": "02:19",
+  "steps_list": [
+    {
+      "step_caption": "Shout at the person to check for a response.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Observe the person's chest to see if they are breathing.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Call 911 if the person is unresponsive and not breathing.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:19"
+    }
+  ],
+  "video_length": 179
+}

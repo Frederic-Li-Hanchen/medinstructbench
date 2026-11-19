@@ -1,0 +1,30 @@
+{
+  "sample_id": 49360,
+  "video_id": "iOLgJCJIbZ8",
+  "question": "how to observe the pathway of the bar?",
+  "segment_start": "07:08",
+  "segment_end": "07:43",
+  "steps_list": [
+    {
+      "step_caption": "Get in the initial position to start the workout.",
+      "step_caption_start": "07:08",
+      "step_caption_end": "07:16"
+    },
+    {
+      "step_caption": "Start doing the exercise.",
+      "step_caption_start": "07:16",
+      "step_caption_end": "07:23"
+    },
+    {
+      "step_caption": "Keep observing the pathway of the bar.",
+      "step_caption_start": "07:23",
+      "step_caption_end": "07:35"
+    },
+    {
+      "step_caption": "Keep doing the exercise with proper posture.",
+      "step_caption_start": "07:35",
+      "step_caption_end": "07:43"
+    }
+  ],
+  "video_length": 681
+}

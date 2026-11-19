@@ -1,0 +1,35 @@
+{
+  "sample_id": 60215,
+  "video_id": "3AfZJ3hUcA0",
+  "question": "how to use a coude catheter?",
+  "segment_start": "03:18",
+  "segment_end": "05:32",
+  "steps_list": [
+    {
+      "step_caption": "Pull the catheter out of the pouch using the blue no touch sleeve.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "Identify the indicator line on the funnel to ensure the coude tip is facing upward.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "04:11"
+    },
+    {
+      "step_caption": "Draw the blue no touch sleeve forward and grasp the funnel.",
+      "step_caption_start": "04:11",
+      "step_caption_end": "04:36"
+    },
+    {
+      "step_caption": "Insert the catheter into the urethra while keeping the indicator line facing upward.",
+      "step_caption_start": "04:36",
+      "step_caption_end": "04:54"
+    },
+    {
+      "step_caption": "Pull the catheter out slowly when the urine flow is complete.",
+      "step_caption_start": "04:54",
+      "step_caption_end": "05:32"
+    }
+  ],
+  "video_length": 342
+}

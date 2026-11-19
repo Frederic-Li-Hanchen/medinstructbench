@@ -1,0 +1,35 @@
+{
+  "sample_id": 8033,
+  "video_id": "aO0xyXRPyCE",
+  "question": "how to go up stairs while seated and stand up with crutches",
+  "segment_start": "05:44",
+  "segment_end": "06:18",
+  "steps_list": [
+    {
+      "step_caption": "Place your hands on the stair above the one you are sitting on.",
+      "step_caption_start": "05:44",
+      "step_caption_end": "05:50"
+    },
+    {
+      "step_caption": "Put your weight on your hands and uninjured leg.",
+      "step_caption_start": "05:50",
+      "step_caption_end": "05:53"
+    },
+    {
+      "step_caption": "Move up the stairs.",
+      "step_caption_start": "05:53",
+      "step_caption_end": "05:59"
+    },
+    {
+      "step_caption": "Slide onto a small bench or stool at the top of the stairs.",
+      "step_caption_start": "05:59",
+      "step_caption_end": "06:07"
+    },
+    {
+      "step_caption": "Stand up using the handrail and crutches.",
+      "step_caption_start": "06:07",
+      "step_caption_end": "06:18"
+    }
+  ],
+  "video_length": 430
+}

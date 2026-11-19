@@ -1,0 +1,30 @@
+{
+  "sample_id": 65185,
+  "video_id": "UZNwhN2ZQI4",
+  "question": "how to prepare a sterile field?",
+  "segment_start": "01:05",
+  "segment_end": "01:32",
+  "steps_list": [
+    {
+      "step_caption": "Perform any necessary perineal care, wash your hands, and raise the bed to a comfortable working height.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Ensure that the patient is positioned to lie as flat as they can comfortably tolerate.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Confirm that the bedside table is clean, dry, and positioned at waist height.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Open the sterile kit on the bedside table and pull back the patient's blanket.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:32"
+    }
+  ],
+  "video_length": 598
+}

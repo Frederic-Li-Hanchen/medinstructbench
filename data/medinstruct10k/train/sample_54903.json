@@ -1,0 +1,35 @@
+{
+  "sample_id": 54903,
+  "video_id": "hue_HkIpxKU",
+  "question": "how to prepare for an insulin injection?",
+  "segment_start": "02:56",
+  "segment_end": "04:45",
+  "steps_list": [
+    {
+      "step_caption": "Gather all necessary supplies, including the insulin pen, alcohol swabs, needle, and a sharps container.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:26"
+    },
+    {
+      "step_caption": "Wash your hands thoroughly with warm water and soap.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:33"
+    },
+    {
+      "step_caption": "Check the insulin pen label for the correct medication and expiration date.",
+      "step_caption_start": "03:33",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Remove the cap from the insulin pen and set it aside.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "03:59"
+    },
+    {
+      "step_caption": "Examine the insulin window to ensure the liquid's appearance matches its expected state.",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:45"
+    }
+  ],
+  "video_length": 752
+}

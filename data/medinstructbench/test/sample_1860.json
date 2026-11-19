@@ -1,0 +1,22 @@
+{
+  "sample_id": 1860,
+  "question": "How to do exercise for hip with injured foot or ankles?",
+  "video_id": "KpQMdt3n3qE",
+  "segment_start": "03:42",
+  "segment_end": "04:18",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back and bend the opposite knee up to brace your low back.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Raise the injured-side leg with the knee straight to flex the hip, repeating 10 to 15 times lying down or standing with a pole for support.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "04:18"
+    }
+  ],
+  "video_length": 597
+}

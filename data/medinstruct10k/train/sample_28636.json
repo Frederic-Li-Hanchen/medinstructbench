@@ -1,0 +1,40 @@
+{
+  "sample_id": 28636,
+  "video_id": "B74iB7VMQeU",
+  "question": "how to measure the blood pressure using a stethoscope?",
+  "segment_start": "01:33",
+  "segment_end": "02:23",
+  "steps_list": [
+    {
+      "step_caption": "Add 30 mm Hg to the pressure reading on the manometer.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Deflate the cuff promptly and completely, and wait for 15 to 30 seconds.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Put the earpieces of the stethoscope into your ears.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Place the bell of the stethoscope over the brachial artery and inflate the cuff rapidly.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Deflate the cuff slowly at a rate of 2 to 3 mm Hg per second to note the systolic pressure.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Continue to lower the pressure slowly until the sounds become muffled and disappear.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:23"
+    }
+  ],
+  "video_length": 396
+}

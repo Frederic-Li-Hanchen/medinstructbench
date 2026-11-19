@@ -1,0 +1,32 @@
+{
+  "sample_id": 1327,
+  "question": "How to treat high hamstring tendinopathy with a bridge exercise?",
+  "video_id": "j0_-jkRbZEs",
+  "segment_start": "08:31",
+  "segment_end": "09:30",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back on the table with your knees bent and feet flat.",
+      "step_caption_start": "08:31",
+      "step_caption_end": "08:50"
+    },
+    {
+      "step_caption": "Lift your hips into a bridge and repeat in sets without increasing pain.",
+      "step_caption_start": "08:50",
+      "step_caption_end": "09:16"
+    },
+    {
+      "step_caption": "Place your feet farther out and perform the bridge to make it harder.",
+      "step_caption_start": "09:16",
+      "step_caption_end": "09:20"
+    },
+    {
+      "step_caption": "Perform a single-leg bridge with one foot on the table.",
+      "step_caption_start": "09:20",
+      "step_caption_end": "09:30"
+    }
+  ],
+  "video_length": 675
+}

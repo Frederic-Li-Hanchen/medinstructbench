@@ -1,0 +1,32 @@
+{
+  "sample_id": 3114,
+  "question": "How to stretch the lower back while hanging?",
+  "video_id": "CmGVHk0Ax4M",
+  "segment_start": "09:23",
+  "segment_end": "11:27",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Grasp a pull-up bar or overhead hanging handles with both hands while standing against the wall.",
+      "step_caption_start": "09:23",
+      "step_caption_end": "09:50"
+    },
+    {
+      "step_caption": "Gently lower your body while holding the handles until you feel traction through the lower back.",
+      "step_caption_start": "09:50",
+      "step_caption_end": "10:01"
+    },
+    {
+      "step_caption": "Perform gentle pelvic tilts while hanging, rounding the back forward and back.",
+      "step_caption_start": "10:01",
+      "step_caption_end": "10:18"
+    },
+    {
+      "step_caption": "Relax into full traction, hanging for about 10 seconds three times.",
+      "step_caption_start": "10:18",
+      "step_caption_end": "11:27"
+    }
+  ],
+  "video_length": 718
+}

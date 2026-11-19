@@ -1,0 +1,30 @@
+{
+  "sample_id": 67069,
+  "video_id": "evD9cklswwc",
+  "question": "how to redress a wound using sterile gloves?",
+  "segment_start": "06:17",
+  "segment_end": "08:11",
+  "steps_list": [
+    {
+      "step_caption": "Remove the used gloves.",
+      "step_caption_start": "06:17",
+      "step_caption_end": "06:25"
+    },
+    {
+      "step_caption": "Decontaminate hands with a hand rub.",
+      "step_caption_start": "06:25",
+      "step_caption_end": "06:39"
+    },
+    {
+      "step_caption": "Put on sterile gloves.",
+      "step_caption_start": "06:39",
+      "step_caption_end": "06:58"
+    },
+    {
+      "step_caption": "Redress the wound.",
+      "step_caption_start": "06:58",
+      "step_caption_end": "08:11"
+    }
+  ],
+  "video_length": 625
+}

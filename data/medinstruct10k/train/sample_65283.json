@@ -1,0 +1,35 @@
+{
+  "sample_id": 65283,
+  "video_id": "ff7RJe8PogY",
+  "question": "how to use a stethoscope with a tunable diaphragm",
+  "segment_start": "00:09",
+  "segment_end": "02:13",
+  "steps_list": [
+    {
+      "step_caption": "Inspect the single-sided design of the stethoscope chest piece.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Identify the tunable diaphragm used to detect various sound frequencies.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Apply light pressure to the chest piece to hear low-frequency sounds.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Apply firm pressure to the chest piece to hear high-frequency sounds.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Observe how the tunable diaphragm eliminates the need to flip a traditional two-sided chest piece.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "02:13"
+    }
+  ],
+  "video_length": 602
+}

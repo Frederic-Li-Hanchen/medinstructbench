@@ -1,0 +1,25 @@
+{
+  "sample_id": 20221,
+  "video_id": "Cw1UeIkQ7bg",
+  "question": "how to perform hands-only cpr?",
+  "segment_start": "00:09",
+  "segment_end": "00:58",
+  "steps_list": [
+    {
+      "step_caption": "Call your emergency response number.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Put the heel of one hand in the center of the chest and place your other hand on top of it.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Push hard and fast in the center of the chest.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:58"
+    }
+  ],
+  "video_length": 71
+}

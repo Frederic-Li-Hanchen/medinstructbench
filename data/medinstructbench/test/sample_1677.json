@@ -1,0 +1,27 @@
+{
+  "sample_id": 1677,
+  "question": "How can I relax neck pain trigger points using a ball?",
+  "video_id": "PPdAIKwXe-Q",
+  "segment_start": "07:51",
+  "segment_end": "09:40",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Locate the trigger point in the levator scapulae with a racquetball, tennis ball or firmer ball while seated.",
+      "step_caption_start": "07:51",
+      "step_caption_end": "08:34"
+    },
+    {
+      "step_caption": "Push the ball down firmly into the trigger point with your hand.",
+      "step_caption_start": "08:34",
+      "step_caption_end": "08:43"
+    },
+    {
+      "step_caption": "Move the ball slightly to find the most tender spot and hold the pressure for about 10 seconds up to a minute, then relax.",
+      "step_caption_start": "08:43",
+      "step_caption_end": "09:40"
+    }
+  ],
+  "video_length": 596
+}

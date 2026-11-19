@@ -1,0 +1,25 @@
+{
+  "sample_id": 60240,
+  "video_id": "utq8E5OFVSg",
+  "question": "how to make coffee enemas?",
+  "segment_start": "11:11",
+  "segment_end": "11:37",
+  "steps_list": [
+    {
+      "step_caption": "Finish and rinse the pot",
+      "step_caption_start": "11:11",
+      "step_caption_end": "11:19"
+    },
+    {
+      "step_caption": "Measure half a liter of coffee",
+      "step_caption_start": "11:19",
+      "step_caption_end": "11:27"
+    },
+    {
+      "step_caption": "Fill the coffee up to a liter with water",
+      "step_caption_start": "11:27",
+      "step_caption_end": "11:37"
+    }
+  ],
+  "video_length": 1262
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 67208,
+  "video_id": "KtFiMMl6laU",
+  "question": "how to go up and down stairs with crutches?",
+  "segment_start": "04:05",
+  "segment_end": "04:51",
+  "steps_list": [
+    {
+      "step_caption": "Go down the stairs using crutches.",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:23"
+    },
+    {
+      "step_caption": "Go upstairs using the handrail and crutches.",
+      "step_caption_start": "04:23",
+      "step_caption_end": "04:34"
+    },
+    {
+      "step_caption": "Go downstairs using the handrail and crutches.",
+      "step_caption_start": "04:34",
+      "step_caption_end": "04:44"
+    },
+    {
+      "step_caption": "Sit on the lower step to go upstairs.",
+      "step_caption_start": "04:44",
+      "step_caption_end": "04:51"
+    }
+  ],
+  "video_length": 407
+}

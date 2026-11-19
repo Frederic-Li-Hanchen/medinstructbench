@@ -1,0 +1,32 @@
+{
+  "sample_id": 414,
+  "question": "How one can do cat cows breathing exercises that relax the body?",
+  "video_id": "vBm0H8Z48c8",
+  "segment_start": "13:35",
+  "segment_end": "15:04",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Come up onto all fours into a quadruped position.",
+      "step_caption_start": "13:35",
+      "step_caption_end": "13:39"
+    },
+    {
+      "step_caption": "Perform cat-cow, inhaling as you drop into cow and exhaling as you round up into cat.",
+      "step_caption_start": "13:39",
+      "step_caption_end": "14:26"
+    },
+    {
+      "step_caption": "Align your hands under your shoulders and keep your feet flat and straight.",
+      "step_caption_start": "14:26",
+      "step_caption_end": "14:33"
+    },
+    {
+      "step_caption": "Resume the cat-cow cycles with breathing.",
+      "step_caption_start": "14:33",
+      "step_caption_end": "15:04"
+    }
+  ],
+  "video_length": 1112
+}

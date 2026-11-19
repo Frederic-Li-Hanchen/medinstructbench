@@ -1,0 +1,35 @@
+{
+  "sample_id": 5751,
+  "video_id": "I9cOMFN4Vso",
+  "question": "how to make an arm sling?",
+  "segment_start": "00:12",
+  "segment_end": "01:51",
+  "steps_list": [
+    {
+      "step_caption": "Make sure the patient is seated.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Make a knot at the point of the bandage.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Once the pocket is made, tie the bandage behind the neck.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Use gauze as padding behind the knot on the neck.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Use a second wrap to hold the arm securely in place.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:51"
+    }
+  ],
+  "video_length": 112
+}

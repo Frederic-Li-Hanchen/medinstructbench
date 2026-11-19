@@ -1,0 +1,20 @@
+{
+  "sample_id": 1291,
+  "video_id": "CQyUQHwkqlU",
+  "question": "how to select a towel and cold pack for cryotherapy",
+  "segment_start": "00:37",
+  "segment_end": "00:54",
+  "steps_list": [
+    {
+      "step_caption": "Select a thin towel",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Select a cold pack",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:54"
+    }
+  ],
+  "video_length": 466
+}

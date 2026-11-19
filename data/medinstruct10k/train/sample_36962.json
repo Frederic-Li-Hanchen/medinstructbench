@@ -1,0 +1,25 @@
+{
+  "sample_id": 36962,
+  "video_id": "vxNtDF8ucDE",
+  "question": "how to prepare a coffee enema",
+  "segment_start": "00:00",
+  "segment_end": "00:28",
+  "steps_list": [
+    {
+      "step_caption": "Place a funnel with a filter inside on top of a jar.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:11"
+    },
+    {
+      "step_caption": "Pour the coffee through the filter.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Place the filter on another jar and pour the rest of the coffee.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:28"
+    }
+  ],
+  "video_length": 84
+}

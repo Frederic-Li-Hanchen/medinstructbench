@@ -1,0 +1,20 @@
+{
+  "sample_id": 64242,
+  "video_id": "_ljCPMysSIc",
+  "question": "how to pat dry a wound with a cloth?",
+  "segment_start": "04:23",
+  "segment_end": "04:49",
+  "steps_list": [
+    {
+      "step_caption": "Fold the cloth.",
+      "step_caption_start": "04:23",
+      "step_caption_end": "04:34"
+    },
+    {
+      "step_caption": "Pat the wound dry.",
+      "step_caption_start": "04:34",
+      "step_caption_end": "04:49"
+    }
+  ],
+  "video_length": 478
+}

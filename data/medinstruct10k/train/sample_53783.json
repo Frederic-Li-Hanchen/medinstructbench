@@ -1,0 +1,25 @@
+{
+  "sample_id": 53783,
+  "video_id": "Xg3QGDlRzXg",
+  "question": "how to perform a knee and hip mobilization for leg length correction?",
+  "segment_start": "02:06",
+  "segment_end": "02:17",
+  "steps_list": [
+    {
+      "step_caption": "Bend the knee on the short leg side.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Let the leg fall to the side.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Straighten the leg, then repeat the process.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:17"
+    }
+  ],
+  "video_length": 305
+}

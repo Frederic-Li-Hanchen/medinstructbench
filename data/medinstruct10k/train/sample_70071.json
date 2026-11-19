@@ -1,0 +1,35 @@
+{
+  "sample_id": 70071,
+  "video_id": "OEzBQlyRpRI",
+  "question": "how to treat an infant with a foreign body?",
+  "segment_start": "00:14",
+  "segment_end": "00:52",
+  "steps_list": [
+    {
+      "step_caption": "Kneel or sit with the infant in your lap.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Hold the infant face down, supporting their head and jaw.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Deliver five forceful back blows between the infant's shoulder blades.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Place your free hand on the infant's back to support the back of their head.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Support the back of the infant's head and turn them face up as a unit.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:52"
+    }
+  ],
+  "video_length": 79
+}

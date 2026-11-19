@@ -1,0 +1,35 @@
+{
+  "sample_id": 24468,
+  "video_id": "wqDwMGkBGQs",
+  "question": "how to perform male urinary catheterization",
+  "segment_start": "08:25",
+  "segment_end": "09:13",
+  "steps_list": [
+    {
+      "step_caption": "Clean the glans penis downwards with a swab and discard it.",
+      "step_caption_start": "08:25",
+      "step_caption_end": "08:32"
+    },
+    {
+      "step_caption": "Clean the tip and around the glans with a second swab and discard it.",
+      "step_caption_start": "08:32",
+      "step_caption_end": "08:40"
+    },
+    {
+      "step_caption": "Clean around the glans with a third swab and discard it.",
+      "step_caption_start": "08:40",
+      "step_caption_end": "08:47"
+    },
+    {
+      "step_caption": "Remove the swab container from the sterile field.",
+      "step_caption_start": "08:47",
+      "step_caption_end": "08:53"
+    },
+    {
+      "step_caption": "Insert the straight catheter into the urethra.",
+      "step_caption_start": "08:53",
+      "step_caption_end": "09:13"
+    }
+  ],
+  "video_length": 861
+}

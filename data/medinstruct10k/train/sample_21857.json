@@ -1,0 +1,25 @@
+{
+  "sample_id": 21857,
+  "video_id": "cHmdBMJe1Pg",
+  "question": "how to remove the needle from the pen?",
+  "segment_start": "05:47",
+  "segment_end": "06:02",
+  "steps_list": [
+    {
+      "step_caption": "Hold the needle cap",
+      "step_caption_start": "05:47",
+      "step_caption_end": "05:54"
+    },
+    {
+      "step_caption": "Twist the needle cap to remove the needle from the pen",
+      "step_caption_start": "05:54",
+      "step_caption_end": "05:59"
+    },
+    {
+      "step_caption": "Put the pen cap back on",
+      "step_caption_start": "05:59",
+      "step_caption_end": "06:02"
+    }
+  ],
+  "video_length": 458
+}

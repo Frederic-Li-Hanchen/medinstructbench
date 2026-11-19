@@ -1,0 +1,30 @@
+{
+  "sample_id": 66192,
+  "video_id": "exGe5O86yaA",
+  "question": "how to put on and remove a gown and gloves?",
+  "segment_start": "00:28",
+  "segment_end": "03:11",
+  "steps_list": [
+    {
+      "step_caption": "Put on the gown and tie it securely.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Put on gloves, ensuring they cover the cuffs of the gown.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Remove the gloves by pinching and sliding fingers under the cuffs.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Untie the gown at the neck and back to begin removal.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "03:11"
+    }
+  ],
+  "video_length": 292
+}

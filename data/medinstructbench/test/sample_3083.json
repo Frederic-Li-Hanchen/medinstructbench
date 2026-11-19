@@ -1,0 +1,37 @@
+{
+  "sample_id": 3083,
+  "question": "How to sleep on your injured shoulder for pain relief from shoulder bursitis?",
+  "video_id": "m9ml29HVKH4",
+  "segment_start": "07:18",
+  "segment_end": "08:02",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Place a pillow on the bed where your rib cage will rest below the painful shoulder.",
+      "step_caption_start": "07:18",
+      "step_caption_end": "07:32"
+    },
+    {
+      "step_caption": "Lie on the painful shoulder with the pillow under the ribs so it creates a gap under the shoulder.",
+      "step_caption_start": "07:32",
+      "step_caption_end": "07:44"
+    },
+    {
+      "step_caption": "Support the head with extra pillows, about two under the head and one under the ribs.",
+      "step_caption_start": "07:44",
+      "step_caption_end": "07:51"
+    },
+    {
+      "step_caption": "Lean back slightly while lying on the side.",
+      "step_caption_start": "07:51",
+      "step_caption_end": "07:55"
+    },
+    {
+      "step_caption": "Place a pillow behind your back to stop you from rolling over.",
+      "step_caption_start": "07:55",
+      "step_caption_end": "08:02"
+    }
+  ],
+  "video_length": 731
+}

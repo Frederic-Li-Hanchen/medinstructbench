@@ -1,0 +1,30 @@
+{
+  "sample_id": 12883,
+  "video_id": "EYs2xR-e3To",
+  "question": "how to perform a bolus feeding using a syringe and a feeding tube?",
+  "segment_start": "00:56",
+  "segment_end": "01:51",
+  "steps_list": [
+    {
+      "step_caption": "Flush the feeding tube with water.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Pour the prescribed amount of formula into the syringe.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Hold the syringe to allow the formula to slowly infuse.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Follow up with a water flush once the syringe is almost empty.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:51"
+    }
+  ],
+  "video_length": 149
+}

@@ -1,0 +1,42 @@
+{
+  "sample_id": 1254,
+  "question": "How to use an asthma inhaler?",
+  "video_id": "3C01Cqd1mHs",
+  "segment_start": "00:48",
+  "segment_end": "01:03",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Exhale fully before using the inhaler.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Place the spacer mouthpiece in your mouth and close your lips gently around it.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Press the inhaler to release one spray into the spacer.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Breathe in slowly and deeply through the spacer.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Remove the spacer and hold your breath for 10 seconds.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Repeat the puffs as many times as prescribed by your doctor.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:03"
+    }
+  ],
+  "video_length": 111
+}

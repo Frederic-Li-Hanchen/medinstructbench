@@ -1,0 +1,42 @@
+{
+  "sample_id": 1605,
+  "question": "How can i strengthen my neck using moderate force?",
+  "video_id": "Hk5-7RFSsR0",
+  "segment_start": "05:00",
+  "segment_end": "05:40",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place your hands behind your head and push your head backward into them, holding isometrically without moving your head.",
+      "step_caption_start": "05:00",
+      "step_caption_end": "05:17"
+    },
+    {
+      "step_caption": "Place your hand on the right side of your head and push to the right, holding isometrically.",
+      "step_caption_start": "05:17",
+      "step_caption_end": "05:21"
+    },
+    {
+      "step_caption": "Place your hand on the left side of your head and push to the left, holding isometrically.",
+      "step_caption_start": "05:21",
+      "step_caption_end": "05:23"
+    },
+    {
+      "step_caption": "Place your hands on your forehead and push forward, holding isometrically while looking straight ahead.",
+      "step_caption_start": "05:23",
+      "step_caption_end": "05:29"
+    },
+    {
+      "step_caption": "Place your hands behind your head again and push backward, holding isometrically.",
+      "step_caption_start": "05:29",
+      "step_caption_end": "05:33"
+    },
+    {
+      "step_caption": "Place your hand on the right side of your head and push to the right with moderate force.",
+      "step_caption_start": "05:33",
+      "step_caption_end": "05:40"
+    }
+  ],
+  "video_length": 357
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 4878,
+  "video_id": "_awYxceZjds",
+  "question": "how to perform nasal irrigation?",
+  "segment_start": "00:24",
+  "segment_end": "00:42",
+  "steps_list": [
+    {
+      "step_caption": "Insert the bottle into one nostril and squeeze gently to push the solution through.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Breathe through your mouth to facilitate the flow and prevent swallowing.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Tilt the bottle higher to maintain a continuous flow as the water level drops.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:42"
+    }
+  ],
+  "video_length": 96
+}

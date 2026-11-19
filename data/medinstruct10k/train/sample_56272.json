@@ -1,0 +1,25 @@
+{
+  "sample_id": 56272,
+  "video_id": "baKKZD4Izt8",
+  "question": "how to identify dental plaque using a disclosing tablet?",
+  "segment_start": "02:02",
+  "segment_end": "04:38",
+  "steps_list": [
+    {
+      "step_caption": "Take a disclosing tablet out of its packaging and place it in your mouth.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Chew the tablet and lick it around all your teeth with your tongue.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "03:16"
+    },
+    {
+      "step_caption": "Check your teeth to identify the plaque that has been stained by the tablet.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "04:38"
+    }
+  ],
+  "video_length": 278
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 54946,
+  "video_id": "0P4P4C3hjA0",
+  "question": "how to treat a puncture wound?",
+  "segment_start": "00:38",
+  "segment_end": "01:19",
+  "steps_list": [
+    {
+      "step_caption": "Cleanse the affected area with distilled water to remove contaminants and reveal the puncture site.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Gently squeeze the skin with tweezers or hemostats to encourage bleeding and flush the puncture wound.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:19"
+    }
+  ],
+  "video_length": 118
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 2848,
+  "video_id": "Zt75GIek-JA",
+  "question": "how to record the time you place the tourniquet?",
+  "segment_start": "00:22",
+  "segment_end": "00:46",
+  "steps_list": [
+    {
+      "step_caption": "Announce the time the tourniquet was applied.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Document the time on the medical sheet.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:46"
+    }
+  ],
+  "video_length": 91
+}

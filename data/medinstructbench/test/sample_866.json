@@ -1,0 +1,47 @@
+{
+  "sample_id": 866,
+  "question": "How to check the lymph nodes under the armpits?",
+  "video_id": "L4KexZZAdyA",
+  "segment_start": "03:43",
+  "segment_end": "04:37",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Use the flats of your fingers and keep the left shoulder relaxed.",
+      "step_caption_start": "03:43",
+      "step_caption_end": "03:53"
+    },
+    {
+      "step_caption": "Place your left hand on your hip.",
+      "step_caption_start": "03:53",
+      "step_caption_end": "03:58"
+    },
+    {
+      "step_caption": "Place your fingers into your left armpit.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:01"
+    },
+    {
+      "step_caption": "Press your fingers up into the armpit towards your shoulder.",
+      "step_caption_start": "04:01",
+      "step_caption_end": "04:07"
+    },
+    {
+      "step_caption": "Roll your fingers down towards the rib cage, feeling in circular motions.",
+      "step_caption_start": "04:07",
+      "step_caption_end": "04:17"
+    },
+    {
+      "step_caption": "Press down with your thumb and feel the tissue between your fingers and thumb.",
+      "step_caption_start": "04:17",
+      "step_caption_end": "04:28"
+    },
+    {
+      "step_caption": "Move your hand up to the top of the arm and feel underneath.",
+      "step_caption_start": "04:28",
+      "step_caption_end": "04:37"
+    }
+  ],
+  "video_length": 323
+}

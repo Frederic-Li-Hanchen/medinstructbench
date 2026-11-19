@@ -1,0 +1,30 @@
+{
+  "sample_id": 63701,
+  "video_id": "eccr_gAGI8A",
+  "question": "how to treat a sore eye with a cloth?",
+  "segment_start": "01:06",
+  "segment_end": "01:37",
+  "steps_list": [
+    {
+      "step_caption": "Transfer the wet flax seeds to a clean cloth to form a compress.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Apply the flaxseed compress to the infected eye for pain relief.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Mix one teaspoon of baking soda into a cup of water to prepare an eye wash.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Wash the infected eye with the baking soda solution.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:37"
+    }
+  ],
+  "video_length": 109
+}

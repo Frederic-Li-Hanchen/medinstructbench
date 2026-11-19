@@ -1,0 +1,57 @@
+{
+  "sample_id": 2786,
+  "question": "How to do wall push exercise to strengthen the buttock?",
+  "video_id": "CEgMHaXGhmQ",
+  "segment_start": "03:43",
+  "segment_end": "05:06",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Stand next to a wall with your body spaced slightly away from it.",
+      "step_caption_start": "03:43",
+      "step_caption_end": "03:48"
+    },
+    {
+      "step_caption": "Place the arm closest to the wall firmly against the wall to anchor yourself.",
+      "step_caption_start": "03:48",
+      "step_caption_end": "03:59"
+    },
+    {
+      "step_caption": "Lift the leg nearest the wall until the thigh is parallel with the floor.",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:07"
+    },
+    {
+      "step_caption": "Drive the knee into the wall and hold for about 15 seconds.",
+      "step_caption_start": "04:07",
+      "step_caption_end": "04:36"
+    },
+    {
+      "step_caption": "Relax and repeat the knee press up to five times.",
+      "step_caption_start": "04:36",
+      "step_caption_end": "04:42"
+    },
+    {
+      "step_caption": "Raise the knee higher so it is above the hip.",
+      "step_caption_start": "04:42",
+      "step_caption_end": "04:49"
+    },
+    {
+      "step_caption": "Press the raised knee into the wall and hold for 15 seconds.",
+      "step_caption_start": "04:49",
+      "step_caption_end": "04:58"
+    },
+    {
+      "step_caption": "Relax and repeat the raised-knee press up to five times.",
+      "step_caption_start": "04:58",
+      "step_caption_end": "05:02"
+    },
+    {
+      "step_caption": "Switch to the opposite side and repeat the exercise.",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:06"
+    }
+  ],
+  "video_length": 629
+}

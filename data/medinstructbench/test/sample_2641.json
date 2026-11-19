@@ -1,0 +1,32 @@
+{
+  "sample_id": 2641,
+  "question": "How to use vertical loading to check for sports-related injuries?",
+  "video_id": "iDdCZkRonEg",
+  "segment_start": "02:14",
+  "segment_end": "03:01",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Apply vertical loading to the cervical spine to check for disc herniation or nerve root involvement.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Have the patient raise both arms forward and overhead as far as possible (forward flexion).",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Have the patient raise both arms out to the side and overhead (abduction).",
+      "step_caption_start": "02:53",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Have the patient move both arms backward as far as possible (extension).",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:01"
+    }
+  ],
+  "video_length": 546
+}

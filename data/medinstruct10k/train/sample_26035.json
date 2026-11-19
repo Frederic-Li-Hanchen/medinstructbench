@@ -1,0 +1,30 @@
+{
+  "sample_id": 26035,
+  "video_id": "AK5k88zCmB0",
+  "question": "how to measure the height of a crutch?",
+  "segment_start": "00:00",
+  "segment_end": "00:47",
+  "steps_list": [
+    {
+      "step_caption": "Stand next to the patient and have them bend their elbow slightly.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Locate the crease of the wrist to determine the correct handle height.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Adjust the crutch height by clicking the pins up or down.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Have the patient hold the crutch to verify the elbow is slightly bent and shoulder is relaxed.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:47"
+    }
+  ],
+  "video_length": 52
+}

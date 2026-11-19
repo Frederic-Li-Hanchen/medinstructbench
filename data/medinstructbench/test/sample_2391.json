@@ -1,0 +1,22 @@
+{
+  "sample_id": 2391,
+  "question": "How to treat a winged scapula with a serratus punch exercise?",
+  "video_id": "0x67u3QLQnQ",
+  "segment_start": "12:52",
+  "segment_end": "13:35",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Punch forward against the resistance band with arms at a 90-degree angle, then return.",
+      "step_caption_start": "12:52",
+      "step_caption_end": "13:09"
+    },
+    {
+      "step_caption": "Punch upward at an angle toward the ceiling with elbows nearly straight, then lower back down.",
+      "step_caption_start": "13:09",
+      "step_caption_end": "13:35"
+    }
+  ],
+  "video_length": 835
+}

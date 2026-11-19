@@ -1,0 +1,25 @@
+{
+  "sample_id": 27799,
+  "video_id": "wfpQuYeyG78",
+  "question": "how to defibrillate a heart?",
+  "segment_start": "03:35",
+  "segment_end": "04:16",
+  "steps_list": [
+    {
+      "step_caption": "Place the defibrillator pads on the patient's bare chest.",
+      "step_caption_start": "03:35",
+      "step_caption_end": "04:05"
+    },
+    {
+      "step_caption": "Stand clear and do not touch the patient while the AED analyzes the heart rhythm.",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:10"
+    },
+    {
+      "step_caption": "Ensure everyone is clear and press the button to deliver a shock.",
+      "step_caption_start": "04:10",
+      "step_caption_end": "04:16"
+    }
+  ],
+  "video_length": 306
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 53189,
+  "video_id": "EEhYREkE_9I",
+  "question": "how to respond to a suspected cardiac arrest",
+  "segment_start": "02:07",
+  "segment_end": "03:29",
+  "steps_list": [
+    {
+      "step_caption": "Shout for help.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Open the patient's airway and check for signs of life.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Call the arrest team and ask them to bring a resuscitation trolley.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Place the patient flat on a bed or the floor and begin CPR.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:29"
+    }
+  ],
+  "video_length": 475
+}

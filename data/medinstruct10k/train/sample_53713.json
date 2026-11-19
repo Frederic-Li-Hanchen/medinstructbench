@@ -1,0 +1,30 @@
+{
+  "sample_id": 53713,
+  "video_id": "MnlbnmyPm1k",
+  "question": "how to properly apply ear plugs?",
+  "segment_start": "00:10",
+  "segment_end": "00:48",
+  "steps_list": [
+    {
+      "step_caption": "Roll the earplug into a ball.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Place the earplug over the outer ear canal, avoiding any hair.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Cover the outer ear and make the earplug flat.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Press up behind the ear to loosen and remove the earplug.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:48"
+    }
+  ],
+  "video_length": 49
+}

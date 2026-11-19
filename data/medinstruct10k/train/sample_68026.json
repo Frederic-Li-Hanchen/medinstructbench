@@ -1,0 +1,45 @@
+{
+  "sample_id": 68026,
+  "video_id": "OEwSHkwwFno",
+  "question": "how to perform a urinalysis reagent strip test",
+  "segment_start": "04:24",
+  "segment_end": "06:55",
+  "steps_list": [
+    {
+      "step_caption": "Open the urine sample.",
+      "step_caption_start": "04:24",
+      "step_caption_end": "04:31"
+    },
+    {
+      "step_caption": "Retrieve a reagent test strip.",
+      "step_caption_start": "04:31",
+      "step_caption_end": "04:39"
+    },
+    {
+      "step_caption": "Dip the strip in the sample and remove excess.",
+      "step_caption_start": "04:39",
+      "step_caption_end": "04:51"
+    },
+    {
+      "step_caption": "Transfer sample to a tube.",
+      "step_caption_start": "04:51",
+      "step_caption_end": "05:10"
+    },
+    {
+      "step_caption": "Remove and invert the tube.",
+      "step_caption_start": "05:10",
+      "step_caption_end": "05:27"
+    },
+    {
+      "step_caption": "Wait for the results to process.",
+      "step_caption_start": "05:27",
+      "step_caption_end": "05:47"
+    },
+    {
+      "step_caption": "Record the strip results.",
+      "step_caption_start": "05:47",
+      "step_caption_end": "06:55"
+    }
+  ],
+  "video_length": 630
+}

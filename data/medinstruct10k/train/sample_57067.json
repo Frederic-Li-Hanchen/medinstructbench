@@ -1,0 +1,40 @@
+{
+  "sample_id": 57067,
+  "video_id": "4aov64HrR5I",
+  "question": "how to use a pneumatic tourniquet?",
+  "segment_start": "08:01",
+  "segment_end": "09:37",
+  "steps_list": [
+    {
+      "step_caption": "Apply a protective barrier to the extremity",
+      "step_caption_start": "08:01",
+      "step_caption_end": "08:16"
+    },
+    {
+      "step_caption": "Wrap the inflatable cuff securely around the extremity",
+      "step_caption_start": "08:16",
+      "step_caption_end": "08:38"
+    },
+    {
+      "step_caption": "Connect the tubing to the pressure device",
+      "step_caption_start": "08:38",
+      "step_caption_end": "08:54"
+    },
+    {
+      "step_caption": "Exsanguinate the extremity using an Esmarch bandage",
+      "step_caption_start": "08:54",
+      "step_caption_end": "09:11"
+    },
+    {
+      "step_caption": "Inflate the cuff",
+      "step_caption_start": "09:11",
+      "step_caption_end": "09:16"
+    },
+    {
+      "step_caption": "Remove the Esmarch bandage",
+      "step_caption_start": "09:16",
+      "step_caption_end": "09:37"
+    }
+  ],
+  "video_length": 576
+}

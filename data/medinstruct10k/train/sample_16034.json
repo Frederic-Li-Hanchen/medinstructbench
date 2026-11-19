@@ -1,0 +1,30 @@
+{
+  "sample_id": 16034,
+  "video_id": "XqI3VnCODys",
+  "question": "how to measure cervical extension range of motion using dual inclinometers?",
+  "segment_start": "03:57",
+  "segment_end": "05:05",
+  "steps_list": [
+    {
+      "step_caption": "Place one inclinometer on the top of the head and the other on the T1 vertebra.",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:26"
+    },
+    {
+      "step_caption": "Ensure the patient is in a neutral posture looking straight ahead and zero both inclinometers.",
+      "step_caption_start": "04:26",
+      "step_caption_end": "04:39"
+    },
+    {
+      "step_caption": "Instruct the patient to extend their neck backward.",
+      "step_caption_start": "04:39",
+      "step_caption_end": "04:43"
+    },
+    {
+      "step_caption": "Read the measurements from both inclinometers and calculate the difference.",
+      "step_caption_start": "04:43",
+      "step_caption_end": "05:05"
+    }
+  ],
+  "video_length": 305
+}

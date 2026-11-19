@@ -1,0 +1,25 @@
+{
+  "sample_id": 20266,
+  "video_id": "lWh-Uo99dhs",
+  "question": "how to put a face mask on properly?",
+  "segment_start": "02:30",
+  "segment_end": "02:49",
+  "steps_list": [
+    {
+      "step_caption": "Place the face mask over the patient's face, ensuring it does not overhang the chin.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Verify that there are no significant air leaks around the patient's eyes.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Orient the mask correctly by positioning the pointed end over the patient's nose.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:49"
+    }
+  ],
+  "video_length": 588
+}

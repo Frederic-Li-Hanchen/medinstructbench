@@ -1,0 +1,42 @@
+{
+  "sample_id": 2351,
+  "question": "How to do lunges in multiple planes?",
+  "video_id": "XMfZT9Hysnc",
+  "segment_start": "07:49",
+  "segment_end": "08:41",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Step forward with the involved leg into a lunge, keeping the knee in line with the toes and not past them, and repeat 10 times.",
+      "step_caption_start": "07:49",
+      "step_caption_end": "08:07"
+    },
+    {
+      "step_caption": "Lunge in a forward diagonal direction and repeat 10 times.",
+      "step_caption_start": "08:07",
+      "step_caption_end": "08:18"
+    },
+    {
+      "step_caption": "Perform a lunge directly to the side and repeat 10 times.",
+      "step_caption_start": "08:18",
+      "step_caption_end": "08:29"
+    },
+    {
+      "step_caption": "Perform a forward lunge to begin the next set of the cycle.",
+      "step_caption_start": "08:29",
+      "step_caption_end": "08:33"
+    },
+    {
+      "step_caption": "Perform a forward diagonal lunge.",
+      "step_caption_start": "08:33",
+      "step_caption_end": "08:37"
+    },
+    {
+      "step_caption": "Perform a lunge directly to the side.",
+      "step_caption_start": "08:37",
+      "step_caption_end": "08:41"
+    }
+  ],
+  "video_length": 562
+}

@@ -1,0 +1,38 @@
+# Annotations
+
+| Folder | Set | Clips | Steps | Source videos |
+| --- | --- | --- | --- | --- |
+| `medinstructbench/test/` | MedInstructBench (test) | 1,974 | 9,542 | MedVidQA |
+| `medinstruct10k/train/` | MedInstruct10K (training) | 10,441 | 39,796 | HealthVidQA |
+
+One JSON file per question–clip pair, `sample_<sample_id>.json`:
+
+```json
+{
+  "sample_id": 1,
+  "question": "How to perform epley maneuver for vertigo?",
+  "video_id": "lbPbM8018CE",
+  "segment_start": "00:12",
+  "segment_end": "01:48",
+  "tier": "A",
+  "n_annotators": 3,
+  "video_length": 121,
+  "steps_list": [
+    {"step_caption": "Turn the patient's head 45 degrees toward the affected side with 20 degrees of extension.",
+     "step_caption_start": "00:12", "step_caption_end": "00:19"}
+  ]
+}
+```
+
+| Field | Meaning |
+| --- | --- |
+| `sample_id` | Identifier of the question–clip pair; predictions are matched to it. |
+| `question` | Health question answered by the clip. |
+| `video_id` | YouTube ID of the source video. |
+| `segment_start`, `segment_end` | Clip bounds, `MM:SS` in the time of the full video. |
+| `steps_list` | Ground-truth steps in temporal order: imperative caption, start and end (`MM:SS`, video time). |
+| `video_length` | Duration of the full video in seconds (missing for 3 test clips). |
+| `tier` | Test set only: annotation tier, A to D (see the supplementary material, Section B). |
+| `n_annotators` | Test set only: number of human annotations behind the clip. |
+
+The videos themselves are not redistributed.

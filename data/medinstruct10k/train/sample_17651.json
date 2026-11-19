@@ -1,0 +1,25 @@
+{
+  "sample_id": 17651,
+  "video_id": "kamJXc8-mto",
+  "question": "how to remove the earwax from the ear?",
+  "segment_start": "04:18",
+  "segment_end": "04:47",
+  "steps_list": [
+    {
+      "step_caption": "remove the piece of cotton bud with an instrument",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:27"
+    },
+    {
+      "step_caption": "remove the earwax with an instrument",
+      "step_caption_start": "04:27",
+      "step_caption_end": "04:37"
+    },
+    {
+      "step_caption": "remove the last piece of earwax on the left side",
+      "step_caption_start": "04:37",
+      "step_caption_end": "04:47"
+    }
+  ],
+  "video_length": 304
+}

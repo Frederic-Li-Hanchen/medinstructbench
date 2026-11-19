@@ -1,0 +1,32 @@
+{
+  "sample_id": 2293,
+  "question": "How to do hook test for distal biceps tendon rupture?",
+  "video_id": "YsqdHsuLgC4",
+  "segment_start": "01:07",
+  "segment_end": "02:00",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Ask the patient to actively flex their elbow to 90 degrees.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Ask the patient to fully supinate their forearm.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Hook your contralateral index finger under the biceps tendon from the lateral side of the antecubital fossa.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Pull the hooked tendon forward vigorously to test its integrity.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "02:00"
+    }
+  ],
+  "video_length": 142
+}

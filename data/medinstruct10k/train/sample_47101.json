@@ -1,0 +1,30 @@
+{
+  "sample_id": 47101,
+  "video_id": "h6HjPPEvuhQ",
+  "question": "how to apply a cat tourniquet?",
+  "segment_start": "03:27",
+  "segment_end": "03:54",
+  "steps_list": [
+    {
+      "step_caption": "Place the tourniquet a few inches above the wound.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Thread the strap through the first loop on the buckle.",
+      "step_caption_start": "03:37",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Fasten the strap around the arm.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Pull the strap tightly to secure the tourniquet.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "03:54"
+    }
+  ],
+  "video_length": 623
+}

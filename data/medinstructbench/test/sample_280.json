@@ -1,0 +1,27 @@
+{
+  "sample_id": 280,
+  "question": "How to heal tennis elbow using the McKenzie method?",
+  "video_id": "OfMZ3mm-334",
+  "segment_start": "02:52",
+  "segment_end": "03:27",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Press firmly on the tender extensor tendon just below the elbow with the opposite hand.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "While keeping pressure on the tendon, repeatedly lift the wrist up, staying within a range that does not increase the pain.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Progress to massaging the tendon, about 15 minutes every other day or for shorter sessions three times a day.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:27"
+    }
+  ],
+  "video_length": 747
+}

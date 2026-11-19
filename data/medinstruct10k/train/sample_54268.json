@@ -1,0 +1,25 @@
+{
+  "sample_id": 54268,
+  "video_id": "FsrW5seiYG8",
+  "question": "how to fit crutches while standing?",
+  "segment_start": "04:29",
+  "segment_end": "05:18",
+  "steps_list": [
+    {
+      "step_caption": "Have the patient stand up by grabbing onto the crutch with one hand and pushing off the chair with the other hand.",
+      "step_caption_start": "04:29",
+      "step_caption_end": "04:49"
+    },
+    {
+      "step_caption": "Pass one crutch to the other hand.",
+      "step_caption_start": "04:49",
+      "step_caption_end": "05:01"
+    },
+    {
+      "step_caption": "Let go of the handle to see if it lines up with your styloid process.",
+      "step_caption_start": "05:01",
+      "step_caption_end": "05:18"
+    }
+  ],
+  "video_length": 488
+}

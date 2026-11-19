@@ -1,0 +1,27 @@
+{
+  "sample_id": 1234,
+  "question": "How to use pulse oximeters to measure oxygen levels?",
+  "video_id": "Ixxqgg_Q76M",
+  "segment_start": "00:41",
+  "segment_end": "00:51",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Keep the pulse oximeter charged so it is ready to use.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Clip the pulse oximeter onto the patient's fingertip.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Turn on the pulse oximeter by pressing the power button.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:51"
+    }
+  ],
+  "video_length": 287
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 18987,
+  "video_id": "KJPuwSzLW30",
+  "question": "how to apply kinesiology tape to the leg?",
+  "segment_start": "00:17",
+  "segment_end": "02:59",
+  "steps_list": [
+    {
+      "step_caption": "Place the anchor of the first strip",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Apply the first strip",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Apply the second strip",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Apply the third strip",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:59"
+    }
+  ],
+  "video_length": 182
+}

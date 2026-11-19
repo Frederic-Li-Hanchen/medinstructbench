@@ -1,0 +1,30 @@
+{
+  "sample_id": 53275,
+  "video_id": "TyraK2yphlw",
+  "question": "how to cut tissue with a curved scissor?",
+  "segment_start": "08:04",
+  "segment_end": "08:37",
+  "steps_list": [
+    {
+      "step_caption": "Inspect the curved scissor and understand its use for cutting tissues.",
+      "step_caption_start": "08:04",
+      "step_caption_end": "08:19"
+    },
+    {
+      "step_caption": "Identify the incision site on the patient model.",
+      "step_caption_start": "08:19",
+      "step_caption_end": "08:25"
+    },
+    {
+      "step_caption": "Test a straight scissor on the incision to observe the awkward hand angle required.",
+      "step_caption_start": "08:25",
+      "step_caption_end": "08:30"
+    },
+    {
+      "step_caption": "Use a curved scissor to cut the tissue ergonomically while standing comfortably.",
+      "step_caption_start": "08:30",
+      "step_caption_end": "08:37"
+    }
+  ],
+  "video_length": 530
+}

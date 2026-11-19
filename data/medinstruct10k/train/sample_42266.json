@@ -1,0 +1,30 @@
+{
+  "sample_id": 42266,
+  "video_id": "HzcrIGBGUyY",
+  "question": "how to record the plaque on the mesial surfaces of the tooth?",
+  "segment_start": "06:57",
+  "segment_end": "08:28",
+  "steps_list": [
+    {
+      "step_caption": "Record the plaque scores on the lingual surfaces.",
+      "step_caption_start": "06:57",
+      "step_caption_end": "07:36"
+    },
+    {
+      "step_caption": "Examine the plaque on the mesio-buccal, mesio-labial, and mesio-lingual surfaces using a dental explorer.",
+      "step_caption_start": "07:36",
+      "step_caption_end": "08:01"
+    },
+    {
+      "step_caption": "Record the detected plaque on the mesial surfaces in the appropriate section of the charting diagram.",
+      "step_caption_start": "08:01",
+      "step_caption_end": "08:18"
+    },
+    {
+      "step_caption": "Proceed to examine the distal surfaces after the mesial surfaces have been recorded.",
+      "step_caption_start": "08:18",
+      "step_caption_end": "08:28"
+    }
+  ],
+  "video_length": 681
+}

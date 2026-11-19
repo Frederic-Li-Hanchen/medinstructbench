@@ -1,0 +1,30 @@
+{
+  "sample_id": 56897,
+  "video_id": "sANemSYgxAg",
+  "question": "how to remove the tape from the skin?",
+  "segment_start": "00:10",
+  "segment_end": "02:58",
+  "steps_list": [
+    {
+      "step_caption": "Do not pull tape at an angle.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Press a small piece of tape onto the corner, lift slightly, stabilize the skin, and remove the tape low and slow, back over itself, in the direction of hair growth.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Use a medical-grade adhesive remover or moisturizer to soften the adhesive, form a triangle with the tape, apply moisturizer to the leading edge, and slowly peel back.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "If re-taping, remove the moisturizer or use a barrier film to protect the skin before re-applying tape.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:58"
+    }
+  ],
+  "video_length": 180
+}

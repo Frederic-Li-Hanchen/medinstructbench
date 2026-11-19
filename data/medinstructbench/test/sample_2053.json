@@ -1,0 +1,42 @@
+{
+  "sample_id": 2053,
+  "question": "How to know if you have a supraspinatus rotator cuff tear in your shoulder?",
+  "video_id": "ZI5MA0VHRRs",
+  "segment_start": "01:36",
+  "segment_end": "02:24",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Raise your arm straight out in front of you.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Move your arm out to the side.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Position the arm at 90 degrees of elevation, about 30 degrees forward from the side.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Point your thumb up toward the ceiling.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Have a partner try to push your arm down.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Push down on the arm yourself with your other hand and note any pain at the top of the shoulder.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:24"
+    }
+  ],
+  "video_length": 290
+}

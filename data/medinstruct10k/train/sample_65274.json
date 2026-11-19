@@ -1,0 +1,60 @@
+{
+  "sample_id": 65274,
+  "video_id": "-f4zyFhlviU",
+  "question": "how to perform chest compressions in case of cardiac arrest?",
+  "segment_start": "02:25",
+  "segment_end": "05:01",
+  "steps_list": [
+    {
+      "step_caption": "Keep elbows straight and use body weight to compress",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Compress down 5-6cm and allow the chest to recoil fully",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Spend equal time compressing and releasing at a rate of 100-120 per minute",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Perform good quality compressions with minimal interruptions",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Deliver ventilations with a pocket mask",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:32"
+    },
+    {
+      "step_caption": "Continue with chest compressions until a bag valve mask is available",
+      "step_caption_start": "03:32",
+      "step_caption_end": "03:47"
+    },
+    {
+      "step_caption": "Create a seal, open the airway, and deliver two breaths",
+      "step_caption_start": "03:47",
+      "step_caption_end": "03:58"
+    },
+    {
+      "step_caption": "Return to chest compressions if the chest does not rise",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:08"
+    },
+    {
+      "step_caption": "Use an oral airway adjunct",
+      "step_caption_start": "04:08",
+      "step_caption_end": "04:13"
+    },
+    {
+      "step_caption": "Continue CPR at 30 compressions to 2 ventilations",
+      "step_caption_start": "04:13",
+      "step_caption_end": "05:01"
+    }
+  ],
+  "video_length": 300
+}

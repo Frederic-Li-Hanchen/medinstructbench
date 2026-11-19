@@ -1,0 +1,62 @@
+{
+  "sample_id": 1995,
+  "question": "How to do diaphragmatic breathing to increase lung capacity?",
+  "video_id": "5x5BcMUPDdg",
+  "segment_start": "00:25",
+  "segment_end": "01:22",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place your hands on your abdomen.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Breathe in slowly, letting the abdomen expand outward.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Breathe out through pursed lips for twice as long as the inhale.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Take another slow breath in, expanding the abdomen.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Breathe out slowly through pursed lips.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Place your hands over your lower ribs.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Breathe in, expanding the ribs outward.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Breathe out slowly.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Raise your arms overhead while breathing in.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Breathe out slowly while lowering your arms to the sides.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:22"
+    }
+  ],
+  "video_length": 112
+}

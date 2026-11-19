@@ -1,0 +1,20 @@
+{
+  "sample_id": 68140,
+  "video_id": "NVD2wkNgE-o",
+  "question": "how to perform the head-tilt chin-lift maneuver to open the airway",
+  "segment_start": "01:28",
+  "segment_end": "01:53",
+  "steps_list": [
+    {
+      "step_caption": "Put your hand on the individual's forehead and tilt their head back.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Use your index and middle fingers on the lower jaw to lift it up.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:53"
+    }
+  ],
+  "video_length": 159
+}

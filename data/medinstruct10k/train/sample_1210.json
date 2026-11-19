@@ -1,0 +1,25 @@
+{
+  "sample_id": 1210,
+  "video_id": "GCBTqFG2_LA",
+  "question": "how to use an Aquathermia pad (K-pad)?",
+  "segment_start": "02:11",
+  "segment_end": "02:36",
+  "steps_list": [
+    {
+      "step_caption": "Expose the patient's affected area.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Cover the Aquathermia pad with a pillowcase.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Place the covered pad on the affected area.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:36"
+    }
+  ],
+  "video_length": 335
+}

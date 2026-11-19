@@ -1,0 +1,30 @@
+{
+  "sample_id": 11250,
+  "video_id": "OogCOetmvYI",
+  "question": "how to apply tape to the Achilles tendon?",
+  "segment_start": "02:37",
+  "segment_end": "03:36",
+  "steps_list": [
+    {
+      "step_caption": "Spray adhesive over the end of the second strip and allow it to dry.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Ensure the foot is at a 90-degree angle, tear the backing two inches from the end of the third strip, and apply it to the bottom of the heel without stretch.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Stretch the tape 50% along the Achilles tendon and apply the end with no stretch.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Smooth the applied tape to activate the adhesive.",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:36"
+    }
+  ],
+  "video_length": 245
+}

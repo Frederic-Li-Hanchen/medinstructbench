@@ -1,0 +1,30 @@
+{
+  "sample_id": 36912,
+  "video_id": "NOAbLNOvfME",
+  "question": "how to prepare a coffee enema solution in an enema bucket",
+  "segment_start": "00:50",
+  "segment_end": "02:46",
+  "steps_list": [
+    {
+      "step_caption": "Remove the saran wrap and rubber band from the enema bucket",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Pour the coffee into the enema bucket",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Pour distilled water into a measuring cup and add it to the bucket",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Replace the saran wrap and rubber band on the enema bucket",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:46"
+    }
+  ],
+  "video_length": 588
+}

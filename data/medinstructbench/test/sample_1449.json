@@ -1,0 +1,27 @@
+{
+  "sample_id": 1449,
+  "question": "How to get stiff neck pain relief by performing neck stretches?",
+  "video_id": "SGkVwzMvQME",
+  "segment_start": "03:02",
+  "segment_end": "03:22",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Keeping the rest of the body straight, push your chin forward to stretch the throat.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:09"
+    },
+    {
+      "step_caption": "Gently tense your neck muscles and hold for five seconds.",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Push your head backwards with the chin up and hold for five seconds.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:22"
+    }
+  ],
+  "video_length": 405
+}

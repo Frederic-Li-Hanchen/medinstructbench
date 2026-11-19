@@ -1,0 +1,37 @@
+{
+  "sample_id": 3111,
+  "question": "How to stretch while lying down for lower back pain relief?",
+  "video_id": "CmGVHk0Ax4M",
+  "segment_start": "05:23",
+  "segment_end": "06:41",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Lie prone on your stomach, preferably on a carpeted floor rather than a soft bed.",
+      "step_caption_start": "05:23",
+      "step_caption_end": "05:41"
+    },
+    {
+      "step_caption": "Place your hands on the surface about shoulder-width apart.",
+      "step_caption_start": "05:41",
+      "step_caption_end": "05:45"
+    },
+    {
+      "step_caption": "Perform small micro press-ups.",
+      "step_caption_start": "05:45",
+      "step_caption_end": "05:51"
+    },
+    {
+      "step_caption": "Prop yourself up on your elbows to get used to the position.",
+      "step_caption_start": "05:51",
+      "step_caption_end": "05:55"
+    },
+    {
+      "step_caption": "Press up with your arms while keeping your pelvis on the surface, working within the range your back allows.",
+      "step_caption_start": "05:55",
+      "step_caption_end": "06:41"
+    }
+  ],
+  "video_length": 718
+}

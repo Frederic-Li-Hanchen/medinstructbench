@@ -1,0 +1,45 @@
+{
+  "sample_id": 69724,
+  "video_id": "Ga9CEMY5djc",
+  "question": "how to administer glucagon?",
+  "segment_start": "00:04",
+  "segment_end": "01:45",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the glucagon kit and the vial.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:21"
+    },
+    {
+      "step_caption": "Remove the safety cap and expose the needle from the pre-filled syringe.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Inject the saline solution into the vial.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Shake the vial with the syringe attached to reconstitute the glucagon.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Pull back the syringe to the appropriate dose.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Follow the step-by-step visual instructions in the red case.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Administer the glucagon into the thigh muscle.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:45"
+    }
+  ],
+  "video_length": 135
+}

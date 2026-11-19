@@ -1,0 +1,50 @@
+{
+  "sample_id": 55196,
+  "video_id": "elXQXtp0shc",
+  "question": "how to use a nebulizer?",
+  "segment_start": "00:36",
+  "segment_end": "03:45",
+  "steps_list": [
+    {
+      "step_caption": "Connect one end of the connecting tube to the compressor.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Attach the other end of the connecting tube to the bottom of the medication cup.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Assemble the baffle and the cap of the medication cup.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Connect the chosen interface, such as a mask or mouthpiece, to the medication cup.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Locate the power switch and inspect the air filter on the compressor unit.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Open the medication cup, add the prescribed liquid medicine, and securely close it.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Turn on the compressor and ensure aerosols of medicine are being produced.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Hold the mouthpiece securely between the teeth and inhale the mist.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:45"
+    }
+  ],
+  "video_length": 277
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 66791,
+  "video_id": "IKEi2e2tafw",
+  "question": "how to check for responsiveness in an unresponsive infant",
+  "segment_start": "01:13",
+  "segment_end": "01:33",
+  "steps_list": [
+    {
+      "step_caption": "Pick the infant up to check for alertness.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Gently shake the infant.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Rub the infant's face.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:33"
+    }
+  ],
+  "video_length": 316
+}

@@ -1,0 +1,32 @@
+{
+  "sample_id": 1333,
+  "question": "How should you exercise for hip mobility?",
+  "video_id": "KIQ-0FPDXqI",
+  "segment_start": "01:23",
+  "segment_end": "01:49",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand beside a wall for support and bring your knee up toward your chest into full hip flexion.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Keeping the leg straight, swing it out to the side into hip abduction without rotating your torso.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "With the knee bent, rotate the hip around as if stepping over a hurdle.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Bring the leg back behind you as far as you can into hip extension.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:49"
+    }
+  ],
+  "video_length": 236
+}

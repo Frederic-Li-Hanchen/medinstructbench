@@ -1,0 +1,25 @@
+{
+  "sample_id": 65122,
+  "video_id": "LDwEN16LQeY",
+  "question": "how to relieve stress by taking a deep breath?",
+  "segment_start": "01:10",
+  "segment_end": "02:06",
+  "steps_list": [
+    {
+      "step_caption": "Take a deep breath in through your mouth and fill up your lungs.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Hold your breath and tense every muscle in your body for 5 to 10 seconds.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Exhale slowly and relax every muscle in your body.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "02:06"
+    }
+  ],
+  "video_length": 382
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 17654,
+  "video_id": "mcvhzWBHDSE",
+  "question": "how to remove wax and fluid from the ear?",
+  "segment_start": "01:47",
+  "segment_end": "03:20",
+  "steps_list": [
+    {
+      "step_caption": "Warm the liquid to body temperature.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Pull back the ear to open the ear canal.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Dribble a few drops of fluid into the ear canal.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:49"
+    },
+    {
+      "step_caption": "Shake the fluid and wax out of the ear and clean the outside.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "03:20"
+    }
+  ],
+  "video_length": 221
+}

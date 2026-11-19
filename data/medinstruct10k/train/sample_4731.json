@@ -1,0 +1,25 @@
+{
+  "sample_id": 4731,
+  "video_id": "pKHzWNDHAN4",
+  "question": "how to use a neti pot?",
+  "segment_start": "02:00",
+  "segment_end": "02:48",
+  "steps_list": [
+    {
+      "step_caption": "Turn your head sideways.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Put the end of the neti pot in your nostril and pour it through.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Wipe your nose with a cloth.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:48"
+    }
+  ],
+  "video_length": 168
+}

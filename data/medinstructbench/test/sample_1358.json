@@ -1,0 +1,22 @@
+{
+  "sample_id": 1358,
+  "question": "How should you do an empty can test to assess rotator cuff tear?",
+  "video_id": "dvcEKpJB4EA",
+  "segment_start": "01:56",
+  "segment_end": "02:16",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Hold the arm in the empty can position, thumb pointing down, and note whether this reproduces shoulder pain.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Press down on the extended arm with the other hand while resisting with that arm, and note whether this reproduces pain.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:16"
+    }
+  ],
+  "video_length": 535
+}

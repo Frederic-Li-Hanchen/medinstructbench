@@ -1,0 +1,25 @@
+{
+  "sample_id": 65582,
+  "video_id": "0OVd_-nhsyI",
+  "question": "how to perform earwax removal and examine the ear canal with an otoscope",
+  "segment_start": "05:01",
+  "segment_end": "05:52",
+  "steps_list": [
+    {
+      "step_caption": "Use a curette to carefully extract the earwax.",
+      "step_caption_start": "05:01",
+      "step_caption_end": "05:11"
+    },
+    {
+      "step_caption": "Place the extracted earwax on a gauze pad for inspection.",
+      "step_caption_start": "05:11",
+      "step_caption_end": "05:41"
+    },
+    {
+      "step_caption": "Examine the ear canal with an otoscope to ensure clear visibility of the eardrum.",
+      "step_caption_start": "05:41",
+      "step_caption_end": "05:52"
+    }
+  ],
+  "video_length": 512
+}

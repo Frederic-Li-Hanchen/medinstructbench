@@ -1,0 +1,30 @@
+{
+  "sample_id": 65793,
+  "video_id": "9Z5-3dYfU8M",
+  "question": "how to clean your nebulizer kit animalizer pipe?",
+  "segment_start": "03:04",
+  "segment_end": "04:03",
+  "steps_list": [
+    {
+      "step_caption": "Wash the long pipe with water.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Wash the cap of the cup.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Wash the nebulizer cup.",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:40"
+    },
+    {
+      "step_caption": "Wash the pipe component.",
+      "step_caption_start": "03:40",
+      "step_caption_end": "04:03"
+    }
+  ],
+  "video_length": 248
+}

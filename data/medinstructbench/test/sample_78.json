@@ -1,0 +1,42 @@
+{
+  "sample_id": 78,
+  "question": "How to perform wrist movements to regain hand motion after a stroke?",
+  "video_id": "2lVoAaypDkM",
+  "segment_start": "10:20",
+  "segment_end": "10:57",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Rest the forearm on a towel or the table to prepare for wrist flexion and extension.",
+      "step_caption_start": "10:20",
+      "step_caption_end": "10:30"
+    },
+    {
+      "step_caption": "With the thumb pointing up, slide the hand back and forth on the table to flex and extend the wrist.",
+      "step_caption_start": "10:30",
+      "step_caption_end": "10:34"
+    },
+    {
+      "step_caption": "Clasp both hands together on the table and rock the wrists back and forth.",
+      "step_caption_start": "10:34",
+      "step_caption_end": "10:38"
+    },
+    {
+      "step_caption": "Perform the clasped-hand wrist flexion and extension in the air, off the table.",
+      "step_caption_start": "10:38",
+      "step_caption_end": "10:45"
+    },
+    {
+      "step_caption": "Hang the hand palm down over the table edge and move the wrist up and down against gravity.",
+      "step_caption_start": "10:45",
+      "step_caption_end": "10:52"
+    },
+    {
+      "step_caption": "Turn the forearm palm up off the table edge and move the wrist against gravity in the other direction.",
+      "step_caption_start": "10:52",
+      "step_caption_end": "10:57"
+    }
+  ],
+  "video_length": 798
+}

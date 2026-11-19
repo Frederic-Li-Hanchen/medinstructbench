@@ -1,0 +1,22 @@
+{
+  "sample_id": 2721,
+  "question": "How to locate and examine the pre and post auricular lymph nodes?",
+  "video_id": "_N89T_Yqu68",
+  "segment_start": "02:12",
+  "segment_end": "02:34",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Palpate the preauricular lymph nodes, just anterior to the tragus, with the pads of the fingers.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Palpate the postauricular lymph nodes, behind the pinna, with the pads of the fingers.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:34"
+    }
+  ],
+  "video_length": 173
+}

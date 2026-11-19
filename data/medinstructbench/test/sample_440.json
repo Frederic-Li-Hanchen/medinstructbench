@@ -1,0 +1,22 @@
+{
+  "sample_id": 440,
+  "question": "How to do self massage your neck to get rid of neck pain?",
+  "video_id": "Zh6b6UA8y6k",
+  "segment_start": "09:18",
+  "segment_end": "09:49",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Reach your right hand behind your neck and deeply massage the side of your neck.",
+      "step_caption_start": "09:18",
+      "step_caption_end": "09:39"
+    },
+    {
+      "step_caption": "Switch sides and knead the other side of your neck with your left hand.",
+      "step_caption_start": "09:39",
+      "step_caption_end": "09:49"
+    }
+  ],
+  "video_length": 691
+}

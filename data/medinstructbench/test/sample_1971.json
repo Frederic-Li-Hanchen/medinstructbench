@@ -1,0 +1,57 @@
+{
+  "sample_id": 1971,
+  "question": "How to get rid of neck pain from sleeping wrong with neck rotation and a towel?",
+  "video_id": "qIsnadUGthg",
+  "segment_start": "00:40",
+  "segment_end": "02:11",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Begin the first phase: rotating (twisting) the head and neck.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Roll up a towel and place it on your shoulders.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Locate the achy, painful spot on your neck.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Place the towel at the level of the painful spot and apply slight tension.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Pull the towel end on the painful side down and lock it against your chest.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Pull the towel with the opposite hand to slowly rotate your head toward the painful side until you feel a good stretch, hold, and repeat.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Cross your arms while holding the ends of the towel.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Lock your bottom hand and pull the top towel end diagonally upward toward your eyes.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Keep pulling the top hand upward toward the eyes to stretch the neck upward, hold 10\u201315 seconds, and repeat.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:11"
+    }
+  ],
+  "video_length": 241
+}

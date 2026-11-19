@@ -1,0 +1,25 @@
+{
+  "sample_id": 17994,
+  "video_id": "WlgreyBTsTY",
+  "question": "how to change the indicator from pink to brown?",
+  "segment_start": "01:56",
+  "segment_end": "02:14",
+  "steps_list": [
+    {
+      "step_caption": "Identify the pink indicator on the sterilization pouch.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Avoid placing the unsterilized pouch into the clean bucket.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Load the pouch into the autoclave for sterilization.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:14"
+    }
+  ],
+  "video_length": 195
+}

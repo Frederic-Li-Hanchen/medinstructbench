@@ -1,0 +1,30 @@
+{
+  "sample_id": 28008,
+  "video_id": "ZaYzahpS3VA",
+  "question": "how to change a wax guard on a canal hearing aid?",
+  "segment_start": "00:07",
+  "segment_end": "01:26",
+  "steps_list": [
+    {
+      "step_caption": "Remove the dome off the receiver using a clean tissue.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Remove the old wax guard using the empty side of a clean stick.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Insert the new wax guard into the receiver.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Push the dome back onto the receiver.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:26"
+    }
+  ],
+  "video_length": 138
+}

@@ -1,0 +1,45 @@
+{
+  "sample_id": 57788,
+  "video_id": "T1_NDHeZnu4",
+  "question": "how to measure thoracolumbar flexion with an inclinometer?",
+  "segment_start": "00:05",
+  "segment_end": "01:47",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient standing.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:13"
+    },
+    {
+      "step_caption": "Screen for difficulty with active range of motion by asking the patient to bend forward.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:20"
+    },
+    {
+      "step_caption": "Determine the end feel by applying overpressure.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Place inclinometers over the spinous process of S1 and C7, and zero both dials.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Record the measurements of both inclinometers at the end range of motion.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Place inclinometers over the spinous processes of L1 and C7 to measure thoracic spine motion.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Zero the dials, record the measurements at the end range of motion, and calculate the lumbar spine motion.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:47"
+    }
+  ],
+  "video_length": 112
+}

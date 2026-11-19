@@ -1,0 +1,35 @@
+{
+  "sample_id": 25960,
+  "video_id": "wl_aSwpGKSU",
+  "question": "how to walk with crutches?",
+  "segment_start": "03:00",
+  "segment_end": "06:49",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the crutches for the patient",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Stand properly on the crutches",
+      "step_caption_start": "03:46",
+      "step_caption_end": "04:52"
+    },
+    {
+      "step_caption": "Perform a swing-to gait",
+      "step_caption_start": "04:52",
+      "step_caption_end": "05:22"
+    },
+    {
+      "step_caption": "Perform a swing-through gait",
+      "step_caption_start": "05:22",
+      "step_caption_end": "05:53"
+    },
+    {
+      "step_caption": "Perform a four-point gait",
+      "step_caption_start": "05:53",
+      "step_caption_end": "06:49"
+    }
+  ],
+  "video_length": 410
+}

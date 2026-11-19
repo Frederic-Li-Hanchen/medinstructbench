@@ -1,0 +1,30 @@
+{
+  "sample_id": 6231,
+  "video_id": "qWSTFUA0MS8",
+  "question": "how to perform ear irrigation to remove a foreign body?",
+  "segment_start": "00:09",
+  "segment_end": "00:31",
+  "steps_list": [
+    {
+      "step_caption": "Position the basin under the ear and insert the irrigation syringe.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:12"
+    },
+    {
+      "step_caption": "Flush the ear with water using the syringe.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:17"
+    },
+    {
+      "step_caption": "Remove the syringe and basin from the ear.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Reposition the basin under the ear for another flush.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:31"
+    }
+  ],
+  "video_length": 54
+}

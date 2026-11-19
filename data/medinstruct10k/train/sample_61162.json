@@ -1,0 +1,30 @@
+{
+  "sample_id": 61162,
+  "video_id": "V-ql0M1UDAs",
+  "question": "how to use an irrigator to treat nasal congestion?",
+  "segment_start": "00:15",
+  "segment_end": "02:04",
+  "steps_list": [
+    {
+      "step_caption": "Stand in front of a sink, bend forward and tilt head to one side",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Keep mouth open and breathe normally without holding breath",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Apply tip of the irrigator snugly against nasal passage",
+      "step_caption_start": "00:44",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Allow solution to flow gently until it starts draining from opposite nasal passage",
+      "step_caption_start": "01:20",
+      "step_caption_end": "02:04"
+    }
+  ],
+  "video_length": 222
+}

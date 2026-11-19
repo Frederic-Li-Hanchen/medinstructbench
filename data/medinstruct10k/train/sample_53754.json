@@ -1,0 +1,25 @@
+{
+  "sample_id": 53754,
+  "video_id": "Y988KPJWZ2c",
+  "question": "how to walk with the crutches?",
+  "segment_start": "01:41",
+  "segment_end": "02:22",
+  "steps_list": [
+    {
+      "step_caption": "Place both crutches slightly ahead of you.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Swing your affected limb forward first to balance yourself out.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Bring your good leg forward to walk.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:22"
+    }
+  ],
+  "video_length": 164
+}

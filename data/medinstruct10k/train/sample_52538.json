@@ -1,0 +1,20 @@
+{
+  "sample_id": 52538,
+  "video_id": "u55OoE2p2c0",
+  "question": "how to perform chest compressions?",
+  "segment_start": "08:11",
+  "segment_end": "08:28",
+  "steps_list": [
+    {
+      "step_caption": "Place three fingers on the infant's chest.",
+      "step_caption_start": "08:11",
+      "step_caption_end": "08:22"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "08:22",
+      "step_caption_end": "08:28"
+    }
+  ],
+  "video_length": 775
+}

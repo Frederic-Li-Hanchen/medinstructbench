@@ -1,0 +1,45 @@
+{
+  "sample_id": 63793,
+  "video_id": "ls9qrlMNrE4",
+  "question": "how to apply a tourniquet?",
+  "segment_start": "02:12",
+  "segment_end": "03:43",
+  "steps_list": [
+    {
+      "step_caption": "Place the tourniquet on the arm and pull the strap tight.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Pull the strap as tightly as possible to control bleeding.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Spin the rod until the bleeding is controlled.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Lock the rod into the clip.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Tighten the screw to secure the tourniquet.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Record the time of application on the designated tab.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:27"
+    },
+    {
+      "step_caption": "Extend the strap to fit a larger limb if needed.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:43"
+    }
+  ],
+  "video_length": 222
+}

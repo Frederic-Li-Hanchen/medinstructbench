@@ -1,0 +1,25 @@
+{
+  "sample_id": 68002,
+  "video_id": "KWZYO8frZ9g",
+  "question": "how to clean your retainer?",
+  "segment_start": "03:44",
+  "segment_end": "06:59",
+  "steps_list": [
+    {
+      "step_caption": "Wash the toothpaste off your toothbrush under the sink.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "04:34"
+    },
+    {
+      "step_caption": "Brush the retainer all over with the wet toothbrush.",
+      "step_caption_start": "04:34",
+      "step_caption_end": "05:44"
+    },
+    {
+      "step_caption": "Pour Dawn dish soap into the retainer.",
+      "step_caption_start": "05:44",
+      "step_caption_end": "06:59"
+    }
+  ],
+  "video_length": 690
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 24428,
+  "video_id": "YACtesAiLlU",
+  "question": "how to secure a Foley catheter and hang the drainage bag after insertion?",
+  "segment_start": "06:30",
+  "segment_end": "07:47",
+  "steps_list": [
+    {
+      "step_caption": "Discard the dirty supplies and take off your dirty gloves.",
+      "step_caption_start": "06:30",
+      "step_caption_end": "06:48"
+    },
+    {
+      "step_caption": "Put on a new pair of clean gloves.",
+      "step_caption_start": "06:48",
+      "step_caption_end": "07:04"
+    },
+    {
+      "step_caption": "Cover the patient to ensure their privacy.",
+      "step_caption_start": "07:04",
+      "step_caption_end": "07:10"
+    },
+    {
+      "step_caption": "Tape the catheter to the patient's leg, ensuring flexibility.",
+      "step_caption_start": "07:10",
+      "step_caption_end": "07:24"
+    },
+    {
+      "step_caption": "Hang the drainage bag on a non-movable part of the bed and leave the tubing on the bed.",
+      "step_caption_start": "07:24",
+      "step_caption_end": "07:47"
+    }
+  ],
+  "video_length": 533
+}

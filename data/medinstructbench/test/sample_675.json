@@ -1,0 +1,37 @@
+{
+  "sample_id": 675,
+  "question": "How to use nitric oxide test strips?",
+  "video_id": "_kYmUZEkK4w",
+  "segment_start": "00:14",
+  "segment_end": "00:48",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Tear open the foil packet lengthwise and remove the test strip.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:20"
+    },
+    {
+      "step_caption": "Locate the saliva pad at the end of the test strip.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Place the saliva pad end of the strip on your tongue for 5 to 10 seconds until well saturated.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Fold the strip in half and press the pads together with light pressure.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Release the folded strip to reveal the test result.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:48"
+    }
+  ],
+  "video_length": 119
+}

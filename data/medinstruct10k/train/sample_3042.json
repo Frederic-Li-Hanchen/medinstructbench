@@ -1,0 +1,25 @@
+{
+  "sample_id": 3042,
+  "video_id": "gcSlx0ayfn0",
+  "question": "how to clean a wound with a saline solution?",
+  "segment_start": "03:09",
+  "segment_end": "03:46",
+  "steps_list": [
+    {
+      "step_caption": "Select a sterile saline wound wash containing a 0.9% sodium chloride solution.",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Test the spray nozzle of the saline wash over a sink.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Inspect the open wound to determine if direct spraying should be avoided.",
+      "step_caption_start": "03:37",
+      "step_caption_end": "03:46"
+    }
+  ],
+  "video_length": 298
+}

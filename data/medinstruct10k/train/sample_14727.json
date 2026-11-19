@@ -1,0 +1,35 @@
+{
+  "sample_id": 14727,
+  "video_id": "Ux46hBAdIYk",
+  "question": "how to use a cytocentrifuge (Cytospin) to prepare microscope slides for cell analysis",
+  "segment_start": "00:59",
+  "segment_end": "01:46",
+  "steps_list": [
+    {
+      "step_caption": "Transfer the cell suspension into the mega funnel.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Place a stopper into the end of the funnel.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Load the samples into the centrifuge, ensuring they are balanced.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Secure the inner lid over the rotor.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Close the main outer lid of the centrifuge.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:46"
+    }
+  ],
+  "video_length": 111
+}

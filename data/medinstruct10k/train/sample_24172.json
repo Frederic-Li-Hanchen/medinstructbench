@@ -1,0 +1,25 @@
+{
+  "sample_id": 24172,
+  "video_id": "O0WhoZS4L4g",
+  "question": "how to catheterize a male patient using a foley catheter?",
+  "segment_start": "00:00",
+  "segment_end": "00:37",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient correctly.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:12"
+    },
+    {
+      "step_caption": "Put on sterile gloves.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Spread out the field and make sure to have all the equipment.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:37"
+    }
+  ],
+  "video_length": 269
+}

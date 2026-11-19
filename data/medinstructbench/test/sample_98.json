@@ -1,0 +1,32 @@
+{
+  "sample_id": 98,
+  "question": "How to do seated butterfly stretch?",
+  "video_id": "YANA2VJeJRY",
+  "segment_start": "04:41",
+  "segment_end": "05:42",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit with the soles of your feet together, starting with the feet far out from the groin.",
+      "step_caption_start": "04:41",
+      "step_caption_end": "04:49"
+    },
+    {
+      "step_caption": "Slowly bring your feet in toward your groin until you feel a stretch.",
+      "step_caption_start": "04:49",
+      "step_caption_end": "04:54"
+    },
+    {
+      "step_caption": "Keep your back straight and lean forward at the hips.",
+      "step_caption_start": "04:54",
+      "step_caption_end": "05:18"
+    },
+    {
+      "step_caption": "Place your elbows on your inner thighs and gently push your knees down while leaning forward; hold 30 seconds, three times.",
+      "step_caption_start": "05:18",
+      "step_caption_end": "05:42"
+    }
+  ],
+  "video_length": 476
+}

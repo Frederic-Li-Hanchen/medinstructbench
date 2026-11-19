@@ -1,0 +1,22 @@
+{
+  "sample_id": 1993,
+  "question": "How to identify if you have a pinched nerve near the neck with a neck pain relief test?",
+  "video_id": "AG65mK_gElI",
+  "segment_start": "07:04",
+  "segment_end": "08:16",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Rest the painful arm on a pillow so it is supported.",
+      "step_caption_start": "07:04",
+      "step_caption_end": "07:18"
+    },
+    {
+      "step_caption": "Tilt the head away from the painful side and check whether the symptoms are relieved.",
+      "step_caption_start": "07:18",
+      "step_caption_end": "08:16"
+    }
+  ],
+  "video_length": 559
+}

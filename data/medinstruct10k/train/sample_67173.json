@@ -1,0 +1,35 @@
+{
+  "sample_id": 67173,
+  "video_id": "QRLp2kcG4Nc",
+  "question": "how to perform a nasal irrigation using a neti pot",
+  "segment_start": "02:40",
+  "segment_end": "04:52",
+  "steps_list": [
+    {
+      "step_caption": "Pour saline solution into a neti pot.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Tilt your head forward and to the side, then pour water into one nostril.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Blow your nose to remove excess water.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "04:08"
+    },
+    {
+      "step_caption": "Repeat the process on the other nostril.",
+      "step_caption_start": "04:08",
+      "step_caption_end": "04:34"
+    },
+    {
+      "step_caption": "Blow your nose again to clear any remaining water.",
+      "step_caption_start": "04:34",
+      "step_caption_end": "04:52"
+    }
+  ],
+  "video_length": 292
+}

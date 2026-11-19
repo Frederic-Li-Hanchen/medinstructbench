@@ -1,0 +1,30 @@
+{
+  "sample_id": 58269,
+  "video_id": "vX-VZT-Px8g",
+  "question": "how to change a Mic-Key gastrostomy button?",
+  "segment_start": "06:56",
+  "segment_end": "08:12",
+  "steps_list": [
+    {
+      "step_caption": "Extract the water from the balloon with the help of a syringe",
+      "step_caption_start": "06:56",
+      "step_caption_end": "07:32"
+    },
+    {
+      "step_caption": "Pull out the gastrostomy button",
+      "step_caption_start": "07:32",
+      "step_caption_end": "07:44"
+    },
+    {
+      "step_caption": "Place the new gastrostomy button",
+      "step_caption_start": "07:44",
+      "step_caption_end": "07:47"
+    },
+    {
+      "step_caption": "Inflate the balloon by pushing water into it",
+      "step_caption_start": "07:47",
+      "step_caption_end": "08:12"
+    }
+  ],
+  "video_length": 493
+}

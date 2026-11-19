@@ -1,0 +1,35 @@
+{
+  "sample_id": 62482,
+  "video_id": "zs9-pMy8Dew",
+  "question": "how to clean dental retainers with a cleaning tablet?",
+  "segment_start": "04:37",
+  "segment_end": "07:56",
+  "steps_list": [
+    {
+      "step_caption": "Rinse the retainers with water.",
+      "step_caption_start": "04:37",
+      "step_caption_end": "05:00"
+    },
+    {
+      "step_caption": "Open the packaging of the cleaning tablet.",
+      "step_caption_start": "05:00",
+      "step_caption_end": "05:20"
+    },
+    {
+      "step_caption": "Place the retainers and the cleaning tablet into a container filled with water.",
+      "step_caption_start": "05:20",
+      "step_caption_end": "05:43"
+    },
+    {
+      "step_caption": "Close the container with the lid and leave it overnight.",
+      "step_caption_start": "05:43",
+      "step_caption_end": "07:01"
+    },
+    {
+      "step_caption": "Remove the retainers from the container and scrub them.",
+      "step_caption_start": "07:01",
+      "step_caption_end": "07:56"
+    }
+  ],
+  "video_length": 553
+}

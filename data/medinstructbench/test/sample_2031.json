@@ -1,0 +1,22 @@
+{
+  "sample_id": 2031,
+  "question": "How should you do static wrist stretches for wrist mobilization?",
+  "video_id": "OpxmlvkufE4",
+  "segment_start": "02:22",
+  "segment_end": "02:34",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Stretch your wrist flexors by pulling your upward-pointing fingers back with your other hand.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Begin the wrist extensor stretch by flexing the wrist downward.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:34"
+    }
+  ],
+  "video_length": 186
+}

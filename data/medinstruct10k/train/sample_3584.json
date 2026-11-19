@@ -1,0 +1,25 @@
+{
+  "sample_id": 3584,
+  "video_id": "86fmHDXmmQo",
+  "question": "how to apply cayenne ointment for pain relief?",
+  "segment_start": "02:01",
+  "segment_end": "03:15",
+  "steps_list": [
+    {
+      "step_caption": "Apply a pea-sized amount of ointment to the affected joint twice a day.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Wash your hands thoroughly or use alcohol to remove the ointment from your fingers.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:57"
+    },
+    {
+      "step_caption": "Rub the ointment into the skin and be aware that a hot shower can cause the area to heat up.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:15"
+    }
+  ],
+  "video_length": 449
+}

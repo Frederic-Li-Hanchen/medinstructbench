@@ -1,0 +1,30 @@
+{
+  "sample_id": 10809,
+  "video_id": "oZrf8ClD93A",
+  "question": "how to safely apply an ice pack for injury treatment?",
+  "segment_start": "01:01",
+  "segment_end": "01:31",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the ice pack in a paper towel",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Apply the wrapped ice pack to the injured area",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Apply compression to the area with the ice pack",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Elevate the injured area",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:31"
+    }
+  ],
+  "video_length": 106
+}

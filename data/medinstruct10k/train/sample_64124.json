@@ -1,0 +1,35 @@
+{
+  "sample_id": 64124,
+  "video_id": "7XuNmrGzdQ8",
+  "question": "how to use a bag valve mask during CPR?",
+  "segment_start": "00:52",
+  "segment_end": "02:14",
+  "steps_list": [
+    {
+      "step_caption": "Place the bag valve mask over the face and give two breaths.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Do 30 compressions to 2 breaths for about one minute.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Repeat the compressions and breaths.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Keep doing compressions and giving breaths.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Do another assessment after one minute.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:14"
+    }
+  ],
+  "video_length": 147
+}

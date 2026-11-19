@@ -1,0 +1,42 @@
+{
+  "sample_id": 77,
+  "question": "How to perform side to side hand movements to regain hand motion after a stroke?",
+  "video_id": "2lVoAaypDkM",
+  "segment_start": "09:13",
+  "segment_end": "10:19",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the involved hand flat on a towel on the table.",
+      "step_caption_start": "09:13",
+      "step_caption_end": "09:25"
+    },
+    {
+      "step_caption": "Slide the hand side to side on the towel in ulnar and radial deviation.",
+      "step_caption_start": "09:25",
+      "step_caption_end": "09:30"
+    },
+    {
+      "step_caption": "Place the uninvolved hand on top to assist the side-to-side movement.",
+      "step_caption_start": "09:30",
+      "step_caption_end": "09:46"
+    },
+    {
+      "step_caption": "Remove the towel and place the hand directly on the table.",
+      "step_caption_start": "09:46",
+      "step_caption_end": "09:52"
+    },
+    {
+      "step_caption": "Press the flexed fingers flat with the other hand.",
+      "step_caption_start": "09:52",
+      "step_caption_end": "09:59"
+    },
+    {
+      "step_caption": "Slide the hand side to side with the other hand resting on top.",
+      "step_caption_start": "09:59",
+      "step_caption_end": "10:19"
+    }
+  ],
+  "video_length": 798
+}

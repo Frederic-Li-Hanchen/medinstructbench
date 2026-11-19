@@ -1,0 +1,37 @@
+{
+  "sample_id": 962,
+  "question": "How to use crutches on stairs using the handrail? ",
+  "video_id": "X7kWp2zq12w",
+  "segment_start": "03:11",
+  "segment_end": "04:14",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Move the crutch closest to the handrail to the opposite side and hold both crutches in the other hand.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Grip the handrail with your free hand.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Ascend the stairs using the handrail and crutches in the same pattern as with two crutches.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:48"
+    },
+    {
+      "step_caption": "To go down, move the crutch nearest the handrail to the opposite side and hold both crutches together in one hand.",
+      "step_caption_start": "03:48",
+      "step_caption_end": "04:01"
+    },
+    {
+      "step_caption": "Hold the handrail and lower yourself down the stairs using the same technique as with two crutches.",
+      "step_caption_start": "04:01",
+      "step_caption_end": "04:14"
+    }
+  ],
+  "video_length": 278
+}

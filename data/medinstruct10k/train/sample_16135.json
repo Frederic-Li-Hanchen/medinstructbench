@@ -1,0 +1,25 @@
+{
+  "sample_id": 16135,
+  "video_id": "pXv_jhViUVo",
+  "question": "how to measure the hip flexion range of motion?",
+  "segment_start": "00:00",
+  "segment_end": "00:36",
+  "steps_list": [
+    {
+      "step_caption": "Palpate the pelvis to see when it posteriorly rotates.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:10"
+    },
+    {
+      "step_caption": "Flex the hip until you feel the innominate start to posteriorly rotate, then hold the position.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Align the fulcrum of the goniometer with the greater trochanter.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:36"
+    }
+  ],
+  "video_length": 264
+}

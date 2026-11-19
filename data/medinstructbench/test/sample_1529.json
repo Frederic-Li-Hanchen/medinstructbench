@@ -1,0 +1,32 @@
+{
+  "sample_id": 1529,
+  "question": "Ho can i relieve TMJ pain using my palm?",
+  "video_id": "SbJZXG4fsd4",
+  "segment_start": "00:45",
+  "segment_end": "01:26",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place your palm on one side of your jaw.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Keep your jaw still with your mouth and teeth aligned.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Push your palm gently into the jaw and hold for about 5 seconds, repeating 3-5 times.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Switch and repeat the palm press on the other side of the jaw.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:26"
+    }
+  ],
+  "video_length": 184
+}

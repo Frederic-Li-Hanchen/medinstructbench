@@ -1,0 +1,37 @@
+{
+  "sample_id": 2464,
+  "question": "How to do ozone nasal insufflation to avoid nasal congestion?",
+  "video_id": "Gp0toF7n_wA",
+  "segment_start": "07:59",
+  "segment_end": "08:37",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Take a big breath in before insufflating the ozone.",
+      "step_caption_start": "07:59",
+      "step_caption_end": "08:03"
+    },
+    {
+      "step_caption": "Insufflate about 40 ml of ozone into your nose.",
+      "step_caption_start": "08:03",
+      "step_caption_end": "08:05"
+    },
+    {
+      "step_caption": "Hold the ozone in your nose for about 30 seconds.",
+      "step_caption_start": "08:05",
+      "step_caption_end": "08:10"
+    },
+    {
+      "step_caption": "Breathe the ozone out through your nose.",
+      "step_caption_start": "08:10",
+      "step_caption_end": "08:12"
+    },
+    {
+      "step_caption": "Move away from the exhaled ozone so you do not inhale it into your lungs.",
+      "step_caption_start": "08:12",
+      "step_caption_end": "08:37"
+    }
+  ],
+  "video_length": 601
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 72429,
+  "video_id": "KgtXn03PMQo",
+  "question": "how to clean the nebulizer?",
+  "segment_start": "01:58",
+  "segment_end": "02:36",
+  "steps_list": [
+    {
+      "step_caption": "Take apart the nebulizer.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Wash the parts in soapy water.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Rinse the parts under running water.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:36"
+    }
+  ],
+  "video_length": 265
+}

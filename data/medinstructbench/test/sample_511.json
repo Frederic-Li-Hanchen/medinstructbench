@@ -1,0 +1,37 @@
+{
+  "sample_id": 511,
+  "question": "How to get neck pain relief by performing a anterior scalene stretch?",
+  "video_id": "was4RtzpfJs",
+  "segment_start": "04:27",
+  "segment_end": "05:36",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place your hand on one collarbone and gently pull it down to begin the anterior scalene stretch.",
+      "step_caption_start": "04:27",
+      "step_caption_end": "04:40"
+    },
+    {
+      "step_caption": "Turn your head away from the anchored side and lift your chin up to hold the stretch.",
+      "step_caption_start": "04:40",
+      "step_caption_end": "05:06"
+    },
+    {
+      "step_caption": "Switch sides by placing your other hand on the opposite collarbone and pulling it down.",
+      "step_caption_start": "05:06",
+      "step_caption_end": "05:09"
+    },
+    {
+      "step_caption": "Turn your head away and lift your chin up, holding the stretch on this side without pain.",
+      "step_caption_start": "05:09",
+      "step_caption_end": "05:32"
+    },
+    {
+      "step_caption": "Rest for about 10 seconds after the stretch.",
+      "step_caption_start": "05:32",
+      "step_caption_end": "05:36"
+    }
+  ],
+  "video_length": 488
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 65279,
+  "video_id": "qpcaZvBckqk",
+  "question": "how to inject water into the colon?",
+  "segment_start": "02:18",
+  "segment_end": "05:55",
+  "steps_list": [
+    {
+      "step_caption": "Position patient on left side. Bend right knee if possible",
+      "step_caption_start": "02:18",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Insert catheter aiming toward umbilicus",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:52"
+    },
+    {
+      "step_caption": "Slow flow by clamping tubing or lowering enema bag",
+      "step_caption_start": "03:52",
+      "step_caption_end": "04:19"
+    },
+    {
+      "step_caption": "Ask patient to hold enema for at least 15 minutes",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:37"
+    },
+    {
+      "step_caption": "Assess patient's ability to use bedpan or ambulate to bathroom",
+      "step_caption_start": "04:37",
+      "step_caption_end": "05:19"
+    },
+    {
+      "step_caption": "Assess charateristics of stool",
+      "step_caption_start": "05:19",
+      "step_caption_end": "05:55"
+    }
+  ],
+  "video_length": 372
+}

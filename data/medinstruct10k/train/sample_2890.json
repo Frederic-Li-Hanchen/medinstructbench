@@ -1,0 +1,25 @@
+{
+  "sample_id": 2890,
+  "video_id": "U4r_1cuUDkE",
+  "question": "how to tighten the tourniquet buckle?",
+  "segment_start": "04:22",
+  "segment_end": "04:54",
+  "steps_list": [
+    {
+      "step_caption": "Pull the strap tight to tighten the tourniquet buckle.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:37"
+    },
+    {
+      "step_caption": "Twist the windlass rod to cut off circulation.",
+      "step_caption_start": "04:37",
+      "step_caption_end": "04:47"
+    },
+    {
+      "step_caption": "Mark the time of application on the tourniquet.",
+      "step_caption_start": "04:47",
+      "step_caption_end": "04:54"
+    }
+  ],
+  "video_length": 296
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 5626,
+  "video_id": "WnQCzpTQUwc",
+  "question": "how to remove a band-aid from a child's skin",
+  "segment_start": "00:12",
+  "segment_end": "01:05",
+  "steps_list": [
+    {
+      "step_caption": "Soak each side of the band-aid with lemon oil.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Peel off the band-aid, adding more oil if it gets stuck.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Wipe off any remaining lemon oil from the skin.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:05"
+    }
+  ],
+  "video_length": 64
+}

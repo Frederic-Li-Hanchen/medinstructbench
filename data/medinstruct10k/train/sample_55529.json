@@ -1,0 +1,25 @@
+{
+  "sample_id": 55529,
+  "video_id": "62ONh0hzTEI",
+  "question": "how to identify surgical ringed forceps and tissue scissors?",
+  "segment_start": "05:41",
+  "segment_end": "06:25",
+  "steps_list": [
+    {
+      "step_caption": "Hold and describe the surgical ringed forceps",
+      "step_caption_start": "05:41",
+      "step_caption_end": "06:00"
+    },
+    {
+      "step_caption": "Put down the forceps and arrange the scissors on the table",
+      "step_caption_start": "06:00",
+      "step_caption_end": "06:17"
+    },
+    {
+      "step_caption": "Point out and describe the tissue scissors",
+      "step_caption_start": "06:17",
+      "step_caption_end": "06:25"
+    }
+  ],
+  "video_length": 1386
+}

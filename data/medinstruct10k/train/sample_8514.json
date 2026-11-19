@@ -1,0 +1,25 @@
+{
+  "sample_id": 8514,
+  "video_id": "AcMI27VkmPA",
+  "question": "how to put a contact in the eye?",
+  "segment_start": "04:31",
+  "segment_end": "05:07",
+  "steps_list": [
+    {
+      "step_caption": "Pull the contact out of the case and place it on your finger.",
+      "step_caption_start": "04:31",
+      "step_caption_end": "04:37"
+    },
+    {
+      "step_caption": "Fill the contact with solution.",
+      "step_caption_start": "04:37",
+      "step_caption_end": "04:51"
+    },
+    {
+      "step_caption": "Pull your eyelid down and place the contact in your eye.",
+      "step_caption_start": "04:51",
+      "step_caption_end": "05:07"
+    }
+  ],
+  "video_length": 509
+}

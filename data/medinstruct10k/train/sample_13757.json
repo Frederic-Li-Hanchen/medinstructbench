@@ -1,0 +1,35 @@
+{
+  "sample_id": 13757,
+  "video_id": "8hB7xNLJ_5A",
+  "question": "how to perform lateral lunges",
+  "segment_start": "00:16",
+  "segment_end": "00:46",
+  "steps_list": [
+    {
+      "step_caption": "Keep feet shoulder-width apart.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Bring hands together and lean to the right.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Lean to the left and return.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Lean to the right and return.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Lean to the left and return.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:46"
+    }
+  ],
+  "video_length": 55
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 26092,
+  "video_id": "QOSA7L263nw",
+  "question": "how to clean the contact lenses using a tweezers?",
+  "segment_start": "03:03",
+  "segment_end": "04:17",
+  "steps_list": [
+    {
+      "step_caption": "Shake the bowl containing the contact lenses to loosen debris",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Pour out the contact lens solution from the bowl",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:49"
+    },
+    {
+      "step_caption": "Drain the liquid and push back the contact lenses with tweezers",
+      "step_caption_start": "03:49",
+      "step_caption_end": "04:00"
+    },
+    {
+      "step_caption": "Add some more contact lens solution to rinse them a second time",
+      "step_caption_start": "04:00",
+      "step_caption_end": "04:17"
+    }
+  ],
+  "video_length": 757
+}

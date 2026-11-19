@@ -1,0 +1,25 @@
+{
+  "sample_id": 65794,
+  "video_id": "1ya9Od6T5NM",
+  "question": "how to step up using the crutches?",
+  "segment_start": "02:58",
+  "segment_end": "03:21",
+  "steps_list": [
+    {
+      "step_caption": "Reach for the hand railing.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Put weight through both hands and step up with the good leg.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Bring the crutches up.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:21"
+    }
+  ],
+  "video_length": 268
+}

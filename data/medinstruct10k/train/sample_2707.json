@@ -1,0 +1,35 @@
+{
+  "sample_id": 2707,
+  "video_id": "DluaXab9PD0",
+  "question": "how to apply a CAT tourniquet?",
+  "segment_start": "00:03",
+  "segment_end": "01:15",
+  "steps_list": [
+    {
+      "step_caption": "Unwrap the tourniquet.",
+      "step_caption_start": "00:03",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Wrap the tourniquet 2-3 centimeters above the wound and cinch it through the buckle.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Pull the strap tightly and adhere the velcro.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Turn the windlass rod 2-3 times until the bleeding stops.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Secure the rod inside the clip and apply the time stamp strap.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:15"
+    }
+  ],
+  "video_length": 123
+}

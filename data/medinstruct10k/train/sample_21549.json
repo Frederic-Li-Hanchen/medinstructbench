@@ -1,0 +1,30 @@
+{
+  "sample_id": 21549,
+  "video_id": "kudig71AWjY",
+  "question": "how to remove pesticides from food using ozone gas treatment?",
+  "segment_start": "03:23",
+  "segment_end": "04:09",
+  "steps_list": [
+    {
+      "step_caption": "Treat the vegetables by bubbling ozone gas through the water.",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:33"
+    },
+    {
+      "step_caption": "Stir the vegetables in the water to ensure complete exposure to the ozone.",
+      "step_caption_start": "03:33",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Stop the machine and place fruits into the sink for the next treatment.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "04:06"
+    },
+    {
+      "step_caption": "Turn on the ozone generator to begin treating the fruits.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:09"
+    }
+  ],
+  "video_length": 582
+}

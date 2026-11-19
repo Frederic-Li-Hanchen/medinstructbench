@@ -1,0 +1,30 @@
+{
+  "sample_id": 70885,
+  "video_id": "xuCIJRoyHyg",
+  "question": "how to perform different crutch walking gaits?",
+  "segment_start": "01:49",
+  "segment_end": "03:07",
+  "steps_list": [
+    {
+      "step_caption": "Demonstrate a 4-point gait.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Demonstrate a 2-point gait.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Demonstrate a 3-point gait.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Explain the swing-through gait.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "03:07"
+    }
+  ],
+  "video_length": 284
+}

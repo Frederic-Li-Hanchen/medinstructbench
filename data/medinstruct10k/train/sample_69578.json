@@ -1,0 +1,35 @@
+{
+  "sample_id": 69578,
+  "video_id": "y35m58y-Gw0",
+  "question": "how to use a nebuliser?",
+  "segment_start": "00:05",
+  "segment_end": "01:15",
+  "steps_list": [
+    {
+      "step_caption": "Take out the tubing and mask.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Attach one end of the plastic tubing to the nebulizer.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Take out the small plastic cylinder where liquid medication is put into.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Put the medicine into the plastic cylinder.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Attach the face mask and place it on the patient's face.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:15"
+    }
+  ],
+  "video_length": 110
+}

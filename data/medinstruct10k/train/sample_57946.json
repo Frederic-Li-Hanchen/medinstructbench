@@ -1,0 +1,30 @@
+{
+  "sample_id": 57946,
+  "video_id": "oFCXcEbOe5E",
+  "question": "how to pack a hot pack?",
+  "segment_start": "00:04",
+  "segment_end": "00:52",
+  "steps_list": [
+    {
+      "step_caption": "Place a hot pack cover on the hydrocollator.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:16"
+    },
+    {
+      "step_caption": "Pull out a hot pack with tongs and place it onto the cover.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Fold the cover over the hot pack.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Place an additional cover over the hot pack and a towel for sanitary purposes.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:52"
+    }
+  ],
+  "video_length": 186
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 8607,
+  "video_id": "c9LJWvQB-U8",
+  "question": "how to care for fresh contact lenses?",
+  "segment_start": "05:15",
+  "segment_end": "06:19",
+  "steps_list": [
+    {
+      "step_caption": "Check the contact lens case for the left and right labels.",
+      "step_caption_start": "05:15",
+      "step_caption_end": "05:39"
+    },
+    {
+      "step_caption": "Select a multi-purpose contact lens solution.",
+      "step_caption_start": "05:39",
+      "step_caption_end": "06:00"
+    },
+    {
+      "step_caption": "Fill the lens case with the solution.",
+      "step_caption_start": "06:00",
+      "step_caption_end": "06:09"
+    },
+    {
+      "step_caption": "Prepare the fresh contact lenses, checking for different prescriptions.",
+      "step_caption_start": "06:09",
+      "step_caption_end": "06:19"
+    }
+  ],
+  "video_length": 947
+}

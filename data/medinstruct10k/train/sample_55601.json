@@ -1,0 +1,25 @@
+{
+  "sample_id": 55601,
+  "video_id": "CMLWKML4YZY",
+  "question": "how to use crutches on stairs",
+  "segment_start": "01:27",
+  "segment_end": "02:34",
+  "steps_list": [
+    {
+      "step_caption": "Place the crutches on the step below, step down with the injured leg, and follow with the uninjured leg.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "To ascend stairs while non-weight bearing, support your weight on the crutches, step up with your uninjured leg, and lift the crutches to the same step.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "To ascend stairs with partial weight bearing, step up with your uninjured leg first, then bring the crutches and injured leg up together.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:34"
+    }
+  ],
+  "video_length": 204
+}

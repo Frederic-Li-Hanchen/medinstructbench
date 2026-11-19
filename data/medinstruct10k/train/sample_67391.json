@@ -1,0 +1,30 @@
+{
+  "sample_id": 67391,
+  "video_id": "lPghk5qINZU",
+  "question": "how to close the wound with honey?",
+  "segment_start": "00:26",
+  "segment_end": "02:18",
+  "steps_list": [
+    {
+      "step_caption": "Clean the blood",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Put honey on it",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Close the wound with tissue",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Put tape on it",
+      "step_caption_start": "01:09",
+      "step_caption_end": "02:18"
+    }
+  ],
+  "video_length": 157
+}

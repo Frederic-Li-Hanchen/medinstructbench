@@ -1,0 +1,40 @@
+{
+  "sample_id": 6944,
+  "video_id": "HTnI-aC54xM",
+  "question": "how to use a nebulizer with a mask?",
+  "segment_start": "00:00",
+  "segment_end": "01:38",
+  "steps_list": [
+    {
+      "step_caption": "Place the nebulizer device on a hard surface and connect the tubing to the air pump.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Attach the other end of the tubing to the bottom of the nebulizer chamber.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Open the nebulizer chamber, fill it with the prescribed medicine, and close it securely.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Place the mask over the mouth and nose, securing the strap behind the head.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Turn on the device and breathe in the nebulized medicine until the treatment is complete.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Use a mouthpiece attachment as an alternative to the mask if preferred.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:38"
+    }
+  ],
+  "video_length": 102
+}

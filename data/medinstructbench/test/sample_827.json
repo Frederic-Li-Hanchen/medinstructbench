@@ -1,0 +1,22 @@
+{
+  "sample_id": 827,
+  "question": "How to do dynamic balance exercises to improve the child's fine motor skills?",
+  "video_id": "yuVkkhpiHTA",
+  "segment_start": "01:03",
+  "segment_end": "01:17",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Have the child stand on a wobbly surface such as a squishy foam pad, couch cushion, or pillow.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Increase the challenge by having the child stand on a pool noodle.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:17"
+    }
+  ],
+  "video_length": 230
+}

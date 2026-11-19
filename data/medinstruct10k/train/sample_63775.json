@@ -1,0 +1,40 @@
+{
+  "sample_id": 63775,
+  "video_id": "Oa_0Z3PwPDU",
+  "question": "how to perform chest compressions in an unconscious person?",
+  "segment_start": "00:24",
+  "segment_end": "01:20",
+  "steps_list": [
+    {
+      "step_caption": "Place the heel of one hand in the center of the casualty's chest.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Place the heel of your other hand on top of the first and interlock your fingers.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Position yourself vertically above the chest with straight arms and press down 5 to 6 centimeters.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Release the pressure after each compression without losing contact between your hands and the chest.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Perform 30 compressions at a rate of 100 to 120 per minute.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Administer 2 rescue breaths using the head tilt-chin lift technique, and continue the cycle of 30 compressions and 2 breaths.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:20"
+    }
+  ],
+  "video_length": 88
+}

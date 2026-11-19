@@ -1,0 +1,27 @@
+{
+  "sample_id": 394,
+  "question": "How to do calf stretch using a strap for knee pain?",
+  "video_id": "NkOwuoJCAuQ",
+  "segment_start": "00:55",
+  "segment_end": "03:04",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Loop the strap around the ball of your foot with the leg extended.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Keeping the leg relaxed, pull the strap toward you and hold the calf stretch with gentle tension for 30 seconds.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Relax for a 5\u201310 second break, then repeat the 30-second strap pull, letting the strap do the work while the foot stays relaxed.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "03:04"
+    }
+  ],
+  "video_length": 799
+}

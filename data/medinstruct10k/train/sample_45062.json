@@ -1,0 +1,25 @@
+{
+  "sample_id": 45062,
+  "video_id": "v2mY1h0BdTw",
+  "question": "how to apply cling film to the burn wound?",
+  "segment_start": "05:11",
+  "segment_end": "05:44",
+  "steps_list": [
+    {
+      "step_caption": "Support the arm at the elbow.",
+      "step_caption_start": "05:11",
+      "step_caption_end": "05:26"
+    },
+    {
+      "step_caption": "Undo the cling film.",
+      "step_caption_start": "05:26",
+      "step_caption_end": "05:35"
+    },
+    {
+      "step_caption": "Wrap the cling film around the wound.",
+      "step_caption_start": "05:35",
+      "step_caption_end": "05:44"
+    }
+  ],
+  "video_length": 646
+}

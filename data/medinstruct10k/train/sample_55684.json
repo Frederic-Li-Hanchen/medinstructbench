@@ -1,0 +1,30 @@
+{
+  "sample_id": 55684,
+  "video_id": "wl_aSwpGKSU",
+  "question": "how to adjust the height of the crutches?",
+  "segment_start": "03:00",
+  "segment_end": "04:03",
+  "steps_list": [
+    {
+      "step_caption": "Grab the other crutch",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Make adjustments to the other crutch",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Put the crutch under the other arm and check the arm's angle",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Instruct the patient to keep pressure off their armpit",
+      "step_caption_start": "03:46",
+      "step_caption_end": "04:03"
+    }
+  ],
+  "video_length": 410
+}

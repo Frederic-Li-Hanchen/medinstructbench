@@ -1,0 +1,20 @@
+{
+  "sample_id": 12173,
+  "video_id": "Tqf6QI3ZWwk",
+  "question": "how to use an automated external defibrillator (AED)?",
+  "segment_start": "02:08",
+  "segment_end": "02:33",
+  "steps_list": [
+    {
+      "step_caption": "Allow the AED to analyze the heart rhythm and step back from the patient.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Deliver the shock when prompted.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:33"
+    }
+  ],
+  "video_length": 223
+}

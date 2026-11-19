@@ -1,0 +1,25 @@
+{
+  "sample_id": 14637,
+  "video_id": "Fs3eHmTpTXU",
+  "question": "how to measure and drain urine output using a urometer",
+  "segment_start": "00:50",
+  "segment_end": "01:19",
+  "steps_list": [
+    {
+      "step_caption": "Read the measurement of the urine in the urometer.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Dump the urine into the collection bag.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Empty the collection bag.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:19"
+    }
+  ],
+  "video_length": 90
+}

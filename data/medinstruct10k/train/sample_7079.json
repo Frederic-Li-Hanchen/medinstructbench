@@ -1,0 +1,35 @@
+{
+  "sample_id": 7079,
+  "video_id": "KgtXn03PMQo",
+  "question": "how to use a nebulizer?",
+  "segment_start": "00:37",
+  "segment_end": "01:29",
+  "steps_list": [
+    {
+      "step_caption": "Plug the nebulizer into a wall outlet.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Locate the on and off switch on the nebulizer.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Place your mouth on the mouthpiece and breathe normally.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Open the vial and add the medication.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Turn the nebulizer on and inhale the mist.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:29"
+    }
+  ],
+  "video_length": 265
+}

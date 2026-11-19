@@ -1,0 +1,25 @@
+{
+  "sample_id": 21937,
+  "video_id": "6iAKaH4L2y8",
+  "question": "how to draw and inject insulin using a syringe",
+  "segment_start": "00:49",
+  "segment_end": "01:19",
+  "steps_list": [
+    {
+      "step_caption": "Draw the insulin out of the bottle.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Inject the insulin into the site.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Put the cap back on the syringe.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:19"
+    }
+  ],
+  "video_length": 88
+}

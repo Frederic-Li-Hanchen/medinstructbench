@@ -1,0 +1,22 @@
+{
+  "sample_id": 1275,
+  "question": "How to treat neck pain by bending the neck sideways?",
+  "video_id": "2NOsE-VPpkE",
+  "segment_start": "01:22",
+  "segment_end": "01:55",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Gently tilt the head sideways, bringing the ear toward the shoulder without raising the shoulder, and hold the stretch 5-10 seconds.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Tilt the head to the opposite side and hold 5-10 seconds, repeating 3-5 times in each direction.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:55"
+    }
+  ],
+  "video_length": 295
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 791,
+  "question": "How to do pigeon lunge stretches to mobilize your hips?",
+  "video_id": "ADIutkIxQFM",
+  "segment_start": "08:48",
+  "segment_end": "09:05",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "From hands and knees, bring one knee forward toward the hands.",
+      "step_caption_start": "08:48",
+      "step_caption_end": "08:54"
+    },
+    {
+      "step_caption": "Rotate the front hip outward so the shin angles across under the body.",
+      "step_caption_start": "08:54",
+      "step_caption_end": "08:56"
+    },
+    {
+      "step_caption": "Slide the back leg straight back and sink the hips into the pigeon stretch.",
+      "step_caption_start": "08:56",
+      "step_caption_end": "09:05"
+    }
+  ],
+  "video_length": 744
+}

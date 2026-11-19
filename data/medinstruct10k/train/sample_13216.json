@@ -1,0 +1,25 @@
+{
+  "sample_id": 13216,
+  "video_id": "cm3w8gj43Z8",
+  "question": "how to get rid of excess juice from a cotton ball?",
+  "segment_start": "01:41",
+  "segment_end": "02:05",
+  "steps_list": [
+    {
+      "step_caption": "Bring the cotton ball to the bathroom.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Squeeze the cotton ball over the sink to remove excess juice.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Place the cotton ball back on the desk.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:05"
+    }
+  ],
+  "video_length": 375
+}

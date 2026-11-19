@@ -1,0 +1,30 @@
+{
+  "sample_id": 56065,
+  "video_id": "FpC4fKPSuX4",
+  "question": "how to treat a burn",
+  "segment_start": "00:00",
+  "segment_end": "00:51",
+  "steps_list": [
+    {
+      "step_caption": "Check for head or spine injury in case of electrical burn.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:13"
+    },
+    {
+      "step_caption": "Cool superficial burn with running water.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Call EMS for partial or full thickness burns.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Treat for shock if burn covers more than 10 percent of body.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:51"
+    }
+  ],
+  "video_length": 109
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 2461,
+  "question": "How to perform soleus stretches to rehabilitate an ankle sprain?",
+  "video_id": "Ehan_VI7p4c",
+  "segment_start": "09:52",
+  "segment_end": "10:11",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Get into the staggered calf-stretch position with one hand on the table and the back leg straight.",
+      "step_caption_start": "09:52",
+      "step_caption_end": "09:56"
+    },
+    {
+      "step_caption": "Bend the back knee to stretch the soleus, holding 3 times for 20 seconds.",
+      "step_caption_start": "09:56",
+      "step_caption_end": "10:11"
+    }
+  ],
+  "video_length": 723
+}

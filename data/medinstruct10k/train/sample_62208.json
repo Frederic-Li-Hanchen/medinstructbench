@@ -1,0 +1,45 @@
+{
+  "sample_id": 62208,
+  "video_id": "SWJYL4hwMWY",
+  "question": "how to perform cpr on an unconscious adult?",
+  "segment_start": "00:36",
+  "segment_end": "02:08",
+  "steps_list": [
+    {
+      "step_caption": "Instruct someone to call 911 or activate the emergency response team.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Check for responsiveness, open the airway, and look, listen, and feel for breathing.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Administer two rescue breaths.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Check for a carotid pulse.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Administer two additional rescue breaths.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Continue the cycle of 30 compressions and 2 breaths.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:08"
+    }
+  ],
+  "video_length": 130
+}

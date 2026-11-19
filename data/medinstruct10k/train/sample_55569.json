@@ -1,0 +1,30 @@
+{
+  "sample_id": 55569,
+  "video_id": "hjZ6fm_gqSI",
+  "question": "how to prepare and administer medication through a feeding tube syringe",
+  "segment_start": "11:56",
+  "segment_end": "12:07",
+  "steps_list": [
+    {
+      "step_caption": "Pour the liquid medication into a small cup.",
+      "step_caption_start": "11:56",
+      "step_caption_end": "11:59"
+    },
+    {
+      "step_caption": "Add a small amount of water to the cup and swirl to mix.",
+      "step_caption_start": "11:59",
+      "step_caption_end": "12:02"
+    },
+    {
+      "step_caption": "Draw the diluted medication mixture into an enteral syringe.",
+      "step_caption_start": "12:02",
+      "step_caption_end": "12:05"
+    },
+    {
+      "step_caption": "Attach the enteral syringe to the feeding tube extension set.",
+      "step_caption_start": "12:05",
+      "step_caption_end": "12:07"
+    }
+  ],
+  "video_length": 895
+}

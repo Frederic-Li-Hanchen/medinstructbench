@@ -1,0 +1,47 @@
+{
+  "sample_id": 1617,
+  "question": "How to self-massage the shoulder with a small sports ball and a wall to treat muscle knots?",
+  "video_id": "jVnpRX2Rywo",
+  "segment_start": "08:04",
+  "segment_end": "09:13",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place a lacrosse ball or racquetball against a doorframe directly over the sore spot on the front of the shoulder.",
+      "step_caption_start": "08:04",
+      "step_caption_end": "08:16"
+    },
+    {
+      "step_caption": "Lean your body weight into the ball against the doorframe.",
+      "step_caption_start": "08:16",
+      "step_caption_end": "08:19"
+    },
+    {
+      "step_caption": "Massage the area in small circles by rotating the arm for 10 to 15 seconds until it releases.",
+      "step_caption_start": "08:19",
+      "step_caption_end": "08:32"
+    },
+    {
+      "step_caption": "Raise the arm to shoulder height, lowering into a scissor stance if needed.",
+      "step_caption_start": "08:32",
+      "step_caption_end": "08:42"
+    },
+    {
+      "step_caption": "Apply pressure and reach the arm forward, hold 5 to 10 seconds, then bring the elbow back; repeat slowly for five repetitions.",
+      "step_caption_start": "08:42",
+      "step_caption_end": "09:08"
+    },
+    {
+      "step_caption": "Reposition the ball to target other spots.",
+      "step_caption_start": "09:08",
+      "step_caption_end": "09:12"
+    },
+    {
+      "step_caption": "Switch to the other shoulder.",
+      "step_caption_start": "09:12",
+      "step_caption_end": "09:13"
+    }
+  ],
+  "video_length": 565
+}

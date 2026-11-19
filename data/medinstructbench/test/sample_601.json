@@ -1,0 +1,27 @@
+{
+  "sample_id": 601,
+  "question": "How to work the muscles around the knee?",
+  "video_id": "VWMxjFuYHPc",
+  "segment_start": "03:35",
+  "segment_end": "04:12",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Place a loop resistance band just above your knees.",
+      "step_caption_start": "03:35",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Lie back down on your back with your knees bent and feet flat.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "03:55"
+    },
+    {
+      "step_caption": "Slowly roll your knees outward against the band, then control them back in.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:12"
+    }
+  ],
+  "video_length": 806
+}

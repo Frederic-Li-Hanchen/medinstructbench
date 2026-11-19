@@ -1,0 +1,25 @@
+{
+  "sample_id": 44395,
+  "video_id": "4qWLO4CJQQI",
+  "question": "how to prepare a warm foot bath and test the water temperature?",
+  "segment_start": "06:56",
+  "segment_end": "07:16",
+  "steps_list": [
+    {
+      "step_caption": "Test the initial water temperature with your elbow.",
+      "step_caption_start": "06:56",
+      "step_caption_end": "07:00"
+    },
+    {
+      "step_caption": "Add boiling water from a kettle to increase the temperature.",
+      "step_caption_start": "07:00",
+      "step_caption_end": "07:10"
+    },
+    {
+      "step_caption": "Retest the water temperature with your elbow.",
+      "step_caption_start": "07:10",
+      "step_caption_end": "07:16"
+    }
+  ],
+  "video_length": 1709
+}

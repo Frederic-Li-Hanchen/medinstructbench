@@ -1,0 +1,25 @@
+{
+  "sample_id": 63085,
+  "video_id": "dbwhZQbLuK0",
+  "question": "how to measure the range of motion using a goniometer?",
+  "segment_start": "03:48",
+  "segment_end": "04:10",
+  "steps_list": [
+    {
+      "step_caption": "Ask the patient to extend the wrist.",
+      "step_caption_start": "03:48",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Move the goniometer arm against the forearm.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Read the range of motion on the scale.",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:10"
+    }
+  ],
+  "video_length": 250
+}

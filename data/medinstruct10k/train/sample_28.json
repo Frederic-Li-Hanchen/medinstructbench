@@ -1,0 +1,30 @@
+{
+  "sample_id": 28,
+  "video_id": "tf0RIri4NhI",
+  "question": "how to remove the ferrule from a water flosser?",
+  "segment_start": "01:14",
+  "segment_end": "02:16",
+  "steps_list": [
+    {
+      "step_caption": "Separate the blue back cover from the white case",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Insert a flat blade screwdriver into the top of the case",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Pry the ferrule out of the case",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Remove the ferrule and set it aside",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:16"
+    }
+  ],
+  "video_length": 529
+}

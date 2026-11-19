@@ -1,0 +1,35 @@
+{
+  "sample_id": 66311,
+  "video_id": "uR7DOP1h77A",
+  "question": "how to properly brush your teeth to prevent cavities?",
+  "segment_start": "00:02",
+  "segment_end": "00:26",
+  "steps_list": [
+    {
+      "step_caption": "Use a soft toothbrush.",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:08"
+    },
+    {
+      "step_caption": "Apply fluoride toothpaste.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:10"
+    },
+    {
+      "step_caption": "Brush at the correct angle and in a pattern.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:14"
+    },
+    {
+      "step_caption": "Brush at least twice a day.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:20"
+    },
+    {
+      "step_caption": "Use a soft brush to protect teeth and gums.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:26"
+    }
+  ],
+  "video_length": 106
+}

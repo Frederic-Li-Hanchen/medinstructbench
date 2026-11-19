@@ -1,0 +1,25 @@
+{
+  "sample_id": 13000,
+  "video_id": "f0FsjQElvvM",
+  "question": "how to vent and flush a feeding tube line after feeding using a syringe?",
+  "segment_start": "00:06",
+  "segment_end": "00:22",
+  "steps_list": [
+    {
+      "step_caption": "Obtain a 60 ml syringe to vent and flush the feeding tube line.",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:11"
+    },
+    {
+      "step_caption": "Pull the air or gas out of the stomach using the syringe.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Flush the line with water.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:22"
+    }
+  ],
+  "video_length": 158
+}

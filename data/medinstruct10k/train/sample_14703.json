@@ -1,0 +1,30 @@
+{
+  "sample_id": 14703,
+  "video_id": "WoP6E05QK3c",
+  "question": "how to collect a clean-catch urine specimen?",
+  "segment_start": "02:39",
+  "segment_end": "03:00",
+  "steps_list": [
+    {
+      "step_caption": "Stop the urine stream.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Cap the specimen cup immediately.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Finish urinating into the toilet and wipe.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Place the specimen in the lab door.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:00"
+    }
+  ],
+  "video_length": 207
+}

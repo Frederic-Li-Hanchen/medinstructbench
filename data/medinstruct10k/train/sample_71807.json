@@ -1,0 +1,25 @@
+{
+  "sample_id": 71807,
+  "video_id": "nBhFX7Y7uMM",
+  "question": "how to perform chest compressions for CPR?",
+  "segment_start": "00:41",
+  "segment_end": "01:01",
+  "steps_list": [
+    {
+      "step_caption": "Look straight down and use your body weight to compress the chest.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Avoid rocking, bouncing, or using excessive arm muscle force during compressions.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Position your compressions at the center of the chest between the nipples.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:01"
+    }
+  ],
+  "video_length": 62
+}

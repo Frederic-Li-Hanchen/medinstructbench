@@ -1,0 +1,35 @@
+{
+  "sample_id": 61103,
+  "video_id": "YACtesAiLlU",
+  "question": "how to prepare for the female foley catheter insertion?",
+  "segment_start": "00:00",
+  "segment_end": "03:22",
+  "steps_list": [
+    {
+      "step_caption": "Set up a sterile field.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Place the sterile drape.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Wear sterile gloves.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Position the sterile drape.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Prepare equipment from the kit.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "03:22"
+    }
+  ],
+  "video_length": 533
+}

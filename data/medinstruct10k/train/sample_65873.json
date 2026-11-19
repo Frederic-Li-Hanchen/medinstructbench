@@ -1,0 +1,35 @@
+{
+  "sample_id": 65873,
+  "video_id": "T_mh6kfmkoY",
+  "question": "how to mold a mouth guard?",
+  "segment_start": "00:00",
+  "segment_end": "02:24",
+  "steps_list": [
+    {
+      "step_caption": "Bring a pot of water to a boil, then remove it from the heat source.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Place the mouth guard into the hot water for the recommended time.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Remove the mouth guard from the water and let it cool for a few seconds.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Insert the mouth guard into your mouth, applying suction and pressure to mold it to your teeth.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Remove the mouth guard and allow it to cool and harden completely.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "02:24"
+    }
+  ],
+  "video_length": 151
+}

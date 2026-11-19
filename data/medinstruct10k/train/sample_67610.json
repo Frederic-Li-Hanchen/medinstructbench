@@ -1,0 +1,30 @@
+{
+  "sample_id": 67610,
+  "video_id": "NVjkEC0K5M8",
+  "question": "how to perform a seated spinal twist exercise?",
+  "segment_start": "01:30",
+  "segment_end": "02:38",
+  "steps_list": [
+    {
+      "step_caption": "Sit down in a chair.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Place one arm on the back of the chair.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Twist your torso from your navel, bringing your neck around last.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Repeat the stretch on the opposite side.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:38"
+    }
+  ],
+  "video_length": 327
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 1372,
+  "question": "How to treat long-lasting foot pain by performing a splain massage?",
+  "video_id": "aQ4R8E6m-VY",
+  "segment_start": "07:17",
+  "segment_end": "07:56",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Continue massaging the foot, working through any tenderness.",
+      "step_caption_start": "07:17",
+      "step_caption_end": "07:18"
+    },
+    {
+      "step_caption": "Perform the splay massage by placing the thumbs together on the sole and pulling them apart with pressure.",
+      "step_caption_start": "07:18",
+      "step_caption_end": "07:45"
+    },
+    {
+      "step_caption": "Extend the splay massage up into the heel.",
+      "step_caption_start": "07:45",
+      "step_caption_end": "07:56"
+    }
+  ],
+  "video_length": 590
+}

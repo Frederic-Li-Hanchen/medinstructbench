@@ -1,0 +1,40 @@
+{
+  "sample_id": 11824,
+  "video_id": "kgw5kqe9AYk",
+  "question": "how to use an aed?",
+  "segment_start": "02:41",
+  "segment_end": "03:48",
+  "steps_list": [
+    {
+      "step_caption": "Call 911 and expose the patient's bare chest.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Remove the pad package from the AED, tear it open, and take out the pads.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Peel the first pad from the plastic and firmly place it on the patient's chest.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Peel the second pad from the plastic and firmly place it in the location shown.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Stand clear without touching the patient while the AED analyzes the heart rhythm and delivers a shock.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Once it is safe to touch the patient, begin CPR chest compressions as instructed.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:48"
+    }
+  ],
+  "video_length": 263
+}

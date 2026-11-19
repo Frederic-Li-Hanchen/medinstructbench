@@ -1,0 +1,30 @@
+{
+  "sample_id": 69389,
+  "video_id": "v2mY1h0BdTw",
+  "question": "how to cover a burn with conventional cling film?",
+  "segment_start": "04:50",
+  "segment_end": "06:05",
+  "steps_list": [
+    {
+      "step_caption": "Lift and support the patient's arm",
+      "step_caption_start": "04:50",
+      "step_caption_end": "05:26"
+    },
+    {
+      "step_caption": "Unroll the cling film over the burn area",
+      "step_caption_start": "05:26",
+      "step_caption_end": "05:35"
+    },
+    {
+      "step_caption": "Wrap the cling film loosely around the burn wound",
+      "step_caption_start": "05:35",
+      "step_caption_end": "05:45"
+    },
+    {
+      "step_caption": "Lower the patient's arm to rest",
+      "step_caption_start": "05:45",
+      "step_caption_end": "06:05"
+    }
+  ],
+  "video_length": 646
+}

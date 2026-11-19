@@ -1,0 +1,30 @@
+{
+  "sample_id": 55586,
+  "video_id": "NPf9PWJJzoo",
+  "question": "how to treat a cut?",
+  "segment_start": "00:00",
+  "segment_end": "01:13",
+  "steps_list": [
+    {
+      "step_caption": "Wear gloves to prevent infection",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:16"
+    },
+    {
+      "step_caption": "Rinse and dry the cut",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Apply pressure with a gauze pad",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Wrap the cut and monitor for signs of infection",
+      "step_caption_start": "00:44",
+      "step_caption_end": "01:13"
+    }
+  ],
+  "video_length": 103
+}

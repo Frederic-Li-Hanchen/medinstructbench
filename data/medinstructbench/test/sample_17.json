@@ -1,0 +1,32 @@
+{
+  "sample_id": 17,
+  "question": "How to transfer the injured person using spineboard techniques?",
+  "video_id": "tR4O9pvnFuw",
+  "segment_start": "07:28",
+  "segment_end": "07:53",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Position six or more trained rescuers around the injured athlete, with one stabilizing the head, in preparation for the lift.",
+      "step_caption_start": "07:28",
+      "step_caption_end": "07:37"
+    },
+    {
+      "step_caption": "On the leader's command, lift the athlete in unison a few inches off the ground.",
+      "step_caption_start": "07:37",
+      "step_caption_end": "07:38"
+    },
+    {
+      "step_caption": "Hold the athlete level while the spineboard is slid underneath, using more rescuers for heavier individuals.",
+      "step_caption_start": "07:38",
+      "step_caption_end": "07:44"
+    },
+    {
+      "step_caption": "Lower the athlete onto the spineboard while maintaining spinal alignment.",
+      "step_caption_start": "07:44",
+      "step_caption_end": "07:53"
+    }
+  ],
+  "video_length": 742
+}

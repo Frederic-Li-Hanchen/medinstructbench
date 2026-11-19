@@ -1,0 +1,20 @@
+{
+  "sample_id": 7693,
+  "video_id": "cD7QlyQ_jTs",
+  "question": "how to remove a blood clot using a cell ox?",
+  "segment_start": "01:34",
+  "segment_end": "01:56",
+  "steps_list": [
+    {
+      "step_caption": "Test the wound to simulate transportation and ensure it prevents rebleeding.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Pull the clot out of the wound to remove it.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:56"
+    }
+  ],
+  "video_length": 173
+}

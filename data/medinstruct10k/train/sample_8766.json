@@ -1,0 +1,25 @@
+{
+  "sample_id": 8766,
+  "video_id": "PuXn02aIPcQ",
+  "question": "how to care for your contact lens case?",
+  "segment_start": "05:55",
+  "segment_end": "06:30",
+  "steps_list": [
+    {
+      "step_caption": "Follow the contact lens solution instructions and apply the lens.",
+      "step_caption_start": "05:55",
+      "step_caption_end": "06:10"
+    },
+    {
+      "step_caption": "Rinse the empty contact lens case with hot tap water.",
+      "step_caption_start": "06:10",
+      "step_caption_end": "06:19"
+    },
+    {
+      "step_caption": "Allow the contact lens case to air dry and replace it monthly.",
+      "step_caption_start": "06:19",
+      "step_caption_end": "06:30"
+    }
+  ],
+  "video_length": 504
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 54150,
+  "video_id": "26eQsE2tD-Q",
+  "question": "how to attach the pads to the chest?",
+  "segment_start": "00:48",
+  "segment_end": "01:48",
+  "steps_list": [
+    {
+      "step_caption": "Remove the person's clothing to expose their chest.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Check the diagram on the pads to determine their correct placement.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Push the pads firmly onto the individual's chest.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Follow the machine's voice prompts to either step back or continue CPR.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:48"
+    }
+  ],
+  "video_length": 268
+}

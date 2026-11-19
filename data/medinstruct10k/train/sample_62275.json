@@ -1,0 +1,30 @@
+{
+  "sample_id": 62275,
+  "video_id": "sWXB2JMnu6A",
+  "question": "how to treat itchy eyes with ice-cold compresses?",
+  "segment_start": "00:16",
+  "segment_end": "01:00",
+  "steps_list": [
+    {
+      "step_caption": "Take a soft cotton cloth/towel.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Dip it in a bowl of clean ice-cold water.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Squeeze out excess water.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Gently press the cold cloth to your closed eyes for relief.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "01:00"
+    }
+  ],
+  "video_length": 68
+}

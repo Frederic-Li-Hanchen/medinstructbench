@@ -1,0 +1,25 @@
+{
+  "sample_id": 8060,
+  "video_id": "TkrwSZCYNRs",
+  "question": "how to walk with crutches?",
+  "segment_start": "01:01",
+  "segment_end": "02:30",
+  "steps_list": [
+    {
+      "step_caption": "Position the crutches slightly wider than shoulder-width apart to form a triangle with your uninjured foot.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Move the crutches forward and step to them with your uninjured foot, eventually progressing to stepping past them.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Step forward with the crutches and your injured leg simultaneously, bearing weight on it, then step past with your uninjured leg.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:30"
+    }
+  ],
+  "video_length": 151
+}

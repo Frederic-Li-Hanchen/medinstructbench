@@ -1,0 +1,22 @@
+{
+  "sample_id": 2220,
+  "question": "How to identify precancerous skin on the chest?",
+  "video_id": "6Mvag5-TrQI",
+  "segment_start": "03:51",
+  "segment_end": "04:03",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Move down from the face and inspect the chest for widespread sun damage and precancerous areas.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "03:58"
+    },
+    {
+      "step_caption": "Feel the chest skin for rough, scaly patches that persist beyond six weeks.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:03"
+    }
+  ],
+  "video_length": 558
+}

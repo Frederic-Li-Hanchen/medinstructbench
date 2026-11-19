@@ -1,0 +1,25 @@
+{
+  "sample_id": 7990,
+  "video_id": "bvtCcN4lvpA",
+  "question": "how to walk with crutches?",
+  "segment_start": "00:00",
+  "segment_end": "00:23",
+  "steps_list": [
+    {
+      "step_caption": "Have a nurse or equipment representative adjust the crutches to your height.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:05"
+    },
+    {
+      "step_caption": "Ensure the crutches fit about three finger widths under your armpit and your wrist falls at the handpiece.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Walk with the crutches, bearing weight on the padded hand grip using your hands, avoiding weight in your armpits.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:23"
+    }
+  ],
+  "video_length": 185
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 27813,
+  "video_id": "QIt-FCJjLsg",
+  "question": "how to perform compressions if someone is unconscious?",
+  "segment_start": "02:26",
+  "segment_end": "03:31",
+  "steps_list": [
+    {
+      "step_caption": "Check the person for responsiveness.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Point at a specific person and tell them to call 911.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Perform 30 compressions on the chest.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:57"
+    },
+    {
+      "step_caption": "Blow 2 breaths of air into the person.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Continue performing CPR until an AED or help arrives.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:31"
+    }
+  ],
+  "video_length": 217
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 18034,
+  "video_id": "4bxHV5u3DA4",
+  "question": "how to handle the sterilized tray?",
+  "segment_start": "05:46",
+  "segment_end": "06:14",
+  "steps_list": [
+    {
+      "step_caption": "Bring the wrapped tray to the operating room.",
+      "step_caption_start": "05:46",
+      "step_caption_end": "05:57"
+    },
+    {
+      "step_caption": "Pass the tray into the operating room allowing only the inner wrap to enter.",
+      "step_caption_start": "05:57",
+      "step_caption_end": "06:04"
+    },
+    {
+      "step_caption": "Open the tray in an aseptic manner.",
+      "step_caption_start": "06:04",
+      "step_caption_end": "06:09"
+    },
+    {
+      "step_caption": "Use the wrap as a sterile field to arrange instruments.",
+      "step_caption_start": "06:09",
+      "step_caption_end": "06:14"
+    }
+  ],
+  "video_length": 424
+}

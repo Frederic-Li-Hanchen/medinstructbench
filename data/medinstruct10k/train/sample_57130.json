@@ -1,0 +1,35 @@
+{
+  "sample_id": 57130,
+  "video_id": "W2t0KuMOosE",
+  "question": "how to clean the teeth with the floss?",
+  "segment_start": "14:24",
+  "segment_end": "15:51",
+  "steps_list": [
+    {
+      "step_caption": "Hold the floss properly with your fingers.",
+      "step_caption_start": "14:24",
+      "step_caption_end": "14:55"
+    },
+    {
+      "step_caption": "Insert the floss between two teeth and form a U shape.",
+      "step_caption_start": "14:55",
+      "step_caption_end": "15:10"
+    },
+    {
+      "step_caption": "Slide the floss into the space between the gums and the tooth.",
+      "step_caption_start": "15:10",
+      "step_caption_end": "15:19"
+    },
+    {
+      "step_caption": "Move the floss up and down against the side of the tooth.",
+      "step_caption_start": "15:19",
+      "step_caption_end": "15:29"
+    },
+    {
+      "step_caption": "Clean the opposing surface of the adjacent tooth.",
+      "step_caption_start": "15:29",
+      "step_caption_end": "15:51"
+    }
+  ],
+  "video_length": 1118
+}

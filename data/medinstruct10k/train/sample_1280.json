@@ -1,0 +1,30 @@
+{
+  "sample_id": 1280,
+  "video_id": "DEbh3atxrd4",
+  "question": "how to use an ice pack to treat a leg hematoma?",
+  "segment_start": "00:12",
+  "segment_end": "01:31",
+  "steps_list": [
+    {
+      "step_caption": "Identify the injured area on the leg.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Activate the instant ice pack by breaking the inner pouch and shaking it.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Place the activated ice pack over the hematoma.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Secure the ice pack to the leg using a cohesive bandage.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:31"
+    }
+  ],
+  "video_length": 95
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 16882,
+  "video_id": "KFM8gdVmAaA",
+  "question": "how to clean a full arch bridge with a water prick?",
+  "segment_start": "00:12",
+  "segment_end": "01:06",
+  "steps_list": [
+    {
+      "step_caption": "Heat the main tube of the waterpik slowly to bend it.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Cool the waterpik to freeze it in the bent position.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Clean under the bridge using the shaped waterpik.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Remove the temporary implant bridge to inspect the cleaned area.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:06"
+    }
+  ],
+  "video_length": 76
+}

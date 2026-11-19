@@ -1,0 +1,30 @@
+{
+  "sample_id": 27825,
+  "video_id": "WO65L6H2JHs",
+  "question": "how to perform CPR on an adult",
+  "segment_start": "00:34",
+  "segment_end": "01:55",
+  "steps_list": [
+    {
+      "step_caption": "Position hands on the chest.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Tilt the head back, pinch the nose, and give 2 long breaths.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Check the pulse for 10 seconds.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:55"
+    }
+  ],
+  "video_length": 132
+}

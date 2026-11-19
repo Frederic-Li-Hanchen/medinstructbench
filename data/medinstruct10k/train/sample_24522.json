@@ -1,0 +1,25 @@
+{
+  "sample_id": 24522,
+  "video_id": "aJngqmefJyY",
+  "question": "how to suture the skin?",
+  "segment_start": "01:37",
+  "segment_end": "02:14",
+  "steps_list": [
+    {
+      "step_caption": "Take a deep bite that goes all the way through the dermis to evert the stitch.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Pull the thread through the skin while only touching the skin surface with the instruments.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Tie a surgeon's knot using two loops and cinch it tightly.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:14"
+    }
+  ],
+  "video_length": 165
+}

@@ -1,0 +1,57 @@
+{
+  "sample_id": 1287,
+  "question": "How to stretch the wrist on a flat surface for wrist mobility and pain relief?",
+  "video_id": "a-vJGH6ex_8",
+  "segment_start": "04:32",
+  "segment_end": "06:58",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand at a flat, elevated surface such as a desk or countertop.",
+      "step_caption_start": "04:32",
+      "step_caption_end": "04:43"
+    },
+    {
+      "step_caption": "Place the palm of the affected wrist flat on the surface, keeping the elbow straight and the hand flat.",
+      "step_caption_start": "04:43",
+      "step_caption_end": "04:56"
+    },
+    {
+      "step_caption": "Press the hand down with the other fist or flat hand to keep it from lifting.",
+      "step_caption_start": "04:56",
+      "step_caption_end": "05:04"
+    },
+    {
+      "step_caption": "Lean your body weight forward into the wrist stretch with the elbow straight and the palm down, holding 10\u201315 seconds for 3\u20135 repetitions.",
+      "step_caption_start": "05:04",
+      "step_caption_end": "05:37"
+    },
+    {
+      "step_caption": "Lift and turn the hand clockwise in increments, keeping the elbow straight, and hold at the tight point for 10-15 seconds.",
+      "step_caption_start": "05:37",
+      "step_caption_end": "06:08"
+    },
+    {
+      "step_caption": "Hold the tight or achy position for 10\u201315 seconds, relax, then build further into the stretch.",
+      "step_caption_start": "06:08",
+      "step_caption_end": "06:22"
+    },
+    {
+      "step_caption": "Repeat the dynamic circular stretch in a counterclockwise direction.",
+      "step_caption_start": "06:22",
+      "step_caption_end": "06:28"
+    },
+    {
+      "step_caption": "Turn the hand over so the palm faces up toward the ceiling.",
+      "step_caption_start": "06:28",
+      "step_caption_end": "06:36"
+    },
+    {
+      "step_caption": "Lean forward into the stretch with the elbow straight, holding 10\u201315 seconds for 3\u20135 repetitions.",
+      "step_caption_start": "06:36",
+      "step_caption_end": "06:58"
+    }
+  ],
+  "video_length": 773
+}

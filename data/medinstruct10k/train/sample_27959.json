@@ -1,0 +1,40 @@
+{
+  "sample_id": 27959,
+  "video_id": "SlDSYuCeCHI",
+  "question": "how to clean the hearing aid?",
+  "segment_start": "01:15",
+  "segment_end": "03:08",
+  "steps_list": [
+    {
+      "step_caption": "Remove the plug from the hearing aid.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Use a wire to clear out the pathway of the hearing aid.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Repeat the cleaning process on the other hearing aid.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Replace the plug back onto the hearing aid.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Replace the battery in the hearing aid.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Test the hearing aid by cupping it in your hands.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:08"
+    }
+  ],
+  "video_length": 195
+}

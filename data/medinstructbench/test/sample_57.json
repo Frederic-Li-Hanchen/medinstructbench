@@ -1,0 +1,42 @@
+{
+  "sample_id": 57,
+  "question": "How to heal proprioception?",
+  "video_id": "oIYW7AkE5PM",
+  "segment_start": "08:28",
+  "segment_end": "09:51",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand on the wobble board with both feet while holding a walker for support.",
+      "step_caption_start": "08:28",
+      "step_caption_end": "08:39"
+    },
+    {
+      "step_caption": "Tilt the wobble board forward and backward for 60 seconds.",
+      "step_caption_start": "08:39",
+      "step_caption_end": "09:02"
+    },
+    {
+      "step_caption": "Tilt the wobble board from right to left with the knees slightly bent.",
+      "step_caption_start": "09:02",
+      "step_caption_end": "09:24"
+    },
+    {
+      "step_caption": "Roll the board edge around clockwise for one minute.",
+      "step_caption_start": "09:24",
+      "step_caption_end": "09:28"
+    },
+    {
+      "step_caption": "Roll the board around counterclockwise for one minute.",
+      "step_caption_start": "09:28",
+      "step_caption_end": "09:31"
+    },
+    {
+      "step_caption": "Let go of the support and hold the board level to balance.",
+      "step_caption_start": "09:31",
+      "step_caption_end": "09:51"
+    }
+  ],
+  "video_length": 691
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 2813,
+  "video_id": "cQmlti1E3Bc",
+  "question": "how to apply a torniquet around the wound?",
+  "segment_start": "00:29",
+  "segment_end": "01:02",
+  "steps_list": [
+    {
+      "step_caption": "Apply the tourniquet around the limb at least 5cm above the wound",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Pull the strap tight and secure it firmly around the limb",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Twist the rod to tighten the tourniquet until the bleeding is under control",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:02"
+    }
+  ],
+  "video_length": 172
+}

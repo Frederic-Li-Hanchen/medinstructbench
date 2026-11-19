@@ -1,0 +1,45 @@
+{
+  "sample_id": 11279,
+  "video_id": "kxVYNRDnLKo",
+  "question": "how to create an arch by strapping the foot with Lodi tape?",
+  "segment_start": "00:41",
+  "segment_end": "04:34",
+  "steps_list": [
+    {
+      "step_caption": "Measure four strips of one-inch tape along the patient's foot.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Measure two strips of four-inch tape from the side of the foot to halfway up the arch.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Simulate spraying the foot with pre-tape spray and apply the first strip of one-inch tape around the heel.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Apply a second strip of one-inch tape around the heel, slightly overlapping the first.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Apply a strip of four-inch tape under the arch from the outside of the foot, pulling upwards to lift the arch.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "03:12"
+    },
+    {
+      "step_caption": "Apply a second strip of four-inch tape overlapping the first, pulling upwards to reinforce the arch.",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Anchor the tape edges with a final strip of one-inch tape around the heel and verify the support.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "04:34"
+    }
+  ],
+  "video_length": 275
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 1243,
+  "video_id": "Dnd9sfEjC3s",
+  "question": "how to use a hot or cold gel pack to treat an injured area?",
+  "segment_start": "00:03",
+  "segment_end": "00:24",
+  "steps_list": [
+    {
+      "step_caption": "Obtain a hot or cold gel pack to treat an injured area.",
+      "step_caption_start": "00:03",
+      "step_caption_end": "00:14"
+    },
+    {
+      "step_caption": "Place the gel pack in boiling water for about five minutes to use it as a hot pack.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Prepare to use the gel pack as a cold pack.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:24"
+    }
+  ],
+  "video_length": 41
+}

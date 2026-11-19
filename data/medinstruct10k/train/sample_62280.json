@@ -1,0 +1,30 @@
+{
+  "sample_id": 62280,
+  "video_id": "3_83MqtTOGk",
+  "question": "how to properly administer a shock?",
+  "segment_start": "01:23",
+  "segment_end": "02:40",
+  "steps_list": [
+    {
+      "step_caption": "Place the paddles securely on the chest or the machine.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Clear the area to ensure no one is touching the patient.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Remove any high-flow oxygen source from the patient's area.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Apply electro-conductive gel to the chest before placing the paddles.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:40"
+    }
+  ],
+  "video_length": 358
+}

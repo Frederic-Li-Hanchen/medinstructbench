@@ -1,0 +1,25 @@
+{
+  "sample_id": 28478,
+  "video_id": "7nkflApSi1o",
+  "question": "how to apply compression stockings",
+  "segment_start": "05:37",
+  "segment_end": "06:20",
+  "steps_list": [
+    {
+      "step_caption": "Gather the compression stocking and slip it over the patient's foot.",
+      "step_caption_start": "05:37",
+      "step_caption_end": "05:52"
+    },
+    {
+      "step_caption": "Roll the stocking up the patient's leg.",
+      "step_caption_start": "05:52",
+      "step_caption_end": "06:13"
+    },
+    {
+      "step_caption": "Cover the patient's legs with the bed sheet.",
+      "step_caption_start": "06:13",
+      "step_caption_end": "06:20"
+    }
+  ],
+  "video_length": 398
+}

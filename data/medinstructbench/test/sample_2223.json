@@ -1,0 +1,62 @@
+{
+  "sample_id": 2223,
+  "question": "How to identify sun damaged skin on the face?",
+  "video_id": "6Mvag5-TrQI",
+  "segment_start": "02:43",
+  "segment_end": "03:51",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Inspect the skin graft in front of the patient's ear from a previous skin cancer excision.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "03:03"
+    },
+    {
+      "step_caption": "Inspect the skin graft on the nose.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Look for rough, red, scaly solar (actinic) keratoses across the face.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Identify the precancerous intraepidermal carcinomas (IECs) on the forehead.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:20"
+    },
+    {
+      "step_caption": "Inspect the forehead for scars from previous excisions.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Inspect the nasal reconstruction down to the ala.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Inspect the lip for sites of previous carcinomas.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:33"
+    },
+    {
+      "step_caption": "Point out the widespread scars from previous BCC and SCC excisions on the side of the face.",
+      "step_caption_start": "03:33",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Inspect the ear for tissue lost to skin cancer excisions.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Identify the skin graft donor site at the front of the ear.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "03:51"
+    }
+  ],
+  "video_length": 558
+}

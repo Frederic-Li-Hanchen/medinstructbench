@@ -1,0 +1,30 @@
+{
+  "sample_id": 8527,
+  "video_id": "sxHnoJP4t7I",
+  "question": "how to remove the contact from the eye?",
+  "segment_start": "02:23",
+  "segment_end": "03:27",
+  "steps_list": [
+    {
+      "step_caption": "Place the pointer fingers on the top and bottom eyelids to open the eye wide.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Gently squeeze the contact lens together to remove it, and provide a pacifier for comfort.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "03:03"
+    },
+    {
+      "step_caption": "Move to the other eye and place the fingers on the top and bottom eyelids to open it wide.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:20"
+    },
+    {
+      "step_caption": "Gently squeeze the contact lens together to pop it out of the eye.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:27"
+    }
+  ],
+  "video_length": 373
+}

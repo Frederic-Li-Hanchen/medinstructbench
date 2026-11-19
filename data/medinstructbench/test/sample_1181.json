@@ -1,0 +1,27 @@
+{
+  "sample_id": 1181,
+  "question": "How to perform the high plank exercise for osteoporosis?",
+  "video_id": "Hy_TdbU6ALA",
+  "segment_start": "07:44",
+  "segment_end": "08:54",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get into a forearm plank with elbows under the shoulders and legs straight, keeping the back straight without sagging or raising the hips too high, and hold.",
+      "step_caption_start": "07:44",
+      "step_caption_end": "08:22"
+    },
+    {
+      "step_caption": "Lower the knees to the mat and rest.",
+      "step_caption_start": "08:22",
+      "step_caption_end": "08:27"
+    },
+    {
+      "step_caption": "Perform a high plank on the hands with the feet about shoulder-width apart, and hold.",
+      "step_caption_start": "08:27",
+      "step_caption_end": "08:54"
+    }
+  ],
+  "video_length": 667
+}

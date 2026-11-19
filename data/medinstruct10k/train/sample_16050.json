@@ -1,0 +1,30 @@
+{
+  "sample_id": 16050,
+  "video_id": "uDYVIfvKIK4",
+  "question": "how to measure metacarpophalangeal joint flexion using a goniometer",
+  "segment_start": "03:57",
+  "segment_end": "04:41",
+  "steps_list": [
+    {
+      "step_caption": "Instruct the patient to form a tabletop position with their hand.",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:02"
+    },
+    {
+      "step_caption": "Place the goniometer across the back of the metacarpal and the first proximal phalanx.",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:12"
+    },
+    {
+      "step_caption": "Align the goniometer's short edge across the metacarpal and its swing arm across the proximal phalanx to read the flexion measurement.",
+      "step_caption_start": "04:12",
+      "step_caption_end": "04:23"
+    },
+    {
+      "step_caption": "Account for any extension lag by recording the measurement as a range.",
+      "step_caption_start": "04:23",
+      "step_caption_end": "04:41"
+    }
+  ],
+  "video_length": 377
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 3699,
+  "video_id": "45kvj5E7sA4",
+  "question": "how to apply a contact lens?",
+  "segment_start": "00:28",
+  "segment_end": "01:15",
+  "steps_list": [
+    {
+      "step_caption": "Take the contact lens out of the container.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Examine the shape of the lens to ensure it is not inside out.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Place the contact lens on the tip of your index finger and look into the mirror.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Pull your upper and lower eyelids open, slide the lens onto the center of your eye, and blink.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:15"
+    }
+  ],
+  "video_length": 89
+}

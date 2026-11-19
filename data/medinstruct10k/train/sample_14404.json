@@ -1,0 +1,30 @@
+{
+  "sample_id": 14404,
+  "video_id": "v4xNlmYZ-lE",
+  "question": "how to seal the mask against the face?",
+  "segment_start": "00:27",
+  "segment_end": "00:59",
+  "steps_list": [
+    {
+      "step_caption": "Press firmly to seal the mask against the face.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Use the remaining fingers of your second hand along the bony margin of the jaw and lift the jaw.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Perform a head tilt-chin lift to open the airway and keep the head in a neutral position.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Give two breaths to the infant, delivering air over one second to make the chest rise.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:59"
+    }
+  ],
+  "video_length": 61
+}

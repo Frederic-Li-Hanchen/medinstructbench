@@ -1,0 +1,25 @@
+{
+  "sample_id": 14565,
+  "video_id": "kTAtUqrgjoQ",
+  "question": "how to seal the specimen cup?",
+  "segment_start": "05:04",
+  "segment_end": "06:17",
+  "steps_list": [
+    {
+      "step_caption": "Check the specimen cup to make sure it does not leak",
+      "step_caption_start": "05:04",
+      "step_caption_end": "05:19"
+    },
+    {
+      "step_caption": "Peel the seal off the chain of custody and place it over the cup lid and down the sides",
+      "step_caption_start": "05:19",
+      "step_caption_end": "05:54"
+    },
+    {
+      "step_caption": "Have the donor initial and date the seal and mark the remaining boxes",
+      "step_caption_start": "05:54",
+      "step_caption_end": "06:17"
+    }
+  ],
+  "video_length": 538
+}

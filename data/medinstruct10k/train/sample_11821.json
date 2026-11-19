@@ -1,0 +1,25 @@
+{
+  "sample_id": 11821,
+  "video_id": "Kih6922gd5c",
+  "question": "how to perform cardiopulmonary resuscitation using a defibrillator",
+  "segment_start": "03:55",
+  "segment_end": "04:12",
+  "steps_list": [
+    {
+      "step_caption": "Press both the paddles firmly against the patient's chest and deliver a shock.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:00"
+    },
+    {
+      "step_caption": "Restart chest massage immediately after delivering the shock.",
+      "step_caption_start": "04:00",
+      "step_caption_end": "04:05"
+    },
+    {
+      "step_caption": "Place the paddles back on the defibrillator.",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:12"
+    }
+  ],
+  "video_length": 356
+}

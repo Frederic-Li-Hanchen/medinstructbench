@@ -1,0 +1,32 @@
+{
+  "sample_id": 1813,
+  "question": "How can I do IT band stretch exercise to treat ID band pain with the foam roller? ",
+  "video_id": "jVvUW4SAMuk",
+  "segment_start": "09:16",
+  "segment_end": "09:50",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Lie down on your left side.",
+      "step_caption_start": "09:16",
+      "step_caption_end": "09:20"
+    },
+    {
+      "step_caption": "Grab your right foot and pull it back to stretch the quadriceps.",
+      "step_caption_start": "09:20",
+      "step_caption_end": "09:27"
+    },
+    {
+      "step_caption": "Hook your left leg over your right knee.",
+      "step_caption_start": "09:27",
+      "step_caption_end": "09:30"
+    },
+    {
+      "step_caption": "Press your right knee down toward the ground with your left heel and hold for 20 seconds, repeating three times.",
+      "step_caption_start": "09:30",
+      "step_caption_end": "09:50"
+    }
+  ],
+  "video_length": 672
+}

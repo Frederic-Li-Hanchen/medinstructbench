@@ -1,0 +1,20 @@
+{
+  "sample_id": 10855,
+  "video_id": "UD1PtzLDHx8",
+  "question": "how to safely apply a cold pack for therapeutic treatment?",
+  "segment_start": "02:05",
+  "segment_end": "03:05",
+  "steps_list": [
+    {
+      "step_caption": "Place the cold pack over a thin layer of clothing to protect the skin from frostbite.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Alternatively, use a thin towel as a protective barrier and leave the cold pack on for 15 to 20 minutes.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "03:05"
+    }
+  ],
+  "video_length": 224
+}

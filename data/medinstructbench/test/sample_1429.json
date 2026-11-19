@@ -1,0 +1,37 @@
+{
+  "sample_id": 1429,
+  "question": "How to regain bending in the knee through wall slides after surgery?",
+  "video_id": "7TAslg8p2Vo",
+  "segment_start": "03:17",
+  "segment_end": "03:44",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back with both heels resting up against the wall and legs straight.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Let gravity bend the operative knee as the foot slides down the wall toward the floor.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Slide the foot back up the wall to straighten the knee.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Cross the opposite leg over the operative leg, placing its foot on top of the operative foot.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:36"
+    },
+    {
+      "step_caption": "Use the opposite leg to gently and progressively push the operative foot down the wall to increase knee bend.",
+      "step_caption_start": "03:36",
+      "step_caption_end": "03:44"
+    }
+  ],
+  "video_length": 304
+}

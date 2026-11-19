@@ -1,0 +1,25 @@
+{
+  "sample_id": 5725,
+  "video_id": "I9i9G6Vh0x0",
+  "question": "how to adjust the length of an arm sling?",
+  "segment_start": "00:37",
+  "segment_end": "01:23",
+  "steps_list": [
+    {
+      "step_caption": "Take off the foam piece from the sling.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Fold the edge of the sling inwards.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Measure up your arm length and adjust the length of the sling.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:23"
+    }
+  ],
+  "video_length": 105
+}

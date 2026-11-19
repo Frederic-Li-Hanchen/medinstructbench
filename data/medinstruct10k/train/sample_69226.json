@@ -1,0 +1,25 @@
+{
+  "sample_id": 69226,
+  "video_id": "FmyoRYB1cE8",
+  "question": "how to do a quick fitting for a custom dental aligner",
+  "segment_start": "28:32",
+  "segment_end": "28:53",
+  "steps_list": [
+    {
+      "step_caption": "Inspect the trimmed dental aligner",
+      "step_caption_start": "28:32",
+      "step_caption_end": "28:36"
+    },
+    {
+      "step_caption": "Place the aligner on the teeth to check the fit",
+      "step_caption_start": "28:36",
+      "step_caption_end": "28:42"
+    },
+    {
+      "step_caption": "Remove the aligner and evaluate its tightness",
+      "step_caption_start": "28:42",
+      "step_caption_end": "28:53"
+    }
+  ],
+  "video_length": 1916
+}

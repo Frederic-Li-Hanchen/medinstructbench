@@ -1,0 +1,22 @@
+{
+  "sample_id": 685,
+  "question": "How to clean the tip of your eye ointment dispenser?",
+  "video_id": "QeTqTIS1qdQ",
+  "segment_start": "05:49",
+  "segment_end": "06:03",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "If the applicator tip touches your eyelid or finger, get some 99% rubbing alcohol.",
+      "step_caption_start": "05:49",
+      "step_caption_end": "05:59"
+    },
+    {
+      "step_caption": "Clean the ointment applicator tip with rubbing alcohol until it is clean.",
+      "step_caption_start": "05:59",
+      "step_caption_end": "06:03"
+    }
+  ],
+  "video_length": 420
+}

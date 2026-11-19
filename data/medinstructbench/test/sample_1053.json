@@ -1,0 +1,22 @@
+{
+  "sample_id": 1053,
+  "question": "How to exercise the quadricep muscles for pain relief while seated?",
+  "video_id": "_RN3AVn2ovM",
+  "segment_start": "05:22",
+  "segment_end": "06:06",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit in a chair with your hips and knees bent at about 90 degrees to prepare for the long arc quad.",
+      "step_caption_start": "05:22",
+      "step_caption_end": "05:37"
+    },
+    {
+      "step_caption": "Slowly kick one leg straight out, squeeze the quadriceps at full extension, then lower it with control, repeating for about 10 repetitions.",
+      "step_caption_start": "05:37",
+      "step_caption_end": "06:06"
+    }
+  ],
+  "video_length": 469
+}

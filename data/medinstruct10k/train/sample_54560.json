@@ -1,0 +1,30 @@
+{
+  "sample_id": 54560,
+  "video_id": "lL3EmNRjlvE",
+  "question": "how to prepare AED pads for application",
+  "segment_start": "01:24",
+  "segment_end": "01:55",
+  "steps_list": [
+    {
+      "step_caption": "Wait for the patient's chest and torso to be exposed",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Remove the square foil package from the lid of the AED",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Tear open the foil package across the dotted line and remove the pads",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Separate one of the white pads completely from the blue plastic liner",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:55"
+    }
+  ],
+  "video_length": 187
+}

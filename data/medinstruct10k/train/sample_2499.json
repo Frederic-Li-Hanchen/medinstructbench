@@ -1,0 +1,40 @@
+{
+  "sample_id": 2499,
+  "video_id": "22w48BiVKHo",
+  "question": "how to tie a tooth with string?",
+  "segment_start": "02:05",
+  "segment_end": "04:28",
+  "steps_list": [
+    {
+      "step_caption": "Check the loose tooth for bleeding.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Tie the string around the loose tooth.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "03:22"
+    },
+    {
+      "step_caption": "Dry the tooth with gauze.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Tighten the string around the loose tooth.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Tie a second knot to secure the string.",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:21"
+    },
+    {
+      "step_caption": "Dry the tooth with gauze again.",
+      "step_caption_start": "04:21",
+      "step_caption_end": "04:28"
+    }
+  ],
+  "video_length": 340
+}

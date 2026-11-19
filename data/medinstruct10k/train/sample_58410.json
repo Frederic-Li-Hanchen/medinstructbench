@@ -1,0 +1,25 @@
+{
+  "sample_id": 58410,
+  "video_id": "sjlpXUa4VPE",
+  "question": "how to use a water purifier to purify your water?",
+  "segment_start": "01:28",
+  "segment_end": "02:38",
+  "steps_list": [
+    {
+      "step_caption": "Switch the water purifier to the filtered option.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Pour the filtered water into a glass.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Drink the purified water.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:38"
+    }
+  ],
+  "video_length": 157
+}

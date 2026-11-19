@@ -1,0 +1,52 @@
+{
+  "sample_id": 1266,
+  "question": "How do I properly do lunges exercise?",
+  "video_id": "Xu6OUXMgKQQ",
+  "segment_start": "08:35",
+  "segment_end": "09:52",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand in the starting position with your feet shoulder-width apart.",
+      "step_caption_start": "08:35",
+      "step_caption_end": "08:40"
+    },
+    {
+      "step_caption": "Step forward into a lunge without narrowing your base, keeping a good gap between your feet.",
+      "step_caption_start": "08:40",
+      "step_caption_end": "08:53"
+    },
+    {
+      "step_caption": "Take long steps when lunging to keep your balance and reach full range.",
+      "step_caption_start": "08:53",
+      "step_caption_end": "09:12"
+    },
+    {
+      "step_caption": "Lunge forward with a long step, then push back through your heels to return to standing.",
+      "step_caption_start": "09:12",
+      "step_caption_end": "09:17"
+    },
+    {
+      "step_caption": "Lunge on the other leg and push back through your heels to return.",
+      "step_caption_start": "09:17",
+      "step_caption_end": "09:22"
+    },
+    {
+      "step_caption": "Perform the lunge slowly and with control, keeping your back tall.",
+      "step_caption_start": "09:22",
+      "step_caption_end": "09:33"
+    },
+    {
+      "step_caption": "Lunge while looking forward at the front wall rather than down.",
+      "step_caption_start": "09:33",
+      "step_caption_end": "09:40"
+    },
+    {
+      "step_caption": "Switch legs and continue lunging with your back tall and core engaged.",
+      "step_caption_start": "09:40",
+      "step_caption_end": "09:52"
+    }
+  ],
+  "video_length": 893
+}

@@ -1,0 +1,37 @@
+{
+  "sample_id": 2352,
+  "question": "How to do jumping forward and side to side over line?",
+  "video_id": "XMfZT9Hysnc",
+  "segment_start": "08:44",
+  "segment_end": "09:20",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand with your feet hip-width apart.",
+      "step_caption_start": "08:44",
+      "step_caption_end": "08:48"
+    },
+    {
+      "step_caption": "Squat down while reaching your arms backwards.",
+      "step_caption_start": "08:48",
+      "step_caption_end": "08:51"
+    },
+    {
+      "step_caption": "Jump forward over the line.",
+      "step_caption_start": "08:51",
+      "step_caption_end": "08:53"
+    },
+    {
+      "step_caption": "Jump backwards over the line to the starting position, landing softly with knees aligned over your feet.",
+      "step_caption_start": "08:53",
+      "step_caption_end": "09:08"
+    },
+    {
+      "step_caption": "Repeat the jumps side to side over the line, 10 times for 3 sets.",
+      "step_caption_start": "09:08",
+      "step_caption_end": "09:20"
+    }
+  ],
+  "video_length": 562
+}

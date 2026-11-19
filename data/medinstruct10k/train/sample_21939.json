@@ -1,0 +1,30 @@
+{
+  "sample_id": 21939,
+  "video_id": "IfWiEqnVJYo",
+  "question": "how to prepare for an insulin injection?",
+  "segment_start": "00:53",
+  "segment_end": "01:23",
+  "steps_list": [
+    {
+      "step_caption": "Clean the rubber top of the insulin vial.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Draw the insulin from the vial using a syringe.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Choose an injection site on the body.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Ensure the chosen injection site is clean.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:23"
+    }
+  ],
+  "video_length": 186
+}

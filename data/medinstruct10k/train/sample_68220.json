@@ -1,0 +1,25 @@
+{
+  "sample_id": 68220,
+  "video_id": "7nkflApSi1o",
+  "question": "how to put on compression stockings for a patient",
+  "segment_start": "05:04",
+  "segment_end": "05:36",
+  "steps_list": [
+    {
+      "step_caption": "Position the heel of the compression stocking in the middle of your hands.",
+      "step_caption_start": "05:04",
+      "step_caption_end": "05:09"
+    },
+    {
+      "step_caption": "Place the compression stocking on the patient's foot and pull it down slowly.",
+      "step_caption_start": "05:09",
+      "step_caption_end": "05:27"
+    },
+    {
+      "step_caption": "Pull the compression stocking up on the leg.",
+      "step_caption_start": "05:27",
+      "step_caption_end": "05:36"
+    }
+  ],
+  "video_length": 398
+}

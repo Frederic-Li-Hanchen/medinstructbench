@@ -1,0 +1,25 @@
+{
+  "sample_id": 29403,
+  "video_id": "06S8VUXcLsU",
+  "question": "how to get more sleep while sick?",
+  "segment_start": "01:24",
+  "segment_end": "01:52",
+  "steps_list": [
+    {
+      "step_caption": "Relax.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Take a nap.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Drink a warm cup of milk.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:52"
+    }
+  ],
+  "video_length": 225
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 26115,
+  "video_id": "aY1LClTX1yY",
+  "question": "how to check if a tablet has been placed in the solution?",
+  "segment_start": "02:13",
+  "segment_end": "02:34",
+  "steps_list": [
+    {
+      "step_caption": "Wait for minimum 6 hours.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Ensure the solution turns slightly pink, indicating it has been neutralized.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Do not wear the lenses if the solution remains clear, as it means the tablet has not been placed in the solution.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:34"
+    }
+  ],
+  "video_length": 243
+}

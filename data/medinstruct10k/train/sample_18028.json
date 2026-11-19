@@ -1,0 +1,25 @@
+{
+  "sample_id": 18028,
+  "video_id": "EYtmYPHY5RU",
+  "question": "how to set the sterilization parameters on an autoclave?",
+  "segment_start": "02:01",
+  "segment_end": "02:33",
+  "steps_list": [
+    {
+      "step_caption": "Navigate through the available program options on the control panel.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Select the appropriate sterilization program with the desired temperature and time.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Review the selected parameters on the display screen to ensure they meet the requirements.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:33"
+    }
+  ],
+  "video_length": 186
+}

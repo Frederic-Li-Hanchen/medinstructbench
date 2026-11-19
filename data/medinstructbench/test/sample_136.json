@@ -1,0 +1,32 @@
+{
+  "sample_id": 136,
+  "question": "How to stretch the leg muscles to prevent arthritis?",
+  "video_id": "P9AstEWm3vo",
+  "segment_start": "02:22",
+  "segment_end": "03:16",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back holding a theraband looped around one foot.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Keeping the knee straight, raise the leg and move it inward across the body, holding each stretch for 30 counts.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Sit up and loop the band around the other foot.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Keeping the knee straight, raise the other leg and move it inward across the body, holding the stretch.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:16"
+    }
+  ],
+  "video_length": 627
+}

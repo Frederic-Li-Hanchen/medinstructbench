@@ -1,0 +1,30 @@
+{
+  "sample_id": 2930,
+  "video_id": "ncIGQahX8jA",
+  "question": "how to apply a combat application tourniquet?",
+  "segment_start": "00:00",
+  "segment_end": "00:51",
+  "steps_list": [
+    {
+      "step_caption": "Present the Combat Application Tourniquet.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Remove the windlass from the buckle.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Unravel the velcro strap.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Place the tourniquet approximately five centimeters above the site of the wound.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:51"
+    }
+  ],
+  "video_length": 103
+}

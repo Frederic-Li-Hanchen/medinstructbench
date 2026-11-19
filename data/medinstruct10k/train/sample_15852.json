@@ -1,0 +1,20 @@
+{
+  "sample_id": 15852,
+  "video_id": "xxRwBUCK0wo",
+  "question": "how to use a goniometer?",
+  "segment_start": "00:25",
+  "segment_end": "00:55",
+  "steps_list": [
+    {
+      "step_caption": "Check the patient's range of motion and show them the outcome markers on the goniometer.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Ask the patient to rate their pain from zero to ten using the faces pain scale located on the goniometer.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:55"
+    }
+  ],
+  "video_length": 123
+}

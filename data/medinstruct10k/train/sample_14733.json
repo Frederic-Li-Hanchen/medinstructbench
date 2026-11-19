@@ -1,0 +1,20 @@
+{
+  "sample_id": 14733,
+  "video_id": "ZzRHqNZV3nY",
+  "question": "how to drain the bladder?",
+  "segment_start": "05:40",
+  "segment_end": "06:06",
+  "steps_list": [
+    {
+      "step_caption": "Clamp the tube, insert the fluid, and clamp again when taking it out.",
+      "step_caption_start": "05:40",
+      "step_caption_end": "05:46"
+    },
+    {
+      "step_caption": "Release the clamp to let the urine drain.",
+      "step_caption_start": "05:46",
+      "step_caption_end": "06:06"
+    }
+  ],
+  "video_length": 486
+}

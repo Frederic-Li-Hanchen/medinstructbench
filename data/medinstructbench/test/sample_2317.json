@@ -1,0 +1,27 @@
+{
+  "sample_id": 2317,
+  "question": "How to perform deep breathing while lying down to aid constipation?",
+  "video_id": "Hp-bXOTuQck",
+  "segment_start": "00:39",
+  "segment_end": "01:41",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie down on your back on the table.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "With knees bent and feet flat, place your hands on your lower belly.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Take three slow, deep belly breaths, letting your hands rise as you inhale and fall as you exhale.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:41"
+    }
+  ],
+  "video_length": 598
+}

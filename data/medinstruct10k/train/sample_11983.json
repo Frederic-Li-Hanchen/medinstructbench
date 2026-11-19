@@ -1,0 +1,30 @@
+{
+  "sample_id": 11983,
+  "video_id": "L9ZBQQbRwfs",
+  "question": "how to apply AED pads and prepare the chest for defibrillation?",
+  "segment_start": "01:43",
+  "segment_end": "01:51",
+  "steps_list": [
+    {
+      "step_caption": "Remove or lift the patient's clothing to expose their bare chest.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Wipe the patient's chest dry with a towel.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Apply the first AED pad to the upper right side of the patient's chest.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Apply the second AED pad to the lower left side of the patient's chest.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:51"
+    }
+  ],
+  "video_length": 423
+}

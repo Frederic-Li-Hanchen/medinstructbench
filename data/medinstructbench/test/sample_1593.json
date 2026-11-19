@@ -1,0 +1,27 @@
+{
+  "sample_id": 1593,
+  "question": "How one can test their shoulder range of motion? ",
+  "video_id": "t4vkWn8eKZM",
+  "segment_start": "02:11",
+  "segment_end": "02:45",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Actively rotate both arms in and out, mirroring the clinician, to assess shoulder external rotation range of motion.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Passively move the patient's arm into full external rotation and ask them to hold it there.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Raise the arms overhead to assess the next shoulder motion.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:45"
+    }
+  ],
+  "video_length": 610
+}

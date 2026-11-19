@@ -1,0 +1,35 @@
+{
+  "sample_id": 12682,
+  "video_id": "Kna_J0Fcqp8",
+  "question": "how to use the steripen journey LCD water purifier?",
+  "segment_start": "00:02",
+  "segment_end": "00:37",
+  "steps_list": [
+    {
+      "step_caption": "Fill a water bottle with water to be purified.",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:17"
+    },
+    {
+      "step_caption": "Press the button once for a full liter or twice for half a liter.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:20"
+    },
+    {
+      "step_caption": "Insert the SteriPEN into the water bottle and wait as the LCD screen shows a countdown.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Wait for a happy face to appear on the LCD screen to confirm purification is complete.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Wipe the SteriPEN unit and the bottle threads dry.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:37"
+    }
+  ],
+  "video_length": 116
+}

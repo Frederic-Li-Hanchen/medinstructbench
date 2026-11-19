@@ -1,0 +1,37 @@
+{
+  "sample_id": 1680,
+  "question": "How to clean the humidifier bottle of the home oxygen concentrator?",
+  "video_id": "mjcsf3JR92M",
+  "segment_start": "01:44",
+  "segment_end": "02:04",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Wash the humidifier bottle with warm water and mild dish soap.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Rinse all the soap out of the bottle with hot water.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Soak the bottle in a 50/50 solution of hot water and vinegar for a few minutes.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Dry the bottle with a paper towel.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Set the bottle on a clean towel and let it air dry.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:04"
+    }
+  ],
+  "video_length": 189
+}

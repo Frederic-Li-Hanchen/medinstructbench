@@ -1,0 +1,40 @@
+{
+  "sample_id": 65454,
+  "video_id": "KwCExykwVGI",
+  "question": "how to assess a pressure ulcer?",
+  "segment_start": "01:53",
+  "segment_end": "04:04",
+  "steps_list": [
+    {
+      "step_caption": "Prepare for the procedure",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Uncover the wound site and remove the old dressing",
+      "step_caption_start": "02:22",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Assess the pressure ulcer and surrounding skin",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Determine the size of the ulcer",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Determine the depth of the ulcer",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:52"
+    },
+    {
+      "step_caption": "Finish the evaluation and prepare for the next step",
+      "step_caption_start": "03:52",
+      "step_caption_end": "04:04"
+    }
+  ],
+  "video_length": 508
+}

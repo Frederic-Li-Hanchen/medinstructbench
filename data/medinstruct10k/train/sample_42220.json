@@ -1,0 +1,30 @@
+{
+  "sample_id": 42220,
+  "video_id": "m9ONkFUsn7I",
+  "question": "how to make a herbal tonic?",
+  "segment_start": "01:23",
+  "segment_end": "02:10",
+  "steps_list": [
+    {
+      "step_caption": "Get red raspberry leaf",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Get nettles",
+      "step_caption_start": "01:53",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Get oatstraw",
+      "step_caption_start": "01:55",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Get hibiscus and peppermint",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:10"
+    }
+  ],
+  "video_length": 778
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 70394,
+  "video_id": "0NC_RlNlwgA",
+  "question": "how to put the pads on the chest?",
+  "segment_start": "08:35",
+  "segment_end": "09:04",
+  "steps_list": [
+    {
+      "step_caption": "Open the AED pads case.",
+      "step_caption_start": "08:35",
+      "step_caption_end": "08:45"
+    },
+    {
+      "step_caption": "Place the first pad below the right collarbone.",
+      "step_caption_start": "08:45",
+      "step_caption_end": "08:48"
+    },
+    {
+      "step_caption": "Place the second pad below the left breast on the side of the ribs.",
+      "step_caption_start": "08:48",
+      "step_caption_end": "08:52"
+    },
+    {
+      "step_caption": "Wait for the machine to analyze the heart rhythm and press the shock button if instructed.",
+      "step_caption_start": "08:52",
+      "step_caption_end": "09:04"
+    }
+  ],
+  "video_length": 598
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 8994,
+  "video_id": "qpcaZvBckqk",
+  "question": "how to administer an enema?",
+  "segment_start": "03:03",
+  "segment_end": "03:59",
+  "steps_list": [
+    {
+      "step_caption": "Position patient in Sims position.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:27"
+    },
+    {
+      "step_caption": "Insert catheter into rectum.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Instill fluid.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "03:59"
+    }
+  ],
+  "video_length": 372
+}

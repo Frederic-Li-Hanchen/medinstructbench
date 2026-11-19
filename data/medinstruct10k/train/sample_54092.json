@@ -1,0 +1,25 @@
+{
+  "sample_id": 54092,
+  "video_id": "3f5AUKjBqf4",
+  "question": "how to apply medical adhesive tape to the sole of the foot",
+  "segment_start": "01:06",
+  "segment_end": "01:57",
+  "steps_list": [
+    {
+      "step_caption": "Hold the medical adhesive tape.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Peel the backing off the medical adhesive tape.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Apply the tape to the sole of the foot and smooth it out.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:57"
+    }
+  ],
+  "video_length": 488
+}

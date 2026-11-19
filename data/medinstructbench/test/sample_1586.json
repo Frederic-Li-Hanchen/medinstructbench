@@ -1,0 +1,67 @@
+{
+  "sample_id": 1586,
+  "question": "How to help someone with an asthma attack?",
+  "video_id": "hdVKpUR513M",
+  "segment_start": "01:00",
+  "segment_end": "02:13",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Keep calm and reassure the person having the asthma attack.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Advise them to use their reliever inhaler straight away.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Advise them to use a spacer with the inhaler if they have one.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Have them attach the spacer to the inhaler and inhale the reliever medication through it.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Ask them to breathe slowly and deeply.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Sit them down in a comfortable position.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "For a severe attack, have them take one or two puffs of the reliever inhaler every two minutes, up to 10 puffs.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Call 999 or 112 for emergency help if the attack is severe or worsening.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Help them continue to use the inhaler as needed.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Keep checking their breathing, pulse, and level of response.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "If they become unresponsive, treat them as an unresponsive casualty.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:13"
+    }
+  ],
+  "video_length": 182
+}

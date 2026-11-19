@@ -1,0 +1,37 @@
+{
+  "sample_id": 2341,
+  "question": "How to fix a pinched nerve in the neck by lifting the head with a towel?",
+  "video_id": "Rx_ieAFxoQI",
+  "segment_start": "03:03",
+  "segment_end": "04:06",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Fold a normal hand towel lengthwise to use for the neck traction stretch.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Place the folded towel at the base of the skull over the two bony bumps.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Grab the ends of the towel with both hands.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Lift upward on the towel to apply neck traction, holding about 30 seconds, then relax and repeat three to five times.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Pull up on the towel and pull slightly more on one side to tilt the head sideways and relieve one-sided arm pain from a bulging disc.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "04:06"
+    }
+  ],
+  "video_length": 287
+}

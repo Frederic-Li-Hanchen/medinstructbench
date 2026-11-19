@@ -1,0 +1,25 @@
+{
+  "sample_id": 72001,
+  "video_id": "cY5N8cks0Vw",
+  "question": "how to switch roles during two-rescuer infant CPR",
+  "segment_start": "03:42",
+  "segment_end": "04:00",
+  "steps_list": [
+    {
+      "step_caption": "Switch positions with the other rescuer.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "03:52"
+    },
+    {
+      "step_caption": "Switch the breathing mask.",
+      "step_caption_start": "03:52",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Get in position to perform chest compressions.",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:00"
+    }
+  ],
+  "video_length": 371
+}

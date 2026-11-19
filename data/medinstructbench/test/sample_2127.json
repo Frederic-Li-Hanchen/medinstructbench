@@ -1,0 +1,32 @@
+{
+  "sample_id": 2127,
+  "question": "How to avoid rotating your pelvis by standing properly?",
+  "video_id": "5DTwZztVnoY",
+  "segment_start": "10:51",
+  "segment_end": "11:36",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Avoid standing with all your body weight shifted onto one leg, which twists and rotates the pelvis.",
+      "step_caption_start": "10:51",
+      "step_caption_end": "11:23"
+    },
+    {
+      "step_caption": "Stand with about 10\u201320 cm of space between your feet.",
+      "step_caption_start": "11:23",
+      "step_caption_end": "11:30"
+    },
+    {
+      "step_caption": "Distribute your body weight evenly between both legs.",
+      "step_caption_start": "11:30",
+      "step_caption_end": "11:32"
+    },
+    {
+      "step_caption": "Stand actively upright without leaning onto one side.",
+      "step_caption_start": "11:32",
+      "step_caption_end": "11:36"
+    }
+  ],
+  "video_length": 728
+}

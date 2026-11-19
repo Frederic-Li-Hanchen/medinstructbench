@@ -1,0 +1,37 @@
+{
+  "sample_id": 3064,
+  "question": "How can I do box breathing?",
+  "video_id": "2oXoiQfija4",
+  "segment_start": "04:09",
+  "segment_end": "04:27",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Inhale slowly for three seconds.",
+      "step_caption_start": "04:09",
+      "step_caption_end": "04:16"
+    },
+    {
+      "step_caption": "Hold your breath for three seconds.",
+      "step_caption_start": "04:16",
+      "step_caption_end": "04:19"
+    },
+    {
+      "step_caption": "Exhale slowly for three seconds.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Hold your breath again for three seconds after exhaling.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:24"
+    },
+    {
+      "step_caption": "Repeat the breathing cycle from the beginning.",
+      "step_caption_start": "04:24",
+      "step_caption_end": "04:27"
+    }
+  ],
+  "video_length": 407
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 8397,
+  "video_id": "tYqzUYIJgAo",
+  "question": "how to remove the contact lenses from the eye?",
+  "segment_start": "04:14",
+  "segment_end": "05:08",
+  "steps_list": [
+    {
+      "step_caption": "Wash and dry hands.",
+      "step_caption_start": "04:14",
+      "step_caption_end": "04:30"
+    },
+    {
+      "step_caption": "Slide and squeeze the lens.",
+      "step_caption_start": "04:30",
+      "step_caption_end": "04:41"
+    },
+    {
+      "step_caption": "Throw the lens in the bin if it is a one day lens.",
+      "step_caption_start": "04:41",
+      "step_caption_end": "04:45"
+    },
+    {
+      "step_caption": "Rub and rinse lens.",
+      "step_caption_start": "04:45",
+      "step_caption_end": "04:59"
+    },
+    {
+      "step_caption": "Place the lens in lens case and follow the same steps for left eye.",
+      "step_caption_start": "04:59",
+      "step_caption_end": "05:08"
+    }
+  ],
+  "video_length": 365
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 56420,
+  "video_id": "UUIenEdS2sQ",
+  "question": "how to walk with crutches?",
+  "segment_start": "01:17",
+  "segment_end": "01:52",
+  "steps_list": [
+    {
+      "step_caption": "Put your toe down as a point of contact with the floor for balance without bearing weight as you walk.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Perform flat foot weight bearing at 50 percent of your body weight by moving crutches first, keeping your surgical foot flat, and then moving your other leg.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:52"
+    }
+  ],
+  "video_length": 164
+}

@@ -1,0 +1,32 @@
+{
+  "sample_id": 2578,
+  "question": "How can i relieve shoulder pain with straight arm punches?",
+  "video_id": "Ggpvl0XagW4",
+  "segment_start": "07:04",
+  "segment_end": "08:12",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit upright and extend both arms straight out in front of you at shoulder height (about 90 degrees).",
+      "step_caption_start": "07:04",
+      "step_caption_end": "07:22"
+    },
+    {
+      "step_caption": "Perform serratus punches by pushing your whole shoulder complex forward and back with the elbows kept straight.",
+      "step_caption_start": "07:22",
+      "step_caption_end": "08:01"
+    },
+    {
+      "step_caption": "Once comfortable at shoulder height, raise your straight arms to about 110\u2013120 degrees.",
+      "step_caption_start": "08:01",
+      "step_caption_end": "08:04"
+    },
+    {
+      "step_caption": "Perform serratus punches at the raised angle by reaching your shoulders upward and forward, then drawing them back in.",
+      "step_caption_start": "08:04",
+      "step_caption_end": "08:12"
+    }
+  ],
+  "video_length": 513
+}

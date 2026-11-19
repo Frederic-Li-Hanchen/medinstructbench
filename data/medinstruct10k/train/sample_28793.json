@@ -1,0 +1,30 @@
+{
+  "sample_id": 28793,
+  "video_id": "QGpk5Nb6UrQ",
+  "question": "how to identify the parts of a stethoscope?",
+  "segment_start": "00:42",
+  "segment_end": "01:28",
+  "steps_list": [
+    {
+      "step_caption": "Identify the headset and ear pieces.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Identify the tubing.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Identify the head of the stethoscope.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Identify the diaphragm.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:28"
+    }
+  ],
+  "video_length": 339
+}

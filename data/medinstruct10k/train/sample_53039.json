@@ -1,0 +1,25 @@
+{
+  "sample_id": 53039,
+  "video_id": "q3OoX0gvu_0",
+  "question": "how to measure finger joint flexion with a goniometer",
+  "segment_start": "02:40",
+  "segment_end": "05:39",
+  "steps_list": [
+    {
+      "step_caption": "Check active finger extension.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "03:32"
+    },
+    {
+      "step_caption": "Measure PIP flexion.",
+      "step_caption_start": "03:32",
+      "step_caption_end": "04:37"
+    },
+    {
+      "step_caption": "Measure DIP flexion.",
+      "step_caption_start": "04:37",
+      "step_caption_end": "05:39"
+    }
+  ],
+  "video_length": 477
+}

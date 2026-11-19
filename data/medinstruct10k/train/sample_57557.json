@@ -1,0 +1,30 @@
+{
+  "sample_id": 57557,
+  "video_id": "9mPG2r6HS54",
+  "question": "how to clean your contact lenses?",
+  "segment_start": "00:38",
+  "segment_end": "01:03",
+  "steps_list": [
+    {
+      "step_caption": "Wash and dry your hands",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Start with your right eye",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Scoop your lens out",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Make sure your finger is dry and put the lens on the tip",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:03"
+    }
+  ],
+  "video_length": 198
+}

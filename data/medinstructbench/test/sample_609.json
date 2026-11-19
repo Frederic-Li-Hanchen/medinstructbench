@@ -1,0 +1,22 @@
+{
+  "sample_id": 609,
+  "question": "How to activate the glutes and relieve arthritic knee pain by performing a bridge exercise?",
+  "video_id": "VWMxjFuYHPc",
+  "segment_start": "01:50",
+  "segment_end": "03:19",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back with your head supported and your knees bent about hip-width apart.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Perform bridges, rolling your hips up one segment at a time while driving your knees forward, then lowering slowly back down.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "03:19"
+    }
+  ],
+  "video_length": 806
+}

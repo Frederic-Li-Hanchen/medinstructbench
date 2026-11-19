@@ -1,0 +1,35 @@
+{
+  "sample_id": 24342,
+  "video_id": "f1TDcs670hY",
+  "question": "how to set up a sterile field for female urinary catheterization?",
+  "segment_start": "03:14",
+  "segment_end": "04:56",
+  "steps_list": [
+    {
+      "step_caption": "Pick up the drape from the kit.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Put the drape under the buttocks.",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Get the fenestrated drape.",
+      "step_caption_start": "03:37",
+      "step_caption_end": "03:54"
+    },
+    {
+      "step_caption": "Place the fenestrated drape over the perineal area.",
+      "step_caption_start": "03:54",
+      "step_caption_end": "04:14"
+    },
+    {
+      "step_caption": "Open the tray contents.",
+      "step_caption_start": "04:14",
+      "step_caption_end": "04:56"
+    }
+  ],
+  "video_length": 599
+}

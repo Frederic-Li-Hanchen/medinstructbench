@@ -1,0 +1,20 @@
+{
+  "sample_id": 8509,
+  "video_id": "z6Hxq1tSSC4",
+  "question": "how to remove the contact lens from the eye?",
+  "segment_start": "03:02",
+  "segment_end": "03:56",
+  "steps_list": [
+    {
+      "step_caption": "Remove the contact lens from the first eye.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:38"
+    },
+    {
+      "step_caption": "Remove the contact lens from the second eye.",
+      "step_caption_start": "03:38",
+      "step_caption_end": "03:56"
+    }
+  ],
+  "video_length": 258
+}

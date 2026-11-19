@@ -1,0 +1,37 @@
+{
+  "sample_id": 503,
+  "question": "How to stretch the leg to cope with Osgood Schlatter disease or syndrome?",
+  "video_id": "fXFRuZz_qoI",
+  "segment_start": "03:04",
+  "segment_end": "05:01",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Warm up thoroughly, more than teammates, before activity.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:27"
+    },
+    {
+      "step_caption": "Stretch the quadriceps standing by grabbing the ankle and pulling the heel back while keeping good posture and tilting the pelvis.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Perform the quadriceps stretch lying face down, pulling the ankle toward the buttock and pushing up for more stretch.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:43"
+    },
+    {
+      "step_caption": "Stretch the hamstring by resting the heel on a table or other surface at about hip height.",
+      "step_caption_start": "04:43",
+      "step_caption_end": "04:50"
+    },
+    {
+      "step_caption": "Keeping good posture and the knee straight, lean forward from the hips and hold a long hamstring stretch.",
+      "step_caption_start": "04:50",
+      "step_caption_end": "05:01"
+    }
+  ],
+  "video_length": 597
+}

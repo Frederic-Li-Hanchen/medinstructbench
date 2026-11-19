@@ -1,0 +1,40 @@
+{
+  "sample_id": 26017,
+  "video_id": "NzKgV2v3IK8",
+  "question": "how to sit and stand from a chair using crutches?",
+  "segment_start": "00:57",
+  "segment_end": "02:06",
+  "steps_list": [
+    {
+      "step_caption": "Push up from the armrests to stand up from a chair",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Transfer both crutches to one hand and reach back to sit down",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Push up with one hand on the armrest and the other on the crutches to stand up",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Hold one crutch in each hand and reach back to sit down",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Avoid backing up to the chair and sitting with crutches under your arms",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Place both crutches on one side and lean forward to stand up",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:06"
+    }
+  ],
+  "video_length": 216
+}

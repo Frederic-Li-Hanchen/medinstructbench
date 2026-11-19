@@ -1,0 +1,40 @@
+{
+  "sample_id": 21822,
+  "video_id": "3B4J0aWJnPk",
+  "question": "how to insert a new needle into an insulin pen?",
+  "segment_start": "01:07",
+  "segment_end": "02:13",
+  "steps_list": [
+    {
+      "step_caption": "Check the insulin cartridge to ensure it is the correct type and not expired.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Peel the paper backing off the new needle.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Push the needle onto the end of the pen and screw it on firmly.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Remove the outer needle cap.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Check that the needle is screwed onto the pen successfully.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Dial up two units to prepare for a test shot.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:13"
+    }
+  ],
+  "video_length": 266
+}

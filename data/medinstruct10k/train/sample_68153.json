@@ -1,0 +1,50 @@
+{
+  "sample_id": 68153,
+  "video_id": "Z60N2s38QBs",
+  "question": "how to perform gastropexy and insert a guide wire for gastrostomy tube placement?",
+  "segment_start": "01:51",
+  "segment_end": "02:47",
+  "steps_list": [
+    {
+      "step_caption": "Pull the T-bar until flush against the gastric mucosa",
+      "step_caption_start": "01:51",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Slide the suture lock down to the abdominal wall and clamp with a hemostat",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Repeat the process until all three devices are inserted in a triangle pattern",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Identify the puncture site at the center of the gastropexy pattern",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Insert an introducer needle into the gastric lumen",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Advance a J guidewire through the needle into the gastric lumen",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Verify correct needle placement using endoscopic visualization",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Remove the safety introducer needle while keeping the guidewire in place and activate the safety collar",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:47"
+    }
+  ],
+  "video_length": 379
+}

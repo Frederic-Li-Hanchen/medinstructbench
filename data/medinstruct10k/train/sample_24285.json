@@ -1,0 +1,30 @@
+{
+  "sample_id": 24285,
+  "video_id": "OXYnFacqtXQ",
+  "question": "how to connect and secure an indwelling subcutaneous catheter?",
+  "segment_start": "03:41",
+  "segment_end": "04:51",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the primed tubing and clean the connector with an alcohol wipe.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "04:11"
+    },
+    {
+      "step_caption": "Connect the tubing to the subcutaneous catheter.",
+      "step_caption_start": "04:11",
+      "step_caption_end": "04:18"
+    },
+    {
+      "step_caption": "Flush the tubing with a syringe to verify patency.",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:25"
+    },
+    {
+      "step_caption": "Loop the tubing and secure it to the patient's skin with tape.",
+      "step_caption_start": "04:25",
+      "step_caption_end": "04:51"
+    }
+  ],
+  "video_length": 292
+}

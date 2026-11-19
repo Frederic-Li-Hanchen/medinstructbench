@@ -1,0 +1,25 @@
+{
+  "sample_id": 12923,
+  "video_id": "QXivmf7Evgw",
+  "question": "how to use a giorgio lopez valve?",
+  "segment_start": "04:25",
+  "segment_end": "05:03",
+  "steps_list": [
+    {
+      "step_caption": "Turn the valve to have one port open, both ports open or both ports closed",
+      "step_caption_start": "04:25",
+      "step_caption_end": "04:45"
+    },
+    {
+      "step_caption": "Use the side port to put in medicine",
+      "step_caption_start": "04:45",
+      "step_caption_end": "04:51"
+    },
+    {
+      "step_caption": "Use the other port to inflate the bladder inside",
+      "step_caption_start": "04:51",
+      "step_caption_end": "05:03"
+    }
+  ],
+  "video_length": 601
+}

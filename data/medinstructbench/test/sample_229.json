@@ -1,0 +1,22 @@
+{
+  "sample_id": 229,
+  "question": "How to identify proper footwear for a broken toe?",
+  "video_id": "Rzym3vjyu80",
+  "segment_start": "02:59",
+  "segment_end": "04:15",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Cut out the toe box of an old tennis shoe to take pressure off the injured toe.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:32"
+    },
+    {
+      "step_caption": "Wear an open-toe, stiff-soled post-operative shoe to protect the toe and keep it from bending.",
+      "step_caption_start": "03:32",
+      "step_caption_end": "04:15"
+    }
+  ],
+  "video_length": 347
+}

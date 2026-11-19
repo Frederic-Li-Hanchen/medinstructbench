@@ -1,0 +1,30 @@
+{
+  "sample_id": 61313,
+  "video_id": "PqgKFsK7f-Q",
+  "question": "how to inject insulin into the body?",
+  "segment_start": "00:15",
+  "segment_end": "01:03",
+  "steps_list": [
+    {
+      "step_caption": "Attach a new needle onto the insulin pen.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Perform an air shot to clear any air out of the needle.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Dial the required dose of insulin.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Take a fold of flesh and insert the needle into the skin.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:03"
+    }
+  ],
+  "video_length": 92
+}

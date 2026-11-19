@@ -1,0 +1,26 @@
+{
+  "sample_id": 2845,
+  "question": "How to relieve neck pain with chin tucks? ",
+  "video_id": "xYFeFFzFftw",
+  "segment_start": "05:49",
+  "segment_end": "07:31",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Tuck your chin straight back and in, keeping your head level rather than dropping it toward your chest.",
+      "step_caption_start": "05:49",
+      "step_caption_end": "06:55"
+    },
+    {
+      "step_caption": "Hold the chin-tuck position for about three to five seconds.",
+      "step_caption_start": "06:55",
+      "step_caption_end": "07:04"
+    },
+    {
+      "step_caption": "Relax the chin tuck and repeat about five times, several times a day.",
+      "step_caption_start": "07:04",
+      "step_caption_end": "07:31"
+    }
+  ]
+}

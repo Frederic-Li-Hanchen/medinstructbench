@@ -1,0 +1,37 @@
+{
+  "sample_id": 482,
+  "question": "How should I care for my broken finger on my way to the hospital? ",
+  "video_id": "Q1XiNiv-pX8",
+  "segment_start": "03:32",
+  "segment_end": "04:03",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Apply ice wrapped in a cloth to the injured finger, not directly on the skin.",
+      "step_caption_start": "03:32",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Remove all jewelry or rings from the affected finger.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "03:48"
+    },
+    {
+      "step_caption": "Place a pen or lollipop stick next to the injured finger as a temporary splint.",
+      "step_caption_start": "03:48",
+      "step_caption_end": "03:52"
+    },
+    {
+      "step_caption": "Wrap something around the stick and finger to hold the splint in place.",
+      "step_caption_start": "03:52",
+      "step_caption_end": "03:57"
+    },
+    {
+      "step_caption": "Keep the affected finger elevated.",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:03"
+    }
+  ],
+  "video_length": 253
+}

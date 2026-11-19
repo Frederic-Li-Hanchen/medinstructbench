@@ -1,0 +1,45 @@
+{
+  "sample_id": 23947,
+  "video_id": "YHRf8fj362M",
+  "question": "how to use an auto-injector?",
+  "segment_start": "00:07",
+  "segment_end": "00:57",
+  "steps_list": [
+    {
+      "step_caption": "Read the instructions.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Check that the injector is in a lock-off position.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Unscrew the two halves of the injector.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Push down the black plunger rod.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Remove the Arrow sumatriptan injection from its blister pack.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Insert the syringe into the front half of the injector.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Screw the two halves together.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:57"
+    }
+  ],
+  "video_length": 136
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 23505,
+  "video_id": "dmi18EiLDQo",
+  "question": "how to treat a burn victim whose clothes are still on fire?",
+  "segment_start": "00:12",
+  "segment_end": "01:13",
+  "steps_list": [
+    {
+      "step_caption": "Have the victim drop to the ground, roll, and help smother the flames with a blanket",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Cool the burnt area with cold water for up to twenty minutes",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Remove all smoldering clothing that is not stuck to the skin",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "For scalds, cool the burnt area with cold water and remove all non-stuck wet clothing",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:13"
+    }
+  ],
+  "video_length": 119
+}

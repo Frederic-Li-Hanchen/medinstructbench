@@ -1,0 +1,30 @@
+{
+  "sample_id": 45061,
+  "video_id": "v2mY1h0BdTw",
+  "question": "how to apply a dressing on a burn?",
+  "segment_start": "03:41",
+  "segment_end": "04:19",
+  "steps_list": [
+    {
+      "step_caption": "Pour the remaining hydrogel from the packet over the burn wound",
+      "step_caption_start": "03:41",
+      "step_caption_end": "03:47"
+    },
+    {
+      "step_caption": "Leave the hydrogel burn dressing in place without removing it",
+      "step_caption_start": "03:47",
+      "step_caption_end": "03:59"
+    },
+    {
+      "step_caption": "Open additional hydrogel dressings if multiple are needed to cover the burn",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:06"
+    },
+    {
+      "step_caption": "Cover the burn with a clean alternative dressing to prevent infection if hydrogel dressings are unavailable",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:19"
+    }
+  ],
+  "video_length": 646
+}

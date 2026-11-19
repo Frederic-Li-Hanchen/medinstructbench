@@ -1,0 +1,35 @@
+{
+  "sample_id": 7444,
+  "video_id": "S0U-7cb-ZJY",
+  "question": "how to make a retainer using acrylic?",
+  "segment_start": "01:25",
+  "segment_end": "03:04",
+  "steps_list": [
+    {
+      "step_caption": "Use a dental instrument to push and trim the polymer powder along the pre-drawn center line, removing any scraps.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Apply liquid monomer followed by additional polymer powder to build up the thickness along the center line.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Refine and clean the edge of the added polymer with the instrument to maintain a straight center line.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Apply a second color of liquid monomer to the adjacent side of the retainer model.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Dispense a different colored polymer powder over the newly applied liquid monomer.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "03:04"
+    }
+  ],
+  "video_length": 300
+}

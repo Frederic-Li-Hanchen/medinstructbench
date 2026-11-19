@@ -1,0 +1,30 @@
+{
+  "sample_id": 24330,
+  "video_id": "d-kwJADWkFM",
+  "question": "how to open a catheter kit?",
+  "segment_start": "02:13",
+  "segment_end": "03:25",
+  "steps_list": [
+    {
+      "step_caption": "Set up a waste receptacle.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Open the top flap of the kit away from you.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:57"
+    },
+    {
+      "step_caption": "Open the side flaps of the kit.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Grab the sterile gloves as you open the last flap towards you.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:25"
+    }
+  ],
+  "video_length": 868
+}

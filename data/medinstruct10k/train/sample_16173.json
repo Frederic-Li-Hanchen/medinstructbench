@@ -1,0 +1,25 @@
+{
+  "sample_id": 16173,
+  "video_id": "yzHey6mIedU",
+  "question": "how to assess a burn wound for signs of infection?",
+  "segment_start": "01:43",
+  "segment_end": "02:38",
+  "steps_list": [
+    {
+      "step_caption": "Inspect the pink rim around the burn wound to ensure it is not turning beefy red.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Observe the surrounding skin for spreading redness, swelling, red streaks, or signs of fever.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Evaluate the patient's current pain level to check for increased pain indicating infection.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:38"
+    }
+  ],
+  "video_length": 327
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 55018,
+  "video_id": "x7CwySOI3c4",
+  "question": "how to use a cleaning pad for contact lens cleaning?",
+  "segment_start": "01:11",
+  "segment_end": "01:38",
+  "steps_list": [
+    {
+      "step_caption": "Dampen the contact lens cleaning pad with water",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Apply contact lens solution to the contact lens",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Rub the contact lens with your thumb and forefinger",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:38"
+    }
+  ],
+  "video_length": 152
+}

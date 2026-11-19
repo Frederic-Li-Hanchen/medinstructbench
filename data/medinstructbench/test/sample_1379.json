@@ -1,0 +1,32 @@
+{
+  "sample_id": 1379,
+  "question": "How to stretch the hips to treat Osgood Schlatter's disease?",
+  "video_id": "AcTLP5Fsz7A",
+  "segment_start": "03:52",
+  "segment_end": "04:11",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Hold the standing quadriceps stretch, then lower the foot.",
+      "step_caption_start": "03:52",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Step the right leg forward into a lunge position.",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:00"
+    },
+    {
+      "step_caption": "Keep the back leg straight.",
+      "step_caption_start": "04:00",
+      "step_caption_end": "04:02"
+    },
+    {
+      "step_caption": "Drive the pelvis forward and hold the hip flexor stretch for 30 seconds.",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:11"
+    }
+  ],
+  "video_length": 608
+}

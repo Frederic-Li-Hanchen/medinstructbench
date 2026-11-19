@@ -1,0 +1,25 @@
+{
+  "sample_id": 18809,
+  "video_id": "Y9SEpuLPT04",
+  "question": "how to make a cough syrup?",
+  "segment_start": "02:42",
+  "segment_end": "02:51",
+  "steps_list": [
+    {
+      "step_caption": "Mix the ingredients to form a paste.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Heat the paste mixture thoroughly.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Take a teaspoon of the mixture at bedtime daily to relieve cough.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "02:51"
+    }
+  ],
+  "video_length": 196
+}

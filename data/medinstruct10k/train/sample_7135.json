@@ -1,0 +1,35 @@
+{
+  "sample_id": 7135,
+  "video_id": "wfi8Ng0HEdc",
+  "question": "how to clean the nebulizer?",
+  "segment_start": "04:16",
+  "segment_end": "04:44",
+  "steps_list": [
+    {
+      "step_caption": "Disconnect the tubing from the air outlet connector.",
+      "step_caption_start": "04:16",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Disassemble the mouthpiece and remove the nebulizer cup.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:26"
+    },
+    {
+      "step_caption": "Wash all items except the tubing in hot soapy water.",
+      "step_caption_start": "04:26",
+      "step_caption_end": "04:34"
+    },
+    {
+      "step_caption": "Rinse the parts under hot tap water.",
+      "step_caption_start": "04:34",
+      "step_caption_end": "04:39"
+    },
+    {
+      "step_caption": "Permit all parts to air dry.",
+      "step_caption_start": "04:39",
+      "step_caption_end": "04:44"
+    }
+  ],
+  "video_length": 411
+}

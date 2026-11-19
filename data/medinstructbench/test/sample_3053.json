@@ -1,0 +1,57 @@
+{
+  "sample_id": 3053,
+  "question": "How do I treat a first degree  (mild) burn?",
+  "video_id": "O1kiguGUt3o",
+  "segment_start": "00:09",
+  "segment_end": "01:19",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Cool the burned area with cold (not ice) water.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Avoid touching the wound with bare hands or unsterile objects.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Do not apply ghee, butter, or oil to the burn.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Do not break any blisters that develop.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "If blisters break, clean the area under running tap water.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Apply an over-the-counter antibiotic or burn ointment.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Leave the burn uncovered for 24 hours unless clothing rubs on it.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Cover the burn with a gauze pad taped well away from the burn.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Remove the dressing every day.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:19"
+    }
+  ],
+  "video_length": 97
+}

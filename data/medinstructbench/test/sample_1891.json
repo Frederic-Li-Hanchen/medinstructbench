@@ -1,0 +1,22 @@
+{
+  "sample_id": 1891,
+  "question": "How to clean the stoma and skin with a washcloth?",
+  "video_id": "h8CtsPAaa5Y",
+  "segment_start": "05:14",
+  "segment_end": "05:47",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Clean the peristomal skin with the washcloth, removing any residue.",
+      "step_caption_start": "05:14",
+      "step_caption_end": "05:24"
+    },
+    {
+      "step_caption": "Gently clean the stoma itself with the washcloth until it is completely clean.",
+      "step_caption_start": "05:24",
+      "step_caption_end": "05:47"
+    }
+  ],
+  "video_length": 671
+}

@@ -1,0 +1,45 @@
+{
+  "sample_id": 69665,
+  "video_id": "hmHFx8Gq-nA",
+  "question": "how to take blood pressure?",
+  "segment_start": "00:00",
+  "segment_end": "02:10",
+  "steps_list": [
+    {
+      "step_caption": "Seat the patient and extend their arm with the palm facing up",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:14"
+    },
+    {
+      "step_caption": "Put the earpieces of the stethoscope in your ears",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Wrap the blood pressure cuff around the patient's upper arm",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Place the bell of the stethoscope over the brachial artery",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Inflate the cuff by squeezing the pump bulb until the dial reaches 180",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Gradually release the air by loosening the valve while listening and watching the dial to find the systolic and diastolic numbers",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Remove the cuff and state the final blood pressure reading",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:10"
+    }
+  ],
+  "video_length": 130
+}

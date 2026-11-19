@@ -1,0 +1,50 @@
+{
+  "sample_id": 54338,
+  "video_id": "EYs2xR-e3To",
+  "question": "how to perform bolus feeding through a gastrostomy tube?",
+  "segment_start": "00:10",
+  "segment_end": "02:30",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands before beginning the procedure.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Open the can of formula.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Take the syringe and remove its plunger.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Connect the syringe to the feeding tube.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Pour water into the syringe to flush the tube.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Pour the prescribed amount of formula into the syringe.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Follow up with another flush of water to clean the tube.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Remove the syringe and cap off the feeding tube.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:30"
+    }
+  ],
+  "video_length": 149
+}

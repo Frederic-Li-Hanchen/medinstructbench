@@ -1,0 +1,25 @@
+{
+  "sample_id": 44360,
+  "video_id": "bCWrRMIDJNU",
+  "question": "how to perform gastric lavage?",
+  "segment_start": "04:11",
+  "segment_end": "05:23",
+  "steps_list": [
+    {
+      "step_caption": "Infuse 200 to 300 ml, aspirate, and repeat until the fluid is clear of particulate matter.",
+      "step_caption_start": "04:11",
+      "step_caption_end": "04:24"
+    },
+    {
+      "step_caption": "Infuse 50 grams of activated charcoal slurry through the orogastric tube.",
+      "step_caption_start": "04:24",
+      "step_caption_end": "04:35"
+    },
+    {
+      "step_caption": "Pull the tube back out to complete the procedure.",
+      "step_caption_start": "04:35",
+      "step_caption_end": "05:23"
+    }
+  ],
+  "video_length": 326
+}

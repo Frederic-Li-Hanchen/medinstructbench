@@ -1,0 +1,20 @@
+{
+  "sample_id": 66358,
+  "video_id": "__BVDcbIOoA",
+  "question": "how to attach the needle to the syringe?",
+  "segment_start": "01:38",
+  "segment_end": "02:04",
+  "steps_list": [
+    {
+      "step_caption": "Place the needle on the syringe.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Inject air into the upright vial.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:04"
+    }
+  ],
+  "video_length": 134
+}

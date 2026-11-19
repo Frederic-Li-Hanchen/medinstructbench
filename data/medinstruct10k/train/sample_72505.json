@@ -1,0 +1,25 @@
+{
+  "sample_id": 72505,
+  "video_id": "P9-tq8tpj_g",
+  "question": "how to disinfect and sterilize instruments?",
+  "segment_start": "01:51",
+  "segment_end": "02:44",
+  "steps_list": [
+    {
+      "step_caption": "Perform low level disinfection.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Perform high level disinfection.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Perform sterilizing.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:44"
+    }
+  ],
+  "video_length": 196
+}

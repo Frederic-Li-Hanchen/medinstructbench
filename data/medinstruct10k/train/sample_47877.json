@@ -1,0 +1,25 @@
+{
+  "sample_id": 47877,
+  "video_id": "-5Cxr7Omjhs",
+  "question": "how to measure the p.i.p?",
+  "segment_start": "03:02",
+  "segment_end": "03:45",
+  "steps_list": [
+    {
+      "step_caption": "Place the finger on the paper to measure extension",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Place the finger to measure flexion",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Have the therapist help bend the finger",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:45"
+    }
+  ],
+  "video_length": 822
+}

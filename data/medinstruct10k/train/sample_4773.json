@@ -1,0 +1,35 @@
+{
+  "sample_id": 4773,
+  "video_id": "fmRf79VBQrU",
+  "question": "how to treat a stuffy nose at home?",
+  "segment_start": "00:35",
+  "segment_end": "01:45",
+  "steps_list": [
+    {
+      "step_caption": "Use a neti pot to relieve a stuffy nose.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Apply a topical ointment to your chest and under your nose.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Breathe in steam from boiled salt water.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Add a few drops of essential oil to a humidifier.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Eat spicy foods to help clear congestion.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:45"
+    }
+  ],
+  "video_length": 110
+}

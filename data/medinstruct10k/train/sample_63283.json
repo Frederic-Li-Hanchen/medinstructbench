@@ -1,0 +1,40 @@
+{
+  "sample_id": 63283,
+  "video_id": "hE654CfS2R0",
+  "question": "how to make a soothing milk bath for baby?",
+  "segment_start": "00:01",
+  "segment_end": "01:20",
+  "steps_list": [
+    {
+      "step_caption": "Add oats to a bowl",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Add dry powdered milk to the bowl",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Add baking soda to the bowl",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Add spearmint extract to the mixture",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Mix all ingredients together",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Package the mixture in a jar and use a few tablespoons per bath",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:20"
+    }
+  ],
+  "video_length": 81
+}

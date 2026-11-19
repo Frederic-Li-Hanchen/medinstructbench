@@ -1,0 +1,45 @@
+{
+  "sample_id": 60973,
+  "video_id": "Z3d5Yt2fKwE",
+  "question": "how to assemble and administer nebulized medication?",
+  "segment_start": "00:05",
+  "segment_end": "02:59",
+  "steps_list": [
+    {
+      "step_caption": "Connect the corrugated tube to the T-piece.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Attach the mouthpiece to the T-piece.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Connect the medication cup to the T-piece.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Attach the oxygen tubing to the medication cup.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Connect the oxygen tubing to the air compressor.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Add medication to the cup.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Administer the medication.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:59"
+    }
+  ],
+  "video_length": 184
+}

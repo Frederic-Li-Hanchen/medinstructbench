@@ -1,0 +1,25 @@
+{
+  "sample_id": 27985,
+  "video_id": "sTrZGyo4xU8",
+  "question": "how to brush the hearing aid?",
+  "segment_start": "00:21",
+  "segment_end": "00:38",
+  "steps_list": [
+    {
+      "step_caption": "Get the brush cleaning tool.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Brush the hearing aid in a downward motion.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Turn the hearing aid upside down and brush the microphone.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:38"
+    }
+  ],
+  "video_length": 165
+}

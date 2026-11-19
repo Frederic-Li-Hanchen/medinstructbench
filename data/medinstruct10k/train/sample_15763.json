@@ -1,0 +1,25 @@
+{
+  "sample_id": 15763,
+  "video_id": "e90_BjHm81M",
+  "question": "how to attach the brace to the arm?",
+  "segment_start": "04:21",
+  "segment_end": "04:42",
+  "steps_list": [
+    {
+      "step_caption": "Point to the inner slots for attaching the brace to the forearm.",
+      "step_caption_start": "04:21",
+      "step_caption_end": "04:28"
+    },
+    {
+      "step_caption": "Point to the outer slots for attaching the brace to the leg.",
+      "step_caption_start": "04:28",
+      "step_caption_end": "04:36"
+    },
+    {
+      "step_caption": "Hold the elastic bands to prepare for threading them through the brace.",
+      "step_caption_start": "04:36",
+      "step_caption_end": "04:42"
+    }
+  ],
+  "video_length": 443
+}

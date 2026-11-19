@@ -1,0 +1,35 @@
+{
+  "sample_id": 66043,
+  "video_id": "HM6KLTXukXU",
+  "question": "how to check for knee extension in a patient with a total knee replacement?",
+  "segment_start": "03:15",
+  "segment_end": "05:32",
+  "steps_list": [
+    {
+      "step_caption": "Measure the resting position and active knee flexion using a goniometer",
+      "step_caption_start": "03:15",
+      "step_caption_end": "04:05"
+    },
+    {
+      "step_caption": "Apply overpressure to assess passive knee extension with the leg flat on the table",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:31"
+    },
+    {
+      "step_caption": "Elevate the heel by placing a rolled towel under the patient's ankle",
+      "step_caption_start": "04:31",
+      "step_caption_end": "04:46"
+    },
+    {
+      "step_caption": "Instruct the patient to actively extend their knee to observe the full range of motion",
+      "step_caption_start": "04:46",
+      "step_caption_end": "05:10"
+    },
+    {
+      "step_caption": "Place an additional bolster under the ankle to ensure adequate clearance for hyperextension",
+      "step_caption_start": "05:10",
+      "step_caption_end": "05:32"
+    }
+  ],
+  "video_length": 449
+}

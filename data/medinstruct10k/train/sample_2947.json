@@ -1,0 +1,25 @@
+{
+  "sample_id": 2947,
+  "video_id": "kxincmNI_3k",
+  "question": "how to identify anatomical locations for wound packing?",
+  "segment_start": "00:58",
+  "segment_end": "01:32",
+  "steps_list": [
+    {
+      "step_caption": "Identify the collarbone area as a location for wound packing.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Locate the armpit and shoulder as areas suitable for wound packing.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Recognize the groin area as a spot for wound packing.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:32"
+    }
+  ],
+  "video_length": 187
+}

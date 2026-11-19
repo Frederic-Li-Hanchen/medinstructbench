@@ -1,0 +1,40 @@
+{
+  "sample_id": 63448,
+  "video_id": "__AfuXwS36I",
+  "question": "how to make herbal tinctures?",
+  "segment_start": "01:24",
+  "segment_end": "02:40",
+  "steps_list": [
+    {
+      "step_caption": "Put herbs in a jar",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Pour alcohol over the herbs",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Close the jar with a lid",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Shake the jar daily and let it sit for 4-6 weeks",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Label the medicine with date, herbs, and solvent used",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Strain the tincture into a bowl and rebottle it",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:40"
+    }
+  ],
+  "video_length": 242
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 2741,
+  "video_id": "JHguCApANJE",
+  "question": "how to apply a tourniquet",
+  "segment_start": "04:48",
+  "segment_end": "05:07",
+  "steps_list": [
+    {
+      "step_caption": "Cinch the tourniquet strap tightly.",
+      "step_caption_start": "04:48",
+      "step_caption_end": "04:53"
+    },
+    {
+      "step_caption": "Turn the windlass until the bleeding stops.",
+      "step_caption_start": "04:53",
+      "step_caption_end": "04:56"
+    },
+    {
+      "step_caption": "Lock the windlass in the locking mechanism.",
+      "step_caption_start": "04:56",
+      "step_caption_end": "04:59"
+    },
+    {
+      "step_caption": "Note the date and time of application on the tourniquet.",
+      "step_caption_start": "04:59",
+      "step_caption_end": "05:07"
+    }
+  ],
+  "video_length": 504
+}

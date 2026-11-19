@@ -1,0 +1,57 @@
+{
+  "sample_id": 1137,
+  "question": "How to prepare the injection?",
+  "video_id": "9re4iM0rK2I",
+  "segment_start": "05:37",
+  "segment_end": "06:43",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Flip the plastic cap off the glucagon bottle with your thumb.",
+      "step_caption_start": "05:37",
+      "step_caption_end": "05:43"
+    },
+    {
+      "step_caption": "Twist and pull the cap off the pre-filled syringe.",
+      "step_caption_start": "05:43",
+      "step_caption_end": "05:47"
+    },
+    {
+      "step_caption": "Inject all the water from the syringe into the bottle.",
+      "step_caption_start": "05:47",
+      "step_caption_end": "05:57"
+    },
+    {
+      "step_caption": "Shake the bottle and syringe together to dissolve the tablet.",
+      "step_caption_start": "05:57",
+      "step_caption_end": "06:05"
+    },
+    {
+      "step_caption": "Turn the syringe so the bottle is upside down on top.",
+      "step_caption_start": "06:05",
+      "step_caption_end": "06:12"
+    },
+    {
+      "step_caption": "Push any air in the syringe back into the bottle.",
+      "step_caption_start": "06:12",
+      "step_caption_end": "06:16"
+    },
+    {
+      "step_caption": "Withdraw the active solution from the bottle into the syringe.",
+      "step_caption_start": "06:16",
+      "step_caption_end": "06:22"
+    },
+    {
+      "step_caption": "Check the pharmacy sticker on the kit for the prescribed dose.",
+      "step_caption_start": "06:22",
+      "step_caption_end": "06:31"
+    },
+    {
+      "step_caption": "Pull the needle partway out so its tip sits at the bottom of the bottle to withdraw all the solution.",
+      "step_caption_start": "06:31",
+      "step_caption_end": "06:43"
+    }
+  ],
+  "video_length": 634
+}

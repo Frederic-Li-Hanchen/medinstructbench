@@ -1,0 +1,27 @@
+{
+  "sample_id": 2630,
+  "question": "How to remove dried blood or drainage from the incision line?",
+  "video_id": "K5fXx-1n_x4",
+  "segment_start": "01:26",
+  "segment_end": "01:53",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Clean the incision or suture line with gauze, starting at the incision and wiping outward away from the wound, to remove dried blood or drainage.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Dry the area completely with clean gauze or a towel, dabbing around the sutures or staples.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Repeat cleaning around the wound site.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:53"
+    }
+  ],
+  "video_length": 458
+}

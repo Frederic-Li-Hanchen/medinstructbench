@@ -1,0 +1,30 @@
+{
+  "sample_id": 10680,
+  "video_id": "1Y8nrrMdTlo",
+  "question": "how to fit a thermoplastic wrist splint",
+  "segment_start": "00:13",
+  "segment_end": "01:22",
+  "steps_list": [
+    {
+      "step_caption": "Place the wrist splint into a warm air heater to soften.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Remove the softened splint from the heater.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Apply and wrap the splint around the patient's wrist and hand to mold it.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Adjust the Boa system to secure the splint in place.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:22"
+    }
+  ],
+  "video_length": 328
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 2964,
+  "video_id": "sCVDZlkrLjI",
+  "question": "how to pack an open abdominal wound",
+  "segment_start": "01:56",
+  "segment_end": "03:57",
+  "steps_list": [
+    {
+      "step_caption": "Pack the wound with gauze using a cotton swab.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Lay the dressing flat over the wound.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Tuck the dressing into the wound using a cotton swab.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Apply a transparent film over the wound dressing.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Squeeze wound gel into the wound using a cotton swab.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:57"
+    }
+  ],
+  "video_length": 421
+}

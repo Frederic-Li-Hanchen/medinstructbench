@@ -1,0 +1,32 @@
+{
+  "sample_id": 1979,
+  "question": "How to do cross-fiber friction massage?",
+  "video_id": "H29Th36wzfs",
+  "segment_start": "03:21",
+  "segment_end": "05:25",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the injured leg up on the table with the knee extended.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Locate the tender spot of the injury near the groin, usually at the musculotendinous junction.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:47"
+    },
+    {
+      "step_caption": "Place one finger on top of another, or two fingers together, over the area.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Press deeply into the tender spot and rub up and down across the muscle fibers for about five minutes.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "05:25"
+    }
+  ],
+  "video_length": 696
+}

@@ -1,0 +1,55 @@
+{
+  "sample_id": 24316,
+  "video_id": "ZBMhi5HrS2s",
+  "question": "how to prepare a Swan-Ganz catheter for insertion",
+  "segment_start": "02:45",
+  "segment_end": "04:18",
+  "steps_list": [
+    {
+      "step_caption": "Aspirate air, flush the line, and attach IV fluids",
+      "step_caption_start": "02:45",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Cover the non-sterile area with a blue drape",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Sew the line in place",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Open the Swan kit",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Place a sterile covering over the Swan catheter",
+      "step_caption_start": "03:37",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Connect a 3mL syringe to the red balloon port",
+      "step_caption_start": "03:44",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Connect a normal saline syringe with a stopcock to the white port",
+      "step_caption_start": "03:50",
+      "step_caption_end": "04:00"
+    },
+    {
+      "step_caption": "Connect the CVP tubing to the blue port",
+      "step_caption_start": "04:00",
+      "step_caption_end": "04:08"
+    },
+    {
+      "step_caption": "Connect the PA tubing to the yellow port",
+      "step_caption_start": "04:08",
+      "step_caption_end": "04:18"
+    }
+  ],
+  "video_length": 358
+}

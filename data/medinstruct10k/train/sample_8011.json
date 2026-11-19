@@ -1,0 +1,40 @@
+{
+  "sample_id": 8011,
+  "video_id": "vPsA7SyuKZo",
+  "question": "how to go up and down stairs with crutches?",
+  "segment_start": "04:37",
+  "segment_end": "05:16",
+  "steps_list": [
+    {
+      "step_caption": "Stand close to the bottom stair and keep your injured leg bent and off the ground.",
+      "step_caption_start": "04:37",
+      "step_caption_end": "04:42"
+    },
+    {
+      "step_caption": "Push on the crutch handles and step onto the first stair with your good leg.",
+      "step_caption_start": "04:42",
+      "step_caption_end": "04:47"
+    },
+    {
+      "step_caption": "Bring your crutches up to the stair while keeping your injured leg off the ground.",
+      "step_caption_start": "04:47",
+      "step_caption_end": "04:57"
+    },
+    {
+      "step_caption": "Stand close to the edge of the top stair to prepare to go down.",
+      "step_caption_start": "04:57",
+      "step_caption_end": "05:05"
+    },
+    {
+      "step_caption": "Extend your injured leg in front of you and place your crutches on the stair below.",
+      "step_caption_start": "05:05",
+      "step_caption_end": "05:09"
+    },
+    {
+      "step_caption": "Place all your weight on your hands and step down with your good leg.",
+      "step_caption_start": "05:09",
+      "step_caption_end": "05:16"
+    }
+  ],
+  "video_length": 412
+}

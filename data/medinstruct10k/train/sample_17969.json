@@ -1,0 +1,40 @@
+{
+  "sample_id": 17969,
+  "video_id": "lFLiUsrDEro",
+  "question": "how to prepare the sparco closed flash sterilization transport system?",
+  "segment_start": "00:52",
+  "segment_end": "01:46",
+  "steps_list": [
+    {
+      "step_caption": "Disassemble the flash guard unit by removing its cover and inner baskets.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Place the instruments into the main flash guard basket.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Place delicate instruments into the insert basket.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Insert a sterilization integrator through the exhaust port under the basket.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Put the loaded baskets into the flash guard unit and replace the cover.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Open the autoclave and use universal handles to pull the autoclave rack forward.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:46"
+    }
+  ],
+  "video_length": 330
+}

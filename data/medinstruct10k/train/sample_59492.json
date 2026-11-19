@@ -1,0 +1,25 @@
+{
+  "sample_id": 59492,
+  "video_id": "N_b9CKZE2Yo",
+  "question": "how to flush a nasogastric tube?",
+  "segment_start": "06:19",
+  "segment_end": "07:12",
+  "steps_list": [
+    {
+      "step_caption": "Clamp the tube.",
+      "step_caption_start": "06:19",
+      "step_caption_end": "06:30"
+    },
+    {
+      "step_caption": "Pour 60 milliliters of water into the syringe.",
+      "step_caption_start": "06:30",
+      "step_caption_end": "06:39"
+    },
+    {
+      "step_caption": "Unclamp the tube to allow the water to flow into the stomach.",
+      "step_caption_start": "06:39",
+      "step_caption_end": "07:12"
+    }
+  ],
+  "video_length": 454
+}

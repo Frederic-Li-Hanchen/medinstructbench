@@ -1,0 +1,25 @@
+{
+  "sample_id": 16168,
+  "video_id": "qIJLJcRkRbE",
+  "question": "how to treat burns with ice cubes?",
+  "segment_start": "00:34",
+  "segment_end": "01:15",
+  "steps_list": [
+    {
+      "step_caption": "Put ice cubes in cold water to make ice water.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Don't hold the actual ice cube on the burn, it will damage your skin.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Hold your fingers in the ice water until it stops hurting.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:15"
+    }
+  ],
+  "video_length": 97
+}

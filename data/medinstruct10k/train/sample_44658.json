@@ -1,0 +1,25 @@
+{
+  "sample_id": 44658,
+  "video_id": "DLglcYzn_DI",
+  "question": "how to sit on a chair with the crutches?",
+  "segment_start": "03:59",
+  "segment_end": "04:32",
+  "steps_list": [
+    {
+      "step_caption": "Place both crutches on your surgical side.",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:18"
+    },
+    {
+      "step_caption": "Make sure the back of your knee is against the seat of the chair.",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:26"
+    },
+    {
+      "step_caption": "Use your free hand to grab the arm of the chair and slowly lower yourself into a seated position.",
+      "step_caption_start": "04:26",
+      "step_caption_end": "04:32"
+    }
+  ],
+  "video_length": 356
+}

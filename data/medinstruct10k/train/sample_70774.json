@@ -1,0 +1,25 @@
+{
+  "sample_id": 70774,
+  "video_id": "06RUn4xz7aU",
+  "question": "how to use crutches to walk down stairs",
+  "segment_start": "01:56",
+  "segment_end": "02:22",
+  "steps_list": [
+    {
+      "step_caption": "Place the crutches on the step below.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Step down with the injured leg.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Step down with the uninjured leg and repeat the sequence to continue descending the stairs.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:22"
+    }
+  ],
+  "video_length": 238
+}

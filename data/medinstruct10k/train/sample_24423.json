@@ -1,0 +1,20 @@
+{
+  "sample_id": 24423,
+  "video_id": "YACtesAiLlU",
+  "question": "how to set up a sterile field for a medical procedure",
+  "segment_start": "00:43",
+  "segment_end": "00:58",
+  "steps_list": [
+    {
+      "step_caption": "Place the pad under the patient.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Take the sterile gloves out.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:58"
+    }
+  ],
+  "video_length": 533
+}

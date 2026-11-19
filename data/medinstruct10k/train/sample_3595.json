@@ -1,0 +1,30 @@
+{
+  "sample_id": 3595,
+  "video_id": "mLa21fgPhBE",
+  "question": "how to perform a series of supine core stabilization exercises including pelvic clocks, arm raises, and leg extensions?",
+  "segment_start": "05:02",
+  "segment_end": "07:31",
+  "steps_list": [
+    {
+      "step_caption": "Perform pelvic clocks.",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:44"
+    },
+    {
+      "step_caption": "Perform single arm raises overhead.",
+      "step_caption_start": "05:44",
+      "step_caption_end": "06:23"
+    },
+    {
+      "step_caption": "Perform single leg extensions.",
+      "step_caption_start": "06:23",
+      "step_caption_end": "06:48"
+    },
+    {
+      "step_caption": "Perform opposite arm and leg extensions.",
+      "step_caption_start": "06:48",
+      "step_caption_end": "07:31"
+    }
+  ],
+  "video_length": 489
+}

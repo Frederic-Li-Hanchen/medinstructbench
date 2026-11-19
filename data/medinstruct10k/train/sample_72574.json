@@ -1,0 +1,20 @@
+{
+  "sample_id": 72574,
+  "video_id": "wscyQKEkli4",
+  "question": "how to get to your desired wake-up time?",
+  "segment_start": "04:25",
+  "segment_end": "04:52",
+  "steps_list": [
+    {
+      "step_caption": "Set the alarm for 15-30 minutes earlier than usual.",
+      "step_caption_start": "04:25",
+      "step_caption_end": "04:45"
+    },
+    {
+      "step_caption": "Push the alarm back by another 15-30 minutes after a few days.",
+      "step_caption_start": "04:45",
+      "step_caption_end": "04:52"
+    }
+  ],
+  "video_length": 427
+}

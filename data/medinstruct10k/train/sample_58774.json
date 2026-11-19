@@ -1,0 +1,35 @@
+{
+  "sample_id": 58774,
+  "video_id": "fz2WCNbBDBM",
+  "question": "how to clean the nebulizer?",
+  "segment_start": "02:29",
+  "segment_end": "02:52",
+  "steps_list": [
+    {
+      "step_caption": "Take the nebulizer apart and remove the mouthpiece.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Wash the mouthpiece in hot soapy water.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Rinse the mouthpiece with clean water.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Air dry the mouthpiece.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Rinse the nebulizer cup and lid with sterile water.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "02:52"
+    }
+  ],
+  "video_length": 214
+}

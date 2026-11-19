@@ -1,0 +1,32 @@
+{
+  "sample_id": 1898,
+  "question": "How to use cold therapy for reducing inflammation?",
+  "video_id": "X7ZIQySz2s0",
+  "segment_start": "00:56",
+  "segment_end": "01:18",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Place a towel over the knee to protect bare skin.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Position the gel cold pack over the towel-covered knee.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Wrap the first strap around the knee to secure the pack.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Wrap and fasten the second strap to hold the pack firmly in place.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:18"
+    }
+  ],
+  "video_length": 725
+}

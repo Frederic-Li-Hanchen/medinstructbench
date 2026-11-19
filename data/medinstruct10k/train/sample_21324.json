@@ -1,0 +1,25 @@
+{
+  "sample_id": 21324,
+  "video_id": "sl3Dc1kERto",
+  "question": "how to assist with showering by using a towel for privacy and installing a handheld showerhead?",
+  "segment_start": "03:56",
+  "segment_end": "04:08",
+  "steps_list": [
+    {
+      "step_caption": "Communicate what you are doing.",
+      "step_caption_start": "03:56",
+      "step_caption_end": "03:58"
+    },
+    {
+      "step_caption": "Use a towel for privacy.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:02"
+    },
+    {
+      "step_caption": "Install a hand held shower head.",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:08"
+    }
+  ],
+  "video_length": 269
+}

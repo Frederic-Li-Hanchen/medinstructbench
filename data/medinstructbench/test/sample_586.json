@@ -1,0 +1,37 @@
+{
+  "sample_id": 586,
+  "question": "How to wrap an ankle with a sprain?",
+  "video_id": "0T34BXpi33c",
+  "segment_start": "00:04",
+  "segment_end": "01:13",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Wrap the bandage around the ball of the foot two or three times with firm pressure to form an anchor.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Wrap diagonally in a figure-eight pattern up the foot, applying more pressure distally and less proximally.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Go back down and wrap around the foot one more time to secure the wrap.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Continue the diagonal figure-eight pattern up over the ankle.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Tear off the excess and tape the ACE bandage in place.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:13"
+    }
+  ],
+  "video_length": 147
+}

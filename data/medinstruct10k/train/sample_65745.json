@@ -1,0 +1,20 @@
+{
+  "sample_id": 65745,
+  "video_id": "_0MeN0Mj-9Y",
+  "question": "how to treat a child with a burn?",
+  "segment_start": "01:51",
+  "segment_end": "02:50",
+  "steps_list": [
+    {
+      "step_caption": "Cool the burn down under cold running water for a minimum of 10 minutes",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Cover the burn with a plastic bag or kitchen film to prevent infection",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:50"
+    }
+  ],
+  "video_length": 204
+}

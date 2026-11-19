@@ -1,0 +1,32 @@
+{
+  "sample_id": 1787,
+  "question": "How to shake the arms to fix a pinched nerve in the shoulder blades?",
+  "video_id": "9kIPPMbuKfA",
+  "segment_start": "00:48",
+  "segment_end": "01:33",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Hold the opposite shoulder firmly, raise the other hand up, and shake it sideways from the wrist as fast as you can.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Move the raised hand above your head and shake it from the wrist while still holding the shoulder.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Move the holding hand down to grip the arm just below the shoulder.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Shake the raised hand forward and backward from the wrist strongly, following the demonstrated pace, while holding the arm below the shoulder.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:33"
+    }
+  ],
+  "video_length": 215
+}

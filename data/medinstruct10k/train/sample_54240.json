@@ -1,0 +1,20 @@
+{
+  "sample_id": 54240,
+  "video_id": "_Qo_Pnr-L-g",
+  "question": "how to perform chest compressions?",
+  "segment_start": "00:36",
+  "segment_end": "01:51",
+  "steps_list": [
+    {
+      "step_caption": "Immediately start chest compressions",
+      "step_caption_start": "00:36",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Open the airway and give breaths",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:51"
+    }
+  ],
+  "video_length": 135
+}

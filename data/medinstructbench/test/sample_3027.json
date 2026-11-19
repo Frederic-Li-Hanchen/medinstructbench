@@ -1,0 +1,42 @@
+{
+  "sample_id": 3027,
+  "question": "How to reset forward rounded shoulders with a towel and doorframe?",
+  "video_id": "tr7JKUxwqwA",
+  "segment_start": "00:55",
+  "segment_end": "03:33",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Place a folded washcloth against the doorframe on the side of the shoulder you want to reset.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Press the elbow into the towel with the upper arm parallel to the floor and the hand resting over the shoulder.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Bend the opposite leg to prepare for a lunge.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Place the other hand on the opposite side of the doorframe.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Pull your body weight into the doorframe to stretch the shoulder backward.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Slowly lunge forward into the doorframe to intensify the stretch and hold for 15 to 30 seconds, repeating three to five times.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "03:33"
+    }
+  ],
+  "video_length": 302
+}

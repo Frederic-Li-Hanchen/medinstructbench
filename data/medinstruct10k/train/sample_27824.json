@@ -1,0 +1,20 @@
+{
+  "sample_id": 27824,
+  "video_id": "WO65L6H2JHs",
+  "question": "how to perform cpr on an unconscious adult?",
+  "segment_start": "00:00",
+  "segment_end": "00:21",
+  "steps_list": [
+    {
+      "step_caption": "Check for signs of breathing.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:11"
+    },
+    {
+      "step_caption": "Wiggle the person's shoulder and ask if they are okay.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:21"
+    }
+  ],
+  "video_length": 132
+}

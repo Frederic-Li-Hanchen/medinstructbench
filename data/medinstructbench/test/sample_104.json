@@ -1,0 +1,57 @@
+{
+  "sample_id": 104,
+  "question": "How to check for lymph node  on neck and face?",
+  "video_id": "WSi42C9Nzv8",
+  "segment_start": "01:35",
+  "segment_end": "02:19",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Palpate the suboccipital (nuchal) lymph nodes at the back of the head.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Palpate the retroauricular lymph nodes behind the ear.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Palpate the preauricular lymph nodes in front of the ear.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Palpate the submandibular lymph nodes along the underside of the jaw.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Palpate the submental lymph nodes under the chin.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Palpate the deep cervical lymph nodes ventral to the sternocleidomastoid muscle.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Palpate the deep cervical lymph nodes dorsal to the sternocleidomastoid muscle.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Palpate the supraclavicular lymph nodes above the clavicle.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Palpate the infraclavicular lymph nodes below the clavicle.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:19"
+    }
+  ],
+  "video_length": 353
+}

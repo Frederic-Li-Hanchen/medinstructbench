@@ -1,0 +1,30 @@
+{
+  "sample_id": 61710,
+  "video_id": "HXOPvHwjNm0",
+  "question": "how to perform cpr on an unconscious person?",
+  "segment_start": "00:17",
+  "segment_end": "01:24",
+  "steps_list": [
+    {
+      "step_caption": "Put on safety equipment such as gloves and a face shield.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Clear the person's airway and check for breathing.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions at a rate of 100 to 120 beats per minute.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Deliver two rescue breaths, then immediately resume chest compressions.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:24"
+    }
+  ],
+  "video_length": 199
+}

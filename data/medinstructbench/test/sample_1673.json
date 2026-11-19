@@ -1,0 +1,37 @@
+{
+  "sample_id": 1673,
+  "question": "How can I relieve my neck pain by stretching the upper back muscles?",
+  "video_id": "PPdAIKwXe-Q",
+  "segment_start": "00:44",
+  "segment_end": "02:18",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit on your hand on the sore side to keep that shoulder down.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Bring your other hand up and over your head, placing it near the opposite ear.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Gently pull your head straight to the side, keeping it facing forward, and hold the upper trapezius stretch for 30 seconds, three times.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Switch sides by sitting on your other hand to anchor that shoulder.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Reach over your head with the opposite hand and gently pull your head to the other side to stretch that upper trapezius, alternating sides or doing three on each.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:18"
+    }
+  ],
+  "video_length": 596
+}

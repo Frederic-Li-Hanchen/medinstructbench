@@ -1,0 +1,30 @@
+{
+  "sample_id": 44025,
+  "video_id": "4zzrjioX5v4",
+  "question": "how to perform a blood glucose test and dispose of sharps",
+  "segment_start": "02:38",
+  "segment_end": "03:31",
+  "steps_list": [
+    {
+      "step_caption": "Wash hands and swab the side of the finger with alcohol.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Prick the side of the finger with a lancet.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Wipe away the first drop of blood and apply the next drop to the glucometer test strip.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Dispose of the used lancet in a sharps container.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:31"
+    }
+  ],
+  "video_length": 593
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 908,
+  "question": "How can i relieve back pain with press-ups and extensions?",
+  "video_id": "qfh-MFCpWHw",
+  "segment_start": "06:15",
+  "segment_end": "07:00",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie prone and prop yourself up on your elbows to begin extending the lower back.",
+      "step_caption_start": "06:15",
+      "step_caption_end": "06:23"
+    },
+    {
+      "step_caption": "Lower your chest back down to the table to prepare to progress to press-ups.",
+      "step_caption_start": "06:23",
+      "step_caption_end": "06:25"
+    },
+    {
+      "step_caption": "With your hands below your shoulders, press up repeatedly while checking that leg symptoms do not worsen and ideally move out of the leg.",
+      "step_caption_start": "06:25",
+      "step_caption_end": "07:00"
+    }
+  ],
+  "video_length": 763
+}

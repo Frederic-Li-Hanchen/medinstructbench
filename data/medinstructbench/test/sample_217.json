@@ -1,0 +1,27 @@
+{
+  "sample_id": 217,
+  "question": "How to find veins in the hand?",
+  "video_id": "i3lo353gRwg",
+  "segment_start": "08:58",
+  "segment_end": "09:45",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Locate the veins of the dorsal venous network on the back of the hand.",
+      "step_caption_start": "08:58",
+      "step_caption_end": "09:27"
+    },
+    {
+      "step_caption": "Have the patient make a light fist to straighten the hand vein and keep it from rolling during the stick.",
+      "step_caption_start": "09:27",
+      "step_caption_end": "09:39"
+    },
+    {
+      "step_caption": "Check the antecubital area first, then look for veins in the hand.",
+      "step_caption_start": "09:39",
+      "step_caption_end": "09:45"
+    }
+  ],
+  "video_length": 800
+}

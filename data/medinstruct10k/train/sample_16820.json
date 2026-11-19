@@ -1,0 +1,25 @@
+{
+  "sample_id": 16820,
+  "video_id": "RvevqkWOMfU",
+  "question": "how to identify impacted earwax using an otoscope",
+  "segment_start": "00:56",
+  "segment_end": "01:16",
+  "steps_list": [
+    {
+      "step_caption": "Observe the dark, impacted earwax mass occluding the ear canal.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Identify the smooth, compressed contour of the earwax indicating packing from a cotton swab.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Remove the otoscope and transition to examine the contralateral ear.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:16"
+    }
+  ],
+  "video_length": 488
+}

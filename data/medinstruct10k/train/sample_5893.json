@@ -1,0 +1,35 @@
+{
+  "sample_id": 5893,
+  "video_id": "NQN9Q0koI8U",
+  "question": "how to apply a triangular bandage arm sling",
+  "segment_start": "00:09",
+  "segment_end": "01:06",
+  "steps_list": [
+    {
+      "step_caption": "Open the triangular bandage and position the longest side facing towards the victim.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Place one end of the bandage over the victim's shoulder and position the pointed end at the elbow.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Support the victim's arm and bring the bottom end of the bandage up over the arm to the neck.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Tie the ends of the bandage at the back of the victim's neck.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Secure the pointed end of the bandage at the elbow.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:06"
+    }
+  ],
+  "video_length": 144
+}

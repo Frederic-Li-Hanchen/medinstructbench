@@ -1,0 +1,30 @@
+{
+  "sample_id": 5165,
+  "video_id": "Oa0y6ilNILk",
+  "question": "how to apply liquid bandage to a cut on the lip?",
+  "segment_start": "00:21",
+  "segment_end": "01:53",
+  "steps_list": [
+    {
+      "step_caption": "Apply liquid bandage to the cut on your lip.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Have someone help you apply more liquid bandage.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Change angles to ensure all spots of the cut are covered.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Hold your lip open and still while the liquid bandage dries.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:53"
+    }
+  ],
+  "video_length": 115
+}

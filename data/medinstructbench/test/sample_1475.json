@@ -1,0 +1,27 @@
+{
+  "sample_id": 1475,
+  "question": "How can I do a towel squeeze exercise for hand stretching?",
+  "video_id": "c0-urMVG8xw",
+  "segment_start": "21:51",
+  "segment_end": "23:10",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Wrap both hands around a rolled-up towel thick enough to give some resistance.",
+      "step_caption_start": "21:51",
+      "step_caption_end": "22:00"
+    },
+    {
+      "step_caption": "Squeeze the towel with both hands, hold for three to five seconds, then relax, and repeat.",
+      "step_caption_start": "22:00",
+      "step_caption_end": "23:02"
+    },
+    {
+      "step_caption": "Bend your elbows while squeezing the towel if that is more comfortable.",
+      "step_caption_start": "23:02",
+      "step_caption_end": "23:10"
+    }
+  ],
+  "video_length": 1596
+}

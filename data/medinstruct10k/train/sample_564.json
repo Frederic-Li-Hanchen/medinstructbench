@@ -1,0 +1,25 @@
+{
+  "sample_id": 564,
+  "video_id": "113TaiOJmIw",
+  "question": "how to relax the jaw muscles for pain relief?",
+  "segment_start": "01:41",
+  "segment_end": "02:33",
+  "steps_list": [
+    {
+      "step_caption": "Press on the muscle on the right side of the face while the mouth is opened and closed.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Put a glove on and move to the left side of the face.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Press on the muscle on the left side of the face while the mouth is opened and closed.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:33"
+    }
+  ],
+  "video_length": 301
+}

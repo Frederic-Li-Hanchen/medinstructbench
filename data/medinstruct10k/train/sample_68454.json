@@ -1,0 +1,25 @@
+{
+  "sample_id": 68454,
+  "video_id": "1ya9Od6T5NM",
+  "question": "how to walk with crutches",
+  "segment_start": "02:01",
+  "segment_end": "02:23",
+  "steps_list": [
+    {
+      "step_caption": "Place one crutch under each arm",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Stand up straight and balance",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Move both crutches forward",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:23"
+    }
+  ],
+  "video_length": 268
+}

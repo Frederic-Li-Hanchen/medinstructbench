@@ -1,0 +1,40 @@
+{
+  "sample_id": 56903,
+  "video_id": "DXHM_zDjd1A",
+  "question": "how to perform a lumbar puncture?",
+  "segment_start": "04:41",
+  "segment_end": "07:20",
+  "steps_list": [
+    {
+      "step_caption": "Orient the bevel of the spinal needle.",
+      "step_caption_start": "04:41",
+      "step_caption_end": "04:56"
+    },
+    {
+      "step_caption": "Insert the needle into the patient.",
+      "step_caption_start": "04:56",
+      "step_caption_end": "05:25"
+    },
+    {
+      "step_caption": "Advance the needle and check for spinal fluid.",
+      "step_caption_start": "05:25",
+      "step_caption_end": "06:10"
+    },
+    {
+      "step_caption": "Set up the manometer to get a pressure measurement.",
+      "step_caption_start": "06:10",
+      "step_caption_end": "06:38"
+    },
+    {
+      "step_caption": "Collect the spinal fluid from the manometer into a collection tube.",
+      "step_caption_start": "06:38",
+      "step_caption_end": "07:03"
+    },
+    {
+      "step_caption": "Collect the spinal fluid in each tube for testing.",
+      "step_caption_start": "07:03",
+      "step_caption_end": "07:20"
+    }
+  ],
+  "video_length": 607
+}

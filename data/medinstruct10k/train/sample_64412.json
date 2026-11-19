@@ -1,0 +1,30 @@
+{
+  "sample_id": 64412,
+  "video_id": "53I0H5HlbAA",
+  "question": "how to collect a wound culture specimen using a swab?",
+  "segment_start": "01:51",
+  "segment_end": "02:49",
+  "steps_list": [
+    {
+      "step_caption": "Cleanse hands with hand sanitizer",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Put on a pair of clean gloves",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Open the culture kit and remove the swab",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Roll the swab gently in the wound bed",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:49"
+    }
+  ],
+  "video_length": 221
+}

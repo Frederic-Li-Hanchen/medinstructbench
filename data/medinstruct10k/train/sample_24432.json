@@ -1,0 +1,20 @@
+{
+  "sample_id": 24432,
+  "video_id": "A29MvzV4TC0",
+  "question": "how to set up a sterile field?",
+  "segment_start": "01:34",
+  "segment_end": "02:06",
+  "steps_list": [
+    {
+      "step_caption": "Open the sterile package by holding the edges.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Put on sterile gloves.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:06"
+    }
+  ],
+  "video_length": 630
+}

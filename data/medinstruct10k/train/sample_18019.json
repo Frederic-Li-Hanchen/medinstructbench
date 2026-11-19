@@ -1,0 +1,40 @@
+{
+  "sample_id": 18019,
+  "video_id": "0dlDf8HiiQw",
+  "question": "how to sterilize a flask of culture media using an autoclave?",
+  "segment_start": "01:04",
+  "segment_end": "01:44",
+  "steps_list": [
+    {
+      "step_caption": "Cover the top of the flask with foil and put an autoclave tape over it.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Turn on the power and ensure that the drain valve is closed.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Add deionized water to the level indicator line.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Place the flask into the basket and insert the basket into the autoclave.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Close the lid and turn the handle to create an airtight seal.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Set the mode, temperature, and pressure on the control panel.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 197
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 1248,
+  "video_id": "k24yODCaeYQ",
+  "question": "how to apply an ice therapy knee wrap",
+  "segment_start": "00:10",
+  "segment_end": "00:35",
+  "steps_list": [
+    {
+      "step_caption": "Position the ice wrap on the knee.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Secure the top strap.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Secure the bottom strap.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:35"
+    }
+  ],
+  "video_length": 45
+}

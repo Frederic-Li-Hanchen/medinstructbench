@@ -1,0 +1,20 @@
+{
+  "sample_id": 24542,
+  "video_id": "3rxQP--Ii2c",
+  "question": "how to remove a surgical wound dressing",
+  "segment_start": "02:25",
+  "segment_end": "03:32",
+  "steps_list": [
+    {
+      "step_caption": "pull off tape from dressing",
+      "step_caption_start": "02:25",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "pull bandage off incision",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:32"
+    }
+  ],
+  "video_length": 491
+}

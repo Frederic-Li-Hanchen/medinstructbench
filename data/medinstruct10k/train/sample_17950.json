@@ -1,0 +1,30 @@
+{
+  "sample_id": 17950,
+  "video_id": "TyraK2yphlw",
+  "question": "how to secure a needle in a needle holder",
+  "segment_start": "04:55",
+  "segment_end": "05:34",
+  "steps_list": [
+    {
+      "step_caption": "Align the needle at a 90-degree angle to the needle holder.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "05:01"
+    },
+    {
+      "step_caption": "Avoid securing the needle with too many clicks to prevent difficulty when unhooking.",
+      "step_caption_start": "05:01",
+      "step_caption_end": "05:21"
+    },
+    {
+      "step_caption": "Avoid securing the needle with only one click to prevent it from wobbling.",
+      "step_caption_start": "05:21",
+      "step_caption_end": "05:28"
+    },
+    {
+      "step_caption": "Secure the needle with two clicks to ensure stability.",
+      "step_caption_start": "05:28",
+      "step_caption_end": "05:34"
+    }
+  ],
+  "video_length": 530
+}

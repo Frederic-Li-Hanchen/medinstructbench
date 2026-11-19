@@ -1,0 +1,37 @@
+{
+  "sample_id": 2560,
+  "question": "How to identify the proper dressing or bandage to use for treating bleeding?",
+  "video_id": "5wHWKP8Z4tI",
+  "segment_start": "03:40",
+  "segment_end": "05:30",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Pour a quarter pint of blood onto the size 4 ambulance dressing to test its absorbency.",
+      "step_caption_start": "03:40",
+      "step_caption_end": "04:17"
+    },
+    {
+      "step_caption": "Lift the ambulance dressing and check whether blood has penetrated through it.",
+      "step_caption_start": "04:17",
+      "step_caption_end": "04:34"
+    },
+    {
+      "step_caption": "Pour the same amount of blood onto the military-grade trauma dressing.",
+      "step_caption_start": "04:34",
+      "step_caption_end": "04:56"
+    },
+    {
+      "step_caption": "Lift the military dressing and check that no blood has penetrated through it.",
+      "step_caption_start": "04:56",
+      "step_caption_end": "05:11"
+    },
+    {
+      "step_caption": "Compare the leaking ambulance dressing with the military dressing.",
+      "step_caption_start": "05:11",
+      "step_caption_end": "05:30"
+    }
+  ],
+  "video_length": 337
+}

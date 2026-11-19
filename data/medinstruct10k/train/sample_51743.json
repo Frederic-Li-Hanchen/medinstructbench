@@ -1,0 +1,35 @@
+{
+  "sample_id": 51743,
+  "video_id": "hLbbwq9bchw",
+  "question": "how to do rescue breathing in an unconscious person?",
+  "segment_start": "03:06",
+  "segment_end": "03:33",
+  "steps_list": [
+    {
+      "step_caption": "Anchor your left hand and elbow on the ground.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Perform head tilt, chin lift.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Pinch the nose.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:16"
+    },
+    {
+      "step_caption": "Give two rescue breaths.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Check if there is an obstruction.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:33"
+    }
+  ],
+  "video_length": 768
+}

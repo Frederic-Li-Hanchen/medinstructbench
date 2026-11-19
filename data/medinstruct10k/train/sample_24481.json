@@ -1,0 +1,35 @@
+{
+  "sample_id": 24481,
+  "video_id": "ZOwAHjzH4_Y",
+  "question": "how to attach the catheter to the syringe?",
+  "segment_start": "09:27",
+  "segment_end": "10:45",
+  "steps_list": [
+    {
+      "step_caption": "Remove the item from its wrapper, place it back in the tray, and discard the wrapper.",
+      "step_caption_start": "09:27",
+      "step_caption_end": "09:42"
+    },
+    {
+      "step_caption": "Pick up the sterile water syringe, remove its cap, and locate the port.",
+      "step_caption_start": "09:42",
+      "step_caption_end": "09:55"
+    },
+    {
+      "step_caption": "Attach the sterile water syringe to the port and twist to secure it.",
+      "step_caption_start": "09:55",
+      "step_caption_end": "10:05"
+    },
+    {
+      "step_caption": "Examine the catheter's position and orient it towards the patient.",
+      "step_caption_start": "10:05",
+      "step_caption_end": "10:31"
+    },
+    {
+      "step_caption": "Pick up the tray and place it back onto the box.",
+      "step_caption_start": "10:31",
+      "step_caption_end": "10:45"
+    }
+  ],
+  "video_length": 1190
+}

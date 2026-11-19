@@ -1,0 +1,25 @@
+{
+  "sample_id": 28686,
+  "video_id": "uw0CjuMuZXs",
+  "question": "how to use a stethoscope to listen to a fetal heartbeat?",
+  "segment_start": "00:08",
+  "segment_end": "01:34",
+  "steps_list": [
+    {
+      "step_caption": "Stretch the stethoscope's earpieces and insert them into your ears.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Twist the chest piece to choose the side of the stethoscope you want to use.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Expose your belly, place the stethoscope on it, and move it around to listen to the fetal heartbeat.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "01:34"
+    }
+  ],
+  "video_length": 96
+}

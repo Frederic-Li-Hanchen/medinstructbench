@@ -1,0 +1,35 @@
+{
+  "sample_id": 68890,
+  "video_id": "A5TLBEzulcE",
+  "question": "how to give medication through the g-tube?",
+  "segment_start": "08:33",
+  "segment_end": "09:24",
+  "steps_list": [
+    {
+      "step_caption": "Open the flap on the G-tube.",
+      "step_caption_start": "08:33",
+      "step_caption_end": "08:40"
+    },
+    {
+      "step_caption": "Insert the extension set and turn it clockwise to secure it.",
+      "step_caption_start": "08:40",
+      "step_caption_end": "08:48"
+    },
+    {
+      "step_caption": "Connect the medication syringe to the side port, push the medication in, and clamp the tube.",
+      "step_caption_start": "08:48",
+      "step_caption_end": "09:00"
+    },
+    {
+      "step_caption": "Attach a syringe with a water flush, unclamp the tube, push the water in, and clamp the tube again.",
+      "step_caption_start": "09:00",
+      "step_caption_end": "09:09"
+    },
+    {
+      "step_caption": "Disconnect the extension set and close the flap on the G-tube.",
+      "step_caption_start": "09:09",
+      "step_caption_end": "09:24"
+    }
+  ],
+  "video_length": 834
+}

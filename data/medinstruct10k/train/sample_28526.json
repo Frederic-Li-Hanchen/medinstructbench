@@ -1,0 +1,25 @@
+{
+  "sample_id": 28526,
+  "video_id": "_PbfNmZOgWE",
+  "question": "how to prepare a toothbrush and water for oral care",
+  "segment_start": "01:55",
+  "segment_end": "02:16",
+  "steps_list": [
+    {
+      "step_caption": "Fill a cup with clean water and set it on the barrier.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Apply toothpaste to the toothbrush.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Wet the toothbrush under the running water.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:16"
+    }
+  ],
+  "video_length": 369
+}

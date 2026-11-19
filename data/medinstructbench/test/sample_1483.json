@@ -1,0 +1,42 @@
+{
+  "sample_id": 1483,
+  "question": "How one can exercise the specific muscles that prevent shoulder impingement?",
+  "video_id": "hbFm9z_bvhM",
+  "segment_start": "07:38",
+  "segment_end": "09:00",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Hold a TheraBand anchored to the door handle and stand upright.",
+      "step_caption_start": "07:38",
+      "step_caption_end": "07:49"
+    },
+    {
+      "step_caption": "Point the thumb toward the ceiling and keep the elbow touching your side.",
+      "step_caption_start": "07:49",
+      "step_caption_end": "07:55"
+    },
+    {
+      "step_caption": "Rotate the arm outward against the band while keeping the elbow at your side and staying upright, for 10-15 repetitions, 3 sets daily.",
+      "step_caption_start": "07:55",
+      "step_caption_end": "08:28"
+    },
+    {
+      "step_caption": "Grab the TheraBand with the palm and thumb facing away from you.",
+      "step_caption_start": "08:28",
+      "step_caption_end": "08:36"
+    },
+    {
+      "step_caption": "Turn the hand so the thumb faces you, holding it slightly in front with the elbow straight.",
+      "step_caption_start": "08:36",
+      "step_caption_end": "08:44"
+    },
+    {
+      "step_caption": "Pull the band from in front to behind you with a straight elbow and upright posture, for 10-15 repetitions, 3 sets.",
+      "step_caption_start": "08:44",
+      "step_caption_end": "09:00"
+    }
+  ],
+  "video_length": 569
+}

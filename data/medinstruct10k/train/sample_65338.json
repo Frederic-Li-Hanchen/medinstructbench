@@ -1,0 +1,30 @@
+{
+  "sample_id": 65338,
+  "video_id": "W35V_4Qlqxg",
+  "question": "how to apply a triangular bandage arm sling",
+  "segment_start": "00:00",
+  "segment_end": "01:03",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the triangular bandage over the arm.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:08"
+    },
+    {
+      "step_caption": "Tie the knot around the neck.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Grab the padding.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Set the padding under the knot and adjust the sling.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "01:03"
+    }
+  ],
+  "video_length": 67
+}

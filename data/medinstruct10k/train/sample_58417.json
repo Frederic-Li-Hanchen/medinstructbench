@@ -1,0 +1,25 @@
+{
+  "sample_id": 58417,
+  "video_id": "nKffM1HqJ08",
+  "question": "how to adjust the height of crutches?",
+  "segment_start": "00:17",
+  "segment_end": "01:39",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the bottom height using the push button",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Adjust the handle height by removing the wing nut",
+      "step_caption_start": "00:43",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Ensure a 3-4 finger width space between the armpit and the crutch",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:39"
+    }
+  ],
+  "video_length": 156
+}

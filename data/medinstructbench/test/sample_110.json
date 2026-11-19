@@ -1,0 +1,32 @@
+{
+  "sample_id": 110,
+  "question": "How to perform the breathing exercise that helps to improve the oxygen levels?",
+  "video_id": "sFgDV68gIQY",
+  "segment_start": "03:55",
+  "segment_end": "06:43",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Sit back comfortably in a chair and relax.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:00"
+    },
+    {
+      "step_caption": "Close your eyes and take slow, deep breaths.",
+      "step_caption_start": "04:00",
+      "step_caption_end": "04:25"
+    },
+    {
+      "step_caption": "Sit upright toward the front of the chair.",
+      "step_caption_start": "04:25",
+      "step_caption_end": "04:28"
+    },
+    {
+      "step_caption": "Close your eyes and continue slow, deep breathing cycles.",
+      "step_caption_start": "04:28",
+      "step_caption_end": "06:43"
+    }
+  ],
+  "video_length": 446
+}

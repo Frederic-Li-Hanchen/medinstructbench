@@ -1,0 +1,22 @@
+{
+  "sample_id": 1192,
+  "question": "How to relieve neck and shoulder tension by performing shoulder shrugs?",
+  "video_id": "wdW8rnrU0y8",
+  "segment_start": "00:15",
+  "segment_end": "00:49",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand or sit in a comfortable upright position.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:21"
+    },
+    {
+      "step_caption": "Perform shoulder shrugs by lifting the shoulders up and dropping them down, repeating several times.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:49"
+    }
+  ],
+  "video_length": 430
+}

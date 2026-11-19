@@ -1,0 +1,20 @@
+{
+  "sample_id": 7076,
+  "video_id": "pETI3kPjzU8",
+  "question": "how to make sure that the container is deep enough to submerge the equipment?",
+  "segment_start": "00:32",
+  "segment_end": "00:52",
+  "steps_list": [
+    {
+      "step_caption": "Place the equipment into a container filled with water.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Fully submerge the equipment in the water.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:52"
+    }
+  ],
+  "video_length": 79
+}

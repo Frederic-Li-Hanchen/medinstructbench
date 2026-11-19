@@ -1,0 +1,22 @@
+{
+  "sample_id": 2054,
+  "question": "How to know if you haveInfraspinatus Tendon Tear\n in your shoulder?",
+  "video_id": "ZI5MA0VHRRs",
+  "segment_start": "02:25",
+  "segment_end": "02:53",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Position the arm at your side with the thumb up and the elbow bent to 90 degrees.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Push the forearm outward into external rotation against a partner's resisting hand, noting pain at the back and side of the shoulder.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:53"
+    }
+  ],
+  "video_length": 290
+}

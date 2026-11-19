@@ -1,0 +1,35 @@
+{
+  "sample_id": 68460,
+  "video_id": "P29UJm33GKE",
+  "question": "how to prepare a foley catheter?",
+  "segment_start": "04:31",
+  "segment_end": "06:29",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the betadine solution to saturate the cotton balls.",
+      "step_caption_start": "04:31",
+      "step_caption_end": "04:58"
+    },
+    {
+      "step_caption": "Set aside the urine specimen cup.",
+      "step_caption_start": "04:58",
+      "step_caption_end": "05:14"
+    },
+    {
+      "step_caption": "Prepare the sterile water syringe to test the Foley catheter balloon.",
+      "step_caption_start": "05:14",
+      "step_caption_end": "05:49"
+    },
+    {
+      "step_caption": "Prepare the sterile lubricant syringe.",
+      "step_caption_start": "05:49",
+      "step_caption_end": "06:08"
+    },
+    {
+      "step_caption": "Remove the prep tray to access the Foley catheter.",
+      "step_caption_start": "06:08",
+      "step_caption_end": "06:29"
+    }
+  ],
+  "video_length": 643
+}

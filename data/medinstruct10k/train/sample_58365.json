@@ -1,0 +1,20 @@
+{
+  "sample_id": 58365,
+  "video_id": "sh1E-SgNGPw",
+  "question": "how to use an electric toothbrush to clean your teeth?",
+  "segment_start": "00:00",
+  "segment_end": "00:30",
+  "steps_list": [
+    {
+      "step_caption": "Hold an electric toothbrush with a circular round head.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Place the toothbrush on the teeth.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:30"
+    }
+  ],
+  "video_length": 64
+}

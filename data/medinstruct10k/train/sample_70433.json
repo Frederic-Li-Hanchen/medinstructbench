@@ -1,0 +1,45 @@
+{
+  "sample_id": 70433,
+  "video_id": "nBp3eEqAg2g",
+  "question": "how to treat eczema in children?",
+  "segment_start": "00:35",
+  "segment_end": "01:49",
+  "steps_list": [
+    {
+      "step_caption": "Pat skin dry.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Apply medicine.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Apply moisturizer.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Repeat moisturizing.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Keep your child in a comfortable temperature and humidity.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Use a wet wrap on itchy skin.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Keep your child's fingernails short.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:49"
+    }
+  ],
+  "video_length": 166
+}

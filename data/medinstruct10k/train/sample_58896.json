@@ -1,0 +1,25 @@
+{
+  "sample_id": 58896,
+  "video_id": "7K6eafvxqCk",
+  "question": "how to remove hard ear wax from the ear?",
+  "segment_start": "00:35",
+  "segment_end": "02:31",
+  "steps_list": [
+    {
+      "step_caption": "Soften the wax.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Do not use a cotton swab.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Have a doctor look inside the ear and remove the earwax.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "02:31"
+    }
+  ],
+  "video_length": 151
+}

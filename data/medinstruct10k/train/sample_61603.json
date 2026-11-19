@@ -1,0 +1,30 @@
+{
+  "sample_id": 61603,
+  "video_id": "O0WhoZS4L4g",
+  "question": "how to prepare for a male urinary catheterization procedure?",
+  "segment_start": "00:46",
+  "segment_end": "01:55",
+  "steps_list": [
+    {
+      "step_caption": "Test the catheter balloon for leaks",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Lubricate the catheter tip",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Place a fenestrated drape over the patient",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Establish clean and dirty hands by grasping the penis and picking up forceps",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:55"
+    }
+  ],
+  "video_length": 269
+}

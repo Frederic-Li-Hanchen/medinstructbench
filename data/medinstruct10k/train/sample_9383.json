@@ -1,0 +1,35 @@
+{
+  "sample_id": 9383,
+  "video_id": "bfP_VbD18yM",
+  "question": "how to apply ice to a soldier?",
+  "segment_start": "00:54",
+  "segment_end": "01:40",
+  "steps_list": [
+    {
+      "step_caption": "Remove an ice sheet from the ice water at about the same time the soldier's clothing is removed.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Spread the sheet out on a litter as the soldier is being lifted from the ground.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Lay the soldier on the sheet and wrap it around him, including the top of the head with an additional sheet.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Call for evacuation of any soldier who requires cooling with ice sheets.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Replace warm sheets with cold ice sheets and put the warm ones back in the cooler.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:40"
+    }
+  ],
+  "video_length": 108
+}

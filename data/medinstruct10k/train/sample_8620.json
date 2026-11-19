@@ -1,0 +1,20 @@
+{
+  "sample_id": 8620,
+  "video_id": "jsYKvjP6-BA",
+  "question": "how to check if a contact lens is in your eye?",
+  "segment_start": "00:25",
+  "segment_end": "00:59",
+  "steps_list": [
+    {
+      "step_caption": "Pull back your eyelids and look around, using a light if needed to see the lens reflection.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Tilt your head and look in the mirror to find the lens under your eyelids.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:59"
+    }
+  ],
+  "video_length": 76
+}

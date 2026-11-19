@@ -1,0 +1,25 @@
+{
+  "sample_id": 70010,
+  "video_id": "4KQX_swq-nU",
+  "question": "how to treat a mild fever in children?",
+  "segment_start": "00:48",
+  "segment_end": "02:29",
+  "steps_list": [
+    {
+      "step_caption": "Add half a teaspoon of saffron to one cup of hot water, mix well, allow it to rest for two to three minutes, and let the child sip this hot mixture.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Extract the juice from a paste of crushed basil leaves and ginger, add one teaspoon of honey, mix well, and give this mixture to the child four times a day.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Soak five tablespoons of raisins in one cup of water for two hours, grind the mixture, add one teaspoon of lemon juice, mix well, and let the child consume it.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:29"
+    }
+  ],
+  "video_length": 170
+}

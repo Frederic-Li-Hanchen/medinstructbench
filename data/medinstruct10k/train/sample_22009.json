@@ -1,0 +1,30 @@
+{
+  "sample_id": 22009,
+  "video_id": "HOqTS-ifvpQ",
+  "question": "how to use an insulin needle?",
+  "segment_start": "03:29",
+  "segment_end": "04:19",
+  "steps_list": [
+    {
+      "step_caption": "Insert the needle into the pinched skin.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:33"
+    },
+    {
+      "step_caption": "Release the pinched skin and push the button to dispense the insulin.",
+      "step_caption_start": "03:33",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "Leave the needle in the skin for six seconds.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Pull the needle straight out of the skin.",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:19"
+    }
+  ],
+  "video_length": 390
+}

@@ -1,0 +1,47 @@
+{
+  "sample_id": 793,
+  "question": "How to do frog stretches to mobilize your hips?",
+  "video_id": "ADIutkIxQFM",
+  "segment_start": "09:46",
+  "segment_end": "10:52",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get down on your hands and knees in an all-fours position.",
+      "step_caption_start": "09:46",
+      "step_caption_end": "09:50"
+    },
+    {
+      "step_caption": "Spread your knees wide apart.",
+      "step_caption_start": "09:50",
+      "step_caption_end": "09:51"
+    },
+    {
+      "step_caption": "Bring your feet out to the sides.",
+      "step_caption_start": "09:51",
+      "step_caption_end": "09:53"
+    },
+    {
+      "step_caption": "Sit your hips back toward your heels.",
+      "step_caption_start": "09:53",
+      "step_caption_end": "09:55"
+    },
+    {
+      "step_caption": "Lower down onto your elbows into the frog position.",
+      "step_caption_start": "09:55",
+      "step_caption_end": "09:59"
+    },
+    {
+      "step_caption": "Hold the frog stretch and breathe deeply through it.",
+      "step_caption_start": "09:59",
+      "step_caption_end": "10:51"
+    },
+    {
+      "step_caption": "Come up out of the frog stretch to transition to the next exercise.",
+      "step_caption_start": "10:51",
+      "step_caption_end": "10:52"
+    }
+  ],
+  "video_length": 744
+}

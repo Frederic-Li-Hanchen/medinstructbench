@@ -1,0 +1,40 @@
+{
+  "sample_id": 18044,
+  "video_id": "JZqMnEvdNvs",
+  "question": "how to wash instruments properly?",
+  "segment_start": "01:01",
+  "segment_end": "01:34",
+  "steps_list": [
+    {
+      "step_caption": "Put the instruments in the basin",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Brush the tip of the instruments",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Move to the box lock",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Move down to the shaft",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Brush the ratchet",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Brush the ring handles",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:34"
+    }
+  ],
+  "video_length": 179
+}

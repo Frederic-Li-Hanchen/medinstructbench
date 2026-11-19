@@ -1,0 +1,22 @@
+{
+  "sample_id": 2375,
+  "question": "How can I do table slides abduction exercises that help in shoulder injury recovery?",
+  "video_id": "7Vm1ioTcvls",
+  "segment_start": "01:13",
+  "segment_end": "01:26",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Sit sideways to the table with your hand on a towel and slide your arm out to the side into a stretch, holding it for 30 seconds.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Back off from the stretch for 15 seconds, then repeat.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:26"
+    }
+  ],
+  "video_length": 257
+}

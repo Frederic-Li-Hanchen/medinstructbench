@@ -1,0 +1,25 @@
+{
+  "sample_id": 5181,
+  "video_id": "bD-usQ6VvJs",
+  "question": "how to seal a wound with tape?",
+  "segment_start": "01:06",
+  "segment_end": "01:26",
+  "steps_list": [
+    {
+      "step_caption": "Wash hands, remove the dressing, and clean the wound.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Cut four pieces of tape.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Apply tape to each side of the gauze pad.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:26"
+    }
+  ],
+  "video_length": 153
+}

@@ -1,0 +1,32 @@
+{
+  "sample_id": 1226,
+  "question": "How to stretch the butt muscles for tight muscle or pinched nerve relief?",
+  "video_id": "Lmi3RiyCwrg",
+  "segment_start": "06:16",
+  "segment_end": "07:13",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Finish the previous knee stretch and return the leg to the table.",
+      "step_caption_start": "06:16",
+      "step_caption_end": "06:18"
+    },
+    {
+      "step_caption": "Cross the ankle over the opposite bent knee into a figure-four position.",
+      "step_caption_start": "06:18",
+      "step_caption_end": "06:30"
+    },
+    {
+      "step_caption": "Push the crossed knee away with your hand to stretch the buttock.",
+      "step_caption_start": "06:30",
+      "step_caption_end": "06:41"
+    },
+    {
+      "step_caption": "Lift the bottom knee toward the chest and hold behind the thigh.",
+      "step_caption_start": "06:41",
+      "step_caption_end": "07:13"
+    }
+  ],
+  "video_length": 706
+}

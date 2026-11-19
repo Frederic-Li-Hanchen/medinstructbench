@@ -1,0 +1,32 @@
+{
+  "sample_id": 1455,
+  "question": "How to get a tense muscle to relax?",
+  "video_id": "QBzwQRcTRIA",
+  "segment_start": "00:46",
+  "segment_end": "01:33",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place a racquetball inside a pillowcase.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Throw the pillowcase over your shoulder so the ball rests on your upper back.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Raise and lower the pillowcase to position the ball over the most tender spot.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Lean back against a wall or door to press the ball into the muscle.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:33"
+    }
+  ],
+  "video_length": 652
+}

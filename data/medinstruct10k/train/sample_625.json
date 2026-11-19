@@ -1,0 +1,30 @@
+{
+  "sample_id": 625,
+  "video_id": "To7gzOFLr60",
+  "question": "how to perform a manual jaw opening mobilization",
+  "segment_start": "00:00",
+  "segment_end": "00:43",
+  "steps_list": [
+    {
+      "step_caption": "Place your fingers behind the back of the jaw and your thumbs on the front of the chin.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:10"
+    },
+    {
+      "step_caption": "Move your fingers forward and rotate them down.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Gently open your jaw.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Apply conservative pressure at first as the back of the jaw can be tender.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:43"
+    }
+  ],
+  "video_length": 67
+}

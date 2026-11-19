@@ -1,0 +1,25 @@
+{
+  "sample_id": 45506,
+  "video_id": "WjT_Xfh9NZk",
+  "question": "how to use a water flush?",
+  "segment_start": "05:03",
+  "segment_end": "05:29",
+  "steps_list": [
+    {
+      "step_caption": "Turn on the unit",
+      "step_caption_start": "05:03",
+      "step_caption_end": "05:12"
+    },
+    {
+      "step_caption": "Adjust the options",
+      "step_caption_start": "05:12",
+      "step_caption_end": "05:16"
+    },
+    {
+      "step_caption": "Turn on the handle",
+      "step_caption_start": "05:16",
+      "step_caption_end": "05:29"
+    }
+  ],
+  "video_length": 735
+}

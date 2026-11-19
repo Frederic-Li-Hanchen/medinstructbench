@@ -1,0 +1,30 @@
+{
+  "sample_id": 1241,
+  "video_id": "LlJttS8Cg9k",
+  "question": "how to use an ice pack?",
+  "segment_start": "05:05",
+  "segment_end": "06:11",
+  "steps_list": [
+    {
+      "step_caption": "Squeeze the instant ice pack to activate it.",
+      "step_caption_start": "05:05",
+      "step_caption_end": "05:35"
+    },
+    {
+      "step_caption": "Wrap the ice pack with a cloth.",
+      "step_caption_start": "05:35",
+      "step_caption_end": "05:42"
+    },
+    {
+      "step_caption": "Place the wrapped ice pack on the injured area.",
+      "step_caption_start": "05:42",
+      "step_caption_end": "05:49"
+    },
+    {
+      "step_caption": "Insulate the ice pack as much as possible.",
+      "step_caption_start": "05:49",
+      "step_caption_end": "06:11"
+    }
+  ],
+  "video_length": 405
+}

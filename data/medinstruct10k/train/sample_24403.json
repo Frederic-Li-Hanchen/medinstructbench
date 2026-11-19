@@ -1,0 +1,30 @@
+{
+  "sample_id": 24403,
+  "video_id": "4YjFZoQ47do",
+  "question": "how to use sterile gloves?",
+  "segment_start": "04:32",
+  "segment_end": "06:31",
+  "steps_list": [
+    {
+      "step_caption": "Open the package.",
+      "step_caption_start": "04:32",
+      "step_caption_end": "05:30"
+    },
+    {
+      "step_caption": "Wash your hands.",
+      "step_caption_start": "05:30",
+      "step_caption_end": "05:38"
+    },
+    {
+      "step_caption": "Put the glove on your dominant hand by picking it up by the inside of the cuff.",
+      "step_caption_start": "05:38",
+      "step_caption_end": "06:08"
+    },
+    {
+      "step_caption": "Slide the gloved fingers under the cuff of the second glove to put it on.",
+      "step_caption_start": "06:08",
+      "step_caption_end": "06:31"
+    }
+  ],
+  "video_length": 819
+}

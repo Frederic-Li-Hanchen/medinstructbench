@@ -1,0 +1,35 @@
+{
+  "sample_id": 70201,
+  "video_id": "Q1Hg8jx-m8E",
+  "question": "how to perform nasogastric tube insertion?",
+  "segment_start": "00:17",
+  "segment_end": "02:00",
+  "steps_list": [
+    {
+      "step_caption": "Measure the distance from the nose to the earlobe down to the xyphoid process.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Lubricate the nasogastric tube.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Insert the tube through the nose while the patient swallows liquid.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Confirm placement by aspirating stomach contents with a syringe.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Provide a container if the patient vomits after insertion.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:00"
+    }
+  ],
+  "video_length": 120
+}

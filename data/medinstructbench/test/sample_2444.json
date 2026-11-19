@@ -1,0 +1,37 @@
+{
+  "sample_id": 2444,
+  "question": "How should you perform runners at wall exercise to improve running form?",
+  "video_id": "Km9Q-fEf-NM",
+  "segment_start": "02:39",
+  "segment_end": "03:38",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand facing a wall and place your hands on it with a comfortable forward lean.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Assume the runner's ready position, leaning into the wall with one knee driven up.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Perform quick exchanges, bringing the stance leg up and switching legs.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Avoid over-striding by not landing your foot far in front of your base of support.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Resume 20 to 30 quick, light exchanges at the wall, landing each leg right under your body.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:38"
+    }
+  ],
+  "video_length": 313
+}

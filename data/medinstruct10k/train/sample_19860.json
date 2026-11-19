@@ -1,0 +1,30 @@
+{
+  "sample_id": 19860,
+  "video_id": "250m-sxr4qk",
+  "question": "how to use a strainer to clean retainers?",
+  "segment_start": "00:18",
+  "segment_end": "00:52",
+  "steps_list": [
+    {
+      "step_caption": "Open the retainer case and remove the strainer.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Place the retainer into the strainer, add warm water and cleaning solution, and let it soak.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Lift the strainer out to rinse the retainer.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Return the strainer to the case and close the lid.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:52"
+    }
+  ],
+  "video_length": 68
+}

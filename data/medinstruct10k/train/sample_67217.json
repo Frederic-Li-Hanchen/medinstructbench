@@ -1,0 +1,30 @@
+{
+  "sample_id": 67217,
+  "video_id": "Ma-RT0W3KBo",
+  "question": "how to get rid of a blocked nose with salt water?",
+  "segment_start": "03:16",
+  "segment_end": "06:47",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the pot with salt water.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "04:41"
+    },
+    {
+      "step_caption": "Pour the mixture into one nostril.",
+      "step_caption_start": "04:41",
+      "step_caption_end": "05:10"
+    },
+    {
+      "step_caption": "Blow your nose to clear the water.",
+      "step_caption_start": "05:10",
+      "step_caption_end": "05:51"
+    },
+    {
+      "step_caption": "Pour the rest of the mixture in the other nostril.",
+      "step_caption_start": "05:51",
+      "step_caption_end": "06:47"
+    }
+  ],
+  "video_length": 703
+}

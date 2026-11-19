@@ -1,0 +1,25 @@
+{
+  "sample_id": 55216,
+  "video_id": "Y77hRuttJh0",
+  "question": "how to perform a curtsy lunge",
+  "segment_start": "01:57",
+  "segment_end": "02:32",
+  "steps_list": [
+    {
+      "step_caption": "Start in a standing position.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Cross your right leg behind your left leg.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Bend your knees to lower into a lunge, then stand up and extend your right leg to the side.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:32"
+    }
+  ],
+  "video_length": 499
+}

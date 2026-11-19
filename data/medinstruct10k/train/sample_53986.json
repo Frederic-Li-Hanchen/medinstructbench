@@ -1,0 +1,30 @@
+{
+  "sample_id": 53986,
+  "video_id": "eeEa_Q9f4sg",
+  "question": "how to use a dental disclosing tablet",
+  "segment_start": "00:04",
+  "segment_end": "01:50",
+  "steps_list": [
+    {
+      "step_caption": "Put the tablet in your mouth and chew it",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:21"
+    },
+    {
+      "step_caption": "Spread the disclosing tablet with saliva using your tongue",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Do not swallow the tablet",
+      "step_caption_start": "00:36",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Rinse your mouth with water",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:50"
+    }
+  ],
+  "video_length": 115
+}

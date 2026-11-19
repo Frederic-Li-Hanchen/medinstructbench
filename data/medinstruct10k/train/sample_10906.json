@@ -1,0 +1,30 @@
+{
+  "sample_id": 10906,
+  "video_id": "Ut-Oiih3r60",
+  "question": "how to make a re-usable ice pack?",
+  "segment_start": "00:16",
+  "segment_end": "00:57",
+  "steps_list": [
+    {
+      "step_caption": "Pour water into a ziploc bag.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Pour rubbing alcohol into the ziploc bag.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Close the ziploc bag.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Mix the water and rubbing alcohol inside the ziploc bag.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:57"
+    }
+  ],
+  "video_length": 529
+}

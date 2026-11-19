@@ -1,0 +1,27 @@
+{
+  "sample_id": 385,
+  "question": "How to check if you have a rash due to Meningitis?",
+  "video_id": "su_MyX6BG6A",
+  "segment_start": "00:47",
+  "segment_end": "00:55",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Check the casualty for a rash.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Press the side of a glass against the spots to see if the rash fades.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Call for an ambulance if the spots do not fade.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:55"
+    }
+  ],
+  "video_length": 81
+}

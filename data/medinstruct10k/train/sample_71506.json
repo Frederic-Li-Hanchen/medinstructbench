@@ -1,0 +1,25 @@
+{
+  "sample_id": 71506,
+  "video_id": "2fr1mk_qApU",
+  "question": "how to use the oral-b app while brushing your teeth?",
+  "segment_start": "05:28",
+  "segment_end": "06:13",
+  "steps_list": [
+    {
+      "step_caption": "Install the Oral-B app on your smartphone.",
+      "step_caption_start": "05:28",
+      "step_caption_end": "05:42"
+    },
+    {
+      "step_caption": "Pair the toothbrush with the app.",
+      "step_caption_start": "05:42",
+      "step_caption_end": "06:00"
+    },
+    {
+      "step_caption": "Start the timer on the app by touching the start button or turning on the toothbrush.",
+      "step_caption_start": "06:00",
+      "step_caption_end": "06:13"
+    }
+  ],
+  "video_length": 460
+}

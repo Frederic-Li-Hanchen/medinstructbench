@@ -1,0 +1,35 @@
+{
+  "sample_id": 55349,
+  "video_id": "U_8TZNYqrs4",
+  "question": "how to apply kinesiology tape to the calf?",
+  "segment_start": "00:07",
+  "segment_end": "01:30",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient in a standing lunge to put the calf under tension.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Tear the backing paper to create an anchor point on the tape.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Apply the anchor point to the skin just above the heel with zero tension.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Apply the tape in a crescent shape around the outer calf with 50% tension, anchoring the top without tension.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Rub the tape vigorously to activate the heat-sensitive glue.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:30"
+    }
+  ],
+  "video_length": 189
+}

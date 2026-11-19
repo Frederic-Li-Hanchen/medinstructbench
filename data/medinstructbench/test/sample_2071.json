@@ -1,0 +1,32 @@
+{
+  "sample_id": 2071,
+  "question": "How to determine if you have shoulder pain from radiculopathy?",
+  "video_id": "hPlmEFOeK0s",
+  "segment_start": "00:46",
+  "segment_end": "01:50",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Check for radiculopathy symptoms such as pain, numbness, or tingling radiating from the neck down the arm into the fingers.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Turn and extend your neck toward the painful side, then have someone gently press down on your head to see if it reproduces your symptoms.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Rotate your neck toward the other side to test it as well.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Extend your neck and gently press down on your head to see if it triggers nerve pain on that side.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:50"
+    }
+  ],
+  "video_length": 684
+}

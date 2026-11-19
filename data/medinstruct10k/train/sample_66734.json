@@ -1,0 +1,20 @@
+{
+  "sample_id": 66734,
+  "video_id": "htgyPKNHUls",
+  "question": "how to treat a pinched nerve in the leg?",
+  "segment_start": "00:19",
+  "segment_end": "01:36",
+  "steps_list": [
+    {
+      "step_caption": "Straighten the affected leg and look up towards the ceiling.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Bend your knee and look down towards the floor.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:36"
+    }
+  ],
+  "video_length": 260
+}

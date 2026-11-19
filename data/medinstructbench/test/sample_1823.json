@@ -1,0 +1,27 @@
+{
+  "sample_id": 1823,
+  "question": "How to do upper rib cage expansion to restore lung functions?",
+  "video_id": "Ji30UiIW6rs",
+  "segment_start": "05:09",
+  "segment_end": "05:59",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Squeeze your shoulder blades in towards your spine so you lie on them and push the chest forward.",
+      "step_caption_start": "05:09",
+      "step_caption_end": "05:25"
+    },
+    {
+      "step_caption": "Tilt your head back slightly and lift your chin to open the airway.",
+      "step_caption_start": "05:25",
+      "step_caption_end": "05:32"
+    },
+    {
+      "step_caption": "With hands on the upper chest, breathe in deeply to expand the upper rib cage.",
+      "step_caption_start": "05:32",
+      "step_caption_end": "05:59"
+    }
+  ],
+  "video_length": 602
+}

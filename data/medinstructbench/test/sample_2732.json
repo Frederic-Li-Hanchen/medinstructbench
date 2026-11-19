@@ -1,0 +1,32 @@
+{
+  "sample_id": 2732,
+  "question": "How do i apply pressure dressing on my leg?",
+  "video_id": "0dr5yuoBOF4",
+  "segment_start": "03:26",
+  "segment_end": "03:54",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Unfold the pressure bandage.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Place the dressing pad directly over the wound on the thigh.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Wrap the bandage around the leg, pulling it tight with each pass to apply pressure.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Secure the end of the bandage with its Velcro-type fastener.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "03:54"
+    }
+  ],
+  "video_length": 376
+}

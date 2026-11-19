@@ -1,0 +1,30 @@
+{
+  "sample_id": 72614,
+  "video_id": "T7aH2wGUpSk",
+  "question": "how to clean and treat a wound?",
+  "segment_start": "01:13",
+  "segment_end": "02:23",
+  "steps_list": [
+    {
+      "step_caption": "Clean the wound by gently wiping it with a saline-soaked gauze.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Apply a treatment ointment to the wound for protection against infection.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Cover the wound with a non-stick pad or gauze pad.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Secure the pad in place using tape or a wrap.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:23"
+    }
+  ],
+  "video_length": 148
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 27655,
+  "video_id": "ZJqFEBvyfqI",
+  "question": "how to resuscitate a person with a tracheostomy",
+  "segment_start": "00:31",
+  "segment_end": "03:01",
+  "steps_list": [
+    {
+      "step_caption": "Observe the person's chest for up to 10 seconds to check for breathing and signs of life.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Position the heel of one hand in the center of the chest with the other hand on top and arms straight.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Press down two inches deep to perform 30 chest compressions.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Attach a resuscitation bag to the tracheostomy tube and squeeze to give two rescue breaths.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Continue alternating 30 compressions and 2 breaths, and troubleshoot the tracheostomy tube if the chest does not rise.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "03:01"
+    }
+  ],
+  "video_length": 181
+}

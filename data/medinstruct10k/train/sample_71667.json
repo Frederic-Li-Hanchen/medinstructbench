@@ -1,0 +1,30 @@
+{
+  "sample_id": 71667,
+  "video_id": "zL6GPrVSdDE",
+  "question": "how to adjust your crutches?",
+  "segment_start": "00:46",
+  "segment_end": "04:10",
+  "steps_list": [
+    {
+      "step_caption": "Examine your crutches and see how they fit.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Adjust the bottom height of the crutches.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Check to see if the height is comfortable.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Adjust the arm part of the crutches.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "04:10"
+    }
+  ],
+  "video_length": 464
+}

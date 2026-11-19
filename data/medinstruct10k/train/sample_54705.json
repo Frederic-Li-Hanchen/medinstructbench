@@ -1,0 +1,25 @@
+{
+  "sample_id": 54705,
+  "video_id": "d81xrBrxeHM",
+  "question": "how to apply a facial cleanser prescribed by a dermatologist",
+  "segment_start": "03:10",
+  "segment_end": "03:15",
+  "steps_list": [
+    {
+      "step_caption": "Rinse the face with water.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Dispense the cleanser foam onto the hands.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Apply the cleanser foam to the face.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:15"
+    }
+  ],
+  "video_length": 519
+}

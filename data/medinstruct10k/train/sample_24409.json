@@ -1,0 +1,30 @@
+{
+  "sample_id": 24409,
+  "video_id": "4YjFZoQ47do",
+  "question": "how to perform post-procedure steps and documentation after catheter insertion?",
+  "segment_start": "12:45",
+  "segment_end": "13:39",
+  "steps_list": [
+    {
+      "step_caption": "Gather all the supplies used during the catheter insertion procedure.",
+      "step_caption_start": "12:45",
+      "step_caption_end": "12:58"
+    },
+    {
+      "step_caption": "Lower the bed to a safe level, raise the handrails, and ensure the patient has the call bell.",
+      "step_caption_start": "12:58",
+      "step_caption_end": "13:08"
+    },
+    {
+      "step_caption": "Close the privacy curtain and invite the patient's family back into the room.",
+      "step_caption_start": "13:08",
+      "step_caption_end": "13:17"
+    },
+    {
+      "step_caption": "Document the completion of the procedure, including details about the saline used and the patient's status.",
+      "step_caption_start": "13:17",
+      "step_caption_end": "13:39"
+    }
+  ],
+  "video_length": 819
+}

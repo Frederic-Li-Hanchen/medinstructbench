@@ -1,0 +1,30 @@
+{
+  "sample_id": 64450,
+  "video_id": "Ard-JSo3xsg",
+  "question": "how to disinfect a mouthguard with hydrogen peroxide?",
+  "segment_start": "02:04",
+  "segment_end": "03:03",
+  "steps_list": [
+    {
+      "step_caption": "Put the mouthguard in a glass and open the hydrogen peroxide bottle.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Pour the hydrogen peroxide into the glass until the mouthguard is submerged.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Leave the mouthguard in the glass for a few minutes.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Take the mouthguard out of the glass and rinse it with water.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "03:03"
+    }
+  ],
+  "video_length": 188
+}

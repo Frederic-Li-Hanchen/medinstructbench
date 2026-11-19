@@ -1,0 +1,35 @@
+{
+  "sample_id": 71811,
+  "video_id": "rqBiByEbMHc",
+  "question": "how to clean and maintain the nebulizer?",
+  "segment_start": "04:55",
+  "segment_end": "05:39",
+  "steps_list": [
+    {
+      "step_caption": "Remove the items from the disinfectant solution.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "05:00"
+    },
+    {
+      "step_caption": "Rinse the parts under hot tap water and let them air dry.",
+      "step_caption_start": "05:00",
+      "step_caption_end": "05:06"
+    },
+    {
+      "step_caption": "Store the parts in a sealed bag.",
+      "step_caption_start": "05:06",
+      "step_caption_end": "05:19"
+    },
+    {
+      "step_caption": "Wipe the outside of the compressor case with a damp cloth.",
+      "step_caption_start": "05:19",
+      "step_caption_end": "05:25"
+    },
+    {
+      "step_caption": "Change the filter every 6 months or if it discolors.",
+      "step_caption_start": "05:25",
+      "step_caption_end": "05:39"
+    }
+  ],
+  "video_length": 408
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 58632,
+  "video_id": "c2rFoy0vHvk",
+  "question": "how to place a towel or pad under a patient when discontinuing a urinary catheter?",
+  "segment_start": "01:02",
+  "segment_end": "01:24",
+  "steps_list": [
+    {
+      "step_caption": "Bring a towel to the room.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Uncover the patient's legs.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Place the towel underneath the patient's perineum.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:24"
+    }
+  ],
+  "video_length": 177
+}

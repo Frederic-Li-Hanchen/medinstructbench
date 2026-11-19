@@ -1,0 +1,25 @@
+{
+  "sample_id": 61784,
+  "video_id": "dw6OInGsrGc",
+  "question": "how to clean and dry the hearing aid?",
+  "segment_start": "02:23",
+  "segment_end": "02:41",
+  "steps_list": [
+    {
+      "step_caption": "Take a cleaning cloth and dry the ear mold.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Wipe down the hearing aid.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Reattach the hearing aid.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:41"
+    }
+  ],
+  "video_length": 167
+}

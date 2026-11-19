@@ -1,0 +1,37 @@
+{
+  "sample_id": 1334,
+  "question": "How should you get a range of hip motion through exercise?",
+  "video_id": "KIQ-0FPDXqI",
+  "segment_start": "02:56",
+  "segment_end": "03:43",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Stand on one leg, holding the wall for balance if needed, and raise the opposite knee in front of you.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Swing the raised leg back behind you with the knee bent.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Bring the leg up and out to the side as if stepping over a hurdle.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Bring the knee back to the front starting position.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Repeat the hurdle movement, taking the hip actively through its full range of motion.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:43"
+    }
+  ],
+  "video_length": 236
+}

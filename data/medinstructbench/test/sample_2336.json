@@ -1,0 +1,32 @@
+{
+  "sample_id": 2336,
+  "question": "How to strengthen the rotator cuff with a pendulum exercise?",
+  "video_id": "kEVThCTBmpQ",
+  "segment_start": "01:22",
+  "segment_end": "02:05",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lean forward and support yourself on the table with your good hand, letting the sore arm hang.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Let the sore arm hang relaxed and swing it forward and backward by rocking your body.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Swing the relaxed arm from side to side, then forward and backwards.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Move the relaxed arm in small circles.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:05"
+    }
+  ],
+  "video_length": 714
+}

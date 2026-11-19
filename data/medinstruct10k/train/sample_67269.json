@@ -1,0 +1,30 @@
+{
+  "sample_id": 67269,
+  "video_id": "A1qs-l4um6E",
+  "question": "how to seal the mask against the face?",
+  "segment_start": "00:05",
+  "segment_end": "00:39",
+  "steps_list": [
+    {
+      "step_caption": "Place the index finger and the thumb of your hand closest to the top of the victim's head along the edge of the mask.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:14"
+    },
+    {
+      "step_caption": "Place the thumb of your other hand along the lower edge of the mask.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Place the fingers of your lower hand under the bony part of the lower jaw near the chin.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Open the airway using a head tilt, chin lift by lifting the jaw to bring the chin forward.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:39"
+    }
+  ],
+  "video_length": 65
+}

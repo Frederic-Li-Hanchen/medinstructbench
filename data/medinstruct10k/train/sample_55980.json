@@ -1,0 +1,30 @@
+{
+  "sample_id": 55980,
+  "video_id": "XfWBKEETjdo",
+  "question": "how to use a goniometer?",
+  "segment_start": "01:37",
+  "segment_end": "04:26",
+  "steps_list": [
+    {
+      "step_caption": "Identify the degrees, stationary arm, and movable arm on the goniometer",
+      "step_caption_start": "01:37",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Measure the elbow's range of motion by aligning the stationary and movable arms",
+      "step_caption_start": "02:29",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Use the goniometer's ruler to measure incisions or areas of redness",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Test the goniometer's tension to ensure the movable arm holds the measured angle",
+      "step_caption_start": "03:44",
+      "step_caption_end": "04:26"
+    }
+  ],
+  "video_length": 325
+}

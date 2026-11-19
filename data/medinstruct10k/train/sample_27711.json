@@ -1,0 +1,35 @@
+{
+  "sample_id": 27711,
+  "video_id": "EEhYREkE_9I",
+  "question": "how to use a bag valve mask?",
+  "segment_start": "05:16",
+  "segment_end": "06:01",
+  "steps_list": [
+    {
+      "step_caption": "Perform chest compressions and alternative ventilations until the bag valve mask is ready.",
+      "step_caption_start": "05:16",
+      "step_caption_end": "05:33"
+    },
+    {
+      "step_caption": "Connect the bag valve mask to an oxygen source.",
+      "step_caption_start": "05:33",
+      "step_caption_end": "05:39"
+    },
+    {
+      "step_caption": "Use a two-person technique to position the mask, create a seal, and open the airway.",
+      "step_caption_start": "05:39",
+      "step_caption_end": "05:52"
+    },
+    {
+      "step_caption": "Squeeze the bag to deliver breaths while monitoring for chest rise.",
+      "step_caption_start": "05:52",
+      "step_caption_end": "05:57"
+    },
+    {
+      "step_caption": "Resume chest compressions if the chest does not rise.",
+      "step_caption_start": "05:57",
+      "step_caption_end": "06:01"
+    }
+  ],
+  "video_length": 475
+}

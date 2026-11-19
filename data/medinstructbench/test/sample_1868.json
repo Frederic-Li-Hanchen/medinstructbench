@@ -1,0 +1,37 @@
+{
+  "sample_id": 1868,
+  "question": "How to perform belly breathing to cleanse and strengthen lungs?",
+  "video_id": "Cku0MNQ31iU",
+  "segment_start": "01:27",
+  "segment_end": "02:33",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie down on a flat surface, such as the floor or a bed.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Rest one hand on your chest and the other on your belly.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Inhale through your nose for two counts, letting the air fill your abdomen.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Exhale through pursed lips for two counts, pressing on your abdomen.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Repeat the breathing cycle up to 10 times in a row, at least twice a day.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:33"
+    }
+  ],
+  "video_length": 243
+}

@@ -1,0 +1,50 @@
+{
+  "sample_id": 21953,
+  "video_id": "wXjQHAxopzk",
+  "question": "how to use an insulin syringe?",
+  "segment_start": "02:48",
+  "segment_end": "05:36",
+  "steps_list": [
+    {
+      "step_caption": "Check the expiration date on the medicine, remove the cap from the vial, and wipe the top with an alcohol swab.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Remove the plunger cap, draw air into the syringe, and uncap the needle.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Insert the needle into the vial, flip it upside down, and push the plunger to inject air.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:49"
+    },
+    {
+      "step_caption": "Draw the medicine into the syringe, remove any air bubbles by pushing the medicine back, and redraw the prescribed dose.",
+      "step_caption_start": "03:49",
+      "step_caption_end": "04:15"
+    },
+    {
+      "step_caption": "Clean the injection site with an alcohol swab and pinch a fold of skin.",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:26"
+    },
+    {
+      "step_caption": "Insert the needle into the pinched skin, push the plunger completely in to inject the medicine, and pull the needle out.",
+      "step_caption_start": "04:26",
+      "step_caption_end": "04:45"
+    },
+    {
+      "step_caption": "Dispose of the used syringe into a designated sharps container.",
+      "step_caption_start": "04:45",
+      "step_caption_end": "05:18"
+    },
+    {
+      "step_caption": "Store the medicine back in the refrigerator if required.",
+      "step_caption_start": "05:18",
+      "step_caption_end": "05:36"
+    }
+  ],
+  "video_length": 348
+}

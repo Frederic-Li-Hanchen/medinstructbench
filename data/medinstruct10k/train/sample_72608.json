@@ -1,0 +1,35 @@
+{
+  "sample_id": 72608,
+  "video_id": "bw__wWpHg-E",
+  "question": "how to apply a splint on the finger?",
+  "segment_start": "03:42",
+  "segment_end": "05:58",
+  "steps_list": [
+    {
+      "step_caption": "Apply the splint onto the finger to check the fit.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Cut a small piece of gauze to place under the splint.",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:42"
+    },
+    {
+      "step_caption": "Lay the gauze over the finger and slide the splint on top.",
+      "step_caption_start": "04:42",
+      "step_caption_end": "05:03"
+    },
+    {
+      "step_caption": "Wrap tape around the base of the splint to secure it in place.",
+      "step_caption_start": "05:03",
+      "step_caption_end": "05:26"
+    },
+    {
+      "step_caption": "Test the finger's mobility and provide the patient with care instructions.",
+      "step_caption_start": "05:26",
+      "step_caption_end": "05:58"
+    }
+  ],
+  "video_length": 627
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 56836,
+  "video_id": "59QVgawKuTQ",
+  "question": "how to maintain a fecal management system",
+  "segment_start": "13:36",
+  "segment_end": "15:27",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient and catheter to avoid kinks and ensure the patient is not lying on it.",
+      "step_caption_start": "13:36",
+      "step_caption_end": "13:58"
+    },
+    {
+      "step_caption": "Hang the collection bag on the bedside at a position lower than the patient's rectum.",
+      "step_caption_start": "13:58",
+      "step_caption_end": "14:07"
+    },
+    {
+      "step_caption": "Observe the position indicator line to ensure proper placement of the retention balloon.",
+      "step_caption_start": "14:07",
+      "step_caption_end": "15:01"
+    },
+    {
+      "step_caption": "Place an incontinence pad under the patient to manage potential seepage or leakage.",
+      "step_caption_start": "15:01",
+      "step_caption_end": "15:20"
+    },
+    {
+      "step_caption": "If the catheter becomes blocked, attach a syringe to the irrigation port to rinse it.",
+      "step_caption_start": "15:20",
+      "step_caption_end": "15:27"
+    }
+  ],
+  "video_length": 1268
+}

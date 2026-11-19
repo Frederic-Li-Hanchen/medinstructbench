@@ -1,0 +1,25 @@
+{
+  "sample_id": 63240,
+  "video_id": "yppNkMrKQb4",
+  "question": "how to sit down safely while using crutches?",
+  "segment_start": "00:45",
+  "segment_end": "01:00",
+  "steps_list": [
+    {
+      "step_caption": "Hold the crutches on the hand grip.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Reach back with the other hand to the armrest.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Slowly lower yourself down.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:00"
+    }
+  ],
+  "video_length": 115
+}

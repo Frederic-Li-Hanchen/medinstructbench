@@ -1,0 +1,35 @@
+{
+  "sample_id": 20362,
+  "video_id": "THOiQhnahZw",
+  "question": "how to perform cpr on an infant?",
+  "segment_start": "00:46",
+  "segment_end": "02:14",
+  "steps_list": [
+    {
+      "step_caption": "Position two or three fingers on the center of the infant's breastbone and perform 30 chest compressions.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Attach a resuscitation bag to the trach and squeeze it to give two rescue breaths.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Perform another set of 30 chest compressions on the infant's breastbone.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Administer two additional breaths using the resuscitation bag.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Follow the on-screen troubleshooting guidelines to check and clear the trach if the infant's chest does not rise during breaths.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:14"
+    }
+  ],
+  "video_length": 145
+}

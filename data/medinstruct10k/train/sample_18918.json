@@ -1,0 +1,20 @@
+{
+  "sample_id": 18918,
+  "video_id": "SeBn93mByDc",
+  "question": "how to identify bony landmarks?",
+  "segment_start": "01:12",
+  "segment_end": "01:20",
+  "steps_list": [
+    {
+      "step_caption": "Feel the patient to identify bony landmarks.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Identify the iliac crest.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:20"
+    }
+  ],
+  "video_length": 230
+}

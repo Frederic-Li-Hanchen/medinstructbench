@@ -1,0 +1,35 @@
+{
+  "sample_id": 5159,
+  "video_id": "7HrXuQx20ZE",
+  "question": "how to apply pressure on the wound to stop bleeding?",
+  "segment_start": "07:26",
+  "segment_end": "08:44",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the medical tape around the wound.",
+      "step_caption_start": "07:26",
+      "step_caption_end": "07:43"
+    },
+    {
+      "step_caption": "Apply pressure on the wound with a piece of tissue.",
+      "step_caption_start": "07:43",
+      "step_caption_end": "07:50"
+    },
+    {
+      "step_caption": "Stop pressing and check if the bleeding has stopped.",
+      "step_caption_start": "07:50",
+      "step_caption_end": "07:56"
+    },
+    {
+      "step_caption": "Apply another piece of medical tape over the wound.",
+      "step_caption_start": "07:56",
+      "step_caption_end": "08:12"
+    },
+    {
+      "step_caption": "Apply pressure again on the oozing area with a tissue.",
+      "step_caption_start": "08:12",
+      "step_caption_end": "08:44"
+    }
+  ],
+  "video_length": 522
+}

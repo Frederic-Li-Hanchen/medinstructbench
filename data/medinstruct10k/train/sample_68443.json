@@ -1,0 +1,25 @@
+{
+  "sample_id": 68443,
+  "video_id": "59QVgawKuTQ",
+  "question": "how to rinse the fms catheter?",
+  "segment_start": "15:23",
+  "segment_end": "16:33",
+  "steps_list": [
+    {
+      "step_caption": "Attach a water-filled syringe to the blue irrigation port and depress the plunger.",
+      "step_caption_start": "15:23",
+      "step_caption_end": "15:48"
+    },
+    {
+      "step_caption": "Place the patient in a left-side lying position to facilitate flow and repeat the irrigation procedure as needed.",
+      "step_caption_start": "15:48",
+      "step_caption_end": "16:19"
+    },
+    {
+      "step_caption": "Gently milk the catheter periodically to maintain unobstructed flow.",
+      "step_caption_start": "16:19",
+      "step_caption_end": "16:33"
+    }
+  ],
+  "video_length": 1268
+}

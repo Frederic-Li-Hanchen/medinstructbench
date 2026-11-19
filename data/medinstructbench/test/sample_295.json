@@ -1,0 +1,27 @@
+{
+  "sample_id": 295,
+  "question": "How to do Russell chest seal on an open chest wound?",
+  "video_id": "e5zPxaXIyNg",
+  "segment_start": "06:02",
+  "segment_end": "06:15",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Peel the backing off the large adhesive chest seal dressing.",
+      "step_caption_start": "06:02",
+      "step_caption_end": "06:08"
+    },
+    {
+      "step_caption": "Apply the chest seal over the wound as the casualty breathes out.",
+      "step_caption_start": "06:08",
+      "step_caption_end": "06:13"
+    },
+    {
+      "step_caption": "Smooth the seal down firmly to ensure it is well stuck.",
+      "step_caption_start": "06:13",
+      "step_caption_end": "06:15"
+    }
+  ],
+  "video_length": 725
+}

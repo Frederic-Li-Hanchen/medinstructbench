@@ -1,0 +1,20 @@
+{
+  "sample_id": 52531,
+  "video_id": "jtFJSvrW7Z0",
+  "question": "how to perform a manual defibrillation?",
+  "segment_start": "09:25",
+  "segment_end": "09:56",
+  "steps_list": [
+    {
+      "step_caption": "Continue compressions, clear the area, charge the defibrillator, and stand clear.",
+      "step_caption_start": "09:25",
+      "step_caption_end": "09:51"
+    },
+    {
+      "step_caption": "Evaluate the rhythm, deliver the shock, and immediately resume compressions.",
+      "step_caption_start": "09:51",
+      "step_caption_end": "09:56"
+    }
+  ],
+  "video_length": 1228
+}

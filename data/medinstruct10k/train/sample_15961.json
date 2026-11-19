@@ -1,0 +1,45 @@
+{
+  "sample_id": 15961,
+  "video_id": "_EfIAceV-GM",
+  "question": "how to measure subtalar eversion",
+  "segment_start": "02:09",
+  "segment_end": "04:56",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient in prone with the opposite leg flexed.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Find subtalar neutral by palpating both sides of the talus.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Review the reference lines and ask the patient to actively evert their foot.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Measure active subtalar eversion with a goniometer.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:27"
+    },
+    {
+      "step_caption": "Review patient setup and locate subtalar neutral for passive measurement.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "04:03"
+    },
+    {
+      "step_caption": "Stabilize the forefoot and perform passive subtalar eversion.",
+      "step_caption_start": "04:03",
+      "step_caption_end": "04:42"
+    },
+    {
+      "step_caption": "Measure passive subtalar eversion with a goniometer.",
+      "step_caption_start": "04:42",
+      "step_caption_end": "04:56"
+    }
+  ],
+  "video_length": 301
+}

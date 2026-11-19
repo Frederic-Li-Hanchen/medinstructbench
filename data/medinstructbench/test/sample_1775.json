@@ -1,0 +1,32 @@
+{
+  "sample_id": 1775,
+  "question": "How to treat medial epicondylitis by massaging cross friction muscles?",
+  "video_id": "xCZoFTVKJQk",
+  "segment_start": "05:52",
+  "segment_end": "08:55",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Massage the belly of the forearm flexor muscles with your thumb or knuckles to loosen them.",
+      "step_caption_start": "05:52",
+      "step_caption_end": "06:14"
+    },
+    {
+      "step_caption": "Place a pillow under the forearm for support.",
+      "step_caption_start": "06:14",
+      "step_caption_end": "06:22"
+    },
+    {
+      "step_caption": "Massage the flexor wad of the forearm with your thumb, then your knuckles, for about five minutes.",
+      "step_caption_start": "06:22",
+      "step_caption_end": "07:02"
+    },
+    {
+      "step_caption": "Perform cross-friction massage just off the medial epicondyle, rubbing back and forth at 90 degrees to the tendon fibers.",
+      "step_caption_start": "07:02",
+      "step_caption_end": "08:55"
+    }
+  ],
+  "video_length": 840
+}

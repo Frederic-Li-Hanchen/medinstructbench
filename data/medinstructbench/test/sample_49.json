@@ -1,0 +1,32 @@
+{
+  "sample_id": 49,
+  "question": "How can I relieve leg pain with leg  extension?",
+  "video_id": "CWVEVBOGNE8",
+  "segment_start": "01:22",
+  "segment_end": "02:00",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "While sitting upright in a chair, kick the right leg up.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "At the top of the extension, pull your toes toward you to squeeze the quadriceps, then slowly lower the leg back down.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Repeat the knee extension with the left leg, alternating sides.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Switch back to the right leg and repeat the extensions, doing 10 to 15 per side for a couple of sets.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:00"
+    }
+  ],
+  "video_length": 441
+}

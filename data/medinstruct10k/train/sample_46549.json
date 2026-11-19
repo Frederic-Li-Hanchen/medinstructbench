@@ -1,0 +1,30 @@
+{
+  "sample_id": 46549,
+  "video_id": "Qpx-Evfi87Y",
+  "question": "how to apply a commercial tourniquet to a leg?",
+  "segment_start": "04:19",
+  "segment_end": "05:05",
+  "steps_list": [
+    {
+      "step_caption": "Cut the pant leg above the wound to expose the skin.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:25"
+    },
+    {
+      "step_caption": "Wrap the tourniquet around the leg above the wound.",
+      "step_caption_start": "04:25",
+      "step_caption_end": "04:34"
+    },
+    {
+      "step_caption": "Pull the tail of the tourniquet through the buckle to tighten.",
+      "step_caption_start": "04:34",
+      "step_caption_end": "04:49"
+    },
+    {
+      "step_caption": "Fasten the tourniquet strap in place.",
+      "step_caption_start": "04:49",
+      "step_caption_end": "05:05"
+    }
+  ],
+  "video_length": 358
+}

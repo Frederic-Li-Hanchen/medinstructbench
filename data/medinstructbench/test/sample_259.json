@@ -1,0 +1,52 @@
+{
+  "sample_id": 259,
+  "question": "How to use an epi pen?",
+  "video_id": "EN83hen4D-Y",
+  "segment_start": "00:16",
+  "segment_end": "00:47",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Take the EpiPen out of its carrier case.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Pop off the blue safety cap.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Grip the EpiPen in your fist.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Position the child sitting on a lap, or sitting or lying down.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Locate the injection spot on the outer thigh.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Hold the child's leg still.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Listen for the click and hold the EpiPen in place for 10 seconds.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Call 911.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:47"
+    }
+  ],
+  "video_length": 264
+}

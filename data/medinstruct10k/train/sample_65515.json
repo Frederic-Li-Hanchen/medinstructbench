@@ -1,0 +1,30 @@
+{
+  "sample_id": 65515,
+  "video_id": "CjVq5LIJDB0",
+  "question": "how to apply kinesiology tape to the elbow",
+  "segment_start": "00:21",
+  "segment_end": "01:28",
+  "steps_list": [
+    {
+      "step_caption": "Explain the tape placement and prepare a Y-shaped strip of tape with rounded ends.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Tear the backing paper at the end of each fork to form anchors.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Tear the backing paper at the base of the tape to create a one-inch anchor and separate the forks.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Remove the backing from the base anchor and apply it just below the elbow bone.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:28"
+    }
+  ],
+  "video_length": 206
+}

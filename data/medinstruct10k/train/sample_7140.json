@@ -1,0 +1,50 @@
+{
+  "sample_id": 7140,
+  "video_id": "Yj8_YCyqJqA",
+  "question": "how to put together a nebulizer kit?",
+  "segment_start": "01:36",
+  "segment_end": "04:04",
+  "steps_list": [
+    {
+      "step_caption": "Attach the T-piece to the top of the medication cup.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Attach the corrugated tubing to one end of the T-piece.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Insert the mouthpiece into the opposite end of the T-piece.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Connect one end of the nebulizer tubing to the bottom of the medication cup.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Connect the other end of the nebulizer tubing to the nipple adapter on the nebulizer machine.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Alternatively, remove the T-piece and attach a face mask directly to the medication cup.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Place the mouthpiece in your mouth and breathe deeply to take the treatment.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Turn on the nebulizer machine and verify that a mist forms.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "04:04"
+    }
+  ],
+  "video_length": 418
+}

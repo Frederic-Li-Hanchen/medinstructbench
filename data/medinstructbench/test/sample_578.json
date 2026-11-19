@@ -1,0 +1,112 @@
+{
+  "sample_id": 578,
+  "question": "How to draw blood using a tube holder?",
+  "video_id": "ERagNBUvyUc",
+  "segment_start": "00:15",
+  "segment_end": "02:59",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Hold the assembled tube holder between your thumb and the tips of your first three fingers, not in your palm.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Retighten the tourniquet.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Position the patient's arm at a downward angle.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Remove the needle sheath.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Anchor the vein by pulling the skin downward with your thumb below the puncture site.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Insert the needle bevel up at an angle of 30 degrees or less into the center of the vein.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Release the skin.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Advance the tube into the holder with thumb and fingers on the flange so the stopper is pierced without displacing the needle.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Allow the first tube to fill.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Release the tourniquet upon venous access if possible.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Remove the filled tube by grasping it with thumb and middle finger while pushing against the holder with your index finger.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Apply the remaining tubes in the prescribed order of draw.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Remove and invert each additive tube five to ten times after filling.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Have the patient open his fist.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Release the tourniquet if not already released.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Place a clean gauze pad over the insertion site.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Remove the needle.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Apply pressure to the puncture site.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Activate the needle safety feature immediately if not triggered passively.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Discard the collection device in a sharps container according to OSHA guidelines and facility policy.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "02:59"
+    }
+  ],
+  "video_length": 210
+}

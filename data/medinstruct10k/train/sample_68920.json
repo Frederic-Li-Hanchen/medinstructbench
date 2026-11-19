@@ -1,0 +1,30 @@
+{
+  "sample_id": 68920,
+  "video_id": "V1badwGS4p0",
+  "question": "how to remove dressing and clean a large leg wound?",
+  "segment_start": "00:00",
+  "segment_end": "01:30",
+  "steps_list": [
+    {
+      "step_caption": "Unwrap the bandage covering the wound",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:17"
+    },
+    {
+      "step_caption": "Remove the padding over the wound",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Remove the inner dressing on the wound",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Clean the wound with a cleaning sponge",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:30"
+    }
+  ],
+  "video_length": 246
+}

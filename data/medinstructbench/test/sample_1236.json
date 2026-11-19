@@ -1,0 +1,27 @@
+{
+  "sample_id": 1236,
+  "question": "How to attach a regulator to an oxygen cylinder?",
+  "video_id": "Ixxqgg_Q76M",
+  "segment_start": "01:48",
+  "segment_end": "02:01",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Attach the regulator to the oxygen cylinder valve.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Tighten the T-handle screw just enough to secure the regulator.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Slowly turn the cylinder valve to open it.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:01"
+    }
+  ],
+  "video_length": 287
+}

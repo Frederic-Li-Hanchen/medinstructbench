@@ -1,0 +1,25 @@
+{
+  "sample_id": 20273,
+  "video_id": "lWh-Uo99dhs",
+  "question": "how to perform cardiopulmonary resuscitation (CPR)",
+  "segment_start": "08:53",
+  "segment_end": "09:23",
+  "steps_list": [
+    {
+      "step_caption": "Perform chest compressions on the patient.",
+      "step_caption_start": "08:53",
+      "step_caption_end": "09:00"
+    },
+    {
+      "step_caption": "Ensure correct hand placement by interlocking your fingers.",
+      "step_caption_start": "09:00",
+      "step_caption_end": "09:06"
+    },
+    {
+      "step_caption": "Resume chest compressions, maintaining a depth of about 5 centimeters and keeping your elbows straight.",
+      "step_caption_start": "09:06",
+      "step_caption_end": "09:23"
+    }
+  ],
+  "video_length": 588
+}

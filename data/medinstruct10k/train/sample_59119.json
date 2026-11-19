@@ -1,0 +1,20 @@
+{
+  "sample_id": 59119,
+  "video_id": "tYqzUYIJgAo",
+  "question": "how to perform hand hygiene before applying contact lenses?",
+  "segment_start": "01:10",
+  "segment_end": "01:42",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands with soap and water.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Dry your hands completely with a towel.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:42"
+    }
+  ],
+  "video_length": 365
+}

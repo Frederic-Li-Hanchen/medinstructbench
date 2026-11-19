@@ -1,0 +1,27 @@
+{
+  "sample_id": 1295,
+  "question": "How to use a dressing to pack a wound and control bleeding?",
+  "video_id": "Z_Fkz7zLn-I",
+  "segment_start": "03:37",
+  "segment_end": "06:18",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Quickly wipe the wound to locate the source of bleeding.",
+      "step_caption_start": "03:37",
+      "step_caption_end": "05:25"
+    },
+    {
+      "step_caption": "Push the gauze down into the wound until it is packed to the bottom.",
+      "step_caption_start": "05:25",
+      "step_caption_end": "05:58"
+    },
+    {
+      "step_caption": "Hold firm direct pressure on the packed wound until paramedics take over.",
+      "step_caption_start": "05:58",
+      "step_caption_end": "06:18"
+    }
+  ],
+  "video_length": 469
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 30930,
+  "video_id": "QQuyzOlG3Bk",
+  "question": "how to apply a monofilament during a sensory examination",
+  "segment_start": "24:50",
+  "segment_end": "25:04",
+  "steps_list": [
+    {
+      "step_caption": "Test the monofilament on the patient's sternum to establish a baseline sensation.",
+      "step_caption_start": "24:50",
+      "step_caption_end": "24:57"
+    },
+    {
+      "step_caption": "Apply the monofilament to test the target area on the patient.",
+      "step_caption_start": "24:57",
+      "step_caption_end": "25:00"
+    },
+    {
+      "step_caption": "Press the monofilament against the skin until it slightly bends.",
+      "step_caption_start": "25:00",
+      "step_caption_end": "25:04"
+    }
+  ],
+  "video_length": 1626
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 54889,
+  "video_id": "CuUXdQI5LLs",
+  "question": "how to apply shock to an unconscious person?",
+  "segment_start": "06:29",
+  "segment_end": "08:09",
+  "steps_list": [
+    {
+      "step_caption": "Peel and place the first pad on the upper right chest",
+      "step_caption_start": "06:29",
+      "step_caption_end": "07:04"
+    },
+    {
+      "step_caption": "Peel and place the second pad on the bare lower chest",
+      "step_caption_start": "07:04",
+      "step_caption_end": "07:21"
+    },
+    {
+      "step_caption": "Clear the patient while the machine analyzes the rhythm",
+      "step_caption_start": "07:21",
+      "step_caption_end": "07:35"
+    },
+    {
+      "step_caption": "Push the flashing button to deliver the shock",
+      "step_caption_start": "07:35",
+      "step_caption_end": "07:48"
+    },
+    {
+      "step_caption": "Begin CPR after the shock is delivered",
+      "step_caption_start": "07:48",
+      "step_caption_end": "08:09"
+    }
+  ],
+  "video_length": 540
+}

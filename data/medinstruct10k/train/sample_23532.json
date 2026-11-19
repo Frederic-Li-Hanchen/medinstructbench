@@ -1,0 +1,25 @@
+{
+  "sample_id": 23532,
+  "video_id": "J4URxWUeGSA",
+  "question": "how to bandage a wound?",
+  "segment_start": "01:30",
+  "segment_end": "02:12",
+  "steps_list": [
+    {
+      "step_caption": "Take gauze from the first aid kit.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Place the gauze on the wound.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Tape the gauze to secure it.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:12"
+    }
+  ],
+  "video_length": 203
+}

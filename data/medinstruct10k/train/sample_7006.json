@@ -1,0 +1,30 @@
+{
+  "sample_id": 7006,
+  "video_id": "p3yBBNM3l4Y",
+  "question": "how to administer nebulization to a patient?",
+  "segment_start": "05:36",
+  "segment_end": "07:06",
+  "steps_list": [
+    {
+      "step_caption": "Explain the nebulization procedure to the patient.",
+      "step_caption_start": "05:36",
+      "step_caption_end": "05:49"
+    },
+    {
+      "step_caption": "Position the patient in a semi-sitting or high Fowler's position.",
+      "step_caption_start": "05:49",
+      "step_caption_end": "06:09"
+    },
+    {
+      "step_caption": "Connect the tube to the oxygen flow meter and set the flow rate to 5-6 liters.",
+      "step_caption_start": "06:09",
+      "step_caption_end": "06:41"
+    },
+    {
+      "step_caption": "Place the nebulizer mask on the patient, adjusting the metal strip to fit the nose bridge.",
+      "step_caption_start": "06:41",
+      "step_caption_end": "07:06"
+    }
+  ],
+  "video_length": 602
+}

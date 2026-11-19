@@ -1,0 +1,30 @@
+{
+  "sample_id": 61118,
+  "video_id": "h9GqGRyJ9gA",
+  "question": "how to put on a contact with your thumb and pointer finger?",
+  "segment_start": "01:02",
+  "segment_end": "02:42",
+  "steps_list": [
+    {
+      "step_caption": "Hold the contact between your thumb and pointer finger.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Pull down your eye without blinking.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Put the contact into your eye and slide it on.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Pat out any air bubbles.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:42"
+    }
+  ],
+  "video_length": 279
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 24476,
+  "video_id": "ZOwAHjzH4_Y",
+  "question": "how to perform hand hygiene and prepare a patient mannequin for a clinical procedure",
+  "segment_start": "03:39",
+  "segment_end": "04:32",
+  "steps_list": [
+    {
+      "step_caption": "Place a blanket over the patient's thighs",
+      "step_caption_start": "03:39",
+      "step_caption_end": "04:14"
+    },
+    {
+      "step_caption": "Perform hand hygiene",
+      "step_caption_start": "04:14",
+      "step_caption_end": "04:25"
+    },
+    {
+      "step_caption": "Position the table at a comfortable height",
+      "step_caption_start": "04:25",
+      "step_caption_end": "04:32"
+    }
+  ],
+  "video_length": 1190
+}

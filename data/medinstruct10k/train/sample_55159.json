@@ -1,0 +1,35 @@
+{
+  "sample_id": 55159,
+  "video_id": "TjDkV0wHZX0",
+  "question": "how to properly clean your contact lenses?",
+  "segment_start": "01:00",
+  "segment_end": "03:12",
+  "steps_list": [
+    {
+      "step_caption": "Put the contact lens in the palm of your hand, add solution, and gently rub the lens.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Rinse the lens with the solution.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Place the lens in the case, add solution, and securely close the cap.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Remove the lens for wear and throw away the old solution.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Wipe the case with a clean tissue and let it air dry.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "03:12"
+    }
+  ],
+  "video_length": 201
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 2235,
+  "question": "How to attach the adapter to the face mask?",
+  "video_id": "Nc2zl2SeQNo",
+  "segment_start": "04:45",
+  "segment_end": "04:58",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Connect the oxygen tubing to the Venturi adapter on the face mask.",
+      "step_caption_start": "04:45",
+      "step_caption_end": "04:51"
+    },
+    {
+      "step_caption": "Adjust the mask's elastic strap.",
+      "step_caption_start": "04:51",
+      "step_caption_end": "04:55"
+    },
+    {
+      "step_caption": "Place the strap over the patient's head and fit the mask over the nose and mouth.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "04:58"
+    }
+  ],
+  "video_length": 434
+}

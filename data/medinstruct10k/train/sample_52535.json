@@ -1,0 +1,25 @@
+{
+  "sample_id": 52535,
+  "video_id": "u55OoE2p2c0",
+  "question": "how to perform cpr on an unconscious person?",
+  "segment_start": "03:13",
+  "segment_end": "03:44",
+  "steps_list": [
+    {
+      "step_caption": "Leave your phone open.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Put the speaker phone on and place your phone next to the victim.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Locate the area to provide compression.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:44"
+    }
+  ],
+  "video_length": 775
+}

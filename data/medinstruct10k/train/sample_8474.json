@@ -1,0 +1,35 @@
+{
+  "sample_id": 8474,
+  "video_id": "P0xO9bZsTnU",
+  "question": "how to insert the contact lenses correctly?",
+  "segment_start": "03:35",
+  "segment_end": "04:38",
+  "steps_list": [
+    {
+      "step_caption": "Insert the lens and release the eyelids, then repeat the process for the other eye.",
+      "step_caption_start": "03:35",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Fill the lens bowl with enough fluid to prevent uncomfortable air bubbles.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "04:05"
+    },
+    {
+      "step_caption": "Position your face fully parallel to the floor as you bring the lens toward your eye.",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:15"
+    },
+    {
+      "step_caption": "Keep both eyes open as you apply your lenses to help position them correctly.",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:26"
+    },
+    {
+      "step_caption": "Ensure your eyelids are dry and hold them completely out of the way until the lens is fully in place.",
+      "step_caption_start": "04:26",
+      "step_caption_end": "04:38"
+    }
+  ],
+  "video_length": 602
+}

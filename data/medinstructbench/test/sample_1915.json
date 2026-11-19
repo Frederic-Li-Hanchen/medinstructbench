@@ -1,0 +1,32 @@
+{
+  "sample_id": 1915,
+  "question": "How to perform hip flexion and extension to stretch the hip and treat hip arthritis?",
+  "video_id": "lZrZGmMsAMw",
+  "segment_start": "06:47",
+  "segment_end": "07:50",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back and scoot to the edge of the bed while staying stable.",
+      "step_caption_start": "06:47",
+      "step_caption_end": "07:08"
+    },
+    {
+      "step_caption": "Let the right leg drop off the edge of the bed and relax to stretch the hip flexor.",
+      "step_caption_start": "07:08",
+      "step_caption_end": "07:20"
+    },
+    {
+      "step_caption": "Grab the left knee and pull it toward the chest to flex the left hip while the right hip extends.",
+      "step_caption_start": "07:20",
+      "step_caption_end": "07:28"
+    },
+    {
+      "step_caption": "Shift your upper body further toward the center of the bed for safety.",
+      "step_caption_start": "07:28",
+      "step_caption_end": "07:50"
+    }
+  ],
+  "video_length": 630
+}

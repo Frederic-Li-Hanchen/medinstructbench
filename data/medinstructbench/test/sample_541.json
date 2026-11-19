@@ -1,0 +1,22 @@
+{
+  "sample_id": 541,
+  "question": "How to perform sidelying hip abductions to strengthen the hip abductor muscles?",
+  "video_id": "zzoRfu1gzC0",
+  "segment_start": "04:08",
+  "segment_end": "05:03",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your uninjured side with the injured leg on top and the hips stacked.",
+      "step_caption_start": "04:08",
+      "step_caption_end": "04:28"
+    },
+    {
+      "step_caption": "Lift the top leg, leading with the heel toward the ceiling, keeping the toe pointed down and the hips from rolling back.",
+      "step_caption_start": "04:28",
+      "step_caption_end": "05:03"
+    }
+  ],
+  "video_length": 464
+}

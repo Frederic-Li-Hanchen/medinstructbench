@@ -1,0 +1,30 @@
+{
+  "sample_id": 69362,
+  "video_id": "aO0xyXRPyCE",
+  "question": "how to go down stairs with crutches?",
+  "segment_start": "05:04",
+  "segment_end": "05:38",
+  "steps_list": [
+    {
+      "step_caption": "Stand near the edge of the stairs",
+      "step_caption_start": "05:04",
+      "step_caption_end": "05:13"
+    },
+    {
+      "step_caption": "Put your crutches and injured leg on the stair below",
+      "step_caption_start": "05:13",
+      "step_caption_end": "05:22"
+    },
+    {
+      "step_caption": "Place your weight on your hands and step down with your good leg",
+      "step_caption_start": "05:22",
+      "step_caption_end": "05:30"
+    },
+    {
+      "step_caption": "Use the bum scoot method if it is safer for you",
+      "step_caption_start": "05:30",
+      "step_caption_end": "05:38"
+    }
+  ],
+  "video_length": 430
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 43126,
+  "video_id": "r-9OxwOQX9c",
+  "question": "how to walk with a cane?",
+  "segment_start": "00:06",
+  "segment_end": "01:16",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the height of the cane.",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Walk with the cane.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Use stairs with the cane.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:16"
+    }
+  ],
+  "video_length": 730
+}

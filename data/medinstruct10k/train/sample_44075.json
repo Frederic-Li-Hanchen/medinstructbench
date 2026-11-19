@@ -1,0 +1,30 @@
+{
+  "sample_id": 44075,
+  "video_id": "olDcTFA7jYs",
+  "question": "how to properly put on wrist wraps?",
+  "segment_start": "08:45",
+  "segment_end": "09:48",
+  "steps_list": [
+    {
+      "step_caption": "Place the thumb loop around your thumb.",
+      "step_caption_start": "08:45",
+      "step_caption_end": "08:54"
+    },
+    {
+      "step_caption": "Wrap the wrist wrap around your wrist.",
+      "step_caption_start": "08:54",
+      "step_caption_end": "09:04"
+    },
+    {
+      "step_caption": "Remove the elastic thumb loop.",
+      "step_caption_start": "09:04",
+      "step_caption_end": "09:21"
+    },
+    {
+      "step_caption": "Ensure the wrap is positioned correctly on your wrist.",
+      "step_caption_start": "09:21",
+      "step_caption_end": "09:48"
+    }
+  ],
+  "video_length": 1190
+}

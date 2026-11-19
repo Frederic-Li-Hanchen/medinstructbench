@@ -1,0 +1,25 @@
+{
+  "sample_id": 16097,
+  "video_id": "D5uywZB79HY",
+  "question": "how to perform a goniometer test to measure shoulder horizontal abduction",
+  "segment_start": "02:05",
+  "segment_end": "02:26",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient seated with the shoulder abducted to 90 degrees, elbow extended, and palm facing down.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Place the axis of the goniometer over the acromion process.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Align the stationary arm of the goniometer parallel over the shoulder.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:26"
+    }
+  ],
+  "video_length": 463
+}

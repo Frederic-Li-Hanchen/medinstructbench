@@ -1,0 +1,40 @@
+{
+  "sample_id": 66537,
+  "video_id": "SlDSYuCeCHI",
+  "question": "how to replace the wax filter plugs in a hearing aid?",
+  "segment_start": "00:18",
+  "segment_end": "03:08",
+  "steps_list": [
+    {
+      "step_caption": "Extract the clogged wax guard from the hearing aid using the removal tool.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Pull a new wax guard from the dispenser pack using the applicator tool.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Insert the new wax guard into the hearing aid receiver port.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Push a cleaning wire through the hearing aid vent to clear internal wax buildup.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Insert the battery into the hearing aid compartment.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Cup the hearing aid in your hands to test for acoustic feedback.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:08"
+    }
+  ],
+  "video_length": 195
+}

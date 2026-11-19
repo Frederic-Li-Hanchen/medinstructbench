@@ -1,0 +1,40 @@
+{
+  "sample_id": 2985,
+  "video_id": "KwCExykwVGI",
+  "question": "how to assess and measure a pressure ulcer?",
+  "segment_start": "01:53",
+  "segment_end": "03:43",
+  "steps_list": [
+    {
+      "step_caption": "Put on personal protective equipment and prepare supplies.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Uncover the wound site while maintaining patient privacy.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Gently remove the old dressing and dispose of it along with your gloves.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Put on clean gloves and assess the pressure ulcer and surrounding skin.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Use a measuring guide to determine the size of the ulcer.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Probe the wound with a sterile cotton swab to measure its depth.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:43"
+    }
+  ],
+  "video_length": 508
+}

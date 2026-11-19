@@ -1,0 +1,27 @@
+{
+  "sample_id": 251,
+  "question": "How to avoid damage when you have low platelet counts?",
+  "video_id": "2LhXnZ2a2xg",
+  "segment_start": "00:49",
+  "segment_end": "01:06",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Do not give the child pain medications such as ibuprofen without asking the doctor.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Prevent cuts and any other injury.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Avoid strenuous physical activity.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:06"
+    }
+  ],
+  "video_length": 101
+}

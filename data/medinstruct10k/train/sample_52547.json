@@ -1,0 +1,30 @@
+{
+  "sample_id": 52547,
+  "video_id": "B-PMMHcDx-Q",
+  "question": "how to perform chest compressions?",
+  "segment_start": "09:44",
+  "segment_end": "10:37",
+  "steps_list": [
+    {
+      "step_caption": "Push hard and fast on the chest for 30 compressions.",
+      "step_caption_start": "09:44",
+      "step_caption_end": "09:56"
+    },
+    {
+      "step_caption": "Tilt the head back and lift the chin to open the airway.",
+      "step_caption_start": "09:56",
+      "step_caption_end": "10:06"
+    },
+    {
+      "step_caption": "Hold the nose and give two breaths.",
+      "step_caption_start": "10:06",
+      "step_caption_end": "10:19"
+    },
+    {
+      "step_caption": "Return to giving chest compressions.",
+      "step_caption_start": "10:19",
+      "step_caption_end": "10:37"
+    }
+  ],
+  "video_length": 882
+}

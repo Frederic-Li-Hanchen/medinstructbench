@@ -1,0 +1,25 @@
+{
+  "sample_id": 28921,
+  "video_id": "yNL6VjuA8fs",
+  "question": "how to make a rice sock heating pad?",
+  "segment_start": "00:30",
+  "segment_end": "01:24",
+  "steps_list": [
+    {
+      "step_caption": "Pour rice into the sock.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Tie a knot in the sock.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Heat the sock in the microwave.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:24"
+    }
+  ],
+  "video_length": 131
+}

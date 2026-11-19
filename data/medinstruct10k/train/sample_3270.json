@@ -1,0 +1,50 @@
+{
+  "sample_id": 3270,
+  "video_id": "WgU5V4V83Lk",
+  "question": "how to change a patient's undergarment?",
+  "segment_start": "00:19",
+  "segment_end": "05:33",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the patient by providing privacy, adjusting the bed, putting on gloves, and moving the blankets and gown.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Unfasten the old undergarment, fold the tapes in, and pull the front down.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Clean the patient's perineal area from front to back.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Roll the patient to one side, clean the buttocks, and roll the old undergarment inward.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Position the new undergarment under the patient, tucking it under the old undergarment.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Roll the patient to the other side to carefully remove and dispose of the old undergarment.",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Roll the patient onto their back, pull the new undergarment up, and secure the tapes on both sides.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "04:47"
+    },
+    {
+      "step_caption": "Reposition the patient's gown and blankets, and return the bed to a safe and comfortable position.",
+      "step_caption_start": "04:47",
+      "step_caption_end": "05:33"
+    }
+  ],
+  "video_length": 342
+}

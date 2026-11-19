@@ -1,0 +1,22 @@
+{
+  "sample_id": 1901,
+  "question": "How to use the stretch strap for it-band stretch?",
+  "video_id": "X7ZIQySz2s0",
+  "segment_start": "04:38",
+  "segment_end": "05:17",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Hold the leg up with the stretch strap until you feel slight tension in the hamstrings.",
+      "step_caption_start": "04:38",
+      "step_caption_end": "04:43"
+    },
+    {
+      "step_caption": "Bring the straightened leg across your body with the strap while keeping the hip down to stretch the IT band.",
+      "step_caption_start": "04:43",
+      "step_caption_end": "05:17"
+    }
+  ],
+  "video_length": 725
+}

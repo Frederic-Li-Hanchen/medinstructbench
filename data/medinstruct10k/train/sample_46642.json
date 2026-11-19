@@ -1,0 +1,50 @@
+{
+  "sample_id": 46642,
+  "video_id": "1tYIpX7say0",
+  "question": "how to collect a sputum specimen",
+  "segment_start": "18:12",
+  "segment_end": "19:23",
+  "steps_list": [
+    {
+      "step_caption": "Explain the procedure.",
+      "step_caption_start": "18:12",
+      "step_caption_end": "18:15"
+    },
+    {
+      "step_caption": "Wash your hands and put on your gloves.",
+      "step_caption_start": "18:15",
+      "step_caption_end": "18:19"
+    },
+    {
+      "step_caption": "If the patient has recently eaten, assist her to rinse her mouth with water and spit into the emesis basin.",
+      "step_caption_start": "18:19",
+      "step_caption_end": "18:29"
+    },
+    {
+      "step_caption": "Assist to an upright position.",
+      "step_caption_start": "18:29",
+      "step_caption_end": "18:35"
+    },
+    {
+      "step_caption": "Ask the patient to take a deep breath and then cough forcefully to bring up the sputum. Repeat deep breathing and coughing as needed.",
+      "step_caption_start": "18:35",
+      "step_caption_end": "18:45"
+    },
+    {
+      "step_caption": "Collect 1 to 2 tablespoons of sputum in the specimen container. Be careful not to contaminate the inside of the container.",
+      "step_caption_start": "18:45",
+      "step_caption_end": "18:58"
+    },
+    {
+      "step_caption": "Cover the container immediately and apply a label. Place in the biohazard bag.",
+      "step_caption_start": "18:58",
+      "step_caption_end": "19:06"
+    },
+    {
+      "step_caption": "Finally, complete the steps as with the routine urine collection demonstration.",
+      "step_caption_start": "19:06",
+      "step_caption_end": "19:23"
+    }
+  ],
+  "video_length": 1543
+}

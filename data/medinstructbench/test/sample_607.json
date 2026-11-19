@@ -1,0 +1,22 @@
+{
+  "sample_id": 607,
+  "question": "How to do a seated hip flexion exercise for arthritic pain relief?",
+  "video_id": "VWMxjFuYHPc",
+  "segment_start": "08:21",
+  "segment_end": "08:55",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Sit upright in a chair and lift one knee up toward the ceiling to flex the hip, then lower it.",
+      "step_caption_start": "08:21",
+      "step_caption_end": "08:49"
+    },
+    {
+      "step_caption": "If knee bending is difficult, extend the leg out slightly before lifting it.",
+      "step_caption_start": "08:49",
+      "step_caption_end": "08:55"
+    }
+  ],
+  "video_length": 806
+}

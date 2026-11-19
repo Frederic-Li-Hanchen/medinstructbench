@@ -1,0 +1,30 @@
+{
+  "sample_id": 68146,
+  "video_id": "jkGRsgXs9mA",
+  "question": "how to flush the eye with water to remove a foreign object using a syringe?",
+  "segment_start": "00:12",
+  "segment_end": "01:41",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the water temperature from the sink to a comfortable level.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Fill the sink with a small amount of water.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Draw water into a syringe.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Hold your eye open with one hand and squirt the water into your eye to flush out the object.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:41"
+    }
+  ],
+  "video_length": 100
+}

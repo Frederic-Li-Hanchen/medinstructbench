@@ -1,0 +1,25 @@
+{
+  "sample_id": 13562,
+  "video_id": "neMN-vkfcb8",
+  "question": "how to insert an orthodontic retainer",
+  "segment_start": "01:28",
+  "segment_end": "01:50",
+  "steps_list": [
+    {
+      "step_caption": "Place the retainer on the teeth.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Push the retainer back with fingers.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Confirm the retainer is correctly placed.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:50"
+    }
+  ],
+  "video_length": 129
+}

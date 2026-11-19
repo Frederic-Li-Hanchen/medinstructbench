@@ -1,0 +1,25 @@
+{
+  "sample_id": 3222,
+  "video_id": "ziaYBkgEZNU",
+  "question": "how to examine the thyroid gland?",
+  "segment_start": "00:18",
+  "segment_end": "00:58",
+  "steps_list": [
+    {
+      "step_caption": "Explain the procedure and gain consent",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Inspect the patient",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Inspect the hands",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:58"
+    }
+  ],
+  "video_length": 389
+}

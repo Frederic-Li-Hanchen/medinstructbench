@@ -1,0 +1,35 @@
+{
+  "sample_id": 2885,
+  "video_id": "2u7Ent_L5Uc",
+  "question": "how to apply a cat band to stop bleeding?",
+  "segment_start": "00:04",
+  "segment_end": "01:34",
+  "steps_list": [
+    {
+      "step_caption": "Insert the injured limb through the loop in the band and position it above the bleeding site.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Pull the band tightly and fasten it back on itself around the limb.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Twist the rod until the bleeding has stopped.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Secure the rod inside a clip to lock it in place and check for a distal pulse.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Route the band between the clips, secure with the TIME strap, and record the time of application.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:34"
+    }
+  ],
+  "video_length": 107
+}

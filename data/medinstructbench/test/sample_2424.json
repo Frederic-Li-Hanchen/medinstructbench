@@ -1,0 +1,37 @@
+{
+  "sample_id": 2424,
+  "question": "How to self-massage and stretch the neck to treat neck muscle spasms?",
+  "video_id": "ZFxeWUdq4ug",
+  "segment_start": "01:59",
+  "segment_end": "02:58",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Locate the muscle spasm spots in the upper part of the neck.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Hook your fingers and place them on the spasm spots in the neck.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Apply gentle pressure and self-massage the spasm spots for about five seconds.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Tuck your chin toward your chest.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Press your head backward into your fingers and hold for 15 to 30 seconds, then release and repeat.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:58"
+    }
+  ],
+  "video_length": 344
+}

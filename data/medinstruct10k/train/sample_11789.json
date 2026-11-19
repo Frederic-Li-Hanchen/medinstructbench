@@ -1,0 +1,20 @@
+{
+  "sample_id": 11789,
+  "video_id": "7ukk5hOV8e0",
+  "question": "how to use the razor supplied with an aed?",
+  "segment_start": "02:20",
+  "segment_end": "02:32",
+  "steps_list": [
+    {
+      "step_caption": "Shave the patient's chest where the AED pads will be placed.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Wipe the chest dry using a towel or clothing if the area is wet.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:32"
+    }
+  ],
+  "video_length": 235
+}

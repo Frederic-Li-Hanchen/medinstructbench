@@ -1,0 +1,55 @@
+{
+  "sample_id": 20223,
+  "video_id": "cZxui-KQQZc",
+  "question": "how to care for an unconscious person?",
+  "segment_start": "01:13",
+  "segment_end": "03:29",
+  "steps_list": [
+    {
+      "step_caption": "Call 911 or direct a bystander to do so.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Assess the infant using the ABCs of care.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Open the airway and check for breathing.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Administer two rescue breaths using a protective barrier.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Scan the infant's body to check for any severe bleeding.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Attempt to remove any airway obstruction if the rescue breaths do not go in.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Check the infant's pulse on the inside of the arm.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Check circulation to determine the next appropriate action.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Begin rescue breathing if the infant has a pulse but is not breathing.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:29"
+    }
+  ],
+  "video_length": 333
+}

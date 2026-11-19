@@ -1,0 +1,20 @@
+{
+  "sample_id": 14383,
+  "video_id": "cCEtTjlR-GM",
+  "question": "how to check for pupil reflex and pulse?",
+  "segment_start": "12:11",
+  "segment_end": "12:23",
+  "steps_list": [
+    {
+      "step_caption": "Check the pupil reflex with a torch.",
+      "step_caption_start": "12:11",
+      "step_caption_end": "12:17"
+    },
+    {
+      "step_caption": "Check the pulse.",
+      "step_caption_start": "12:17",
+      "step_caption_end": "12:23"
+    }
+  ],
+  "video_length": 769
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 62642,
+  "video_id": "rj4-e1BC4qU",
+  "question": "how to assess an unconscious person?",
+  "segment_start": "00:11",
+  "segment_end": "00:55",
+  "steps_list": [
+    {
+      "step_caption": "Check the victim for responsiveness.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:14"
+    },
+    {
+      "step_caption": "Call 911 or instruct someone to do so.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:21"
+    },
+    {
+      "step_caption": "Assess the victim's pulse and breathing for 10 seconds.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Begin CPR if there is no pulse or a weak pulse.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:55"
+    }
+  ],
+  "video_length": 190
+}

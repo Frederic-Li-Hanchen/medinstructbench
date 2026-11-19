@@ -1,0 +1,35 @@
+{
+  "sample_id": 50517,
+  "video_id": "THoVkxRzk8g",
+  "question": "how to pack and dress an open surgical wound?",
+  "segment_start": "02:49",
+  "segment_end": "05:51",
+  "steps_list": [
+    {
+      "step_caption": "Clean the wound.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "03:09"
+    },
+    {
+      "step_caption": "Pack the bottom of the wound cavity.",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:59"
+    },
+    {
+      "step_caption": "Pack the top part of the wound.",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:27"
+    },
+    {
+      "step_caption": "Place dry gauze pads over the wound.",
+      "step_caption_start": "04:27",
+      "step_caption_end": "05:15"
+    },
+    {
+      "step_caption": "Apply adhesive dressing to secure the gauze.",
+      "step_caption_start": "05:15",
+      "step_caption_end": "05:51"
+    }
+  ],
+  "video_length": 352
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 1510,
+  "question": "How should you stretch shoulder muscles to reduce headaches and stiffness?",
+  "video_id": "MAzt8pKZMyo",
+  "segment_start": "01:05",
+  "segment_end": "01:43",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Tilt your head sideways, bringing your ear away from the painful side toward the opposite shoulder.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Rotate your head to look up toward the painful side, so you feel a stretch across the top of the shoulder.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Raise your arm over your head and use its weight to pull your head further into the stretch, holding for up to 30 seconds.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:43"
+    }
+  ],
+  "video_length": 166
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 69604,
+  "video_id": "THA0arhGlZ4",
+  "question": "how to treat a blocked nose with salt and water?",
+  "segment_start": "01:32",
+  "segment_end": "04:15",
+  "steps_list": [
+    {
+      "step_caption": "Fill a neti pot with water and add a teaspoon of salt.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Lean your head forward and breathe through your mouth.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Insert the neti pot into one nostril and let the water flow out the other.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Repeat the process for the other nostril.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "04:15"
+    }
+  ],
+  "video_length": 335
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 46649,
+  "video_id": "4NLOEK1_Bbs",
+  "question": "how to don sterile gloves",
+  "segment_start": "04:40",
+  "segment_end": "05:26",
+  "steps_list": [
+    {
+      "step_caption": "Slip the fingers of the gloved hand under the cuff of the second sterile glove",
+      "step_caption_start": "04:40",
+      "step_caption_end": "04:56"
+    },
+    {
+      "step_caption": "Insert the ungloved hand into the second sterile glove",
+      "step_caption_start": "04:56",
+      "step_caption_end": "05:09"
+    },
+    {
+      "step_caption": "Adjust the fit of both sterile gloves",
+      "step_caption_start": "05:09",
+      "step_caption_end": "05:17"
+    },
+    {
+      "step_caption": "Discard the empty sterile glove packaging",
+      "step_caption_start": "05:17",
+      "step_caption_end": "05:26"
+    }
+  ],
+  "video_length": 1259
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 402,
+  "question": "How to deal with air bubbles in a pump of hormone cream?",
+  "video_id": "Do0vttY7OuY",
+  "segment_start": "01:47",
+  "segment_end": "02:06",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Dispense a pump of the hormone cream, watching for a spurt or an incorrect amount caused by an air bubble.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Wipe off and discard the incorrect dose with a tissue.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Start the dose over again with the pump.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:06"
+    }
+  ],
+  "video_length": 150
+}

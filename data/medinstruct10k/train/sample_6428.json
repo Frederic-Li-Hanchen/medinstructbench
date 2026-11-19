@@ -1,0 +1,25 @@
+{
+  "sample_id": 6428,
+  "video_id": "8DqPbFRfz4o",
+  "question": "how to make a lemon wrap for dry coughs",
+  "segment_start": "00:00",
+  "segment_end": "00:21",
+  "steps_list": [
+    {
+      "step_caption": "Roll the lemon",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:06"
+    },
+    {
+      "step_caption": "Cut the lemon in half",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:11"
+    },
+    {
+      "step_caption": "Squeeze the juice out of the lemon",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:21"
+    }
+  ],
+  "video_length": 72
+}

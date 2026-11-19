@@ -1,0 +1,30 @@
+{
+  "sample_id": 61343,
+  "video_id": "ODWCaJghiF8",
+  "question": "how to measure the range of finger motion using a finger goniometer?",
+  "segment_start": "05:01",
+  "segment_end": "06:55",
+  "steps_list": [
+    {
+      "step_caption": "Identify the proximal interphalangeal joint and align the goniometer.",
+      "step_caption_start": "05:01",
+      "step_caption_end": "05:31"
+    },
+    {
+      "step_caption": "Read the range of motion of the proximal interphalangeal joint.",
+      "step_caption_start": "05:31",
+      "step_caption_end": "05:59"
+    },
+    {
+      "step_caption": "Identify the bony landmarks for the distal interphalangeal joint.",
+      "step_caption_start": "05:59",
+      "step_caption_end": "06:22"
+    },
+    {
+      "step_caption": "Stabilize the finger, align the goniometer, and read the range of motion for the distal interphalangeal joint.",
+      "step_caption_start": "06:22",
+      "step_caption_end": "06:55"
+    }
+  ],
+  "video_length": 429
+}

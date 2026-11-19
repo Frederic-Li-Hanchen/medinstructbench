@@ -1,0 +1,25 @@
+{
+  "sample_id": 16121,
+  "video_id": "dbwhZQbLuK0",
+  "question": "how to measure radial and ulnar deviation using goniometer?",
+  "segment_start": "02:55",
+  "segment_end": "03:20",
+  "steps_list": [
+    {
+      "step_caption": "Read the range of motion from the scale on the tool.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Ask the patient to place their hand palm down on the table.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Place the axis of the goniometer over the joint and align the arms with the forearm and third metacarpal.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:20"
+    }
+  ],
+  "video_length": 250
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 695,
+  "question": "How to ensure a proper fit using ear splintz assembly?",
+  "video_id": "mbM-G6OJdwg",
+  "segment_start": "02:31",
+  "segment_end": "02:42",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Inspect the ear.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Replace the inner splint pieces around the front and back of the auricle.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Press the outer shell over the inner pieces to secure the splint on the ear.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:42"
+    }
+  ],
+  "video_length": 185
+}

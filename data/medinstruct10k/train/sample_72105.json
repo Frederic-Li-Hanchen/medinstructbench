@@ -1,0 +1,30 @@
+{
+  "sample_id": 72105,
+  "video_id": "Oa2k5-JU12Q",
+  "question": "how to properly insert ear plugs?",
+  "segment_start": "00:10",
+  "segment_end": "05:01",
+  "steps_list": [
+    {
+      "step_caption": "Hold the earplug with one hand, use the other hand to tug your ear, and insert the earplug gently.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Repeat the process for the other ear.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "To change the filter, pull the current filter out of the earplug.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "04:04"
+    },
+    {
+      "step_caption": "Insert the new filter by pushing its skinny part into the earplug.",
+      "step_caption_start": "04:04",
+      "step_caption_end": "05:01"
+    }
+  ],
+  "video_length": 711
+}

@@ -1,0 +1,32 @@
+{
+  "sample_id": 1273,
+  "question": "How to apply pressure if there is a knife around wound?",
+  "video_id": "S_TInkGhV4s",
+  "segment_start": "01:50",
+  "segment_end": "02:09",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Do not remove the embedded object from the wound, as it may be plugging the bleeding.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Pack padding around the embedded object without disturbing it.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Apply firm pressure around the edges of the wound, keeping the object in place.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "For a limb wound, press a pad firmly onto the wound and keep consistent pressure.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:09"
+    }
+  ],
+  "video_length": 235
+}

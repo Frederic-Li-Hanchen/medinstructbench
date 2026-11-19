@@ -1,0 +1,25 @@
+{
+  "sample_id": 21849,
+  "video_id": "P5h6g5x9iW8",
+  "question": "how to mix up your insulin?",
+  "segment_start": "05:46",
+  "segment_end": "06:42",
+  "steps_list": [
+    {
+      "step_caption": "Mix the cloudy insulin by gently rolling or inverting the vial.",
+      "step_caption_start": "05:46",
+      "step_caption_end": "06:13"
+    },
+    {
+      "step_caption": "Select a syringe and verify that it has the correct unit capacity for your dose.",
+      "step_caption_start": "06:13",
+      "step_caption_end": "06:30"
+    },
+    {
+      "step_caption": "Pull down the syringe plunger to the required number of units.",
+      "step_caption_start": "06:30",
+      "step_caption_end": "06:42"
+    }
+  ],
+  "video_length": 538
+}

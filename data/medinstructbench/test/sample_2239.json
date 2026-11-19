@@ -1,0 +1,27 @@
+{
+  "sample_id": 2239,
+  "question": "How should I stretch my quadriceps to prevent leg pains?",
+  "video_id": "Kd9tltpAz7Q",
+  "segment_start": "03:05",
+  "segment_end": "03:39",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stretch the quadriceps.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:09"
+    },
+    {
+      "step_caption": "Stand straight using a support.",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Bend your knee, pull your heel toward your buttock, hold, and repeat three times.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:39"
+    }
+  ],
+  "video_length": 238
+}

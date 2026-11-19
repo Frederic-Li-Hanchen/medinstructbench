@@ -1,0 +1,35 @@
+{
+  "sample_id": 68764,
+  "video_id": "5t1fvKok9NI",
+  "question": "how to tape the arch for support?",
+  "segment_start": "00:10",
+  "segment_end": "01:48",
+  "steps_list": [
+    {
+      "step_caption": "Have the patient pull their toes up so that they start in dorsiflexion.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Apply the base of the Y-strip to the base of the heel with no stretch.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Apply one tail of the Y-strip along the lateral side of the foot with 50% stretch, laying the end down with no stretch.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Apply the second tail of the Y-strip towards the big toe with 50% stretch, laying the end down with no stretch.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Apply the I-strip starting on the medial ankle, stretching it 50% across the arch, and laying the end down with no stretch.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:48"
+    }
+  ],
+  "video_length": 108
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 10283,
+  "video_id": "QA-wi0d7-Ro",
+  "question": "how to locate anatomical landmarks on the neck for examination",
+  "segment_start": "01:53",
+  "segment_end": "02:00",
+  "steps_list": [
+    {
+      "step_caption": "Use your ring finger on each hand.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Place your ring fingers on your collarbones.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:00"
+    }
+  ],
+  "video_length": 434
+}

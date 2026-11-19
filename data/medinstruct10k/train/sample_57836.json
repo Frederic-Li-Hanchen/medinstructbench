@@ -1,0 +1,35 @@
+{
+  "sample_id": 57836,
+  "video_id": "qWdRVA6AfOs",
+  "question": "how to identify the landmarks for measuring thoracolumbar rotation?",
+  "segment_start": "00:00",
+  "segment_end": "01:30",
+  "steps_list": [
+    {
+      "step_caption": "Explain the measurement of thoracolumbar rotation",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Find the ASIS for the stationary arm",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Identify the imaginary line between acromions for the movable arm",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Locate the fulcrum at the center of the head",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Position yourself above the patient for measurement",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:30"
+    }
+  ],
+  "video_length": 242
+}

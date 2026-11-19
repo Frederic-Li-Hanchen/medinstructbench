@@ -18,15 +18,24 @@ starts at its first appearance in any of these modalities.
 | Set | Use | Question–clip pairs | Source videos |
 | --- | --- | --- | --- |
 | MedInstructBench | test | 1,974 (from 737 videos) | MedVidQA |
-| MedInstruct10k | training | 10,441 | HealthVidQA |
+| MedInstruct10K | training | 10,441 | HealthVidQA |
 
-The videos are not redistributed. `data/` will hold the annotations, the list of YouTube video IDs
-and the scripts to download and prepare the videos *(coming)*.
+The annotations are in [`data/`](data/README.md), one JSON file per question–clip pair. The videos
+are not redistributed; the list of YouTube video IDs and the scripts to download and prepare them
+are *(coming)*.
 
 ## Evaluation
 
-A standalone scorer compares predicted steps with the ground truth on temporal grounding,
-annotation granularity and caption quality *(coming)*.
+The scorer compares predicted steps with the ground truth on temporal grounding, annotation
+granularity and caption quality. It only needs the packages of `eval/requirements.txt`:
+
+```bash
+pip install -r eval/requirements.txt
+python eval/score.py --gt_dir data/medinstructbench/test --pred_dir <predictions> --output results.json
+```
+
+The prediction format, the metrics and their settings are described in
+[`eval/README.md`](eval/README.md).
 
 ## Released models and results
 
@@ -37,7 +46,7 @@ WhisperX transcripts will be published as Hugging Face repositories *(coming)*.
 
 | Folder | Content |
 | --- | --- |
-| `data/` | Annotations of MedInstructBench and MedInstruct10k, video list |
+| `data/` | Annotations of MedInstructBench and MedInstruct10K, video list |
 | `eval/` | Standalone scorer |
 | `preprocessing/` | Video download, re-encoding, frame extraction, audio checks |
 | `training/` | Prompts, supervised fine-tuning, GRPO, run configurations |

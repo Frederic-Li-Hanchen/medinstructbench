@@ -1,0 +1,25 @@
+{
+  "sample_id": 7947,
+  "video_id": "YJI_qsoDyC0",
+  "question": "how to walk with crutches?",
+  "segment_start": "01:15",
+  "segment_end": "02:49",
+  "steps_list": [
+    {
+      "step_caption": "Hold both crutches on the injured side, push off from the chair with your free arm and good leg to stand, and place the crutches under each arm.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Get as close to the steps as possible, bend your uninvolved knee to place your good foot on the first step, and use the crutches to step up while keeping the injured leg bent.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Shift your weight to the good leg, extend the injured leg in front of you, lower the crutches to the next step, and lower your body down to join the crutches.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:49"
+    }
+  ],
+  "video_length": 178
+}

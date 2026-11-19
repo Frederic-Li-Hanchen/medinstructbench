@@ -1,0 +1,22 @@
+{
+  "sample_id": 873,
+  "question": "How one can do scapular squeeze stretch exercises that help to get rid of shoulder pain?",
+  "video_id": "DmyeOteYnys",
+  "segment_start": "13:05",
+  "segment_end": "14:20",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit upright and squeeze your shoulder blades back toward your spine, guiding with the elbows while keeping your shoulders down, holding for three to five seconds.",
+      "step_caption_start": "13:05",
+      "step_caption_end": "14:00"
+    },
+    {
+      "step_caption": "Squeeze your shoulder blades back with your hands resting on your thighs, without using your elbows.",
+      "step_caption_start": "14:00",
+      "step_caption_end": "14:20"
+    }
+  ],
+  "video_length": 1225
+}

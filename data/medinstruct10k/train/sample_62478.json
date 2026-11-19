@@ -1,0 +1,40 @@
+{
+  "sample_id": 62478,
+  "video_id": "s5ZPLXdXPBc",
+  "question": "how to use an aed on an iPad sp1?",
+  "segment_start": "02:13",
+  "segment_end": "03:34",
+  "steps_list": [
+    {
+      "step_caption": "Place the pads on the patient's chest.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Stand clear and ensure no one is touching the patient.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Press the flashing orange shock button.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Commence CPR on the patient.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Press the flashing blue i button for CPR voice prompts.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Continue CPR and wait for the AED to announce the reanalysis time.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:34"
+    }
+  ],
+  "video_length": 515
+}

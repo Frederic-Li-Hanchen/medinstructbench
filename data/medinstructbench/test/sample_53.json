@@ -1,0 +1,22 @@
+{
+  "sample_id": 53,
+  "question": "How can I relieve leg pain with hip abduction using resistance band?",
+  "video_id": "CWVEVBOGNE8",
+  "segment_start": "04:38",
+  "segment_end": "05:30",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the loop resistance band around your thighs just above the knees while seated in a chair.",
+      "step_caption_start": "04:38",
+      "step_caption_end": "04:49"
+    },
+    {
+      "step_caption": "Perform seated hip abduction roll-outs by rotating and pushing the knees outward against the band, starting with 5 to 10 repetitions on the lightest band.",
+      "step_caption_start": "04:49",
+      "step_caption_end": "05:30"
+    }
+  ],
+  "video_length": 441
+}

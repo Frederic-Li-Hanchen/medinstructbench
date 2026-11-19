@@ -1,0 +1,25 @@
+{
+  "sample_id": 56194,
+  "video_id": "AVqHGc60g3o",
+  "question": "how to use a glucagon emergency kit",
+  "segment_start": "00:27",
+  "segment_end": "01:35",
+  "steps_list": [
+    {
+      "step_caption": "Find the instructions inside the kit.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Pop the cap off the vial.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Remove the needle cap.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:35"
+    }
+  ],
+  "video_length": 191
+}

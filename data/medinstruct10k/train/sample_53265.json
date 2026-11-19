@@ -1,0 +1,25 @@
+{
+  "sample_id": 53265,
+  "video_id": "MTIQ0cA5Wfo",
+  "question": "how to compress the shoulder with a tennis ball?",
+  "segment_start": "00:11",
+  "segment_end": "01:01",
+  "steps_list": [
+    {
+      "step_caption": "Identify the spot on the shoulder where you want to compress.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Lie down on the tennis ball.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Rest in a good position.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "01:01"
+    }
+  ],
+  "video_length": 231
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 1977,
+  "question": "How can I do wide grips to train the lats?",
+  "video_id": "7YF9ospCYlk",
+  "segment_start": "03:01",
+  "segment_end": "04:20",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Take a closer, narrow grip on the low cable row handle to target the lats.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Perform narrow-grip low rows, pulling down to the navel and letting the shoulders round slightly forward as you lean back.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "04:20"
+    }
+  ],
+  "video_length": 385
+}

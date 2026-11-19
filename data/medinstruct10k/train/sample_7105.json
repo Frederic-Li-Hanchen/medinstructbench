@@ -1,0 +1,40 @@
+{
+  "sample_id": 7105,
+  "video_id": "QiZalNGflk4",
+  "question": "how to use a nebulizer?",
+  "segment_start": "01:09",
+  "segment_end": "02:40",
+  "steps_list": [
+    {
+      "step_caption": "Break off the tip of the medicine vial.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Squeeze the medicine into the nebulizer cup.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Screw the cap tightly onto the nebulizer cup.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Attach the mouthpiece to the top of the cap.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Alternatively, attach a face mask to the top of the cap.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Turn the machine on to vaporize the medicine.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:40"
+    }
+  ],
+  "video_length": 172
+}

@@ -1,0 +1,45 @@
+{
+  "sample_id": 3401,
+  "video_id": "BzvzCOu_l5c",
+  "question": "how to assist a bedridden patient with a bedpan",
+  "segment_start": "01:13",
+  "segment_end": "03:37",
+  "steps_list": [
+    {
+      "step_caption": "Lower the blankets and pull up the gown.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Use a draw sheet to roll the patient onto their side.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Place a disposable pad and the bedpan under the patient's buttocks.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Assist the patient to roll back onto the bedpan.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Raise the head of the bed.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Remove gloves and cover the patient for privacy.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Lower the bed, ensure the patient has wipes and a call bell, and wash your hands.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:37"
+    }
+  ],
+  "video_length": 384
+}

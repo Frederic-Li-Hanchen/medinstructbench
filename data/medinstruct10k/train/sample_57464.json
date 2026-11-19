@@ -1,0 +1,30 @@
+{
+  "sample_id": 57464,
+  "video_id": "RAmOyEMLYBI",
+  "question": "how to administer nitroglycerin?",
+  "segment_start": "00:00",
+  "segment_end": "00:55",
+  "steps_list": [
+    {
+      "step_caption": "Wear gloves prior to touching the medication",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:09"
+    },
+    {
+      "step_caption": "Assess the patient's vital signs",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Have the patient lift his tongue and place the tablet under it",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Take the patient's blood pressure",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:55"
+    }
+  ],
+  "video_length": 55
+}

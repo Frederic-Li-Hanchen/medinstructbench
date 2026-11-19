@@ -1,0 +1,40 @@
+{
+  "sample_id": 22024,
+  "video_id": "cphd-ZE5R2k",
+  "question": "how to perform an insulin injection",
+  "segment_start": "04:00",
+  "segment_end": "05:02",
+  "steps_list": [
+    {
+      "step_caption": "Find a suitable area of skin to inject the insulin.",
+      "step_caption_start": "04:00",
+      "step_caption_end": "04:27"
+    },
+    {
+      "step_caption": "Clean the area using an alcohol prep pad.",
+      "step_caption_start": "04:27",
+      "step_caption_end": "04:35"
+    },
+    {
+      "step_caption": "Position the needle at a 45 or 90 degree angle.",
+      "step_caption_start": "04:35",
+      "step_caption_end": "04:43"
+    },
+    {
+      "step_caption": "Insert the needle and push the plunger down to inject the insulin.",
+      "step_caption_start": "04:43",
+      "step_caption_end": "04:53"
+    },
+    {
+      "step_caption": "Pull the needle straight out.",
+      "step_caption_start": "04:53",
+      "step_caption_end": "04:59"
+    },
+    {
+      "step_caption": "Recap the needle.",
+      "step_caption_start": "04:59",
+      "step_caption_end": "05:02"
+    }
+  ],
+  "video_length": 519
+}

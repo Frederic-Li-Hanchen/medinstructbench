@@ -1,0 +1,25 @@
+{
+  "sample_id": 63878,
+  "video_id": "NbItEmN16jw",
+  "question": "how to stretch the shoulder for pain relief?",
+  "segment_start": "17:20",
+  "segment_end": "18:42",
+  "steps_list": [
+    {
+      "step_caption": "Rest forehead on left forearm to stretch right shoulder.",
+      "step_caption_start": "17:20",
+      "step_caption_end": "17:50"
+    },
+    {
+      "step_caption": "Rest forehead on right forearm to stretch left shoulder.",
+      "step_caption_start": "17:50",
+      "step_caption_end": "18:29"
+    },
+    {
+      "step_caption": "Return to a seated position.",
+      "step_caption_start": "18:29",
+      "step_caption_end": "18:42"
+    }
+  ],
+  "video_length": 1294
+}

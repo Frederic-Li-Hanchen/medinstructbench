@@ -1,0 +1,35 @@
+{
+  "sample_id": 24219,
+  "video_id": "qnkb3vH4NGY",
+  "question": "how to clean up after a catheter insertion?",
+  "segment_start": "06:08",
+  "segment_end": "07:11",
+  "steps_list": [
+    {
+      "step_caption": "Dispose of the garbage.",
+      "step_caption_start": "06:08",
+      "step_caption_end": "06:16"
+    },
+    {
+      "step_caption": "Hang the catheter bag on the bed and put the patient's legs down.",
+      "step_caption_start": "06:16",
+      "step_caption_end": "06:30"
+    },
+    {
+      "step_caption": "Secure the catheter to the patient's leg.",
+      "step_caption_start": "06:30",
+      "step_caption_end": "06:38"
+    },
+    {
+      "step_caption": "Perform peri care to clean the betadine off the patient.",
+      "step_caption_start": "06:38",
+      "step_caption_end": "07:02"
+    },
+    {
+      "step_caption": "Put the washcloth in the dirty laundry and remove your gloves.",
+      "step_caption_start": "07:02",
+      "step_caption_end": "07:11"
+    }
+  ],
+  "video_length": 473
+}

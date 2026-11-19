@@ -1,0 +1,27 @@
+{
+  "sample_id": 1564,
+  "question": "How to quickly relieve neck pain with a long stick?",
+  "video_id": "dq4XDpC2jsA",
+  "segment_start": "07:37",
+  "segment_end": "09:12",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Kneel holding a long, sturdy stick and place your elbows, palms facing up, on a flat surface such as a table, desk, chair or bed.",
+      "step_caption_start": "07:37",
+      "step_caption_end": "08:09"
+    },
+    {
+      "step_caption": "Hold the stick and bring your arms over your head so the stick touches the back of your neck.",
+      "step_caption_start": "08:09",
+      "step_caption_end": "08:26"
+    },
+    {
+      "step_caption": "Sit your hips back toward your heels to arch the upper back, hold 10 to 15 seconds, relax and repeat up to five times.",
+      "step_caption_start": "08:26",
+      "step_caption_end": "09:12"
+    }
+  ],
+  "video_length": 563
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 1486,
+  "question": "How to perform heel and toe raises to improve blood flow in the legs?",
+  "video_id": "SWvj8N96rLs",
+  "segment_start": "04:07",
+  "segment_end": "04:50",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand upright between a chair and a stable support, resting a hand on each for balance.",
+      "step_caption_start": "04:07",
+      "step_caption_end": "04:17"
+    },
+    {
+      "step_caption": "Raise your heels to come up onto your toes.",
+      "step_caption_start": "04:17",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Raise your toes, rocking back onto your heels, and repeat throughout the day.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:50"
+    }
+  ],
+  "video_length": 791
+}

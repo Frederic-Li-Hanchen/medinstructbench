@@ -1,0 +1,60 @@
+{
+  "sample_id": 59822,
+  "video_id": "1tYIpX7say0",
+  "question": "how to collect a urine specimen from a patient?",
+  "segment_start": "11:29",
+  "segment_end": "13:26",
+  "steps_list": [
+    {
+      "step_caption": "Explain the procedure, provide privacy, wash hands, and put on gloves.",
+      "step_caption_start": "11:29",
+      "step_caption_end": "11:41"
+    },
+    {
+      "step_caption": "Assist the patient to prepare for the specimen collection.",
+      "step_caption_start": "11:41",
+      "step_caption_end": "11:47"
+    },
+    {
+      "step_caption": "Open the disposable kit and remove the towelettes and urine specimen container.",
+      "step_caption_start": "11:47",
+      "step_caption_end": "11:59"
+    },
+    {
+      "step_caption": "Clean the patient's perineum.",
+      "step_caption_start": "11:59",
+      "step_caption_end": "12:08"
+    },
+    {
+      "step_caption": "Have the patient initiate the stream of urine.",
+      "step_caption_start": "12:08",
+      "step_caption_end": "12:14"
+    },
+    {
+      "step_caption": "Have the patient stop voiding and collect the urine in the middle of the void.",
+      "step_caption_start": "12:14",
+      "step_caption_end": "12:24"
+    },
+    {
+      "step_caption": "Have the patient finish voiding into the bedpan or commode.",
+      "step_caption_start": "12:24",
+      "step_caption_end": "12:30"
+    },
+    {
+      "step_caption": "Cover the urine container immediately with the lid.",
+      "step_caption_start": "12:30",
+      "step_caption_end": "12:41"
+    },
+    {
+      "step_caption": "Store the urine specimen in a refrigerator.",
+      "step_caption_start": "12:41",
+      "step_caption_end": "12:46"
+    },
+    {
+      "step_caption": "For a 24-hour urine specimen, collect all urine in a 24-hour period and keep it chilled.",
+      "step_caption_start": "12:46",
+      "step_caption_end": "13:26"
+    }
+  ],
+  "video_length": 1543
+}

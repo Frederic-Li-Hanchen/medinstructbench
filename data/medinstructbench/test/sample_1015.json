@@ -1,0 +1,42 @@
+{
+  "sample_id": 1015,
+  "question": "How to treat bicep pain strain?",
+  "video_id": "q6I3UHomQN8",
+  "segment_start": "01:26",
+  "segment_end": "02:13",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get a pillow and place it on your lap.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Rest the arm on the pillow with the elbow bent and the palm facing up to relax the biceps.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Locate the tender spot in the biceps.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Stack the fingers of your other hand, one on top of another or two to three together.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Press the stacked fingers deep into the middle of the biceps muscle belly.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Find the tender spot and push hard on it.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:13"
+    }
+  ],
+  "video_length": 255
+}

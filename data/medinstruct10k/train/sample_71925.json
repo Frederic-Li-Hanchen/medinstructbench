@@ -1,0 +1,30 @@
+{
+  "sample_id": 71925,
+  "video_id": "nnyl98nr1WY",
+  "question": "how to treat a fever in children?",
+  "segment_start": "00:39",
+  "segment_end": "01:11",
+  "steps_list": [
+    {
+      "step_caption": "Make sure your child drinks plenty of fluids.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Give your child something simple and cooling like an ice pop.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Give your child a lukewarm bath to cool the fever.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Talk to your child's doctor if you have any questions or concerns.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:11"
+    }
+  ],
+  "video_length": 70
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 66837,
+  "video_id": "YJI_qsoDyC0",
+  "question": "how to advance the leg with the crutches?",
+  "segment_start": "00:26",
+  "segment_end": "01:18",
+  "steps_list": [
+    {
+      "step_caption": "Hold the hand grips and rest your weight on your hands, not on the underarm supports.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "For partial weight bearing, advance the left leg and right crutch, then the right leg and left crutch.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "For non-weight bearing, advance both crutches and the injured leg, then advance the good leg.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:18"
+    }
+  ],
+  "video_length": 178
+}

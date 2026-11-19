@@ -1,0 +1,25 @@
+{
+  "sample_id": 14530,
+  "video_id": "Z57Ikkp-yr0",
+  "question": "how to perform mouth-to-mouth rescue breathing using a hand-seal technique?",
+  "segment_start": "01:16",
+  "segment_end": "02:22",
+  "steps_list": [
+    {
+      "step_caption": "Position yourself on the right side of the patient, place one hand on their head, elevate the jaw by lifting the angle of the mandible, and extend the neck.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Place your other hand over the patient's chin, form a seal around their mouth, and pinch their nose closed with your thumb and index finger to create a mask.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Breathe directly into the opening formed by your hand to deliver rescue breaths.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:22"
+    }
+  ],
+  "video_length": 173
+}

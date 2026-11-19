@@ -1,0 +1,72 @@
+{
+  "sample_id": 1607,
+  "question": "How to do a wall test to assess tension in the ankle area?",
+  "video_id": "Sm1p5jBp2cQ",
+  "segment_start": "03:58",
+  "segment_end": "05:20",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place a strip of tape on the floor up against the wall.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:07"
+    },
+    {
+      "step_caption": "Plant your foot on the tape and try to touch the wall with your knee, keeping your heel on the floor.",
+      "step_caption_start": "04:07",
+      "step_caption_end": "04:17"
+    },
+    {
+      "step_caption": "Move your toes closer to the wall if your knee does not reach it.",
+      "step_caption_start": "04:17",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Mark the distance of your toe from the wall once your knee touches it.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:27"
+    },
+    {
+      "step_caption": "Repeat the knee-to-wall test on the other foot.",
+      "step_caption_start": "04:27",
+      "step_caption_end": "04:30"
+    },
+    {
+      "step_caption": "Measure the difference between the two toe markers with a tape measure.",
+      "step_caption_start": "04:30",
+      "step_caption_end": "04:39"
+    },
+    {
+      "step_caption": "Stand on one leg with your knee straight and hold as still as possible.",
+      "step_caption_start": "04:39",
+      "step_caption_end": "04:47"
+    },
+    {
+      "step_caption": "Note how much your ankle moves and how difficult you find it.",
+      "step_caption_start": "04:47",
+      "step_caption_end": "04:53"
+    },
+    {
+      "step_caption": "Repeat the balance test on the other leg.",
+      "step_caption_start": "04:53",
+      "step_caption_end": "04:55"
+    },
+    {
+      "step_caption": "Compare the balance results between your two legs.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "05:02"
+    },
+    {
+      "step_caption": "Place the toes of one foot on the edge of a step, keeping your knee straight and body upright.",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:13"
+    },
+    {
+      "step_caption": "Slowly raise and lower your heel until your calf fatigues, counting how many repetitions you can do.",
+      "step_caption_start": "05:13",
+      "step_caption_end": "05:20"
+    }
+  ],
+  "video_length": 540
+}

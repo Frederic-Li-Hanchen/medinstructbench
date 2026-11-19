@@ -1,0 +1,20 @@
+{
+  "sample_id": 11891,
+  "video_id": "GdmKCaCZ3Ak",
+  "question": "how to use a defibrillator?",
+  "segment_start": "00:49",
+  "segment_end": "00:57",
+  "steps_list": [
+    {
+      "step_caption": "Bring the defibrillator and place it next to the patient.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Ask the helper to continue CPR while you attach the pads.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "00:57"
+    }
+  ],
+  "video_length": 156
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 14406,
+  "video_id": "c7Q1s7ppSwc",
+  "question": "how to check for signs of life in an unconscious person?",
+  "segment_start": "00:26",
+  "segment_end": "00:45",
+  "steps_list": [
+    {
+      "step_caption": "Place the person on their back on a hard, flat surface",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Check for breathing and signs of life for up to 10 seconds",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Begin CPR if there is no breathing or signs of life",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:45"
+    }
+  ],
+  "video_length": 120
+}

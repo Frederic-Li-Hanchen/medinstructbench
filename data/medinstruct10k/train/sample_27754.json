@@ -1,0 +1,50 @@
+{
+  "sample_id": 27754,
+  "video_id": "uWWP0MCpH9w",
+  "question": "how to use an AED and perform CPR",
+  "segment_start": "04:46",
+  "segment_end": "05:50",
+  "steps_list": [
+    {
+      "step_caption": "Turn on the AED.",
+      "step_caption_start": "04:46",
+      "step_caption_end": "04:52"
+    },
+    {
+      "step_caption": "Place the AED pads on the patient's bare chest.",
+      "step_caption_start": "04:52",
+      "step_caption_end": "04:56"
+    },
+    {
+      "step_caption": "Follow the voice prompts provided by the AED.",
+      "step_caption_start": "04:56",
+      "step_caption_end": "05:00"
+    },
+    {
+      "step_caption": "Ensure the area is clear and press the shock button if advised.",
+      "step_caption_start": "05:00",
+      "step_caption_end": "05:06"
+    },
+    {
+      "step_caption": "Continue performing CPR if the patient remains unresponsive.",
+      "step_caption_start": "05:06",
+      "step_caption_end": "05:15"
+    },
+    {
+      "step_caption": "Adjust pad placement for patients with a pacemaker and account for other specific conditions.",
+      "step_caption_start": "05:15",
+      "step_caption_end": "05:36"
+    },
+    {
+      "step_caption": "Select the appropriate AED pads for adults, children, or infants.",
+      "step_caption_start": "05:36",
+      "step_caption_end": "05:44"
+    },
+    {
+      "step_caption": "Coordinate with a second rescuer to clear the patient before shocking.",
+      "step_caption_start": "05:44",
+      "step_caption_end": "05:50"
+    }
+  ],
+  "video_length": 420
+}

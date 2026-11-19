@@ -1,0 +1,27 @@
+{
+  "sample_id": 1661,
+  "question": "How to get ankle sprain pain relief by stretching the toes?",
+  "video_id": "PY10ABRN79c",
+  "segment_start": "08:20",
+  "segment_end": "09:28",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit and cross the injured leg over the other knee to bring the foot within reach of the hands.",
+      "step_caption_start": "08:20",
+      "step_caption_end": "08:43"
+    },
+    {
+      "step_caption": "Grasp the toes and stretch them upward to stretch the sole of the foot.",
+      "step_caption_start": "08:43",
+      "step_caption_end": "08:50"
+    },
+    {
+      "step_caption": "Pull at the heel while drawing the toes up into dorsiflexion and hold the stretch.",
+      "step_caption_start": "08:50",
+      "step_caption_end": "09:28"
+    }
+  ],
+  "video_length": 705
+}

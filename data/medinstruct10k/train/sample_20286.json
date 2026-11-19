@@ -1,0 +1,25 @@
+{
+  "sample_id": 20286,
+  "video_id": "_pZumbBhIEw",
+  "question": "how to assess a person's condition?",
+  "segment_start": "05:01",
+  "segment_end": "05:30",
+  "steps_list": [
+    {
+      "step_caption": "Examine the head and chest for deformities, open wounds, tenderness, and swelling.",
+      "step_caption_start": "05:01",
+      "step_caption_end": "05:09"
+    },
+    {
+      "step_caption": "Check the arms, legs, feet, and hands for injuries, treating them as they are found.",
+      "step_caption_start": "05:09",
+      "step_caption_end": "05:17"
+    },
+    {
+      "step_caption": "If conscious, gather information using the SAMPLE acronym, cover with a blanket, and stay with the person.",
+      "step_caption_start": "05:17",
+      "step_caption_end": "05:30"
+    }
+  ],
+  "video_length": 346
+}

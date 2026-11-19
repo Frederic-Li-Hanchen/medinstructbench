@@ -1,0 +1,25 @@
+{
+  "sample_id": 61061,
+  "video_id": "HtKKqrFvibw",
+  "question": "how to fix a cut with super glue?",
+  "segment_start": "00:01",
+  "segment_end": "01:44",
+  "steps_list": [
+    {
+      "step_caption": "Get out an alcohol wipe and open it up.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Clean off the cut with the wipe.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Squeeze super glue over the cut and spread it around to seal.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 103
+}

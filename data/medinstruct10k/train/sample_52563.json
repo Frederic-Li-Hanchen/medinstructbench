@@ -1,0 +1,40 @@
+{
+  "sample_id": 52563,
+  "video_id": "bLsa-TjOxYk",
+  "question": "how to clean a hearing aid?",
+  "segment_start": "00:26",
+  "segment_end": "02:48",
+  "steps_list": [
+    {
+      "step_caption": "Open the battery door and remove the battery.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Wipe the outside of the hearing aid with a paper towel or tissue.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Brush the microphone area with a toothbrush and inspect the contacts.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Wipe the earmold with a paper towel.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Brush the earmold with a toothbrush to remove debris.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Use the provided tool to extract stubborn debris from the earmold.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:48"
+    }
+  ],
+  "video_length": 167
+}

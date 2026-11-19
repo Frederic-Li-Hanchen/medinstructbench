@@ -1,0 +1,35 @@
+{
+  "sample_id": 66168,
+  "video_id": "QFayyCIMO-c",
+  "question": "how to sterilize instruments before using them?",
+  "segment_start": "01:39",
+  "segment_end": "03:00",
+  "steps_list": [
+    {
+      "step_caption": "Place the indicator in the instruments, close the lid and place the cassette in the autoclave.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Place the instrument with the handles towards the closed side into the pouch.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Place the sterilization indicator so that it is visualized through the clear side.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Pull the adhesive strip cover off and fold down the flap sealing the pouch.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Place the pouch in the cassette to be sterilized.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:00"
+    }
+  ],
+  "video_length": 391
+}

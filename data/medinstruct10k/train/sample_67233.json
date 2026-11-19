@@ -1,0 +1,25 @@
+{
+  "sample_id": 67233,
+  "video_id": "MWOGI2mXuG4",
+  "question": "how to perform chest compressions?",
+  "segment_start": "02:30",
+  "segment_end": "04:03",
+  "steps_list": [
+    {
+      "step_caption": "Provide 30 chest compressions",
+      "step_caption_start": "02:30",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Provide two rescue breaths",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Continue 30 chest compressions to 2 rescue breaths",
+      "step_caption_start": "03:51",
+      "step_caption_end": "04:03"
+    }
+  ],
+  "video_length": 246
+}

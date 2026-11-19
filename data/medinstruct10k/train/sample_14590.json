@@ -1,0 +1,35 @@
+{
+  "sample_id": 14590,
+  "video_id": "0-8NcpqW9cI",
+  "question": "how to collect urine from a foley calf?",
+  "segment_start": "00:50",
+  "segment_end": "01:57",
+  "steps_list": [
+    {
+      "step_caption": "Insert a syringe into the catheter port and draw back the desired amount of urine.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Remove the syringe from the port and unclamp the catheter tube.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Open a sterile specimen container and inject the collected urine into it.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Secure the needle's safety cap, seal the specimen container, and prepare the sample for the lab.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Adjust the patient's covers in preparation for removing the Foley catheter.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:57"
+    }
+  ],
+  "video_length": 188
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 1718,
+  "question": "How should you do quadruped push up with chin tucks for postural stabilizers?",
+  "video_id": "E_FQEVq3mgQ",
+  "segment_start": "03:24",
+  "segment_end": "04:23",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get into an all-fours (quadruped) position.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:40"
+    },
+    {
+      "step_caption": "Tuck the chin to bring the head into a neutral position.",
+      "step_caption_start": "03:40",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Holding the chin tuck, push up to round the shoulder blades around the rib cage, then lower and squeeze the shoulder blades together.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "04:23"
+    }
+  ],
+  "video_length": 420
+}

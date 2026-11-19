@@ -1,0 +1,75 @@
+{
+  "sample_id": 54406,
+  "video_id": "nAFQDMBnDs4",
+  "question": "how to insert a foley catheter?",
+  "segment_start": "02:59",
+  "segment_end": "09:27",
+  "steps_list": [
+    {
+      "step_caption": "Provide privacy, place the patient in the dorsal recumbent position with the knees bent, and open the Foley catheter.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Don sterile gloves.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:43"
+    },
+    {
+      "step_caption": "Test the balloon with a syringe.",
+      "step_caption_start": "03:43",
+      "step_caption_end": "04:12"
+    },
+    {
+      "step_caption": "Place the drape under the patient.",
+      "step_caption_start": "04:12",
+      "step_caption_end": "04:42"
+    },
+    {
+      "step_caption": "Apply the lubricant onto the sterile drape.",
+      "step_caption_start": "04:42",
+      "step_caption_end": "05:05"
+    },
+    {
+      "step_caption": "Place the fenestrated drape over the patient's perineal area.",
+      "step_caption_start": "05:05",
+      "step_caption_end": "05:13"
+    },
+    {
+      "step_caption": "Clean the patient.",
+      "step_caption_start": "05:13",
+      "step_caption_end": "05:58"
+    },
+    {
+      "step_caption": "Insert the Foley catheter.",
+      "step_caption_start": "05:58",
+      "step_caption_end": "06:37"
+    },
+    {
+      "step_caption": "Inflate the balloon with the syringe.",
+      "step_caption_start": "06:37",
+      "step_caption_end": "07:05"
+    },
+    {
+      "step_caption": "Connect the drainage tube and attach the drainage bag onto the bedframe.",
+      "step_caption_start": "07:05",
+      "step_caption_end": "07:31"
+    },
+    {
+      "step_caption": "Check the patient's wristband, don gloves, and monitor the amount and color of drainage.",
+      "step_caption_start": "07:31",
+      "step_caption_end": "08:22"
+    },
+    {
+      "step_caption": "Deflate the balloon with the syringe.",
+      "step_caption_start": "08:22",
+      "step_caption_end": "08:58"
+    },
+    {
+      "step_caption": "Remove the Foley catheter.",
+      "step_caption_start": "08:58",
+      "step_caption_end": "09:27"
+    }
+  ],
+  "video_length": 570
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 2206,
+  "question": "How to pad the heel to prevent heel rubbing or blisters?",
+  "video_id": "HCfS1qQVSb4",
+  "segment_start": "04:30",
+  "segment_end": "05:00",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Apply a gel pad to the heel to prevent rubbing in dress shoes.",
+      "step_caption_start": "04:30",
+      "step_caption_end": "04:42"
+    },
+    {
+      "step_caption": "Peel off the backing and stick an adhesive heel pad inside the back of the shoe.",
+      "step_caption_start": "04:42",
+      "step_caption_end": "05:00"
+    }
+  ],
+  "video_length": 588
+}

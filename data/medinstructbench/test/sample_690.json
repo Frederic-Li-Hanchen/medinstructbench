@@ -1,0 +1,22 @@
+{
+  "sample_id": 690,
+  "question": "How to place ear splintz assembly against user?",
+  "video_id": "mbM-G6OJdwg",
+  "segment_start": "00:07",
+  "segment_end": "00:22",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Place the Ear Splintz assembly against the user's head behind the ear.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:11"
+    },
+    {
+      "step_caption": "Adjust the Ear Splintz assembly so the ear lies within the enclosing points.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:22"
+    }
+  ],
+  "video_length": 185
+}

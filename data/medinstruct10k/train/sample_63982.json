@@ -1,0 +1,30 @@
+{
+  "sample_id": 63982,
+  "video_id": "3U79yRLzJwQ",
+  "question": "how to apply a shock to the heart?",
+  "segment_start": "03:09",
+  "segment_end": "03:38",
+  "steps_list": [
+    {
+      "step_caption": "Apply the pads to the patient's chest",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Analyze the patient's heart rhythm",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:22"
+    },
+    {
+      "step_caption": "Perform chest compressions while analyzing",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:27"
+    },
+    {
+      "step_caption": "Deliver a shock to the patient's heart",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:38"
+    }
+  ],
+  "video_length": 323
+}

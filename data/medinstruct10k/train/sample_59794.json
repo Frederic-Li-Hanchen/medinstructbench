@@ -1,0 +1,30 @@
+{
+  "sample_id": 59794,
+  "video_id": "WXqadBhFMY4",
+  "question": "how to measure joint range of motion using a goniometer?",
+  "segment_start": "00:45",
+  "segment_end": "01:24",
+  "steps_list": [
+    {
+      "step_caption": "Place the stationary arm of the goniometer at the starting position of the joint.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Position the movable arm of the goniometer at the end point of the joint's motion.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Identify the zero reference mark on the goniometer's dial.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Read the degrees indicated by the line on the movable arm to determine the range of motion.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:24"
+    }
+  ],
+  "video_length": 85
+}

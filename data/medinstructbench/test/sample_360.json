@@ -1,0 +1,37 @@
+{
+  "sample_id": 360,
+  "question": "How to assess the anatomical landmarks in a baby to identify the position for CPR in case of choking or unconscious?",
+  "video_id": "rXAF6ys3U6o",
+  "segment_start": "01:12",
+  "segment_end": "02:35",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Open the baby's onesie to expose the chest and identify the mid-nipple line.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Place two fingers on the center of the chest on the sternum, just below the mid-nipple line, to compress one-third of the chest depth at 100\u2013120 per minute.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Locate the brachial artery on the inner upper arm between the biceps and triceps to check the pulse.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Place a firm support under the baby's shoulder blades to keep the head in the sniffing position.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "For circumferential compressions, encircle the baby's chest with both hands and place the thumbs on the sternum.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:35"
+    }
+  ],
+  "video_length": 218
+}

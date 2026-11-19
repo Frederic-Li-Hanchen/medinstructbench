@@ -1,0 +1,32 @@
+{
+  "sample_id": 2240,
+  "question": "How to extend and flex the wrist for wrist pain relief?",
+  "video_id": "cOcRxCzVzYA",
+  "segment_start": "05:05",
+  "segment_end": "06:12",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Extend and flex the wrist, slowly working it back and forth without pushing into pain.",
+      "step_caption_start": "05:05",
+      "step_caption_end": "05:35"
+    },
+    {
+      "step_caption": "Apply gentle overpressure with the other hand at the end of each wrist movement, as long as pain does not increase.",
+      "step_caption_start": "05:35",
+      "step_caption_end": "05:46"
+    },
+    {
+      "step_caption": "Support the forearm on the edge of a table and apply pressure on and off to the wrist.",
+      "step_caption_start": "05:46",
+      "step_caption_end": "06:05"
+    },
+    {
+      "step_caption": "Stretch and work the fingers as well.",
+      "step_caption_start": "06:05",
+      "step_caption_end": "06:12"
+    }
+  ],
+  "video_length": 615
+}

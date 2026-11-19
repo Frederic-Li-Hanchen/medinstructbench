@@ -1,0 +1,25 @@
+{
+  "sample_id": 20032,
+  "video_id": "n2mHlu0aL-Y",
+  "question": "how to prepare a well-ventilated workspace for using adhesives on a medical training model",
+  "segment_start": "01:00",
+  "segment_end": "01:24",
+  "steps_list": [
+    {
+      "step_caption": "Review the safety warnings and read the instructions on the adhesive package.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Prepare a work area in a well-ventilated space by covering it with newspaper.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Remove the skin and foam assembly from the training model.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:24"
+    }
+  ],
+  "video_length": 333
+}

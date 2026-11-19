@@ -1,0 +1,22 @@
+{
+  "sample_id": 1822,
+  "question": "How to do an exercise using a tennis ball to loosen up tightness around the ribs?",
+  "video_id": "Ji30UiIW6rs",
+  "segment_start": "04:57",
+  "segment_end": "05:02",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Position the tennis ball between two ribs, pressing your back against the wall.",
+      "step_caption_start": "04:57",
+      "step_caption_end": "04:58"
+    },
+    {
+      "step_caption": "Bend and straighten your knees to roll the ball against the wall and loosen the area.",
+      "step_caption_start": "04:58",
+      "step_caption_end": "05:02"
+    }
+  ],
+  "video_length": 602
+}

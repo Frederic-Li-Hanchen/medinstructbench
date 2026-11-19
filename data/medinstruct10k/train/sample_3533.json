@@ -1,0 +1,25 @@
+{
+  "sample_id": 3533,
+  "video_id": "UStVTCrC3O8",
+  "question": "how to perform shoulder cross, levator scapulae, and door stretches to fix a stiff neck?",
+  "segment_start": "00:51",
+  "segment_end": "02:43",
+  "steps_list": [
+    {
+      "step_caption": "Perform a shoulder cross stretch",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Perform a levator scapulae stretch",
+      "step_caption_start": "01:22",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Perform a door stretch",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:43"
+    }
+  ],
+  "video_length": 221
+}

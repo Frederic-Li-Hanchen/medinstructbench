@@ -1,0 +1,20 @@
+{
+  "sample_id": 12168,
+  "video_id": "Tqf6QI3ZWwk",
+  "question": "how to check the readiness status on an AED trainer?",
+  "segment_start": "00:17",
+  "segment_end": "00:25",
+  "steps_list": [
+    {
+      "step_caption": "Locate the status window on the AED trainer.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:20"
+    },
+    {
+      "step_caption": "Check the readiness display for the \"OK\" symbol and battery bars.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:25"
+    }
+  ],
+  "video_length": 223
+}

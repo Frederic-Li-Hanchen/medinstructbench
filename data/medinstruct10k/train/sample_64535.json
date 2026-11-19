@@ -1,0 +1,30 @@
+{
+  "sample_id": 64535,
+  "video_id": "z6KY0Sw3p6o",
+  "question": "how to make mint honey and mint-infused honey?",
+  "segment_start": "00:55",
+  "segment_end": "02:44",
+  "steps_list": [
+    {
+      "step_caption": "Place mint leaves in a jar",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Fill the jar halfway with mint leaves",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Add honey",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Mix the honey and mint leaves",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:44"
+    }
+  ],
+  "video_length": 284
+}

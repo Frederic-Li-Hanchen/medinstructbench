@@ -1,0 +1,27 @@
+{
+  "sample_id": 2810,
+  "question": "How to self-diagnose shoulder pain from the brachial plexus with the Roos test?",
+  "video_id": "4h3V6F4Rl_k",
+  "segment_start": "01:45",
+  "segment_end": "03:01",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Raise both arms with shoulders abducted to 90 degrees and elbows bent to 90 degrees to start the Roos test.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Pull both arms back slightly.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Open and close your hands repeatedly for three minutes while watching for arm heaviness, weakness, numbness or tingling.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "03:01"
+    }
+  ],
+  "video_length": 405
+}

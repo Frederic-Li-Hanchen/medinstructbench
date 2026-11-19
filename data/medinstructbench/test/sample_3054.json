@@ -1,0 +1,57 @@
+{
+  "sample_id": 3054,
+  "question": "How to do manual defibrillation using external paddles?",
+  "video_id": "Dubih8EzBJQ",
+  "segment_start": "00:28",
+  "segment_end": "01:36",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Assess the patient and determine that defibrillation is necessary.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Connect the paddles cable to the defibrillator.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Apply the paddles to the patient's bare chest.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Set the therapy knob to the desired energy level.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Press the charge button on the paddle.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Ensure no one is touching the patient or connected equipment.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Press the shock buttons on both paddles simultaneously.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Confirm a stable heart rhythm on the monitor.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Return the therapy knob to Monitor.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:36"
+    }
+  ],
+  "video_length": 105
+}

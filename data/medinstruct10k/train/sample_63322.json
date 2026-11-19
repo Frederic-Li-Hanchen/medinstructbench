@@ -1,0 +1,40 @@
+{
+  "sample_id": 63322,
+  "video_id": "0aV9NS0ogiM",
+  "question": "how to treat a child who is unresponsive?",
+  "segment_start": "00:07",
+  "segment_end": "01:17",
+  "steps_list": [
+    {
+      "step_caption": "Call for help and ask someone to bring an AED.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "If you are alone, start CPR for one minute before calling for help.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Open the airway by tilting their head back and lifting their chin.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Pick out any visible obstructions from their mouth.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Pinch their nose to allow their mouth to fall open.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Make a seal around their mouth and give a rescue breath.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:17"
+    }
+  ],
+  "video_length": 262
+}

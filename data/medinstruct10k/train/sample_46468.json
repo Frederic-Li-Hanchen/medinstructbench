@@ -1,0 +1,55 @@
+{
+  "sample_id": 46468,
+  "video_id": "F9Plwf6HsDs",
+  "question": "how to use a high hastie tourniquet?",
+  "segment_start": "00:34",
+  "segment_end": "04:58",
+  "steps_list": [
+    {
+      "step_caption": "Detach the buckle of the tourniquet",
+      "step_caption_start": "00:34",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Slide the tourniquet under the natural point of the knee",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Attach the buckle",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Apply tension and secure the slack",
+      "step_caption_start": "02:15",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Remove the slack of the tourniquet",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:40"
+    },
+    {
+      "step_caption": "Take off the tourniquet and place it up the leg",
+      "step_caption_start": "03:40",
+      "step_caption_end": "04:00"
+    },
+    {
+      "step_caption": "Attach the buckle",
+      "step_caption_start": "04:00",
+      "step_caption_end": "04:21"
+    },
+    {
+      "step_caption": "Take out the slack of the tourniquet",
+      "step_caption_start": "04:21",
+      "step_caption_end": "04:34"
+    },
+    {
+      "step_caption": "Crank down the windlass until the bleeding stops and lock the windlass",
+      "step_caption_start": "04:34",
+      "step_caption_end": "04:58"
+    }
+  ],
+  "video_length": 333
+}

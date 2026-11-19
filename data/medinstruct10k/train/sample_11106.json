@@ -1,0 +1,30 @@
+{
+  "sample_id": 11106,
+  "video_id": "pi-gX5P4GAo",
+  "question": "how to tape the foot to treat plantar fasciitis?",
+  "segment_start": "00:19",
+  "segment_end": "02:24",
+  "steps_list": [
+    {
+      "step_caption": "Apply a strip of tape horizontally across the back of the heel from one ankle bone to the other.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Place a piece of tape diagonally across the bottom of the heel and around the front of the ankle.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Apply another piece of tape diagonally from the opposite side to form a crisscross pattern over the front of the ankle.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Wrap a final piece of tape circumferentially around the midfoot to support the arch.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "02:24"
+    }
+  ],
+  "video_length": 238
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 27732,
+  "video_id": "CYeGdqH9trM",
+  "question": "how to check for breathing and perform chest compressions in adult CPR?",
+  "segment_start": "01:31",
+  "segment_end": "03:05",
+  "steps_list": [
+    {
+      "step_caption": "Check for normal breathing for up to 10 seconds by getting close to the victim to listen, feel for air, and watch for chest rise.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Call 911 or direct a bystander to call for emergency help if the victim is unresponsive and not breathing.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Prepare for chest compressions by interlacing your hands and keeping your fingers lifted to avoid digging your nails into the chest.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Position the heel of your hand in the center of the victim's chest with your arms straight and your shoulders directly above them.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions, pressing down at a depth of at least two inches.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:05"
+    }
+  ],
+  "video_length": 300
+}

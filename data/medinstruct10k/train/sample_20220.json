@@ -1,0 +1,25 @@
+{
+  "sample_id": 20220,
+  "video_id": "7kv3YZNpo8Q",
+  "question": "how to perform cpr with an ambu bag?",
+  "segment_start": "00:00",
+  "segment_end": "01:07",
+  "steps_list": [
+    {
+      "step_caption": "Stabilize the victim's head between your knees, then place the pointed end of the mask over their nose and the rounded end over their chin.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Hold the mouthpiece stem with your thumb and first finger, and pull the mask and the victim's chin with your other three fingers.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Push down on the bag to give two breaths, allowing for chest rise.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:07"
+    }
+  ],
+  "video_length": 66
+}

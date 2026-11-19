@@ -1,0 +1,35 @@
+{
+  "sample_id": 70793,
+  "video_id": "PQIlVvd9H8Y",
+  "question": "how to cool a burn?",
+  "segment_start": "02:31",
+  "segment_end": "03:45",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the child in something warm to prevent shock.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Cool the burn under running water.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Avoid rolling up the clothing to cool the burn.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Remove the clothing completely to check for other burns.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Identify serious burns to the hands, feet, genitals, or airway.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:45"
+    }
+  ],
+  "video_length": 462
+}

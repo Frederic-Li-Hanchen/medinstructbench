@@ -1,0 +1,25 @@
+{
+  "sample_id": 56267,
+  "video_id": "Dvl9-BuDXCQ",
+  "question": "how to measure wrist pronation using a goniometer?",
+  "segment_start": "01:04",
+  "segment_end": "02:26",
+  "steps_list": [
+    {
+      "step_caption": "Place the goniometer on the dorsal side of the forearm, proximal to the styloid process.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Have the patient turn their palm down and lay the goniometer flat across the dorsal side of the forearm.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Alternatively, have the patient hold a pen or make a thumbs up to measure pronation.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:26"
+    }
+  ],
+  "video_length": 157
+}

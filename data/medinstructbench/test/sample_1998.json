@@ -1,0 +1,42 @@
+{
+  "sample_id": 1998,
+  "question": "How to conduct a faster version of the modified Allen test to find out if the blood flow to your hand is normal.",
+  "video_id": "MTqUG4TUeIo",
+  "segment_start": "01:14",
+  "segment_end": "01:37",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Compress one of the wrist arteries with your fingers.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Have the patient clench a fist for several seconds.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Have the patient open the hand and check for flushing of the palm.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Compress the other wrist artery.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Have the patient clench a fist again for several seconds.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Have the patient open the hand and check the palm for flushing.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:37"
+    }
+  ],
+  "video_length": 112
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 6940,
+  "video_id": "C5XyyuC2mFs",
+  "question": "how to use the mabus cosmo comp nebulizer?",
+  "segment_start": "00:00",
+  "segment_end": "01:25",
+  "steps_list": [
+    {
+      "step_caption": "Replace the air filter",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Place the nebulizer on a flat surface and plug it in",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Add prescribed medication to the nebulizer",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Attach the air tube and mouthpiece",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Turn on the nebulizer and begin treatment",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:25"
+    }
+  ],
+  "video_length": 101
+}

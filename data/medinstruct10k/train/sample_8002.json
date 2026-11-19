@@ -1,0 +1,30 @@
+{
+  "sample_id": 8002,
+  "video_id": "KtFiMMl6laU",
+  "question": "how to walk with the crutches?",
+  "segment_start": "02:52",
+  "segment_end": "03:30",
+  "steps_list": [
+    {
+      "step_caption": "Lean forward and place the crutches in front of the body",
+      "step_caption_start": "02:52",
+      "step_caption_end": "03:03"
+    },
+    {
+      "step_caption": "Rest the body weight on the crutch handles while keeping the injured leg off the ground",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Swing forward between the crutches and place the non-injured leg on the ground",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:20"
+    },
+    {
+      "step_caption": "Move the crutches ahead in preparation for the next step",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:30"
+    }
+  ],
+  "video_length": 407
+}

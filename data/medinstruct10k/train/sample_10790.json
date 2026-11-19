@@ -1,0 +1,30 @@
+{
+  "sample_id": 10790,
+  "video_id": "mP4CXCP3c-s",
+  "question": "how to put on a pulley back brace?",
+  "segment_start": "00:50",
+  "segment_end": "02:12",
+  "steps_list": [
+    {
+      "step_caption": "Position the back brace behind your back.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Wrap and fasten the front panels of the brace.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Pull the thumb loops outward to tighten the pulley system.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Secure the thumb loops to the front of the brace.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:12"
+    }
+  ],
+  "video_length": 239
+}

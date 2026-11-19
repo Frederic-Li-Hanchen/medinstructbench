@@ -1,0 +1,57 @@
+{
+  "sample_id": 652,
+  "question": "How to properly administer ear drops?",
+  "video_id": "H-y_RZqdSzA",
+  "segment_start": "00:15",
+  "segment_end": "00:40",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Pull the outer ear back to straighten the ear canal.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Instill a drop into the ear canal while holding the ear back.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Press on the tragus to push the drop into the ear canal.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Instill another drop into the ear canal.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Press on the tragus again to push the drop in.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Instill another drop into the ear canal.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Press on the tragus again to push the drop in.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Instill another drop into the ear canal.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Press on the tragus after this drop as well.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:40"
+    }
+  ],
+  "video_length": 148
+}

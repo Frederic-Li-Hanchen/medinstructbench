@@ -1,0 +1,35 @@
+{
+  "sample_id": 60936,
+  "video_id": "lWh-Uo99dhs",
+  "question": "how to perform chest compressions?",
+  "segment_start": "00:29",
+  "segment_end": "02:49",
+  "steps_list": [
+    {
+      "step_caption": "Locate the bottom half of the chest.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Interlock your hands and lock your elbows.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Keep your back straight and position yourself directly over the patient.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Perform 30 compressions at a depth of 5-6 cm and a rate of 100 per minute.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Place a mask correctly over the patient's nose and mouth to provide breaths.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:49"
+    }
+  ],
+  "video_length": 588
+}

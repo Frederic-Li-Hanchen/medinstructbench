@@ -1,0 +1,35 @@
+{
+  "sample_id": 60668,
+  "video_id": "SliQWGrBPkE",
+  "question": "how to set up an inline nebulizer",
+  "segment_start": "01:49",
+  "segment_end": "03:53",
+  "steps_list": [
+    {
+      "step_caption": "Assemble the T-adapter, blue extender tube, and 90-degree elbow.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Prepare the nebulizer cup with medication and connect the oxygen tubing.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Attach the T-adapter to the nebulizer cup and connect the 90-degree elbow to the endotracheal tube.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Connect the bag valve mask to the T-adapter and keep the nebulizer cup upright while bagging.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Disconnect the tubing at the capnography to suction the endotracheal tube if necessary, then reconnect and resume bagging.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:53"
+    }
+  ],
+  "video_length": 248
+}

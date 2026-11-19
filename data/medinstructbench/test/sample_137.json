@@ -1,0 +1,22 @@
+{
+  "sample_id": 137,
+  "question": "How to stretch the quadricep muscles to prevent arthritis?",
+  "video_id": "P9AstEWm3vo",
+  "segment_start": "03:17",
+  "segment_end": "03:42",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Lie down on your stomach on the floor.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Bend both knees and pull the heels toward the hips, holding the stretch for 30 counts.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:42"
+    }
+  ],
+  "video_length": 627
+}

@@ -1,0 +1,52 @@
+{
+  "sample_id": 2688,
+  "question": "How to put on the tourniquet?",
+  "video_id": "XxUsZad6dvM",
+  "segment_start": "02:20",
+  "segment_end": "03:49",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Choose the tourniquet site on a single-bone segment of the limb, close to the joint and above the wound.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Wrap the folded broad arm bandage around the upper arm.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Tie the bandage in a tight knot.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Place a windlass, such as tough-cut scissors, on top of the knot.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Tie the bandage ends in a knot over the windlass.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Twist the windlass as hard as possible to stop the bleeding.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Wrap a second triangular bandage around the arm and windlass to secure it.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Knot the second bandage firmly so the tourniquet stays tight, even if it causes the casualty pain.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:49"
+    }
+  ],
+  "video_length": 266
+}

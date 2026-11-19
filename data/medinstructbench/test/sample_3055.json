@@ -1,0 +1,42 @@
+{
+  "sample_id": 3055,
+  "question": "How to perform a standing quadricep stretch for pain relief?",
+  "video_id": "r21kAatSVqc",
+  "segment_start": "00:26",
+  "segment_end": "04:43",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Holding a chair for balance, grab one foot and pull the heel toward your buttock with the thigh pointing straight down, and hold for 30 seconds.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Grab the other foot and stretch that quadriceps for 30 seconds, keeping the upper body upright.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Stretch the first leg's quadriceps again for 30 seconds, pulling the knee back slightly to include the hip flexors.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Stretch the other leg's quadriceps again for 30 seconds.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Perform the third 30-second quadriceps stretch on the first leg.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "04:11"
+    },
+    {
+      "step_caption": "Perform the third 30-second quadriceps stretch on the other leg.",
+      "step_caption_start": "04:11",
+      "step_caption_end": "04:43"
+    }
+  ],
+  "video_length": 310
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 28913,
+  "video_id": "B0aJrUCxmrs",
+  "question": "how to make a scented heating pad?",
+  "segment_start": "00:00",
+  "segment_end": "02:53",
+  "steps_list": [
+    {
+      "step_caption": "Gather the required materials such as fabric, measuring cup, essential oils, and filling.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Cut and sew the fabric to create a pouch, then turn it right side out.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Add scented essential oil to the filling material in a bag and mix thoroughly.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Use a measuring cup to fill the fabric pouch with the scented mixture.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Fold the open edges of the fabric inward and sew the pouch closed.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:53"
+    }
+  ],
+  "video_length": 173
+}

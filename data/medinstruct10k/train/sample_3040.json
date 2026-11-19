@@ -1,0 +1,20 @@
+{
+  "sample_id": 3040,
+  "video_id": "PearAhgBeuo",
+  "question": "how to clean the wound with saline solution?",
+  "segment_start": "00:46",
+  "segment_end": "01:09",
+  "steps_list": [
+    {
+      "step_caption": "Twist the top off the saline bullet and use the solution to wet a gauze pad.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Gently dab the wound in circles with the wet gauze, starting from the center and moving outwards, ensuring any draining liquid is cleaned away.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:09"
+    }
+  ],
+  "video_length": 105
+}

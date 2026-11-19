@@ -1,0 +1,40 @@
+{
+  "sample_id": 21959,
+  "video_id": "CQVg8Tv5yQ0",
+  "question": "how to inject insulin into the body?",
+  "segment_start": "02:39",
+  "segment_end": "03:07",
+  "steps_list": [
+    {
+      "step_caption": "Pinch the skin.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Push the needle into the skin and push the plunger down.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Keep holding the needle in the skin and count to 10.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Remove the needle and release the pinch.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Put the syringe into a sharps container.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Press the injection site with a tissue.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:07"
+    }
+  ],
+  "video_length": 206
+}

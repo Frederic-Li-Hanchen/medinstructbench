@@ -1,0 +1,22 @@
+{
+  "sample_id": 1693,
+  "question": "How to place a person after giving the person a glucagon injection?",
+  "video_id": "ZUlx6F63gj0",
+  "segment_start": "01:49",
+  "segment_end": "01:58",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Remove the glucagon syringe from the abdomen after the injection.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Turn the person onto their side.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "01:58"
+    }
+  ],
+  "video_length": 193
+}

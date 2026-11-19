@@ -1,0 +1,22 @@
+{
+  "sample_id": 1263,
+  "question": "How to keep the weight close to the body while doing squat?",
+  "video_id": "Xu6OUXMgKQQ",
+  "segment_start": "02:57",
+  "segment_end": "03:16",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Hold the kettlebell close to your chest, keeping the weight near your center of mass.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:03"
+    },
+    {
+      "step_caption": "Perform goblet squats with relaxed shoulders, sitting back onto your hips without shifting forward.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:16"
+    }
+  ],
+  "video_length": 893
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 475,
+  "question": "How to perform core diagonals exercise after ACL reconstruction surgery?",
+  "video_id": "ZWu9MSC6WMw",
+  "segment_start": "11:43",
+  "segment_end": "12:13",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "With your core engaged, move a ball diagonally from overhead at one shoulder down to the opposite hip, repeating on the same side.",
+      "step_caption_start": "11:43",
+      "step_caption_end": "12:00"
+    },
+    {
+      "step_caption": "Switch sides and perform the diagonals from the opposite shoulder down to the opposite hip.",
+      "step_caption_start": "12:00",
+      "step_caption_end": "12:07"
+    },
+    {
+      "step_caption": "Perform a prone body bridge (forearm plank) as the first of the four body bridge positions.",
+      "step_caption_start": "12:07",
+      "step_caption_end": "12:13"
+    }
+  ],
+  "video_length": 782
+}

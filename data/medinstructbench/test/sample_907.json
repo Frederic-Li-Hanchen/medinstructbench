@@ -1,0 +1,32 @@
+{
+  "sample_id": 907,
+  "question": "How to heal scraped skin on a nose?",
+  "video_id": "rFH9InxtzhU",
+  "segment_start": "00:54",
+  "segment_end": "01:29",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Cover the scraped area completely with a Band-Aid.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Take a wheat germ oil capsule from the bottle.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Poke a hole in the wheat germ oil capsule with a knife or scissors.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Apply the wheat germ oil directly to the scraped skin on the nose.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:29"
+    }
+  ],
+  "video_length": 106
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 55802,
+  "video_id": "L3Ei6s7vSo0",
+  "question": "how to splint a separated or dislocated shoulder?",
+  "segment_start": "00:00",
+  "segment_end": "02:55",
+  "steps_list": [
+    {
+      "step_caption": "Instruct the patient to hold their injured arm across their chest and unfold a triangular bandage into a large triangle.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Position the peak of the bandage at the patient's elbow, drape one end over their uninjured shoulder, and bring the other end under the injured arm.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Bring the end under the injured arm around the patient's back and tie it to the other end behind their neck.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Twist the excess fabric of the bandage at the elbow and secure it with a safety pin.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Fold a second triangular bandage into a narrow band, wrap it around the patient's torso and over the injured arm, and tie it securely in the back.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Apply an ice pack to the injured shoulder and have the patient hold it in place with their uninjured hand.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:55"
+    }
+  ],
+  "video_length": 174
+}

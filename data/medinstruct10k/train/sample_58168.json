@@ -1,0 +1,30 @@
+{
+  "sample_id": 58168,
+  "video_id": "tPH8GtW-BVw",
+  "question": "how to position and instruct a patient for measuring wrist extension range of motion?",
+  "segment_start": "05:09",
+  "segment_end": "06:25",
+  "steps_list": [
+    {
+      "step_caption": "Have the patient place their elbow on the testing table.",
+      "step_caption_start": "05:09",
+      "step_caption_end": "05:16"
+    },
+    {
+      "step_caption": "Adjust the patient's elbow to a 90-degree flexion angle with the wrist in a neutral position.",
+      "step_caption_start": "05:16",
+      "step_caption_end": "05:28"
+    },
+    {
+      "step_caption": "Instruct the patient to extend their hand toward the elbow joint to demonstrate the motion.",
+      "step_caption_start": "05:28",
+      "step_caption_end": "05:40"
+    },
+    {
+      "step_caption": "Advise the patient to keep their fingers relaxed and explain the expected stretching and pressure sensations during the movement.",
+      "step_caption_start": "05:40",
+      "step_caption_end": "06:25"
+    }
+  ],
+  "video_length": 581
+}

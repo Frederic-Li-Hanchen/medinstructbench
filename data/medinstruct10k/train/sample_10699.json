@@ -1,0 +1,35 @@
+{
+  "sample_id": 10699,
+  "video_id": "pwHtqPlWHQw",
+  "question": "how to put a foot in a cast?",
+  "segment_start": "02:55",
+  "segment_end": "03:36",
+  "steps_list": [
+    {
+      "step_caption": "Place the stockinette on the patient's foot.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Raise the chair and place the foot on the casting stand.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Adjust the stand to maintain a 90 degree angle.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Place chucks on the chair and under the foot.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Place all supplies and a basin of water at the foot.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:36"
+    }
+  ],
+  "video_length": 215
+}

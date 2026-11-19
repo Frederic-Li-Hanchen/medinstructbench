@@ -1,0 +1,47 @@
+{
+  "sample_id": 2575,
+  "question": "How can i relieve shoulder pain with a table slide?",
+  "video_id": "Ggpvl0XagW4",
+  "segment_start": "01:52",
+  "segment_end": "03:40",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Set up at a flat, smooth surface such as a chair seat, table or countertop, kneeling or standing in front of it.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Place your arm out in front of you on the surface.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Turn your hand so the thumb points upward to open the shoulder joint.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Slide your arm forward along the surface as far as comfortable, then come back, repeating 5 to 10 times.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "03:03"
+    },
+    {
+      "step_caption": "Slide your arm out at about a 45-degree angle in scaption.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Turn your body completely to the side so the arm can slide out sideways on the surface.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Slide your arm out to the side in abduction until you feel tension, optionally holding 2 to 3 seconds, for 5 to 10 repetitions.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:40"
+    }
+  ],
+  "video_length": 513
+}

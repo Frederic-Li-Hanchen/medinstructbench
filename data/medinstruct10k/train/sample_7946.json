@@ -1,0 +1,35 @@
+{
+  "sample_id": 7946,
+  "video_id": "YJI_qsoDyC0",
+  "question": "how to use crutches",
+  "segment_start": "00:10",
+  "segment_end": "01:18",
+  "steps_list": [
+    {
+      "step_caption": "Fit crutches 1 to 2 inches below the armpits.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Position hand grips even with the top of the hip line.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Rest weight on hands with elbows slightly bent.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Walk with partial weight bearing using a two-point gait.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Walk with non-weight bearing using a three-point gait.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:18"
+    }
+  ],
+  "video_length": 178
+}

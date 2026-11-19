@@ -1,0 +1,32 @@
+{
+  "sample_id": 947,
+  "question": "How can I do active resistive stretching to get rid of neck pain?",
+  "video_id": "31O1RiYYWsk",
+  "segment_start": "02:30",
+  "segment_end": "03:01",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place your right hand on your head and press your right ear toward your right shoulder while resisting the movement with your hand.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Release the push and pull your right ear further down toward your right shoulder with your hand.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Push your head up against your hand again, resisting the movement.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "02:57"
+    },
+    {
+      "step_caption": "Relax completely and pull your ear further toward your shoulder.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:01"
+    }
+  ],
+  "video_length": 655
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 57229,
+  "video_id": "pr32HwDuqVc",
+  "question": "how to insert a contact lens",
+  "segment_start": "02:16",
+  "segment_end": "04:10",
+  "steps_list": [
+    {
+      "step_caption": "Hold the contact lens on your index finger.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Place the lens on your eye.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Clean the lens with saline solution if it falls.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Use a mirror to help place the lens on your eye.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Check that the lens is not inside out and try again.",
+      "step_caption_start": "03:23",
+      "step_caption_end": "04:10"
+    }
+  ],
+  "video_length": 407
+}

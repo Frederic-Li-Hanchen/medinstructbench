@@ -1,0 +1,55 @@
+{
+  "sample_id": 12939,
+  "video_id": "QQt1a-NqEPc",
+  "question": "how to administer medication through a gastrostomy tube",
+  "segment_start": "02:23",
+  "segment_end": "03:44",
+  "steps_list": [
+    {
+      "step_caption": "Fill the extension tubing with water using a syringe.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Remove the plunger from the syringe.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Open the gastrostomy access port and attach the extension tube.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Attach the syringe to the medication port on the extension tube.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Pour the prescribed medication into the syringe and allow it to flow through the tubing.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Pour the prescribed amount of water into the syringe and allow it to flow through the tubing.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Clamp the enteral tube and remove the syringe.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:26"
+    },
+    {
+      "step_caption": "Remove the extension tubing and replace the plug on the gastrostomy tube.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Wash the syringe and extension tubing with soap and warm water.",
+      "step_caption_start": "03:37",
+      "step_caption_end": "03:44"
+    }
+  ],
+  "video_length": 244
+}

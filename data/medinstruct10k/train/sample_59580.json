@@ -1,0 +1,30 @@
+{
+  "sample_id": 59580,
+  "video_id": "yNL6VjuA8fs",
+  "question": "how to make a rice sock?",
+  "segment_start": "00:21",
+  "segment_end": "01:24",
+  "steps_list": [
+    {
+      "step_caption": "Open the bag of rice.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Pour the rice into the sock.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Tie a knot at the top of the sock.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Heat the rice sock in the microwave.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:24"
+    }
+  ],
+  "video_length": 131
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 42263,
+  "video_id": "HzcrIGBGUyY",
+  "question": "how to turn on and use a syringe?",
+  "segment_start": "00:24",
+  "segment_end": "01:03",
+  "steps_list": [
+    {
+      "step_caption": "Slide the unit door down to turn it on.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Verify that the red indicator lights are illuminated.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Pull out the instrument panel.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Take out the combination air-water syringe.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Locate the air button on the two-way syringe.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:03"
+    }
+  ],
+  "video_length": 681
+}

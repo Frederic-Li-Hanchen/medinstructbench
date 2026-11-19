@@ -1,0 +1,30 @@
+{
+  "sample_id": 54462,
+  "video_id": "ls9qrlMNrE4",
+  "question": "how to use a tourniquet with a clamp?",
+  "segment_start": "00:16",
+  "segment_end": "02:18",
+  "steps_list": [
+    {
+      "step_caption": "Pull the clamp to release the webbing.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Tighten the screw on the clamp.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Lock the windlass into the triangles.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Position and apply the tourniquet to the arm.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:18"
+    }
+  ],
+  "video_length": 222
+}

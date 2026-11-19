@@ -1,0 +1,25 @@
+{
+  "sample_id": 15799,
+  "video_id": "TEJf2VFo0M0",
+  "question": "how to measure the shoulder extension range of motion?",
+  "segment_start": "00:00",
+  "segment_end": "00:51",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient prone with their head turned away, arm by their side, palm facing inward, and elbow slightly flexed.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Instruct the patient to lift their arm up off the bed as high as possible into extension.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Align the goniometer with the fulcrum at the greater tubercle, the stationary arm along the lateral midline of the thorax, and the moving arm aligned with the lateral epicondyle to read the measurement.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:51"
+    }
+  ],
+  "video_length": 50
+}

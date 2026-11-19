@@ -1,0 +1,40 @@
+{
+  "sample_id": 62008,
+  "video_id": "pRV_7c1u82E",
+  "question": "how to remove a foreign object from the eye?",
+  "segment_start": "04:51",
+  "segment_end": "10:24",
+  "steps_list": [
+    {
+      "step_caption": "Put drops in the eye",
+      "step_caption_start": "04:51",
+      "step_caption_end": "05:21"
+    },
+    {
+      "step_caption": "Examine the eye by pulling down the skin under the eye",
+      "step_caption_start": "05:21",
+      "step_caption_end": "06:22"
+    },
+    {
+      "step_caption": "Examine the eye with a flashlight",
+      "step_caption_start": "06:22",
+      "step_caption_end": "07:21"
+    },
+    {
+      "step_caption": "Lift the eyelid to find the foreign object",
+      "step_caption_start": "07:21",
+      "step_caption_end": "08:13"
+    },
+    {
+      "step_caption": "Make sure no other foreign object is left in the eye",
+      "step_caption_start": "08:13",
+      "step_caption_end": "09:42"
+    },
+    {
+      "step_caption": "Put a few more drops into the eye",
+      "step_caption_start": "09:42",
+      "step_caption_end": "10:24"
+    }
+  ],
+  "video_length": 684
+}

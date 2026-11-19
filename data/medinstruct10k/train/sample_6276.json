@@ -1,0 +1,20 @@
+{
+  "sample_id": 6276,
+  "video_id": "zVmoBO1Wb-Y",
+  "question": "how to perform a video otoscopic ear examination?",
+  "segment_start": "02:58",
+  "segment_end": "03:09",
+  "steps_list": [
+    {
+      "step_caption": "Hold the tip of the camera near the ear.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Insert the camera into the ear.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:09"
+    }
+  ],
+  "video_length": 601
+}

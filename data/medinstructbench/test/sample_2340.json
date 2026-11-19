@@ -1,0 +1,32 @@
+{
+  "sample_id": 2340,
+  "question": "How to fix a pinched nerve in the neck by lifting the head with the fingers?",
+  "video_id": "Rx_ieAFxoQI",
+  "segment_start": "02:04",
+  "segment_end": "03:03",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place your thumbs at the base of the skull on the two bumps at the back of the head.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Interlock your fingers behind your head.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Lift up on the base of the skull with your thumbs to traction the neck.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Tilt your chin toward your chest while lifting, holding about 30 seconds and repeating 3-5 times.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "03:03"
+    }
+  ],
+  "video_length": 287
+}

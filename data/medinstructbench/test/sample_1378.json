@@ -1,0 +1,27 @@
+{
+  "sample_id": 1378,
+  "question": "How to stretch the quadricep leg muscle to treat Osgood Schlatter's disease?",
+  "video_id": "AcTLP5Fsz7A",
+  "segment_start": "03:30",
+  "segment_end": "03:52",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Stand beside the table to begin the standing quadriceps stretch.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:35"
+    },
+    {
+      "step_caption": "Hold the table with one hand and use your free hand to grab the ankle on that same side, bending the knee behind you.",
+      "step_caption_start": "03:35",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "Pull the thigh backward while keeping the upper body straight, and hold the stretch for 30 seconds.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "03:52"
+    }
+  ],
+  "video_length": 608
+}

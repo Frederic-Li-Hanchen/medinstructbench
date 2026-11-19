@@ -1,0 +1,25 @@
+{
+  "sample_id": 62125,
+  "video_id": "_0MeN0Mj-9Y",
+  "question": "how to treat minor wounds?",
+  "segment_start": "00:17",
+  "segment_end": "00:51",
+  "steps_list": [
+    {
+      "step_caption": "Clean the wound with cold running water",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Dry the wound and apply a plaster",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "If there is an embedded object, do not remove it and apply pressure on either side of the wound",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:51"
+    }
+  ],
+  "video_length": 204
+}

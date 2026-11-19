@@ -1,0 +1,22 @@
+{
+  "sample_id": 149,
+  "question": "How to improve shoulder range of motion with a pipe?",
+  "video_id": "ZomUZSREvz4",
+  "segment_start": "09:53",
+  "segment_end": "10:40",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Hold the pipe horizontally in front of you, with the palm facing down on one side and up on the other, for shoulder abduction.",
+      "step_caption_start": "09:53",
+      "step_caption_end": "10:12"
+    },
+    {
+      "step_caption": "Use the pipe to push the arm out and up to the side, repeatedly abducting the shoulder.",
+      "step_caption_start": "10:12",
+      "step_caption_end": "10:40"
+    }
+  ],
+  "video_length": 695
+}

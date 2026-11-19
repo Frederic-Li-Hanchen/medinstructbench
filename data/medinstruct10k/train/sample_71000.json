@@ -1,0 +1,40 @@
+{
+  "sample_id": 71000,
+  "video_id": "aFLbSbXdJV4",
+  "question": "how to measure thoracic and lumbar flexion and extension?",
+  "segment_start": "00:05",
+  "segment_end": "01:54",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient standing.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:13"
+    },
+    {
+      "step_caption": "Ask the patient to bend forward and backward to screen for difficulty with active range of motion.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Apply overpressure while stabilizing the pelvis to determine the end feels.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Identify the spinous processes of S1 and C7 and record the distance between them.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Measure the distance between the spinous processes of S1 and C7 at the end of passive flexion and calculate the difference.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Measure the distance between the spinous processes of S1 and C7 at the end of passive extension and calculate the difference.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:54"
+    }
+  ],
+  "video_length": 120
+}

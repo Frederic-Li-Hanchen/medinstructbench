@@ -1,0 +1,25 @@
+{
+  "sample_id": 16096,
+  "video_id": "D5uywZB79HY",
+  "question": "how to measure shoulder abduction using a goniometer?",
+  "segment_start": "01:16",
+  "segment_end": "01:48",
+  "steps_list": [
+    {
+      "step_caption": "Observe the range of motion for shoulder abduction.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Seat the subject with the humerus in adduction and external rotation.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Place the axis of the goniometer on the acromion process, with the stationary bar parallel to the trunk and the movable bar parallel to the humerus.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:48"
+    }
+  ],
+  "video_length": 463
+}

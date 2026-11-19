@@ -1,0 +1,30 @@
+{
+  "sample_id": 63320,
+  "video_id": "ZV01-lwNwng",
+  "question": "how to use a mobility aid at home?",
+  "segment_start": "03:36",
+  "segment_end": "04:29",
+  "steps_list": [
+    {
+      "step_caption": "Wear well-fitting footwear with non-slip soles",
+      "step_caption_start": "03:36",
+      "step_caption_end": "03:49"
+    },
+    {
+      "step_caption": "Check for and eliminate any trip hazards",
+      "step_caption_start": "03:49",
+      "step_caption_end": "03:59"
+    },
+    {
+      "step_caption": "Turn towards the stronger side to provide more support",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:08"
+    },
+    {
+      "step_caption": "Consult a trained health professional for a mobility aid",
+      "step_caption_start": "04:08",
+      "step_caption_end": "04:29"
+    }
+  ],
+  "video_length": 281
+}

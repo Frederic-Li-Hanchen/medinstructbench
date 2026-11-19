@@ -1,0 +1,30 @@
+{
+  "sample_id": 65954,
+  "video_id": "hxHRS9epB6U",
+  "question": "how to use an AED and perform CPR on a patient?",
+  "segment_start": "01:33",
+  "segment_end": "02:14",
+  "steps_list": [
+    {
+      "step_caption": "Place the AED pads on the patient's bare chest.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Stand clear of the patient while the AED assesses the heart rhythm.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Press the shock button when prompted by the AED.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Perform CPR chest compressions on the patient.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:14"
+    }
+  ],
+  "video_length": 210
+}

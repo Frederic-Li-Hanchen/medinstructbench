@@ -1,0 +1,40 @@
+{
+  "sample_id": 55177,
+  "video_id": "P29UJm33GKE",
+  "question": "how to prepare a Foley catheter kit",
+  "segment_start": "07:25",
+  "segment_end": "10:02",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the betadine swabs.",
+      "step_caption_start": "07:25",
+      "step_caption_end": "07:38"
+    },
+    {
+      "step_caption": "Connect the sterile water syringe to the balloon port.",
+      "step_caption_start": "07:38",
+      "step_caption_end": "07:55"
+    },
+    {
+      "step_caption": "Inject the sterile water to inflate and check the catheter balloon for leaks.",
+      "step_caption_start": "07:55",
+      "step_caption_end": "08:11"
+    },
+    {
+      "step_caption": "Deflate the balloon by allowing the sterile water to flow back into the syringe.",
+      "step_caption_start": "08:11",
+      "step_caption_end": "08:25"
+    },
+    {
+      "step_caption": "Keep the syringe connected and place the catheter back into the protective sleeve to maintain sterility.",
+      "step_caption_start": "08:25",
+      "step_caption_end": "09:10"
+    },
+    {
+      "step_caption": "Dispense the sterile lubricant into the tray and review the securement device.",
+      "step_caption_start": "09:10",
+      "step_caption_end": "10:02"
+    }
+  ],
+  "video_length": 643
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 54634,
+  "video_id": "dll27GAl-Ns",
+  "question": "how to clean reusable contact lenses?",
+  "segment_start": "00:20",
+  "segment_end": "01:03",
+  "steps_list": [
+    {
+      "step_caption": "Place the contact lens on the palm of a clean hand.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Open the contact lens solution.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Apply the solution to the lens and begin rubbing it.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:03"
+    }
+  ],
+  "video_length": 140
+}

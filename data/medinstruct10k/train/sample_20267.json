@@ -1,0 +1,25 @@
+{
+  "sample_id": 20267,
+  "video_id": "lWh-Uo99dhs",
+  "question": "how to use a face mask to maintain an airway in a cardiac arrest?",
+  "segment_start": "02:52",
+  "segment_end": "04:11",
+  "steps_list": [
+    {
+      "step_caption": "Roll a pillow under the patient's neck to allow the head to extend.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "03:36"
+    },
+    {
+      "step_caption": "Push the patient's chin forward to properly maintain the open airway.",
+      "step_caption_start": "03:36",
+      "step_caption_end": "03:52"
+    },
+    {
+      "step_caption": "Place the mask over the patient's face and position your fingers to lift the mandible.",
+      "step_caption_start": "03:52",
+      "step_caption_end": "04:11"
+    }
+  ],
+  "video_length": 588
+}

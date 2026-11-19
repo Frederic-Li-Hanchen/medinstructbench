@@ -1,0 +1,30 @@
+{
+  "sample_id": 61188,
+  "video_id": "9Jw8gpbrdgM",
+  "question": "how to perform chest compressions?",
+  "segment_start": "01:34",
+  "segment_end": "03:12",
+  "steps_list": [
+    {
+      "step_caption": "Give two rescue breaths",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Check the victim's pulse",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Perform thirty chest compressions",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Give two more rescue breaths and repeat the CPR cycle",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:12"
+    }
+  ],
+  "video_length": 230
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 27801,
+  "video_id": "tVQ_VpdDvrE",
+  "question": "how to perform chest compressions?",
+  "segment_start": "00:30",
+  "segment_end": "01:07",
+  "steps_list": [
+    {
+      "step_caption": "Position yourself at the victim's head to maintain an open airway and give breaths with a bag-mask.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Monitor the chest compressions and instruct the other rescuer to push hard and fast while allowing complete chest recoil.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "01:07"
+    }
+  ],
+  "video_length": 294
+}

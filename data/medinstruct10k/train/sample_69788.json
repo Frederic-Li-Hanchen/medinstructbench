@@ -1,0 +1,30 @@
+{
+  "sample_id": 69788,
+  "video_id": "CHphv8xNeoo",
+  "question": "how to remove earwax from the ear?",
+  "segment_start": "00:55",
+  "segment_end": "01:36",
+  "steps_list": [
+    {
+      "step_caption": "Examine the ear",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Locate the earwax using surgical loupes",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Locate the earwax using an ear endoscope",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Remove the earwax using microsuction equipment",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:36"
+    }
+  ],
+  "video_length": 181
+}

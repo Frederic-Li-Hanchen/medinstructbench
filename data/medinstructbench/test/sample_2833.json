@@ -1,0 +1,37 @@
+{
+  "sample_id": 2833,
+  "question": "How one can do supermans exercise that minimizes sciatic nerve pain?",
+  "video_id": "CWRWeoaqi8k",
+  "segment_start": "05:39",
+  "segment_end": "06:26",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie face down on your stomach on the mat.",
+      "step_caption_start": "05:39",
+      "step_caption_end": "05:41"
+    },
+    {
+      "step_caption": "Extend both arms straight over your head.",
+      "step_caption_start": "05:41",
+      "step_caption_end": "05:44"
+    },
+    {
+      "step_caption": "Lift your arms and chest off the floor.",
+      "step_caption_start": "05:44",
+      "step_caption_end": "05:46"
+    },
+    {
+      "step_caption": "With your arms at your sides, lift your legs off the floor.",
+      "step_caption_start": "05:46",
+      "step_caption_end": "05:52"
+    },
+    {
+      "step_caption": "Perform full supermans by lifting arms and legs together, then lowering back to the start.",
+      "step_caption_start": "05:52",
+      "step_caption_end": "06:26"
+    }
+  ],
+  "video_length": 422
+}

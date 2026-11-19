@@ -1,0 +1,30 @@
+{
+  "sample_id": 6998,
+  "video_id": "NxGDAyQmSDo",
+  "question": "how to use a nebulizer?",
+  "segment_start": "02:14",
+  "segment_end": "02:49",
+  "steps_list": [
+    {
+      "step_caption": "Replace the nebulizer cup if mist is not visible.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Breathe in and out normally through the nebulizer mask.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Take a deep breath periodically and hold it before exhaling.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Tap the nebulizer cup to nebulize remaining medicine droplets.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:49"
+    }
+  ],
+  "video_length": 277
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 13530,
+  "video_id": "3a9a2DNgkQs",
+  "question": "how to clean the retainer with a toothbrush and soap?",
+  "segment_start": "05:45",
+  "segment_end": "06:31",
+  "steps_list": [
+    {
+      "step_caption": "Apply a small amount of mild soap to a toothbrush.",
+      "step_caption_start": "05:45",
+      "step_caption_end": "05:56"
+    },
+    {
+      "step_caption": "Scrub the entire retainer with the toothbrush, including the inside and outside.",
+      "step_caption_start": "05:56",
+      "step_caption_end": "06:15"
+    },
+    {
+      "step_caption": "Rinse the retainer thoroughly under cool water.",
+      "step_caption_start": "06:15",
+      "step_caption_end": "06:31"
+    }
+  ],
+  "video_length": 478
+}

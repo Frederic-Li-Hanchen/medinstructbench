@@ -1,0 +1,20 @@
+{
+  "sample_id": 20268,
+  "video_id": "lWh-Uo99dhs",
+  "question": "how to perform bag-mask ventilation using a two-person technique?",
+  "segment_start": "04:16",
+  "segment_end": "04:33",
+  "steps_list": [
+    {
+      "step_caption": "Place the mask over the patient's face to prepare for ventilation.",
+      "step_caption_start": "04:16",
+      "step_caption_end": "04:21"
+    },
+    {
+      "step_caption": "Pull the patient's head back, lift the mandible up, and press the mask down to secure the seal.",
+      "step_caption_start": "04:21",
+      "step_caption_end": "04:33"
+    }
+  ],
+  "video_length": 588
+}

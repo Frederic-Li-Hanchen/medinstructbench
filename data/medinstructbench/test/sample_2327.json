@@ -1,0 +1,37 @@
+{
+  "sample_id": 2327,
+  "question": "How to make a peanut butter shake to maintain weight during cancer treatment?",
+  "video_id": "BgaE_SA78-w",
+  "segment_start": "03:13",
+  "segment_end": "03:43",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Add one tablespoon of peanut butter to the blender.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Add one banana to the blender.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Pour half a cup of fortified milk into the blender.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Place the lid on the blender.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Blend the ingredients.",
+      "step_caption_start": "03:37",
+      "step_caption_end": "03:43"
+    }
+  ],
+  "video_length": 298
+}

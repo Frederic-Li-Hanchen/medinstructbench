@@ -1,0 +1,30 @@
+{
+  "sample_id": 7968,
+  "video_id": "dqkDF3JBiYo",
+  "question": "how to walk up stairs with crutches?",
+  "segment_start": "00:00",
+  "segment_end": "02:57",
+  "steps_list": [
+    {
+      "step_caption": "Tuck your injured leg behind you and lean forward.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Push yourself up the stairs using your good leg.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Lean slightly backwards to prepare to go down the stairs.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Lead with the crutches and let your foot follow when going down the stairs.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:57"
+    }
+  ],
+  "video_length": 177
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 65358,
+  "video_id": "F-pNugnGzmY",
+  "question": "how to prepare for angiocath insertion?",
+  "segment_start": "02:36",
+  "segment_end": "04:13",
+  "steps_list": [
+    {
+      "step_caption": "Open all of the materials maintaining an aseptic technique.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "03:16"
+    },
+    {
+      "step_caption": "Flush the saline lock and extension tubing.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:42"
+    },
+    {
+      "step_caption": "Release the catheter from the needle by slightly twisting the catheter.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "04:13"
+    }
+  ],
+  "video_length": 463
+}

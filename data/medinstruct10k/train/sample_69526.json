@@ -1,0 +1,30 @@
+{
+  "sample_id": 69526,
+  "video_id": "7oXFIteC9h0",
+  "question": "how to prepare a syringe?",
+  "segment_start": "00:55",
+  "segment_end": "01:39",
+  "steps_list": [
+    {
+      "step_caption": "Check the label on the medication box for the correct concentration.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Take the handle and screw it into the back of the syringe to assemble it.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Hold the syringe upright and push the plunger to remove all air.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Verify the medication type, concentration, and expiration date on the assembled syringe label.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:39"
+    }
+  ],
+  "video_length": 244
+}

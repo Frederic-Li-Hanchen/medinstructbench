@@ -1,0 +1,27 @@
+{
+  "sample_id": 1758,
+  "question": "How to strengthen the neck muscles by performing wall angels?",
+  "video_id": "8NSOwYfrZIo",
+  "segment_start": "11:20",
+  "segment_end": "12:50",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand with your back against the wall so your hips, shoulder blades and the back of your head touch it.",
+      "step_caption_start": "11:20",
+      "step_caption_end": "11:48"
+    },
+    {
+      "step_caption": "Raise your arms and press your knuckles against the wall.",
+      "step_caption_start": "11:48",
+      "step_caption_end": "12:03"
+    },
+    {
+      "step_caption": "Slide your arms up over your head and back down, keeping your knuckles on the wall, for 3 sets of 10.",
+      "step_caption_start": "12:03",
+      "step_caption_end": "12:50"
+    }
+  ],
+  "video_length": 840
+}

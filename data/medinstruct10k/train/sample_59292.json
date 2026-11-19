@@ -1,0 +1,35 @@
+{
+  "sample_id": 59292,
+  "video_id": "GMHcAm7ybYw",
+  "question": "how to sling a shoulder with a triangular bandage?",
+  "segment_start": "00:24",
+  "segment_end": "03:00",
+  "steps_list": [
+    {
+      "step_caption": "Unfold the triangular bandage, align the point with the elbow, and position it under the injured arm.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Bring the lower end over the injured shoulder and tie the two ends securely behind the neck.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Fold the point of the bandage at the elbow and secure it with safety pins.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Fold a second triangular bandage into a swathe and tie it around the torso to immobilize the arm.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Apply an ice pack to the injured shoulder and place padding under the knot at the neck.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "03:00"
+    }
+  ],
+  "video_length": 179
+}

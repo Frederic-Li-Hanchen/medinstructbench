@@ -1,0 +1,42 @@
+{
+  "sample_id": 3044,
+  "question": "How to apply an ice pack to reduce swelling and pain?",
+  "video_id": "gJOMV2mZ1B0",
+  "segment_start": "00:20",
+  "segment_end": "00:50",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Use a bag of frozen peas as an ice pack at home.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Wrap the frozen peas in a damp, well-wrung tea towel.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Cover the foot or ankle with a couple of layers of kitchen roll.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Place the wrapped ice pack on top of the kitchen roll.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Keep the limb elevated while applying the ice pack to help reduce swelling.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Leave the ice pack in place for a maximum of 15 minutes.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:50"
+    }
+  ],
+  "video_length": 71
+}

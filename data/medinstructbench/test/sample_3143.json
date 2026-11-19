@@ -1,0 +1,77 @@
+{
+  "sample_id": 3143,
+  "question": "How to wear ortho-k lens?",
+  "video_id": "GZsHRoAXj3Y",
+  "segment_start": "00:44",
+  "segment_end": "02:31",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Open the contact lens case containing the cleaned ortho-k lens.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Pick up the lens and place it in the center of your palm.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Put one or two drops of saline solution into the lens bowl.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Carefully transfer the lens onto your fingertip.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Face down and insert the lens onto the eye.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Let the lens settle.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Reach over with the non-dominant hand and hold the upper eyelid while looking down.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Hold the lower eyelid with the dominant hand.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Slowly move the lens onto the eye.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Close your eyes, let the lens settle, and remember to insert the lens while facing down.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Reach over and hold the upper eyelid with one hand and the lower eyelid with the other.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Slowly move the lens onto the eye while watching that eye.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Close your eye and let the lens settle.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:31"
+    }
+  ],
+  "video_length": 157
+}

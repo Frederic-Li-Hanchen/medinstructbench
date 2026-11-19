@@ -1,0 +1,35 @@
+{
+  "sample_id": 53494,
+  "video_id": "VbSZin0P1go",
+  "question": "how to get a urine sample from a foley catheter?",
+  "segment_start": "00:00",
+  "segment_end": "02:42",
+  "steps_list": [
+    {
+      "step_caption": "Uncover the patient to access the catheter.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Clean the sampling port on the catheter tubing with an alcohol wipe.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Insert a sterile syringe needle into the port and draw out the urine sample.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Empty the syringe into a sterile specimen cup and close the lid securely.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Attach a syringe to the balloon port, withdraw the fluid, and gently pull out the catheter.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:42"
+    }
+  ],
+  "video_length": 161
+}

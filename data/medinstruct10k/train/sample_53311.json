@@ -1,0 +1,30 @@
+{
+  "sample_id": 53311,
+  "video_id": "tnEre7FHUAQ",
+  "question": "how to pull the nostril out for nasal spray?",
+  "segment_start": "01:02",
+  "segment_end": "02:32",
+  "steps_list": [
+    {
+      "step_caption": "Pull your nostril out with one hand.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Do not snort it in when spraying.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Aim the bottle up and slightly out.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Avoid spraying onto the septum wall.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:32"
+    }
+  ],
+  "video_length": 188
+}

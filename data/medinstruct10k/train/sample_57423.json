@@ -1,0 +1,40 @@
+{
+  "sample_id": 57423,
+  "video_id": "bi2Tdkvile8",
+  "question": "how to treat a swollen knee with a passive extension exercise?",
+  "segment_start": "01:29",
+  "segment_end": "03:40",
+  "steps_list": [
+    {
+      "step_caption": "Assess the patient's knee to identify the lack of passive extension.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Slide a compression stocking onto the patient's leg to help control swelling.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Pull the compression stocking up over itself to form a double layer around the knee.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Fold down the top layer of the stocking to place an ice pack on the knee.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "03:03"
+    },
+    {
+      "step_caption": "Support the heel and let the knee hang straight to perform the passive extension exercise.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Bend the knee to alleviate the stretch and rest the joint.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:40"
+    }
+  ],
+  "video_length": 219
+}

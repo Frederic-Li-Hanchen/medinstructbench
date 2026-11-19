@@ -1,0 +1,37 @@
+{
+  "sample_id": 2466,
+  "question": "How to massage the traps with a lacrosse ball?",
+  "video_id": "E5UCkA4vfto",
+  "segment_start": "01:35",
+  "segment_end": "02:19",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the lacrosse ball on top of your shoulder next to the base of your neck.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Get into a staggered stance facing the wall corner.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Bend forward to press the ball into the traps against the wall corner, holding on tender points for at least 60 seconds per side.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Kneel on a cushion facing the wall corner with the ball on your shoulder.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Lean forward into the wall corner to apply pressure to the traps from your knees.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:19"
+    }
+  ],
+  "video_length": 275
+}

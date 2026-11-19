@@ -1,0 +1,30 @@
+{
+  "sample_id": 27635,
+  "video_id": "CuUXdQI5LLs",
+  "question": "how to use a face mask to give a person two breaths?",
+  "segment_start": "03:58",
+  "segment_end": "04:32",
+  "steps_list": [
+    {
+      "step_caption": "Hold the mask and identify the teardrop shape.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:09"
+    },
+    {
+      "step_caption": "Place the mask over the nose and mouth and apply downward pressure.",
+      "step_caption_start": "04:09",
+      "step_caption_end": "04:21"
+    },
+    {
+      "step_caption": "Tilt the head back to open the airway.",
+      "step_caption_start": "04:21",
+      "step_caption_end": "04:25"
+    },
+    {
+      "step_caption": "Deliver two breaths and look for the chest to rise and fall.",
+      "step_caption_start": "04:25",
+      "step_caption_end": "04:32"
+    }
+  ],
+  "video_length": 540
+}

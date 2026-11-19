@@ -1,0 +1,57 @@
+{
+  "sample_id": 507,
+  "question": "How can I crack my big toe to increase the mobilization?",
+  "video_id": "lLaWoUCnrEo",
+  "segment_start": "00:30",
+  "segment_end": "04:18",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the side of the pointer finger right under the interphalangeal joint of the big toe.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Place the thumb on top of the big toe at the interphalangeal joint.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Pull down with the thumb while lifting up with the pointer finger to release the interphalangeal joint.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Place the pointer finger right under the metatarsophalangeal joint of the big toe.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Place the thumb right above the metatarsophalangeal joint.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Pull the big toe back into dorsiflexion with the other hand while pressing the thumb into the joint, then hold, release and repeat.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Press both thumbs into the first metatarsal at the top of the ball of the foot and trace along it with pressure for a few seconds.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Grab and clamp onto the foot with one hand to target the top of the first metatarsal.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Press the pad of the other hand down onto the first metatarsal with a shearing motion and hold for a few seconds.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "04:18"
+    }
+  ],
+  "video_length": 271
+}

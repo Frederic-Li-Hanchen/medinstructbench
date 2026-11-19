@@ -1,0 +1,30 @@
+{
+  "sample_id": 44017,
+  "video_id": "0fTQCCMUbyQ",
+  "question": "how to tap the syringe before injecting insulin?",
+  "segment_start": "05:01",
+  "segment_end": "06:19",
+  "steps_list": [
+    {
+      "step_caption": "Tap the syringe to get rid of the bubbles.",
+      "step_caption_start": "05:01",
+      "step_caption_end": "05:28"
+    },
+    {
+      "step_caption": "Push the plunger to get exactly 5 units.",
+      "step_caption_start": "05:28",
+      "step_caption_end": "05:47"
+    },
+    {
+      "step_caption": "Give the syringe to the nurse to check if you have five units and no bubbles.",
+      "step_caption_start": "05:47",
+      "step_caption_end": "05:59"
+    },
+    {
+      "step_caption": "Put the syringe on the table and make sure the needle doesn't touch anything.",
+      "step_caption_start": "05:59",
+      "step_caption_end": "06:19"
+    }
+  ],
+  "video_length": 569
+}

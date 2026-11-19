@@ -1,0 +1,35 @@
+{
+  "sample_id": 20272,
+  "video_id": "lWh-Uo99dhs",
+  "question": "how to perform CPR with chest compressions and bag-valve mask ventilation",
+  "segment_start": "07:59",
+  "segment_end": "08:40",
+  "steps_list": [
+    {
+      "step_caption": "Perform chest compressions on the patient",
+      "step_caption_start": "07:59",
+      "step_caption_end": "08:09"
+    },
+    {
+      "step_caption": "Administer breaths using a bag-valve mask",
+      "step_caption_start": "08:09",
+      "step_caption_end": "08:13"
+    },
+    {
+      "step_caption": "Resume chest compressions after ventilation",
+      "step_caption_start": "08:13",
+      "step_caption_end": "08:28"
+    },
+    {
+      "step_caption": "Provide additional breaths with the bag-valve mask",
+      "step_caption_start": "08:28",
+      "step_caption_end": "08:31"
+    },
+    {
+      "step_caption": "Continue with the next set of chest compressions",
+      "step_caption_start": "08:31",
+      "step_caption_end": "08:40"
+    }
+  ],
+  "video_length": 588
+}

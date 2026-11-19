@@ -1,0 +1,30 @@
+{
+  "sample_id": 16091,
+  "video_id": "mcndOfBoMlo",
+  "question": "how to measure hyperextension with a goniometer?",
+  "segment_start": "01:52",
+  "segment_end": "02:52",
+  "steps_list": [
+    {
+      "step_caption": "Position a standard goniometer alongside the finger to measure hyperextension.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Place a cutout goniometer on top of the finger.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Measure hyperextension from the palmar surface using a standard metal goniometer.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Measure hyperextension from the dorsal surface using a cutout goniometer.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:52"
+    }
+  ],
+  "video_length": 179
+}

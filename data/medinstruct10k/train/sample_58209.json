@@ -1,0 +1,30 @@
+{
+  "sample_id": 58209,
+  "video_id": "iLbtcqenECY",
+  "question": "how to measure wrist flexion?",
+  "segment_start": "01:24",
+  "segment_end": "02:13",
+  "steps_list": [
+    {
+      "step_caption": "Keep the forearm pronated.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Position the hand to drop off the edge of the table.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Measure the wrist flexion angle.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Ensure the forearm stays flat on the table.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:13"
+    }
+  ],
+  "video_length": 270
+}

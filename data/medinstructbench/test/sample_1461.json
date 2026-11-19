@@ -1,0 +1,32 @@
+{
+  "sample_id": 1461,
+  "question": "How to stretch your chest and back sitting in a chair?",
+  "video_id": "QBzwQRcTRIA",
+  "segment_start": "05:29",
+  "segment_end": "06:23",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Hold the seated forward flexion with hands clasped behind the neck for about five seconds to stretch the upper back.",
+      "step_caption_start": "05:29",
+      "step_caption_end": "05:33"
+    },
+    {
+      "step_caption": "Lean back into the chair, wing the elbows back and extend the head, holding for about 10 seconds to stretch the chest.",
+      "step_caption_start": "05:33",
+      "step_caption_end": "05:57"
+    },
+    {
+      "step_caption": "Relax out of the backward extension and return to an upright seated position.",
+      "step_caption_start": "05:57",
+      "step_caption_end": "05:59"
+    },
+    {
+      "step_caption": "Repeat the forward flexion and backward chest-opening stretch cycle for five repetitions, going slightly deeper each time within comfort.",
+      "step_caption_start": "05:59",
+      "step_caption_end": "06:23"
+    }
+  ],
+  "video_length": 652
+}

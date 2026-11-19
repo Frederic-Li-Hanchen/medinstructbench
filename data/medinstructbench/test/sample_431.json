@@ -1,0 +1,42 @@
+{
+  "sample_id": 431,
+  "question": "How to clean the ear thermometer?",
+  "video_id": "nIWHJwAwN6k",
+  "segment_start": "03:09",
+  "segment_end": "03:47",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Moisten a cotton swab with 70% alcohol to clean the probe.",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Flick the cotton swab gently to remove excess alcohol.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Wipe the probe lens with the alcohol-moistened cotton swab.",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "If no 70% alcohol is available, soak the cotton swab with an alcohol prep pad.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:33"
+    },
+    {
+      "step_caption": "Wipe the probe lens with the prep-pad-soaked swab, never with a sharp pointed object.",
+      "step_caption_start": "03:33",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Allow the probe to dry fully for at least 1 minute.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "03:47"
+    }
+  ],
+  "video_length": 311
+}

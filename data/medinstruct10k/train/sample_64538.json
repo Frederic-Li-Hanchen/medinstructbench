@@ -1,0 +1,40 @@
+{
+  "sample_id": 64538,
+  "video_id": "1ltdyW8Fsfs",
+  "question": "how to replace a low-profile gastrostomy button (Mic-Key button)",
+  "segment_start": "01:09",
+  "segment_end": "03:19",
+  "steps_list": [
+    {
+      "step_caption": "Withdraw water from the existing button using a syringe.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Remove the old button.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Clean the stoma area with a paper towel.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Apply lubricant to the new button and push it into the stoma.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Inject sterile water into the new button using a syringe to inflate the balloon.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Check the fit of the button by gently pulling on it.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:19"
+    }
+  ],
+  "video_length": 199
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 7213,
+  "video_id": "eLEy70T3plM",
+  "question": "how to use a spacer with a mask?",
+  "segment_start": "00:24",
+  "segment_end": "01:29",
+  "steps_list": [
+    {
+      "step_caption": "Place the inhaler into the spacer.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Shake the inhaler and spacer to mix the medication.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Secure the mask over the child's nose and mouth and hold it in place while the child takes six breaths.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Disassemble the spacer, wash the parts in warm soapy water, rinse them, and allow them to air dry.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:29"
+    }
+  ],
+  "video_length": 139
+}

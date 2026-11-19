@@ -1,0 +1,30 @@
+{
+  "sample_id": 69131,
+  "video_id": "2UsQGqolmXE",
+  "question": "how to prevent burns and scalds at home",
+  "segment_start": "01:15",
+  "segment_end": "01:56",
+  "steps_list": [
+    {
+      "step_caption": "turn pot handles toward the center of the stove",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "cook on back burners",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "test the hot water from the tap on your wrist",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "keep a fire extinguisher handy",
+      "step_caption_start": "01:51",
+      "step_caption_end": "01:56"
+    }
+  ],
+  "video_length": 199
+}

@@ -1,0 +1,57 @@
+{
+  "sample_id": 22,
+  "question": "How to tape the big toe joint to treat a sesamoid injury or sprain?",
+  "video_id": "bGHe0qCEwGM",
+  "segment_start": "00:00",
+  "segment_end": "02:37",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Measure the KT tape along the bottom of the foot.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Cut the tape so it ends at the level of the big toe joint.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Trim the tape so one side is wider than the other.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Peel back the tape's backing layers.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Anchor the start of the tape around the big toe without tension.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Pull the big toe into a slightly plantarflexed, downward position.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Apply the tape along the sole with about 50% stretch, almost to the end.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Lay the end of the tape down on the sole without tension.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Rub the tape to secure it to the skin.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:37"
+    }
+  ],
+  "video_length": 158
+}

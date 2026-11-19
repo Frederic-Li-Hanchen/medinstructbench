@@ -1,0 +1,35 @@
+{
+  "sample_id": 4864,
+  "video_id": "4X6vEPWpJ0k",
+  "question": "how to use a neti pot to treat nasal congestion?",
+  "segment_start": "00:17",
+  "segment_end": "02:14",
+  "steps_list": [
+    {
+      "step_caption": "Add the salt mixture to the neti pot.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Fill the neti pot with warm water.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Put the lid on the neti pot.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Pour the water into one nostril.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Repeat on the other side.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "02:14"
+    }
+  ],
+  "video_length": 133
+}

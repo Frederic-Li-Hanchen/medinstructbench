@@ -1,0 +1,25 @@
+{
+  "sample_id": 5995,
+  "video_id": "2-0U3cpspzQ",
+  "question": "how to identify head lice nits?",
+  "segment_start": "00:43",
+  "segment_end": "01:01",
+  "steps_list": [
+    {
+      "step_caption": "Pull the nit off the hair to see if it budges.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Touch the nit to feel its texture.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Check the color of the nit.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:01"
+    }
+  ],
+  "video_length": 68
+}

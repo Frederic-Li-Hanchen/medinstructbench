@@ -1,0 +1,30 @@
+{
+  "sample_id": 57283,
+  "video_id": "ISgmfutvdco",
+  "question": "how to use an automated external defibrillator (AED) to deliver a shock",
+  "segment_start": "03:55",
+  "segment_end": "04:27",
+  "steps_list": [
+    {
+      "step_caption": "Stop CPR.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:03"
+    },
+    {
+      "step_caption": "Wait for the AED to analyze the patient's heart rhythm.",
+      "step_caption_start": "04:03",
+      "step_caption_end": "04:14"
+    },
+    {
+      "step_caption": "Wait for the AED to charge.",
+      "step_caption_start": "04:14",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Push the flashing button to deliver a shock.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:27"
+    }
+  ],
+  "video_length": 308
+}

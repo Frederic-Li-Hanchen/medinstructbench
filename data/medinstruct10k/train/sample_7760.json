@@ -1,0 +1,35 @@
+{
+  "sample_id": 7760,
+  "video_id": "wdG3gtqWuCI",
+  "question": "how to cover the wound with a cloth?",
+  "segment_start": "00:34",
+  "segment_end": "01:40",
+  "steps_list": [
+    {
+      "step_caption": "Take a simple plain cloth.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Cover the cloth with Vaseline.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Stick the cloth over the injury site.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Secure the cloth with tape or Saran wrap to let air out but not in.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Tape three corners and leave one corner exposed.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:40"
+    }
+  ],
+  "video_length": 114
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 68176,
+  "video_id": "_DIDuVvOt5U",
+  "question": "how to clean the tip of a hearing aid?",
+  "segment_start": "01:11",
+  "segment_end": "02:52",
+  "steps_list": [
+    {
+      "step_caption": "Clean out the wax from the hearing aid tip using a wire loop cleaning tool.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Squeeze the tip and use a brush to remove the debris.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Pull off the tip to expose the wax guard.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Use a wax guard tool to remove the old wax guard and place the new one in.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Put the tip back on the hearing aid.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:52"
+    }
+  ],
+  "video_length": 198
+}

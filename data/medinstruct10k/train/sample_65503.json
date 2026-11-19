@@ -1,0 +1,40 @@
+{
+  "sample_id": 65503,
+  "video_id": "8JdtbrVqg4g",
+  "question": "how to wash your hands properly?",
+  "segment_start": "11:20",
+  "segment_end": "13:26",
+  "steps_list": [
+    {
+      "step_caption": "Turn on the water and wet your hands.",
+      "step_caption_start": "11:20",
+      "step_caption_end": "11:44"
+    },
+    {
+      "step_caption": "Apply soap to your hands.",
+      "step_caption_start": "11:44",
+      "step_caption_end": "11:50"
+    },
+    {
+      "step_caption": "Lather the soap and rub your hands together to clean all surfaces.",
+      "step_caption_start": "11:50",
+      "step_caption_end": "12:29"
+    },
+    {
+      "step_caption": "Rinse your hands thoroughly with your fingertips pointing down.",
+      "step_caption_start": "12:29",
+      "step_caption_end": "12:47"
+    },
+    {
+      "step_caption": "Dry your hands with paper towels.",
+      "step_caption_start": "12:47",
+      "step_caption_end": "13:09"
+    },
+    {
+      "step_caption": "Use a clean paper towel to turn off the faucet.",
+      "step_caption_start": "13:09",
+      "step_caption_end": "13:26"
+    }
+  ],
+  "video_length": 810
+}

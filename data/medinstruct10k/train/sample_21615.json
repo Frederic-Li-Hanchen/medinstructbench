@@ -1,0 +1,25 @@
+{
+  "sample_id": 21615,
+  "video_id": "5eBf4NLfGjQ",
+  "question": "how to perform a minor surgical procedure on a facial wound",
+  "segment_start": "01:49",
+  "segment_end": "02:19",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the surgical drape around the patient's face to expose the wound.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Wipe the wound area clean using a gauze pad held by forceps.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Insert the suture needle into the skin at the edge of the wound to begin suturing.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:19"
+    }
+  ],
+  "video_length": 369
+}

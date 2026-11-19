@@ -1,0 +1,42 @@
+{
+  "sample_id": 2312,
+  "question": "How to relieve neck pain by performing a cranial cervical flexion exercise?",
+  "video_id": "p0PcmXJai2A",
+  "segment_start": "01:30",
+  "segment_end": "02:26",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Position the patient in hook lying.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Place an air-filled pressure sensor under the patient's occiput.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Inflate the pressure sensor to 20 mmHg.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Perform a gentle head nod to raise the pressure to 22 mmHg.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Hold the pressure for 10 seconds, then rest for 10 seconds.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Perform 15 repetitions with 1 minute rest between sets, progressing up to 30 mmHg.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:26"
+    }
+  ],
+  "video_length": 282
+}

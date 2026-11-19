@@ -1,0 +1,47 @@
+{
+  "sample_id": 2572,
+  "question": "How to perform an upper trap stretch for neck pain relief?",
+  "video_id": "u3Ocw5UIpYs",
+  "segment_start": "03:32",
+  "segment_end": "07:48",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Hang the arm on the side being stretched and hold the chair to keep that shoulder down.",
+      "step_caption_start": "03:32",
+      "step_caption_end": "04:07"
+    },
+    {
+      "step_caption": "Use your left hand to pull your head toward your left shoulder and hold the right upper trapezius stretch for 30 seconds.",
+      "step_caption_start": "04:07",
+      "step_caption_end": "04:53"
+    },
+    {
+      "step_caption": "Switch sides: use your right hand to pull your head toward your right shoulder and hold for 30 seconds.",
+      "step_caption_start": "04:53",
+      "step_caption_end": "05:29"
+    },
+    {
+      "step_caption": "Switch back: pull your head toward your left shoulder with your left hand and hold for 30 seconds.",
+      "step_caption_start": "05:29",
+      "step_caption_end": "06:05"
+    },
+    {
+      "step_caption": "Switch sides: pull your head toward your right shoulder with your right hand and hold for 30 seconds.",
+      "step_caption_start": "06:05",
+      "step_caption_end": "06:41"
+    },
+    {
+      "step_caption": "Switch sides: pull your head toward your left shoulder with your left hand and hold for 30 seconds.",
+      "step_caption_start": "06:41",
+      "step_caption_end": "07:14"
+    },
+    {
+      "step_caption": "Switch sides: pull your head toward your right shoulder with your right hand, keeping the other shoulder down, and hold for 30 seconds.",
+      "step_caption_start": "07:14",
+      "step_caption_end": "07:48"
+    }
+  ],
+  "video_length": 782
+}

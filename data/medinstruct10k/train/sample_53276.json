@@ -1,0 +1,25 @@
+{
+  "sample_id": 53276,
+  "video_id": "_cFMya_Apcs",
+  "question": "how to remove the bandage adhesive from the skin?",
+  "segment_start": "00:34",
+  "segment_end": "01:13",
+  "steps_list": [
+    {
+      "step_caption": "Apply almond or vegetable oil to the skin.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Rub the adhesive away with a washcloth.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Alternatively, apply vodka or rubbing alcohol to a washcloth and rub the adhesive away.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:13"
+    }
+  ],
+  "video_length": 75
+}

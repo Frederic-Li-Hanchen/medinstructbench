@@ -1,0 +1,30 @@
+{
+  "sample_id": 71471,
+  "video_id": "XLFa-YTbxqg",
+  "question": "how to clean an injection site and prepare a needle?",
+  "segment_start": "01:05",
+  "segment_end": "01:42",
+  "steps_list": [
+    {
+      "step_caption": "Open the swab packaging.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Clean the injection site.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Open the needle packaging.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Attach the needle to the syringe.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:42"
+    }
+  ],
+  "video_length": 248
+}

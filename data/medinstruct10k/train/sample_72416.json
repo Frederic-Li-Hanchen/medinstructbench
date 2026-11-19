@@ -1,0 +1,30 @@
+{
+  "sample_id": 72416,
+  "video_id": "P_JqIZ-dHWw",
+  "question": "how to safely apply heat therapy and perform a foot soak?",
+  "segment_start": "15:35",
+  "segment_end": "16:36",
+  "steps_list": [
+    {
+      "step_caption": "Remove the patient's foot from the basin before adding fresh warm water.",
+      "step_caption_start": "15:35",
+      "step_caption_end": "15:42"
+    },
+    {
+      "step_caption": "Never apply heat to the patient's head to prevent severe headaches.",
+      "step_caption_start": "15:42",
+      "step_caption_end": "15:53"
+    },
+    {
+      "step_caption": "Cover rubber or plastic heat applications with a cloth to prevent direct skin contact.",
+      "step_caption_start": "15:53",
+      "step_caption_end": "16:04"
+    },
+    {
+      "step_caption": "Observe the skin for complications and adhere to safe temperature ranges for heat applications.",
+      "step_caption_start": "16:04",
+      "step_caption_end": "16:36"
+    }
+  ],
+  "video_length": 1336
+}

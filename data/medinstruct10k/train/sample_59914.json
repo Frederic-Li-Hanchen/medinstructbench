@@ -1,0 +1,35 @@
+{
+  "sample_id": 59914,
+  "video_id": "IYjXZhegjjg",
+  "question": "how to put on a hawley retainer?",
+  "segment_start": "01:14",
+  "segment_end": "04:17",
+  "steps_list": [
+    {
+      "step_caption": "Put in the top retainer.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Put in the bottom retainer.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Remove the top and bottom retainers.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Practice putting in the top and bottom retainers.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "03:27"
+    },
+    {
+      "step_caption": "Store the retainers in a case.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "04:17"
+    }
+  ],
+  "video_length": 320
+}

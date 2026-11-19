@@ -1,0 +1,45 @@
+{
+  "sample_id": 72103,
+  "video_id": "v75csE6OE2s",
+  "question": "how to administer the irrigation to the patient?",
+  "segment_start": "03:43",
+  "segment_end": "06:06",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the equipment and detach the catheter from the patient's leg",
+      "step_caption_start": "03:43",
+      "step_caption_end": "04:13"
+    },
+    {
+      "step_caption": "Disconnect the irrigation tube from the catheter",
+      "step_caption_start": "04:13",
+      "step_caption_end": "04:26"
+    },
+    {
+      "step_caption": "Place a sterile sleeve on the end of the irrigation tube",
+      "step_caption_start": "04:26",
+      "step_caption_end": "04:39"
+    },
+    {
+      "step_caption": "Draw up the irrigation fluid using a syringe",
+      "step_caption_start": "04:39",
+      "step_caption_end": "05:06"
+    },
+    {
+      "step_caption": "Administer the fluid slowly into the catheter",
+      "step_caption_start": "05:06",
+      "step_caption_end": "05:25"
+    },
+    {
+      "step_caption": "Let the fluid drain into the sterile basin",
+      "step_caption_start": "05:25",
+      "step_caption_end": "05:35"
+    },
+    {
+      "step_caption": "Reconnect the irrigation tube and secure it back to the patient's leg",
+      "step_caption_start": "05:35",
+      "step_caption_end": "06:06"
+    }
+  ],
+  "video_length": 368
+}

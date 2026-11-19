@@ -1,0 +1,35 @@
+{
+  "sample_id": 58096,
+  "video_id": "ffugFCxmnbs",
+  "question": "how to use vapor clean filters on an anesthesia machine?",
+  "segment_start": "04:02",
+  "segment_end": "06:42",
+  "steps_list": [
+    {
+      "step_caption": "Turn fresh gas flows to 10 liters per minute or higher for 90 seconds.",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:43"
+    },
+    {
+      "step_caption": "Attach the inspiratory and expiratory filters to the anesthesia machine.",
+      "step_caption_start": "04:43",
+      "step_caption_end": "05:05"
+    },
+    {
+      "step_caption": "Attach a new anesthesia circuit and breathing bag to the machine.",
+      "step_caption_start": "05:05",
+      "step_caption_end": "05:16"
+    },
+    {
+      "step_caption": "Turn the fresh gas flows to 3 liters per minute.",
+      "step_caption_start": "05:16",
+      "step_caption_end": "05:27"
+    },
+    {
+      "step_caption": "Replace the filters with a new set if the procedure lasts longer than 12 hours.",
+      "step_caption_start": "05:27",
+      "step_caption_end": "06:42"
+    }
+  ],
+  "video_length": 678
+}

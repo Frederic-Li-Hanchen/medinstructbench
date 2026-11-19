@@ -1,0 +1,30 @@
+{
+  "sample_id": 56099,
+  "video_id": "CNJwiHrle9M",
+  "question": "how to stop a forearm crutch cuff from squeaking",
+  "segment_start": "00:09",
+  "segment_end": "01:39",
+  "steps_list": [
+    {
+      "step_caption": "Unscrew the pin on the cuff hinge using an allen wrench.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Pull the cuff off the post.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Wash the inside of the cuff with a sponge and water.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Wash the cuff post with a sponge and water.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:39"
+    }
+  ],
+  "video_length": 233
+}

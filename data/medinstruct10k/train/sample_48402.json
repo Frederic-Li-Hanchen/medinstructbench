@@ -1,0 +1,25 @@
+{
+  "sample_id": 48402,
+  "video_id": "BwlNw_GaMUE",
+  "question": "how to remove a worm from the eye using a cotton bud?",
+  "segment_start": "01:29",
+  "segment_end": "02:48",
+  "steps_list": [
+    {
+      "step_caption": "Apply pressure with a cotton bud to prevent the worm from moving.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Create an opening in the conjunctiva.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Pull the worm out of the eye.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:48"
+    }
+  ],
+  "video_length": 662
+}

@@ -1,0 +1,57 @@
+{
+  "sample_id": 38,
+  "question": "How to treat someone in shock?",
+  "video_id": "QroZv9iPMls",
+  "segment_start": "00:31",
+  "segment_end": "02:20",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Recognize the signs of shock quickly: pale, cold, clammy skin, nausea and thirst.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Apply firm direct pressure to the bleeding wound.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Lie the casualty down.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Ask the casualty to hold the pressure on the wound tightly himself.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Elevate the casualty's legs.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Cover the casualty with a blanket to keep him warm.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Reassure the casualty.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Apply more pressure to the wound.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Call an ambulance.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:20"
+    }
+  ],
+  "video_length": 158
+}

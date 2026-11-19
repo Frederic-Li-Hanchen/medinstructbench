@@ -1,0 +1,22 @@
+{
+  "sample_id": 469,
+  "question": "How to perform plyometric exercise double leg long jumps that helps to build muscle  power after ACL reconstruction surgery?",
+  "video_id": "ZWu9MSC6WMw",
+  "segment_start": "06:13",
+  "segment_end": "07:37",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Perform double-leg long jumps, swinging the arms and landing softly in a controlled squat, gradually increasing the jump distance.",
+      "step_caption_start": "06:13",
+      "step_caption_end": "07:11"
+    },
+    {
+      "step_caption": "Perform double-leg box jumps onto an elevated block, landing on both legs in a controlled manner, then hop back down.",
+      "step_caption_start": "07:11",
+      "step_caption_end": "07:37"
+    }
+  ],
+  "video_length": 782
+}

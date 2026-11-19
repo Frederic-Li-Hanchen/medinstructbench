@@ -1,0 +1,35 @@
+{
+  "sample_id": 62266,
+  "video_id": "_EfIAceV-GM",
+  "question": "how to measure passive range of motion for subtalar eversion",
+  "segment_start": "03:28",
+  "segment_end": "04:56",
+  "steps_list": [
+    {
+      "step_caption": "Mark the patient's foot",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Find subtalar neutral",
+      "step_caption_start": "03:51",
+      "step_caption_end": "04:03"
+    },
+    {
+      "step_caption": "Check active range of motion",
+      "step_caption_start": "04:03",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Move into passive range of motion",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:42"
+    },
+    {
+      "step_caption": "Measure using a goniometer",
+      "step_caption_start": "04:42",
+      "step_caption_end": "04:56"
+    }
+  ],
+  "video_length": 301
+}

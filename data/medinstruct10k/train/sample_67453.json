@@ -1,0 +1,35 @@
+{
+  "sample_id": 67453,
+  "video_id": "3w1XiJWQVx4",
+  "question": "how to measure the range of knee flexion using a goniometer?",
+  "segment_start": "05:06",
+  "segment_end": "06:57",
+  "steps_list": [
+    {
+      "step_caption": "Have the patient remove their right shoe.",
+      "step_caption_start": "05:06",
+      "step_caption_end": "05:14"
+    },
+    {
+      "step_caption": "Instruct the patient to bring their foot toward their bottom.",
+      "step_caption_start": "05:14",
+      "step_caption_end": "05:33"
+    },
+    {
+      "step_caption": "Take a measurement using a goniometer.",
+      "step_caption_start": "05:33",
+      "step_caption_end": "05:50"
+    },
+    {
+      "step_caption": "Instruct the patient to lay on their back and bring their heel toward their bottom.",
+      "step_caption_start": "05:50",
+      "step_caption_end": "06:29"
+    },
+    {
+      "step_caption": "Take a measurement using a goniometer.",
+      "step_caption_start": "06:29",
+      "step_caption_end": "06:57"
+    }
+  ],
+  "video_length": 417
+}

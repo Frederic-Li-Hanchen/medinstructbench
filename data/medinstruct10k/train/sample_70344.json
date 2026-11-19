@@ -1,0 +1,30 @@
+{
+  "sample_id": 70344,
+  "video_id": "e3e94GGZmDo",
+  "question": "how to remove a tick from the skin with tweezers",
+  "segment_start": "00:05",
+  "segment_end": "01:03",
+  "steps_list": [
+    {
+      "step_caption": "Attempt to detach the tick by gently rubbing around it with a cotton swab.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Position tweezers close to the surface of the skin.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Grasp the tick with the tweezers and pull upward with steady pressure.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Inspect the removed tick to confirm the head is completely intact.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:03"
+    }
+  ],
+  "video_length": 69
+}

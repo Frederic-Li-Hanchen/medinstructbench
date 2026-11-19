@@ -1,0 +1,22 @@
+{
+  "sample_id": 2827,
+  "question": "How one can do ankle pumps that help in reducing leg swelling?",
+  "video_id": "vgW6ZD_QwwQ",
+  "segment_start": "05:27",
+  "segment_end": "05:45",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Perform ankle pumps by alternately pointing and flexing the feet while lying with legs elevated.",
+      "step_caption_start": "05:27",
+      "step_caption_end": "05:40"
+    },
+    {
+      "step_caption": "Wiggle your toes.",
+      "step_caption_start": "05:40",
+      "step_caption_end": "05:45"
+    }
+  ],
+  "video_length": 410
+}

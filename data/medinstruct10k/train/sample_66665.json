@@ -1,0 +1,35 @@
+{
+  "sample_id": 66665,
+  "video_id": "HM6KLTXukXU",
+  "question": "how to measure knee flexion using a goniometer",
+  "segment_start": "00:14",
+  "segment_end": "02:32",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient supine and make any necessary modifications to their posture.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Remove the patient's shoe to prevent heel drag during the measurement.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Identify the landmarks on the patient's leg, including the greater trochanter, lateral epicondyle, and lateral malleolus.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Place the goniometer on the patient's knee, aligning the axis with the lateral epicondyle.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Instruct the patient to bend their knee up as far as possible while keeping the goniometer aligned.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:32"
+    }
+  ],
+  "video_length": 449
+}

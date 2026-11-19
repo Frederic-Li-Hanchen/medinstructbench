@@ -1,0 +1,40 @@
+{
+  "sample_id": 24451,
+  "video_id": "zUG_cQY8rdw",
+  "question": "how to collect a specimen from a patient?",
+  "segment_start": "09:55",
+  "segment_end": "10:53",
+  "steps_list": [
+    {
+      "step_caption": "Aspirate urine into a syringe",
+      "step_caption_start": "09:55",
+      "step_caption_end": "10:04"
+    },
+    {
+      "step_caption": "Transfer the urine into a specimen cup",
+      "step_caption_start": "10:04",
+      "step_caption_end": "10:13"
+    },
+    {
+      "step_caption": "Remove the clamp and hang the bag",
+      "step_caption_start": "10:13",
+      "step_caption_end": "10:21"
+    },
+    {
+      "step_caption": "Cover the specimen cup and label it",
+      "step_caption_start": "10:21",
+      "step_caption_end": "10:33"
+    },
+    {
+      "step_caption": "Place the specimen cup in a biohazard bag",
+      "step_caption_start": "10:33",
+      "step_caption_end": "10:38"
+    },
+    {
+      "step_caption": "Cover the patient",
+      "step_caption_start": "10:38",
+      "step_caption_end": "10:53"
+    }
+  ],
+  "video_length": 790
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 59679,
+  "video_id": "7tNJMUOBRzw",
+  "question": "how to perform aseptic presentation of sterile products?",
+  "segment_start": "04:50",
+  "segment_end": "05:51",
+  "steps_list": [
+    {
+      "step_caption": "Open a sterile product to prevent microbial contamination.",
+      "step_caption_start": "04:50",
+      "step_caption_end": "05:22"
+    },
+    {
+      "step_caption": "Create a sterile field using sterile wraps and drapes.",
+      "step_caption_start": "05:22",
+      "step_caption_end": "05:33"
+    },
+    {
+      "step_caption": "Wear sterile gloves, face mask, and gown.",
+      "step_caption_start": "05:33",
+      "step_caption_end": "05:48"
+    },
+    {
+      "step_caption": "Have a second person open the sterile barrier system.",
+      "step_caption_start": "05:48",
+      "step_caption_end": "05:51"
+    }
+  ],
+  "video_length": 695
+}

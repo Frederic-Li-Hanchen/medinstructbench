@@ -1,0 +1,40 @@
+{
+  "sample_id": 59546,
+  "video_id": "S6bjoyr8Cwc",
+  "question": "how to remove a Foley catheter",
+  "segment_start": "02:56",
+  "segment_end": "04:36",
+  "steps_list": [
+    {
+      "step_caption": "Place a towel or tissue under the catheter to catch any leakage.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:03"
+    },
+    {
+      "step_caption": "Insert a syringe into the balloon port of the catheter.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Allow the water to drain into the syringe to deflate the balloon.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Have the patient take a deep breath and slowly pull the catheter out.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Keep the tubing pointing upward, dispose of the equipment properly, and document output.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "04:09"
+    },
+    {
+      "step_caption": "Clean the patient's perineal area and cover them up.",
+      "step_caption_start": "04:09",
+      "step_caption_end": "04:36"
+    }
+  ],
+  "video_length": 276
+}

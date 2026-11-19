@@ -1,0 +1,35 @@
+{
+  "sample_id": 16008,
+  "video_id": "Zyl5WcTPu9Y",
+  "question": "how to set the ghani ometer mechanism?",
+  "segment_start": "00:28",
+  "segment_end": "02:06",
+  "steps_list": [
+    {
+      "step_caption": "Locate the Allen wrench and identify the degree markings and pins on the goniometer.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Use the Allen wrench to loosen both pins and adjust the flaps.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Lock the inner pin in place to hold the orthosis in a static position.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Adjust and lock the pins to set a designated range of motion.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Store the Allen wrench and enclose the goniometer inside the padded cover.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "02:06"
+    }
+  ],
+  "video_length": 126
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 67472,
+  "video_id": "ECUHRL5Qgjs",
+  "question": "how to care for a wound?",
+  "segment_start": "03:10",
+  "segment_end": "03:31",
+  "steps_list": [
+    {
+      "step_caption": "Cover the wound with sterile dry dressings.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Remove the dressing twice a day.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:26"
+    },
+    {
+      "step_caption": "Clean the wound in the shower.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:31"
+    }
+  ],
+  "video_length": 358
+}

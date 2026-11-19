@@ -1,0 +1,42 @@
+{
+  "sample_id": 20,
+  "question": "How to fix a crooked lower back with lying press ups?",
+  "video_id": "EKQCj8LeO_I",
+  "segment_start": "03:32",
+  "segment_end": "05:28",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie flat on your stomach, propped on your forearms, to begin the next level of the press-up exercise.",
+      "step_caption_start": "03:32",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "Slowly bring the leg on the painful side up toward your upper body in an army-crawl position and hold for 10 to 15 seconds.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "04:08"
+    },
+    {
+      "step_caption": "Go back into the press-up stretch with the leg bent and hold for 15 to 30 seconds, repeating a few times.",
+      "step_caption_start": "04:08",
+      "step_caption_end": "04:17"
+    },
+    {
+      "step_caption": "Gradually inch your upper body toward the center line, repeating until your back is straight and neutral.",
+      "step_caption_start": "04:17",
+      "step_caption_end": "04:32"
+    },
+    {
+      "step_caption": "Continue inching toward the opposite side to get a deeper stretch.",
+      "step_caption_start": "04:32",
+      "step_caption_end": "04:41"
+    },
+    {
+      "step_caption": "Progress to a full cobra pose by straightening your arms while keeping your pelvis flat, and hold for 15 to 30 seconds, repeating a few times.",
+      "step_caption_start": "04:41",
+      "step_caption_end": "05:28"
+    }
+  ],
+  "video_length": 408
+}

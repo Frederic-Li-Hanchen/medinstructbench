@@ -1,0 +1,30 @@
+{
+  "sample_id": 28613,
+  "video_id": "OzmpVa7N-l0",
+  "question": "how to clean and check a thermometer before use",
+  "segment_start": "12:36",
+  "segment_end": "13:23",
+  "steps_list": [
+    {
+      "step_caption": "Soak cotton balls with alcohol.",
+      "step_caption_start": "12:36",
+      "step_caption_end": "12:41"
+    },
+    {
+      "step_caption": "Clean the thermometer from the bulb to the stem using a firm rotary motion.",
+      "step_caption_start": "12:41",
+      "step_caption_end": "13:06"
+    },
+    {
+      "step_caption": "Discard the used cotton ball.",
+      "step_caption_start": "13:06",
+      "step_caption_end": "13:14"
+    },
+    {
+      "step_caption": "Check if the temperature is 35 degrees or below at eye level.",
+      "step_caption_start": "13:14",
+      "step_caption_end": "13:23"
+    }
+  ],
+  "video_length": 1252
+}

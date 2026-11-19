@@ -1,0 +1,25 @@
+{
+  "sample_id": 11298,
+  "video_id": "zi1X5JK6jA8",
+  "question": "how to tape the foot to treat plantar fasciitis?",
+  "segment_start": "00:00",
+  "segment_end": "00:30",
+  "steps_list": [
+    {
+      "step_caption": "Flex the foot.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:09"
+    },
+    {
+      "step_caption": "Tape a horseshoe behind the heel up to the front of the foot.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Make sure all strips are tight and smooth.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:30"
+    }
+  ],
+  "video_length": 99
+}

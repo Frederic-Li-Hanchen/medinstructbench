@@ -1,0 +1,72 @@
+{
+  "sample_id": 2392,
+  "question": "How to create a specific food mix to remove bad cholesterol and clogged arteries?",
+  "video_id": "rgAELAp5sVE",
+  "segment_start": "00:28",
+  "segment_end": "02:31",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Peel the skin off the first shallot (small onion).",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Peel the skin off the second shallot.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Crush the peeled shallots in a mortar and pestle.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Add two tablespoons of fresh moringa leaves to the mortar.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Crush the shallots and moringa leaves into a fine paste.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Transfer the paste into a bowl.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Add one teaspoon of lemon juice.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Add one teaspoon of raw honey.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Mix the lemon juice, raw honey and moringa-shallot paste well with a spoon.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Drink a glass of warm water first thing in the morning on an empty stomach.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Eat two tablespoons of the mixture, then wait at least 30 minutes before drinking water or eating.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Do regular exercise such as brisk walking, yoga or light weight training.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:31"
+    }
+  ],
+  "video_length": 157
+}

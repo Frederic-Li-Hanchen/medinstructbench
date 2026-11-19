@@ -1,0 +1,40 @@
+{
+  "sample_id": 67675,
+  "video_id": "yuu9PJ3sJAA",
+  "question": "how to draw up insulin from a vial into a syringe",
+  "segment_start": "01:35",
+  "segment_end": "05:31",
+  "steps_list": [
+    {
+      "step_caption": "Wipe the top of the insulin vial with an alcohol swab",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Draw air into the syringe, inject it into the vial, and draw up the insulin",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Recap the syringe",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Draw air into the syringe and wipe the vial with an alcohol swab",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Inject air into the vial and draw up the insulin",
+      "step_caption_start": "03:34",
+      "step_caption_end": "04:16"
+    },
+    {
+      "step_caption": "Recap the syringe",
+      "step_caption_start": "04:16",
+      "step_caption_end": "05:31"
+    }
+  ],
+  "video_length": 498
+}

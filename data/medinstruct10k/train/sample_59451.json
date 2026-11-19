@@ -1,0 +1,65 @@
+{
+  "sample_id": 59451,
+  "video_id": "-ggM1sTpYaM",
+  "question": "how to open the surgical pack?",
+  "segment_start": "01:12",
+  "segment_end": "02:41",
+  "steps_list": [
+    {
+      "step_caption": "Ask if the patient has any allergies.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Disinfect the instrument stand.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Check that you have the correct sterile solution.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Check that the surgical pack is intact, free of puncture holes, and the autoclave indicator tape is well-sealed.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Place the surgical pack on the instrument stand with the autoclave tape facing up and toward you.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Open the outer cover.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Open the first flap of the inner pack away from you, holding the folded back corner.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Open the second flap to the side.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Open the third corner flap to the other side.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Open the last flap toward you to create the sterile field.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Add any other sterile equipment needed by carefully dropping it into the sterile field.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:41"
+    }
+  ],
+  "video_length": 161
+}

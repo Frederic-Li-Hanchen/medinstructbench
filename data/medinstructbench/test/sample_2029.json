@@ -1,0 +1,27 @@
+{
+  "sample_id": 2029,
+  "question": "How should you do wrist rolls stretch for wrist mobilization?",
+  "video_id": "OpxmlvkufE4",
+  "segment_start": "01:27",
+  "segment_end": "01:56",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Interlace your fingers together.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Bring your elbows together while rotating your wrists in a circular motion.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Rotate your wrists in the opposite direction, doing about 20 rotations each way for about 3 sets.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:56"
+    }
+  ],
+  "video_length": 186
+}

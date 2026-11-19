@@ -1,0 +1,35 @@
+{
+  "sample_id": 54088,
+  "video_id": "i38lAK275II",
+  "question": "how to treat sunspots?",
+  "segment_start": "00:09",
+  "segment_end": "02:12",
+  "steps_list": [
+    {
+      "step_caption": "Treat the sunspots using liquid nitrogen.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Use facial peels.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Get a photofacial laser treatment.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Try total effects laser.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Use bleaching creams to help lighten up the brown pigmentation.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:12"
+    }
+  ],
+  "video_length": 139
+}

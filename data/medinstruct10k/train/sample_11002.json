@@ -1,0 +1,25 @@
+{
+  "sample_id": 11002,
+  "video_id": "4r51O_xv_h4",
+  "question": "how to make an ice pack using food coloring and a resealable",
+  "segment_start": "00:38",
+  "segment_end": "01:03",
+  "steps_list": [
+    {
+      "step_caption": "Mix everything together and add it to a resealable bag.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Place the resealable bag into a FoodSaver bag, cutting the top off if necessary.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Seal the bag up using the FoodSaver.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:03"
+    }
+  ],
+  "video_length": 88
+}

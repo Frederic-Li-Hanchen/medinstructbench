@@ -1,0 +1,25 @@
+{
+  "sample_id": 66626,
+  "video_id": "mPh5rR0vDBA",
+  "question": "how to tap the foot to create an arch?",
+  "segment_start": "00:49",
+  "segment_end": "03:01",
+  "steps_list": [
+    {
+      "step_caption": "Place a couple of anchors with hypafix tape.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Use an elastoplast starting around the big toe.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Pull the tape up and overlap the tape.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "03:01"
+    }
+  ],
+  "video_length": 255
+}

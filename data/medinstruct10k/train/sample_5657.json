@@ -1,0 +1,55 @@
+{
+  "sample_id": 5657,
+  "video_id": "JyCfyLfBs58",
+  "question": "how to remove a surgical bandage and splint from a leg?",
+  "segment_start": "01:12",
+  "segment_end": "03:21",
+  "steps_list": [
+    {
+      "step_caption": "Cut the outer bandage on the foot and ankle.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Pull back the cut bandage and splint material to expose the heel.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Continue cutting the bandage on the lower leg and foot.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Remove the bottom splint from the foot and lower leg.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Cut the outer bandage on the upper part of the leg.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Peel back the cut bandage layers from the leg and foot.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Cut the remaining outer bandage layers along the side of the leg.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Remove the top splint material from the leg.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Cut the inner wrap on the leg.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:21"
+    }
+  ],
+  "video_length": 415
+}

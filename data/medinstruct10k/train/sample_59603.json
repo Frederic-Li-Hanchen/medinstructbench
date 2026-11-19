@@ -1,0 +1,25 @@
+{
+  "sample_id": 59603,
+  "video_id": "xYQzh90Y5mw",
+  "question": "how to use crutches on stairs",
+  "segment_start": "01:57",
+  "segment_end": "02:50",
+  "steps_list": [
+    {
+      "step_caption": "Step down the stairs with your bad leg and crutches first, followed by your good leg.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Turn around on the stairs to prepare to go up.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Step up the stairs with your good leg first, followed by your bad leg and crutches.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:50"
+    }
+  ],
+  "video_length": 170
+}

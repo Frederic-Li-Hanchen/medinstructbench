@@ -1,0 +1,45 @@
+{
+  "sample_id": 23916,
+  "video_id": "p-RQvQ7CzNE",
+  "question": "how to prepare a syringe for injection?",
+  "segment_start": "01:47",
+  "segment_end": "02:40",
+  "steps_list": [
+    {
+      "step_caption": "Check the sterile packaging of the syringe for breaks.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Unwrap the syringe from its packaging.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Remove the protective cap from the vial.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Clean the rubber stopper on the vial with an antiseptic swab.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Check the syringe to locate the dose you will be injecting.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Remove the cap from the needle.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Insert the needle into the vial.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:40"
+    }
+  ],
+  "video_length": 293
+}

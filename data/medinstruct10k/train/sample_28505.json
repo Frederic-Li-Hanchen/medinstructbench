@@ -1,0 +1,20 @@
+{
+  "sample_id": 28505,
+  "video_id": "vllaT2_LDdk",
+  "question": "how to assess a person's pupils with a penlight?",
+  "segment_start": "03:33",
+  "segment_end": "03:45",
+  "steps_list": [
+    {
+      "step_caption": "Shine a penlight into one of the patient's eyes.",
+      "step_caption_start": "03:33",
+      "step_caption_end": "03:35"
+    },
+    {
+      "step_caption": "Shine the penlight into the other eye and ensure both pupils constrict symmetrically.",
+      "step_caption_start": "03:35",
+      "step_caption_end": "03:45"
+    }
+  ],
+  "video_length": 267
+}

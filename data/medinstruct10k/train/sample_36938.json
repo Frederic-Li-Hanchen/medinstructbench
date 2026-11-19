@@ -1,0 +1,25 @@
+{
+  "sample_id": 36938,
+  "video_id": "TkF90DAc3iI",
+  "question": "how to prepare a coffee enema?",
+  "segment_start": "00:50",
+  "segment_end": "01:29",
+  "steps_list": [
+    {
+      "step_caption": "Gather the pieces of an enema system.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Pour two cups of brewed coffee into a measuring cup.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Add two cups of distilled water to the brewed coffee to cool it.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:29"
+    }
+  ],
+  "video_length": 159
+}

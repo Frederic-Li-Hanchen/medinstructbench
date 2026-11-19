@@ -1,0 +1,35 @@
+{
+  "sample_id": 20386,
+  "video_id": "CnbkWUGW4dQ",
+  "question": "how to perform cpr on a newborn?",
+  "segment_start": "00:36",
+  "segment_end": "02:30",
+  "steps_list": [
+    {
+      "step_caption": "Place the newborn face up on a firm, flat surface.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Check the newborn for breathing and signs of life by observing the chest.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions using two or three fingers in the center of the chest.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Tilt the head back slightly and give two gentle rescue breaths.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Continue repeating the cycle of 30 compressions and two breaths.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:30"
+    }
+  ],
+  "video_length": 149
+}

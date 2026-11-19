@@ -1,0 +1,25 @@
+{
+  "sample_id": 52072,
+  "video_id": "BotYnPhByWg",
+  "question": "how to adjust the angle of the ear tips on a stethoscope?",
+  "segment_start": "04:10",
+  "segment_end": "04:34",
+  "steps_list": [
+    {
+      "step_caption": "Examine the initial angle of the stethoscope eartips.",
+      "step_caption_start": "04:10",
+      "step_caption_end": "04:17"
+    },
+    {
+      "step_caption": "Rotate the eartubes so the eartips point directly at each other.",
+      "step_caption_start": "04:17",
+      "step_caption_end": "04:28"
+    },
+    {
+      "step_caption": "Adjust the eartubes to a 10 to 20 degree forward slant.",
+      "step_caption_start": "04:28",
+      "step_caption_end": "04:34"
+    }
+  ],
+  "video_length": 329
+}

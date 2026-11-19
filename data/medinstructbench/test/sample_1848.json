@@ -1,0 +1,62 @@
+{
+  "sample_id": 1848,
+  "question": "How can I do stretching to expand my lungs?",
+  "video_id": "0zfhriBrMMY",
+  "segment_start": "00:19",
+  "segment_end": "02:34",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand and cross your left foot in front of your right foot.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Raise your right arm over your head.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Grab your right hand with your left hand and pull into a side bend.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Breathe deeply into the stretched side, pulling further on each exhale.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Take a big breath in, hold it while stretching, then breathe out and release the stretch.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Stand and cross your right foot in front of your left foot.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Raise your left arm over your head.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Grab your left hand with your right hand and pull over into a side bend.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Breathe deeply into the stretched side, pulling further on each exhale.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Take a big breath in, hold it while stretching, then breathe out.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:34"
+    }
+  ],
+  "video_length": 624
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 3009,
+  "video_id": "XwCAjHL3F0g",
+  "question": "how to clean a wound?",
+  "segment_start": "00:26",
+  "segment_end": "00:46",
+  "steps_list": [
+    {
+      "step_caption": "Spray fluid on the wound to clean out dirt.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Inspect the wound for any remaining particles.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:46"
+    }
+  ],
+  "video_length": 75
+}

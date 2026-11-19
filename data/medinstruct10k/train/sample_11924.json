@@ -1,0 +1,20 @@
+{
+  "sample_id": 11924,
+  "video_id": "lL3EmNRjlvE",
+  "question": "how to switch rescuers during chest compressions in CPR",
+  "segment_start": "01:03",
+  "segment_end": "01:08",
+  "steps_list": [
+    {
+      "step_caption": "Position the second rescuer to take over chest compressions.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Switch roles quickly and have the second rescuer immediately begin chest compressions to minimize interruptions.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:08"
+    }
+  ],
+  "video_length": 187
+}

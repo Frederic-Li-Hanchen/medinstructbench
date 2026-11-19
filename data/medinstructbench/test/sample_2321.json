@@ -1,0 +1,52 @@
+{
+  "sample_id": 2321,
+  "question": "How to stretch the torso while lying down to aid constipation?",
+  "video_id": "Hp-bXOTuQck",
+  "segment_start": "04:03",
+  "segment_end": "05:04",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lower both legs so the feet rest on the table with knees bent.",
+      "step_caption_start": "04:03",
+      "step_caption_end": "04:05"
+    },
+    {
+      "step_caption": "Raise your arms above your head, or out to the sides.",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:12"
+    },
+    {
+      "step_caption": "Roll both knees over to one side while breathing out to stretch the torso.",
+      "step_caption_start": "04:12",
+      "step_caption_end": "04:25"
+    },
+    {
+      "step_caption": "Bring the knees back up to the center while breathing in.",
+      "step_caption_start": "04:25",
+      "step_caption_end": "04:29"
+    },
+    {
+      "step_caption": "Roll both knees over to the other side.",
+      "step_caption_start": "04:29",
+      "step_caption_end": "04:44"
+    },
+    {
+      "step_caption": "Breathe in and roll the knees across to the first side again.",
+      "step_caption_start": "04:44",
+      "step_caption_end": "04:55"
+    },
+    {
+      "step_caption": "Roll the knees across to the other side one more time, breathing in and out.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "05:03"
+    },
+    {
+      "step_caption": "Bring the knees back to the center.",
+      "step_caption_start": "05:03",
+      "step_caption_end": "05:04"
+    }
+  ],
+  "video_length": 598
+}

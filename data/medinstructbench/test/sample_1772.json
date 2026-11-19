@@ -1,0 +1,32 @@
+{
+  "sample_id": 1772,
+  "question": "How to flush your sinuses via saline irrigation?",
+  "video_id": "TgsRmkBxWCc",
+  "segment_start": "01:39",
+  "segment_end": "02:23",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands before preparing the saline rinse.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Make sure the delivery device, such as a squeeze bottle or neti pot, is clean and preferably sterile.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Place the squeeze bottle tip against your nostril.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Gently squeeze the bottle so the saline flows through the nose and out the other nostril, starting with low pressure.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:23"
+    }
+  ],
+  "video_length": 171
+}

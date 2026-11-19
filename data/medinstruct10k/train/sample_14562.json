@@ -1,0 +1,20 @@
+{
+  "sample_id": 14562,
+  "video_id": "kTAtUqrgjoQ",
+  "question": "how to identify the donor using a picture id?",
+  "segment_start": "00:55",
+  "segment_end": "01:24",
+  "steps_list": [
+    {
+      "step_caption": "Request a picture ID from the donor.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Receive and verify the donor's picture ID.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:24"
+    }
+  ],
+  "video_length": 538
+}

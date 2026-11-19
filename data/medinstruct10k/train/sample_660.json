@@ -1,0 +1,30 @@
+{
+  "sample_id": 660,
+  "video_id": "Km7XuZXhH6A",
+  "question": "how to perform a grade 1 temporomandibular joint mobilization",
+  "segment_start": "06:07",
+  "segment_end": "07:04",
+  "steps_list": [
+    {
+      "step_caption": "Establish a signal for discomfort and position the patient.",
+      "step_caption_start": "06:07",
+      "step_caption_end": "06:25"
+    },
+    {
+      "step_caption": "Palpate the joint line and place your thumb on the bottom row of teeth.",
+      "step_caption_start": "06:25",
+      "step_caption_end": "06:37"
+    },
+    {
+      "step_caption": "Perform a grade one mobilization in an anterior, inferior direction for 30 seconds.",
+      "step_caption_start": "06:37",
+      "step_caption_end": "06:57"
+    },
+    {
+      "step_caption": "Ask the patient how the mobilization felt to assess their pain.",
+      "step_caption_start": "06:57",
+      "step_caption_end": "07:04"
+    }
+  ],
+  "video_length": 482
+}

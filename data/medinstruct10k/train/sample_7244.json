@@ -1,0 +1,30 @@
+{
+  "sample_id": 7244,
+  "video_id": "KXjQMmRs9wA",
+  "question": "how to identify if there is plaque on your teeth using an invisible dye?",
+  "segment_start": "00:30",
+  "segment_end": "01:45",
+  "steps_list": [
+    {
+      "step_caption": "Place 2 to 3 drops of plaque spotter gel under your tongue and swish it around your mouth.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Spit out the excess liquid and rinse your mouth with water 2 to 3 times.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Switch on the blue light torch and shine it onto your teeth.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Scan the light across your teeth to identify the exposed plaque.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:45"
+    }
+  ],
+  "video_length": 140
+}

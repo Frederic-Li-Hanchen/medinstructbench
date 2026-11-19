@@ -1,0 +1,30 @@
+{
+  "sample_id": 28019,
+  "video_id": "htLTuz9apr0",
+  "question": "how to perform an otoscopic examination of the ear canal",
+  "segment_start": "02:45",
+  "segment_end": "03:35",
+  "steps_list": [
+    {
+      "step_caption": "Examine the right ear canal with an otoscope",
+      "step_caption_start": "02:45",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Clean the tip of the otoscope",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Re-examine the right ear canal to verify it is clear",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Examine the left ear canal with the otoscope",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:35"
+    }
+  ],
+  "video_length": 246
+}

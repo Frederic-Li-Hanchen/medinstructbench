@@ -1,0 +1,37 @@
+{
+  "sample_id": 2278,
+  "question": "How to relieve tension in the neck and shoulders with the fan pose?",
+  "video_id": "faf_CS4Z0yc",
+  "segment_start": "01:22",
+  "segment_end": "02:05",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Scoot forward to the front edge of the chair seat.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Reach back and place your hands on the back of the chair.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Slide your hands up the back of the chair and lean forward, keeping the elbows straight and pulling the shoulders back.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Take a long breath in and exhale while holding the pose, letting the chest open.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Release the hands from the chair and come out of the pose.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:05"
+    }
+  ],
+  "video_length": 245
+}

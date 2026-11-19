@@ -1,0 +1,40 @@
+{
+  "sample_id": 3625,
+  "video_id": "m_QVCsIvgSM",
+  "question": "how to clean and disinfect your contact lenses?",
+  "segment_start": "00:07",
+  "segment_end": "01:49",
+  "steps_list": [
+    {
+      "step_caption": "Wash and dry your hands thoroughly.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:17"
+    },
+    {
+      "step_caption": "Remove each lens and place it in your palm.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:21"
+    },
+    {
+      "step_caption": "Put at least 3 drops of multi-purpose solution on each side of the lens.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Gently rub your lens for 20 seconds.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Rinse each side of the lens for 5 seconds.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Place the lenses in a clean lens case and fill with fresh multi-purpose solution.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:49"
+    }
+  ],
+  "video_length": 217
+}

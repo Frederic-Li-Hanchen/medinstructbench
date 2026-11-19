@@ -1,0 +1,25 @@
+{
+  "sample_id": 21982,
+  "video_id": "KP6Zm9vl3FM",
+  "question": "how to draw up insulin?",
+  "segment_start": "01:23",
+  "segment_end": "01:44",
+  "steps_list": [
+    {
+      "step_caption": "Place your insulin, syringe, and other supplies on a clean, flat surface.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Wash your hands with soap and water.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Check the label to make sure the insulin has not spoiled, expired, or been open longer than 28 days.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 358
+}

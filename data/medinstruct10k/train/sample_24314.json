@@ -1,0 +1,40 @@
+{
+  "sample_id": 24314,
+  "video_id": "ZBMhi5HrS2s",
+  "question": "how to verify venous access during central line placement for a pulmonary artery catheter?",
+  "segment_start": "00:00",
+  "segment_end": "01:32",
+  "steps_list": [
+    {
+      "step_caption": "Puncture the internal jugular vein with an 18-gauge needle",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Guide the wire into the vein and then remove the needle",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Slide a 20-gauge angiocath over the wire to verify venous blood",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Grab sterile non-compliant tubing and connect it to the 20-gauge angiocath",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Raise the tubing in the air to check for pulsatile blood",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Transduce the pressure in the vein",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:32"
+    }
+  ],
+  "video_length": 358
+}

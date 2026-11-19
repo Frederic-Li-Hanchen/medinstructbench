@@ -1,0 +1,40 @@
+{
+  "sample_id": 70504,
+  "video_id": "foD9k8wbSp4",
+  "question": "how to insert a catheter into the bladder?",
+  "segment_start": "03:16",
+  "segment_end": "04:57",
+  "steps_list": [
+    {
+      "step_caption": "Lubricate the catheter and point the tip up towards the belly button.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Start inserting the catheter.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:43"
+    },
+    {
+      "step_caption": "Wiggle your toes to relax the pelvic floor and guide the catheter in.",
+      "step_caption_start": "03:43",
+      "step_caption_end": "03:59"
+    },
+    {
+      "step_caption": "Advance the catheter all the way in.",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:19"
+    },
+    {
+      "step_caption": "Wait for the urine to drain, then insert the catheter one inch more to completely empty the bladder.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:37"
+    },
+    {
+      "step_caption": "Carefully remove the catheter, keeping the end tilted down.",
+      "step_caption_start": "04:37",
+      "step_caption_end": "04:57"
+    }
+  ],
+  "video_length": 300
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 24464,
+  "video_id": "wqDwMGkBGQs",
+  "question": "how to don sterile gloves for a medical procedure",
+  "segment_start": "04:44",
+  "segment_end": "05:12",
+  "steps_list": [
+    {
+      "step_caption": "Put on and adjust the first sterile glove.",
+      "step_caption_start": "04:44",
+      "step_caption_end": "04:56"
+    },
+    {
+      "step_caption": "Slip your gloved fingers under the cuff of the second glove to lift it.",
+      "step_caption_start": "04:56",
+      "step_caption_end": "05:02"
+    },
+    {
+      "step_caption": "Extend your gloved thumb outward to prevent contamination.",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:05"
+    },
+    {
+      "step_caption": "Slide your bare hand into the second sterile glove.",
+      "step_caption_start": "05:05",
+      "step_caption_end": "05:12"
+    }
+  ],
+  "video_length": 861
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 28886,
+  "video_id": "diLOI6T7p4c",
+  "question": "how to perform an otoscopic ear examination to see earwax",
+  "segment_start": "01:38",
+  "segment_end": "02:27",
+  "steps_list": [
+    {
+      "step_caption": "Use a handheld otoscope and an ear curette to extract superficial earwax.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Insert a video otoscope into the ear canal and adjust the focus to visualize a deeper piece of earwax on the screen.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Look past the earwax chunk to identify the eardrum at the back of the ear canal.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Withdraw the video otoscope and discuss the plan to flush out the remaining deep earwax.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:27"
+    }
+  ],
+  "video_length": 358
+}

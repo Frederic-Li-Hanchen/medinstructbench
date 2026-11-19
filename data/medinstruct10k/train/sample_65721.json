@@ -1,0 +1,40 @@
+{
+  "sample_id": 65721,
+  "video_id": "u55OoE2p2c0",
+  "question": "how to treat an infant who is choking?",
+  "segment_start": "07:58",
+  "segment_end": "09:34",
+  "steps_list": [
+    {
+      "step_caption": "Locate the place for chest compressions",
+      "step_caption_start": "07:58",
+      "step_caption_end": "08:21"
+    },
+    {
+      "step_caption": "Give chest compressions",
+      "step_caption_start": "08:21",
+      "step_caption_end": "08:28"
+    },
+    {
+      "step_caption": "Give rescue breaths",
+      "step_caption_start": "08:28",
+      "step_caption_end": "09:01"
+    },
+    {
+      "step_caption": "Check if the chest is rising and clear the airway",
+      "step_caption_start": "09:01",
+      "step_caption_end": "09:12"
+    },
+    {
+      "step_caption": "Give back blows",
+      "step_caption_start": "09:12",
+      "step_caption_end": "09:22"
+    },
+    {
+      "step_caption": "Turn the infant back and repeat the process",
+      "step_caption_start": "09:22",
+      "step_caption_end": "09:34"
+    }
+  ],
+  "video_length": 775
+}

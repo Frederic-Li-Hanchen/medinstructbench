@@ -1,0 +1,37 @@
+{
+  "sample_id": 674,
+  "question": "How to treat neck and back pain with press ups?",
+  "video_id": "5AAL2RcIxM8",
+  "segment_start": "07:12",
+  "segment_end": "08:41",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie face down (prone) on the table to begin low back press-ups.",
+      "step_caption_start": "07:12",
+      "step_caption_end": "07:33"
+    },
+    {
+      "step_caption": "Place your hands on the table below your shoulders.",
+      "step_caption_start": "07:33",
+      "step_caption_end": "07:46"
+    },
+    {
+      "step_caption": "Perform small 'baby' press-ups, lifting only partway and working into the movement.",
+      "step_caption_start": "07:46",
+      "step_caption_end": "07:59"
+    },
+    {
+      "step_caption": "Progress to full press-ups, straightening the arms to the top while keeping the pelvis on the table, for 5 to 10 repetitions.",
+      "step_caption_start": "07:59",
+      "step_caption_end": "08:36"
+    },
+    {
+      "step_caption": "If prone press-ups irritate your shoulders, do standing back extensions instead.",
+      "step_caption_start": "08:36",
+      "step_caption_end": "08:41"
+    }
+  ],
+  "video_length": 560
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 55183,
+  "video_id": "z7zp15B5VaE",
+  "question": "how to treat a puncture wound?",
+  "segment_start": "00:29",
+  "segment_end": "01:06",
+  "steps_list": [
+    {
+      "step_caption": "Pour sterilised water on a piece of cloth",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Clean the affected area with it",
+      "step_caption_start": "00:43",
+      "step_caption_end": "01:06"
+    }
+  ],
+  "video_length": 118
+}

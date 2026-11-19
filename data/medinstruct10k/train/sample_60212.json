@@ -1,0 +1,35 @@
+{
+  "sample_id": 60212,
+  "video_id": "Lbh7g-m_bwQ",
+  "question": "how to perform rescue breaths using a CPR face shield?",
+  "segment_start": "00:27",
+  "segment_end": "00:47",
+  "steps_list": [
+    {
+      "step_caption": "Tilt the victim's head back.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Place the CPR face shield over the victim's face.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Pinch the victim's nose completely closed.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Open your mouth wide and create a seal over the victim's mouth.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Deliver rescue breaths into the victim's mouth.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:47"
+    }
+  ],
+  "video_length": 77
+}

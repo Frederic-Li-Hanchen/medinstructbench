@@ -1,0 +1,67 @@
+{
+  "sample_id": 2265,
+  "question": "How to take a spirometry test?",
+  "video_id": "dFSqlrhdwsw",
+  "segment_start": "00:22",
+  "segment_end": "01:32",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Remove any tight clothing.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Remove any objects from your mouth, such as gum, candy or loose dentures.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Sit upright in a chair without leaning forward or crossing your legs.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Apply a nose clip to block the nostrils.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Hold the spirometer with both hands.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Insert the mouthpiece well into your mouth beyond the teeth.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Seal your lips tightly around the mouthpiece.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Keep your fingers away from the open end of the turbine.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Take a deep breath in.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Blow into the mouthpiece as hard and fast as you can, and keep blowing for at least six seconds.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Take another deep breath in at the end of the exhalation.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:32"
+    }
+  ],
+  "video_length": 104
+}

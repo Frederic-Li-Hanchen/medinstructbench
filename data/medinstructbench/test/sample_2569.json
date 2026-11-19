@@ -1,0 +1,52 @@
+{
+  "sample_id": 2569,
+  "question": "How to administer the hydrocortisone injections?",
+  "video_id": "NXXB3w1ADcI",
+  "segment_start": "08:01",
+  "segment_end": "08:53",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Choose the injection site in the middle third of the upper or outer thigh, injecting through clothing if necessary in an emergency.",
+      "step_caption_start": "08:01",
+      "step_caption_end": "08:18"
+    },
+    {
+      "step_caption": "Hold the syringe like a dart over the injection site.",
+      "step_caption_start": "08:18",
+      "step_caption_end": "08:20"
+    },
+    {
+      "step_caption": "Insert the needle firmly and quickly into the thigh at a 90-degree angle.",
+      "step_caption_start": "08:20",
+      "step_caption_end": "08:26"
+    },
+    {
+      "step_caption": "Depress the plunger steadily until the syringe is empty.",
+      "step_caption_start": "08:26",
+      "step_caption_end": "08:33"
+    },
+    {
+      "step_caption": "Withdraw the needle after a count of 10.",
+      "step_caption_start": "08:33",
+      "step_caption_end": "08:37"
+    },
+    {
+      "step_caption": "Dispose of the needle and syringe in a sharps container.",
+      "step_caption_start": "08:37",
+      "step_caption_end": "08:42"
+    },
+    {
+      "step_caption": "Apply a clean tissue to the injection site with gentle pressure for a minute or two.",
+      "step_caption_start": "08:42",
+      "step_caption_end": "08:50"
+    },
+    {
+      "step_caption": "Seek medical help by calling 999.",
+      "step_caption_start": "08:50",
+      "step_caption_end": "08:53"
+    }
+  ],
+  "video_length": 762
+}

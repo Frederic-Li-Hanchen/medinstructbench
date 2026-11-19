@@ -1,0 +1,40 @@
+{
+  "sample_id": 60649,
+  "video_id": "S6bjoyr8Cwc",
+  "question": "how to collect a urine sample?",
+  "segment_start": "00:10",
+  "segment_end": "02:04",
+  "steps_list": [
+    {
+      "step_caption": "Clamp the catheter tubing below the collection port.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Clean the collection port with an alcohol swab.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Draw urine from the port using a syringe.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Remove the clamp from the tubing.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Open the sterile specimen cup.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Inject the urine into the cup and close the lid.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "02:04"
+    }
+  ],
+  "video_length": 276
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 68731,
+  "video_id": "a6EnCVhl4BE",
+  "question": "how to handle sterilization pouches?",
+  "segment_start": "01:35",
+  "segment_end": "02:49",
+  "steps_list": [
+    {
+      "step_caption": "Remove instrument from torn pack and place in a new sterilization pouch.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Examine the sterilization pouch for punctures or tears.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Place dry sterilization pouches in a transfer tote.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:49"
+    }
+  ],
+  "video_length": 173
+}

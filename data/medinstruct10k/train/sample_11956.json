@@ -1,0 +1,20 @@
+{
+  "sample_id": 11956,
+  "video_id": "yaCLc9Vx_yU",
+  "question": "how to deliver a shock using an automated external defibrillator (AED)?",
+  "segment_start": "01:56",
+  "segment_end": "02:11",
+  "steps_list": [
+    {
+      "step_caption": "Wait for the AED to prompt you to clear the patient.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Press the flashing shock button.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:11"
+    }
+  ],
+  "video_length": 156
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 16058,
+  "video_id": "eT5_YuHPNR4",
+  "question": "how to measure calcaneus movement using a goniometer",
+  "segment_start": "05:31",
+  "segment_end": "06:41",
+  "steps_list": [
+    {
+      "step_caption": "Relax the patient's foot to assess the starting position",
+      "step_caption_start": "05:31",
+      "step_caption_end": "05:45"
+    },
+    {
+      "step_caption": "Instruct the patient to perform active plantar flexion",
+      "step_caption_start": "05:45",
+      "step_caption_end": "05:49"
+    },
+    {
+      "step_caption": "Avoid incorrectly aligning the moving arm with the fifth metatarsal",
+      "step_caption_start": "05:49",
+      "step_caption_end": "05:58"
+    },
+    {
+      "step_caption": "Align the moving arm of the goniometer with the calcaneus",
+      "step_caption_start": "05:58",
+      "step_caption_end": "06:07"
+    },
+    {
+      "step_caption": "Determine the starting angle using the inner circle of the goniometer",
+      "step_caption_start": "06:07",
+      "step_caption_end": "06:27"
+    },
+    {
+      "step_caption": "Read the final angle to calculate the total range of motion",
+      "step_caption_start": "06:27",
+      "step_caption_end": "06:41"
+    }
+  ],
+  "video_length": 404
+}

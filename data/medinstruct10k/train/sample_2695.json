@@ -1,0 +1,30 @@
+{
+  "sample_id": 2695,
+  "video_id": "kW3Pyv27T8E",
+  "question": "how to apply a Combat Application Tourniquet (CAT)?",
+  "segment_start": "02:46",
+  "segment_end": "04:04",
+  "steps_list": [
+    {
+      "step_caption": "Position the CAT on the limb and pull the strap tight to secure it.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "03:12"
+    },
+    {
+      "step_caption": "Twist the windlass rod until the bleeding stops.",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:27"
+    },
+    {
+      "step_caption": "Lock the windlass rod into the clip to hold it in place.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:38"
+    },
+    {
+      "step_caption": "Secure the windlass rod and clip with the velcro strap and seek medical help.",
+      "step_caption_start": "03:38",
+      "step_caption_end": "04:04"
+    }
+  ],
+  "video_length": 279
+}

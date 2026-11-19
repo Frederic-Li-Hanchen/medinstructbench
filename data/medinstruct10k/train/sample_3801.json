@@ -1,0 +1,30 @@
+{
+  "sample_id": 3801,
+  "video_id": "uMbrJZu_Bag",
+  "question": "how to set a daily step goal for a child?",
+  "segment_start": "05:29",
+  "segment_end": "06:20",
+  "steps_list": [
+    {
+      "step_caption": "Navigate to the steps area in the app menu.",
+      "step_caption_start": "05:29",
+      "step_caption_end": "05:53"
+    },
+    {
+      "step_caption": "Choose an easy, normal, or hard task for the step goal.",
+      "step_caption_start": "05:53",
+      "step_caption_end": "05:59"
+    },
+    {
+      "step_caption": "Enter the reward for completing the goal and press done.",
+      "step_caption_start": "05:59",
+      "step_caption_end": "06:06"
+    },
+    {
+      "step_caption": "Verify the updated step goal on the child's connected watch.",
+      "step_caption_start": "06:06",
+      "step_caption_end": "06:20"
+    }
+  ],
+  "video_length": 394
+}

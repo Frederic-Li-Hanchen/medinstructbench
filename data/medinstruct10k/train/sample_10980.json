@@ -1,0 +1,35 @@
+{
+  "sample_id": 10980,
+  "video_id": "gl-X8V6Qkow",
+  "question": "how to make a homemade ice pack?",
+  "segment_start": "00:04",
+  "segment_end": "00:46",
+  "steps_list": [
+    {
+      "step_caption": "Gather water, rubbing alcohol, and a freezer-safe plastic bag.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Mix three parts water to one part rubbing alcohol.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Pour the mixture into the plastic bag and seal it.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Place the bag in the freezer for at least an hour before using.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Store the ice pack back in the freezer after use.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:46"
+    }
+  ],
+  "video_length": 56
+}

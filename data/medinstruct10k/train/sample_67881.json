@@ -1,0 +1,25 @@
+{
+  "sample_id": 67881,
+  "video_id": "7O85r-lwkKM",
+  "question": "how to assess the wound closure?",
+  "segment_start": "02:28",
+  "segment_end": "03:32",
+  "steps_list": [
+    {
+      "step_caption": "Pump air into the device to apply pressure beneath the simulated wound.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Read the gauge to monitor the exact pressure being applied.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Inspect the wound closure to verify its stability under pressure.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:32"
+    }
+  ],
+  "video_length": 230
+}

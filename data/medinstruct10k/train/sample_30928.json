@@ -1,0 +1,20 @@
+{
+  "sample_id": 30928,
+  "video_id": "QQuyzOlG3Bk",
+  "question": "how to perform a monofilament test for sensation",
+  "segment_start": "20:38",
+  "segment_end": "21:40",
+  "steps_list": [
+    {
+      "step_caption": "Demonstrate the proper calibration and bending force of the monofilament.",
+      "step_caption_start": "20:38",
+      "step_caption_end": "21:13"
+    },
+    {
+      "step_caption": "Test the monofilament on a proximal area to ensure the patient recognizes the sensation.",
+      "step_caption_start": "21:13",
+      "step_caption_end": "21:40"
+    }
+  ],
+  "video_length": 1626
+}

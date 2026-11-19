@@ -1,0 +1,25 @@
+{
+  "sample_id": 2655,
+  "video_id": "RFncdUfaJNg",
+  "question": "how to wash and sanitize your hands before greeting a patient?",
+  "segment_start": "00:28",
+  "segment_end": "00:52",
+  "steps_list": [
+    {
+      "step_caption": "Dispense hand sanitizer into the palm of your hand.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Rub your hands together for 15 to 20 seconds until they are completely dry.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Greet the patient and introduce yourself.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:52"
+    }
+  ],
+  "video_length": 187
+}

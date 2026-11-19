@@ -1,0 +1,35 @@
+{
+  "sample_id": 53245,
+  "video_id": "s0VjebxhyTg",
+  "question": "how to remove the wax from the ear?",
+  "segment_start": "00:58",
+  "segment_end": "03:02",
+  "steps_list": [
+    {
+      "step_caption": "Remove the wax with a hook carefully",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Pull out the wax using alligator forceps",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Use a suction to peel off the wax",
+      "step_caption_start": "01:26",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Use alligator forceps to pull out the wax",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Remove the rest of the wax and show the eardrum",
+      "step_caption_start": "02:36",
+      "step_caption_end": "03:02"
+    }
+  ],
+  "video_length": 188
+}

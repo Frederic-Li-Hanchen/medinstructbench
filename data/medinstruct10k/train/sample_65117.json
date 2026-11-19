@@ -1,0 +1,40 @@
+{
+  "sample_id": 65117,
+  "video_id": "t9chmk8iFno",
+  "question": "how to prepare a catheter?",
+  "segment_start": "05:15",
+  "segment_end": "07:38",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands.",
+      "step_caption_start": "05:15",
+      "step_caption_end": "05:28"
+    },
+    {
+      "step_caption": "Put on sterile gloves.",
+      "step_caption_start": "05:28",
+      "step_caption_end": "06:24"
+    },
+    {
+      "step_caption": "Open the iodine and pour it over the cotton balls.",
+      "step_caption_start": "06:24",
+      "step_caption_end": "06:44"
+    },
+    {
+      "step_caption": "Prepare the forceps for cleaning the patient.",
+      "step_caption_start": "06:44",
+      "step_caption_end": "06:52"
+    },
+    {
+      "step_caption": "Squirt the lubricant into the tray.",
+      "step_caption_start": "06:52",
+      "step_caption_end": "07:05"
+    },
+    {
+      "step_caption": "Attach the sterile water to the catheter.",
+      "step_caption_start": "07:05",
+      "step_caption_end": "07:38"
+    }
+  ],
+  "video_length": 462
+}

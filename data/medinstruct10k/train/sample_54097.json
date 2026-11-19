@@ -1,0 +1,25 @@
+{
+  "sample_id": 54097,
+  "video_id": "7n3EwnlDauk",
+  "question": "how to perform a head tilt chin lift to open the airway?",
+  "segment_start": "00:40",
+  "segment_end": "01:30",
+  "steps_list": [
+    {
+      "step_caption": "Place the palm of your hand on the patient's forehead to apply pressure.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Use your fingertips to lift up on the patient's chin and open the airway.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Place your ear near the patient's mouth to listen for breaths while observing the chest for movement.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:30"
+    }
+  ],
+  "video_length": 92
+}

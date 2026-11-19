@@ -1,0 +1,25 @@
+{
+  "sample_id": 69085,
+  "video_id": "RFncdUfaJNg",
+  "question": "how to apply a tourniquet?",
+  "segment_start": "01:46",
+  "segment_end": "02:15",
+  "steps_list": [
+    {
+      "step_caption": "Place the tourniquet under the arm and pull it tight.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Tuck the tourniquet under itself, leaving a small tab to release it.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Make sure the tourniquet is smooth and flat, with the ends pointing up.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:15"
+    }
+  ],
+  "video_length": 187
+}

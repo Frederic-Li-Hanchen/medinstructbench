@@ -1,0 +1,30 @@
+{
+  "sample_id": 58521,
+  "video_id": "CYeGdqH9trM",
+  "question": "how to perform chest compressions?",
+  "segment_start": "02:30",
+  "segment_end": "03:36",
+  "steps_list": [
+    {
+      "step_caption": "Interlock your fingers and lift them up",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Place your hands on the middle of the victim's chest with your arms straight",
+      "step_caption_start": "02:39",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Perform 30 compressions",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Allow the chest to fully recoil between compressions",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:36"
+    }
+  ],
+  "video_length": 300
+}

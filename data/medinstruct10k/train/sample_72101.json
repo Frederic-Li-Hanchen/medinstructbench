@@ -1,0 +1,20 @@
+{
+  "sample_id": 72101,
+  "video_id": "v75csE6OE2s",
+  "question": "how to put an absorbent pad by the patient?",
+  "segment_start": "02:47",
+  "segment_end": "03:06",
+  "steps_list": [
+    {
+      "step_caption": "Take off the gloves.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Put an absorbent pad by the patient.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:06"
+    }
+  ],
+  "video_length": 368
+}

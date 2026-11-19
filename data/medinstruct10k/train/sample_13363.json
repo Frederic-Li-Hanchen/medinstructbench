@@ -1,0 +1,40 @@
+{
+  "sample_id": 13363,
+  "video_id": "JNuiNWBR76U",
+  "question": "how to clean your retainer?",
+  "segment_start": "00:00",
+  "segment_end": "01:01",
+  "steps_list": [
+    {
+      "step_caption": "Fill a cup with warm water.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:08"
+    },
+    {
+      "step_caption": "Drop a tablet into the water.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:16"
+    },
+    {
+      "step_caption": "Put your retainer in the cup.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Take the retainer out and rinse it off.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Brush the retainer with a toothbrush.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Rinse the retainer off again.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:01"
+    }
+  ],
+  "video_length": 145
+}

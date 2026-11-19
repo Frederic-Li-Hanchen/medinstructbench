@@ -1,0 +1,20 @@
+{
+  "sample_id": 12946,
+  "video_id": "EWFNJdQixTg",
+  "question": "how to flush an enteral tube after medication administration",
+  "segment_start": "07:55",
+  "segment_end": "08:27",
+  "steps_list": [
+    {
+      "step_caption": "Flush the enteral tube with 30 milliliters of water.",
+      "step_caption_start": "07:55",
+      "step_caption_end": "08:06"
+    },
+    {
+      "step_caption": "Disconnect the syringe, close the tube port, and maintain the patient in a sitting position of at least 30 degrees.",
+      "step_caption_start": "08:06",
+      "step_caption_end": "08:27"
+    }
+  ],
+  "video_length": 541
+}

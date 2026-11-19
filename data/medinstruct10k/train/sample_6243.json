@@ -1,0 +1,30 @@
+{
+  "sample_id": 6243,
+  "video_id": "8RF1mTCaPwo",
+  "question": "how to get rid of ear wax?",
+  "segment_start": "01:52",
+  "segment_end": "02:52",
+  "steps_list": [
+    {
+      "step_caption": "Instill a solution of half alcohol and half white vinegar into the ear.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Apply over-the-counter medications, mineral oil, or baby oil to loosen the ear wax.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Wash the outside of the ear with warm water and soap using a washcloth.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Consult a doctor to examine the ear with an otoscope if experiencing pain or hearing loss.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:52"
+    }
+  ],
+  "video_length": 223
+}

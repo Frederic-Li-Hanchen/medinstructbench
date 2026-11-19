@@ -1,0 +1,35 @@
+{
+  "sample_id": 67903,
+  "video_id": "ZV01-lwNwng",
+  "question": "how to use a gutter frame for walking?",
+  "segment_start": "01:58",
+  "segment_end": "02:57",
+  "steps_list": [
+    {
+      "step_caption": "Push the frame forward and take weight through the forearms.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Do not pull on the frame to stand or sit.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Ensure that the gutters are at the correct height.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Avoid leaning too far forwards or backwards.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Be aware that the frame's back wheels may not fit under chairs or beds.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "02:57"
+    }
+  ],
+  "video_length": 281
+}

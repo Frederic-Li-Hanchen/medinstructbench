@@ -1,0 +1,27 @@
+{
+  "sample_id": 2297,
+  "question": "How to perform scapular pinches to strengthen the rotator cuff?",
+  "video_id": "Aq6RMo7RJ9c",
+  "segment_start": "07:43",
+  "segment_end": "08:51",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Pull your shoulder blades together (retract the scapulae).",
+      "step_caption_start": "07:43",
+      "step_caption_end": "07:57"
+    },
+    {
+      "step_caption": "Depress your shoulder blades by tucking them down toward your back pockets.",
+      "step_caption_start": "07:57",
+      "step_caption_end": "08:21"
+    },
+    {
+      "step_caption": "Perform the scapular pinch by pulling the shoulder blades back and down, holding for a three count, then relaxing.",
+      "step_caption_start": "08:21",
+      "step_caption_end": "08:51"
+    }
+  ],
+  "video_length": 870
+}

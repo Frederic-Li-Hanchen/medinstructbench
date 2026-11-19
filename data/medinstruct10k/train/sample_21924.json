@@ -1,0 +1,25 @@
+{
+  "sample_id": 21924,
+  "video_id": "9uSSBu-5eSY",
+  "question": "how to mix the insulin bottle before injecting it?",
+  "segment_start": "02:11",
+  "segment_end": "02:40",
+  "steps_list": [
+    {
+      "step_caption": "Check the appearance of the insulin before use.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Gently roll the cloudy insulin bottle between your hands.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Wipe the top of the insulin bottle with an alcohol swab.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:40"
+    }
+  ],
+  "video_length": 438
+}

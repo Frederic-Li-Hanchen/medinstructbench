@@ -1,0 +1,27 @@
+{
+  "sample_id": 1177,
+  "question": "How to do a dumbbell shoulder press for osteoporosis?",
+  "video_id": "Hy_TdbU6ALA",
+  "segment_start": "02:42",
+  "segment_end": "03:22",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Sit on a chair holding a light dumbbell (or water bottle or can) in each hand.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Raise the dumbbells to shoulder height while seated with your back stabilized.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Press the dumbbells overhead and lower them slowly with control, repeating for the set.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:22"
+    }
+  ],
+  "video_length": 667
+}

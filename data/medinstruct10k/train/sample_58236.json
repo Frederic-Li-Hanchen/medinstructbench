@@ -1,0 +1,35 @@
+{
+  "sample_id": 58236,
+  "video_id": "Q17iKeMb8eQ",
+  "question": "how to administer a rectal suppository using an applicator?",
+  "segment_start": "00:47",
+  "segment_end": "01:18",
+  "steps_list": [
+    {
+      "step_caption": "Put the suppository in the applicator.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Drape the patient.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Insert the applicator three to four inches against the posterior wall.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Remove the applicator and redrape the patient.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Give the patient the call light and remind them to lay there for ten minutes.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:18"
+    }
+  ],
+  "video_length": 77
+}

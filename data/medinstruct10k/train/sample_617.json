@@ -1,0 +1,25 @@
+{
+  "sample_id": 617,
+  "video_id": "i-prMigMM2k",
+  "question": "how to masseter a muscle to diagnose trigger point pain?",
+  "segment_start": "02:18",
+  "segment_end": "03:15",
+  "steps_list": [
+    {
+      "step_caption": "Feel the masseter muscle to get a sense of it.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Have the patient clench to feel the muscle activate.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Use a pincer grip to feel for taut bands and dense palpable nodules.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "03:15"
+    }
+  ],
+  "video_length": 407
+}

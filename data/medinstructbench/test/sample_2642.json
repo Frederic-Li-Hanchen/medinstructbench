@@ -1,0 +1,47 @@
+{
+  "sample_id": 2642,
+  "question": "How to use resistance to check for sports-related shoulder injuries?",
+  "video_id": "iDdCZkRonEg",
+  "segment_start": "03:01",
+  "segment_end": "04:02",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Test resisted forward flexion by having the patient hold both arms straight out in front and press up against your resistance.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Test resisted abduction by having the patient hold both arms out to the sides and press up against your resistance.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Test resisted extension of the right arm by having the patient push the straight arm backward against your hand.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Test resisted extension of the left arm by having the patient push it straight back against your hand.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Test resisted external rotation with the patient's elbows bent at the sides.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Test resisted internal rotation with the patient's elbows bent at the sides.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "04:01"
+    },
+    {
+      "step_caption": "Begin the next resisted shoulder test with the patient's arms held straight out in front.",
+      "step_caption_start": "04:01",
+      "step_caption_end": "04:02"
+    }
+  ],
+  "video_length": 546
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 12191,
+  "video_id": "lKEL7rONx5c",
+  "question": "how to assess a patient's breathing and capillary refill",
+  "segment_start": "01:19",
+  "segment_end": "01:42",
+  "steps_list": [
+    {
+      "step_caption": "Assess breathing by looking, listening, and feeling for chest movement or expulsion of air.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Check capillary refill by pressing on the chest for two seconds and observing the skin color response.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:42"
+    }
+  ],
+  "video_length": 166
+}

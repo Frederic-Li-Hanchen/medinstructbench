@@ -1,0 +1,32 @@
+{
+  "sample_id": 1934,
+  "question": "How to strengthen the rotator cuff with shoulder external rotation and a weight?",
+  "video_id": "6u8QpNmQy_g",
+  "segment_start": "05:23",
+  "segment_end": "06:08",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Prepare for the shoulder external rotation exercise with a weight.",
+      "step_caption_start": "05:23",
+      "step_caption_end": "05:33"
+    },
+    {
+      "step_caption": "Lie on your side with the working arm on top and grasp a weight or soup can in that hand.",
+      "step_caption_start": "05:33",
+      "step_caption_end": "05:49"
+    },
+    {
+      "step_caption": "Keep the elbow tucked against your side, bent at 90 degrees.",
+      "step_caption_start": "05:49",
+      "step_caption_end": "05:54"
+    },
+    {
+      "step_caption": "Rotate the forearm down toward your side and back up repeatedly, keeping the elbow at your side.",
+      "step_caption_start": "05:54",
+      "step_caption_end": "06:08"
+    }
+  ],
+  "video_length": 690
+}

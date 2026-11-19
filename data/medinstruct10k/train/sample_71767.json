@@ -1,0 +1,40 @@
+{
+  "sample_id": 71767,
+  "video_id": "lpHkpBx2Lcs",
+  "question": "how to apply AED pads to a patient?",
+  "segment_start": "02:57",
+  "segment_end": "03:18",
+  "steps_list": [
+    {
+      "step_caption": "Tear the package across the dotted line to remove the AED pads.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Peel one white pad completely from the blue plastic backing.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:03"
+    },
+    {
+      "step_caption": "Firmly place the first pad on the patient's upper right chest.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Peel the second white pad from the blue plastic backing.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Firmly place the second pad on the patient's lower left chest, as shown on the pads.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Stand clear and do not touch the patient while the AED analyzes the heart rhythm.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:18"
+    }
+  ],
+  "video_length": 271
+}

@@ -1,0 +1,47 @@
+{
+  "sample_id": 1188,
+  "question": "How to fix rounded shoulders by performing imaginary face pulls?",
+  "video_id": "Lh6hm2sfAxA",
+  "segment_start": "03:11",
+  "segment_end": "05:06",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit in a sturdy chair with good upright posture.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Place two fingers on the chin and perform a chin retraction, driving the head straight back to activate the neck and upper back muscles.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Make fists and extend the arms forward shoulder-width apart as if holding a towel or stick between the hands.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Bend the elbows to pull the imaginary towel toward the face, winging the elbows back to squeeze the shoulder blades, and hold 5\u201310 seconds.",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:23"
+    },
+    {
+      "step_caption": "Rotate the arms so the fingers point to the ceiling, pull the elbows back further to open the chest, and hold 5\u201310 seconds.",
+      "step_caption_start": "04:23",
+      "step_caption_end": "04:38"
+    },
+    {
+      "step_caption": "Raise the arms straight overhead until the hands overlap and hold 5\u201310 seconds.",
+      "step_caption_start": "04:38",
+      "step_caption_end": "04:49"
+    },
+    {
+      "step_caption": "Slowly lower the arms back down and relax, repeating the sequence 3\u20135 times.",
+      "step_caption_start": "04:49",
+      "step_caption_end": "05:06"
+    }
+  ],
+  "video_length": 615
+}

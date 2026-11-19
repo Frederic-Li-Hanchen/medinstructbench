@@ -1,0 +1,35 @@
+{
+  "sample_id": 27742,
+  "video_id": "zAouN81I09E",
+  "question": "how to perform cpr with an automated external defibrillator?",
+  "segment_start": "00:49",
+  "segment_end": "02:09",
+  "steps_list": [
+    {
+      "step_caption": "Retrieve the AED and prepare it for use.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Deliver chest compressions while counting out loud.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Apply the AED pads to the patient.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Open the airway to give two rescue breaths, and continue CPR cycles of thirty compressions and two breaths.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Allow full chest recoil between compressions, and switch positions while the AED analyzes the heart rhythm.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "02:09"
+    }
+  ],
+  "video_length": 147
+}

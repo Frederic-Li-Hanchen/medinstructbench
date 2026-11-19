@@ -1,0 +1,30 @@
+{
+  "sample_id": 2427,
+  "video_id": "_jYYJJSjp6M",
+  "question": "how to pull out a loose tooth using a paper towel for better grip?",
+  "segment_start": "00:30",
+  "segment_end": "00:51",
+  "steps_list": [
+    {
+      "step_caption": "Try to pull out the tooth with your fingers",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Wipe your hands off with a paper towel",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Use the paper towel to grip the tooth",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Give the tooth a quick pull",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:51"
+    }
+  ],
+  "video_length": 98
+}

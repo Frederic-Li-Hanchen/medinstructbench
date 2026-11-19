@@ -1,0 +1,30 @@
+{
+  "sample_id": 72156,
+  "video_id": "qMxcrZbP--c",
+  "question": "how to properly brush your teeth to prevent receding gums?",
+  "segment_start": "00:51",
+  "segment_end": "01:24",
+  "steps_list": [
+    {
+      "step_caption": "Do not scrub back and forth when brushing.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Brush for at least two minutes, spending 30 seconds on each quadrant.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Follow the manufacturer's recommendations if using an electric toothbrush.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Hold the toothbrush at a 45-degree angle and use soft bristles.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:24"
+    }
+  ],
+  "video_length": 85
+}

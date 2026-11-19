@@ -1,0 +1,25 @@
+{
+  "sample_id": 7319,
+  "video_id": "HePddRHyg90",
+  "question": "how to use a dental plaque disclosing tablet",
+  "segment_start": "02:03",
+  "segment_end": "02:29",
+  "steps_list": [
+    {
+      "step_caption": "Take the disclosing tablet out of the packaging.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Chew the disclosing tablet.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Swish the disclosing tablet around the mouth.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:29"
+    }
+  ],
+  "video_length": 258
+}

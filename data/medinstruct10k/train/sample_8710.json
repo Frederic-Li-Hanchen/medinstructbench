@@ -1,0 +1,25 @@
+{
+  "sample_id": 8710,
+  "video_id": "n6OGPCyaTDI",
+  "question": "how to determine if a patient is suitable for soft toric lenses?",
+  "segment_start": "00:49",
+  "segment_end": "01:48",
+  "steps_list": [
+    {
+      "step_caption": "Display the full acuity chart to the patient to begin the evaluation.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Instruct the patient to indicate as soon as they notice blur, then slowly twist the axis dial clockwise until they tell you to stop.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Rotate the cylinder axis counter-clockwise until the patient indicates blur to determine their sensitivity to axis alignment based on the amount of rotation tolerated.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:48"
+    }
+  ],
+  "video_length": 158
+}

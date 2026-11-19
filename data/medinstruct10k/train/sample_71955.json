@@ -1,0 +1,25 @@
+{
+  "sample_id": 71955,
+  "video_id": "3kI03Gs5ntU",
+  "question": "how to use a damp sponge to treat a boo-boo?",
+  "segment_start": "00:57",
+  "segment_end": "01:27",
+  "steps_list": [
+    {
+      "step_caption": "Get a damp sponge and a resealable plastic bag.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Put the sponge in the bag.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Place the bag in the freezer for 90 minutes.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:27"
+    }
+  ],
+  "video_length": 150
+}

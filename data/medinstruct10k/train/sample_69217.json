@@ -1,0 +1,25 @@
+{
+  "sample_id": 69217,
+  "video_id": "l0dA5KtwJsU",
+  "question": "how to use an electric toothbrush?",
+  "segment_start": "01:25",
+  "segment_end": "01:59",
+  "steps_list": [
+    {
+      "step_caption": "Observe the incorrect scrubbing motion to avoid when using an electric toothbrush",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Angle the brush at 45 degrees to the gum and let the head rotation do the cleaning",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Avoid any backward and forward scrubbing motion to maintain the toothbrush's effectiveness",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:59"
+    }
+  ],
+  "video_length": 121
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 7040,
+  "video_id": "x81-oh8L7-0",
+  "question": "how to clean and dry nebulizer components",
+  "segment_start": "03:47",
+  "segment_end": "04:00",
+  "steps_list": [
+    {
+      "step_caption": "Rinse the parts in water to remove all soap.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Lay flat on a paper towel to air dry.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "03:53"
+    },
+    {
+      "step_caption": "Do not disinfect the tubing.",
+      "step_caption_start": "03:53",
+      "step_caption_end": "04:00"
+    }
+  ],
+  "video_length": 254
+}

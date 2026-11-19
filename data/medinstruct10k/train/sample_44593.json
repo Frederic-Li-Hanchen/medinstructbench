@@ -1,0 +1,35 @@
+{
+  "sample_id": 44593,
+  "video_id": "ffugFCxmnbs",
+  "question": "how to use Vapor-Clean filters during a Malignant Hyperthermia (MH) crisis",
+  "segment_start": "06:54",
+  "segment_end": "08:07",
+  "steps_list": [
+    {
+      "step_caption": "Turn off the anesthetic immediately.",
+      "step_caption_start": "06:54",
+      "step_caption_end": "07:30"
+    },
+    {
+      "step_caption": "Turn the fresh gas flows up to greater than 10 L/min.",
+      "step_caption_start": "07:30",
+      "step_caption_end": "07:34"
+    },
+    {
+      "step_caption": "Remove the existing breathing circuit and bag.",
+      "step_caption_start": "07:34",
+      "step_caption_end": "07:44"
+    },
+    {
+      "step_caption": "Place the Vapor-Clean filters on the inspiratory and expiratory sides.",
+      "step_caption_start": "07:44",
+      "step_caption_end": "07:52"
+    },
+    {
+      "step_caption": "Replace the circuit with a new breathing circuit and bag.",
+      "step_caption_start": "07:52",
+      "step_caption_end": "08:07"
+    }
+  ],
+  "video_length": 678
+}

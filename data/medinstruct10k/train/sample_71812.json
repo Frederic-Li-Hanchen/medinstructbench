@@ -1,0 +1,30 @@
+{
+  "sample_id": 71812,
+  "video_id": "rqBiByEbMHc",
+  "question": "how to replace the filter on a home medical equipment?",
+  "segment_start": "05:35",
+  "segment_end": "06:08",
+  "steps_list": [
+    {
+      "step_caption": "Grasp the filter cover firmly and pull it away from the unit.",
+      "step_caption_start": "05:35",
+      "step_caption_end": "05:46"
+    },
+    {
+      "step_caption": "Remove and discard the old filter from the cover.",
+      "step_caption_start": "05:46",
+      "step_caption_end": "05:49"
+    },
+    {
+      "step_caption": "Insert a new filter into the filter cover.",
+      "step_caption_start": "05:49",
+      "step_caption_end": "05:53"
+    },
+    {
+      "step_caption": "Push the filter cover with the new filter back into position on the unit.",
+      "step_caption_start": "05:53",
+      "step_caption_end": "06:08"
+    }
+  ],
+  "video_length": 408
+}

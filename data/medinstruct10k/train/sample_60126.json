@@ -1,0 +1,25 @@
+{
+  "sample_id": 60126,
+  "video_id": "GO403T2tlQo",
+  "question": "how to use a crutch?",
+  "segment_start": "03:56",
+  "segment_end": "04:28",
+  "steps_list": [
+    {
+      "step_caption": "Put one crutch down to use a single crutch.",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:06"
+    },
+    {
+      "step_caption": "Hold the crutch on the side opposite your injured leg.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:18"
+    },
+    {
+      "step_caption": "Step forward with your injured leg and the crutch simultaneously.",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:28"
+    }
+  ],
+  "video_length": 303
+}

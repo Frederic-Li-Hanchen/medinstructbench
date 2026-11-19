@@ -1,0 +1,22 @@
+{
+  "sample_id": 2129,
+  "question": "How to reduce stress by relaxing your calf muscles? ",
+  "video_id": "ClqPtWzozXs",
+  "segment_start": "01:59",
+  "segment_end": "02:20",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Point your toes down toward the floor to tense your calf muscles and hold for a few moments.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Release the tension and relax your calf muscles.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:20"
+    }
+  ],
+  "video_length": 354
+}

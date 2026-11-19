@@ -1,0 +1,30 @@
+{
+  "sample_id": 24234,
+  "video_id": "OsOiTf2A36E",
+  "question": "how to insert a foley catheter in a female",
+  "segment_start": "10:17",
+  "segment_end": "12:06",
+  "steps_list": [
+    {
+      "step_caption": "Spread the labia",
+      "step_caption_start": "10:17",
+      "step_caption_end": "10:35"
+    },
+    {
+      "step_caption": "Clean the perineal area from top to bottom",
+      "step_caption_start": "10:35",
+      "step_caption_end": "11:27"
+    },
+    {
+      "step_caption": "Lubricate the foley catheter",
+      "step_caption_start": "11:27",
+      "step_caption_end": "11:52"
+    },
+    {
+      "step_caption": "Find the urethra",
+      "step_caption_start": "11:52",
+      "step_caption_end": "12:06"
+    }
+  ],
+  "video_length": 915
+}

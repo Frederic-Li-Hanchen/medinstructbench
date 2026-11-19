@@ -1,0 +1,45 @@
+{
+  "sample_id": 21919,
+  "video_id": "_fCqEIn7ccA",
+  "question": "how to inject a solution into the body?",
+  "segment_start": "02:36",
+  "segment_end": "03:45",
+  "steps_list": [
+    {
+      "step_caption": "Expose the injection site.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Hold the pen like a dart.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Insert the pen straight into the skin.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Push the injector button to inject the solution.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:12"
+    },
+    {
+      "step_caption": "Hold the pen in place for 10 seconds.",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Remove the needle from the skin.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:35"
+    },
+    {
+      "step_caption": "Put the protective cap back on the pen to remove the needle.",
+      "step_caption_start": "03:35",
+      "step_caption_end": "03:45"
+    }
+  ],
+  "video_length": 233
+}

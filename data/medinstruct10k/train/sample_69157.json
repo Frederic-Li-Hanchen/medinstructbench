@@ -1,0 +1,35 @@
+{
+  "sample_id": 69157,
+  "video_id": "cmdZ9ygz2eI",
+  "question": "how to properly brush and floss while wearing braces?",
+  "segment_start": "00:42",
+  "segment_end": "02:28",
+  "steps_list": [
+    {
+      "step_caption": "Brush teeth with an electric toothbrush and non-whitening toothpaste.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Brush between the brackets using a small interdental brush.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Floss teeth using a water flosser with the standard jet tip.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Clean the brackets using a water flosser with the orthodontic tip.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Clean the gums using a water flosser with the pik pocket tip.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:28"
+    }
+  ],
+  "video_length": 202
+}

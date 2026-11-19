@@ -1,0 +1,25 @@
+{
+  "sample_id": 44027,
+  "video_id": "4zzrjioX5v4",
+  "question": "how to prepare supplies for an injection",
+  "segment_start": "04:36",
+  "segment_end": "04:59",
+  "steps_list": [
+    {
+      "step_caption": "Wash hands.",
+      "step_caption_start": "04:36",
+      "step_caption_end": "04:41"
+    },
+    {
+      "step_caption": "Put on gloves.",
+      "step_caption_start": "04:41",
+      "step_caption_end": "04:52"
+    },
+    {
+      "step_caption": "Set up supplies such as alcohol pads and syringes.",
+      "step_caption_start": "04:52",
+      "step_caption_end": "04:59"
+    }
+  ],
+  "video_length": 593
+}

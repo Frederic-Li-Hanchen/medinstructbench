@@ -1,0 +1,40 @@
+{
+  "sample_id": 13909,
+  "video_id": "A05f8YdLx7U",
+  "question": "how to clean glasses with warm water and soap?",
+  "segment_start": "00:26",
+  "segment_end": "02:26",
+  "steps_list": [
+    {
+      "step_caption": "Run glasses under semi-warm water.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Lather soap on hands.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Rub soap on the lenses of the glasses.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Wash hands with water.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Rinse glasses with water.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Wipe edges of glasses.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:26"
+    }
+  ],
+  "video_length": 145
+}

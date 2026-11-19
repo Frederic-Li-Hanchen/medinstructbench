@@ -1,0 +1,20 @@
+{
+  "sample_id": 18008,
+  "video_id": "a6EnCVhl4BE",
+  "question": "how to inspect the pouch after it has been sterilized?",
+  "segment_start": "01:12",
+  "segment_end": "01:40",
+  "steps_list": [
+    {
+      "step_caption": "Remove the tray from the sterilizer and visually inspect the pouches to ensure they are dry.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Examine a wet pouch to see if it is crinkled and transparent.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:40"
+    }
+  ],
+  "video_length": 173
+}

@@ -1,0 +1,62 @@
+{
+  "sample_id": 510,
+  "question": "How to get neck pain relief by performing a levator scapulae stretch?",
+  "video_id": "was4RtzpfJs",
+  "segment_start": "03:17",
+  "segment_end": "04:26",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sitting upright, raise one elbow up and place that hand behind your head to begin the levator scapulae stretch.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Turn your head so your nose points toward the opposite knee.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Use the other hand on the back of your head to pull your nose down toward the opposite knee and hold the stretch.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:38"
+    },
+    {
+      "step_caption": "Alternatively, raise the arm straight up overhead while holding the stretch.",
+      "step_caption_start": "03:38",
+      "step_caption_end": "03:43"
+    },
+    {
+      "step_caption": "Alternatively, lower the arm down to your side while holding the stretch.",
+      "step_caption_start": "03:43",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Return the elbow up behind your head and push the shoulder blade down to deepen the stretch, keeping the nose turned toward the opposite side.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "03:55"
+    },
+    {
+      "step_caption": "Switch sides and raise the other elbow with that hand behind your head.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:00"
+    },
+    {
+      "step_caption": "Turn your head toward the opposite side.",
+      "step_caption_start": "04:00",
+      "step_caption_end": "04:01"
+    },
+    {
+      "step_caption": "Use the other hand to pull your head down so your nose goes toward the opposite knee, rotating rather than side-bending, and hold the stretch.",
+      "step_caption_start": "04:01",
+      "step_caption_end": "04:21"
+    },
+    {
+      "step_caption": "Release the stretch and take a 10-second break.",
+      "step_caption_start": "04:21",
+      "step_caption_end": "04:26"
+    }
+  ],
+  "video_length": 488
+}

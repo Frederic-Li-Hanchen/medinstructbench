@@ -1,0 +1,30 @@
+{
+  "sample_id": 59678,
+  "video_id": "U1Ajq3oLeYU",
+  "question": "how to use the bmi air progressive hand?",
+  "segment_start": "00:00",
+  "segment_end": "02:01",
+  "steps_list": [
+    {
+      "step_caption": "Introduce the product and demonstrate its features.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Pump up the bellows.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Put the hand into the device and strap it.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Progress the patient by undoing the velcro and adding more air to stretch the hand out.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "02:01"
+    }
+  ],
+  "video_length": 121
+}

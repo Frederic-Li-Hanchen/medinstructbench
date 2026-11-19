@@ -1,0 +1,25 @@
+{
+  "sample_id": 7038,
+  "video_id": "x81-oh8L7-0",
+  "question": "how to use a breathing machine?",
+  "segment_start": "02:38",
+  "segment_end": "03:07",
+  "steps_list": [
+    {
+      "step_caption": "Place the mouthpiece onto the holder.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Flick the bottom of the medicine cup.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Switch off the unit.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:07"
+    }
+  ],
+  "video_length": 254
+}

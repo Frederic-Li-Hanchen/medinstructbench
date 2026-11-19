@@ -1,0 +1,20 @@
+{
+  "sample_id": 66964,
+  "video_id": "GdmKCaCZ3Ak",
+  "question": "how to use a defibrillator?",
+  "segment_start": "00:46",
+  "segment_end": "01:04",
+  "steps_list": [
+    {
+      "step_caption": "Perform CPR while another person brings the defibrillator.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Turn the defibrillator on and follow the instructions it gives you.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:04"
+    }
+  ],
+  "video_length": 156
+}

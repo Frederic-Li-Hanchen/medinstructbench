@@ -1,0 +1,40 @@
+{
+  "sample_id": 15983,
+  "video_id": "XEZJWsHdDsM",
+  "question": "how to assess horizontal AB and adduction of the shoulder?",
+  "segment_start": "00:00",
+  "segment_end": "00:51",
+  "steps_list": [
+    {
+      "step_caption": "Ask the patient to sit with good posture.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:09"
+    },
+    {
+      "step_caption": "Palpate the tip of the acromion process to locate the axis of rotation.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Place the goniometer axis over the acromion process and have the patient abduct their arm to 90 degrees.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Align the stable arm of the goniometer perpendicular to the patient's trunk.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Move the patient's arm into horizontal abduction.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Align the movement arm parallel to the longitudinal axis of the humerus by palpating the lateral epicondyle.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:51"
+    }
+  ],
+  "video_length": 79
+}

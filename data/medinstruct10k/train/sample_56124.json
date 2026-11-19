@@ -1,0 +1,20 @@
+{
+  "sample_id": 56124,
+  "video_id": "ym1cSBA-O20",
+  "question": "how to flush the nose with saline?",
+  "segment_start": "02:06",
+  "segment_end": "03:01",
+  "steps_list": [
+    {
+      "step_caption": "Insert the tip of the neti pot into one nostril, keeping your head parallel, and allow the saline solution to drain out of the opposite nostril.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Blow your nose into the sink to expel the saline solution, wipe away any remaining mucus with a tissue, and repeat the procedure on the other nostril.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "03:01"
+    }
+  ],
+  "video_length": 256
+}

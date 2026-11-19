@@ -1,0 +1,35 @@
+{
+  "sample_id": 12955,
+  "video_id": "J66zizn8Pf0",
+  "question": "how to check G-tube placement and flush the tube with a syringe",
+  "segment_start": "03:50",
+  "segment_end": "04:44",
+  "steps_list": [
+    {
+      "step_caption": "Sit in an upright position and wash your hands thoroughly.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "04:16"
+    },
+    {
+      "step_caption": "Fill a syringe with 60 mL of lukewarm water.",
+      "step_caption_start": "04:16",
+      "step_caption_end": "04:20"
+    },
+    {
+      "step_caption": "Straighten out the feeding tube and check the placement mark.",
+      "step_caption_start": "04:20",
+      "step_caption_end": "04:29"
+    },
+    {
+      "step_caption": "Hold the tube above stomach height and open the stopper.",
+      "step_caption_start": "04:29",
+      "step_caption_end": "04:34"
+    },
+    {
+      "step_caption": "Attach the syringe to the tube, flush the water through, and recap the tube tip.",
+      "step_caption_start": "04:34",
+      "step_caption_end": "04:44"
+    }
+  ],
+  "video_length": 552
+}

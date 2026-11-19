@@ -1,0 +1,30 @@
+{
+  "sample_id": 28923,
+  "video_id": "iZ6C1TQ0RNY",
+  "question": "how to make a peppermint cold pack?",
+  "segment_start": "01:27",
+  "segment_end": "02:48",
+  "steps_list": [
+    {
+      "step_caption": "Place a rice-filled sock into a cup and stretch the opening over the rim.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Add five drops of peppermint essential oil to the rice.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Remove the sock from the cup and shake to mix the oil and rice.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Tie a knot at the top of the sock to seal the cold pack.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:48"
+    }
+  ],
+  "video_length": 204
+}

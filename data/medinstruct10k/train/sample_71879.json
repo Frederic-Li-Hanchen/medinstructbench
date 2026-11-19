@@ -1,0 +1,35 @@
+{
+  "sample_id": 71879,
+  "video_id": "9uSSBu-5eSY",
+  "question": "how to inject insulin",
+  "segment_start": "05:43",
+  "segment_end": "06:45",
+  "steps_list": [
+    {
+      "step_caption": "Clean the injection site with an alcohol swab",
+      "step_caption_start": "05:43",
+      "step_caption_end": "06:01"
+    },
+    {
+      "step_caption": "Gently pinch the cleaned area of skin",
+      "step_caption_start": "06:01",
+      "step_caption_end": "06:16"
+    },
+    {
+      "step_caption": "Insert the needle into the pinched skin",
+      "step_caption_start": "06:16",
+      "step_caption_end": "06:30"
+    },
+    {
+      "step_caption": "Push the plunger to inject the insulin and remove the needle",
+      "step_caption_start": "06:30",
+      "step_caption_end": "06:37"
+    },
+    {
+      "step_caption": "Dispose of the used syringe in a sharps container",
+      "step_caption_start": "06:37",
+      "step_caption_end": "06:45"
+    }
+  ],
+  "video_length": 438
+}

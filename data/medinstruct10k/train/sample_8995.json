@@ -1,0 +1,35 @@
+{
+  "sample_id": 8995,
+  "video_id": "qpcaZvBckqk",
+  "question": "how to assist a patient with a bedpan and assess stool clarity for a colonoscopy",
+  "segment_start": "04:52",
+  "segment_end": "05:55",
+  "steps_list": [
+    {
+      "step_caption": "Help the patient roll over to their side.",
+      "step_caption_start": "04:52",
+      "step_caption_end": "05:02"
+    },
+    {
+      "step_caption": "Place a bedpan underneath the patient.",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:10"
+    },
+    {
+      "step_caption": "Reposition the patient comfortably and allow them time to pass stool.",
+      "step_caption_start": "05:10",
+      "step_caption_end": "05:22"
+    },
+    {
+      "step_caption": "Remove the bedpan and assess the characteristics of the stool.",
+      "step_caption_start": "05:22",
+      "step_caption_end": "05:38"
+    },
+    {
+      "step_caption": "Make sure the patient is comfortable and safe.",
+      "step_caption_start": "05:38",
+      "step_caption_end": "05:55"
+    }
+  ],
+  "video_length": 372
+}

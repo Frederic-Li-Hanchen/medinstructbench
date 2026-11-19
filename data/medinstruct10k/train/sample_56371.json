@@ -1,0 +1,40 @@
+{
+  "sample_id": 56371,
+  "video_id": "m4BGh_yRxDs",
+  "question": "how to prepare glucagon injections?",
+  "segment_start": "02:53",
+  "segment_end": "04:28",
+  "steps_list": [
+    {
+      "step_caption": "Remove the cap from the bottle of powder.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Remove the needle cover and push all the liquid into the powder.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:16"
+    },
+    {
+      "step_caption": "Mix the bottle gently until the powder becomes a liquid.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Draw up the amount of glucagon needed into the syringe.",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Draw up the entire amount of diluting fluid in a syringe and inject it into the bottle of glucagon.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Mix the bottle and draw the fluid back into the syringe.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "04:28"
+    }
+  ],
+  "video_length": 362
+}

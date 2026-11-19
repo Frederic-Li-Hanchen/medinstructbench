@@ -1,0 +1,25 @@
+{
+  "sample_id": 54864,
+  "video_id": "r-9OxwOQX9c",
+  "question": "how to walk with crutches?",
+  "segment_start": "05:56",
+  "segment_end": "06:41",
+  "steps_list": [
+    {
+      "step_caption": "Lift your sore foot completely off the ground by bending or straightening the knee.",
+      "step_caption_start": "05:56",
+      "step_caption_end": "06:06"
+    },
+    {
+      "step_caption": "Move both crutches forward, lock your elbows, and swing your good foot past the crutches.",
+      "step_caption_start": "06:06",
+      "step_caption_end": "06:21"
+    },
+    {
+      "step_caption": "Follow safety guidelines to navigate stairs using crutches.",
+      "step_caption_start": "06:21",
+      "step_caption_end": "06:41"
+    }
+  ],
+  "video_length": 730
+}

@@ -1,0 +1,32 @@
+{
+  "sample_id": 2281,
+  "question": "How to sit on a pillow for tailbone pain relief?",
+  "video_id": "_G897_aBy94",
+  "segment_start": "03:02",
+  "segment_end": "04:06",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Grab the pillow you sleep with.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Fold the pillow over so it is tighter and smaller.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Place the folded pillow on your chair.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Sit on the pillow with your weight on your hamstrings toward your knees, keeping good posture.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "04:06"
+    }
+  ],
+  "video_length": 480
+}

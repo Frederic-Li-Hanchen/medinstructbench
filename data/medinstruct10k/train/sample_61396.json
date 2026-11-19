@@ -1,0 +1,25 @@
+{
+  "sample_id": 61396,
+  "video_id": "O5F7miluMnY",
+  "question": "how to apply a tourniquet above a wound?",
+  "segment_start": "02:01",
+  "segment_end": "02:18",
+  "steps_list": [
+    {
+      "step_caption": "Point out the location of the wound",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Get the tourniquet ready for application",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Place the tourniquet two inches above the wound",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:18"
+    }
+  ],
+  "video_length": 364
+}

@@ -1,0 +1,32 @@
+{
+  "sample_id": 1401,
+  "question": "How to do open mouth exercise?",
+  "video_id": "EM18snVgV_c",
+  "segment_start": "05:14",
+  "segment_end": "05:54",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Press the tip of your tongue against the lower front teeth, curling it forward.",
+      "step_caption_start": "05:14",
+      "step_caption_end": "05:22"
+    },
+    {
+      "step_caption": "Sit tall with proud posture.",
+      "step_caption_start": "05:22",
+      "step_caption_end": "05:26"
+    },
+    {
+      "step_caption": "Open your mouth wide and push your head back over your shoulders.",
+      "step_caption_start": "05:26",
+      "step_caption_end": "05:29"
+    },
+    {
+      "step_caption": "Hold the mouth open as wide as possible while pressing the tongue down against the lower teeth.",
+      "step_caption_start": "05:29",
+      "step_caption_end": "05:54"
+    }
+  ],
+  "video_length": 686
+}

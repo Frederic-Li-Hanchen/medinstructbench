@@ -1,0 +1,35 @@
+{
+  "sample_id": 54185,
+  "video_id": "e6i1DGBqE5c",
+  "question": "how to set up and prepare a comest nebulizer",
+  "segment_start": "00:25",
+  "segment_end": "01:25",
+  "steps_list": [
+    {
+      "step_caption": "Open the storage lid and remove all accessories.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Remove the air cover, replace the air filter, and reattach the cover.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Place the nebulizer on a flat, stable surface.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Ensure the power button is off, remove the power cord, and plug it into an outlet.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Open the nebulizer, verify the purple jet is installed, add medication, and close it.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:25"
+    }
+  ],
+  "video_length": 120
+}

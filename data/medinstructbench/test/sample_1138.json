@@ -1,0 +1,87 @@
+{
+  "sample_id": 1138,
+  "question": "How to use the glucagon emergency injection?",
+  "video_id": "9re4iM0rK2I",
+  "segment_start": "04:58",
+  "segment_end": "07:32",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Flip the plastic cap off the glucagon powder bottle with your thumb.",
+      "step_caption_start": "04:58",
+      "step_caption_end": "05:43"
+    },
+    {
+      "step_caption": "Twist and pull the cap off the pre-filled water syringe.",
+      "step_caption_start": "05:43",
+      "step_caption_end": "05:47"
+    },
+    {
+      "step_caption": "Inject all the water from the syringe into the bottle.",
+      "step_caption_start": "05:47",
+      "step_caption_end": "05:57"
+    },
+    {
+      "step_caption": "Shake the bottle and syringe together to dissolve the tablet.",
+      "step_caption_start": "05:57",
+      "step_caption_end": "06:05"
+    },
+    {
+      "step_caption": "Invert the bottle, push air back in and withdraw the solution into the syringe.",
+      "step_caption_start": "06:05",
+      "step_caption_end": "06:22"
+    },
+    {
+      "step_caption": "Check the pharmacy sticker on the kit for the prescribed dose.",
+      "step_caption_start": "06:22",
+      "step_caption_end": "06:31"
+    },
+    {
+      "step_caption": "Pull the needle halfway out so the tip sits at the bottom of the bottle and withdraw all the solution.",
+      "step_caption_start": "06:31",
+      "step_caption_end": "06:50"
+    },
+    {
+      "step_caption": "Screw the plunger back into the syringe if it is pulled out.",
+      "step_caption_start": "06:50",
+      "step_caption_end": "06:59"
+    },
+    {
+      "step_caption": "Choose an intramuscular injection site on the top center of the thigh or the upper arm.",
+      "step_caption_start": "06:59",
+      "step_caption_end": "07:11"
+    },
+    {
+      "step_caption": "Wipe the injection site with alcohol.",
+      "step_caption_start": "07:11",
+      "step_caption_end": "07:14"
+    },
+    {
+      "step_caption": "Insert the entire needle straight in at a 90-degree angle.",
+      "step_caption_start": "07:14",
+      "step_caption_end": "07:20"
+    },
+    {
+      "step_caption": "Push the plunger to inject the medication as fast as resistance allows.",
+      "step_caption_start": "07:20",
+      "step_caption_end": "07:23"
+    },
+    {
+      "step_caption": "Pull the needle out after the solution is injected.",
+      "step_caption_start": "07:23",
+      "step_caption_end": "07:27"
+    },
+    {
+      "step_caption": "Apply a bandage to the injection site if needed.",
+      "step_caption_start": "07:27",
+      "step_caption_end": "07:31"
+    },
+    {
+      "step_caption": "Dispose of the syringe in a sharps container.",
+      "step_caption_start": "07:31",
+      "step_caption_end": "07:32"
+    }
+  ],
+  "video_length": 634
+}

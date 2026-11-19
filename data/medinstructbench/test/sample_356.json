@@ -1,0 +1,22 @@
+{
+  "sample_id": 356,
+  "question": "How to fix neck spasms with gentle upper back movement?",
+  "video_id": "rgMiuNRv5_E",
+  "segment_start": "04:06",
+  "segment_end": "04:30",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Relax the shoulders to finish the previous movement.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:08"
+    },
+    {
+      "step_caption": "Gently circle the shoulders backward for five to ten circles.",
+      "step_caption_start": "04:08",
+      "step_caption_end": "04:30"
+    }
+  ],
+  "video_length": 308
+}

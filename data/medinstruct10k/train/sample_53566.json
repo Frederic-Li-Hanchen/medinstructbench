@@ -1,0 +1,35 @@
+{
+  "sample_id": 53566,
+  "video_id": "tuskS2Txz1k",
+  "question": "how to use a nebulizer?",
+  "segment_start": "00:09",
+  "segment_end": "01:06",
+  "steps_list": [
+    {
+      "step_caption": "Connect the tubing to the nebulizer.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Open the nebulizer cup.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Pour the medication into the nebulizer cup.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Attach the tubing to the nebulizer cup and turn on the machine.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Hold the nebulizer upright to prevent the medication from spilling.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:06"
+    }
+  ],
+  "video_length": 94
+}

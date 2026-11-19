@@ -1,0 +1,22 @@
+{
+  "sample_id": 2134,
+  "question": "How to reduce stress by relaxing your face and mouth muscles? ",
+  "video_id": "ClqPtWzozXs",
+  "segment_start": "04:57",
+  "segment_end": "05:20",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Tense your face by squeezing your eyes shut tightly and pursing your lips, holding for a moment.",
+      "step_caption_start": "04:57",
+      "step_caption_end": "05:14"
+    },
+    {
+      "step_caption": "Slowly relax your face and mouth muscles.",
+      "step_caption_start": "05:14",
+      "step_caption_end": "05:20"
+    }
+  ],
+  "video_length": 354
+}

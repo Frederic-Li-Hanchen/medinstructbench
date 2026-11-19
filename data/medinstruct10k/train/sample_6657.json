@@ -1,0 +1,30 @@
+{
+  "sample_id": 6657,
+  "video_id": "HwTXKhHj-LM",
+  "question": "how to make a poultice from fresh herbs?",
+  "segment_start": "00:26",
+  "segment_end": "01:13",
+  "steps_list": [
+    {
+      "step_caption": "Crush the herbs using a mortar and pestle.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Place the crushed herbs onto a piece of gauze and fold it into a packet.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Pour hot water over chopped herbs to warm them and release their juices.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Apply the prepared poultice to the affected area.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:13"
+    }
+  ],
+  "video_length": 80
+}

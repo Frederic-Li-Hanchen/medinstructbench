@@ -1,0 +1,20 @@
+{
+  "sample_id": 53889,
+  "video_id": "EGMSH7uz8kM",
+  "question": "how to do cardio pulmonary resuscitation?",
+  "segment_start": "00:28",
+  "segment_end": "01:16",
+  "steps_list": [
+    {
+      "step_caption": "Place your hands in the center of the chest and begin compressing four to five centimeters deep.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Continue chest compressions at a rate of 120 per minute until the patient recovers or help arrives.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "01:16"
+    }
+  ],
+  "video_length": 79
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 2987,
+  "video_id": "KwCExykwVGI",
+  "question": "how to properly treat a pressure ulcer?",
+  "segment_start": "05:08",
+  "segment_end": "05:57",
+  "steps_list": [
+    {
+      "step_caption": "Apply prescribed antibiotic or enzyme ointment to the wound using a tongue blade.",
+      "step_caption_start": "05:08",
+      "step_caption_end": "05:29"
+    },
+    {
+      "step_caption": "Cover the ulcer with a primary dressing such as a gauze pad.",
+      "step_caption_start": "05:29",
+      "step_caption_end": "05:33"
+    },
+    {
+      "step_caption": "Place a secondary dressing over the primary dressing to protect the wound.",
+      "step_caption_start": "05:33",
+      "step_caption_end": "05:45"
+    },
+    {
+      "step_caption": "Identify and monitor patients at risk for pressure ulcer formation using a risk assessment tool.",
+      "step_caption_start": "05:45",
+      "step_caption_end": "05:57"
+    }
+  ],
+  "video_length": 508
+}

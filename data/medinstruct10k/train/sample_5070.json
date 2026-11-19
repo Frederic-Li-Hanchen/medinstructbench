@@ -1,0 +1,20 @@
+{
+  "sample_id": 5070,
+  "video_id": "0rEa-d6Db2c",
+  "question": "how to use tree sap for wound care?",
+  "segment_start": "04:04",
+  "segment_end": "04:23",
+  "steps_list": [
+    {
+      "step_caption": "Pick a piece of sap from a tree.",
+      "step_caption_start": "04:04",
+      "step_caption_end": "04:17"
+    },
+    {
+      "step_caption": "Apply the sap over the wound.",
+      "step_caption_start": "04:17",
+      "step_caption_end": "04:23"
+    }
+  ],
+  "video_length": 419
+}

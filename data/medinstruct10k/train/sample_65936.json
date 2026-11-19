@@ -1,0 +1,25 @@
+{
+  "sample_id": 65936,
+  "video_id": "0pPVkAcwp7Q",
+  "question": "how to remove the contact lens from the eye?",
+  "segment_start": "02:29",
+  "segment_end": "03:07",
+  "steps_list": [
+    {
+      "step_caption": "Hold your eyelid up.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Drag the lens to the corner of your eye using the index finger, gently pinch, and remove it.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Place your lens back in the case.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "03:07"
+    }
+  ],
+  "video_length": 193
+}

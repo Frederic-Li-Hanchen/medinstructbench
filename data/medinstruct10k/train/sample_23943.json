@@ -1,0 +1,25 @@
+{
+  "sample_id": 23943,
+  "video_id": "AJ0COyme_vw",
+  "question": "how to reconstitute a medication in a vial",
+  "segment_start": "01:17",
+  "segment_end": "02:00",
+  "steps_list": [
+    {
+      "step_caption": "Uncap the syringe containing the solvent.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Insert the needle into the vial.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Inject the solvent into the vial.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "02:00"
+    }
+  ],
+  "video_length": 250
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 11812,
+  "video_id": "71ciePI5KHc",
+  "question": "how to peel the second white pad from the blue plastic?",
+  "segment_start": "01:22",
+  "segment_end": "01:33",
+  "steps_list": [
+    {
+      "step_caption": "Peel the second white pad from the blue plastic.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Place the second pad on the patient's chest.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:33"
+    }
+  ],
+  "video_length": 195
+}

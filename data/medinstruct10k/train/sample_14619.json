@@ -1,0 +1,35 @@
+{
+  "sample_id": 14619,
+  "video_id": "aUNO5Ug-2L0",
+  "question": "how to collect a mid-stream urine specimen",
+  "segment_start": "01:01",
+  "segment_end": "01:43",
+  "steps_list": [
+    {
+      "step_caption": "Open the urine specimen cup and place the cap face up on the table.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Introduce the collection funnel to the patient to assist with gathering the specimen.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Instruct the patient to catch the mid-stream urine by placing the funnel in the stream.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Offer gloves to the patient and explain that you will provide privacy for the collection.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Cap the returned specimen cup securely, label it, and prepare it for the lab.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:43"
+    }
+  ],
+  "video_length": 103
+}

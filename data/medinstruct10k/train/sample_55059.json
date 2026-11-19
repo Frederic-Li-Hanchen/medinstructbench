@@ -1,0 +1,30 @@
+{
+  "sample_id": 55059,
+  "video_id": "KtFiMMl6laU",
+  "question": "how to walk with the crutches?",
+  "segment_start": "05:20",
+  "segment_end": "05:51",
+  "steps_list": [
+    {
+      "step_caption": "Push up on the arm rest with the other hand.",
+      "step_caption_start": "05:20",
+      "step_caption_end": "05:29"
+    },
+    {
+      "step_caption": "Utilize the uninjured leg to come to a standing position.",
+      "step_caption_start": "05:29",
+      "step_caption_end": "05:34"
+    },
+    {
+      "step_caption": "Position the crutches on either side of the legs.",
+      "step_caption_start": "05:34",
+      "step_caption_end": "05:42"
+    },
+    {
+      "step_caption": "Hold both crutches on the injured side.",
+      "step_caption_start": "05:42",
+      "step_caption_end": "05:51"
+    }
+  ],
+  "video_length": 407
+}

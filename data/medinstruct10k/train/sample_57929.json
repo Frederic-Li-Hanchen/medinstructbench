@@ -1,0 +1,30 @@
+{
+  "sample_id": 57929,
+  "video_id": "113TaiOJmIw",
+  "question": "how to treat TMJ disorder using intraoral massage and dry needling?",
+  "segment_start": "00:48",
+  "segment_end": "04:58",
+  "steps_list": [
+    {
+      "step_caption": "Perform intraoral massage on the right medial pterygoid.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Perform intraoral massage on the left medial pterygoid.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "03:32"
+    },
+    {
+      "step_caption": "Insert and stimulate a needle at the masseter motor point.",
+      "step_caption_start": "03:32",
+      "step_caption_end": "04:16"
+    },
+    {
+      "step_caption": "Insert an anchor needle into the TMJ and apply electrical stimulation.",
+      "step_caption_start": "04:16",
+      "step_caption_end": "04:58"
+    }
+  ],
+  "video_length": 301
+}

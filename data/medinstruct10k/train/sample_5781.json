@@ -1,0 +1,30 @@
+{
+  "sample_id": 5781,
+  "video_id": "cF89IlYIMcg",
+  "question": "how to support a sling with a scarf?",
+  "segment_start": "00:05",
+  "segment_end": "01:33",
+  "steps_list": [
+    {
+      "step_caption": "Fold the scarf like a triangle",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Place the injured arm on top of the scarf",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Tie a knot with the scarf around the neck",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Twist the extra fabric and tuck it in",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:33"
+    }
+  ],
+  "video_length": 102
+}

@@ -1,0 +1,42 @@
+{
+  "sample_id": 799,
+  "question": "How can I do muscle energy technique exercises to ease sacroiliac joint pain?",
+  "video_id": "bLoQdbjJims",
+  "segment_start": "02:51",
+  "segment_end": "04:35",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie down on your back.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Bend the right (painful-side) hip and knee and hold the thigh with both hands.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Push the right thigh into your hands at 20-30% of maximum strength.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:16"
+    },
+    {
+      "step_caption": "At the same time, press the left heel down into the floor and hold both contractions for 5 seconds, then relax and repeat.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:52"
+    },
+    {
+      "step_caption": "Switch legs: bend the left hip and knee and hold the thigh with both hands.",
+      "step_caption_start": "03:52",
+      "step_caption_end": "03:57"
+    },
+    {
+      "step_caption": "Push the left thigh into your hands while pressing the right heel down, hold for 5 seconds, relax, and repeat.",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:35"
+    }
+  ],
+  "video_length": 815
+}

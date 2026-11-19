@@ -1,0 +1,35 @@
+{
+  "sample_id": 27974,
+  "video_id": "Em_jIes4NUI",
+  "question": "how to clean your hearing aid?",
+  "segment_start": "00:08",
+  "segment_end": "01:51",
+  "steps_list": [
+    {
+      "step_caption": "Brush the microphone area and blow on it to remove dust.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Wipe the dome with a cloth to remove wax and debris.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Remove the dome and unwind the hearing aid from the tube.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Thread a pipe cleaner through the tube to unblock it.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Wind the tube back onto the hearing aid and replace the dome.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:51"
+    }
+  ],
+  "video_length": 112
+}

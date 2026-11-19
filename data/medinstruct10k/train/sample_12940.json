@@ -1,0 +1,25 @@
+{
+  "sample_id": 12940,
+  "video_id": "wW1Qwc0i7xc",
+  "question": "how to connect extension sets to the feeding port?",
+  "segment_start": "00:34",
+  "segment_end": "01:38",
+  "steps_list": [
+    {
+      "step_caption": "Connect the extension set to the feeding port.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Connect the continuous extension set to the stepped connector from the feeding bag.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Connect the bolus extension set to the catheter tip syringe.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:38"
+    }
+  ],
+  "video_length": 97
+}

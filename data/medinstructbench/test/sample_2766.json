@@ -1,0 +1,22 @@
+{
+  "sample_id": 2766,
+  "question": "How to strengthen the eyes during stroke therapy with a cone?",
+  "video_id": "OwCEobuxQOY",
+  "segment_start": "00:59",
+  "segment_end": "01:54",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand facing the cone and fix both eyes on the tip of the cone without letting them move.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Sway slowly from right to left while keeping your eyes fixed on the tip of the cone.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:54"
+    }
+  ],
+  "video_length": 206
+}

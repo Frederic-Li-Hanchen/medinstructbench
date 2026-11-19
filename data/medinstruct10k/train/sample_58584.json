@@ -1,0 +1,55 @@
+{
+  "sample_id": 58584,
+  "video_id": "FVEe3t73g_s",
+  "question": "how to perform infant cpr?",
+  "segment_start": "00:00",
+  "segment_end": "02:15",
+  "steps_list": [
+    {
+      "step_caption": "Call 911 if the infant is not breathing and alert.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:14"
+    },
+    {
+      "step_caption": "Remove any clothing that the child may have on.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:17"
+    },
+    {
+      "step_caption": "Feel for a pulse on the inner aspect of the arm.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Make sure that the infant is on a flat, hard surface.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Place two fingers in the middle of the sternum underneath the nipple line and perform 30 chest compressions.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Move to the head of the baby to deliver rescue breaths.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Tilt the head back, lift the chin, pinch the nose, and give a rescue breath over one second, watching for chest rise.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Perform the rescue breath twice.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Repeat the chest compressions for 30 beats and rescue breaths for two minutes before calling 911 if you are alone.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:15"
+    }
+  ],
+  "video_length": 136
+}

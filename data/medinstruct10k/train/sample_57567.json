@@ -1,0 +1,25 @@
+{
+  "sample_id": 57567,
+  "video_id": "cRyny3LFuEU",
+  "question": "how to stand in front of the toilet with a wheelchair?",
+  "segment_start": "02:07",
+  "segment_end": "02:50",
+  "steps_list": [
+    {
+      "step_caption": "Lean forward and push up from the wheelchair to a standing position.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Turn slowly towards the patient's strong side while remaining standing.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Step backward until the patient feels the toilet directly behind them.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:50"
+    }
+  ],
+  "video_length": 160
+}

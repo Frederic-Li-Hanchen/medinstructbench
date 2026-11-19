@@ -1,0 +1,25 @@
+{
+  "sample_id": 52988,
+  "video_id": "wPbrbQSkn_E",
+  "question": "how to perform a jump lunge?",
+  "segment_start": "00:40",
+  "segment_end": "01:18",
+  "steps_list": [
+    {
+      "step_caption": "Split the legs apart to start the exercise.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Lower the body towards the floor, forcefully jump off the ground, and land on the opposite leg.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Continuously alternate legs in a jumping motion.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:18"
+    }
+  ],
+  "video_length": 169
+}

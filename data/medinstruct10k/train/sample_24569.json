@@ -1,0 +1,30 @@
+{
+  "sample_id": 24569,
+  "video_id": "G3ZaHiVP7Nc",
+  "question": "how to apply dermabond to the cut skin?",
+  "segment_start": "02:46",
+  "segment_end": "03:14",
+  "steps_list": [
+    {
+      "step_caption": "Hold the cut together",
+      "step_caption_start": "02:46",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Squeeze the dermabond to break the ampule",
+      "step_caption_start": "02:51",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Let the tip saturate",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Paint the dermabond over the cut",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:14"
+    }
+  ],
+  "video_length": 231
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 47104,
+  "video_id": "h6HjPPEvuhQ",
+  "question": "how to apply an emergency pressure bandage",
+  "segment_start": "06:23",
+  "segment_end": "07:36",
+  "steps_list": [
+    {
+      "step_caption": "Place the bandage over the wound and wrap it securely around the body.",
+      "step_caption_start": "06:23",
+      "step_caption_end": "06:53"
+    },
+    {
+      "step_caption": "Thread the bandage through the pressure applicator, pull it tight, and reverse the wrapping direction.",
+      "step_caption_start": "06:53",
+      "step_caption_end": "07:09"
+    },
+    {
+      "step_caption": "Use an alternative method with the pressure applicator for applying extra pressure.",
+      "step_caption_start": "07:09",
+      "step_caption_end": "07:23"
+    },
+    {
+      "step_caption": "Wrap any excess bandage and secure the ends using the built-in closure clips.",
+      "step_caption_start": "07:23",
+      "step_caption_end": "07:36"
+    }
+  ],
+  "video_length": 623
+}

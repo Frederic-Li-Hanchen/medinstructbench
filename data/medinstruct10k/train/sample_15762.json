@@ -1,0 +1,25 @@
+{
+  "sample_id": 15762,
+  "video_id": "e90_BjHm81M",
+  "question": "how to reverse the sign of an angle using a goniometer?",
+  "segment_start": "03:09",
+  "segment_end": "03:45",
+  "steps_list": [
+    {
+      "step_caption": "Hold the goniometer.",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:22"
+    },
+    {
+      "step_caption": "Select reverse on the meter screen.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Move the goniometer to see negative and positive values.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:45"
+    }
+  ],
+  "video_length": 443
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 22537,
+  "video_id": "QYl3rT0LgJc",
+  "question": "how to put a contact in the eye?",
+  "segment_start": "02:01",
+  "segment_end": "02:51",
+  "steps_list": [
+    {
+      "step_caption": "Drag down the eye and have the contact on your index finger.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Bring the contact towards your eye.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Put the contact in your eye and blink.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:51"
+    }
+  ],
+  "video_length": 385
+}

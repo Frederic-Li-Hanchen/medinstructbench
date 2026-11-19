@@ -1,0 +1,27 @@
+{
+  "sample_id": 2655,
+  "question": "How to use a towel to treat cervical herniated discs?",
+  "video_id": "IOKNxhzJ1Tg",
+  "segment_start": "03:29",
+  "segment_end": "04:47",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Wrap a folded towel around the back of the neck at the target cervical level.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "04:11"
+    },
+    {
+      "step_caption": "Pull the towel ends forward to stabilize the lower cervical segment.",
+      "step_caption_start": "04:11",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Tilt the head back and up into cervical extension while pulling the towel forward, repeating 5 to 10 times at each spinal level.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:47"
+    }
+  ],
+  "video_length": 698
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 64317,
+  "video_id": "iTVfV1oOVAA",
+  "question": "how to use a nebulizer?",
+  "segment_start": "00:10",
+  "segment_end": "02:02",
+  "steps_list": [
+    {
+      "step_caption": "Identify the main components of the nebulizer, including the compressor, medication cup, and mouthpiece.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Twist the cap off the medication vial and open the lid of the nebulizer cup.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Squeeze the prescribed medication into the nebulizer cup and securely close the lid.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Turn on the compressor and check that a visible mist is coming out of the mouthpiece.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Place the mouthpiece in your mouth, seal your lips around it, and take even breaths until the medication is gone.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "For young children, use a correctly sized nebulizer mask to ensure a snug fit over the nose and mouth.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "02:02"
+    }
+  ],
+  "video_length": 143
+}

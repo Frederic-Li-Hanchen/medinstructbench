@@ -1,0 +1,22 @@
+{
+  "sample_id": 344,
+  "question": "How should you do side step-up exercises for quadricep muscles?",
+  "video_id": "N088fFpNoUM",
+  "segment_start": "08:24",
+  "segment_end": "08:56",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Get a stool to use as a step.",
+      "step_caption_start": "08:24",
+      "step_caption_end": "08:26"
+    },
+    {
+      "step_caption": "Step up onto the stool sideways and back down slowly and with control, repeating for 10 reps on each side for 3-4 sets.",
+      "step_caption_start": "08:26",
+      "step_caption_end": "08:56"
+    }
+  ],
+  "video_length": 588
+}

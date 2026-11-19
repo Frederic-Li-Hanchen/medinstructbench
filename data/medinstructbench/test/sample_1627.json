@@ -1,0 +1,37 @@
+{
+  "sample_id": 1627,
+  "question": "How to loosen a high shoulder with a lacrosse ball?",
+  "video_id": "fWrVRQwcxXg",
+  "segment_start": "00:57",
+  "segment_end": "02:14",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Cup a racquetball in your hand and place it over the meaty top portion of the shoulder (upper trapezius).",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Press the ball into a tight spot or muscle knot and work it for 15 to 30 seconds until it releases.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Move the ball to different spots to cover the whole upper portion of the shoulder.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "While pressing the ball, move the shoulder up, down and in circles through different ranges of motion.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Repeat the ball release on the other shoulder to keep the muscles balanced.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:14"
+    }
+  ],
+  "video_length": 490
+}

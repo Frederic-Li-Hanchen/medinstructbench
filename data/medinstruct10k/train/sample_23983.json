@@ -1,0 +1,35 @@
+{
+  "sample_id": 23983,
+  "video_id": "Spoz3T5D_SU",
+  "question": "how to perform an intramuscular injection in the gluteal region",
+  "segment_start": "03:34",
+  "segment_end": "03:57",
+  "steps_list": [
+    {
+      "step_caption": "Insert the needle into the patient at a 90-degree angle.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "Aspirate the syringe to check for blood return.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Inject the medication into the muscle.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "03:47"
+    },
+    {
+      "step_caption": "Remove the needle and place it in a sharps container.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Remove your gloves.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "03:57"
+    }
+  ],
+  "video_length": 299
+}

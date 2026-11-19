@@ -1,0 +1,35 @@
+{
+  "sample_id": 52381,
+  "video_id": "6jOEKUTU-Ac",
+  "question": "how to draw insulin from a vial",
+  "segment_start": "01:42",
+  "segment_end": "02:28",
+  "steps_list": [
+    {
+      "step_caption": "Pull back the plunger to draw air.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Inject the air into the vial.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Draw the insulin into the syringe.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Flick the syringe to remove air bubbles.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Push the excess insulin back into the vial to get the correct dose.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:28"
+    }
+  ],
+  "video_length": 246
+}

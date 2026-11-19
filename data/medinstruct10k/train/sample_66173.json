@@ -1,0 +1,30 @@
+{
+  "sample_id": 66173,
+  "video_id": "SbrwMm6UF0E",
+  "question": "how to perform a primary patient assessment and interview for a chief complaint?",
+  "segment_start": "00:45",
+  "segment_end": "01:53",
+  "steps_list": [
+    {
+      "step_caption": "Obtain patient identification information.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Ask an open-ended question about the chief complaint.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Follow up with a closed question about pain or discomfort in specific body areas.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Inquire about critical symptoms like altered mental status, chest pain, and shortness of breath.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:53"
+    }
+  ],
+  "video_length": 493
+}

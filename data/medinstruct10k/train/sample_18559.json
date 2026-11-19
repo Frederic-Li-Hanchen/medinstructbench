@@ -1,0 +1,20 @@
+{
+  "sample_id": 18559,
+  "video_id": "PxfvBXf5bUw",
+  "question": "how to provide first aid for a bite in the mouth?",
+  "segment_start": "00:25",
+  "segment_end": "00:42",
+  "steps_list": [
+    {
+      "step_caption": "Wash the mouth out with water.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Apply pressure to the bite with a clean cloth.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:42"
+    }
+  ],
+  "video_length": 124
+}

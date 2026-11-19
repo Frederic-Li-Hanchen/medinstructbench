@@ -1,0 +1,30 @@
+{
+  "sample_id": 70543,
+  "video_id": "BwlNw_GaMUE",
+  "question": "how to remove a worm from the eye?",
+  "segment_start": "01:01",
+  "segment_end": "03:22",
+  "steps_list": [
+    {
+      "step_caption": "Prevent the worm from escaping",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Pull the worm out through a conjunctival opening",
+      "step_caption_start": "01:45",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Place the worm on the eye to allow it to pull itself out",
+      "step_caption_start": "02:24",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Pick up the worm to put it in a bottle and close the wound",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:22"
+    }
+  ],
+  "video_length": 662
+}

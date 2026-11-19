@@ -1,0 +1,45 @@
+{
+  "sample_id": 60340,
+  "video_id": "ZArckW1rEzU",
+  "question": "how to clean a retainer?",
+  "segment_start": "00:00",
+  "segment_end": "00:55",
+  "steps_list": [
+    {
+      "step_caption": "Rinse the retainer with warm (not hot) water.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Place the retainer in the cup.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Pour the vinegar into the cup until the retainer is fully submerged.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Let it sit for 2 to 5 minutes.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Take the retainer out and scrub it gently with the toothbrush.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Rinse the retainer again with warm water.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Repeat if needed.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "00:55"
+    }
+  ],
+  "video_length": 56
+}

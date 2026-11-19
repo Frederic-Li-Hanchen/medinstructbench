@@ -1,0 +1,22 @@
+{
+  "sample_id": 3050,
+  "question": "How to apply wipes to pull the dry skin from the leg and foot?",
+  "video_id": "5GO18A5-ZtQ",
+  "segment_start": "03:08",
+  "segment_end": "03:29",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Wipe the entire circumference of the right leg and foot with one wipe, starting at the thigh and ending at the toes.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Wipe the entire circumference of the left leg and foot with one wipe, starting at the thigh and ending at the toes.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:29"
+    }
+  ],
+  "video_length": 572
+}

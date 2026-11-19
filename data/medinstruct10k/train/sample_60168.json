@@ -1,0 +1,25 @@
+{
+  "sample_id": 60168,
+  "video_id": "DY-On9fXq-s",
+  "question": "How to identify the battery compartment on an in-the-ear hearing aid",
+  "segment_start": "00:37",
+  "segment_end": "00:56",
+  "steps_list": [
+    {
+      "step_caption": "Pick up the in-the-ear hearing aid",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Observe the in-the-ear hearing aid",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Locate the battery compartment",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:56"
+    }
+  ],
+  "video_length": 308
+}

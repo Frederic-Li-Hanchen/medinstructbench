@@ -1,0 +1,30 @@
+{
+  "sample_id": 51890,
+  "video_id": "7jTKOdqpLGU",
+  "question": "how to put the knickers on a patient?",
+  "segment_start": "05:53",
+  "segment_end": "07:20",
+  "steps_list": [
+    {
+      "step_caption": "Turn down the net knickers onto the legs and ensure the seam is on the outside to prevent rubbing.",
+      "step_caption_start": "05:53",
+      "step_caption_end": "06:17"
+    },
+    {
+      "step_caption": "Cup the incontinence pad so it is folded and stays cupped for easier application.",
+      "step_caption_start": "06:17",
+      "step_caption_end": "06:29"
+    },
+    {
+      "step_caption": "Slide the cupped pad between the patient's legs, allowing the front and back sections to open out.",
+      "step_caption_start": "06:29",
+      "step_caption_end": "06:47"
+    },
+    {
+      "step_caption": "Pull up the pad and the net knickers to ensure a firm and tight fit.",
+      "step_caption_start": "06:47",
+      "step_caption_end": "07:20"
+    }
+  ],
+  "video_length": 976
+}

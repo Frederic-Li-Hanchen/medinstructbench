@@ -1,0 +1,32 @@
+{
+  "sample_id": 342,
+  "question": "How should you do work on your hamstring by doing hamstring curls exercise?",
+  "video_id": "N088fFpNoUM",
+  "segment_start": "06:10",
+  "segment_end": "07:27",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place a rolled-up towel just above your knee and lie on your stomach on the floor.",
+      "step_caption_start": "06:10",
+      "step_caption_end": "06:15"
+    },
+    {
+      "step_caption": "Supporting yourself on your elbows, curl your heel up toward your buttocks and lower it slowly, for 10\u201320 repetitions on both sides for 3\u20134 sets.",
+      "step_caption_start": "06:15",
+      "step_caption_end": "06:41"
+    },
+    {
+      "step_caption": "Strap an ankle weight onto your leg to make the exercise harder.",
+      "step_caption_start": "06:41",
+      "step_caption_end": "06:47"
+    },
+    {
+      "step_caption": "Resume the hamstring curls with the ankle weight, consciously squeezing the hamstring muscles on each movement.",
+      "step_caption_start": "06:47",
+      "step_caption_end": "07:27"
+    }
+  ],
+  "video_length": 588
+}

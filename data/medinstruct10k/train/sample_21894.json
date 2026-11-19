@@ -1,0 +1,45 @@
+{
+  "sample_id": 21894,
+  "video_id": "AtVBm3Jltk8",
+  "question": "how to inject insulin using an ultrafine needle?",
+  "segment_start": "04:02",
+  "segment_end": "07:26",
+  "steps_list": [
+    {
+      "step_caption": "Remove the caps from both ends of the syringe.",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:20"
+    },
+    {
+      "step_caption": "Pull back the plunger to draw air into the syringe up to the prescribed dosage amount.",
+      "step_caption_start": "04:20",
+      "step_caption_end": "04:48"
+    },
+    {
+      "step_caption": "Insert the needle into the insulin vial and push the plunger to inject the air into the vial.",
+      "step_caption_start": "04:48",
+      "step_caption_end": "05:05"
+    },
+    {
+      "step_caption": "Turn the vial upside down, draw slightly more insulin than needed, push the excess back to exactly the prescribed dosage, and remove the needle.",
+      "step_caption_start": "05:05",
+      "step_caption_end": "05:40"
+    },
+    {
+      "step_caption": "Clean the intended injection site using an alcohol wipe.",
+      "step_caption_start": "05:40",
+      "step_caption_end": "06:31"
+    },
+    {
+      "step_caption": "Pinch the skin at the injection site and inject the insulin by pressing the plunger.",
+      "step_caption_start": "06:31",
+      "step_caption_end": "07:01"
+    },
+    {
+      "step_caption": "Recap the needle safely and dispose of all used materials in a sharps container.",
+      "step_caption_start": "07:01",
+      "step_caption_end": "07:26"
+    }
+  ],
+  "video_length": 483
+}

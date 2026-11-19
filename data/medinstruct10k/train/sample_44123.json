@@ -1,0 +1,25 @@
+{
+  "sample_id": 44123,
+  "video_id": "bw__wWpHg-E",
+  "question": "how to apply a splint on the finger?",
+  "segment_start": "05:02",
+  "segment_end": "05:58",
+  "steps_list": [
+    {
+      "step_caption": "Secure the base of the splint to the finger using tape",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:26"
+    },
+    {
+      "step_caption": "Verify that the DIP joint is in extension and the PIP joint is able to flex",
+      "step_caption_start": "05:26",
+      "step_caption_end": "05:35"
+    },
+    {
+      "step_caption": "Give the patient an advice leaflet and explain the duration for wearing the splint",
+      "step_caption_start": "05:35",
+      "step_caption_end": "05:58"
+    }
+  ],
+  "video_length": 627
+}

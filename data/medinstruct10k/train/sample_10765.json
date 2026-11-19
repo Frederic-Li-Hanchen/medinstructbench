@@ -1,0 +1,25 @@
+{
+  "sample_id": 10765,
+  "video_id": "du0GYBqdpiA",
+  "question": "how to keep ring splints secure on the fingers",
+  "segment_start": "00:00",
+  "segment_end": "00:39",
+  "steps_list": [
+    {
+      "step_caption": "Connect two ring splints with a rubber band to prevent them from separating.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Observe that the splint tips can still slip off if they catch on an object.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Note that the splints may fall off if the securing rubber band breaks.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:39"
+    }
+  ],
+  "video_length": 285
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 50337,
+  "video_id": "DDHtYfX7bWU",
+  "question": "how to treat an insect sting with hydrocortisone cream and a cold compress",
+  "segment_start": "09:06",
+  "segment_end": "10:20",
+  "steps_list": [
+    {
+      "step_caption": "Apply hydrocortisone cream to the sting",
+      "step_caption_start": "09:06",
+      "step_caption_end": "09:36"
+    },
+    {
+      "step_caption": "Prepare the instant cold compress",
+      "step_caption_start": "09:36",
+      "step_caption_end": "10:00"
+    },
+    {
+      "step_caption": "Apply the cold compress to the sting",
+      "step_caption_start": "10:00",
+      "step_caption_end": "10:20"
+    }
+  ],
+  "video_length": 805
+}

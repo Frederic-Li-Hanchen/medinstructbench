@@ -1,0 +1,25 @@
+{
+  "sample_id": 46506,
+  "video_id": "1baNBdhxvwI",
+  "question": "how to apply a tourniquet to the leg",
+  "segment_start": "11:24",
+  "segment_end": "11:56",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the tourniquet strap around the leg.",
+      "step_caption_start": "11:24",
+      "step_caption_end": "11:32"
+    },
+    {
+      "step_caption": "Pull the strap tightly and fasten it back on itself.",
+      "step_caption_start": "11:32",
+      "step_caption_end": "11:40"
+    },
+    {
+      "step_caption": "Twist the rod to tighten the tourniquet.",
+      "step_caption_start": "11:40",
+      "step_caption_end": "11:56"
+    }
+  ],
+  "video_length": 760
+}

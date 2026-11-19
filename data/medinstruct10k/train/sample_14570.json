@@ -1,0 +1,20 @@
+{
+  "sample_id": 14570,
+  "video_id": "w303Mk4adUc",
+  "question": "how to attach the drainage bag to the bed?",
+  "segment_start": "06:37",
+  "segment_end": "07:31",
+  "steps_list": [
+    {
+      "step_caption": "Secure the catheter to the patient's thigh.",
+      "step_caption_start": "06:37",
+      "step_caption_end": "06:59"
+    },
+    {
+      "step_caption": "Attach the drainage bag to a non-movable part of the bed, ensure the tubing is untangled for gravity flow, and document the procedure.",
+      "step_caption_start": "06:59",
+      "step_caption_end": "07:31"
+    }
+  ],
+  "video_length": 452
+}

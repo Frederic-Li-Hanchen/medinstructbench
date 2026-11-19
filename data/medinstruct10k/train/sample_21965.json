@@ -1,0 +1,25 @@
+{
+  "sample_id": 21965,
+  "video_id": "JBjEKPOKlVE",
+  "question": "how to prepare the arm for an injection?",
+  "segment_start": "00:11",
+  "segment_end": "00:46",
+  "steps_list": [
+    {
+      "step_caption": "Get an alcohol pad ready",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:20"
+    },
+    {
+      "step_caption": "Wipe the area down with the alcohol pad",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Prepare another cotton swab",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:46"
+    }
+  ],
+  "video_length": 199
+}

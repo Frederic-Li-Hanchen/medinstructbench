@@ -1,0 +1,42 @@
+{
+  "sample_id": 766,
+  "question": "How to connect the ice machine with the immobilizer brace?",
+  "video_id": "xI-ge1LOU20",
+  "segment_start": "02:24",
+  "segment_end": "03:15",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Position the ice machine close to the knee, not on a high surface or the floor.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Place the cover on the unit with the blue cord facing away from where it lifts off.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Press the cover down firmly to seal it.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Plug in the two-prong plug.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Connect the power cord to the port on the back of the unit.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Connect the ice machine tubing to the brace pad tubing by firmly pressing the two connectors together until they engage.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:15"
+    }
+  ],
+  "video_length": 329
+}

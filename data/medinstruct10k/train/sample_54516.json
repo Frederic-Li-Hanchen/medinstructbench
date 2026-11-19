@@ -1,0 +1,30 @@
+{
+  "sample_id": 54516,
+  "video_id": "P0xO9bZsTnU",
+  "question": "how to insert the contact lens into the eye?",
+  "segment_start": "02:31",
+  "segment_end": "03:00",
+  "steps_list": [
+    {
+      "step_caption": "Insert the lens into the eye.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Fill the bowl of the lens with saline.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Bend your face parallel to the floor to insert the lens.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Place a fixation dot on a flat mirror to aid insertion.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "03:00"
+    }
+  ],
+  "video_length": 602
+}

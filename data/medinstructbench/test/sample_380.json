@@ -1,0 +1,42 @@
+{
+  "sample_id": 380,
+  "question": "How to use a corner to fix rounded shoulders?",
+  "video_id": "o3JuzlS8lps",
+  "segment_start": "07:12",
+  "segment_end": "07:59",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Raise one arm and place it against a door frame.",
+      "step_caption_start": "07:12",
+      "step_caption_end": "07:20"
+    },
+    {
+      "step_caption": "Lean into the doorway to stretch the chest.",
+      "step_caption_start": "07:20",
+      "step_caption_end": "07:27"
+    },
+    {
+      "step_caption": "Stand facing a corner and place one hand against the wall.",
+      "step_caption_start": "07:27",
+      "step_caption_end": "07:34"
+    },
+    {
+      "step_caption": "Place the other hand against the adjacent wall so both hands are on the corner walls.",
+      "step_caption_start": "07:34",
+      "step_caption_end": "07:36"
+    },
+    {
+      "step_caption": "Lean into the corner to stretch the chest and shoulders.",
+      "step_caption_start": "07:36",
+      "step_caption_end": "07:43"
+    },
+    {
+      "step_caption": "Slide the arms outward along the walls while leaning, gently at first.",
+      "step_caption_start": "07:43",
+      "step_caption_end": "07:59"
+    }
+  ],
+  "video_length": 734
+}

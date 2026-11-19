@@ -1,0 +1,25 @@
+{
+  "sample_id": 70401,
+  "video_id": "B2EoIKu0dbc",
+  "question": "how to do a sinus wash?",
+  "segment_start": "02:49",
+  "segment_end": "03:23",
+  "steps_list": [
+    {
+      "step_caption": "Gently blow the excess water and mucus out of the nose.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Refill the pot with another packet of SinuCleanse and water.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Repeat the wash starting in the other nostril.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:23"
+    }
+  ],
+  "video_length": 232
+}

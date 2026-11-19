@@ -1,0 +1,25 @@
+{
+  "sample_id": 46659,
+  "video_id": "4NLOEK1_Bbs",
+  "question": "how to prepare a patient and bed for urinary catheterization",
+  "segment_start": "17:12",
+  "segment_end": "17:45",
+  "steps_list": [
+    {
+      "step_caption": "Introduce yourself, identify the patient, and verify allergies.",
+      "step_caption_start": "17:12",
+      "step_caption_end": "17:32"
+    },
+    {
+      "step_caption": "Raise and lock the bed.",
+      "step_caption_start": "17:32",
+      "step_caption_end": "17:37"
+    },
+    {
+      "step_caption": "Undrape the patient and place a chuck on the bed.",
+      "step_caption_start": "17:37",
+      "step_caption_end": "17:45"
+    }
+  ],
+  "video_length": 1259
+}

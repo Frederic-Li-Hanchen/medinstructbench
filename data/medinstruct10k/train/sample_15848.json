@@ -1,0 +1,30 @@
+{
+  "sample_id": 15848,
+  "video_id": "9-MACGAGCSI",
+  "question": "how to measure the trunk for spinal stenosis?",
+  "segment_start": "01:04",
+  "segment_end": "02:08",
+  "steps_list": [
+    {
+      "step_caption": "Instruct the patient to stand straight, avoiding knee hyperextension or excessive knee flexion.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Palpate the C7 spinous process by asking the patient to bring their chin to their chest and then back up.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Locate the S1 spinous process by finding the iliac crests, moving across to the L3-L4 junction, and palpating inferiorly to S1.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Align a tape measure between the C7 and S1 spinous processes to obtain the trunk measurement in centimeters.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:08"
+    }
+  ],
+  "video_length": 244
+}

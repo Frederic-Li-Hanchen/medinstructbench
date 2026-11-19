@@ -1,0 +1,32 @@
+{
+  "sample_id": 1108,
+  "question": "How to perform multiple hand exercises for stroke hand recovery?",
+  "video_id": "ZKR1nOtCNKU",
+  "segment_start": "07:04",
+  "segment_end": "08:31",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Begin the endurance set on a washcloth by sliding the hand side to side.",
+      "step_caption_start": "07:04",
+      "step_caption_end": "07:40"
+    },
+    {
+      "step_caption": "Lift the wrist up and lower it back down.",
+      "step_caption_start": "07:40",
+      "step_caption_end": "07:51"
+    },
+    {
+      "step_caption": "Turn the hand over, palm up and back down.",
+      "step_caption_start": "07:51",
+      "step_caption_end": "08:09"
+    },
+    {
+      "step_caption": "Open and close the hand, then repeat the full set two to four times.",
+      "step_caption_start": "08:09",
+      "step_caption_end": "08:31"
+    }
+  ],
+  "video_length": 520
+}

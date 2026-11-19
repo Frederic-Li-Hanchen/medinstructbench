@@ -1,0 +1,32 @@
+{
+  "sample_id": 417,
+  "question": "How to help add traction to knee for arthritic pain relief?",
+  "video_id": "nSZkzh4BaxU",
+  "segment_start": "02:57",
+  "segment_end": "03:55",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand beside a bed, bend the affected knee, and place it up on the bed.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Place a rolled towel behind the knee, sandwiched between the calf and thigh.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Use body weight to lower the buttocks toward the heel, tractioning the knee, and hold for 10 to 15 seconds.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Relax out of the stretch, then repeat up to five times.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "03:55"
+    }
+  ],
+  "video_length": 265
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 852,
+  "question": "How to do a posterior capsule stretch or a cross arm stretch?",
+  "video_id": "6jHsraw2NIk",
+  "segment_start": "02:14",
+  "segment_end": "03:11",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Bring one arm across the chest, keeping it fairly straight, and pull it across with the other arm to stretch the back of the shoulder.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Bring the other arm across the chest and pull it across with the opposite hand to stretch that shoulder.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "03:09"
+    },
+    {
+      "step_caption": "Rest for about 10 seconds after the 30-second hold.",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:11"
+    }
+  ],
+  "video_length": 485
+}

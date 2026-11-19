@@ -1,0 +1,30 @@
+{
+  "sample_id": 3170,
+  "video_id": "F49-ESmbCuY",
+  "question": "how to perform a clinical examination for ascites and peripheral edema?",
+  "segment_start": "07:38",
+  "segment_end": "08:17",
+  "steps_list": [
+    {
+      "step_caption": "Wait for the fluid to gravitate and percuss the flank for ascites.",
+      "step_caption_start": "07:38",
+      "step_caption_end": "07:44"
+    },
+    {
+      "step_caption": "Instruct the patient to return to the supine position.",
+      "step_caption_start": "07:44",
+      "step_caption_end": "07:49"
+    },
+    {
+      "step_caption": "Examine the patient's ankles and shins for signs of edema.",
+      "step_caption_start": "07:49",
+      "step_caption_end": "08:05"
+    },
+    {
+      "step_caption": "Ask the patient to sit up and check for sacral edema on their lower back.",
+      "step_caption_start": "08:05",
+      "step_caption_end": "08:17"
+    }
+  ],
+  "video_length": 584
+}

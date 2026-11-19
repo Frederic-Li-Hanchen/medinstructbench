@@ -1,0 +1,32 @@
+{
+  "sample_id": 526,
+  "question": "How to exhale and inhale to relax the body?",
+  "video_id": "QJL-E9MVI04",
+  "segment_start": "00:44",
+  "segment_end": "02:09",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Exhale the air out fully.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Place one hand on the upper chest and the other on the belly.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Breathe slowly in and out in a relaxed rhythm, continuing on your own.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Visualize ocean waves coming in and going out in time with each inhale and exhale.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "02:09"
+    }
+  ],
+  "video_length": 389
+}

@@ -1,0 +1,50 @@
+{
+  "sample_id": 51834,
+  "video_id": "IFiyZalv2_E",
+  "question": "how to perform gross examination and tissue sampling of a human brain?",
+  "segment_start": "06:40",
+  "segment_end": "08:29",
+  "steps_list": [
+    {
+      "step_caption": "Strip leptomeninges",
+      "step_caption_start": "06:40",
+      "step_caption_end": "06:46"
+    },
+    {
+      "step_caption": "Section tissue",
+      "step_caption_start": "06:46",
+      "step_caption_end": "06:55"
+    },
+    {
+      "step_caption": "Immerse in dry ice",
+      "step_caption_start": "06:55",
+      "step_caption_end": "07:03"
+    },
+    {
+      "step_caption": "Place on dry ice block",
+      "step_caption_start": "07:03",
+      "step_caption_end": "07:19"
+    },
+    {
+      "step_caption": "Photograph whole brain",
+      "step_caption_start": "07:19",
+      "step_caption_end": "07:40"
+    },
+    {
+      "step_caption": "Freeze leptomeninges",
+      "step_caption_start": "07:40",
+      "step_caption_end": "07:53"
+    },
+    {
+      "step_caption": "Dissect primary motor and primary sensory cortices",
+      "step_caption_start": "07:53",
+      "step_caption_end": "08:09"
+    },
+    {
+      "step_caption": "Locate the central sulcus",
+      "step_caption_start": "08:09",
+      "step_caption_end": "08:29"
+    }
+  ],
+  "video_length": 976
+}

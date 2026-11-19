@@ -1,0 +1,30 @@
+{
+  "sample_id": 63167,
+  "video_id": "emK-4qajeFY",
+  "question": "how to perform chest compressions with a defibrillator?",
+  "segment_start": "01:31",
+  "segment_end": "03:11",
+  "steps_list": [
+    {
+      "step_caption": "Perform chest compressions following the device's metronome and CPR guidelines for rate and depth.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Stop chest compressions and stand clear when the device assesses the patient's heart rhythm.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Wait for the device to advise a shock and verbally clear the area around the patient.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Press the shock button to deliver the shock when instructed by the device.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:11"
+    }
+  ],
+  "video_length": 281
+}

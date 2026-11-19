@@ -1,0 +1,50 @@
+{
+  "sample_id": 58899,
+  "video_id": "d63RJ2m_vVo",
+  "question": "how to use an automated external defibrillator?",
+  "segment_start": "02:55",
+  "segment_end": "03:43",
+  "steps_list": [
+    {
+      "step_caption": "Blow into the mouth until the chest rises.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Remove your mouth and allow the chest to fall.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Repeat giving a breath once more.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Continue the CPR cycle of thirty chest compressions to two breaths.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Switch on the AED and follow the voice instructions.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:22"
+    },
+    {
+      "step_caption": "Expose the casualty's bare chest by undoing or cutting their clothing.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Peel the backing from one AED pad at a time.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:40"
+    },
+    {
+      "step_caption": "Place one pad below the casualty's right collar bone.",
+      "step_caption_start": "03:40",
+      "step_caption_end": "03:43"
+    }
+  ],
+  "video_length": 332
+}

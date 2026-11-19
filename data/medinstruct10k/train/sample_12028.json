@@ -1,0 +1,20 @@
+{
+  "sample_id": 12028,
+  "video_id": "yWO4nTRokPQ",
+  "question": "how to apply AED pads to a patient",
+  "segment_start": "01:08",
+  "segment_end": "01:18",
+  "steps_list": [
+    {
+      "step_caption": "Follow the diagram on the AED pad to place it on the patient.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Press the pad firmly against the patient's skin to ensure a good connection.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:18"
+    }
+  ],
+  "video_length": 108
+}

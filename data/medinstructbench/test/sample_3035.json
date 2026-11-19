@@ -1,0 +1,47 @@
+{
+  "sample_id": 3035,
+  "question": "How to fix neck stiffness by performing snags with a towel?",
+  "video_id": "AtKU8zw2Jxg",
+  "segment_start": "01:33",
+  "segment_end": "03:18",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Drape a towel around the back of your neck to prepare for the SNAGs stretch.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Grab the towel with your opposite hand and hold it in one spot to stabilize the vertebrae.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Grab the other end of the towel with your free hand and bring it up and over your ear, avoiding pressure on your throat.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Pull down with the stabilizing hand and up and over with the other hand to stretch the neck, holding for 30 seconds.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Switch sides and stabilize the towel at your neck with the other hand.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Grab the other towel end and bring it up and over your ear on this side.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Pull down with the stabilizing hand and up and over with the other, holding 30 seconds and repeating three times per side.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:18"
+    }
+  ],
+  "video_length": 595
+}

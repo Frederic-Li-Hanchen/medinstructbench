@@ -1,0 +1,22 @@
+{
+  "sample_id": 1701,
+  "question": "How to put a thigh strap around the body of injured person?",
+  "video_id": "wZbmTHJiUgQ",
+  "segment_start": "02:34",
+  "segment_end": "02:43",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Position the thigh strap over the lower half of the thigh and fasten its buckle.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Pull the thigh strap tight across the thigh to secure it.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:43"
+    }
+  ],
+  "video_length": 298
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 24008,
+  "video_id": "Ga9CEMY5djc",
+  "question": "how to prepare a glucagon injection",
+  "segment_start": "00:04",
+  "segment_end": "01:03",
+  "steps_list": [
+    {
+      "step_caption": "Remove the safety and cap from the syringe.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Inject the saline solution into the vial.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Swirl the vial to reconstitute the powder.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Withdraw the appropriate dose into the syringe.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:03"
+    }
+  ],
+  "video_length": 135
+}

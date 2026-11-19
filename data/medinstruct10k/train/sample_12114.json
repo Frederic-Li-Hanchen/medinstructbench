@@ -1,0 +1,30 @@
+{
+  "sample_id": 12114,
+  "video_id": "8TPgS9fNMhk",
+  "question": "how to perform a shock delivery and verify the output on a Philips HeartStart MRx monitor/defibrillator",
+  "segment_start": "01:25",
+  "segment_end": "02:01",
+  "steps_list": [
+    {
+      "step_caption": "Press the charge button to charge the defibrillator.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Check that the device is plugged in while it charges.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Press the shock button to deliver the shock.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Verify the shock output on the printed strip and log the information.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "02:01"
+    }
+  ],
+  "video_length": 121
+}

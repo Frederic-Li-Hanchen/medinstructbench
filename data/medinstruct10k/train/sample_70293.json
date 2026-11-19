@@ -1,0 +1,35 @@
+{
+  "sample_id": 70293,
+  "video_id": "C8fGatN64MM",
+  "question": "how to put on a knee support for knee pain relief?",
+  "segment_start": "00:50",
+  "segment_end": "02:35",
+  "steps_list": [
+    {
+      "step_caption": "Place the support on your leg with the opening over your kneecap.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Pull the bottom strap around your leg and secure it in place.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Pull the top strap around your leg and secure it.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Ensure the valve is open and use the hand pump to increase compression.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Turn the valve off and unscrew the pump pipe to remove it.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:35"
+    }
+  ],
+  "video_length": 155
+}

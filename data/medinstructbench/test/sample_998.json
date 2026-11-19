@@ -1,0 +1,22 @@
+{
+  "sample_id": 998,
+  "question": "How to perform push ups on a wall or surface to treat osteoporosis?",
+  "video_id": "gv_0UT_bIXw",
+  "segment_start": "09:40",
+  "segment_end": "10:13",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Perform push-ups against a wall, 10 to 20 repetitions.",
+      "step_caption_start": "09:40",
+      "step_caption_end": "09:53"
+    },
+    {
+      "step_caption": "Progress to push-ups with hands on a counter or table edge.",
+      "step_caption_start": "09:53",
+      "step_caption_end": "10:13"
+    }
+  ],
+  "video_length": 733
+}

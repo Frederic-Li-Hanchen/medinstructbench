@@ -1,0 +1,20 @@
+{
+  "sample_id": 21966,
+  "video_id": "JBjEKPOKlVE",
+  "question": "how to give a correction bolus of insulin?",
+  "segment_start": "01:10",
+  "segment_end": "01:31",
+  "steps_list": [
+    {
+      "step_caption": "remove the paper tab from the needle and push it onto the top of the pen",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "turn the pen to dial the correct dose of insulin",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:31"
+    }
+  ],
+  "video_length": 199
+}

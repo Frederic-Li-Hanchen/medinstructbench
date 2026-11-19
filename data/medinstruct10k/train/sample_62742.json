@@ -1,0 +1,40 @@
+{
+  "sample_id": 62742,
+  "video_id": "w688_xQIwbg",
+  "question": "how to perform chest compressions?",
+  "segment_start": "04:35",
+  "segment_end": "05:34",
+  "steps_list": [
+    {
+      "step_caption": "Call 911.",
+      "step_caption_start": "04:35",
+      "step_caption_end": "04:48"
+    },
+    {
+      "step_caption": "Position yourself beside the patient's chest.",
+      "step_caption_start": "04:48",
+      "step_caption_end": "04:51"
+    },
+    {
+      "step_caption": "Place your hands on the middle of the patient's chest.",
+      "step_caption_start": "04:51",
+      "step_caption_end": "04:58"
+    },
+    {
+      "step_caption": "Lock your elbows.",
+      "step_caption_start": "04:58",
+      "step_caption_end": "05:02"
+    },
+    {
+      "step_caption": "Place your shoulders over the center of the chest.",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:05"
+    },
+    {
+      "step_caption": "Compress the chest.",
+      "step_caption_start": "05:05",
+      "step_caption_end": "05:34"
+    }
+  ],
+  "video_length": 641
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 1222,
+  "video_id": "dQRx-U9dkVw",
+  "question": "how to check the hot water bag for leaks?",
+  "segment_start": "04:02",
+  "segment_end": "05:22",
+  "steps_list": [
+    {
+      "step_caption": "Pour a small amount of water into the hot water bag.",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Screw the cap securely onto the hot water bag.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:29"
+    },
+    {
+      "step_caption": "Turn the hot water bag upside down to inspect for any leaks.",
+      "step_caption_start": "04:29",
+      "step_caption_end": "04:37"
+    },
+    {
+      "step_caption": "Remove the cap and discard the water from the hot water bag.",
+      "step_caption_start": "04:37",
+      "step_caption_end": "04:52"
+    },
+    {
+      "step_caption": "Pour hot water into the hot water bag until it is one-half to two-thirds full.",
+      "step_caption_start": "04:52",
+      "step_caption_end": "05:16"
+    },
+    {
+      "step_caption": "Place the hot water bag on a flat surface and expel the remaining air.",
+      "step_caption_start": "05:16",
+      "step_caption_end": "05:22"
+    }
+  ],
+  "video_length": 447
+}

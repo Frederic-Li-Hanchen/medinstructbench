@@ -1,0 +1,40 @@
+{
+  "sample_id": 7881,
+  "video_id": "gPBUcZTEovE",
+  "question": "how to insert the ear plugs into the ear?",
+  "segment_start": "00:47",
+  "segment_end": "01:53",
+  "steps_list": [
+    {
+      "step_caption": "Roll the top of the earplug forward and insert the bottom into the ear canal.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Roll the top back to lock the earplug into place.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Adjust the earplug to ensure it is inserted completely.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Position the earplug and slowly roll the top forward to insert the bottom into the ear canal.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Roll the top back to lock the earplug into place.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Adjust the earplug to make sure it is fully inserted.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:53"
+    }
+  ],
+  "video_length": 119
+}

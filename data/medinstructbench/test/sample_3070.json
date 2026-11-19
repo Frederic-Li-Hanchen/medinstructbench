@@ -1,0 +1,27 @@
+{
+  "sample_id": 3070,
+  "question": "How to strengthen the rotator cuff with a side lying external rotation exercise?",
+  "video_id": "s4wUKmr2xtA",
+  "segment_start": "04:34",
+  "segment_end": "05:34",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Lie down on your left side on the table.",
+      "step_caption_start": "04:34",
+      "step_caption_end": "04:46"
+    },
+    {
+      "step_caption": "Bend the top (right) elbow to 90 degrees with the dumbbell resting in front of you.",
+      "step_caption_start": "04:46",
+      "step_caption_end": "04:51"
+    },
+    {
+      "step_caption": "Keeping the elbow tucked into your side, rotate the dumbbell up toward the ceiling and lower it, repeating 10-15 times.",
+      "step_caption_start": "04:51",
+      "step_caption_end": "05:34"
+    }
+  ],
+  "video_length": 826
+}

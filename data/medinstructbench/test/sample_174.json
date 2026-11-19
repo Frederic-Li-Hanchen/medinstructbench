@@ -1,0 +1,32 @@
+{
+  "sample_id": 174,
+  "question": "How to increase the mobility of the hip by doing Bretzzel 2.0 exercise?",
+  "video_id": "wUhzFUmNtlw",
+  "segment_start": "00:49",
+  "segment_end": "01:25",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit in a 90/90 position with the front thigh perpendicular to the wall, the back leg behind you, and both knees bent at 90 degrees.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Place both hands on the floor about 30 cm (one foot) in front of you.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Rotate your left shoulder backwards to stretch the left hip.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Hold the rotation and breathe out into the stretch.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:25"
+    }
+  ],
+  "video_length": 388
+}

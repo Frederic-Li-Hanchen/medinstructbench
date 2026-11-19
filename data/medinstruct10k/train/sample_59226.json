@@ -1,0 +1,30 @@
+{
+  "sample_id": 59226,
+  "video_id": "Xj0-lT2knKw",
+  "question": "how to treat a swollen patella?",
+  "segment_start": "00:16",
+  "segment_end": "02:08",
+  "steps_list": [
+    {
+      "step_caption": "Apply an ice pack to the swollen patella.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Elevate the injured leg.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Massage the muscles adjacent to the injured area to provide compression.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Use crutches or a walker to avoid putting weight on the injured knee.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:08"
+    }
+  ],
+  "video_length": 159
+}

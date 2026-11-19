@@ -1,0 +1,25 @@
+{
+  "sample_id": 59048,
+  "video_id": "oC-Wg2sn5Lo",
+  "question": "how to perform cough-CPR and deep breathing to manage a heart attack",
+  "segment_start": "02:20",
+  "segment_end": "04:34",
+  "steps_list": [
+    {
+      "step_caption": "Take deep breaths to draw oxygen deeply down into your stomach.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "03:03"
+    },
+    {
+      "step_caption": "Cough from the bottom of your stomach to constrict the chest and massage the heart.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Alternate taking a deep breath and coughing every two seconds to keep the heart pumping.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "04:34"
+    }
+  ],
+  "video_length": 300
+}

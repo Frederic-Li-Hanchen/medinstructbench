@@ -1,0 +1,30 @@
+{
+  "sample_id": 7035,
+  "video_id": "KeCLig08LEk",
+  "question": "how to use a nebulizer with a mask?",
+  "segment_start": "03:50",
+  "segment_end": "04:18",
+  "steps_list": [
+    {
+      "step_caption": "Inhale the medication",
+      "step_caption_start": "03:50",
+      "step_caption_end": "03:58"
+    },
+    {
+      "step_caption": "Attach the mask to the nebulizer",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:05"
+    },
+    {
+      "step_caption": "Place the nebulizer in the holder on the compressor",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:10"
+    },
+    {
+      "step_caption": "Turn off and unplug the compressor",
+      "step_caption_start": "04:10",
+      "step_caption_end": "04:18"
+    }
+  ],
+  "video_length": 373
+}

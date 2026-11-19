@@ -1,0 +1,25 @@
+{
+  "sample_id": 2508,
+  "video_id": "VRfXjs1QqoQ",
+  "question": "how to check the looseness of a child's tooth",
+  "segment_start": "03:04",
+  "segment_end": "03:24",
+  "steps_list": [
+    {
+      "step_caption": "Grasp the child's tooth with a clean tissue and gently wiggle it to assess mobility.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:09"
+    },
+    {
+      "step_caption": "Retract the lower lip to visually inspect the tooth.",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Prepare to dry the tooth with the tissue to ensure a secure grip.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:24"
+    }
+  ],
+  "video_length": 525
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 12615,
+  "video_id": "qrmjDYhxuNQ",
+  "question": "how to use a steripen sidewinder?",
+  "segment_start": "00:14",
+  "segment_end": "00:49",
+  "steps_list": [
+    {
+      "step_caption": "Wipe the bottle threads and screw the bottle onto the SteriPen Sidewinder.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Flip the device over to submerge the water sensors.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Swirl the bottle to agitate the water.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Unfold the handle and begin cranking.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:49"
+    }
+  ],
+  "video_length": 112
+}

@@ -1,0 +1,32 @@
+{
+  "sample_id": 2542,
+  "question": "How to do bit of pelvic tilt for knee pain relief?",
+  "video_id": "F_oVq75vL1s",
+  "segment_start": "05:06",
+  "segment_end": "05:40",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand in a staggered stance with the hip to be stretched back and the front knee bent.",
+      "step_caption_start": "05:06",
+      "step_caption_end": "05:17"
+    },
+    {
+      "step_caption": "Tilt the pelvis and push the hip forward to stretch the hip flexor.",
+      "step_caption_start": "05:17",
+      "step_caption_end": "05:26"
+    },
+    {
+      "step_caption": "Place the other foot up on a chair.",
+      "step_caption_start": "05:26",
+      "step_caption_end": "05:30"
+    },
+    {
+      "step_caption": "Add the pelvic tilt with the foot on the chair and hold for 30 seconds to a minute, a few times a day.",
+      "step_caption_start": "05:30",
+      "step_caption_end": "05:40"
+    }
+  ],
+  "video_length": 386
+}

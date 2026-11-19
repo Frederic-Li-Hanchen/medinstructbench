@@ -1,0 +1,35 @@
+{
+  "sample_id": 64326,
+  "video_id": "K2pRgXKXdEE",
+  "question": "how to insert contact lenses",
+  "segment_start": "00:08",
+  "segment_end": "01:59",
+  "steps_list": [
+    {
+      "step_caption": "Wash hands with a soap free of lotion or perfume, and dry them using a lint-free paper towel.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Rinse the lens with a multi-purpose solution by holding it vertically between the thumb and index finger.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Place the lens on the index finger and hold it up to the light to inspect for tears or damage.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Perform the taco test by folding the lens in the palm of the hand to check if it is inverted.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Insert the lens into the eye, blink to position it, and gently massage the closed eyelid to remove any air bubbles.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:59"
+    }
+  ],
+  "video_length": 219
+}

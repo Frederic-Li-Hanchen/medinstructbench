@@ -1,0 +1,52 @@
+{
+  "sample_id": 2673,
+  "question": "How should you do hips dips exercise to strengthen your core muscles?",
+  "video_id": "6_hrMBnA1VA",
+  "segment_start": "01:47",
+  "segment_end": "03:00",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your side propped on your forearm in a side plank position.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Perform hip dips in a modified side plank with knees bent, lowering the hips toward the floor and pulling back up with the obliques.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Straighten the knees to move into a full side plank.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Perform hip dips in the full side plank, dropping the hips toward the floor and pulling back up with the obliques.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Lift the top leg up while holding the side plank.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Perform hip dips in the side plank with the top leg elevated.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Straighten the supporting elbow to rise into a high side plank on the hand.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "02:57"
+    },
+    {
+      "step_caption": "Perform hip dips from the high side plank through a larger range of motion.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:00"
+    }
+  ],
+  "video_length": 388
+}

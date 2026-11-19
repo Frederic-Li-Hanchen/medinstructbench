@@ -1,0 +1,20 @@
+{
+  "sample_id": 66317,
+  "video_id": "Madpu5b777c",
+  "question": "how to assess if someone is breathing?",
+  "segment_start": "00:22",
+  "segment_end": "00:45",
+  "steps_list": [
+    {
+      "step_caption": "Open the casualty's airway.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Assess for breathing for a maximum of 10 seconds.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:45"
+    }
+  ],
+  "video_length": 118
+}

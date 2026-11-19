@@ -1,0 +1,25 @@
+{
+  "sample_id": 64827,
+  "video_id": "wfpQuYeyG78",
+  "question": "how to apply the defibrillator pads on the adult chest?",
+  "segment_start": "02:50",
+  "segment_end": "04:16",
+  "steps_list": [
+    {
+      "step_caption": "Cut the patient's shirt to expose the chest.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Place the defibrillator pads on the patient's high right and low left chest.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "04:04"
+    },
+    {
+      "step_caption": "Stand clear while the AED analyzes the rhythm and deliver a shock if advised.",
+      "step_caption_start": "04:04",
+      "step_caption_end": "04:16"
+    }
+  ],
+  "video_length": 306
+}

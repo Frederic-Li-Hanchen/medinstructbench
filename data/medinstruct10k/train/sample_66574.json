@@ -1,0 +1,35 @@
+{
+  "sample_id": 66574,
+  "video_id": "xNNuKwUHko8",
+  "question": "how to insert and remove contact lenses?",
+  "segment_start": "00:45",
+  "segment_end": "03:26",
+  "steps_list": [
+    {
+      "step_caption": "Place the contact lens on the tip of your index finger and inspect it to ensure it is not inside out.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Hold your eyelid open, place the lens gently on your eye, release your eyelid, and close your eye to center the lens.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Rinse your lens case after each use with multi-purpose solution and let it air dry.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Wash your hands, pull down your lower eyelid, slide the lens down to the white part of your eye, squeeze it, and remove it.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Rinse the lens with solution to clean it, place it in the lens case, fill the case with fresh solution, and let the lenses soak.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:26"
+    }
+  ],
+  "video_length": 276
+}

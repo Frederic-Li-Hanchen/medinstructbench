@@ -1,0 +1,25 @@
+{
+  "sample_id": 27976,
+  "video_id": "DdGvug9zpOg",
+  "question": "how to clean a phonak receiver?",
+  "segment_start": "00:00",
+  "segment_end": "00:31",
+  "steps_list": [
+    {
+      "step_caption": "Wipe the dome with a tissue.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Brush off the hearing aid.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Remove the dome by pulling and twisting.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:31"
+    }
+  ],
+  "video_length": 85
+}

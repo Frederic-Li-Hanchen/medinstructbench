@@ -1,0 +1,35 @@
+{
+  "sample_id": 68905,
+  "video_id": "6Ux4G4tihXY",
+  "question": "how to connect a catheter night bag",
+  "segment_start": "00:14",
+  "segment_end": "02:13",
+  "steps_list": [
+    {
+      "step_caption": "Remove the cap from the leg bag and insert the night bag tube.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Secure the connection and open the tap to allow urine to flow.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Close the tap and disconnect the night bag tube in the morning.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Ensure the bottom tap of the night bag is closed before use.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Rinse the night bag with tap water and allow it to drain.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "02:13"
+    }
+  ],
+  "video_length": 132
+}

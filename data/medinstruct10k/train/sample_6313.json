@@ -1,0 +1,25 @@
+{
+  "sample_id": 6313,
+  "video_id": "43kYy0veEco",
+  "question": "how to remove wax from the ear?",
+  "segment_start": "04:41",
+  "segment_end": "05:19",
+  "steps_list": [
+    {
+      "step_caption": "Wipe the ear with a towel",
+      "step_caption_start": "04:41",
+      "step_caption_end": "04:48"
+    },
+    {
+      "step_caption": "Flush the ear with a syringe",
+      "step_caption_start": "04:48",
+      "step_caption_end": "05:08"
+    },
+    {
+      "step_caption": "Shake the ear to drain the fluid",
+      "step_caption_start": "05:08",
+      "step_caption_end": "05:19"
+    }
+  ],
+  "video_length": 345
+}

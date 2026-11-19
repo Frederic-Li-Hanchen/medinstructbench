@@ -1,0 +1,27 @@
+{
+  "sample_id": 1277,
+  "question": "How to treat neck pain by adding overpressure to neck stretches?",
+  "video_id": "2NOsE-VPpkE",
+  "segment_start": "02:28",
+  "segment_end": "03:30",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit and tuck one hand underneath your thigh to anchor that shoulder down.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Place your free hand on top of your head toward the opposite side.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Use your hand to gently pull your head sideways, bringing your ear toward the opposite shoulder, and hold for 30 seconds while breathing deeply, three times on each side.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:30"
+    }
+  ],
+  "video_length": 295
+}

@@ -1,0 +1,42 @@
+{
+  "sample_id": 553,
+  "question": "How to perform the cat and cow yoga pose for lower back pain relief?",
+  "video_id": "hbdK1kC_KyI",
+  "segment_start": "03:17",
+  "segment_end": "04:49",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get onto your hands and knees in an all-fours position with hands under shoulders and knees under hips.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:36"
+    },
+    {
+      "step_caption": "Keep your spine in a neutral position, neither flexed nor extended.",
+      "step_caption_start": "03:36",
+      "step_caption_end": "03:43"
+    },
+    {
+      "step_caption": "Inhale deeply while looking up toward the ceiling and pushing your belly down to extend the lower back (cow).",
+      "step_caption_start": "03:43",
+      "step_caption_end": "03:55"
+    },
+    {
+      "step_caption": "Exhale while dropping your head and lifting your lower spine up as far as possible (cat).",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:10"
+    },
+    {
+      "step_caption": "After fully exhaling, inhale again while lifting your head and pushing your belly down to return to the cow position.",
+      "step_caption_start": "04:10",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Continue alternating slowly between cat and cow for five to ten repetitions, moving in time with your breath.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:49"
+    }
+  ],
+  "video_length": 626
+}

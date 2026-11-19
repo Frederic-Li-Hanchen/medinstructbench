@@ -1,0 +1,22 @@
+{
+  "sample_id": 1608,
+  "question": "How to rehab an injured ankle?",
+  "video_id": "Sm1p5jBp2cQ",
+  "segment_start": "05:36",
+  "segment_end": "06:17",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Stand on the injured ankle in the middle of the star with the knee kept straight.",
+      "step_caption_start": "05:36",
+      "step_caption_end": "05:39"
+    },
+    {
+      "step_caption": "Reach out with the good leg along each line of the star while keeping the injured ankle still and flat on the ground.",
+      "step_caption_start": "05:39",
+      "step_caption_end": "06:17"
+    }
+  ],
+  "video_length": 540
+}

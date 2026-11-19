@@ -1,0 +1,22 @@
+{
+  "sample_id": 2462,
+  "question": "How to perform heel raises to rehabilitate an ankle sprain?",
+  "video_id": "Ehan_VI7p4c",
+  "segment_start": "10:12",
+  "segment_end": "11:15",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand flat on the floor, rise up onto your toes and lower back down, starting with about 30 repetitions.",
+      "step_caption_start": "10:12",
+      "step_caption_end": "10:39"
+    },
+    {
+      "step_caption": "Progress by standing on the edge of a stair, lowering your heels below the stair level and raising up onto your toes with your calf muscles.",
+      "step_caption_start": "10:39",
+      "step_caption_end": "11:15"
+    }
+  ],
+  "video_length": 723
+}

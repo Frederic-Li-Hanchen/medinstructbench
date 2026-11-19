@@ -1,0 +1,22 @@
+{
+  "sample_id": 1771,
+  "question": "How should you do extension exercises using dumbells that reduce shoulder pain?",
+  "video_id": "JjmLrEIXYTA",
+  "segment_start": "05:32",
+  "segment_end": "05:48",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Stand with your arms hanging down and your palms facing down.",
+      "step_caption_start": "05:32",
+      "step_caption_end": "05:36"
+    },
+    {
+      "step_caption": "Lift the dumbbells straight backwards and bring them forwards again, repeating.",
+      "step_caption_start": "05:36",
+      "step_caption_end": "05:48"
+    }
+  ],
+  "video_length": 384
+}

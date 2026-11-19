@@ -1,0 +1,32 @@
+{
+  "sample_id": 1864,
+  "question": "How to do quadriceps exercise with an injured foot or ankles?",
+  "video_id": "KpQMdt3n3qE",
+  "segment_start": "07:05",
+  "segment_end": "08:07",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Perform seated banded knee extensions, straightening the knee and lowering slowly with control for 10 to 15 repetitions.",
+      "step_caption_start": "07:05",
+      "step_caption_end": "07:28"
+    },
+    {
+      "step_caption": "Stand up and turn the chair around to face away from the wall anchor.",
+      "step_caption_start": "07:28",
+      "step_caption_end": "07:30"
+    },
+    {
+      "step_caption": "Sit back down in the turned chair, facing the wall anchor, to set up for banded hamstring curls.",
+      "step_caption_start": "07:30",
+      "step_caption_end": "07:44"
+    },
+    {
+      "step_caption": "Perform seated banded hamstring curls, pulling the heel in against the band and letting it out slowly.",
+      "step_caption_start": "07:44",
+      "step_caption_end": "08:07"
+    }
+  ],
+  "video_length": 597
+}

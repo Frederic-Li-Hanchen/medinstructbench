@@ -1,0 +1,25 @@
+{
+  "sample_id": 50505,
+  "video_id": "evD9cklswwc",
+  "question": "how to prepare the sterile field?",
+  "segment_start": "02:42",
+  "segment_end": "03:34",
+  "steps_list": [
+    {
+      "step_caption": "Open the dressing pack by holding its corners only.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Apply the plastic apron.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:26"
+    },
+    {
+      "step_caption": "Use a non-touch technique to remove the equipment.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:34"
+    }
+  ],
+  "video_length": 625
+}

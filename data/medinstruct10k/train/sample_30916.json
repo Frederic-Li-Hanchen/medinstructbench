@@ -1,0 +1,35 @@
+{
+  "sample_id": 30916,
+  "video_id": "QQuyzOlG3Bk",
+  "question": "how to examine the chest with diaphragmatic pressure?",
+  "segment_start": "04:49",
+  "segment_end": "06:17",
+  "steps_list": [
+    {
+      "step_caption": "Listen over the right upper sternal border",
+      "step_caption_start": "04:49",
+      "step_caption_end": "05:27"
+    },
+    {
+      "step_caption": "Move to the left upper sternal border",
+      "step_caption_start": "05:27",
+      "step_caption_end": "05:32"
+    },
+    {
+      "step_caption": "Move to the left lower sternal border",
+      "step_caption_start": "05:32",
+      "step_caption_end": "05:36"
+    },
+    {
+      "step_caption": "Listen to the apex",
+      "step_caption_start": "05:36",
+      "step_caption_end": "05:49"
+    },
+    {
+      "step_caption": "Ask the patient to roll away and push a little lighter to use it like a bell",
+      "step_caption_start": "05:49",
+      "step_caption_end": "06:17"
+    }
+  ],
+  "video_length": 1626
+}

@@ -1,0 +1,45 @@
+{
+  "sample_id": 62061,
+  "video_id": "GX8GlDEI-58",
+  "question": "how to perform CPR and use an automated external defibrillator (AED)?",
+  "segment_start": "01:14",
+  "segment_end": "02:15",
+  "steps_list": [
+    {
+      "step_caption": "Perform chest compressions",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Give two rescue breaths",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Resume chest compressions and apply the AED pads to the patient's bare chest",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Plug in the pad connector",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Clear the patient and allow the AED to analyze the heart rhythm",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Deliver the shock when prompted by the AED",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Resume CPR immediately after the shock is delivered",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:15"
+    }
+  ],
+  "video_length": 135
+}

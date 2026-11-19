@@ -1,0 +1,30 @@
+{
+  "sample_id": 30972,
+  "video_id": "RZvbX54dbAI",
+  "question": "how to sterilize medical instruments using a pressure cooker",
+  "segment_start": "04:26",
+  "segment_end": "05:03",
+  "steps_list": [
+    {
+      "step_caption": "Place a steamer basket at the bottom of the pressure cooker",
+      "step_caption_start": "04:26",
+      "step_caption_end": "04:32"
+    },
+    {
+      "step_caption": "Put a metal plate over the steamer basket",
+      "step_caption_start": "04:32",
+      "step_caption_end": "04:37"
+    },
+    {
+      "step_caption": "Put the instrument to be sterilized inside the cooker",
+      "step_caption_start": "04:37",
+      "step_caption_end": "04:52"
+    },
+    {
+      "step_caption": "Put a 15 pound weight on the steam vent",
+      "step_caption_start": "04:52",
+      "step_caption_end": "05:03"
+    }
+  ],
+  "video_length": 897
+}

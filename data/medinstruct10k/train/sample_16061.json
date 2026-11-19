@@ -1,0 +1,20 @@
+{
+  "sample_id": 16061,
+  "video_id": "4uquduvYsQk",
+  "question": "how to measure the interaction between the hip knee and ankle?",
+  "segment_start": "00:42",
+  "segment_end": "01:06",
+  "steps_list": [
+    {
+      "step_caption": "Extend each arm of the goniometer so it is long enough to reach the landmarks.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Align the goniometer by sighting the knee and adjusting the arm towards the hip.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:06"
+    }
+  ],
+  "video_length": 75
+}

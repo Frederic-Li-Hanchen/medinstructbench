@@ -1,0 +1,35 @@
+{
+  "sample_id": 65985,
+  "video_id": "SEJWrRCUcMc",
+  "question": "how to prevent tooth decay by using disclosing tablets?",
+  "segment_start": "00:33",
+  "segment_end": "01:14",
+  "steps_list": [
+    {
+      "step_caption": "Brush and floss your teeth.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Chew a disclosing tablet.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Swish the tablet around your mouth and rinse with water.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Check your teeth for any signs of red dye.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Brush and floss the missed areas until the red dye is gone.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:14"
+    }
+  ],
+  "video_length": 74
+}

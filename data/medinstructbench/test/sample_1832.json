@@ -1,0 +1,42 @@
+{
+  "sample_id": 1832,
+  "question": "How to treat stiff shoulders with table slides?",
+  "video_id": "TIvREhFgho0",
+  "segment_start": "09:19",
+  "segment_end": "11:33",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit beside a table or other flat surface and place a towel on it under your hand so it slides smoothly.",
+      "step_caption_start": "09:19",
+      "step_caption_end": "10:02"
+    },
+    {
+      "step_caption": "Keep your thumb pointing upward to open the shoulder and avoid impingement.",
+      "step_caption_start": "10:02",
+      "step_caption_end": "10:14"
+    },
+    {
+      "step_caption": "Slide your hand forward along the surface, leaning into the shoulder stretch, then come back; repeat about 10 times.",
+      "step_caption_start": "10:14",
+      "step_caption_end": "10:46"
+    },
+    {
+      "step_caption": "Turn your body sideways to the surface so you can slide your arm out to the side.",
+      "step_caption_start": "10:46",
+      "step_caption_end": "10:52"
+    },
+    {
+      "step_caption": "Slide your arm out to the side along the surface for shoulder abduction.",
+      "step_caption_start": "10:52",
+      "step_caption_end": "11:00"
+    },
+    {
+      "step_caption": "Slide your arm at a 45-degree angle between forward and sideways for scaption.",
+      "step_caption_start": "11:00",
+      "step_caption_end": "11:33"
+    }
+  ],
+  "video_length": 714
+}

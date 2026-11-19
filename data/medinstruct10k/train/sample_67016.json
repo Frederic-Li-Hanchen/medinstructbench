@@ -1,0 +1,30 @@
+{
+  "sample_id": 67016,
+  "video_id": "evD9cklswwc",
+  "question": "how to prepare a dressing?",
+  "segment_start": "01:41",
+  "segment_end": "02:48",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the environment.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Prepare the work surface.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Assemble and organize the equipment.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Open the dressing pack.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:48"
+    }
+  ],
+  "video_length": 625
+}

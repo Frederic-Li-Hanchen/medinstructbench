@@ -1,0 +1,32 @@
+{
+  "sample_id": 1676,
+  "question": "How can I stretch and strengthen my neck with a chin tuck? ",
+  "video_id": "PPdAIKwXe-Q",
+  "segment_start": "06:35",
+  "segment_end": "07:50",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Tuck your chin straight back without dropping it down to perform a chin tuck.",
+      "step_caption_start": "06:35",
+      "step_caption_end": "07:01"
+    },
+    {
+      "step_caption": "Place a finger on your chin to use as a target.",
+      "step_caption_start": "07:01",
+      "step_caption_end": "07:08"
+    },
+    {
+      "step_caption": "Pull your chin back away from your finger, hold for three to five seconds, then relax.",
+      "step_caption_start": "07:08",
+      "step_caption_end": "07:25"
+    },
+    {
+      "step_caption": "Tuck your chin in without using your finger as a target.",
+      "step_caption_start": "07:25",
+      "step_caption_end": "07:50"
+    }
+  ],
+  "video_length": 596
+}

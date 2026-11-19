@@ -1,0 +1,40 @@
+{
+  "sample_id": 14632,
+  "video_id": "S6bjoyr8Cwc",
+  "question": "how to collect a urine specimen from an indwelling catheter",
+  "segment_start": "01:00",
+  "segment_end": "02:04",
+  "steps_list": [
+    {
+      "step_caption": "Withdraw urine using a syringe",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Unclamp the tubing",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Prepare the specimen cup",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Transfer the urine to the specimen cup",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Dispose of the needle",
+      "step_caption_start": "01:50",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Cap the specimen cup",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:04"
+    }
+  ],
+  "video_length": 276
+}

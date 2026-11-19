@@ -1,0 +1,25 @@
+{
+  "sample_id": 64373,
+  "video_id": "0ff74mA1GN4",
+  "question": "how to use a nebulizer?",
+  "segment_start": "01:00",
+  "segment_end": "01:46",
+  "steps_list": [
+    {
+      "step_caption": "Attach the tube to the mask.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Plug the machine into the main switch.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Press the switch to turn on the machine.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:46"
+    }
+  ],
+  "video_length": 105
+}

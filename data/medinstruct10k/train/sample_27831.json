@@ -1,0 +1,30 @@
+{
+  "sample_id": 27831,
+  "video_id": "GX8GlDEI-58",
+  "question": "how to perform CPR and use an automated external defibrillator (AED)?",
+  "segment_start": "01:14",
+  "segment_end": "01:54",
+  "steps_list": [
+    {
+      "step_caption": "Give chest compressions and rescue breaths",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Turn on the AED and attach the pads",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Clear the patient and allow the AED to analyze the rhythm",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Switch roles",
+      "step_caption_start": "01:51",
+      "step_caption_end": "01:54"
+    }
+  ],
+  "video_length": 135
+}

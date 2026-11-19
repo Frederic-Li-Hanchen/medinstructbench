@@ -1,0 +1,25 @@
+{
+  "sample_id": 65475,
+  "video_id": "1lF3d0S10Vc",
+  "question": "how to adjust crutches to fit a patient's height",
+  "segment_start": "00:24",
+  "segment_end": "01:24",
+  "steps_list": [
+    {
+      "step_caption": "Have the patient stand to check their height.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Walk over and grab the crutches.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Adjust the crutches using the push buttons on the bottom.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:24"
+    }
+  ],
+  "video_length": 200
+}

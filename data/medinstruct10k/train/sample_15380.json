@@ -1,0 +1,30 @@
+{
+  "sample_id": 15380,
+  "video_id": "6DgB2cblIfA",
+  "question": "how to perform a manual femoral artery compression technique to improve leg circulation",
+  "segment_start": "02:31",
+  "segment_end": "03:09",
+  "steps_list": [
+    {
+      "step_caption": "Apply and hold pressure on the femoral artery for 45 to 60 seconds.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Release the pressure to let the blood rush back in and warm the leg.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Alternate the process between the right and left legs, repeating three times on each side.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Move to the opposite side of the bed to maintain the correct angle for compressing the other leg.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:09"
+    }
+  ],
+  "video_length": 207
+}

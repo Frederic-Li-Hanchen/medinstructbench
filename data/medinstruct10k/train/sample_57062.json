@@ -1,0 +1,35 @@
+{
+  "sample_id": 57062,
+  "video_id": "VbuhUXLrCx8",
+  "question": "how to use a nebulizer?",
+  "segment_start": "00:38",
+  "segment_end": "04:46",
+  "steps_list": [
+    {
+      "step_caption": "Put a brand new filter in the machine.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Assemble the nebulizer parts.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Attach the tube to the machine.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Pour the medicine in the medicine cup.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Turn on the machine and breathe the vapor in.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "04:46"
+    }
+  ],
+  "video_length": 336
+}

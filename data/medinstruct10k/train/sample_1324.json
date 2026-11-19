@@ -1,0 +1,35 @@
+{
+  "sample_id": 1324,
+  "video_id": "DREaI195eBg",
+  "question": "how to use the taylormade cold compression shoulder support?",
+  "segment_start": "00:19",
+  "segment_end": "01:19",
+  "steps_list": [
+    {
+      "step_caption": "Place the cold pack on the shoulder.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Wrap the velcro strap around the arm.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Secure the chest strap around the body.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Fasten the final strap over the top of the shoulder.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Use the pump to fill the chamber with air.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:19"
+    }
+  ],
+  "video_length": 83
+}

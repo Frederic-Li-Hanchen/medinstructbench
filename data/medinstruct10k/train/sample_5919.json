@@ -1,0 +1,35 @@
+{
+  "sample_id": 5919,
+  "video_id": "EAo83YYSJYo",
+  "question": "how to apply a sling to an injured arm?",
+  "segment_start": "00:00",
+  "segment_end": "00:48",
+  "steps_list": [
+    {
+      "step_caption": "Position the triangular bandage over the shoulder and between the victim's body and arm.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:16"
+    },
+    {
+      "step_caption": "Instruct the victim to place their injured arm against their body.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Bring the lower end of the bandage up and tie it behind the victim's neck.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Twist and tuck any excess bandage at the elbow.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Tie a broad bandage around the body to secure the injured arm.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:48"
+    }
+  ],
+  "video_length": 47
+}

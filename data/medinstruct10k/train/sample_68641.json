@@ -1,0 +1,30 @@
+{
+  "sample_id": 68641,
+  "video_id": "5Rt8ER62wxQ",
+  "question": "how to dispose of used syringes?",
+  "segment_start": "00:50",
+  "segment_end": "01:29",
+  "steps_list": [
+    {
+      "step_caption": "Place the used syringe in an opaque plastic bottle or sharps container.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Close the container firmly with a secure lid.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Check local waste authority guidelines for hazardous waste disposal.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Pack used syringes in a heavy-duty holder when traveling.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:29"
+    }
+  ],
+  "video_length": 89
+}

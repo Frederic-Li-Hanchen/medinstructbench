@@ -1,0 +1,37 @@
+{
+  "sample_id": 36,
+  "question": "How should you do isometric exercise for an unstable knee?",
+  "video_id": "Dne93FXRQU4",
+  "segment_start": "09:10",
+  "segment_end": "10:40",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Standing with the knee locked, point the toe up and out and push isometrically against a wall.",
+      "step_caption_start": "09:10",
+      "step_caption_end": "09:48"
+    },
+    {
+      "step_caption": "Get a chair and place it next to the wall.",
+      "step_caption_start": "09:48",
+      "step_caption_end": "09:54"
+    },
+    {
+      "step_caption": "Sitting with the knee bent to 90 degrees, cock the foot up, turn it in and push isometrically against the wall.",
+      "step_caption_start": "09:54",
+      "step_caption_end": "10:08"
+    },
+    {
+      "step_caption": "Sit in the chair close to the wall.",
+      "step_caption_start": "10:08",
+      "step_caption_end": "10:13"
+    },
+    {
+      "step_caption": "Keeping the knee at 90 degrees, cock the foot up, turn it in and push isometrically against the wall.",
+      "step_caption_start": "10:13",
+      "step_caption_end": "10:40"
+    }
+  ],
+  "video_length": 641
+}

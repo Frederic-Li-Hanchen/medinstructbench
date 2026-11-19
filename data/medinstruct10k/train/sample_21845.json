@@ -1,0 +1,20 @@
+{
+  "sample_id": 21845,
+  "video_id": "QQNwOMxTFPE",
+  "question": "how to perform a subcutaneous injection using a dart-like motion?",
+  "segment_start": "01:18",
+  "segment_end": "02:33",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the syringe and select a fatty area on your body for the injection.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Hold the syringe like a dart and inject quickly into the fatty tissue, avoiding a slow insertion.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:33"
+    }
+  ],
+  "video_length": 157
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 296,
+  "question": "How to seal the chest with anything plastic over the wound?",
+  "video_id": "e5zPxaXIyNg",
+  "segment_start": "10:21",
+  "segment_end": "10:58",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Place the plastic wrapping of a chest seal over the chest wound and hold it in place.",
+      "step_caption_start": "10:21",
+      "step_caption_end": "10:30"
+    },
+    {
+      "step_caption": "Secure the plastic over the wound by bandaging it down or taping it on all four sides to stop air movement through the wound.",
+      "step_caption_start": "10:30",
+      "step_caption_end": "10:58"
+    }
+  ],
+  "video_length": 725
+}

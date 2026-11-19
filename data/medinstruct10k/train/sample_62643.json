@@ -1,0 +1,20 @@
+{
+  "sample_id": 62643,
+  "video_id": "SbrwMm6UF0E",
+  "question": "how to talk to a patient?",
+  "segment_start": "00:26",
+  "segment_end": "00:37",
+  "steps_list": [
+    {
+      "step_caption": "Introduce yourself to the patient.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Ask the patient to state their full name.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:37"
+    }
+  ],
+  "video_length": 493
+}

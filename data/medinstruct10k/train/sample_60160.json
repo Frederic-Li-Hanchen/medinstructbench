@@ -1,0 +1,30 @@
+{
+  "sample_id": 60160,
+  "video_id": "E1Zh39kR06k",
+  "question": "how to clean a contact lens with a multi action solution?",
+  "segment_start": "04:07",
+  "segment_end": "04:50",
+  "steps_list": [
+    {
+      "step_caption": "Place a paper towel on the counter to prevent losing the lens.",
+      "step_caption_start": "04:07",
+      "step_caption_end": "04:17"
+    },
+    {
+      "step_caption": "Place the contact lens in your palm and add a few drops of multi-action solution.",
+      "step_caption_start": "04:17",
+      "step_caption_end": "04:32"
+    },
+    {
+      "step_caption": "Rub the contact lens with the solution on both sides.",
+      "step_caption_start": "04:32",
+      "step_caption_end": "04:42"
+    },
+    {
+      "step_caption": "Rinse the contact lens with the solution.",
+      "step_caption_start": "04:42",
+      "step_caption_end": "04:50"
+    }
+  ],
+  "video_length": 346
+}

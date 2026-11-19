@@ -1,0 +1,22 @@
+{
+  "sample_id": 1670,
+  "question": "How to treat muscle knots in the upper back by massaging and improving the range of neck motion?",
+  "video_id": "23ZWC5EgdLs",
+  "segment_start": "06:48",
+  "segment_end": "07:39",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Gently and slowly move the neck through its range of motion without stretching hard.",
+      "step_caption_start": "06:48",
+      "step_caption_end": "07:09"
+    },
+    {
+      "step_caption": "Lightly massage the area over the former knot to improve circulation.",
+      "step_caption_start": "07:09",
+      "step_caption_end": "07:39"
+    }
+  ],
+  "video_length": 642
+}

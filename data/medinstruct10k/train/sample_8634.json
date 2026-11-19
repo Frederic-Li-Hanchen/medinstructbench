@@ -1,0 +1,25 @@
+{
+  "sample_id": 8634,
+  "video_id": "anr7062b3Ko",
+  "question": "how to check if a contact lens is on the right side?",
+  "segment_start": "00:20",
+  "segment_end": "00:52",
+  "steps_list": [
+    {
+      "step_caption": "Check the shape of the contact lens to ensure it forms a perfect bowl shape with smooth edges.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Observe the wrong side of the contact lens, which has sharper edges and sits slightly open.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Ensure the contact lens is on the correct side by verifying it forms a smooth, perfect bowl shape.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:52"
+    }
+  ],
+  "video_length": 53
+}

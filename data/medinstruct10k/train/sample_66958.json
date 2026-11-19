@@ -1,0 +1,45 @@
+{
+  "sample_id": 66958,
+  "video_id": "qoRallauQWc",
+  "question": "how to administer a suppository to a patient?",
+  "segment_start": "00:59",
+  "segment_end": "02:13",
+  "steps_list": [
+    {
+      "step_caption": "Retrieve the suppository.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Open the suppository package.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Obtain and open the lubricant.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Insert the suppository.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Instruct the patient to remain in position and cover them.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Discuss the potential side effects of the medication.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Wash hands, provide the call light, and perform final checks.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:13"
+    }
+  ],
+  "video_length": 148
+}

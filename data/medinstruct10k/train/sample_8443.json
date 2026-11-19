@@ -1,0 +1,40 @@
+{
+  "sample_id": 8443,
+  "video_id": "yvgbxMydcPA",
+  "question": "how to clean your contact lenses using a platinum disk?",
+  "segment_start": "06:18",
+  "segment_end": "07:29",
+  "steps_list": [
+    {
+      "step_caption": "Wash and dry your hands thoroughly.",
+      "step_caption_start": "06:18",
+      "step_caption_end": "06:28"
+    },
+    {
+      "step_caption": "Open the lens basket, place your contact lens on the dome, and carefully close the basket.",
+      "step_caption_start": "06:28",
+      "step_caption_end": "06:40"
+    },
+    {
+      "step_caption": "Open the solution bottle and fill the provided cup to the designated fill line.",
+      "step_caption_start": "06:40",
+      "step_caption_end": "06:56"
+    },
+    {
+      "step_caption": "Insert the lens holder into the cup and screw it securely closed.",
+      "step_caption_start": "06:56",
+      "step_caption_end": "07:02"
+    },
+    {
+      "step_caption": "Allow the solution to bubble and actively clean the lenses.",
+      "step_caption_start": "07:02",
+      "step_caption_end": "07:15"
+    },
+    {
+      "step_caption": "Let the lenses soak for a minimum of 6 hours, then discard the used solution after removing your lenses.",
+      "step_caption_start": "07:15",
+      "step_caption_end": "07:29"
+    }
+  ],
+  "video_length": 484
+}

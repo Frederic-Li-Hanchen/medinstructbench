@@ -1,0 +1,40 @@
+{
+  "sample_id": 61499,
+  "video_id": "4e8GhNdSUCs",
+  "question": "how to collect urine from an uncircumcised male?",
+  "segment_start": "08:10",
+  "segment_end": "09:29",
+  "steps_list": [
+    {
+      "step_caption": "Clean the penis using circular motions and retract the foreskin.",
+      "step_caption_start": "08:10",
+      "step_caption_end": "08:40"
+    },
+    {
+      "step_caption": "Offer a urinal or bedpan and instruct the patient.",
+      "step_caption_start": "08:40",
+      "step_caption_end": "08:56"
+    },
+    {
+      "step_caption": "Pour the collected urine into a container.",
+      "step_caption_start": "08:56",
+      "step_caption_end": "09:04"
+    },
+    {
+      "step_caption": "Place a lid and a label on the container.",
+      "step_caption_start": "09:04",
+      "step_caption_end": "09:10"
+    },
+    {
+      "step_caption": "Place the container and requisition in a biohazard bag.",
+      "step_caption_start": "09:10",
+      "step_caption_end": "09:23"
+    },
+    {
+      "step_caption": "Discard the remaining urine.",
+      "step_caption_start": "09:23",
+      "step_caption_end": "09:29"
+    }
+  ],
+  "video_length": 593
+}

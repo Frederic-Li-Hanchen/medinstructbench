@@ -1,0 +1,30 @@
+{
+  "sample_id": 11767,
+  "video_id": "0NC_RlNlwgA",
+  "question": "how to put the pads on the chest?",
+  "segment_start": "08:33",
+  "segment_end": "09:06",
+  "steps_list": [
+    {
+      "step_caption": "Turn on the defibrillator and take the pad case.",
+      "step_caption_start": "08:33",
+      "step_caption_end": "08:39"
+    },
+    {
+      "step_caption": "Open the case to see the diagram showing where to put the pads.",
+      "step_caption_start": "08:39",
+      "step_caption_end": "08:44"
+    },
+    {
+      "step_caption": "Place one pad below the right collarbone and the other below the left breast on the ribs.",
+      "step_caption_start": "08:44",
+      "step_caption_end": "08:52"
+    },
+    {
+      "step_caption": "Wait for the machine to analyze the heart and press the flashing orange button to deliver a shock.",
+      "step_caption_start": "08:52",
+      "step_caption_end": "09:06"
+    }
+  ],
+  "video_length": 598
+}

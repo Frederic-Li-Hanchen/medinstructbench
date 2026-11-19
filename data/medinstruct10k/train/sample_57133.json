@@ -1,0 +1,25 @@
+{
+  "sample_id": 57133,
+  "video_id": "BjFxIiHnXng",
+  "question": "how to walk with crutches on stairs with no handrails?",
+  "segment_start": "00:15",
+  "segment_end": "02:04",
+  "steps_list": [
+    {
+      "step_caption": "Place the crutches underneath each arm.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Go up the stairs leading with your strong leg.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Go down the stairs leading with your injured leg.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "02:04"
+    }
+  ],
+  "video_length": 215
+}

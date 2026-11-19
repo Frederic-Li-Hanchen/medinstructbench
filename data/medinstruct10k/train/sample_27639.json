@@ -1,0 +1,45 @@
+{
+  "sample_id": 27639,
+  "video_id": "SMQVzpV9jbE",
+  "question": "how to install the lung bag in a choking rescue manikin",
+  "segment_start": "00:00",
+  "segment_end": "03:19",
+  "steps_list": [
+    {
+      "step_caption": "Separate the top opening of the lung bag.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Use the provided tool to pull the lung bag through the manikin's head.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Peel off the adhesive backing and attach the lung bag to the manikin's chin.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Remove the compression bellow from the manikin's body.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Remove the neck clip from the manikin's body.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Guide the lung bag into the body cavity, attach the head, and replace the neck clip.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Position the lung bag inside the cavity and reinsert the compression bellow.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:19"
+    }
+  ],
+  "video_length": 220
+}

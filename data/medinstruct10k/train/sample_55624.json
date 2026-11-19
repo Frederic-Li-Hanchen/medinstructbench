@@ -1,0 +1,30 @@
+{
+  "sample_id": 55624,
+  "video_id": "sxHnoJP4t7I",
+  "question": "how to put a contact in a baby's eye?",
+  "segment_start": "00:16",
+  "segment_end": "01:39",
+  "steps_list": [
+    {
+      "step_caption": "Wash hands and dry with a paper towel",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Place the contact between your thumb and index finger",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Gently open and close the baby's eye",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Insert the contact lens and open and close the eye to settle it",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:39"
+    }
+  ],
+  "video_length": 373
+}

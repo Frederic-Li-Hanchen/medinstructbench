@@ -1,0 +1,30 @@
+{
+  "sample_id": 16126,
+  "video_id": "KKXDX_PLAbY",
+  "question": "how to measure the curve of the lumbar spine?",
+  "segment_start": "01:29",
+  "segment_end": "02:35",
+  "steps_list": [
+    {
+      "step_caption": "Place the scoliometer on the middle of the back and move it down.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Instruct the patient to bend forward.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Ask the patient to sit down or bend their knees to measure the curve of the lumbar spine.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Let the scoliometer sit on the skin and move it down to the area of maximal deformity.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:35"
+    }
+  ],
+  "video_length": 173
+}

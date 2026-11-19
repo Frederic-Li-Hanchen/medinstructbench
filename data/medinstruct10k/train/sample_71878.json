@@ -1,0 +1,40 @@
+{
+  "sample_id": 71878,
+  "video_id": "9uSSBu-5eSY",
+  "question": "how to draw insulin into a syringe and prepare for injection",
+  "segment_start": "03:31",
+  "segment_end": "05:49",
+  "steps_list": [
+    {
+      "step_caption": "Insert the needle into the insulin bottle and push the plunger to inject air into the bottle.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "04:03"
+    },
+    {
+      "step_caption": "Turn the insulin bottle and the syringe upside down.",
+      "step_caption_start": "04:03",
+      "step_caption_end": "04:19"
+    },
+    {
+      "step_caption": "Pull the plunger down to draw insulin into the syringe up to your required dose.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:34"
+    },
+    {
+      "step_caption": "Check for air bubbles, push the plunger to return them to the bottle, and slowly redraw the insulin.",
+      "step_caption_start": "04:34",
+      "step_caption_end": "05:07"
+    },
+    {
+      "step_caption": "Turn the bottle right side up, pull the needle out, and place the syringe on a flat surface.",
+      "step_caption_start": "05:07",
+      "step_caption_end": "05:27"
+    },
+    {
+      "step_caption": "Select your injection site and clean the skin area with an alcohol swab.",
+      "step_caption_start": "05:27",
+      "step_caption_end": "05:49"
+    }
+  ],
+  "video_length": 438
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 64614,
+  "video_id": "ZzRHqNZV3nY",
+  "question": "how to prepare a bulb syringe for irrigation?",
+  "segment_start": "02:07",
+  "segment_end": "02:55",
+  "steps_list": [
+    {
+      "step_caption": "Open the packaging and place the sterile container on a tray.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Pour the solution into the sterile container.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Place the bulb syringe into the container and squeeze it to load the solution.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:55"
+    }
+  ],
+  "video_length": 486
+}

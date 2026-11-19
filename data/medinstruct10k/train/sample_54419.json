@@ -1,0 +1,40 @@
+{
+  "sample_id": 54419,
+  "video_id": "_KIiRBcCTLM",
+  "question": "how to use an automated external defibrillator?",
+  "segment_start": "01:11",
+  "segment_end": "03:14",
+  "steps_list": [
+    {
+      "step_caption": "Check for responsiveness and call for help.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Open the airway and check for breathing.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Expose the victim's bare chest.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Attach the electrode pads to the victim's chest.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Stand clear while the AED analyzes the heart rhythm and deliver a shock if advised.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Perform CPR following the AED's prompts.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "03:14"
+    }
+  ],
+  "video_length": 319
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 53089,
+  "video_id": "1tYIpX7say0",
+  "question": "how to collect stools for internal bleeding?",
+  "segment_start": "20:24",
+  "segment_end": "22:27",
+  "steps_list": [
+    {
+      "step_caption": "Provide the patient with a bedpan.",
+      "step_caption_start": "20:24",
+      "step_caption_end": "20:44"
+    },
+    {
+      "step_caption": "Collect the stool sample in a container.",
+      "step_caption_start": "20:44",
+      "step_caption_end": "21:05"
+    },
+    {
+      "step_caption": "Observe the stool for any abnormalities.",
+      "step_caption_start": "21:05",
+      "step_caption_end": "21:12"
+    },
+    {
+      "step_caption": "Label the container and place it in a biohazard bag.",
+      "step_caption_start": "21:12",
+      "step_caption_end": "21:26"
+    },
+    {
+      "step_caption": "Dispose of the remaining stool.",
+      "step_caption_start": "21:26",
+      "step_caption_end": "21:37"
+    },
+    {
+      "step_caption": "Test the stool for blood.",
+      "step_caption_start": "21:37",
+      "step_caption_end": "22:27"
+    }
+  ],
+  "video_length": 1543
+}

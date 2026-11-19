@@ -1,0 +1,35 @@
+{
+  "sample_id": 57521,
+  "video_id": "DdGvug9zpOg",
+  "question": "how to clean a phonak hearing aid?",
+  "segment_start": "00:00",
+  "segment_end": "00:55",
+  "steps_list": [
+    {
+      "step_caption": "Wipe the dome of the hearing aid with a tissue.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Brush off the hearing aid dome with a small brush.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Pull and twist to remove the dome.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Clean the removed dome with a damp cloth.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Inspect the filter and open the wax traps to replace the old filter.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:55"
+    }
+  ],
+  "video_length": 85
+}

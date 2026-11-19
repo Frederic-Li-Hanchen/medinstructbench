@@ -1,0 +1,25 @@
+{
+  "sample_id": 16828,
+  "video_id": "OERgFPAgT8g",
+  "question": "how to properly use dental floss?",
+  "segment_start": "00:01",
+  "segment_end": "00:37",
+  "steps_list": [
+    {
+      "step_caption": "Take a piece of dental floss and stretch it tightly.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Wind the floss around your ring finger and tighten a small section across your fingertips.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Pass the floss into the spaces between your teeth.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:37"
+    }
+  ],
+  "video_length": 256
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 1594,
+  "question": "How one can test their shoulder flexion? ",
+  "video_id": "t4vkWn8eKZM",
+  "segment_start": "02:46",
+  "segment_end": "03:33",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Have the patient raise both arms overhead into shoulder flexion and observe the range and quality of motion.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Ask the patient whether they feel pain during the shoulder flexion movement.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "03:33"
+    }
+  ],
+  "video_length": 610
+}

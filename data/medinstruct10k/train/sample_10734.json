@@ -1,0 +1,20 @@
+{
+  "sample_id": 10734,
+  "video_id": "vGQAh32rU5c",
+  "question": "how to remove the evacuation splint?",
+  "segment_start": "05:16",
+  "segment_end": "06:00",
+  "steps_list": [
+    {
+      "step_caption": "Unfasten the attached straps on the splint.",
+      "step_caption_start": "05:16",
+      "step_caption_end": "05:44"
+    },
+    {
+      "step_caption": "Remove the red leash cap from the maxi valve and depress the red plastic center section to allow air to enter the splint.",
+      "step_caption_start": "05:44",
+      "step_caption_end": "06:00"
+    }
+  ],
+  "video_length": 586
+}

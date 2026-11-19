@@ -1,0 +1,32 @@
+{
+  "sample_id": 2209,
+  "question": "How to pad the foot to prevent worsening foot blisters?",
+  "video_id": "HCfS1qQVSb4",
+  "segment_start": "06:12",
+  "segment_end": "06:48",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Put a Band-Aid on the heel or toe over the blister.",
+      "step_caption_start": "06:12",
+      "step_caption_end": "06:17"
+    },
+    {
+      "step_caption": "Cover the bandaged area with tape so it acts as a second skin against the shoe.",
+      "step_caption_start": "06:17",
+      "step_caption_end": "06:42"
+    },
+    {
+      "step_caption": "Before taping, take a Band-Aid and apply medication to its pad.",
+      "step_caption_start": "06:42",
+      "step_caption_end": "06:45"
+    },
+    {
+      "step_caption": "Place the Band-Aid on top of the blister.",
+      "step_caption_start": "06:45",
+      "step_caption_end": "06:48"
+    }
+  ],
+  "video_length": 588
+}

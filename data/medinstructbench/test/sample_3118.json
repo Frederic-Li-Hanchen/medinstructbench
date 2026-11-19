@@ -1,0 +1,62 @@
+{
+  "sample_id": 3118,
+  "question": "How to use the lancing device?",
+  "video_id": "eOsY84oYqKg",
+  "segment_start": "00:40",
+  "segment_end": "01:53",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Twist the cap off the lancing device.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Take a new, unused lancet.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Insert the lancet into the holder with the grooves aligned.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Twist off the lancet's protective cap to expose the needle.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Replace the cap on the lancing device.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Twist the cap on until it clicks, using a new lancet every time.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Twist the depth indicator to set the puncture depth, and lance the sides of the fingertips, switching fingers regularly.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Pull the sliding barrel back until it locks to cock the lancet.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Place the device firmly against the skin.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Press the release button to puncture the skin.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:53"
+    }
+  ],
+  "video_length": 295
+}

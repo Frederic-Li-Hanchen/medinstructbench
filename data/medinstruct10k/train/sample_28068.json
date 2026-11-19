@@ -1,0 +1,30 @@
+{
+  "sample_id": 28068,
+  "video_id": "gS_wsMAtDhE",
+  "question": "how to clean the earbuds?",
+  "segment_start": "01:35",
+  "segment_end": "02:28",
+  "steps_list": [
+    {
+      "step_caption": "Brush over the earbuds using a toothbrush.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Remove the earbuds.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Brush over the filter.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Put the new earbuds.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:28"
+    }
+  ],
+  "video_length": 367
+}

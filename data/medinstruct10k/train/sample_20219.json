@@ -1,0 +1,30 @@
+{
+  "sample_id": 20219,
+  "video_id": "Madpu5b777c",
+  "question": "how to perform chest compressions?",
+  "segment_start": "00:51",
+  "segment_end": "01:59",
+  "steps_list": [
+    {
+      "step_caption": "Place your hands on the center of the chest, interlock your fingers, keep your arms straight, and perform 30 compressions.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Move to the casualty's head, open the airway, pinch the nostrils, and give two rescue breaths.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Return to the chest and perform another 30 compressions.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Give two more rescue breaths and continue the cycle of 30 compressions and two breaths.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:59"
+    }
+  ],
+  "video_length": 118
+}

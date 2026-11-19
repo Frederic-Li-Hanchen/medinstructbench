@@ -1,0 +1,30 @@
+{
+  "sample_id": 5776,
+  "video_id": "u1N9huUMQhA",
+  "question": "how to take the sling off after surgery?",
+  "segment_start": "01:22",
+  "segment_end": "01:50",
+  "steps_list": [
+    {
+      "step_caption": "Squeeze the attached ball to perform gentle hand motion.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Unclip the belt around your waist.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Slide the strap over your neck.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Slide your arm out of the sling and keep it at your side.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:50"
+    }
+  ],
+  "video_length": 114
+}

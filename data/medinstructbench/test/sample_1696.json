@@ -1,0 +1,67 @@
+{
+  "sample_id": 1696,
+  "question": "How to put a Combat Application Tourniquet in a quick launch configuration?",
+  "video_id": "PMfEls2LC8c",
+  "segment_start": "03:48",
+  "segment_end": "04:50",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Take the band out of the buckle.",
+      "step_caption_start": "03:48",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Ensure the windlass rod is not secured in the clip.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "03:54"
+    },
+    {
+      "step_caption": "Remove all turns of the windlass rod.",
+      "step_caption_start": "03:54",
+      "step_caption_end": "03:58"
+    },
+    {
+      "step_caption": "Stretch the band out horizontally twice like an archer to straighten it.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:06"
+    },
+    {
+      "step_caption": "Pass the red tip of the band through the slit in the buckle.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:13"
+    },
+    {
+      "step_caption": "Pull eight inches of the band through the buckle.",
+      "step_caption_start": "04:13",
+      "step_caption_end": "04:16"
+    },
+    {
+      "step_caption": "Fold the band back and adhere it to itself.",
+      "step_caption_start": "04:16",
+      "step_caption_end": "04:21"
+    },
+    {
+      "step_caption": "Flatten the looped band.",
+      "step_caption_start": "04:21",
+      "step_caption_end": "04:23"
+    },
+    {
+      "step_caption": "Place the buckle in the middle of the flattened band.",
+      "step_caption_start": "04:23",
+      "step_caption_end": "04:27"
+    },
+    {
+      "step_caption": "Fold the C-A-T in half with the buckle at one end.",
+      "step_caption_start": "04:27",
+      "step_caption_end": "04:33"
+    },
+    {
+      "step_caption": "Secure the rod inside a clip to lock it in place.",
+      "step_caption_start": "04:33",
+      "step_caption_end": "04:50"
+    }
+  ],
+  "video_length": 359
+}

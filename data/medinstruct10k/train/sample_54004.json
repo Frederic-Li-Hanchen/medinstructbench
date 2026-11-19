@@ -1,0 +1,30 @@
+{
+  "sample_id": 54004,
+  "video_id": "xk9OaXUDjo8",
+  "question": "how to treat a wound with an embedded object",
+  "segment_start": "00:10",
+  "segment_end": "01:22",
+  "steps_list": [
+    {
+      "step_caption": "Help the casualty sit down and inspect the wound",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Put on gloves and gather the required bandages",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Place two small bandages on either side of the embedded object",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Wrap a larger bandage over the smaller ones to secure them in place",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:22"
+    }
+  ],
+  "video_length": 169
+}

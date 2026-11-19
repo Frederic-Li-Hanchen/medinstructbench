@@ -1,0 +1,27 @@
+{
+  "sample_id": 1484,
+  "question": "How to perform squats with a chair to improve blood flow in the legs?",
+  "video_id": "SWvj8N96rLs",
+  "segment_start": "01:57",
+  "segment_end": "03:03",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Set up a chair for body weight squats.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Hold the chair for balance.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Keep upright and do 10 to 15 gentle squats with knees behind feet.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "03:03"
+    }
+  ],
+  "video_length": 791
+}

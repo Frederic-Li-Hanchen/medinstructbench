@@ -1,0 +1,40 @@
+{
+  "sample_id": 12052,
+  "video_id": "ZRVFvtoLkRM",
+  "question": "how to apply electrode pads to the chest?",
+  "segment_start": "01:08",
+  "segment_end": "01:54",
+  "steps_list": [
+    {
+      "step_caption": "Turn on the AED.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Remove clothing from the patient's chest.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Remove the protective cover and take out the pads.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Peel one pad from the yellow plastic liner.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Place the pad on the patient's chest.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Take another pad and place it on the patient's chest.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:54"
+    }
+  ],
+  "video_length": 290
+}

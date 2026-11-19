@@ -1,0 +1,35 @@
+{
+  "sample_id": 19876,
+  "video_id": "DTonlPBCvAk",
+  "question": "how to tape the quadriceps on stretch?",
+  "segment_start": "00:39",
+  "segment_end": "02:25",
+  "steps_list": [
+    {
+      "step_caption": "Position the quadriceps on stretch.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Create an anchor point with the first piece of tape and apply it to the distal end of the quadriceps with no stretch.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Apply the rest of the tape with 25% stretch, and apply the end with no stretch.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Create an anchor point with the second piece of tape and apply it to the distal end of the quadriceps with no stretch.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Apply the rest of the tape with 25% stretch, apply the end with no stretch, and rub the tape to activate the adhesive.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:25"
+    }
+  ],
+  "video_length": 192
+}

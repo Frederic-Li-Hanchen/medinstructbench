@@ -1,0 +1,22 @@
+{
+  "sample_id": 1596,
+  "question": "How to check for shoulder external rotation?",
+  "video_id": "t4vkWn8eKZM",
+  "segment_start": "04:12",
+  "segment_end": "04:47",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Resist as the examiner pushes both forearms inward with elbows bent at the sides to test shoulder external rotation strength.",
+      "step_caption_start": "04:12",
+      "step_caption_end": "04:41"
+    },
+    {
+      "step_caption": "Resist as the examiner pushes the forearms outward to test shoulder internal rotation strength.",
+      "step_caption_start": "04:41",
+      "step_caption_end": "04:47"
+    }
+  ],
+  "video_length": 610
+}

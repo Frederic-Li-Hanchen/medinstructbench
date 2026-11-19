@@ -1,0 +1,25 @@
+{
+  "sample_id": 3408,
+  "video_id": "bUR75vHYzGQ",
+  "question": "how to brush your child's teeth to prevent cavities?",
+  "segment_start": "01:30",
+  "segment_end": "02:38",
+  "steps_list": [
+    {
+      "step_caption": "Apply toothpaste to the toothbrush.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Allow the child to brush their teeth independently.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Finish brushing the child's teeth to ensure thorough cleaning.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:38"
+    }
+  ],
+  "video_length": 263
+}

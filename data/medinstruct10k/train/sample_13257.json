@@ -1,0 +1,30 @@
+{
+  "sample_id": 13257,
+  "video_id": "iJ_LHDfbGfM",
+  "question": "how to place a retainer on your teeth?",
+  "segment_start": "00:00",
+  "segment_end": "00:25",
+  "steps_list": [
+    {
+      "step_caption": "Line up the retainer with your teeth",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:05"
+    },
+    {
+      "step_caption": "Press down in the front of the retainer",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:09"
+    },
+    {
+      "step_caption": "Push down on the back of the retainer",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:13"
+    },
+    {
+      "step_caption": "Ensure there are no spaces between the retainer and teeth",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:25"
+    }
+  ],
+  "video_length": 25
+}

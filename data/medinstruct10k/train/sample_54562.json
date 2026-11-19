@@ -1,0 +1,40 @@
+{
+  "sample_id": 54562,
+  "video_id": "nl0m5tVvbB0",
+  "question": "how to wrap an avulsed finger?",
+  "segment_start": "00:27",
+  "segment_end": "01:59",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the avulsed finger in sterile gauze.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Place the wrapped finger in a plastic bag.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Write the person's name and time of injury on the bag.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Put the plastic bag in a bag filled with ice.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Apply direct pressure to the injured area by wrapping it with gauze.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Send the injured person to the hospital with the iced finger.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:59"
+    }
+  ],
+  "video_length": 142
+}

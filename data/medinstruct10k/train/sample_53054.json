@@ -1,0 +1,35 @@
+{
+  "sample_id": 53054,
+  "video_id": "tUsZ-_Cssdc",
+  "question": "how to grade a splint?",
+  "segment_start": "07:08",
+  "segment_end": "09:48",
+  "steps_list": [
+    {
+      "step_caption": "Fold back the edges of the webril to ensure the splint is padded.",
+      "step_caption_start": "07:08",
+      "step_caption_end": "08:36"
+    },
+    {
+      "step_caption": "Wrap the splint with the ace wrap.",
+      "step_caption_start": "08:36",
+      "step_caption_end": "08:54"
+    },
+    {
+      "step_caption": "Remove the splint to inspect the inside.",
+      "step_caption_start": "08:54",
+      "step_caption_end": "09:12"
+    },
+    {
+      "step_caption": "Check the inside of the splint for wrinkles.",
+      "step_caption_start": "09:12",
+      "step_caption_end": "09:26"
+    },
+    {
+      "step_caption": "Check the splint for any breaks or excessive motion.",
+      "step_caption_start": "09:26",
+      "step_caption_end": "09:48"
+    }
+  ],
+  "video_length": 655
+}

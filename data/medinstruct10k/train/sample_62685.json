@@ -1,0 +1,35 @@
+{
+  "sample_id": 62685,
+  "video_id": "pbWOoskHlfQ",
+  "question": "how to clean your retainers with dental duty?",
+  "segment_start": "01:58",
+  "segment_end": "03:19",
+  "steps_list": [
+    {
+      "step_caption": "Fill a cup with warm water",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Drop one tablet into the water",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Drop your retainers in the solution",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Wait until the blue clears",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Rinse retainers under running water",
+      "step_caption_start": "02:39",
+      "step_caption_end": "03:19"
+    }
+  ],
+  "video_length": 321
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 382,
+  "question": "How to use a pillow to fix rounded shoulders?",
+  "video_id": "o3JuzlS8lps",
+  "segment_start": "10:37",
+  "segment_end": "11:27",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Grab a pillow and place it on a table.",
+      "step_caption_start": "10:37",
+      "step_caption_end": "10:46"
+    },
+    {
+      "step_caption": "Lie face down with the pillow under your chest.",
+      "step_caption_start": "10:46",
+      "step_caption_end": "10:50"
+    },
+    {
+      "step_caption": "Bring your arms up and back and externally rotate your shoulders, repeating the movement.",
+      "step_caption_start": "10:50",
+      "step_caption_end": "11:27"
+    }
+  ],
+  "video_length": 734
+}

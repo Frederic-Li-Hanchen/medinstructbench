@@ -1,0 +1,27 @@
+{
+  "sample_id": 1964,
+  "question": "How to apply topical anaesthetic to reduce pain prior to an injection?",
+  "video_id": "5vq6rPKpUnc",
+  "segment_start": "01:01",
+  "segment_end": "01:21",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Squeeze a dollop of topical anaesthetic cream onto the injection site on the thigh.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Peel the backing off the occlusive dressing.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Cover the anaesthetic cream with the occlusive dressing.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:21"
+    }
+  ],
+  "video_length": 536
+}

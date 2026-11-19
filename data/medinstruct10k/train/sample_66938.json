@@ -1,0 +1,45 @@
+{
+  "sample_id": 66938,
+  "video_id": "M8i5bfBxQhM",
+  "question": "how to use an automated external defibrillator?",
+  "segment_start": "00:59",
+  "segment_end": "03:12",
+  "steps_list": [
+    {
+      "step_caption": "Retrieve the automated external defibrillator (AED) while another rescuer continues CPR.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Open and turn on the AED, then listen to the voice instructions.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Expose the patient's chest by removing or cutting away all clothing.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Peel the adhesive pads from the liner and apply them firmly to the patient's bare chest.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Stand clear of the patient to allow the AED to analyze the heart rhythm.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "If a shock is advised, ensure no one is touching the patient and press the shock button.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Immediately resume continuous chest compressions and continue until medical help arrives.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "03:12"
+    }
+  ],
+  "video_length": 290
+}

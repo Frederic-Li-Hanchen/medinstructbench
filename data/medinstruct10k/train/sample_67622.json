@@ -1,0 +1,45 @@
+{
+  "sample_id": 67622,
+  "video_id": "sjOStXVvsGU",
+  "question": "how to put a tourniquet on the arm?",
+  "segment_start": "04:32",
+  "segment_end": "07:15",
+  "steps_list": [
+    {
+      "step_caption": "Start with the loop.",
+      "step_caption_start": "04:32",
+      "step_caption_end": "04:52"
+    },
+    {
+      "step_caption": "Place the loop two inches above the joint.",
+      "step_caption_start": "04:52",
+      "step_caption_end": "05:09"
+    },
+    {
+      "step_caption": "Unscrew the screw on the tourniquet.",
+      "step_caption_start": "05:09",
+      "step_caption_end": "05:20"
+    },
+    {
+      "step_caption": "Tighten the strap as much as you can without using the windlass.",
+      "step_caption_start": "05:20",
+      "step_caption_end": "05:32"
+    },
+    {
+      "step_caption": "Twist the windlass until you can't twist it anymore and secure it.",
+      "step_caption_start": "05:32",
+      "step_caption_end": "05:49"
+    },
+    {
+      "step_caption": "Tighten down the screw.",
+      "step_caption_start": "05:49",
+      "step_caption_end": "05:59"
+    },
+    {
+      "step_caption": "Check the pulse to make sure no blood is getting through the artery.",
+      "step_caption_start": "05:59",
+      "step_caption_end": "07:15"
+    }
+  ],
+  "video_length": 467
+}

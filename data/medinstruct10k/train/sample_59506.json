@@ -1,0 +1,35 @@
+{
+  "sample_id": 59506,
+  "video_id": "XOeKfLMk6WU",
+  "question": "how to apply a dental sealant?",
+  "segment_start": "00:19",
+  "segment_end": "01:25",
+  "steps_list": [
+    {
+      "step_caption": "Clean and dry the tooth",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Place a gel on the tooth's chewing surface",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Rinse off the gel and dry the tooth",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Place the liquid plastic material in the grooves of the tooth",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Harden the plastic with a special blue light",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:25"
+    }
+  ],
+  "video_length": 106
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 55922,
+  "video_id": "r__ij5dmDpA",
+  "question": "how to perform rescue breathing on an infant",
+  "segment_start": "00:37",
+  "segment_end": "01:35",
+  "steps_list": [
+    {
+      "step_caption": "Open the infant's airway.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Check for breathing by looking, listening, and feeling.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Give two rescue puffs, sealing your mouth over the infant's nose and mouth.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Check the infant's brachial pulse for 10 seconds.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Perform rescue breathing by giving one breath every 3 seconds.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:35"
+    }
+  ],
+  "video_length": 157
+}

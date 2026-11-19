@@ -1,0 +1,35 @@
+{
+  "sample_id": 24054,
+  "video_id": "YWEMx2c0ZUU",
+  "question": "how to inject glucagon into the body?",
+  "segment_start": "01:08",
+  "segment_end": "02:35",
+  "steps_list": [
+    {
+      "step_caption": "Put the person in the recovery position and check their blood glucose levels.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Open the glucagon kit, mix the liquid and powder, and draw the mixture into the syringe.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Inject the glucagon into the person's thigh or buttocks, ensuring the correct dose based on their weight.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Rub the injection site to increase absorption of the glucagon.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Keep the person awake and responsive, and give them fast-acting sugar once they regain consciousness.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:35"
+    }
+  ],
+  "video_length": 189
+}

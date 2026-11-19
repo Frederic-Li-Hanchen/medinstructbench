@@ -1,0 +1,25 @@
+{
+  "sample_id": 54715,
+  "video_id": "AXzCfUmp9ys",
+  "question": "how to seal the catheter to the skin?",
+  "segment_start": "01:45",
+  "segment_end": "02:04",
+  "steps_list": [
+    {
+      "step_caption": "Hold the catheter against the skin for about 5 seconds to create a good seal.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Roll the catheter down to the base as far as possible to ensure a good seal.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Roll the catheter back up to remove it.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:04"
+    }
+  ],
+  "video_length": 165
+}

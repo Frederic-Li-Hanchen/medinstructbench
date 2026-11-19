@@ -1,0 +1,50 @@
+{
+  "sample_id": 19891,
+  "video_id": "vlCFhibUi_4",
+  "question": "how to apply KT tape to the wrist?",
+  "segment_start": "00:17",
+  "segment_end": "02:48",
+  "steps_list": [
+    {
+      "step_caption": "Position the wrist.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Cut a piece of tape in half with rounded corners.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Peel off the paper from the middle.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Apply the tape with an 80% stretch.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Apply the ends of the tape with 0% stretch.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Twist and tear the paper off the tape.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Apply the tape with an 80% stretch.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Apply the ends of the tape with 0% stretch.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:48"
+    }
+  ],
+  "video_length": 291
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 27827,
+  "video_id": "i0baRtyv464",
+  "question": "how to use a cpr rate monitor?",
+  "segment_start": "01:37",
+  "segment_end": "02:18",
+  "steps_list": [
+    {
+      "step_caption": "Perform chest compressions at a rate of 100 to 120 per minute to illuminate two green lights.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Notice the flashing yellow light warning when the compression rate exceeds 120 per minute.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Adjust your compression rate using the monitor's instant visual feedback to maintain the proper speed.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:18"
+    }
+  ],
+  "video_length": 167
+}

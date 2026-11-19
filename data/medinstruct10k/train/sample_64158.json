@@ -1,0 +1,25 @@
+{
+  "sample_id": 64158,
+  "video_id": "mmHiWGSMgPU",
+  "question": "how to use rice to treat neck pain?",
+  "segment_start": "01:39",
+  "segment_end": "02:01",
+  "steps_list": [
+    {
+      "step_caption": "Heat the sock in the microwave oven for 30 to 45 seconds.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Place a cup of water in the oven with the sock to prevent the rice from catching fire.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Apply the heated sock directly to the neck area and leave it on for 15 to 20 minutes.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:01"
+    }
+  ],
+  "video_length": 145
+}

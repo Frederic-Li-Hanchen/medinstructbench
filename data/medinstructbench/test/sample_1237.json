@@ -1,0 +1,22 @@
+{
+  "sample_id": 1237,
+  "question": "How to check the pressure gauze?",
+  "video_id": "Ixxqgg_Q76M",
+  "segment_start": "02:05",
+  "segment_end": "02:14",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Check the pressure gauge to make sure the needle is not in the red zone.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Turn the flow selector dial on the regulator.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:14"
+    }
+  ],
+  "video_length": 287
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 1408,
+  "video_id": "ET3d5HrmhhU",
+  "question": "how to use a venom extractor to remove venom from bites or stings",
+  "segment_start": "00:14",
+  "segment_end": "01:07",
+  "steps_list": [
+    {
+      "step_caption": "Select the suitable size suction cup and attach it to the extractor.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Pull the trigger to its full extent and place the suction cup over the bite or sting.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Press the plunger all the way in until you feel the suction.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Let the pump remain in place to remove the venom for 60 to 90 seconds.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Pull the plunger out to gently release the vacuum.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "For snake bites, alternate the suction cup between fang holes every two to three minutes.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:07"
+    }
+  ],
+  "video_length": 135
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 8645,
+  "video_id": "rKnHWfw4Azo",
+  "question": "how to remove contact lenses from the eye?",
+  "segment_start": "01:56",
+  "segment_end": "02:13",
+  "steps_list": [
+    {
+      "step_caption": "Hold down your lower eyelid with your middle finger.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Slide the lens to the lower part of your eye using your forefinger.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Pinch the lens between your thumb and forefinger.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Remove the lens from your eye.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:13"
+    }
+  ],
+  "video_length": 168
+}

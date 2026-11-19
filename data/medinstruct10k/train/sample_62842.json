@@ -1,0 +1,35 @@
+{
+  "sample_id": 62842,
+  "video_id": "ZZBJ2JL9FhI",
+  "question": "how to insert the eraser into the ear?",
+  "segment_start": "00:13",
+  "segment_end": "00:30",
+  "steps_list": [
+    {
+      "step_caption": "Pick up the eraser with the string on the outside.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Make sure the red line is facing you.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Keep the eraser elongated and bring it back towards the ear.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Insert the eraser into the ear.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Push the eraser in with one finger.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:30"
+    }
+  ],
+  "video_length": 47
+}

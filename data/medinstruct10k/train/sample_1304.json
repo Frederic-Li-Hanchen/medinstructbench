@@ -1,0 +1,30 @@
+{
+  "sample_id": 1304,
+  "video_id": "Q82jw5VYezo",
+  "question": "how to treat a wrist sprain?",
+  "segment_start": "00:16",
+  "segment_end": "02:04",
+  "steps_list": [
+    {
+      "step_caption": "Elevate the sprained wrist above the heart level.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Apply a cold pack wrapped in a cloth to the wrist.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Wrap the wrist with an elastic bandage.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Reapply the cold pack over the bandage.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "02:04"
+    }
+  ],
+  "video_length": 127
+}

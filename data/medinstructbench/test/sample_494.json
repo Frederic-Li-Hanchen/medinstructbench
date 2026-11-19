@@ -1,0 +1,22 @@
+{
+  "sample_id": 494,
+  "question": "How to test shoulder external rotation for arthritis?",
+  "video_id": "bdsc241YuFc",
+  "segment_start": "07:32",
+  "segment_end": "07:55",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Raise both arms to the side with elbows bent and rotate the forearms upward to test shoulder external rotation.",
+      "step_caption_start": "07:32",
+      "step_caption_end": "07:37"
+    },
+    {
+      "step_caption": "Rotate the forearms downward with elbows bent at shoulder height to test shoulder internal rotation.",
+      "step_caption_start": "07:37",
+      "step_caption_end": "07:55"
+    }
+  ],
+  "video_length": 672
+}

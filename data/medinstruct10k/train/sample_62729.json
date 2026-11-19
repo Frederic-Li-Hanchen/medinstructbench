@@ -1,0 +1,30 @@
+{
+  "sample_id": 62729,
+  "video_id": "Jkmzk9KUhsk",
+  "question": "how to use the crutches properly?",
+  "segment_start": "00:25",
+  "segment_end": "01:15",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the crutches to an inch below your armpit and hold them against your ribcage.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Bend your elbows slightly.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Lean forward and keep your hurt leg lifted.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Place your weight on the handlebars at hip height.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:15"
+    }
+  ],
+  "video_length": 335
+}

@@ -1,0 +1,45 @@
+{
+  "sample_id": 67605,
+  "video_id": "tYqzUYIJgAo",
+  "question": "how to apply the contact lens correctly?",
+  "segment_start": "01:40",
+  "segment_end": "03:21",
+  "steps_list": [
+    {
+      "step_caption": "Practice holding your eyelids open wide without the lens.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Remove the contact lens from its packaging using your index finger.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Place the lens in your palm, add solution, and rub it to clean.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Place the cleaned lens onto your dominant hand's index finger.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Inspect the lens to ensure it is clean and not inside out.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Hold your eyelids apart, place the lens onto your eye, and look around to center it.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Release your eyelids and blink a few times.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:21"
+    }
+  ],
+  "video_length": 365
+}

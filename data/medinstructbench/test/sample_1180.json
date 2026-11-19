@@ -1,0 +1,52 @@
+{
+  "sample_id": 1180,
+  "question": "How to perform standing calf raises  exercise for osteoporosis?",
+  "video_id": "Hy_TdbU6ALA",
+  "segment_start": "06:19",
+  "segment_end": "07:18",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Step onto a step or stair with both feet.",
+      "step_caption_start": "06:19",
+      "step_caption_end": "06:22"
+    },
+    {
+      "step_caption": "Place your hands on the wall for balance.",
+      "step_caption_start": "06:22",
+      "step_caption_end": "06:27"
+    },
+    {
+      "step_caption": "Slowly lower your heels and then raise up onto your toes, keeping your feet pointing straight.",
+      "step_caption_start": "06:27",
+      "step_caption_end": "06:38"
+    },
+    {
+      "step_caption": "For the second set, perform calf raises with your toes turned out and your knees straight.",
+      "step_caption_start": "06:38",
+      "step_caption_end": "06:50"
+    },
+    {
+      "step_caption": "For the last set, perform calf raises with your toes turned in.",
+      "step_caption_start": "06:50",
+      "step_caption_end": "06:54"
+    },
+    {
+      "step_caption": "Perform calf raises with your knees straight and toes pointing straight.",
+      "step_caption_start": "06:54",
+      "step_caption_end": "07:04"
+    },
+    {
+      "step_caption": "Perform calf raises with your toes turned out.",
+      "step_caption_start": "07:04",
+      "step_caption_end": "07:09"
+    },
+    {
+      "step_caption": "Perform calf raises with your toes turned in.",
+      "step_caption_start": "07:09",
+      "step_caption_end": "07:18"
+    }
+  ],
+  "video_length": 667
+}

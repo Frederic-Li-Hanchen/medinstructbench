@@ -1,0 +1,67 @@
+{
+  "sample_id": 878,
+  "question": "How to prepare for the rectal enema administration?",
+  "video_id": "qaGoMZZg6d0",
+  "segment_start": "01:06",
+  "segment_end": "02:15",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Roll the roller clamp down to clamp off the gravity bag tubing.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Pour the prescribed amount of saline plus a little extra into the bag.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Add glycerin, castile soap, or both to the bag as prescribed.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Shake or stir the solution until it is fully mixed.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Release the roller clamp and let the solution run down through the tubing.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Roll the clamp back down to stop the flow once solution reaches the tubing end.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Prepare the catheter and syringe by drawing 15 to 30 mL of air into the syringe.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Attach the syringe to the catheter's balloon port.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Push air into the port to test that the balloon inflates.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Withdraw the air to deflate the balloon.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Prepare your child for the enema.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:15"
+    }
+  ],
+  "video_length": 255
+}

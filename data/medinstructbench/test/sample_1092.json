@@ -1,0 +1,47 @@
+{
+  "sample_id": 1092,
+  "question": "How to treat a stiff neck by rotating your neck with a towel?",
+  "video_id": "oM36CrMj7QE",
+  "segment_start": "06:04",
+  "segment_end": "07:26",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Take a rolled-up towel or a yoga strap for the neck rotation stretch.",
+      "step_caption_start": "06:04",
+      "step_caption_end": "06:24"
+    },
+    {
+      "step_caption": "Drape the towel behind your neck, holding one end in each hand.",
+      "step_caption_start": "06:24",
+      "step_caption_end": "06:35"
+    },
+    {
+      "step_caption": "Crisscross the ends so the right hand holds the left end and the left hand holds the right end.",
+      "step_caption_start": "06:35",
+      "step_caption_end": "06:49"
+    },
+    {
+      "step_caption": "Pull down on one end to anchor it.",
+      "step_caption_start": "06:49",
+      "step_caption_end": "06:53"
+    },
+    {
+      "step_caption": "Pull the other end across the jaw to rotate your head.",
+      "step_caption_start": "06:53",
+      "step_caption_end": "07:09"
+    },
+    {
+      "step_caption": "Move the strap lower on the neck.",
+      "step_caption_start": "07:09",
+      "step_caption_end": "07:12"
+    },
+    {
+      "step_caption": "Pull the strap across the jawbone to rotate your head again at the lower level.",
+      "step_caption_start": "07:12",
+      "step_caption_end": "07:26"
+    }
+  ],
+  "video_length": 742
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 624,
+  "question": "How one can do banded T's exercise using a resistive band?",
+  "video_id": "RogD_jjARi0",
+  "segment_start": "03:45",
+  "segment_end": "04:13",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Stand holding a light resistance band with both hands, arms straight out in front at shoulder height.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "03:49"
+    },
+    {
+      "step_caption": "Pull the band apart into a T by squeezing the shoulder blades together, and repeat for 10 reps.",
+      "step_caption_start": "03:49",
+      "step_caption_end": "04:13"
+    }
+  ],
+  "video_length": 370
+}

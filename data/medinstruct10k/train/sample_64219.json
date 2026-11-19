@@ -1,0 +1,40 @@
+{
+  "sample_id": 64219,
+  "video_id": "4NLOEK1_Bbs",
+  "question": "how to set up a sterile field and prepare for urinary catheterization",
+  "segment_start": "01:22",
+  "segment_end": "04:26",
+  "steps_list": [
+    {
+      "step_caption": "Undrape the patient.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Remove the catheter kit from the outer bag.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Check the label on the catheter kit.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Open the sterile packaging.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Place the sterile drape under the patient.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Prepare to put on sterile gloves.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "04:26"
+    }
+  ],
+  "video_length": 1259
+}

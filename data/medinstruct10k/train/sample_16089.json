@@ -1,0 +1,25 @@
+{
+  "sample_id": 16089,
+  "video_id": "goQXWvEoDec",
+  "question": "how to measure hip external rotation range of motion with a goniometer?",
+  "segment_start": "05:38",
+  "segment_end": "07:27",
+  "steps_list": [
+    {
+      "step_caption": "Assess patient's active and passive range of motion",
+      "step_caption_start": "05:38",
+      "step_caption_end": "06:17"
+    },
+    {
+      "step_caption": "Measure active range of motion with a goniometer",
+      "step_caption_start": "06:17",
+      "step_caption_end": "07:01"
+    },
+    {
+      "step_caption": "Measure passive range of motion with a goniometer",
+      "step_caption_start": "07:01",
+      "step_caption_end": "07:27"
+    }
+  ],
+  "video_length": 466
+}

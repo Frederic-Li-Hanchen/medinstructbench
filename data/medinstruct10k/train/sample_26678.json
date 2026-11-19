@@ -1,0 +1,30 @@
+{
+  "sample_id": 26678,
+  "video_id": "OTyHnhVL0cc",
+  "question": "how to use an inhalation nebulizer?",
+  "segment_start": "02:04",
+  "segment_end": "03:19",
+  "steps_list": [
+    {
+      "step_caption": "Plug the nebulizer power cord into an electric socket.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Press the switch to turn on the nebulizer.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Place the mask over your face and continue the treatment until mist is no longer produced.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Wash the nebulizer accessories with running water.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:19"
+    }
+  ],
+  "video_length": 286
+}

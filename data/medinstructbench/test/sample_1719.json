@@ -1,0 +1,37 @@
+{
+  "sample_id": 1719,
+  "question": "How you can do a thoracic extension mobilization exercise with foam roll?",
+  "video_id": "E_FQEVq3mgQ",
+  "segment_start": "04:30",
+  "segment_end": "05:10",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie back on the foam roller, positioning it at the bottom of your shoulder blades.",
+      "step_caption_start": "04:30",
+      "step_caption_end": "04:35"
+    },
+    {
+      "step_caption": "Lace your hands behind your head to support your neck.",
+      "step_caption_start": "04:35",
+      "step_caption_end": "04:39"
+    },
+    {
+      "step_caption": "Extend your upper back backward over the foam roller.",
+      "step_caption_start": "04:39",
+      "step_caption_end": "04:44"
+    },
+    {
+      "step_caption": "Scoot your hips down to shift the foam roller to a new spot on your mid-back.",
+      "step_caption_start": "04:44",
+      "step_caption_end": "04:45"
+    },
+    {
+      "step_caption": "Extend backward over the foam roller again to open up the mid-back and improve posture and mobility.",
+      "step_caption_start": "04:45",
+      "step_caption_end": "05:10"
+    }
+  ],
+  "video_length": 420
+}

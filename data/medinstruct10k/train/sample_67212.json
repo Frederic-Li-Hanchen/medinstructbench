@@ -1,0 +1,35 @@
+{
+  "sample_id": 67212,
+  "video_id": "r__RLP6-U6g",
+  "question": "how to perform a gravity bolus feed through a gastrostomy tube",
+  "segment_start": "00:53",
+  "segment_end": "04:16",
+  "steps_list": [
+    {
+      "step_caption": "Connect tube to gastrostomy button.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Attach a 50ml syringe to the tube's port.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Close the top half clip of the tube.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Pour the feed into the syringe.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Hold the syringe high to let gravity take effect.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "04:16"
+    }
+  ],
+  "video_length": 255
+}

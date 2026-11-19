@@ -1,0 +1,25 @@
+{
+  "sample_id": 20024,
+  "video_id": "FwOHPCd1bag",
+  "question": "how to apply L.E.T. and a transparent film dressing to manage wound bleeding",
+  "segment_start": "02:30",
+  "segment_end": "03:28",
+  "steps_list": [
+    {
+      "step_caption": "Wipe the bleeding wound with a gauze pad.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Apply L.E.T. to the wound using a cotton swab.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:16"
+    },
+    {
+      "step_caption": "Cover the wound with a transparent film dressing.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:28"
+    }
+  ],
+  "video_length": 415
+}

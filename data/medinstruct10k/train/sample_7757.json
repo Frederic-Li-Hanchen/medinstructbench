@@ -1,0 +1,30 @@
+{
+  "sample_id": 7757,
+  "video_id": "noDxydboLrA",
+  "question": "how to remove a thoracentesis catheter",
+  "segment_start": "07:30",
+  "segment_end": "08:19",
+  "steps_list": [
+    {
+      "step_caption": "Remove the dressing around the catheter.",
+      "step_caption_start": "07:30",
+      "step_caption_end": "07:45"
+    },
+    {
+      "step_caption": "Ask the patient to lean back.",
+      "step_caption_start": "07:45",
+      "step_caption_end": "07:58"
+    },
+    {
+      "step_caption": "Remove the catheter.",
+      "step_caption_start": "07:58",
+      "step_caption_end": "08:06"
+    },
+    {
+      "step_caption": "Apply a gauze pad over the insertion site.",
+      "step_caption_start": "08:06",
+      "step_caption_end": "08:19"
+    }
+  ],
+  "video_length": 537
+}

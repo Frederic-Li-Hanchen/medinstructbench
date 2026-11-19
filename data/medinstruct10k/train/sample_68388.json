@@ -1,0 +1,25 @@
+{
+  "sample_id": 68388,
+  "video_id": "A-1cgUunEzo",
+  "question": "how to use cotton rolls to pack the cheeks?",
+  "segment_start": "02:22",
+  "segment_end": "02:44",
+  "steps_list": [
+    {
+      "step_caption": "Place cotton rolls under the retractor.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Adjust the cotton rolls using a dental tool.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Pack the cheeks to block the salivary glands.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:44"
+    }
+  ],
+  "video_length": 567
+}

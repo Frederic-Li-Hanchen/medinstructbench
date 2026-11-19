@@ -1,0 +1,35 @@
+{
+  "sample_id": 65852,
+  "video_id": "FArgvKvvqGU",
+  "question": "how to use a metered-dose inhaler",
+  "segment_start": "08:43",
+  "segment_end": "09:33",
+  "steps_list": [
+    {
+      "step_caption": "Hold the inhaler two fingers away from the mouth",
+      "step_caption_start": "08:43",
+      "step_caption_end": "08:58"
+    },
+    {
+      "step_caption": "Exhale completely to empty the lungs",
+      "step_caption_start": "08:58",
+      "step_caption_end": "09:01"
+    },
+    {
+      "step_caption": "Open the mouth, press the inhaler, and inhale",
+      "step_caption_start": "09:01",
+      "step_caption_end": "09:06"
+    },
+    {
+      "step_caption": "Hold your breath for ten seconds before exhaling",
+      "step_caption_start": "09:06",
+      "step_caption_end": "09:17"
+    },
+    {
+      "step_caption": "Replace the cap on the inhaler",
+      "step_caption_start": "09:17",
+      "step_caption_end": "09:33"
+    }
+  ],
+  "video_length": 806
+}

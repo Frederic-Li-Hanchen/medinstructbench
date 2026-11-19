@@ -1,0 +1,30 @@
+{
+  "sample_id": 1348,
+  "video_id": "uJW20fTVkmk",
+  "question": "how to make a cold pack with rubbing alcohol?",
+  "segment_start": "00:41",
+  "segment_end": "01:39",
+  "steps_list": [
+    {
+      "step_caption": "Take a ziploc bag.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Pour one cup of rubbing alcohol and four cups of water into the bag.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Remove all the air from the bag, seal it, and place it inside a second bag for extra strength.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Freeze the bag flat so the slush conforms to your body when used.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:39"
+    }
+  ],
+  "video_length": 105
+}

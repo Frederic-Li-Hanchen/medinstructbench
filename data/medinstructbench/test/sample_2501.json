@@ -1,0 +1,22 @@
+{
+  "sample_id": 2501,
+  "question": "How to treat uneven shoulders by performing shoulder squeezes?",
+  "video_id": "yL7hpJU50qc",
+  "segment_start": "04:43",
+  "segment_end": "05:12",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Squeeze the shoulder blades together.",
+      "step_caption_start": "04:43",
+      "step_caption_end": "04:51"
+    },
+    {
+      "step_caption": "While squeezing, draw the shoulder blades down as if putting them into your back pockets.",
+      "step_caption_start": "04:51",
+      "step_caption_end": "05:12"
+    }
+  ],
+  "video_length": 380
+}

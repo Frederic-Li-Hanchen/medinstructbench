@@ -1,0 +1,30 @@
+{
+  "sample_id": 23990,
+  "video_id": "YheJhyQ168Y",
+  "question": "how to use an epinephrine auto-injector (EpiPen)",
+  "segment_start": "04:48",
+  "segment_end": "05:01",
+  "steps_list": [
+    {
+      "step_caption": "Hold the EpiPen firmly in your hand.",
+      "step_caption_start": "04:48",
+      "step_caption_end": "04:50"
+    },
+    {
+      "step_caption": "Pull off the blue safety cap.",
+      "step_caption_start": "04:50",
+      "step_caption_end": "04:52"
+    },
+    {
+      "step_caption": "Press and hold the EpiPen firmly against the outer thigh until it clicks.",
+      "step_caption_start": "04:52",
+      "step_caption_end": "04:58"
+    },
+    {
+      "step_caption": "Remove the EpiPen from the thigh.",
+      "step_caption_start": "04:58",
+      "step_caption_end": "05:01"
+    }
+  ],
+  "video_length": 502
+}

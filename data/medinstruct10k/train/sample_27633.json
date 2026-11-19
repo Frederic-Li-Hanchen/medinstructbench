@@ -1,0 +1,20 @@
+{
+  "sample_id": 27633,
+  "video_id": "CuUXdQI5LLs",
+  "question": "how to assess if an unconscious person needs an aed?",
+  "segment_start": "00:05",
+  "segment_end": "01:12",
+  "steps_list": [
+    {
+      "step_caption": "Assess the scene for safety to ensure there is no danger.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Tap the victim's shoulders and shout loudly to check for responsiveness.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:12"
+    }
+  ],
+  "video_length": 540
+}

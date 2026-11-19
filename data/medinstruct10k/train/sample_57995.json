@@ -1,0 +1,25 @@
+{
+  "sample_id": 57995,
+  "video_id": "1ya9Od6T5NM",
+  "question": "how to go down stairs with crutches?",
+  "segment_start": "03:18",
+  "segment_end": "03:52",
+  "steps_list": [
+    {
+      "step_caption": "Walk to the top of the staircase.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Bring your crutches around to the opposite side of the railing and hold the handrail with your other hand.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:42"
+    },
+    {
+      "step_caption": "Go down with your crutches first, then bring your injured leg forward.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "03:52"
+    }
+  ],
+  "video_length": 268
+}

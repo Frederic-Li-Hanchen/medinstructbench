@@ -1,0 +1,20 @@
+{
+  "sample_id": 68326,
+  "video_id": "1m_hksZ9uXM",
+  "question": "how to fit a neck splint?",
+  "segment_start": "00:40",
+  "segment_end": "01:14",
+  "steps_list": [
+    {
+      "step_caption": "Place the splint onto the patient's neck.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Secure the splint with the Velcro straps.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:14"
+    }
+  ],
+  "video_length": 75
+}

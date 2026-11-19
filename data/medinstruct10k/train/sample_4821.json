@@ -1,0 +1,35 @@
+{
+  "sample_id": 4821,
+  "video_id": "NHhJOtgMzM0",
+  "question": "how to use a neti pot to clear the sinuses?",
+  "segment_start": "01:49",
+  "segment_end": "03:25",
+  "steps_list": [
+    {
+      "step_caption": "Fill the neti pot with water.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Lean forward over the sink and place the spout of the neti pot into one nostril.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Tilt your head and pour the water into your nostril.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Blow your nose into the sink and use a tissue to clear any remaining water.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Repeat the process on the other nostril.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:25"
+    }
+  ],
+  "video_length": 315
+}

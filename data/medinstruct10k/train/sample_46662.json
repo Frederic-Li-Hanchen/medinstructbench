@@ -1,0 +1,30 @@
+{
+  "sample_id": 46662,
+  "video_id": "4NLOEK1_Bbs",
+  "question": "how to perform post-catheterization patient care and cleanup",
+  "segment_start": "19:33",
+  "segment_end": "20:28",
+  "steps_list": [
+    {
+      "step_caption": "Assess the drainage amount and dispose of the catheter equipment.",
+      "step_caption_start": "19:33",
+      "step_caption_end": "19:48"
+    },
+    {
+      "step_caption": "Clean the patient's perineal area and remove the soiled underpad.",
+      "step_caption_start": "19:48",
+      "step_caption_end": "19:55"
+    },
+    {
+      "step_caption": "Re-cover the patient with the gown and blanket.",
+      "step_caption_start": "19:55",
+      "step_caption_end": "20:03"
+    },
+    {
+      "step_caption": "Raise the bed rail, ensure patient comfort, and review final documentation.",
+      "step_caption_start": "20:03",
+      "step_caption_end": "20:28"
+    }
+  ],
+  "video_length": 1259
+}

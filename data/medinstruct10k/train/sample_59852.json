@@ -1,0 +1,30 @@
+{
+  "sample_id": 59852,
+  "video_id": "WDK95-wBw2Y",
+  "question": "how to perform mouth-to-mouth resuscitation and clear an obstructed airway",
+  "segment_start": "00:28",
+  "segment_end": "01:25",
+  "steps_list": [
+    {
+      "step_caption": "Check if the casualty's chest is expanding after each breath",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Turn the head to one side and clean out the mouth and throat",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Continue mouth-to-mouth respiration at a rate of 10 to 15 breaths per minute",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Review the steps: lay casualty on back, tilt head, open mouth, pinch nose, and breathe in air",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:25"
+    }
+  ],
+  "video_length": 385
+}

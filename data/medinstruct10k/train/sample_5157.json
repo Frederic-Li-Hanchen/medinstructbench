@@ -1,0 +1,25 @@
+{
+  "sample_id": 5157,
+  "video_id": "7HrXuQx20ZE",
+  "question": "how to apply pressure to a bleeding wound",
+  "segment_start": "06:25",
+  "segment_end": "06:39",
+  "steps_list": [
+    {
+      "step_caption": "Cover the bleeding wound with a tissue.",
+      "step_caption_start": "06:25",
+      "step_caption_end": "06:30"
+    },
+    {
+      "step_caption": "Put pressure on the wound.",
+      "step_caption_start": "06:30",
+      "step_caption_end": "06:35"
+    },
+    {
+      "step_caption": "Wait for the bleeding to stop.",
+      "step_caption_start": "06:35",
+      "step_caption_end": "06:39"
+    }
+  ],
+  "video_length": 522
+}

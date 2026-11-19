@@ -1,0 +1,27 @@
+{
+  "sample_id": 2836,
+  "question": "How to fix the foot pain by weighted dorsiflexion exercise with a heavy object?",
+  "video_id": "dqtqS_OVDGw",
+  "segment_start": "04:01",
+  "segment_end": "05:09",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Pick up a heavy object, such as a large bag of rice.",
+      "step_caption_start": "04:01",
+      "step_caption_end": "04:05"
+    },
+    {
+      "step_caption": "Squat down deeply and rest the heavy object on top of your knees to press them down.",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:14"
+    },
+    {
+      "step_caption": "Hold the deep squat relaxed, with body weight pressing evenly on the balls of your feet and heels and the heels kept on the floor.",
+      "step_caption_start": "04:14",
+      "step_caption_end": "05:09"
+    }
+  ],
+  "video_length": 475
+}

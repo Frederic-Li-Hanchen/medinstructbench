@@ -1,0 +1,40 @@
+{
+  "sample_id": 68502,
+  "video_id": "2aebGSKedFs",
+  "question": "how to set up an Oral-B Genius toothbrush and use the position detection feature",
+  "segment_start": "00:03",
+  "segment_end": "01:42",
+  "steps_list": [
+    {
+      "step_caption": "Connect the toothbrush to the Oral-B app",
+      "step_caption_start": "00:03",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Place the smartphone holder on a mirror and insert the phone",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Select position detection on the app and set up the camera",
+      "step_caption_start": "00:44",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Brush the teeth following the position detection system",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Reduce pressure if the smart ring and app light up red",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "View the brushing score at the end of the session",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:42"
+    }
+  ],
+  "video_length": 125
+}

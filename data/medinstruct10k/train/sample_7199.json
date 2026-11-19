@@ -1,0 +1,55 @@
+{
+  "sample_id": 7199,
+  "video_id": "M0GL3TbMnIQ",
+  "question": "how to use a nebulizer?",
+  "segment_start": "00:33",
+  "segment_end": "02:33",
+  "steps_list": [
+    {
+      "step_caption": "Place the compressor on a firm surface and plug it into a wall outlet.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Connect one end of the tubing to the air outlet of the compressor.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Connect the other end of the tubing to the nebulizer cup.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Remove the nebulizer cap and twist open the medication vial.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Squeeze the medication from the vial into the nebulizer cup.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Replace the cap on the nebulizer cup.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Attach the mask or mouthpiece to the nebulizer.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Place the mouthpiece between your teeth and make a firm seal with your lips.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Breathe normally until the medication runs out and the cup begins to sputter.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:33"
+    }
+  ],
+  "video_length": 152
+}

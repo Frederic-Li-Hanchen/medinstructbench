@@ -1,0 +1,42 @@
+{
+  "sample_id": 2497,
+  "question": "How to strengthen the rotator cuff with the external rotation press exercise?",
+  "video_id": "-NA8lUy5_Qc",
+  "segment_start": "05:48",
+  "segment_end": "07:29",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get down on one knee with an upright posture.",
+      "step_caption_start": "05:48",
+      "step_caption_end": "06:28"
+    },
+    {
+      "step_caption": "Grab a band or cable handle set at roughly shoulder height.",
+      "step_caption_start": "06:28",
+      "step_caption_end": "06:33"
+    },
+    {
+      "step_caption": "Pull the cable toward you in a rowing motion, keeping the elbow high at shoulder height.",
+      "step_caption_start": "06:33",
+      "step_caption_end": "06:44"
+    },
+    {
+      "step_caption": "Externally rotate the shoulder, bringing the hand up toward the ceiling with the elbow locked in place.",
+      "step_caption_start": "06:44",
+      "step_caption_end": "06:52"
+    },
+    {
+      "step_caption": "Press the arm up overhead and hold the top position briefly.",
+      "step_caption_start": "06:52",
+      "step_caption_end": "06:57"
+    },
+    {
+      "step_caption": "Reverse the movement pattern and repeat for more reps.",
+      "step_caption_start": "06:57",
+      "step_caption_end": "07:29"
+    }
+  ],
+  "video_length": 594
+}

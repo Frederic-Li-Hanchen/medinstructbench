@@ -1,0 +1,20 @@
+{
+  "sample_id": 71833,
+  "video_id": "0rEa-d6Db2c",
+  "question": "how to clean a finger wound with an old rag?",
+  "segment_start": "01:12",
+  "segment_end": "01:42",
+  "steps_list": [
+    {
+      "step_caption": "Find an old piece of rag to use for cleaning the wound.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Wrap the wounded finger in the rag and wipe the wound clean.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:42"
+    }
+  ],
+  "video_length": 419
+}

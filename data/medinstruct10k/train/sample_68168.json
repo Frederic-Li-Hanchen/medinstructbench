@@ -1,0 +1,30 @@
+{
+  "sample_id": 68168,
+  "video_id": "cpHls1r4_0U",
+  "question": "how to clean an ocular prosthesis and eye socket using hydrogen peroxide",
+  "segment_start": "06:48",
+  "segment_end": "09:35",
+  "steps_list": [
+    {
+      "step_caption": "Pull down the lower eyelid and push out the prosthetic eye to remove it.",
+      "step_caption_start": "06:48",
+      "step_caption_end": "07:24"
+    },
+    {
+      "step_caption": "Inspect the removed prosthetic eye.",
+      "step_caption_start": "07:24",
+      "step_caption_end": "07:56"
+    },
+    {
+      "step_caption": "Drop the prosthetic eye into a glass of hydrogen peroxide to soak.",
+      "step_caption_start": "07:56",
+      "step_caption_end": "08:49"
+    },
+    {
+      "step_caption": "Wipe the eye socket with a Q-tip to remove dirt and discharge.",
+      "step_caption_start": "08:49",
+      "step_caption_end": "09:35"
+    }
+  ],
+  "video_length": 901
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 30960,
+  "video_id": "GAOCDMbDvRQ",
+  "question": "how to process surgical instruments through a cart washer and prepare them for assembly",
+  "segment_start": "02:44",
+  "segment_end": "03:19",
+  "steps_list": [
+    {
+      "step_caption": "Check the cart to ensure no instruments are missing.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Inspect the empty case cart for any leftover instruments.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Load the empty case cart into the cart washer.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:03"
+    },
+    {
+      "step_caption": "Receive the processed instruments as they exit the washer on the clean side.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:09"
+    },
+    {
+      "step_caption": "Allow the clean instruments to cool down before handling them for assembly.",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:19"
+    }
+  ],
+  "video_length": 733
+}

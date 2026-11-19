@@ -1,0 +1,22 @@
+{
+  "sample_id": 1893,
+  "question": "How to trace the measurement on the skin barrier?",
+  "video_id": "h8CtsPAaa5Y",
+  "segment_start": "07:32",
+  "segment_end": "07:47",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Place the measuring card over the skin barrier.",
+      "step_caption_start": "07:32",
+      "step_caption_end": "07:38"
+    },
+    {
+      "step_caption": "Trace the measured stoma size (45 mm circle) onto the skin barrier with a pen.",
+      "step_caption_start": "07:38",
+      "step_caption_end": "07:47"
+    }
+  ],
+  "video_length": 671
+}

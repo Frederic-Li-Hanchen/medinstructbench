@@ -1,0 +1,30 @@
+{
+  "sample_id": 63168,
+  "video_id": "WoGzF0JSLoI",
+  "question": "how to apply a tourniquet?",
+  "segment_start": "01:01",
+  "segment_end": "03:03",
+  "steps_list": [
+    {
+      "step_caption": "Position the tourniquet",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Tighten the tourniquet and check for a pulse",
+      "step_caption_start": "01:37",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Dress the wound",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Note the time of application",
+      "step_caption_start": "02:22",
+      "step_caption_end": "03:03"
+    }
+  ],
+  "video_length": 184
+}

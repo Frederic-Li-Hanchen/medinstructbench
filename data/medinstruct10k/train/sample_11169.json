@@ -1,0 +1,30 @@
+{
+  "sample_id": 11169,
+  "video_id": "5mZUKNkMPG4",
+  "question": "how to apply tape to treat plantar fasciitis and heel spurs?",
+  "segment_start": "00:44",
+  "segment_end": "02:12",
+  "steps_list": [
+    {
+      "step_caption": "Tear the paper backing of the first piece of tape.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Anchor the first piece of tape on the ball of the foot.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Apply the tape with a mid-stretch along the sole to the heel, then secure it up the ankle without stretching.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Anchor a second piece of tape on the outside of the foot, apply a full stretch under the arch, and secure it on the inside.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "02:12"
+    }
+  ],
+  "video_length": 139
+}

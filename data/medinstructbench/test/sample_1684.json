@@ -1,0 +1,62 @@
+{
+  "sample_id": 1684,
+  "question": "How can I do shoulder stretch with a towel for a frozen shoulder?",
+  "video_id": "wmVM9YxxqQE",
+  "segment_start": "05:44",
+  "segment_end": "08:35",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Drape the towel over your right shoulder, holding it with the right hand behind your head.",
+      "step_caption_start": "05:44",
+      "step_caption_end": "05:53"
+    },
+    {
+      "step_caption": "Grab the towel behind your back with the left hand and pull it down to stretch the right shoulder, holding 15 to 20 seconds.",
+      "step_caption_start": "05:53",
+      "step_caption_end": "06:34"
+    },
+    {
+      "step_caption": "Relax the shoulder.",
+      "step_caption_start": "06:34",
+      "step_caption_end": "06:37"
+    },
+    {
+      "step_caption": "Switch arms and repeat the towel stretch for the left shoulder, keeping the elbow close and holding 10 to 20 seconds.",
+      "step_caption_start": "06:37",
+      "step_caption_end": "06:52"
+    },
+    {
+      "step_caption": "Drape the towel over the left shoulder with the left hand behind your head.",
+      "step_caption_start": "06:52",
+      "step_caption_end": "07:03"
+    },
+    {
+      "step_caption": "Reach behind your back with the right hand and pull the towel down, keeping the left elbow close to the ear and the arm relaxed.",
+      "step_caption_start": "07:03",
+      "step_caption_end": "07:31"
+    },
+    {
+      "step_caption": "Perform the reverse version: raise the right arm overhead holding the towel, with the left hand behind your back.",
+      "step_caption_start": "07:31",
+      "step_caption_end": "07:48"
+    },
+    {
+      "step_caption": "Unroll the towel to lengthen it for more room.",
+      "step_caption_start": "07:48",
+      "step_caption_end": "07:53"
+    },
+    {
+      "step_caption": "Pull the towel up with the right arm to stretch the left arm behind your back, holding 10 to 20 seconds.",
+      "step_caption_start": "07:53",
+      "step_caption_end": "08:09"
+    },
+    {
+      "step_caption": "Switch arms, raising the left arm overhead to pull the towel up and stretch the right arm behind your back for 15 to 20 seconds.",
+      "step_caption_start": "08:09",
+      "step_caption_end": "08:35"
+    }
+  ],
+  "video_length": 970
+}

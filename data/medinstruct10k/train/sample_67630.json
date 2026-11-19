@@ -1,0 +1,30 @@
+{
+  "sample_id": 67630,
+  "video_id": "wl_aSwpGKSU",
+  "question": "how to fit crutches?",
+  "segment_start": "00:00",
+  "segment_end": "02:53",
+  "steps_list": [
+    {
+      "step_caption": "Check the crutch for defects.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Adjust the crutch to the correct height.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Help the patient stand up.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Check the crutch fit.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:53"
+    }
+  ],
+  "video_length": 410
+}

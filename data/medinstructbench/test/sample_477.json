@@ -1,0 +1,22 @@
+{
+  "sample_id": 477,
+  "question": "How to do CPR in an unconscious adult?",
+  "video_id": "SJsD7y7skhM",
+  "segment_start": "02:53",
+  "segment_end": "03:14",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Interlock your fingers and lock your elbows straight with your hands on the center of the chest.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Perform chest compressions, pushing hard and fast about 5 cm deep while counting aloud.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:14"
+    }
+  ],
+  "video_length": 809
+}

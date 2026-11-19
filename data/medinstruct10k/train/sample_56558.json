@@ -1,0 +1,30 @@
+{
+  "sample_id": 56558,
+  "video_id": "Ma-RT0W3KBo",
+  "question": "how to perform nasal irrigation and apply sesame seed oil to the nostrils?",
+  "segment_start": "06:57",
+  "segment_end": "10:41",
+  "steps_list": [
+    {
+      "step_caption": "Block one nostril and blow out to release the water.",
+      "step_caption_start": "06:57",
+      "step_caption_end": "07:40"
+    },
+    {
+      "step_caption": "Wipe the nose with tissue.",
+      "step_caption_start": "07:40",
+      "step_caption_end": "08:28"
+    },
+    {
+      "step_caption": "Apply sesame seed oil to the nostrils using your pinky finger.",
+      "step_caption_start": "08:28",
+      "step_caption_end": "09:42"
+    },
+    {
+      "step_caption": "Blow your nose again with a tissue.",
+      "step_caption_start": "09:42",
+      "step_caption_end": "10:41"
+    }
+  ],
+  "video_length": 703
+}

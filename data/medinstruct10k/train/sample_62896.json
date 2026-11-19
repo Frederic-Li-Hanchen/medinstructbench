@@ -1,0 +1,20 @@
+{
+  "sample_id": 62896,
+  "video_id": "UUIenEdS2sQ",
+  "question": "how to walk with crutches after surgery?",
+  "segment_start": "00:02",
+  "segment_end": "01:20",
+  "steps_list": [
+    {
+      "step_caption": "Maintain proper posture by standing tall and supporting your weight through your hands, not your armpits.",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Move the crutches forward, step with the surgical leg, and then follow with the non-surgical leg.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:20"
+    }
+  ],
+  "video_length": 164
+}

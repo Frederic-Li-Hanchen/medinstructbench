@@ -1,0 +1,25 @@
+{
+  "sample_id": 24458,
+  "video_id": "Asy6zYelcbg",
+  "question": "how to prepare for a catheter insertion?",
+  "segment_start": "00:20",
+  "segment_end": "00:55",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Open the catheter kit on the bedside table.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Place the pad under the patient's legs.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:55"
+    }
+  ],
+  "video_length": 308
+}

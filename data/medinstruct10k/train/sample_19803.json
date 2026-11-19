@@ -1,0 +1,45 @@
+{
+  "sample_id": 19803,
+  "video_id": "VS5e-CYyy4Q",
+  "question": "how to prepare a dental model and set up a thermoforming machine for a dental appliance?",
+  "segment_start": "00:43",
+  "segment_end": "03:31",
+  "steps_list": [
+    {
+      "step_caption": "Retrieve the box of thermoforming material from the cabinet.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Extract a single thermoforming disc from the package and reseal the box.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Scan the barcode on the material box to program the machine's heating and cooling times.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Inspect the dental model on a flat surface to check for any wobbling.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Flatten the base of the dental model using a model trimmer.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Verify that the trimmed model now sits completely flat on the surface.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Apply separating spray to the model to prevent material from sticking.",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:31"
+    }
+  ],
+  "video_length": 524
+}

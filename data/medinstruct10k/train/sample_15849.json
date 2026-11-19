@@ -1,0 +1,25 @@
+{
+  "sample_id": 15849,
+  "video_id": "9-MACGAGCSI",
+  "question": "how to measure the trunk flexion range of motion using a tape measure?",
+  "segment_start": "02:10",
+  "segment_end": "02:41",
+  "steps_list": [
+    {
+      "step_caption": "Have the patient bend forward to flex the trunk",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Read the measurement on the tape measure when the patient is fully flexed",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Calculate the difference between the initial and final measurements to determine the range of motion",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:41"
+    }
+  ],
+  "video_length": 244
+}

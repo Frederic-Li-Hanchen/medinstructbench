@@ -1,0 +1,30 @@
+{
+  "sample_id": 27710,
+  "video_id": "EEhYREkE_9I",
+  "question": "how to perform chest compressions?",
+  "segment_start": "03:47",
+  "segment_end": "04:37",
+  "steps_list": [
+    {
+      "step_caption": "Place the heel of your hand in the center of the patient's chest.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "03:52"
+    },
+    {
+      "step_caption": "Position your body weight over the middle with locked and straight elbows.",
+      "step_caption_start": "03:52",
+      "step_caption_end": "04:02"
+    },
+    {
+      "step_caption": "Compress down 5-6 centimeters and allow the chest to recoil fully.",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:13"
+    },
+    {
+      "step_caption": "Perform compressions at a rate of 100-120 per minute.",
+      "step_caption_start": "04:13",
+      "step_caption_end": "04:37"
+    }
+  ],
+  "video_length": 475
+}

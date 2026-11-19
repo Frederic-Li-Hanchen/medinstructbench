@@ -1,0 +1,45 @@
+{
+  "sample_id": 63465,
+  "video_id": "Ww2uUXztuRA",
+  "question": "how to take a tympanic temperature and a radial pulse reading?",
+  "segment_start": "00:30",
+  "segment_end": "01:21",
+  "steps_list": [
+    {
+      "step_caption": "Pull the pinna of the ear backwards up and out.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Fit the thermometer comfortably and snugly into the canal point towards the nose and do not move.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Press the scan button on the handheld unit and wait a few seconds to hear the audible signal.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Carefully take out the speculum from the auditory meatus.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Press down the ejection button to discard of the plastic probe cover.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Explain the procedure of taking the pulse to the patient and encourage relaxation use the pads of two fingers to assess the pulse.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "If the patient has a regular heartbeat count for 30 seconds and double it however if the patient has an irregularity in their pulse count for 60 seconds.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:21"
+    }
+  ],
+  "video_length": 177
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 21872,
+  "video_id": "o_AgLYBvYx8",
+  "question": "how to draw 20 units of HCG from a vial into a syringe",
+  "segment_start": "00:07",
+  "segment_end": "00:56",
+  "steps_list": [
+    {
+      "step_caption": "Pull the syringe plunger back to the 20-unit mark.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:17"
+    },
+    {
+      "step_caption": "Insert the needle into the vial and inject the air.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Tip the vial upside down and draw the fluid past the 20-unit mark.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Push the plunger back up to exactly the 20-unit mark to expel any air bubbles.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:56"
+    }
+  ],
+  "video_length": 145
+}

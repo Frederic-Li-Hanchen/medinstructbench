@@ -1,0 +1,35 @@
+{
+  "sample_id": 62510,
+  "video_id": "UZNwhN2ZQI4",
+  "question": "how to secure a urinary catheter with a leg strap and provide post-procedure care",
+  "segment_start": "08:27",
+  "segment_end": "09:20",
+  "steps_list": [
+    {
+      "step_caption": "Clean the perineal area and clear out the trash.",
+      "step_caption_start": "08:27",
+      "step_caption_end": "08:42"
+    },
+    {
+      "step_caption": "Take off the gloves and discard them.",
+      "step_caption_start": "08:42",
+      "step_caption_end": "08:57"
+    },
+    {
+      "step_caption": "Secure the catheter by putting on the leg strap.",
+      "step_caption_start": "08:57",
+      "step_caption_end": "09:09"
+    },
+    {
+      "step_caption": "Ensure patient's comfort by putting down the gown and pulling up the blanket.",
+      "step_caption_start": "09:09",
+      "step_caption_end": "09:15"
+    },
+    {
+      "step_caption": "Lower the bed down.",
+      "step_caption_start": "09:15",
+      "step_caption_end": "09:20"
+    }
+  ],
+  "video_length": 598
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 54348,
+  "video_id": "K8SD47gLB-I",
+  "question": "how to perform cat-cow stretches for spinal mobility",
+  "segment_start": "01:31",
+  "segment_end": "02:03",
+  "steps_list": [
+    {
+      "step_caption": "Inhale to cow pose",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Exhale to cat pose",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Repeat cow pose",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Repeat cat pose",
+      "step_caption_start": "01:51",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Return to neutral spine",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:03"
+    }
+  ],
+  "video_length": 1800
+}

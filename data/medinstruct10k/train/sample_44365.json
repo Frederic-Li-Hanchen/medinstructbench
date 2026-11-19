@@ -1,0 +1,20 @@
+{
+  "sample_id": 44365,
+  "video_id": "Q1Hg8jx-m8E",
+  "question": "how to confirm nasogastric tube placement by aspirating stomach contents?",
+  "segment_start": "01:20",
+  "segment_end": "02:00",
+  "steps_list": [
+    {
+      "step_caption": "Aspirate the stomach contents with a syringe to confirm placement.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Disconnect the syringe from the nasogastric tube.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:00"
+    }
+  ],
+  "video_length": 120
+}

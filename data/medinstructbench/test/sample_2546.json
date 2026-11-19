@@ -1,0 +1,22 @@
+{
+  "sample_id": 2546,
+  "question": "How to use bath towel for stretching?",
+  "video_id": "nBhV9vA9jhc",
+  "segment_start": "00:40",
+  "segment_end": "00:45",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Wrap the bath towel around your foot.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Lie back, pull the towel to raise the straight leg and hold the stretch.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:45"
+    }
+  ],
+  "video_length": 143
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 52900,
+  "video_id": "mcvhzWBHDSE",
+  "question": "how to remove wax from the ear?",
+  "segment_start": "01:20",
+  "segment_end": "03:20",
+  "steps_list": [
+    {
+      "step_caption": "Buy over the counter commercial agents or a bottle of alcohol",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Mix the alcohol with white vinegar or peroxide",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Warm the solution to body temperature",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Dribble a few drops into the ear canal",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Shake your ear out to remove the wax",
+      "step_caption_start": "02:48",
+      "step_caption_end": "03:20"
+    }
+  ],
+  "video_length": 221
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 912,
+  "question": "How can I do sumo deadlifts exercise to develop the glutes and the groin strength?",
+  "video_id": "gmlrmQyRqLE",
+  "segment_start": "06:48",
+  "segment_end": "09:15",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Set up for the sumo deadlift with feet slightly wider than shoulder width, hips sitting back, knees pushed out behind the toes, and the bar against the shins.",
+      "step_caption_start": "06:48",
+      "step_caption_end": "08:21"
+    },
+    {
+      "step_caption": "Lift the bar by moving the hips back first and scooping them under the bar as you stand.",
+      "step_caption_start": "08:21",
+      "step_caption_end": "09:15"
+    }
+  ],
+  "video_length": 682
+}

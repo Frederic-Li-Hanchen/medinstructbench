@@ -1,0 +1,30 @@
+{
+  "sample_id": 9017,
+  "video_id": "Sz4nmqZD2mA",
+  "question": "how to use a disposable enema bag?",
+  "segment_start": "00:53",
+  "segment_end": "01:30",
+  "steps_list": [
+    {
+      "step_caption": "Display the disposable enema bag.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Demonstrate the plastic tubing and its flow control clip.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Show how the tubing connects to the bag for hanging.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Introduce a glass jar as an alternative container for the liquid.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:30"
+    }
+  ],
+  "video_length": 480
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 71325,
+  "video_id": "XqI3VnCODys",
+  "question": "how to measure cervical extension using inclinometers?",
+  "segment_start": "03:36",
+  "segment_end": "05:02",
+  "steps_list": [
+    {
+      "step_caption": "Align the inclinometers along the spine.",
+      "step_caption_start": "03:36",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Zero out the inclinometers and stagger them slightly.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "04:03"
+    },
+    {
+      "step_caption": "Instruct the patient to perform cervical extension.",
+      "step_caption_start": "04:03",
+      "step_caption_end": "04:19"
+    },
+    {
+      "step_caption": "Realign the inclinometers for a second attempt.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:24"
+    },
+    {
+      "step_caption": "Re-zero the inclinometers with the patient looking straight ahead.",
+      "step_caption_start": "04:24",
+      "step_caption_end": "04:41"
+    },
+    {
+      "step_caption": "Have the patient perform cervical extension again and read the measurements.",
+      "step_caption_start": "04:41",
+      "step_caption_end": "05:02"
+    }
+  ],
+  "video_length": 305
+}

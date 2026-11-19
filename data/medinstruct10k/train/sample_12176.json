@@ -1,0 +1,25 @@
+{
+  "sample_id": 12176,
+  "video_id": "fCF7GtMPN5A",
+  "question": "how to perform CPR chest compressions and use an AED?",
+  "segment_start": "04:15",
+  "segment_end": "04:40",
+  "steps_list": [
+    {
+      "step_caption": "Allow the fully automatic AED to deliver the shock automatically.",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:20"
+    },
+    {
+      "step_caption": "Follow the AED instructions and restart CPR at a ratio of 30 chest compressions to two breaths.",
+      "step_caption_start": "04:20",
+      "step_caption_end": "04:33"
+    },
+    {
+      "step_caption": "Continue performing CPR until a health professional tells you to stop.",
+      "step_caption_start": "04:33",
+      "step_caption_end": "04:40"
+    }
+  ],
+  "video_length": 332
+}

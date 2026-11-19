@@ -1,0 +1,30 @@
+{
+  "sample_id": 62800,
+  "video_id": "3Sszn0wR4c0",
+  "question": "how to treat plantar fasciitis using massage, taping, orthotics, and chiropractic manipulation?",
+  "segment_start": "01:51",
+  "segment_end": "03:16",
+  "steps_list": [
+    {
+      "step_caption": "Massage your plantar fascia by rolling a tennis ball under your foot.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Apply athletic tape to support your plantar fascia.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Use custom-made orthotics in your footwear.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:49"
+    },
+    {
+      "step_caption": "Seek gentle chiropractic manipulation to correct misaligned bones in your foot.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "03:16"
+    }
+  ],
+  "video_length": 210
+}

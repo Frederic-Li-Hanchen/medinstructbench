@@ -1,0 +1,77 @@
+{
+  "sample_id": 1314,
+  "question": "How can i relieve neck pain using a pull up band?",
+  "video_id": "vnb03kWEOlo",
+  "segment_start": "07:03",
+  "segment_end": "09:02",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Loop a pull-up band around the handle on the back side of a door.",
+      "step_caption_start": "07:03",
+      "step_caption_end": "07:14"
+    },
+    {
+      "step_caption": "Close the door firmly so the band is anchored securely.",
+      "step_caption_start": "07:14",
+      "step_caption_end": "07:20"
+    },
+    {
+      "step_caption": "Wrap a hand towel around the free end of the band for comfort.",
+      "step_caption_start": "07:20",
+      "step_caption_end": "07:26"
+    },
+    {
+      "step_caption": "Lie flat on your back near the door.",
+      "step_caption_start": "07:26",
+      "step_caption_end": "07:30"
+    },
+    {
+      "step_caption": "Place the towel-wrapped end of the band at the back of your skull.",
+      "step_caption_start": "07:30",
+      "step_caption_end": "07:38"
+    },
+    {
+      "step_caption": "Slowly inch away from the door using your body weight to tension the band.",
+      "step_caption_start": "07:38",
+      "step_caption_end": "07:48"
+    },
+    {
+      "step_caption": "Slightly tuck your chin and keep moving out until you feel good neck traction.",
+      "step_caption_start": "07:48",
+      "step_caption_end": "07:56"
+    },
+    {
+      "step_caption": "Place your hands down at your sides and hold the traction for up to 30 seconds.",
+      "step_caption_start": "07:56",
+      "step_caption_end": "08:19"
+    },
+    {
+      "step_caption": "Use your upper body to move back toward the door to take a breather.",
+      "step_caption_start": "08:19",
+      "step_caption_end": "08:24"
+    },
+    {
+      "step_caption": "Inch back out a little further than before to increase the neck traction.",
+      "step_caption_start": "08:24",
+      "step_caption_end": "08:34"
+    },
+    {
+      "step_caption": "Raise your arms overhead back toward the wall in an even motion to work the upper back.",
+      "step_caption_start": "08:34",
+      "step_caption_end": "08:56"
+    },
+    {
+      "step_caption": "Slide back toward the door when finished.",
+      "step_caption_start": "08:56",
+      "step_caption_end": "08:58"
+    },
+    {
+      "step_caption": "Remove the band from the back of your head.",
+      "step_caption_start": "08:58",
+      "step_caption_end": "09:02"
+    }
+  ],
+  "video_length": 553
+}

@@ -1,0 +1,57 @@
+{
+  "sample_id": 1142,
+  "question": "How can I do bird dog combo exercise to help full back posture using a chair?",
+  "video_id": "50z5I2yGnkU",
+  "segment_start": "05:23",
+  "segment_end": "06:24",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Kneel on a pad in front of a chair and clasp your hands together to form a V with your arms.",
+      "step_caption_start": "05:23",
+      "step_caption_end": "05:25"
+    },
+    {
+      "step_caption": "Lean forward and rest your forearms on the chair seat to stabilize your upper body.",
+      "step_caption_start": "05:25",
+      "step_caption_end": "05:29"
+    },
+    {
+      "step_caption": "Perform a chin tuck.",
+      "step_caption_start": "05:29",
+      "step_caption_end": "05:35"
+    },
+    {
+      "step_caption": "Straighten one leg back with the knee straight and the toes pointed away.",
+      "step_caption_start": "05:35",
+      "step_caption_end": "05:47"
+    },
+    {
+      "step_caption": "Slowly raise the straight leg up, hold for about 5 to 10 seconds, then lower it.",
+      "step_caption_start": "05:47",
+      "step_caption_end": "06:09"
+    },
+    {
+      "step_caption": "Relax and take a breather.",
+      "step_caption_start": "06:09",
+      "step_caption_end": "06:11"
+    },
+    {
+      "step_caption": "Repeat the straight-leg raise on the other side.",
+      "step_caption_start": "06:11",
+      "step_caption_end": "06:17"
+    },
+    {
+      "step_caption": "Switch back and raise the first leg again.",
+      "step_caption_start": "06:17",
+      "step_caption_end": "06:22"
+    },
+    {
+      "step_caption": "Switch sides and raise the other leg again.",
+      "step_caption_start": "06:22",
+      "step_caption_end": "06:24"
+    }
+  ],
+  "video_length": 795
+}

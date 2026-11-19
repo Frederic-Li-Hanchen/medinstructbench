@@ -1,0 +1,20 @@
+{
+  "sample_id": 16215,
+  "video_id": "_ljCPMysSIc",
+  "question": "how to treat a blister?",
+  "segment_start": "04:04",
+  "segment_end": "04:49",
+  "steps_list": [
+    {
+      "step_caption": "Wash the blister.",
+      "step_caption_start": "04:04",
+      "step_caption_end": "04:19"
+    },
+    {
+      "step_caption": "Gently pat it dry.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:49"
+    }
+  ],
+  "video_length": 478
+}

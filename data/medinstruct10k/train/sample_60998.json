@@ -1,0 +1,30 @@
+{
+  "sample_id": 60998,
+  "video_id": "cZxui-KQQZc",
+  "question": "how to check pulse in infant choking?",
+  "segment_start": "02:36",
+  "segment_end": "03:29",
+  "steps_list": [
+    {
+      "step_caption": "Identify an airway obstruction and attempt to manually remove it from the infant's mouth.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Check the infant's brachial pulse on the inside of the arm between the elbow and shoulder.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Assess for a pulse and breathing, and place the infant in the recovery position if both are present.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Perform rescue breathing without compressions if the infant has a pulse but is not breathing.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:29"
+    }
+  ],
+  "video_length": 333
+}

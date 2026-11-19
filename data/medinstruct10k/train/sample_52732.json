@@ -1,0 +1,30 @@
+{
+  "sample_id": 52732,
+  "video_id": "b_WPIRd7XIE",
+  "question": "how to adjust the height of the crutches?",
+  "segment_start": "00:05",
+  "segment_end": "00:51",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the height of the crutches by pushing the gold button and sliding the crutch up or down.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:16"
+    },
+    {
+      "step_caption": "Ensure the crutches are facing the right direction and insert your arms into the arm cuffs.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Walk with the crutches by keeping your injured leg off the ground and placing pressure on your non-injured leg.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Walk with the crutches if wearing a walking boot, and consider wrapping the handles with soft material for comfort.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:51"
+    }
+  ],
+  "video_length": 58
+}

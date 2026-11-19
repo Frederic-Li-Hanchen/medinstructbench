@@ -1,0 +1,35 @@
+{
+  "sample_id": 54054,
+  "video_id": "sjOStXVvsGU",
+  "question": "how to apply a tourniquet?",
+  "segment_start": "01:15",
+  "segment_end": "04:35",
+  "steps_list": [
+    {
+      "step_caption": "Place the tourniquet on the limb and pass the strap through the buckle.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Pull the strap as tight as possible and secure it.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Twist the windlass until it is tight.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Secure the windlass and record the application time.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:54"
+    },
+    {
+      "step_caption": "Consider using a soft tourniquet as an alternative option.",
+      "step_caption_start": "03:54",
+      "step_caption_end": "04:35"
+    }
+  ],
+  "video_length": 467
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 20210,
+  "video_id": "toStEtTx5zo",
+  "question": "how to check for breathing in an infant",
+  "segment_start": "03:24",
+  "segment_end": "03:47",
+  "steps_list": [
+    {
+      "step_caption": "Place your hand on the infant's forehead, avoiding the soft spot.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:32"
+    },
+    {
+      "step_caption": "Tilt the infant's head slightly backward into a neutral position.",
+      "step_caption_start": "03:32",
+      "step_caption_end": "03:36"
+    },
+    {
+      "step_caption": "Lean close to the infant's face to look, listen, and feel for breathing.",
+      "step_caption_start": "03:36",
+      "step_caption_end": "03:47"
+    }
+  ],
+  "video_length": 297
+}

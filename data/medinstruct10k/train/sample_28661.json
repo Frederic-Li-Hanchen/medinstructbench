@@ -1,0 +1,25 @@
+{
+  "sample_id": 28661,
+  "video_id": "rv6Fhkgb9bo",
+  "question": "how to perform lung auscultation on the posterior chest using a stethoscope",
+  "segment_start": "04:54",
+  "segment_end": "05:44",
+  "steps_list": [
+    {
+      "step_caption": "Explain the procedure, position the patient leaning forward, and instruct them to cough and take deep breaths.",
+      "step_caption_start": "04:54",
+      "step_caption_end": "05:13"
+    },
+    {
+      "step_caption": "Begin auscultation at the upper back, listening for two breath cycles before moving to the opposite side.",
+      "step_caption_start": "05:13",
+      "step_caption_end": "05:24"
+    },
+    {
+      "step_caption": "Move the stethoscope down along the medial border of the scapula, continually comparing both sides of the chest.",
+      "step_caption_start": "05:24",
+      "step_caption_end": "05:44"
+    }
+  ],
+  "video_length": 460
+}

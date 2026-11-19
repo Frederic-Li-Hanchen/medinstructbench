@@ -1,0 +1,47 @@
+{
+  "sample_id": 760,
+  "question": "How to use a small sports ball for lower back pain relief?",
+  "video_id": "NB98jKPF19o",
+  "segment_start": "01:05",
+  "segment_end": "03:15",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get a small ball such as a racquetball, lacrosse ball or tennis ball.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Lie flat on your back with knees bent.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Roll onto your side, away from the painful side.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Place the ball on the tight, achy muscle beside the spine, not on it, and roll back onto it, using your body weight to massage the area within your comfort level.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Pull the knee on the ball side to your chest, hold 10\u201315 seconds, relax, and repeat.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "With the knee to the chest, rotate your body toward the painful side over the ball, hold 10\u201315 seconds, and repeat 3\u20135 times.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Move the ball to other tight spots or to the other side as needed.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:15"
+    }
+  ],
+  "video_length": 496
+}

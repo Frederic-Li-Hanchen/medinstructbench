@@ -1,0 +1,22 @@
+{
+  "sample_id": 1753,
+  "question": "How to strengthen the neck muscles by performing chin tucks?",
+  "video_id": "8NSOwYfrZIo",
+  "segment_start": "04:06",
+  "segment_end": "05:11",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie flat on your back with your head flat and no pillow underneath.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:18"
+    },
+    {
+      "step_caption": "Tuck your chin down toward your throat, hold for three seconds, then return, repeating for 10 reps and 3 sets.",
+      "step_caption_start": "04:18",
+      "step_caption_end": "05:11"
+    }
+  ],
+  "video_length": 840
+}

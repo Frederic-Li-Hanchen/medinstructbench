@@ -1,0 +1,30 @@
+{
+  "sample_id": 6020,
+  "video_id": "c1zoB7qdCBg",
+  "question": "how to prevent the spread of lice?",
+  "segment_start": "01:59",
+  "segment_end": "02:44",
+  "steps_list": [
+    {
+      "step_caption": "Hang the child's jacket on an individual coat hook",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Store the jacket in a plastic bag",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Avoid sharing scarves",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Avoid sharing towels and helmets",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:44"
+    }
+  ],
+  "video_length": 219
+}

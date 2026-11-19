@@ -1,0 +1,22 @@
+{
+  "sample_id": 1794,
+  "question": "How one can improve their hamstring flexibility by static stretch?",
+  "video_id": "NRf06TTRzEA",
+  "segment_start": "01:27",
+  "segment_end": "01:38",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Sit down on the ground with one leg extended in front of you and the other knee bent.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Reach forward toward the toes of the extended leg and hold the hamstring stretch for 60 seconds.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:38"
+    }
+  ],
+  "video_length": 414
+}

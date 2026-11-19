@@ -1,0 +1,22 @@
+{
+  "sample_id": 1453,
+  "question": "How to provide rescue breaths to an unconscious adult?",
+  "video_id": "V-zGPdaun6E",
+  "segment_start": "02:57",
+  "segment_end": "03:04",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Seal the pocket mask on the face and open the airway with a head tilt, chin lift.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Give two rescue breaths through the mask.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:04"
+    }
+  ],
+  "video_length": 246
+}

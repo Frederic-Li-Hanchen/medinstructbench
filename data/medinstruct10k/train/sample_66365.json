@@ -1,0 +1,25 @@
+{
+  "sample_id": 66365,
+  "video_id": "tz-Stk2UWt0",
+  "question": "how to treat burn blisters at home?",
+  "segment_start": "00:16",
+  "segment_end": "01:23",
+  "steps_list": [
+    {
+      "step_caption": "Cool the burn with water and dry it",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Cover the burn with a gauze dressing",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Wrap the area with a bandage",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:23"
+    }
+  ],
+  "video_length": 86
+}

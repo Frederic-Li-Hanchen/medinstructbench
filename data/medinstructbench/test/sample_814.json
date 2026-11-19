@@ -1,0 +1,22 @@
+{
+  "sample_id": 814,
+  "question": "How to go up and down stairs with an injured leg?",
+  "video_id": "SdCoy9Min_s",
+  "segment_start": "00:47",
+  "segment_end": "01:28",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Step up the stairs leading with the uninjured leg so it powers the climb.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Step down the stairs leading with the injured leg, then bring the uninjured leg down to the same step.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:28"
+    }
+  ],
+  "video_length": 127
+}

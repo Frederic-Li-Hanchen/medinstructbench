@@ -1,0 +1,30 @@
+{
+  "sample_id": 58342,
+  "video_id": "m4BGh_yRxDs",
+  "question": "how to inject glucagon into the body?",
+  "segment_start": "01:37",
+  "segment_end": "02:23",
+  "steps_list": [
+    {
+      "step_caption": "Check the blood glucose level.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Open the emergency kit.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Mix the glucagon.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Inject the glucagon into the thigh or arm.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:23"
+    }
+  ],
+  "video_length": 362
+}

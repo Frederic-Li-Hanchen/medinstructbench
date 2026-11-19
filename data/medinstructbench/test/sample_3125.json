@@ -1,0 +1,62 @@
+{
+  "sample_id": 3125,
+  "question": "How should i do self-massage to relieve foot pain? ",
+  "video_id": "ko-uitcuY8Q",
+  "segment_start": "00:45",
+  "segment_end": "03:27",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Get a thick, rounded metal spoon for gua sha self-massage.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Get a lubricant such as coconut oil or a massage lotion.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Coat the entire bottom of the foot with the lubricant.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Scrape the sole with the spoon handle from the heel up toward the toes, using light pressure.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Dig into gritty adhesion spots with extra repetitions.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Scrape the sole in the opposite direction, from the toes down toward the heel.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Scrape at 45-degree and varied angles, using different parts of the spoon.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Hold the foot in supination and scrape the soft tissue of the sole.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Move the foot into pronation and scrape the sole.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:12"
+    },
+    {
+      "step_caption": "Pull the toes backward to stretch the sole and scrape with slow strokes.",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:27"
+    }
+  ],
+  "video_length": 547
+}

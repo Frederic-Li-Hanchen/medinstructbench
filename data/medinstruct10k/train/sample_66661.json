@@ -1,0 +1,25 @@
+{
+  "sample_id": 66661,
+  "video_id": "eQDsOmGMffo",
+  "question": "how to remove a band-aid using baby oil?",
+  "segment_start": "00:08",
+  "segment_end": "01:51",
+  "steps_list": [
+    {
+      "step_caption": "Open the baby oil.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Apply baby oil onto the band-aid and rub it.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Take off the band-aid slowly.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:51"
+    }
+  ],
+  "video_length": 117
+}

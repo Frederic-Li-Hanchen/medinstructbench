@@ -1,0 +1,25 @@
+{
+  "sample_id": 62395,
+  "video_id": "I9cOMFN4Vso",
+  "question": "how to make an arm sling?",
+  "segment_start": "00:01",
+  "segment_end": "01:13",
+  "steps_list": [
+    {
+      "step_caption": "Make sure patient is seated",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Make a knot at point of bandage",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Once pocket is made, tie behind neck",
+      "step_caption_start": "00:40",
+      "step_caption_end": "01:13"
+    }
+  ],
+  "video_length": 112
+}

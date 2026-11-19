@@ -1,0 +1,30 @@
+{
+  "sample_id": 15918,
+  "video_id": "lS3fSiVcmTA",
+  "question": "how to measure cervical spine flexion and extension?",
+  "segment_start": "00:05",
+  "segment_end": "01:02",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient seated in a straight-back chair, ensuring the thoracic and lumbar spines are supported.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:17"
+    },
+    {
+      "step_caption": "Screen for difficulty with active range of motion by asking the patient to look down and up.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Determine the end feels by applying overpressure while stabilizing the thoracic spine.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "With the cervical spine at the end of passive range, align the goniometer to take the measurement.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "01:02"
+    }
+  ],
+  "video_length": 97
+}

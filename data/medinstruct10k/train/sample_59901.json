@@ -1,0 +1,25 @@
+{
+  "sample_id": 59901,
+  "video_id": "heTQcEMDSGU",
+  "question": "how to collect a stool sample from the toilet?",
+  "segment_start": "00:58",
+  "segment_end": "02:46",
+  "steps_list": [
+    {
+      "step_caption": "Write your information on the lab slip and the vial.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Set up the collection container on the toilet seat.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Collect the stool sample using the scoop and fill the vial.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:46"
+    }
+  ],
+  "video_length": 303
+}

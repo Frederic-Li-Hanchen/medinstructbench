@@ -1,0 +1,22 @@
+{
+  "sample_id": 1304,
+  "question": "How to perform the ABC's exercise to strengthen the ankle?",
+  "video_id": "lw0yREGwbQ0",
+  "segment_start": "10:57",
+  "segment_end": "12:12",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Remove the ankle brace or wrap three times a day.",
+      "step_caption_start": "10:57",
+      "step_caption_end": "11:05"
+    },
+    {
+      "step_caption": "Trace the capital letters of the alphabet in the air with your big toe, making each letter as large as tolerated.",
+      "step_caption_start": "11:05",
+      "step_caption_end": "12:12"
+    }
+  ],
+  "video_length": 778
+}

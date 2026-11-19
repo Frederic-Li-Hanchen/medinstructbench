@@ -1,0 +1,30 @@
+{
+  "sample_id": 61837,
+  "video_id": "kxVYNRDnLKo",
+  "question": "how to tape the foot?",
+  "segment_start": "00:41",
+  "segment_end": "01:23",
+  "steps_list": [
+    {
+      "step_caption": "Prepare four strips of one-inch tape.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Place the tape near the base of the baby toe and wrap it around the heel.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Extend the tape along the inside of the foot to the first metatarsal joint.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Cut all four strips to the measured length.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:23"
+    }
+  ],
+  "video_length": 275
+}

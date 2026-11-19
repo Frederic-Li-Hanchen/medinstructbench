@@ -1,0 +1,25 @@
+{
+  "sample_id": 28458,
+  "video_id": "XyiFcMSLKBM",
+  "question": "how to apply a blood pressure cuff?",
+  "segment_start": "02:58",
+  "segment_end": "03:26",
+  "steps_list": [
+    {
+      "step_caption": "Check the cuff size for appropriate length.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Position the arm to be supported at heart level.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Wrap the cuff evenly above the brachial artery.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:26"
+    }
+  ],
+  "video_length": 270
+}

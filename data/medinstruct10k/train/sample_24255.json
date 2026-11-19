@@ -1,0 +1,30 @@
+{
+  "sample_id": 24255,
+  "video_id": "cykm9SIXgXg",
+  "question": "how to prepare supplies for self-catheterization",
+  "segment_start": "02:50",
+  "segment_end": "03:34",
+  "steps_list": [
+    {
+      "step_caption": "Open the catheter kit package.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Take out the bag for supplies.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Take out the small pad.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Take out the antiseptic wipe.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:34"
+    }
+  ],
+  "video_length": 1141
+}

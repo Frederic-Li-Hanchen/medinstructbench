@@ -1,0 +1,25 @@
+{
+  "sample_id": 62287,
+  "video_id": "gDIliRiwyY8",
+  "question": "how to take a urine sample?",
+  "segment_start": "01:06",
+  "segment_end": "02:41",
+  "steps_list": [
+    {
+      "step_caption": "Instruct the patient on how to collect a midstream urine sample and provide the sample cup.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Put on a pair of clean gloves.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Retrieve the urine sample cup from the patient.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:41"
+    }
+  ],
+  "video_length": 194
+}

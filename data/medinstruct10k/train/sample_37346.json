@@ -1,0 +1,20 @@
+{
+  "sample_id": 37346,
+  "video_id": "JsvN_JaR05E",
+  "question": "how to do a tap on the eyebrow?",
+  "segment_start": "04:08",
+  "segment_end": "04:19",
+  "steps_list": [
+    {
+      "step_caption": "Tap on the eyebrow.",
+      "step_caption_start": "04:08",
+      "step_caption_end": "04:14"
+    },
+    {
+      "step_caption": "Tap on the side of the eye.",
+      "step_caption_start": "04:14",
+      "step_caption_end": "04:19"
+    }
+  ],
+  "video_length": 470
+}

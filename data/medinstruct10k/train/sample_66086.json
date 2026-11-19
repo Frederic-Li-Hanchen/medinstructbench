@@ -1,0 +1,30 @@
+{
+  "sample_id": 66086,
+  "video_id": "-Jk98DexGF8",
+  "question": "how to treat low blood sugar",
+  "segment_start": "01:42",
+  "segment_end": "02:05",
+  "steps_list": [
+    {
+      "step_caption": "Eat another 15 grams of carbohydrates if your blood sugar does not go above 70.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Wait 15 minutes and check your blood sugar again.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Continue your regular routine if your blood sugar level is above 70.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Call your doctor if your blood sugar remains below 70.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:05"
+    }
+  ],
+  "video_length": 303
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 58184,
+  "video_id": "eu7NanGzLgc",
+  "question": "how to prepare an emergency glucagon injection?",
+  "segment_start": "02:23",
+  "segment_end": "03:35",
+  "steps_list": [
+    {
+      "step_caption": "Remove the syringe from the vial.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Insert the needle into the vial.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Push the liquid into the vial and draw it back into the syringe.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Put the cap back on the syringe and prepare for injection.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:35"
+    }
+  ],
+  "video_length": 216
+}

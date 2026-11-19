@@ -1,0 +1,20 @@
+{
+  "sample_id": 12040,
+  "video_id": "09IzljIcL74",
+  "question": "how to use an automated external defibrillator (AED)?",
+  "segment_start": "04:39",
+  "segment_end": "05:15",
+  "steps_list": [
+    {
+      "step_caption": "Keep doing CPR until the ambulance arrives, then stop and stay clear when the AED prompts.",
+      "step_caption_start": "04:39",
+      "step_caption_end": "05:07"
+    },
+    {
+      "step_caption": "Allow the machine to analyze the patient's heart rhythm.",
+      "step_caption_start": "05:07",
+      "step_caption_end": "05:15"
+    }
+  ],
+  "video_length": 329
+}

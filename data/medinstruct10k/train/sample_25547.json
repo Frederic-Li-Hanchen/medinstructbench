@@ -1,0 +1,25 @@
+{
+  "sample_id": 25547,
+  "video_id": "L-Jg_ZyzHQE",
+  "question": "how to properly brush the lower arch of the teeth?",
+  "segment_start": "00:24",
+  "segment_end": "00:58",
+  "steps_list": [
+    {
+      "step_caption": "Brush the outside of the lower teeth.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Run the toothbrush across the chewing surfaces.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Brush the inside of the lower teeth.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:58"
+    }
+  ],
+  "video_length": 183
+}

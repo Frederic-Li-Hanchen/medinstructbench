@@ -1,0 +1,40 @@
+{
+  "sample_id": 47883,
+  "video_id": "-5Cxr7Omjhs",
+  "question": "how to measure wrist and forearm range of motion using a goniometer?",
+  "segment_start": "10:29",
+  "segment_end": "12:34",
+  "steps_list": [
+    {
+      "step_caption": "Measure wrist extension",
+      "step_caption_start": "10:29",
+      "step_caption_end": "10:41"
+    },
+    {
+      "step_caption": "Measure wrist flexion",
+      "step_caption_start": "10:41",
+      "step_caption_end": "10:59"
+    },
+    {
+      "step_caption": "Measure ulnar deviation",
+      "step_caption_start": "10:59",
+      "step_caption_end": "11:39"
+    },
+    {
+      "step_caption": "Measure radial deviation",
+      "step_caption_start": "11:39",
+      "step_caption_end": "11:52"
+    },
+    {
+      "step_caption": "Measure supination",
+      "step_caption_start": "11:52",
+      "step_caption_end": "12:25"
+    },
+    {
+      "step_caption": "Measure pronation",
+      "step_caption_start": "12:25",
+      "step_caption_end": "12:34"
+    }
+  ],
+  "video_length": 822
+}

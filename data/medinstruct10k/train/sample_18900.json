@@ -1,0 +1,25 @@
+{
+  "sample_id": 18900,
+  "video_id": "-7vCBZHOu9o",
+  "question": "how to put the strip away from the injury?",
+  "segment_start": "02:27",
+  "segment_end": "03:13",
+  "steps_list": [
+    {
+      "step_caption": "Take your first strip, break the end of it, keep half of it.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Go away from the injury.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Put the strip with no stretch and keeping a little bit of where the mark is so to know where to put the second strip.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:13"
+    }
+  ],
+  "video_length": 275
+}

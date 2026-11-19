@@ -1,0 +1,50 @@
+{
+  "sample_id": 61862,
+  "video_id": "F9Plwf6HsDs",
+  "question": "how to use a tourniquet on a mangled leg?",
+  "segment_start": "01:17",
+  "segment_end": "05:34",
+  "steps_list": [
+    {
+      "step_caption": "Assess the injury and prepare the tourniquet.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Detach the buckle and slide the strap underneath the leg.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Reattach the buckle and pull the strap tight.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Check for continuous bleeding and prepare to reposition if necessary.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Remove the tourniquet and place it higher up the leg.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "04:17"
+    },
+    {
+      "step_caption": "Reattach the buckle and pull out the slack.",
+      "step_caption_start": "04:17",
+      "step_caption_end": "04:32"
+    },
+    {
+      "step_caption": "Crank the windlass down until the bleeding stops.",
+      "step_caption_start": "04:32",
+      "step_caption_end": "04:58"
+    },
+    {
+      "step_caption": "Lock the windlass, record the application time, and secure it.",
+      "step_caption_start": "04:58",
+      "step_caption_end": "05:34"
+    }
+  ],
+  "video_length": 333
+}

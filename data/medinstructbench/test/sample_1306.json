@@ -1,0 +1,22 @@
+{
+  "sample_id": 1306,
+  "question": "How to test for neck pain safely?",
+  "video_id": "ZxwipqZZYcA",
+  "segment_start": "03:04",
+  "segment_end": "03:46",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Have the patient sit down in a chair for the neck screening test.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Ask the patient to look back by extending the neck and note whether this reproduces the pain.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:46"
+    }
+  ],
+  "video_length": 638
+}

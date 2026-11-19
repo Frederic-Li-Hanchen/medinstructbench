@@ -1,0 +1,50 @@
+{
+  "sample_id": 12979,
+  "video_id": "Z60N2s38QBs",
+  "question": "how to insert the gastrostomy tube?",
+  "segment_start": "05:32",
+  "segment_end": "06:16",
+  "steps_list": [
+    {
+      "step_caption": "Check the balloon for leaks and symmetry.",
+      "step_caption_start": "05:32",
+      "step_caption_end": "05:40"
+    },
+    {
+      "step_caption": "Remove all water from the balloon.",
+      "step_caption_start": "05:40",
+      "step_caption_end": "05:44"
+    },
+    {
+      "step_caption": "Lubricate the tip of the tube.",
+      "step_caption_start": "05:44",
+      "step_caption_end": "05:48"
+    },
+    {
+      "step_caption": "Advance the tube down the peel-away sheath into the stomach.",
+      "step_caption_start": "05:48",
+      "step_caption_end": "05:57"
+    },
+    {
+      "step_caption": "Peel the sheath away from the tube and remove it.",
+      "step_caption_start": "05:57",
+      "step_caption_end": "06:02"
+    },
+    {
+      "step_caption": "Ensure the external bolster is flush with the skin.",
+      "step_caption_start": "06:02",
+      "step_caption_end": "06:06"
+    },
+    {
+      "step_caption": "Inflate the balloon.",
+      "step_caption_start": "06:06",
+      "step_caption_end": "06:11"
+    },
+    {
+      "step_caption": "Clean the residual fluid or lubricant from the tube and stoma.",
+      "step_caption_start": "06:11",
+      "step_caption_end": "06:16"
+    }
+  ],
+  "video_length": 379
+}

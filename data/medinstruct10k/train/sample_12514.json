@@ -1,0 +1,30 @@
+{
+  "sample_id": 12514,
+  "video_id": "Zs8vREv-gKI",
+  "question": "how to use a portable UV water purifier?",
+  "segment_start": "01:43",
+  "segment_end": "02:57",
+  "steps_list": [
+    {
+      "step_caption": "Press the button on the UV water purifier to activate it.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Submerge the UV water purifier into the water bottle.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Stir the water with the UV purifier until the light turns off.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Remove the UV water purifier from the water bottle.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:57"
+    }
+  ],
+  "video_length": 393
+}

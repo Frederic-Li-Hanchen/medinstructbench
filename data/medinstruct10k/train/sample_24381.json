@@ -1,0 +1,30 @@
+{
+  "sample_id": 24381,
+  "video_id": "dcTvagIYcuA",
+  "question": "how to mark the entry point for the tunneling catheter?",
+  "segment_start": "03:44",
+  "segment_end": "04:25",
+  "steps_list": [
+    {
+      "step_caption": "Palpate the ribs to find the best place for insertion",
+      "step_caption_start": "03:44",
+      "step_caption_end": "03:57"
+    },
+    {
+      "step_caption": "Mark the optimal insertion point",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:02"
+    },
+    {
+      "step_caption": "Mark the tunneling entry point",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:14"
+    },
+    {
+      "step_caption": "Open the PleurX catheter package",
+      "step_caption_start": "04:14",
+      "step_caption_end": "04:25"
+    }
+  ],
+  "video_length": 889
+}

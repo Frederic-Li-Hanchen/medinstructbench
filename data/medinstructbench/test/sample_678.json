@@ -1,0 +1,42 @@
+{
+  "sample_id": 678,
+  "question": "How to adjust the crutches before using them?",
+  "video_id": "nNCOBqxGXqU",
+  "segment_start": "03:31",
+  "segment_end": "04:32",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the crutch tip angled slightly out to the side of the body.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:36"
+    },
+    {
+      "step_caption": "Check that the crutch top does not press into the armpit, leaving about two fingers of space.",
+      "step_caption_start": "03:36",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Place the crutch tip about six inches out from the foot, not too far.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Adjust the crutch height by pushing the buttons on both sides and sliding the leg to the right setting.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "04:19"
+    },
+    {
+      "step_caption": "Set the second crutch to the same height setting.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:28"
+    },
+    {
+      "step_caption": "Hold both crutches side by side to confirm they are the same height.",
+      "step_caption_start": "04:28",
+      "step_caption_end": "04:32"
+    }
+  ],
+  "video_length": 654
+}

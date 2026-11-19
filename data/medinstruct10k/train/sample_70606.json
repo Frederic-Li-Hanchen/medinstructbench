@@ -1,0 +1,25 @@
+{
+  "sample_id": 70606,
+  "video_id": "mD56cV7Dirs",
+  "question": "how to measure PIP and DIP joint flexion using a finger goniometer?",
+  "segment_start": "01:06",
+  "segment_end": "01:54",
+  "steps_list": [
+    {
+      "step_caption": "Measure PIP joint flexion",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Measure DIP joint flexion",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Have the patient flex all three joints simultaneously",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:54"
+    }
+  ],
+  "video_length": 119
+}

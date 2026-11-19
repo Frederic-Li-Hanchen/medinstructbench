@@ -1,0 +1,25 @@
+{
+  "sample_id": 16282,
+  "video_id": "BGyXV9TSboI",
+  "question": "how to cool a burn?",
+  "segment_start": "00:22",
+  "segment_end": "01:31",
+  "steps_list": [
+    {
+      "step_caption": "Plunge the burn area into a bowl of clean water",
+      "step_caption_start": "00:22",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Pour water over the burn using a water bottle or pitcher",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Create a compress using a clean white sheet to relieve the burn",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:31"
+    }
+  ],
+  "video_length": 326
+}

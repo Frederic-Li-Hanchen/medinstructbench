@@ -1,0 +1,35 @@
+{
+  "sample_id": 53676,
+  "video_id": "SlhQWhvtaSE",
+  "question": "how to align the fulcrum with the base of the nares?",
+  "segment_start": "02:50",
+  "segment_end": "03:42",
+  "steps_list": [
+    {
+      "step_caption": "Align the moving arm with the base of the nares",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Move the patient's head backwards and forwards",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Set the fulcrum at a certain angle",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Move the fulcrum to follow the patient's movement",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:33"
+    },
+    {
+      "step_caption": "Read the angle",
+      "step_caption_start": "03:33",
+      "step_caption_end": "03:42"
+    }
+  ],
+  "video_length": 223
+}

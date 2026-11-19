@@ -1,0 +1,25 @@
+{
+  "sample_id": 7846,
+  "video_id": "2dTZ1Rh1aro",
+  "question": "how to deodorize ear gauges",
+  "segment_start": "00:25",
+  "segment_end": "01:19",
+  "steps_list": [
+    {
+      "step_caption": "Take out gauge and grab Q-tip.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Rub deodorant onto gauge with Q-tip.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Put gauge back into ear.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:19"
+    }
+  ],
+  "video_length": 97
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 6520,
+  "video_id": "22lb86LdIts",
+  "question": "how to prepare herbs for making a medicinal salve",
+  "segment_start": "00:34",
+  "segment_end": "01:44",
+  "steps_list": [
+    {
+      "step_caption": "Dry the leaves to remove moisture.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Chop the leaves into fine pieces.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Gather tubs of petroleum jelly to use as a base.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Prepare a slow cooker to melt the ingredients together.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 185
+}

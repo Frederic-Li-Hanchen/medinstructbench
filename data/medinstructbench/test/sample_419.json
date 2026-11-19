@@ -1,0 +1,37 @@
+{
+  "sample_id": 419,
+  "question": "How to stretch the knee to relieve arthritic knee pain?",
+  "video_id": "nSZkzh4BaxU",
+  "segment_start": "01:05",
+  "segment_end": "02:09",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit on the table with the affected knee bent and straighten the other leg fully.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Grasp the shin with both hands and pull the heel back until you feel a gentle stretch in the knee.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Keep the foot flat and rotate the toes inward about 30 degrees.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Pull the heel back a little further into the stretch and hold for 10 to 15 seconds.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Relax the stretch and repeat up to five times.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:09"
+    }
+  ],
+  "video_length": 265
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 54424,
+  "video_id": "HzcrIGBGUyY",
+  "question": "how to record the plaque control score?",
+  "segment_start": "02:34",
+  "segment_end": "04:15",
+  "steps_list": [
+    {
+      "step_caption": "Dip a cotton swab into the disclosing solution",
+      "step_caption_start": "02:34",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Apply the disclosing solution onto the patient's teeth",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:55"
+    },
+    {
+      "step_caption": "Allow the patient to rinse their mouth",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:01"
+    },
+    {
+      "step_caption": "Explain the recording of the plaque control score form",
+      "step_caption_start": "04:01",
+      "step_caption_end": "04:15"
+    }
+  ],
+  "video_length": 681
+}

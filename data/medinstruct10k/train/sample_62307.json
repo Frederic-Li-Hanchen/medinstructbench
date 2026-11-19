@@ -1,0 +1,30 @@
+{
+  "sample_id": 62307,
+  "video_id": "tf0RIri4NhI",
+  "question": "how to lubricate a water flosser pump",
+  "segment_start": "05:23",
+  "segment_end": "08:21",
+  "steps_list": [
+    {
+      "step_caption": "Gather a paper towel, a dental pick, and a non-toxic lubricant.",
+      "step_caption_start": "05:23",
+      "step_caption_end": "06:46"
+    },
+    {
+      "step_caption": "Remove the two Phillips screws from the water flosser.",
+      "step_caption_start": "06:46",
+      "step_caption_end": "07:02"
+    },
+    {
+      "step_caption": "Pry the pump assembly forward to remove it, and pull out the piston to lubricate its interior.",
+      "step_caption_start": "07:02",
+      "step_caption_end": "07:52"
+    },
+    {
+      "step_caption": "Apply lubricant to the bearing and the large gear.",
+      "step_caption_start": "07:52",
+      "step_caption_end": "08:21"
+    }
+  ],
+  "video_length": 529
+}

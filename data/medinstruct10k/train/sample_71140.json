@@ -1,0 +1,25 @@
+{
+  "sample_id": 71140,
+  "video_id": "NYmK2B3gYnM",
+  "question": "how to put the dome back on the hearing aid?",
+  "segment_start": "01:04",
+  "segment_end": "01:29",
+  "steps_list": [
+    {
+      "step_caption": "Remove the old wax guard by pushing the removal tool straight into the receiver and pulling it out.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Pick up the dome and locate the small hole in its center.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Align the corner of the hearing aid receiver with the hole and slide the dome straight on.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:29"
+    }
+  ],
+  "video_length": 95
+}

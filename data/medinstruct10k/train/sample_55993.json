@@ -1,0 +1,40 @@
+{
+  "sample_id": 55993,
+  "video_id": "EAhhrkvrmjk",
+  "question": "how to measure hip internal rotation using a goniometer?",
+  "segment_start": "02:58",
+  "segment_end": "05:33",
+  "steps_list": [
+    {
+      "step_caption": "Identify the parts of the goniometer.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Adjust your body position and the bed height.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Place the goniometer on the patient's leg.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "04:00"
+    },
+    {
+      "step_caption": "Watch for compensatory movements from the patient.",
+      "step_caption_start": "04:00",
+      "step_caption_end": "04:13"
+    },
+    {
+      "step_caption": "Check the patient's passive range of motion and stabilize their femur.",
+      "step_caption_start": "04:13",
+      "step_caption_end": "04:55"
+    },
+    {
+      "step_caption": "Use the prone position as an alternative method for measurement.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "05:33"
+    }
+  ],
+  "video_length": 478
+}

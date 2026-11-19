@@ -1,0 +1,25 @@
+{
+  "sample_id": 27804,
+  "video_id": "tVQ_VpdDvrE",
+  "question": "how to give chest compressions to someone with no pulse?",
+  "segment_start": "02:57",
+  "segment_end": "03:35",
+  "steps_list": [
+    {
+      "step_caption": "Check for normal breathing and feel the neck for a pulse.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Perform chest compressions, pushing hard and fast while allowing the chest to fully recoil.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Stop compressions and stay clear of the patient while the AED analyzes the heart rhythm.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:35"
+    }
+  ],
+  "video_length": 294
+}

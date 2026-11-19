@@ -1,0 +1,30 @@
+{
+  "sample_id": 70993,
+  "video_id": "oj-k0OaKjxk",
+  "question": "how to use a saline solution to treat nasal congestion?",
+  "segment_start": "00:24",
+  "segment_end": "00:58",
+  "steps_list": [
+    {
+      "step_caption": "Relax your breath and breathe through your mouth to prepare for using the neti pot.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Tilt your head sideways over a sink so that one nostril points towards the ceiling.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Insert the neti pot spout into the top nostril and slowly tilt the pot to allow the saline solution to flow.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Adjust the angle of your head if the saline solution does not flow out the opposite nostril.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:58"
+    }
+  ],
+  "video_length": 83
+}

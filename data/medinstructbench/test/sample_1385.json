@@ -1,0 +1,22 @@
+{
+  "sample_id": 1385,
+  "question": "How to assess for lower extremity flexibility using hamstring flexibility?",
+  "video_id": "NpW7rSF1PXs",
+  "segment_start": "02:29",
+  "segment_end": "02:40",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Flex the supine patient's hip and knee to 90 degrees to set up the popliteal angle measurement.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Extend the knee passively with the hip held at 90 degrees.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:40"
+    }
+  ],
+  "video_length": 616
+}

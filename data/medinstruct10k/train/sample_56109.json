@@ -1,0 +1,40 @@
+{
+  "sample_id": 56109,
+  "video_id": "UAlcTAuK42s",
+  "question": "how to draw blood properly?",
+  "segment_start": "02:25",
+  "segment_end": "03:46",
+  "steps_list": [
+    {
+      "step_caption": "Draw the blood collection tubes in the correct order.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Gently invert the blood collection tubes to mix the anticoagulant.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Dispose of the needle immediately into a sharps container.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Label the specimen tubes properly before leaving the patient's bedside.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Thank the patient for their cooperation after the blood draw.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Introduce yourself to the patient and ask for their full name.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:46"
+    }
+  ],
+  "video_length": 476
+}

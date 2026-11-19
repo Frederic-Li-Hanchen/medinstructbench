@@ -1,0 +1,22 @@
+{
+  "sample_id": 153,
+  "question": "How to do shoulder extensions for shoulder pain relief?",
+  "video_id": "ZomUZSREvz4",
+  "segment_start": "06:14",
+  "segment_end": "06:53",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Hold the stick with one palm facing down and the other palm facing up or outward, like rowing a boat.",
+      "step_caption_start": "06:14",
+      "step_caption_end": "06:25"
+    },
+    {
+      "step_caption": "Push the stick backward to stretch the shoulder into extension behind you, as far as pain allows, then bring it back.",
+      "step_caption_start": "06:25",
+      "step_caption_end": "06:53"
+    }
+  ],
+  "video_length": 695
+}

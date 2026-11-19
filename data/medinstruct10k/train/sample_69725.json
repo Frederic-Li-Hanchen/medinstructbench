@@ -1,0 +1,20 @@
+{
+  "sample_id": 69725,
+  "video_id": "Ga9CEMY5djc",
+  "question": "how to administer an emergency glucagon injection",
+  "segment_start": "01:42",
+  "segment_end": "01:58",
+  "steps_list": [
+    {
+      "step_caption": "Remove cap from syringe",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Administer injection at a 90 degree angle",
+      "step_caption_start": "01:51",
+      "step_caption_end": "01:58"
+    }
+  ],
+  "video_length": 135
+}

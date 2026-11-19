@@ -1,0 +1,35 @@
+{
+  "sample_id": 59896,
+  "video_id": "NVvY6qJmz7I",
+  "question": "how to make a first-aid ice pack?",
+  "segment_start": "00:44",
+  "segment_end": "02:36",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the necessary ingredients for the ice pack.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Measure and pour one part rubbing alcohol into a ziplock bag.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Measure and pour three parts water into the bag.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Squeeze in some dish soap to color the mixture.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Seal the bag securely to finish your reusable first-aid ice pack.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:36"
+    }
+  ],
+  "video_length": 156
+}

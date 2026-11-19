@@ -1,0 +1,32 @@
+{
+  "sample_id": 2121,
+  "question": "How to correct the rotated pelvis by doing piriformis muscle stretch?",
+  "video_id": "5DTwZztVnoY",
+  "segment_start": "03:31",
+  "segment_end": "04:47",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie down on your back on the mat to begin the piriformis stretch.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "04:17"
+    },
+    {
+      "step_caption": "Bend your right knee with the foot flat on the mat.",
+      "step_caption_start": "04:17",
+      "step_caption_end": "04:18"
+    },
+    {
+      "step_caption": "Cross your left ankle over your right knee.",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Pull the right knee toward your chest, hold for about 10 seconds and repeat 3 to 5 times.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:47"
+    }
+  ],
+  "video_length": 728
+}

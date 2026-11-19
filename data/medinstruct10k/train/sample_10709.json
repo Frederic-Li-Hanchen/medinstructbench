@@ -1,0 +1,30 @@
+{
+  "sample_id": 10709,
+  "video_id": "zQwjcfl8JwU",
+  "question": "how to bathe with a leg cast",
+  "segment_start": "00:09",
+  "segment_end": "01:17",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the leg cast securely in a plastic bag.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Carefully get into the bathtub while keeping the cast outside.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Drape the shower curtain over the leg with the cast to keep it dry.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Use your arms and uninjured leg to leverage yourself out of the tub.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:17"
+    }
+  ],
+  "video_length": 98
+}

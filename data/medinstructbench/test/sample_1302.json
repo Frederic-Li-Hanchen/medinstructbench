@@ -1,0 +1,27 @@
+{
+  "sample_id": 1302,
+  "question": "How to walk with a crutch?",
+  "video_id": "lw0yREGwbQ0",
+  "segment_start": "07:21",
+  "segment_end": "08:23",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Use a mobility aid such as a crutch, cane, or walker if bearing weight on the sprained ankle is painful.",
+      "step_caption_start": "07:21",
+      "step_caption_end": "07:49"
+    },
+    {
+      "step_caption": "Hold a single crutch in the arm opposite the sprained ankle.",
+      "step_caption_start": "07:49",
+      "step_caption_end": "08:05"
+    },
+    {
+      "step_caption": "Walk by moving the crutch and the injured foot forward together so weight goes through both at the same time.",
+      "step_caption_start": "08:05",
+      "step_caption_end": "08:23"
+    }
+  ],
+  "video_length": 778
+}

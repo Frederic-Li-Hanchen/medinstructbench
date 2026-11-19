@@ -1,0 +1,35 @@
+{
+  "sample_id": 58285,
+  "video_id": "76g_tNWMhCE",
+  "question": "how to perform a breast examination?",
+  "segment_start": "00:14",
+  "segment_end": "01:28",
+  "steps_list": [
+    {
+      "step_caption": "Introduce yourself, confirm patient details, explain the examination, and gain consent.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Expose the patient and visually inspect the breasts for asymmetry, swelling, masses, skin changes, and nipple changes.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Instruct the patient to put her hands on her hips and press down to contract the pectoralis major muscle.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Instruct the patient to put her hands behind her head and push her elbows back.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Instruct the patient to lean forward.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:28"
+    }
+  ],
+  "video_length": 339
+}

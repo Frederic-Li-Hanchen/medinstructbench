@@ -1,0 +1,22 @@
+{
+  "sample_id": 1009,
+  "question": "How to massage the heel with ice for heel pain relief?",
+  "video_id": "JVeNUGCXDV0",
+  "segment_start": "12:10",
+  "segment_end": "12:58",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Roll the sole of the foot slowly over a frozen water bottle from heel to toes with light pressure to ice-massage the heel.",
+      "step_caption_start": "12:10",
+      "step_caption_end": "12:48"
+    },
+    {
+      "step_caption": "Angle the foot to roll the inner and outer sides of the sole over the bottle.",
+      "step_caption_start": "12:48",
+      "step_caption_end": "12:58"
+    }
+  ],
+  "video_length": 789
+}

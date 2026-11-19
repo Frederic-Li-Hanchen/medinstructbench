@@ -1,0 +1,22 @@
+{
+  "sample_id": 2830,
+  "question": "How to do a kind of side planks exercise that kicks on lateral hip muscles?",
+  "video_id": "CWRWeoaqi8k",
+  "segment_start": "03:11",
+  "segment_end": "03:40",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your right side with your right elbow under your right shoulder, right knee bent, and left leg straight.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Engage the lateral hip and core muscles to lift your hips toward the ceiling into a modified side plank, keeping a straight line from nose to knees, and hold.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:40"
+    }
+  ],
+  "video_length": 422
+}

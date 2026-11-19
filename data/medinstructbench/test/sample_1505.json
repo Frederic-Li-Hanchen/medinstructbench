@@ -1,0 +1,32 @@
+{
+  "sample_id": 1505,
+  "question": "How to identify if you may have leg numbness from spinal stenosis and spondylolisthesis?",
+  "video_id": "_-h1KxHfzho",
+  "segment_start": "07:42",
+  "segment_end": "08:50",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Check whether pain radiates down the leg and eases when you bend or lean forward, as when leaning on a shopping cart while walking.",
+      "step_caption_start": "07:42",
+      "step_caption_end": "08:15"
+    },
+    {
+      "step_caption": "Squat down to open up the spine and take pressure off the nerve.",
+      "step_caption_start": "08:15",
+      "step_caption_end": "08:23"
+    },
+    {
+      "step_caption": "Sit down and note whether leg symptoms are relieved immediately after walking.",
+      "step_caption_start": "08:23",
+      "step_caption_end": "08:33"
+    },
+    {
+      "step_caption": "Place one foot up on a stool and lean forward to relieve symptoms.",
+      "step_caption_start": "08:33",
+      "step_caption_end": "08:50"
+    }
+  ],
+  "video_length": 633
+}

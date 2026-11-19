@@ -1,0 +1,27 @@
+{
+  "sample_id": 910,
+  "question": "How can relieve leg pain using a roller? ",
+  "video_id": "qfh-MFCpWHw",
+  "segment_start": "09:45",
+  "segment_end": "10:40",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back with a roller under your sacrum and your knees bent towards your chest.",
+      "step_caption_start": "09:45",
+      "step_caption_end": "09:48"
+    },
+    {
+      "step_caption": "Place a firm six-inch roll under the sacrum, below the belt line, with feet flat.",
+      "step_caption_start": "09:48",
+      "step_caption_end": "09:53"
+    },
+    {
+      "step_caption": "Lift both legs with knees bent and rest on the roll for several minutes.",
+      "step_caption_start": "09:53",
+      "step_caption_end": "10:40"
+    }
+  ],
+  "video_length": 763
+}

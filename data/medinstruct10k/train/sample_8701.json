@@ -1,0 +1,25 @@
+{
+  "sample_id": 8701,
+  "video_id": "ZJlhZkmJqwA",
+  "question": "how to clean and rinse your contact lenses?",
+  "segment_start": "00:11",
+  "segment_end": "00:22",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands and keep your fingernails short.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Work over a clean, flat surface.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:17"
+    },
+    {
+      "step_caption": "Use saline solution to rinse your lenses.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:22"
+    }
+  ],
+  "video_length": 254
+}

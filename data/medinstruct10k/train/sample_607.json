@@ -1,0 +1,30 @@
+{
+  "sample_id": 607,
+  "video_id": "9x_iyZ28g_s",
+  "question": "how to perform disclusion time reduction (DTR) therapy for TMJ pain",
+  "segment_start": "01:32",
+  "segment_end": "02:06",
+  "steps_list": [
+    {
+      "step_caption": "Analyze the patient's bite and muscle forces using computerized objective data.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Make ultra-precise alterations to the patient's bite based on the data.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Continuously cross-check the bite alterations with the objective computerized data.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Evaluate the patient's bite and jaw muscle comfort after the procedure.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:06"
+    }
+  ],
+  "video_length": 213
+}

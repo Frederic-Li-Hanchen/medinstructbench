@@ -1,0 +1,27 @@
+{
+  "sample_id": 2243,
+  "question": "How to perform the Mulligan wrist technique for wrist pain relief?",
+  "video_id": "cOcRxCzVzYA",
+  "segment_start": "08:26",
+  "segment_end": "09:18",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Rest the forearm on a foam pad.",
+      "step_caption_start": "08:26",
+      "step_caption_end": "08:32"
+    },
+    {
+      "step_caption": "Push the carpal bones in one direction with the other hand's thumb while the fingers apply a counterforce in the opposite direction.",
+      "step_caption_start": "08:32",
+      "step_caption_end": "08:48"
+    },
+    {
+      "step_caption": "Actively flex and extend the wrist while maintaining the glide, stopping if it hurts.",
+      "step_caption_start": "08:48",
+      "step_caption_end": "09:18"
+    }
+  ],
+  "video_length": 615
+}

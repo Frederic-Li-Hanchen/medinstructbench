@@ -1,0 +1,25 @@
+{
+  "sample_id": 65890,
+  "video_id": "Vc4cwiQE1RI",
+  "question": "how to remove wax from the ear?",
+  "segment_start": "00:19",
+  "segment_end": "02:16",
+  "steps_list": [
+    {
+      "step_caption": "Inspect the narrow ear canal.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Remove the wax with a jobson horn.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Remove the wax in the top left corner.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "02:16"
+    }
+  ],
+  "video_length": 139
+}

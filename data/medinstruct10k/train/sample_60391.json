@@ -1,0 +1,35 @@
+{
+  "sample_id": 60391,
+  "video_id": "Z4li6d5rjnQ",
+  "question": "how to perform first aid to restore breathing?",
+  "segment_start": "00:00",
+  "segment_end": "00:55",
+  "steps_list": [
+    {
+      "step_caption": "Kneel beside the casualty, raise their near arm, and straighten it out above their head.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:16"
+    },
+    {
+      "step_caption": "Adjust the casualty's legs so they are together and straight.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Place one hand on the back of the casualty's head and neck, grasp under their arm with your free hand, and pull steadily toward yourself.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Roll the casualty as a single unit onto their back and place their arms at their sides.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Kneel at the level of the casualty's shoulders, place one hand on their forehead, and apply firm backward pressure to open the airway.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:55"
+    }
+  ],
+  "video_length": 182
+}

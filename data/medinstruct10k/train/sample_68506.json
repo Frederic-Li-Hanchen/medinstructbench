@@ -1,0 +1,25 @@
+{
+  "sample_id": 68506,
+  "video_id": "pNcQf-aDNP0",
+  "question": "how to put contact lenses in the eye?",
+  "segment_start": "00:36",
+  "segment_end": "01:00",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands with soap and water.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Pick up one of the lenses and moisturize it with some contact lens wetting solution.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Hold the lens on the tip of your index finger.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:00"
+    }
+  ],
+  "video_length": 144
+}

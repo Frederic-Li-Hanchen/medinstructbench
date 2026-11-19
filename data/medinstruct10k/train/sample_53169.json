@@ -1,0 +1,30 @@
+{
+  "sample_id": 53169,
+  "video_id": "42ULjmcc-E4",
+  "question": "how to apply a one-handed tourniquet?",
+  "segment_start": "04:00",
+  "segment_end": "05:18",
+  "steps_list": [
+    {
+      "step_caption": "Spin the windlass and secure the time stamp.",
+      "step_caption_start": "04:00",
+      "step_caption_end": "04:10"
+    },
+    {
+      "step_caption": "Apply the tourniquet to an upper extremity by routing the strap through the buckle and pulling it tight.",
+      "step_caption_start": "04:10",
+      "step_caption_end": "04:36"
+    },
+    {
+      "step_caption": "Turn the windlass until the bleeding stops and secure the time stamp.",
+      "step_caption_start": "04:36",
+      "step_caption_end": "04:44"
+    },
+    {
+      "step_caption": "Fold the strap over itself for storage, ensuring it is ready for one-handed application.",
+      "step_caption_start": "04:44",
+      "step_caption_end": "05:18"
+    }
+  ],
+  "video_length": 439
+}

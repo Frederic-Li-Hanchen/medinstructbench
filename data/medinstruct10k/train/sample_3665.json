@@ -1,0 +1,25 @@
+{
+  "sample_id": 3665,
+  "video_id": "JYLUrzT9nm0",
+  "question": "how to clean a contact lens case?",
+  "segment_start": "00:12",
+  "segment_end": "00:27",
+  "steps_list": [
+    {
+      "step_caption": "Show the contact lens case.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Wash your hands.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Dry your hands with a paper towel.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:27"
+    }
+  ],
+  "video_length": 211
+}

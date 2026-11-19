@@ -1,0 +1,22 @@
+{
+  "sample_id": 813,
+  "question": "How to perform abdominal thrust in Heimlich maneuver?",
+  "video_id": "3o9EznOPZrE",
+  "segment_start": "01:10",
+  "segment_end": "01:15",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Place your fist just above the person's navel and grasp it with your other hand.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Give five quick inward and upward abdominal thrusts.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:15"
+    }
+  ],
+  "video_length": 121
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 65543,
+  "video_id": "mn-dUSB6G8o",
+  "question": "how to prepare a nasal rinse solution",
+  "segment_start": "01:30",
+  "segment_end": "03:52",
+  "steps_list": [
+    {
+      "step_caption": "Fill the nasal rinse bottle with warm water.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Add the appropriate amount of salt to the bottle.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Add the liquid nasal rinse mix to the bottle.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "03:16"
+    },
+    {
+      "step_caption": "Secure the cap and shake the bottle to mix the solution.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:52"
+    }
+  ],
+  "video_length": 318
+}

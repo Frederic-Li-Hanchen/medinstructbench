@@ -1,0 +1,35 @@
+{
+  "sample_id": 12945,
+  "video_id": "EWFNJdQixTg",
+  "question": "how to give a medication by gravity?",
+  "segment_start": "05:40",
+  "segment_end": "07:55",
+  "steps_list": [
+    {
+      "step_caption": "Monitor the patient's fluid intake and draw 30 milliliters of water into a syringe.",
+      "step_caption_start": "05:40",
+      "step_caption_end": "06:18"
+    },
+    {
+      "step_caption": "Connect the syringe to the tube, open the stopcock to flush with water, and close the stopcock.",
+      "step_caption_start": "06:18",
+      "step_caption_end": "06:31"
+    },
+    {
+      "step_caption": "Remove the plunger from the syringe, attach the syringe barrel to the tube, and hold them securely.",
+      "step_caption_start": "06:31",
+      "step_caption_end": "07:18"
+    },
+    {
+      "step_caption": "Pour the medication into the syringe barrel, let it flow by gravity, and close the stopcock.",
+      "step_caption_start": "07:18",
+      "step_caption_end": "07:32"
+    },
+    {
+      "step_caption": "Pour water into the syringe for a final flush, using smaller flushes between multiple medications.",
+      "step_caption_start": "07:32",
+      "step_caption_end": "07:55"
+    }
+  ],
+  "video_length": 541
+}

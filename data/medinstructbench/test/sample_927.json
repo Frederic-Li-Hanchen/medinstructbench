@@ -1,0 +1,32 @@
+{
+  "sample_id": 927,
+  "question": "How to treat a stiff neck by performing neck rolls while sitting?",
+  "video_id": "WNW1qzf4qbk",
+  "segment_start": "04:20",
+  "segment_end": "05:05",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Slowly rotate your head to one side while seated, then return to center.",
+      "step_caption_start": "04:20",
+      "step_caption_end": "04:36"
+    },
+    {
+      "step_caption": "Rotate your head to the other side, then return to center without pushing into pain.",
+      "step_caption_start": "04:36",
+      "step_caption_end": "04:42"
+    },
+    {
+      "step_caption": "Sit tall by lifting the crown of your head instead of slumping forward.",
+      "step_caption_start": "04:42",
+      "step_caption_end": "04:51"
+    },
+    {
+      "step_caption": "Rotate your head to one side again while sitting tall, then return to center.",
+      "step_caption_start": "04:51",
+      "step_caption_end": "05:05"
+    }
+  ],
+  "video_length": 430
+}

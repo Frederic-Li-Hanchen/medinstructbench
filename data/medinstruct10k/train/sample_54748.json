@@ -1,0 +1,30 @@
+{
+  "sample_id": 54748,
+  "video_id": "apoS5TE85Ts",
+  "question": "how to self-catheterize?",
+  "segment_start": "02:41",
+  "segment_end": "04:06",
+  "steps_list": [
+    {
+      "step_caption": "Point the catheter end up.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Wash your hands and perineum, and take deep cleansing breaths.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Hold the catheter.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "04:00"
+    },
+    {
+      "step_caption": "Lubricate the catheter with a water-based lubricant.",
+      "step_caption_start": "04:00",
+      "step_caption_end": "04:06"
+    }
+  ],
+  "video_length": 443
+}

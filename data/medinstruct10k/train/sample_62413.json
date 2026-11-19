@@ -1,0 +1,25 @@
+{
+  "sample_id": 62413,
+  "video_id": "RwO5JJ66VZA",
+  "question": "how to use an automated external defibrillator (AED)",
+  "segment_start": "08:29",
+  "segment_end": "09:08",
+  "steps_list": [
+    {
+      "step_caption": "Ensure everyone stands clear of the patient when a shock is advised.",
+      "step_caption_start": "08:29",
+      "step_caption_end": "08:38"
+    },
+    {
+      "step_caption": "Press the shock button to deliver the defibrillation shock.",
+      "step_caption_start": "08:38",
+      "step_caption_end": "08:47"
+    },
+    {
+      "step_caption": "Familiarize yourself with different models of AEDs and their similar operating features.",
+      "step_caption_start": "08:47",
+      "step_caption_end": "09:08"
+    }
+  ],
+  "video_length": 1067
+}

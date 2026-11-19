@@ -1,0 +1,35 @@
+{
+  "sample_id": 26012,
+  "video_id": "1Ef_zlW8nGc",
+  "question": "how to measure the crutches height?",
+  "segment_start": "00:19",
+  "segment_end": "02:11",
+  "steps_list": [
+    {
+      "step_caption": "Calculate the crutch height by subtracting 16 inches from the patient's height or multiplying it by 77%.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Adjust the crutch length using the height markers listed on the crutches.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Position the sitting patient by abducting both arms and flexing one elbow to 90 degrees.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Measure the distance from the fingertips of the straight arm to the elbow of the flexed arm.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Measure the distance from the axilla to six to eight inches lateral to the heel for a standing patient.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:11"
+    }
+  ],
+  "video_length": 266
+}

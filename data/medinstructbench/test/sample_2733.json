@@ -1,0 +1,42 @@
+{
+  "sample_id": 2733,
+  "question": "How do i apply pressure dressing with a bracket on my leg?",
+  "video_id": "0dr5yuoBOF4",
+  "segment_start": "03:57",
+  "segment_end": "04:30",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the dressing pad of the Israeli bandage over the wound on the leg.",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:00"
+    },
+    {
+      "step_caption": "Wrap the bandage around the leg over the pad.",
+      "step_caption_start": "04:00",
+      "step_caption_end": "04:02"
+    },
+    {
+      "step_caption": "Thread the bandage through the pressure bracket on the pad.",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:07"
+    },
+    {
+      "step_caption": "Pull the bandage back in the opposite direction against the bracket to apply pressure over the wound.",
+      "step_caption_start": "04:07",
+      "step_caption_end": "04:11"
+    },
+    {
+      "step_caption": "Continue wrapping the bandage around the leg, pulling for additional pressure.",
+      "step_caption_start": "04:11",
+      "step_caption_end": "04:23"
+    },
+    {
+      "step_caption": "Secure the bandage end by clipping it into the last wrapped strand.",
+      "step_caption_start": "04:23",
+      "step_caption_end": "04:30"
+    }
+  ],
+  "video_length": 376
+}

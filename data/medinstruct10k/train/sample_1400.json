@@ -1,0 +1,20 @@
+{
+  "sample_id": 1400,
+  "video_id": "nh2q3ZJcY7w",
+  "question": "how to remove stitches from a scar manually",
+  "segment_start": "01:01",
+  "segment_end": "01:43",
+  "steps_list": [
+    {
+      "step_caption": "Use your fingernails to gently press and squeeze along the scar line to locate and extract the stitches.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Count the extracted stitches on a piece of paper to verify that all of them have been successfully removed.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:43"
+    }
+  ],
+  "video_length": 101
+}

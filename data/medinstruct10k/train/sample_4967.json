@@ -1,0 +1,30 @@
+{
+  "sample_id": 4967,
+  "video_id": "JSC79hBbAuU",
+  "question": "how to apply a bandage to a fingertip using a cross-wrap technique",
+  "segment_start": "01:07",
+  "segment_end": "01:56",
+  "steps_list": [
+    {
+      "step_caption": "Peel the protective backing off both sides of the bandage.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Place the center pad of the bandage over the injured fingertip.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Wrap the top two adhesive sections diagonally across the finger to form a cross.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Wrap the remaining bottom sections straight around the finger.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "01:56"
+    }
+  ],
+  "video_length": 190
+}

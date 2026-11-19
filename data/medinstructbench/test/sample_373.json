@@ -1,0 +1,27 @@
+{
+  "sample_id": 373,
+  "question": "How to treat patellofemoral pain by performing squats with a band?",
+  "video_id": "mRHrV5BQZrk",
+  "segment_start": "10:09",
+  "segment_end": "11:01",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Place a resistance band around both thighs just above the knees.",
+      "step_caption_start": "10:09",
+      "step_caption_end": "10:19"
+    },
+    {
+      "step_caption": "Sit on a stool and hold your knees pushed outward against the band.",
+      "step_caption_start": "10:19",
+      "step_caption_end": "10:25"
+    },
+    {
+      "step_caption": "Perform repeated squats down to the ball and back up while pushing the knees out against the band, keeping them in line.",
+      "step_caption_start": "10:25",
+      "step_caption_end": "11:01"
+    }
+  ],
+  "video_length": 674
+}

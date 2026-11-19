@@ -1,0 +1,25 @@
+{
+  "sample_id": 16010,
+  "video_id": "tPWhsDp8gRY",
+  "question": "how to measure shoulder range of motion using a goniometer",
+  "segment_start": "00:49",
+  "segment_end": "01:15",
+  "steps_list": [
+    {
+      "step_caption": "Keep the stationary arm of the goniometer aligned with the starting point.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Move the movable arm of the goniometer to align with the patient's humerus.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Read the measurement on the goniometer.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:15"
+    }
+  ],
+  "video_length": 99
+}

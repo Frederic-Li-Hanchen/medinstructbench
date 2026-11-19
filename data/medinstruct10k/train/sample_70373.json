@@ -1,0 +1,30 @@
+{
+  "sample_id": 70373,
+  "video_id": "Hmj8BfeyekA",
+  "question": "how to collect a urine specimen from a person?",
+  "segment_start": "00:02",
+  "segment_end": "01:44",
+  "steps_list": [
+    {
+      "step_caption": "Identify the patient, explain the routine urine specimen collection procedure, and provide privacy.",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Use the one-glove technique for infection control to collect the routine urine specimen and place it in a biohazard bag.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Apply appropriate PPE when entering an isolation room, identify the patient, explain the procedure, and provide privacy.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Collect the isolation urine specimen after the patient uses the call light.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 132
+}

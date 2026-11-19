@@ -1,0 +1,30 @@
+{
+  "sample_id": 4697,
+  "video_id": "yIaZINPvEQk",
+  "question": "how to use a pediatric sinus rinse kit for nasal irrigation?",
+  "segment_start": "00:23",
+  "segment_end": "00:56",
+  "steps_list": [
+    {
+      "step_caption": "Take a salt packet.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Pour the salt packet into the sinus rinse bottle.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Add warm water to the bottle.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Position the bottle at your nose and squeeze to rinse.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:56"
+    }
+  ],
+  "video_length": 62
+}

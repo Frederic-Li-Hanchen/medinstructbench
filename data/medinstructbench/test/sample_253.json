@@ -1,0 +1,27 @@
+{
+  "sample_id": 253,
+  "question": "How to perform chin tucks while lying down to relieve pain from a pinched nerve?",
+  "video_id": "q5SsM9PWWYc",
+  "segment_start": "05:45",
+  "segment_end": "06:14",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie down on your back on the table with your knees bent.",
+      "step_caption_start": "05:45",
+      "step_caption_end": "05:56"
+    },
+    {
+      "step_caption": "Tuck your chin straight down toward your throat and into the table without lifting your head, holding for about five seconds.",
+      "step_caption_start": "05:56",
+      "step_caption_end": "06:10"
+    },
+    {
+      "step_caption": "Release the chin tuck and get back up off the table.",
+      "step_caption_start": "06:10",
+      "step_caption_end": "06:14"
+    }
+  ],
+  "video_length": 797
+}

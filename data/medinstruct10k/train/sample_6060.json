@@ -1,0 +1,25 @@
+{
+  "sample_id": 6060,
+  "video_id": "E_KCtQyblh0",
+  "question": "how to treat head lice with the addex lice treatment system?",
+  "segment_start": "00:58",
+  "segment_end": "01:27",
+  "steps_list": [
+    {
+      "step_caption": "Inspect the live lice specimens.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Apply the lice and nit shampoo to the specimens.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Swirl the jar to simulate a soaking application.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:27"
+    }
+  ],
+  "video_length": 203
+}

@@ -1,0 +1,32 @@
+{
+  "sample_id": 135,
+  "question": "How to stretch the calf muscles to prevent arthritis?",
+  "video_id": "P9AstEWm3vo",
+  "segment_start": "01:23",
+  "segment_end": "02:21",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit on the mat with one leg straight out in front of you and the other knee bent to begin the calf stretch.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Reach forward and touch your big toe with your hand, holding for 30 counts and repeating 3 times on each leg.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Loop a theraband, belt or rolled bedsheet around the sole of your foot.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Pull the band to draw your foot toward you, hold for 30 seconds, then release.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:21"
+    }
+  ],
+  "video_length": 627
+}

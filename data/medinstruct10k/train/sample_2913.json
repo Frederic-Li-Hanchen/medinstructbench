@@ -1,0 +1,30 @@
+{
+  "sample_id": 2913,
+  "video_id": "yCIhu_MLdJs",
+  "question": "how to make a tourniquet?",
+  "segment_start": "01:37",
+  "segment_end": "05:22",
+  "steps_list": [
+    {
+      "step_caption": "Use a belt to make a tourniquet.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Make a tourniquet using a sock and a stick.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Make a tourniquet with a t-shirt and a stick.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "04:01"
+    },
+    {
+      "step_caption": "Create a tourniquet using duct tape and a stick.",
+      "step_caption_start": "04:01",
+      "step_caption_end": "05:22"
+    }
+  ],
+  "video_length": 438
+}

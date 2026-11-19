@@ -1,0 +1,30 @@
+{
+  "sample_id": 13219,
+  "video_id": "cm3w8gj43Z8",
+  "question": "how to irrigate and pack a dental extraction socket?",
+  "segment_start": "03:35",
+  "segment_end": "05:24",
+  "steps_list": [
+    {
+      "step_caption": "Irrigate the socket with a syringe",
+      "step_caption_start": "03:35",
+      "step_caption_end": "04:02"
+    },
+    {
+      "step_caption": "Wet a piece of gauze with warm water",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:29"
+    },
+    {
+      "step_caption": "Pack the wet gauze into the socket using tweezers",
+      "step_caption_start": "04:29",
+      "step_caption_end": "05:04"
+    },
+    {
+      "step_caption": "Bite down on the gauze and spit out excess water",
+      "step_caption_start": "05:04",
+      "step_caption_end": "05:24"
+    }
+  ],
+  "video_length": 375
+}

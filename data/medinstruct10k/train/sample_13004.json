@@ -1,0 +1,35 @@
+{
+  "sample_id": 13004,
+  "video_id": "IHoE-jdZUqc",
+  "question": "how to replace a gastrostomy tube (G-tube) button",
+  "segment_start": "01:28",
+  "segment_end": "03:20",
+  "steps_list": [
+    {
+      "step_caption": "Use a syringe to extract the water from the balloon port and deflate the old G-tube button.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Hold a gauze pad near the stoma and pull the old G-tube button straight out.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Retrieve the new G-tube button and wipe the stoma area clean with a gauze pad.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Insert the new, lubricated G-tube button directly into the stoma.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Inject sterile water into the balloon port using a syringe to inflate the new G-tube button's balloon.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "03:20"
+    }
+  ],
+  "video_length": 226
+}

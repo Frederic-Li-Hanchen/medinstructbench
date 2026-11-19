@@ -1,0 +1,20 @@
+{
+  "sample_id": 20270,
+  "video_id": "lWh-Uo99dhs",
+  "question": "how to use a bag to ventilate a child?",
+  "segment_start": "05:05",
+  "segment_end": "05:23",
+  "steps_list": [
+    {
+      "step_caption": "Place the mask over the face and hold it securely.",
+      "step_caption_start": "05:05",
+      "step_caption_end": "05:10"
+    },
+    {
+      "step_caption": "Squeeze the bag to ventilate the child.",
+      "step_caption_start": "05:10",
+      "step_caption_end": "05:23"
+    }
+  ],
+  "video_length": 588
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 53602,
+  "video_id": "QIv7uItt2ZA",
+  "question": "how to clean the hearing aid?",
+  "segment_start": "01:40",
+  "segment_end": "02:44",
+  "steps_list": [
+    {
+      "step_caption": "Brush around the receiver using a cleaning tool.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Use a wax loop to gently pick out any leftover debris.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Brush the microphones located at the back of the hearing aid.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:44"
+    }
+  ],
+  "video_length": 165
+}

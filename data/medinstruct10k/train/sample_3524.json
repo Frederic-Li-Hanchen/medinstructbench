@@ -1,0 +1,30 @@
+{
+  "sample_id": 3524,
+  "video_id": "gpp9OqeTnWw",
+  "question": "how to apply topical balm for muscle pain",
+  "segment_start": "00:12",
+  "segment_end": "00:50",
+  "steps_list": [
+    {
+      "step_caption": "Open the can of balm.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Scrape off a pea-sized amount using the back of a thumbnail.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Put the balm on the painful area and rub it in.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Close the can of balm.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:50"
+    }
+  ],
+  "video_length": 51
+}

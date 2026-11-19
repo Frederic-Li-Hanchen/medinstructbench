@@ -1,0 +1,45 @@
+{
+  "sample_id": 56714,
+  "video_id": "zVJdeg51-CA",
+  "question": "how to use a nebulizer?",
+  "segment_start": "00:47",
+  "segment_end": "03:51",
+  "steps_list": [
+    {
+      "step_caption": "Connect the tubing to the nebulizer machine and the medication cup.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Put the prescribed medication into the nebulizer cup.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Inhale the medication through the mouthpiece with slow, deep breaths.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Attach corrugated tubing to the T-piece to collect medication between breaths.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Hold your thumb over the mouthpiece to direct the mist if treating a child who refuses the mouthpiece.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Disassemble the nebulizer parts, paying special attention to the small hole in the cone.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Wash the disassembled parts in warm soapy water, rinse well, and let them air dry.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:51"
+    }
+  ],
+  "video_length": 253
+}

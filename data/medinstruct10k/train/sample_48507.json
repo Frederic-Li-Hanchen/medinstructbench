@@ -1,0 +1,25 @@
+{
+  "sample_id": 48507,
+  "video_id": "i75MYCbEjvQ",
+  "question": "how to make ozonated olive oil",
+  "segment_start": "08:45",
+  "segment_end": "09:38",
+  "steps_list": [
+    {
+      "step_caption": "Pour olive oil into a bowl.",
+      "step_caption_start": "08:45",
+      "step_caption_end": "09:19"
+    },
+    {
+      "step_caption": "Place the ozone stone into the olive oil.",
+      "step_caption_start": "09:19",
+      "step_caption_end": "09:24"
+    },
+    {
+      "step_caption": "Turn on the machine to bubble ozone gas through the oil.",
+      "step_caption_start": "09:24",
+      "step_caption_end": "09:38"
+    }
+  ],
+  "video_length": 674
+}

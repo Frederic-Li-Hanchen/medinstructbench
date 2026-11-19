@@ -1,0 +1,22 @@
+{
+  "sample_id": 456,
+  "question": "How to perform forward skips exercise to recover from ACL reconstruction surgery?  ",
+  "video_id": "ZWu9MSC6WMw",
+  "segment_start": "01:05",
+  "segment_end": "01:24",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Perform forward skips over about 20 yards, up and back.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Perform backward skips over the same distance.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:24"
+    }
+  ],
+  "video_length": 782
+}

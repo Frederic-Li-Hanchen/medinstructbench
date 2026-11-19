@@ -1,0 +1,35 @@
+{
+  "sample_id": 55460,
+  "video_id": "y81aJ81ln5Q",
+  "question": "how to apply a tourniquet?",
+  "segment_start": "00:23",
+  "segment_end": "02:16",
+  "steps_list": [
+    {
+      "step_caption": "Slide the injured extremity through the loop of the self-adhering band, pull the free running end tight, and securely fasten it back on itself.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Twist the windlass until the bleeding stops.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Lock the windlass in place with the clip.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Ensure the distal pulse is no longer palpable.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Secure the strap and note the time on the strap.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "02:16"
+    }
+  ],
+  "video_length": 156
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 71036,
+  "video_id": "0oHGivpnAEE",
+  "question": "how to perform two-person cpr",
+  "segment_start": "07:18",
+  "segment_end": "07:33",
+  "steps_list": [
+    {
+      "step_caption": "Provide rescue breathing to the victim.",
+      "step_caption_start": "07:18",
+      "step_caption_end": "07:22"
+    },
+    {
+      "step_caption": "Take positions for chest compressions and rescue breathing.",
+      "step_caption_start": "07:22",
+      "step_caption_end": "07:29"
+    },
+    {
+      "step_caption": "Perform chest compressions while the other rescuer provides breaths.",
+      "step_caption_start": "07:29",
+      "step_caption_end": "07:33"
+    }
+  ],
+  "video_length": 587
+}

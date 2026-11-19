@@ -1,0 +1,27 @@
+{
+  "sample_id": 1571,
+  "question": "How to tell if you have shoulder impingement rather than a frozen shoulder?",
+  "video_id": "aOcVz5rFlcY",
+  "segment_start": "02:44",
+  "segment_end": "03:03",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Raise the arm overhead to check whether the movement is painful and limited.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Raise the arm out to the side to check for pain.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "With the elbow bent at the side, rotate the forearm outward to check for pain.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "03:03"
+    }
+  ],
+  "video_length": 372
+}

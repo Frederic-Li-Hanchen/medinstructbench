@@ -1,0 +1,25 @@
+{
+  "sample_id": 70934,
+  "video_id": "nLNZPK0H2as",
+  "question": "how to clean dental retainers using mouthwash",
+  "segment_start": "01:11",
+  "segment_end": "02:16",
+  "steps_list": [
+    {
+      "step_caption": "Place your retainers in a cup.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Pour mouthwash into the cup to submerge the retainers.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Let the retainers soak in the mouthwash.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:16"
+    }
+  ],
+  "video_length": 625
+}

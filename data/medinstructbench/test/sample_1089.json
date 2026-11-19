@@ -1,0 +1,27 @@
+{
+  "sample_id": 1089,
+  "question": "How to treat a stiff neck by splaying and massaging the neck area?",
+  "video_id": "oM36CrMj7QE",
+  "segment_start": "03:29",
+  "segment_end": "04:31",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place your fingertips on the back of the neck just below the occiput and find the neck muscles.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Splay the neck muscles by pulling the fingers apart.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "04:08"
+    },
+    {
+      "step_caption": "Massage the neck muscles with small circles, spending more time on the tender side.",
+      "step_caption_start": "04:08",
+      "step_caption_end": "04:31"
+    }
+  ],
+  "video_length": 742
+}

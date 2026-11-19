@@ -1,0 +1,20 @@
+{
+  "sample_id": 65675,
+  "video_id": "7X-mOkiMS0A",
+  "question": "how to go up stairs using crutches and a handrail",
+  "segment_start": "02:44",
+  "segment_end": "02:56",
+  "steps_list": [
+    {
+      "step_caption": "Hold both crutches under the arm away from the railing, push through your hands, and step up with your uninjured leg.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Bring the crutches and your injured leg up to the step.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "02:56"
+    }
+  ],
+  "video_length": 245
+}

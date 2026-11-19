@@ -1,0 +1,30 @@
+{
+  "sample_id": 58862,
+  "video_id": "_VThotpGq7g",
+  "question": "how to use a water flosser?",
+  "segment_start": "00:39",
+  "segment_end": "01:01",
+  "steps_list": [
+    {
+      "step_caption": "Remember to keep a 90 degree angle and shoot water along the gum line.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Fill the reservoir with warm water.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Select the tip you want to use.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Select the power setting.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:01"
+    }
+  ],
+  "video_length": 90
+}

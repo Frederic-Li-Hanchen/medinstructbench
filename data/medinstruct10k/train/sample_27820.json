@@ -1,0 +1,35 @@
+{
+  "sample_id": 27820,
+  "video_id": "vLexJN6hjLA",
+  "question": "how to ventilate with a face-mask?",
+  "segment_start": "00:01",
+  "segment_end": "01:07",
+  "steps_list": [
+    {
+      "step_caption": "Position yourself at the victim's side.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:10"
+    },
+    {
+      "step_caption": "Place the mask on the victim's face using your index finger and thumb to form a C-shape along the edge of the mask.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Use the thumb of your other hand to press along the bottom edge of the mask.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Lift the jaw with the remaining fingers to perform a head-tilt chin-lift and open the airway.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Give two breaths, delivering air over one second to make the victim's chest rise.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:07"
+    }
+  ],
+  "video_length": 69
+}

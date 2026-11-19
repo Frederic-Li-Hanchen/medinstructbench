@@ -1,0 +1,30 @@
+{
+  "sample_id": 1212,
+  "video_id": "GCBTqFG2_LA",
+  "question": "how to use a leg compression machine?",
+  "segment_start": "04:07",
+  "segment_end": "04:57",
+  "steps_list": [
+    {
+      "step_caption": "Place the compression sleeve onto the leg and velcro it on.",
+      "step_caption_start": "04:07",
+      "step_caption_end": "04:27"
+    },
+    {
+      "step_caption": "Hook the tube to the machine and turn it on.",
+      "step_caption_start": "04:27",
+      "step_caption_end": "04:35"
+    },
+    {
+      "step_caption": "Allow the machine to compress and release the leg.",
+      "step_caption_start": "04:35",
+      "step_caption_end": "04:46"
+    },
+    {
+      "step_caption": "Check the pedal pulse for proper circulation.",
+      "step_caption_start": "04:46",
+      "step_caption_end": "04:57"
+    }
+  ],
+  "video_length": 335
+}

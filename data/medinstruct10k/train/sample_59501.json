@@ -1,0 +1,30 @@
+{
+  "sample_id": 59501,
+  "video_id": "e_jAxzl7XRU",
+  "question": "how to treat a medial tibial stress syndrome with functional tape?",
+  "segment_start": "00:00",
+  "segment_end": "02:58",
+  "steps_list": [
+    {
+      "step_caption": "Identify the area of pain on the lower leg.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Stretch the tissue by bringing the foot into dorsiflexion.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Apply the first strip of tape with minimal stretch along the lower leg.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Apply the second strip of tape with maximum stretch across the pain area.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "02:58"
+    }
+  ],
+  "video_length": 178
+}

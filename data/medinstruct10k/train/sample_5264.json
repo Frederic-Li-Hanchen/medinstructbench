@@ -1,0 +1,25 @@
+{
+  "sample_id": 5264,
+  "video_id": "HvaU7W635to",
+  "question": "how to drape a bandage over a wound?",
+  "segment_start": "08:30",
+  "segment_end": "09:18",
+  "steps_list": [
+    {
+      "step_caption": "Take the bandage out of its packaging.",
+      "step_caption_start": "08:30",
+      "step_caption_end": "08:45"
+    },
+    {
+      "step_caption": "Drape the bandage over the wound.",
+      "step_caption_start": "08:45",
+      "step_caption_end": "09:02"
+    },
+    {
+      "step_caption": "Push down on the edges to secure it.",
+      "step_caption_start": "09:02",
+      "step_caption_end": "09:18"
+    }
+  ],
+  "video_length": 890
+}

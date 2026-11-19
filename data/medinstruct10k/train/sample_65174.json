@@ -1,0 +1,25 @@
+{
+  "sample_id": 65174,
+  "video_id": "yIaZINPvEQk",
+  "question": "how to perform a nasal irrigation using a sinus rinse kit?",
+  "segment_start": "00:00",
+  "segment_end": "00:56",
+  "steps_list": [
+    {
+      "step_caption": "Empty a salt packet into the squeeze bottle.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Fill the bottle with warm water.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Place the nozzle against your nostril and squeeze the bottle to release the solution.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:56"
+    }
+  ],
+  "video_length": 62
+}

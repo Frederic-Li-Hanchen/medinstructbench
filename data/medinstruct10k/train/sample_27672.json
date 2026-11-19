@@ -1,0 +1,35 @@
+{
+  "sample_id": 27672,
+  "video_id": "O2z_In1o6go",
+  "question": "how to perform CPR on an adult",
+  "segment_start": "00:23",
+  "segment_end": "01:01",
+  "steps_list": [
+    {
+      "step_caption": "Check for normal breathing",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Give two breaths",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Remove clothes from the front of the chest",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Give two more breaths",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:01"
+    }
+  ],
+  "video_length": 160
+}

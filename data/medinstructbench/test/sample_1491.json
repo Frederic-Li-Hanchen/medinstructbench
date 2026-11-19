@@ -1,0 +1,27 @@
+{
+  "sample_id": 1491,
+  "question": "How to identify proper arch supports to place in shoes?",
+  "video_id": "1srWgkde48w",
+  "segment_start": "01:25",
+  "segment_end": "02:49",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Use a tight-fitting arch support in your athletic shoes to transfer pressure off the forefoot nerves.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Look up the recommended arch supports under Self Care, numb or tingling feet, on the website.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Use a custom orthotic that conforms tightly to the arch if over-the-counter supports are not enough.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:49"
+    }
+  ],
+  "video_length": 211
+}

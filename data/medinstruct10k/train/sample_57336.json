@@ -1,0 +1,25 @@
+{
+  "sample_id": 57336,
+  "video_id": "kS4rbIPg-2A",
+  "question": "how to prepare a colloidal oatmeal bath",
+  "segment_start": "00:12",
+  "segment_end": "00:39",
+  "steps_list": [
+    {
+      "step_caption": "Grind oats in a food processor or blender.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Test the ground oats in a cup of warm water.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Sprinkle the oats into a tub of warm water.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:39"
+    }
+  ],
+  "video_length": 64
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 69799,
+  "video_id": "01zs8673HyY",
+  "question": "how to treat a high temperature?",
+  "segment_start": "00:11",
+  "segment_end": "00:48",
+  "steps_list": [
+    {
+      "step_caption": "Get plenty of rest",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Drink a lot of water",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Take a lukewarm bath",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:48"
+    }
+  ],
+  "video_length": 122
+}

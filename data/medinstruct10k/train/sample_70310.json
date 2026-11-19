@@ -1,0 +1,35 @@
+{
+  "sample_id": 70310,
+  "video_id": "eD8wUxiwi5c",
+  "question": "how to clean and maintain the hearing aid?",
+  "segment_start": "00:23",
+  "segment_end": "03:22",
+  "steps_list": [
+    {
+      "step_caption": "Insert the battery into the hearing aid.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Familiarize yourself with the push button.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Check the dome for wax daily.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Clean the tubing using the cleaning wire.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Replace the tubing and domes as needed.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "03:22"
+    }
+  ],
+  "video_length": 204
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 44049,
+  "video_id": "R9L6Vlknl20",
+  "question": "how to administer an insulin pen injection?",
+  "segment_start": "13:34",
+  "segment_end": "14:38",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the skin area to receive an injection.",
+      "step_caption_start": "13:34",
+      "step_caption_end": "13:54"
+    },
+    {
+      "step_caption": "Wipe the area in a circle starting from the middle and going outward.",
+      "step_caption_start": "13:54",
+      "step_caption_end": "14:02"
+    },
+    {
+      "step_caption": "Ask the child to pinch the skin where the shot will be administered.",
+      "step_caption_start": "14:02",
+      "step_caption_end": "14:17"
+    },
+    {
+      "step_caption": "Inject the insulin into the pinched skin and count to five.",
+      "step_caption_start": "14:17",
+      "step_caption_end": "14:26"
+    },
+    {
+      "step_caption": "Pull the needle out and wipe the area.",
+      "step_caption_start": "14:26",
+      "step_caption_end": "14:38"
+    }
+  ],
+  "video_length": 901
+}

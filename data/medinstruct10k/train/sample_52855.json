@@ -1,0 +1,30 @@
+{
+  "sample_id": 52855,
+  "video_id": "V_SEfgm6uZU",
+  "question": "how to tape the foot to prevent over pronation?",
+  "segment_start": "00:04",
+  "segment_end": "03:54",
+  "steps_list": [
+    {
+      "step_caption": "Measure and cut three strips of tape",
+      "step_caption_start": "00:04",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Apply the three strips of tape to the foot",
+      "step_caption_start": "01:14",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Apply cross strips of tape to the foot",
+      "step_caption_start": "02:12",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Apply locking tape over the foot to secure the other pieces of tape",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:54"
+    }
+  ],
+  "video_length": 233
+}

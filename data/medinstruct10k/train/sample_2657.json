@@ -1,0 +1,25 @@
+{
+  "sample_id": 2657,
+  "video_id": "RFncdUfaJNg",
+  "question": "how to identify if you have a vein, artery, or tendon?",
+  "segment_start": "02:24",
+  "segment_end": "02:57",
+  "steps_list": [
+    {
+      "step_caption": "Place two fingers of your non-dominant hand on one side of the patient's arm and palpate across by pushing in and down to perform a first sweep.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Pass through the arm again to identify if it is a vein, artery, or tendon, and choose your selection site.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Release the tourniquet.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "02:57"
+    }
+  ],
+  "video_length": 187
+}

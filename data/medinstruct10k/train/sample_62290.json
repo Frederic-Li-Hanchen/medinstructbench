@@ -1,0 +1,40 @@
+{
+  "sample_id": 62290,
+  "video_id": "GzF4jUWktL8",
+  "question": "how to take a rectal temperature?",
+  "segment_start": "01:43",
+  "segment_end": "03:06",
+  "steps_list": [
+    {
+      "step_caption": "Lay your baby face down across your lap.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Turn on a digital thermometer.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Apply a small amount of lubricant to the tip of the thermometer.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Insert the thermometer into the rectum and hold the baby's buttocks together.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Wait for the thermometer to beep.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "02:57"
+    },
+    {
+      "step_caption": "Remove the thermometer and read the temperature.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:06"
+    }
+  ],
+  "video_length": 237
+}

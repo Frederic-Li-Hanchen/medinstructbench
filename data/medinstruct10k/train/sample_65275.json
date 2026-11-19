@@ -1,0 +1,20 @@
+{
+  "sample_id": 65275,
+  "video_id": "7kv3YZNpo8Q",
+  "question": "how to perform cpr with an ambu bag?",
+  "segment_start": "00:00",
+  "segment_end": "00:37",
+  "steps_list": [
+    {
+      "step_caption": "Stabilize the victim's head between your knees and identify the Ambu bag's face mask and balloon-shaped bag.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Place the pointed end of the face mask over the victim's nose and the rounded end over the chin.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:37"
+    }
+  ],
+  "video_length": 66
+}

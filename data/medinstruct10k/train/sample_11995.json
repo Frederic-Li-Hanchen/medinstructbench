@@ -1,0 +1,20 @@
+{
+  "sample_id": 11995,
+  "video_id": "RwO5JJ66VZA",
+  "question": "how to use an automated external defibrillator",
+  "segment_start": "06:14",
+  "segment_end": "06:25",
+  "steps_list": [
+    {
+      "step_caption": "Ensure everyone is standing clear of the patient while the machine analyzes.",
+      "step_caption_start": "06:14",
+      "step_caption_end": "06:20"
+    },
+    {
+      "step_caption": "Get ready to press the shock button once the defibrillator advises a shock.",
+      "step_caption_start": "06:20",
+      "step_caption_end": "06:25"
+    }
+  ],
+  "video_length": 1067
+}

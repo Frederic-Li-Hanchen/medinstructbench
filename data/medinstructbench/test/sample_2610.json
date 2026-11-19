@@ -1,0 +1,37 @@
+{
+  "sample_id": 2610,
+  "question": "How one can stretch the right piriformis muscle while seating to reduce sciatica nerve pain?",
+  "video_id": "R_GXQ77a9pU",
+  "segment_start": "01:36",
+  "segment_end": "02:41",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Keep the right ankle crossed over the left knee and let the right knee drop down.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Lean forward to stretch the right buttock.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Use the right elbow to push the right knee down.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Lean forward into the stretch while pushing the right knee down.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Rotate the trunk to the right, bringing the left shoulder forward, and hold for about 10 seconds.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:41"
+    }
+  ],
+  "video_length": 370
+}

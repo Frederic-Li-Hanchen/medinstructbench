@@ -1,0 +1,22 @@
+{
+  "sample_id": 3060,
+  "question": "How to open the locked jaw by using a cork?",
+  "video_id": "SH-zKg26KCE",
+  "segment_start": "06:06",
+  "segment_end": "06:24",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Place the wine cork between your front teeth the short way, as far as you can open.",
+      "step_caption_start": "06:06",
+      "step_caption_end": "06:14"
+    },
+    {
+      "step_caption": "Gently roll the cork back and forth, side to side and front to back, letting the jaw muscles relax.",
+      "step_caption_start": "06:14",
+      "step_caption_end": "06:24"
+    }
+  ],
+  "video_length": 465
+}

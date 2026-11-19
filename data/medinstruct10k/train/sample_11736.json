@@ -1,0 +1,25 @@
+{
+  "sample_id": 11736,
+  "video_id": "ISgmfutvdco",
+  "question": "How to use an AED when a shock is advised",
+  "segment_start": "03:55",
+  "segment_end": "04:20",
+  "steps_list": [
+    {
+      "step_caption": "Stop CPR when the AED instructs you to do so.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:01"
+    },
+    {
+      "step_caption": "Wait for the AED to analyze the patient's rhythm, making sure not to touch the patient.",
+      "step_caption_start": "04:01",
+      "step_caption_end": "04:14"
+    },
+    {
+      "step_caption": "Wait for the AED to charge and prepare to push the flashing button to deliver the shock.",
+      "step_caption_start": "04:14",
+      "step_caption_end": "04:20"
+    }
+  ],
+  "video_length": 308
+}

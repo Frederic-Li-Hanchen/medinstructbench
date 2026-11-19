@@ -1,0 +1,35 @@
+{
+  "sample_id": 27982,
+  "video_id": "zne8MRuhwxI",
+  "question": "how to clean the hearing aid?",
+  "segment_start": "00:25",
+  "segment_end": "01:22",
+  "steps_list": [
+    {
+      "step_caption": "Fill a small container with warm water.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Add mild soap to the water and mix.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Ensure your hands are dry before handling the hearing aid.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Detach the ear mold from the hearing aid.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Rinse the ear mold in the soapy water.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:22"
+    }
+  ],
+  "video_length": 164
+}

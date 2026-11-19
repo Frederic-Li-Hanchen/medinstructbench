@@ -1,0 +1,20 @@
+{
+  "sample_id": 60399,
+  "video_id": "wGoHiesVm5o",
+  "question": "how to prepare for a foley catheter insertion?",
+  "segment_start": "01:21",
+  "segment_end": "01:57",
+  "steps_list": [
+    {
+      "step_caption": "Gather supplies.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Ask the patient if they have any allergies.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:57"
+    }
+  ],
+  "video_length": 905
+}

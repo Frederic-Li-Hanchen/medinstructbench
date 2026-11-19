@@ -1,0 +1,40 @@
+{
+  "sample_id": 21900,
+  "video_id": "PNknmaFa6ts",
+  "question": "how to administer an injection using a medication pen?",
+  "segment_start": "00:20",
+  "segment_end": "01:29",
+  "steps_list": [
+    {
+      "step_caption": "Peel the paper backing off the needle packaging.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Screw the needle securely onto the medication pen cartridge.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Remove the outer plastic cap from the needle.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Turn the dial on the pen to set the required dose and assemble the pen.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Remove the inner green cap to expose the needle.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Pinch the skin on the patient's arm, insert the needle, push the button to inject, hold for five seconds, and remove the needle.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:29"
+    }
+  ],
+  "video_length": 88
+}

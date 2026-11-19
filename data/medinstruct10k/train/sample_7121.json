@@ -1,0 +1,25 @@
+{
+  "sample_id": 7121,
+  "video_id": "FArgvKvvqGU",
+  "question": "how to use a nebulizer properly?",
+  "segment_start": "00:17",
+  "segment_end": "01:10",
+  "steps_list": [
+    {
+      "step_caption": "Attach the reservoir tube to the nebulizer mouthpiece.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Squeeze the medication into the nebulizer cup.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Avoid opening the entire cup to pour the medication.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:10"
+    }
+  ],
+  "video_length": 806
+}

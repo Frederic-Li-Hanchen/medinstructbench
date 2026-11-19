@@ -1,0 +1,30 @@
+{
+  "sample_id": 12511,
+  "video_id": "OMqWRlxo1oQ",
+  "question": "how to examine the brain for signs of a stroke?",
+  "segment_start": "00:55",
+  "segment_end": "01:42",
+  "steps_list": [
+    {
+      "step_caption": "Examine the surface of the brain and the membranes covering it",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Examine the patterns on the surface of the brain",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Feel the brain for any softening",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Examine the blood vessels at the base of the brain",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:42"
+    }
+  ],
+  "video_length": 427
+}

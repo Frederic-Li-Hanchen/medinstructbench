@@ -1,0 +1,20 @@
+{
+  "sample_id": 24188,
+  "video_id": "at7BK38ujAE",
+  "question": "how to verify patient identity and allergy status",
+  "segment_start": "01:31",
+  "segment_end": "01:43",
+  "steps_list": [
+    {
+      "step_caption": "Check the patient's identity",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Check the patient's allergies",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:43"
+    }
+  ],
+  "video_length": 680
+}

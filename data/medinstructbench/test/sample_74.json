@@ -1,0 +1,32 @@
+{
+  "sample_id": 74,
+  "question": "How can one assess themselves by raising their legs if the slipped disc causing back pain?",
+  "video_id": "CnT2rJb7aZo",
+  "segment_start": "02:44",
+  "segment_end": "03:26",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back with your legs straight.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Have a partner raise your straight painful leg and note any lower back, buttock or hamstring pain.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Pull your toes towards your nose with the leg raised to see if the pain worsens.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Bring your chin to your chest to see if the pain worsens.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:26"
+    }
+  ],
+  "video_length": 260
+}

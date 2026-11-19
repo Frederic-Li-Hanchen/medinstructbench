@@ -1,0 +1,30 @@
+{
+  "sample_id": 54611,
+  "video_id": "ZUF7tpkVAIY",
+  "question": "how to measure joint range of motion for the shoulder, hip, and wrist using a goniometer?",
+  "segment_start": "00:50",
+  "segment_end": "02:01",
+  "steps_list": [
+    {
+      "step_caption": "Measure the hyperextension of the shoulder joint.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Measure the flexion of the hip joint.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Measure the hyperextension of the hip joint.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Measure the flexion, hyperextension, radial, and ulnar deviation of the wrist joint.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:01"
+    }
+  ],
+  "video_length": 132
+}

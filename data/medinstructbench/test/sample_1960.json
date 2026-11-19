@@ -1,0 +1,42 @@
+{
+  "sample_id": 1960,
+  "question": "How to stretch the chest with a wall to fix rounded shoulders?",
+  "video_id": "_HK_Kf-4wxU",
+  "segment_start": "04:36",
+  "segment_end": "05:45",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the palm of one hand flat on the wall at shoulder height.",
+      "step_caption_start": "04:36",
+      "step_caption_end": "04:54"
+    },
+    {
+      "step_caption": "Lean the body forward and away from the wall until you feel a stretch in the chest.",
+      "step_caption_start": "04:54",
+      "step_caption_end": "05:10"
+    },
+    {
+      "step_caption": "Turn the head to look away from the hand to deepen the stretch.",
+      "step_caption_start": "05:10",
+      "step_caption_end": "05:21"
+    },
+    {
+      "step_caption": "Switch sides and place the other palm flat on the wall.",
+      "step_caption_start": "05:21",
+      "step_caption_end": "05:26"
+    },
+    {
+      "step_caption": "Lean forward on a diagonal until you feel the stretch in the chest.",
+      "step_caption_start": "05:26",
+      "step_caption_end": "05:34"
+    },
+    {
+      "step_caption": "Turn the head away from the hand to deepen the stretch.",
+      "step_caption_start": "05:34",
+      "step_caption_end": "05:45"
+    }
+  ],
+  "video_length": 630
+}

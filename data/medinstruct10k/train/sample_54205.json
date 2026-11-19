@@ -1,0 +1,35 @@
+{
+  "sample_id": 54205,
+  "video_id": "qWdRVA6AfOs",
+  "question": "how to measure trunk rotation using a goniometer?",
+  "segment_start": "01:34",
+  "segment_end": "02:33",
+  "steps_list": [
+    {
+      "step_caption": "Seat the patient on a chair.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Line the fulcrum up with the middle of the head.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Line up the movable arm through the acromions.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Line up the stationary arm with an imaginary line through the ASIS.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Ask the patient to cross their arms over their chest.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:33"
+    }
+  ],
+  "video_length": 242
+}

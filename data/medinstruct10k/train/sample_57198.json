@@ -1,0 +1,40 @@
+{
+  "sample_id": 57198,
+  "video_id": "GAOCDMbDvRQ",
+  "question": "how to wash, rinse and clean instruments before sterilizing them?",
+  "segment_start": "00:51",
+  "segment_end": "03:45",
+  "steps_list": [
+    {
+      "step_caption": "Don personal protective equipment (PPE) to prevent fluid exposure.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Wash and rinse instruments manually in the sink to remove any hidden debris.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Apply disinfectant and manually rinse any items that cannot be processed in the automated washer.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Group instrument cases together and label baskets with tags to ensure complete sets are maintained.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Load the organized cart into the automated washer for thorough cleaning.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Retrieve the clean instruments from the washer and begin assembling the sets for sterilization.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:45"
+    }
+  ],
+  "video_length": 733
+}

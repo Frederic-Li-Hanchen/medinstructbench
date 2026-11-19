@@ -1,0 +1,25 @@
+{
+  "sample_id": 61571,
+  "video_id": "OaUzTNdrGpE",
+  "question": "how to check for breathing and a carotid pulse",
+  "segment_start": "00:17",
+  "segment_end": "01:03",
+  "steps_list": [
+    {
+      "step_caption": "Tilt the head back to open the airway.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Check for breathing.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Check the carotid pulse.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "01:03"
+    }
+  ],
+  "video_length": 70
+}

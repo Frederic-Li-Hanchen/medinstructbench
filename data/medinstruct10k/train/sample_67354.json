@@ -1,0 +1,35 @@
+{
+  "sample_id": 67354,
+  "video_id": "vp3DoSZRmgc",
+  "question": "how to apply tape on the lateral side of the knee?",
+  "segment_start": "02:29",
+  "segment_end": "04:05",
+  "steps_list": [
+    {
+      "step_caption": "Tear off a piece of tape.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Apply the tape on the lateral side of the knee and lock down the position.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Apply a fine-tuner tape to adjust the position of the patella.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Rotate the tape to change the position of the tape on the knee.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:54"
+    },
+    {
+      "step_caption": "Apply a fixing tape over the brown tape on the knee.",
+      "step_caption_start": "03:54",
+      "step_caption_end": "04:05"
+    }
+  ],
+  "video_length": 244
+}

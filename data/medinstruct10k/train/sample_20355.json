@@ -1,0 +1,30 @@
+{
+  "sample_id": 20355,
+  "video_id": "avYRvVHAvfM",
+  "question": "how to perform cpr on a baby?",
+  "segment_start": "00:32",
+  "segment_end": "01:57",
+  "steps_list": [
+    {
+      "step_caption": "Lay the baby on a firm surface and open their airway.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Give the baby 5 initial rescue breaths.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Use 2 fingers to give the baby 30 chest compressions.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Continue with cycles of 30 chest compressions and 2 rescue breaths.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:57"
+    }
+  ],
+  "video_length": 184
+}

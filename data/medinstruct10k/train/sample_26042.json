@@ -1,0 +1,25 @@
+{
+  "sample_id": 26042,
+  "video_id": "EMU254Cllls",
+  "question": "how to test the stability of an assistive walking cane",
+  "segment_start": "03:20",
+  "segment_end": "03:39",
+  "steps_list": [
+    {
+      "step_caption": "Hold the cane with one hand",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Lean your weight onto the cane",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:35"
+    },
+    {
+      "step_caption": "Stop leaning and assess the cane's support",
+      "step_caption_start": "03:35",
+      "step_caption_end": "03:39"
+    }
+  ],
+  "video_length": 440
+}

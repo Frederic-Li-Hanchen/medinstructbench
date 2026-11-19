@@ -1,0 +1,80 @@
+{
+  "sample_id": 61041,
+  "video_id": "S60aOwgztv0",
+  "question": "how to measure wrist extension using a goniometer?",
+  "segment_start": "07:03",
+  "segment_end": "09:53",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient seated with the elbow flexed to 90 degrees and ask them to hold a pencil to prepare for measuring forearm pronation.",
+      "step_caption_start": "07:03",
+      "step_caption_end": "07:23"
+    },
+    {
+      "step_caption": "Place the goniometer axis over the third proximal phalanx, aligning the stationary arm perpendicular to the floor and the movable arm parallel to the pencil.",
+      "step_caption_start": "07:23",
+      "step_caption_end": "07:35"
+    },
+    {
+      "step_caption": "Instruct the patient to turn their palm toward the floor, then measure and record the ending pronation position.",
+      "step_caption_start": "07:35",
+      "step_caption_end": "07:48"
+    },
+    {
+      "step_caption": "Position the patient's forearm in a neutral position resting on a table to begin measuring wrist flexion.",
+      "step_caption_start": "07:48",
+      "step_caption_end": "07:56"
+    },
+    {
+      "step_caption": "Place the goniometer axis distal to the radial styloid process, aligning the arms parallel to the long bones of the forearm and the second metacarpal.",
+      "step_caption_start": "07:56",
+      "step_caption_end": "08:11"
+    },
+    {
+      "step_caption": "Ask the patient to move their hand toward their body, then measure and record the wrist flexion.",
+      "step_caption_start": "08:11",
+      "step_caption_end": "08:24"
+    },
+    {
+      "step_caption": "Position the patient's forearm in a neutral resting position on the table to prepare for measuring wrist extension.",
+      "step_caption_start": "08:24",
+      "step_caption_end": "08:31"
+    },
+    {
+      "step_caption": "Align the goniometer with the axis distal to the radial styloid process and the arms parallel to the forearm and second metacarpal.",
+      "step_caption_start": "08:31",
+      "step_caption_end": "08:46"
+    },
+    {
+      "step_caption": "Instruct the patient to move their hand away from their body, then measure and record the wrist extension.",
+      "step_caption_start": "08:46",
+      "step_caption_end": "08:59"
+    },
+    {
+      "step_caption": "Position the patient's forearm pronated on the table to begin measuring ulnar deviation.",
+      "step_caption_start": "08:59",
+      "step_caption_end": "09:06"
+    },
+    {
+      "step_caption": "Place the goniometer axis on the dorsal wrist joint, aligning the arms with the forearm midline and third metacarpal.",
+      "step_caption_start": "09:06",
+      "step_caption_end": "09:21"
+    },
+    {
+      "step_caption": "Ask the patient to move their hand toward the little finger, then measure and record the ulnar deviation.",
+      "step_caption_start": "09:21",
+      "step_caption_end": "09:32"
+    },
+    {
+      "step_caption": "Position the patient with the forearm fully pronated on the table to prepare for measuring radial deviation.",
+      "step_caption_start": "09:32",
+      "step_caption_end": "09:40"
+    },
+    {
+      "step_caption": "Align the goniometer axis on the dorsal wrist joint in line with the base of the third metacarpal and align the stationary arm along the midline of the forearm.",
+      "step_caption_start": "09:40",
+      "step_caption_end": "09:53"
+    }
+  ],
+  "video_length": 786
+}

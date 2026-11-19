@@ -1,0 +1,30 @@
+{
+  "sample_id": 6184,
+  "video_id": "4XcqFHLfOAU",
+  "question": "how to inspect the ear canal using an otoscope",
+  "segment_start": "02:47",
+  "segment_end": "03:16",
+  "steps_list": [
+    {
+      "step_caption": "Examine the extracted earwax",
+      "step_caption_start": "02:47",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Inspect the ear canal with a standard otoscope",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:03"
+    },
+    {
+      "step_caption": "Insert a digital otoscope into the ear canal",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:09"
+    },
+    {
+      "step_caption": "Observe the ear canal and eardrum using the digital otoscope view",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:16"
+    }
+  ],
+  "video_length": 256
+}

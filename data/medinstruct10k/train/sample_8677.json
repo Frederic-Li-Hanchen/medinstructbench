@@ -1,0 +1,25 @@
+{
+  "sample_id": 8677,
+  "video_id": "Dc-fIYxnSRo",
+  "question": "how to prepare and check a contact lens for insertion",
+  "segment_start": "00:56",
+  "segment_end": "02:18",
+  "steps_list": [
+    {
+      "step_caption": "Open the contact lens packet.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Remove the contact lens, place it on your fingertip, and inspect its shape.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Rinse the lens with solution and position it on your fingertip for insertion.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:18"
+    }
+  ],
+  "video_length": 289
+}

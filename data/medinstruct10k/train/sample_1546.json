@@ -1,0 +1,30 @@
+{
+  "sample_id": 1546,
+  "video_id": "UAuHVKnXhjI",
+  "question": "how to treat a child with a bee sting?",
+  "segment_start": "00:01",
+  "segment_end": "01:38",
+  "steps_list": [
+    {
+      "step_caption": "Inspect the sting site and avoid pinching the stinger",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Wipe the sting site clean with a moist cloth",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Apply a baking soda paste to the sting site",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Apply a cold compress and consider pain medication if needed",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:38"
+    }
+  ],
+  "video_length": 132
+}

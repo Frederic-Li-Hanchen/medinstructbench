@@ -1,0 +1,20 @@
+{
+  "sample_id": 28504,
+  "video_id": "vllaT2_LDdk",
+  "question": "how to measure blood pressure using a manual cuff and stethoscope?",
+  "segment_start": "03:05",
+  "segment_end": "03:17",
+  "steps_list": [
+    {
+      "step_caption": "Determine the systolic and diastolic blood pressure readings.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Remove the stethoscope from your ears.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:17"
+    }
+  ],
+  "video_length": 267
+}

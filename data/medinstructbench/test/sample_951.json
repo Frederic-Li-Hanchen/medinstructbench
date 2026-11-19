@@ -1,0 +1,42 @@
+{
+  "sample_id": 951,
+  "question": "How to do a massage to relieve neck pain?",
+  "video_id": "31O1RiYYWsk",
+  "segment_start": "06:19",
+  "segment_end": "07:47",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the right hand around the suboccipital muscles at the base of the skull.",
+      "step_caption_start": "06:19",
+      "step_caption_end": "06:25"
+    },
+    {
+      "step_caption": "Bring the left fingertips to meet the right fingertips and press firmly into the neck.",
+      "step_caption_start": "06:25",
+      "step_caption_end": "06:32"
+    },
+    {
+      "step_caption": "Pull the hands apart repeatedly, moving the right hand up the scalp and the left hand down the neck, then bringing them back together.",
+      "step_caption_start": "06:32",
+      "step_caption_end": "07:04"
+    },
+    {
+      "step_caption": "Switch sides and place the left hand over the suboccipital muscles at the base of the skull.",
+      "step_caption_start": "07:04",
+      "step_caption_end": "07:08"
+    },
+    {
+      "step_caption": "Bring the right fingertips to meet the left fingertips and press firmly into the neck.",
+      "step_caption_start": "07:08",
+      "step_caption_end": "07:13"
+    },
+    {
+      "step_caption": "Pull the hands apart repeatedly along the scalp and neck on this side.",
+      "step_caption_start": "07:13",
+      "step_caption_end": "07:47"
+    }
+  ],
+  "video_length": 655
+}

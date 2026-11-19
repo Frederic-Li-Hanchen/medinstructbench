@@ -1,0 +1,25 @@
+{
+  "sample_id": 4786,
+  "video_id": "0X38iKWQXTs",
+  "question": "how to drain the sinus using a saline solution?",
+  "segment_start": "04:26",
+  "segment_end": "04:55",
+  "steps_list": [
+    {
+      "step_caption": "Hold the device to your nose and wait for a steady stream to drip out the other nostril.",
+      "step_caption_start": "04:26",
+      "step_caption_end": "04:40"
+    },
+    {
+      "step_caption": "Breathe through your mouth and move your head as needed to let the sinus fill up.",
+      "step_caption_start": "04:40",
+      "step_caption_end": "04:52"
+    },
+    {
+      "step_caption": "Remove the device from your nose and set it down.",
+      "step_caption_start": "04:52",
+      "step_caption_end": "04:55"
+    }
+  ],
+  "video_length": 512
+}

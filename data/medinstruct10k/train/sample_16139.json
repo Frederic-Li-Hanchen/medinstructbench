@@ -1,0 +1,25 @@
+{
+  "sample_id": 16139,
+  "video_id": "yzFa-A5oZ6g",
+  "question": "how to assess the active range of motion for the metacarpal phalangeal joint",
+  "segment_start": "00:22",
+  "segment_end": "00:45",
+  "steps_list": [
+    {
+      "step_caption": "Ask the patient to flex the metacarpophalangeal joint",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Place the axis of the goniometer at the metacarpophalangeal joint",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Align the stationary arm of the goniometer along the dorsal midline of the metacarpal",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:45"
+    }
+  ],
+  "video_length": 318
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 12193,
+  "video_id": "20x9k4cTdjY",
+  "question": "how to use an automated external defibrillator?",
+  "segment_start": "03:21",
+  "segment_end": "03:46",
+  "steps_list": [
+    {
+      "step_caption": "Deliver the shock when advised",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Remove the green square package from the lid of the AED",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Tear open the green package and remove the CPR device",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:43"
+    },
+    {
+      "step_caption": "Place the CPR device on the center of the patient's chest",
+      "step_caption_start": "03:43",
+      "step_caption_end": "03:46"
+    }
+  ],
+  "video_length": 288
+}

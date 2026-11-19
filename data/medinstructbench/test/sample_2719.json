@@ -1,0 +1,22 @@
+{
+  "sample_id": 2719,
+  "question": "How to examine the submental lymph nodes?",
+  "video_id": "_N89T_Yqu68",
+  "segment_start": "00:58",
+  "segment_end": "01:47",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Palpate the submental lymph nodes with both hands, applying direct pressure underneath the chin.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Palpate the submandibular lymph nodes along the length of the jaw bilaterally with the fingers.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:47"
+    }
+  ],
+  "video_length": 173
+}

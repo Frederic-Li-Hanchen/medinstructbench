@@ -1,0 +1,20 @@
+{
+  "sample_id": 54073,
+  "video_id": "HimO1Ix8FrM",
+  "question": "how to treat a knee injury with ice and compression?",
+  "segment_start": "00:33",
+  "segment_end": "01:15",
+  "steps_list": [
+    {
+      "step_caption": "Rest the injured knee and apply an ice pack to it.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Wrap a towel around the ice pack to apply compression to the knee.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:15"
+    }
+  ],
+  "video_length": 98
+}

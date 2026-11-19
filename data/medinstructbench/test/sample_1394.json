@@ -1,0 +1,22 @@
+{
+  "sample_id": 1394,
+  "question": "How to do a thumb resistance exercise to help TMJ?",
+  "video_id": "EM18snVgV_c",
+  "segment_start": "01:06",
+  "segment_end": "01:34",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Place your thumb under your jaw.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Slowly open and close your mouth against the resistance of your thumb.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:34"
+    }
+  ],
+  "video_length": 686
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 10710,
+  "video_id": "Pr4scX8U8rg",
+  "question": "how to fit an xo7 arm brace?",
+  "segment_start": "00:22",
+  "segment_end": "01:29",
+  "steps_list": [
+    {
+      "step_caption": "Loosen the brace",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Tighten the brace",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Micro-adjust the tension",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Open the release tab",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Heat the brace",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:29"
+    }
+  ],
+  "video_length": 304
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 50847,
+  "video_id": "oj8fpHXuvYU",
+  "question": "how to perform an enema?",
+  "segment_start": "03:17",
+  "segment_end": "04:18",
+  "steps_list": [
+    {
+      "step_caption": "Squeeze the hose to prevent the water from running out",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Hang the enema bag on a door handle",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Place a bucket next to you",
+      "step_caption_start": "03:37",
+      "step_caption_end": "03:47"
+    },
+    {
+      "step_caption": "Run the water into the bucket to remove air bubbles from the hose",
+      "step_caption_start": "03:47",
+      "step_caption_end": "04:18"
+    }
+  ],
+  "video_length": 799
+}

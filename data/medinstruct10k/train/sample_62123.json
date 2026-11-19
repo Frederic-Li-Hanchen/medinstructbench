@@ -1,0 +1,35 @@
+{
+  "sample_id": 62123,
+  "video_id": "IjagQ3-px-A",
+  "question": "how to apply a tourniquet?",
+  "segment_start": "02:44",
+  "segment_end": "04:04",
+  "steps_list": [
+    {
+      "step_caption": "Wrap a cloth around the arm above the wound.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Place the tourniquet above the wound and wrap it tightly.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Twist the rod to tighten the tourniquet and secure the rod in the clip.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:38"
+    },
+    {
+      "step_caption": "Write the application time on the tourniquet and mark the patient's forehead with a \"T\".",
+      "step_caption_start": "03:38",
+      "step_caption_end": "03:48"
+    },
+    {
+      "step_caption": "Check the pulse to ensure it is absent.",
+      "step_caption_start": "03:48",
+      "step_caption_end": "04:04"
+    }
+  ],
+  "video_length": 292
+}

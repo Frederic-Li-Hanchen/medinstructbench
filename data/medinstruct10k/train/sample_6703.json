@@ -1,0 +1,30 @@
+{
+  "sample_id": 6703,
+  "video_id": "__AfuXwS36I",
+  "question": "how to prepare alcoholic tinctures?",
+  "segment_start": "02:07",
+  "segment_end": "03:01",
+  "steps_list": [
+    {
+      "step_caption": "Label the tincture",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Strain the tincture",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Store the tincture away from direct sunlight",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Consume the tincture dosage",
+      "step_caption_start": "02:43",
+      "step_caption_end": "03:01"
+    }
+  ],
+  "video_length": 242
+}

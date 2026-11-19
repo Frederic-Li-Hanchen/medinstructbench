@@ -1,0 +1,45 @@
+{
+  "sample_id": 24052,
+  "video_id": "bFujuhOVY04",
+  "question": "how to inject glucagon into the body?",
+  "segment_start": "00:34",
+  "segment_end": "02:17",
+  "steps_list": [
+    {
+      "step_caption": "Open the glucagon kit.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Remove the caps from the vial and syringe, then insert the needle into the vial.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Push the liquid from the syringe into the vial.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Swirl the vial gently to mix the solution without creating air bubbles.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Insert the needle back into the vial, turn it upside down, and draw the solution back into the syringe, removing any air bubbles.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Inject the solution into the patient's arm or leg.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Roll the patient onto their side.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:17"
+    }
+  ],
+  "video_length": 172
+}

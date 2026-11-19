@@ -1,0 +1,20 @@
+{
+  "sample_id": 61554,
+  "video_id": "EW85EQOs1cc",
+  "question": "how to remove a foreign body from the eye?",
+  "segment_start": "00:21",
+  "segment_end": "01:30",
+  "steps_list": [
+    {
+      "step_caption": "Evert the upper eyelid to expose the foreign body.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Use a Q-tip to touch and remove the foreign body.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:30"
+    }
+  ],
+  "video_length": 89
+}

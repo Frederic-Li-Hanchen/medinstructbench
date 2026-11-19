@@ -1,0 +1,32 @@
+{
+  "sample_id": 2533,
+  "question": "How to apply pressure to knee to improve knee joint motion?",
+  "video_id": "F_oVq75vL1s",
+  "segment_start": "02:39",
+  "segment_end": "03:20",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Take a small towel and roll it up.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Lie down on your back.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Place the rolled towel behind the knee and bend the knee over it.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:03"
+    },
+    {
+      "step_caption": "Gently pull the shin toward you to press the knee into flexion, hold 5-10 seconds, then relax.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:20"
+    }
+  ],
+  "video_length": 386
+}

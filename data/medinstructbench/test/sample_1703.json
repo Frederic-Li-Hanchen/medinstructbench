@@ -1,0 +1,32 @@
+{
+  "sample_id": 1703,
+  "question": "How to place speed blocks in the tracks on the board?",
+  "video_id": "wZbmTHJiUgQ",
+  "segment_start": "03:26",
+  "segment_end": "03:44",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place a speed block in the track on one side of the board beside the casualty's head.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:33"
+    },
+    {
+      "step_caption": "Place the second speed block in the track on the other side of the board.",
+      "step_caption_start": "03:33",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Slide both speed blocks along the tracks with even pressure towards the casualty's head.",
+      "step_caption_start": "03:37",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "Lock the speed blocks in place snugly against the sides of the casualty's head.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "03:44"
+    }
+  ],
+  "video_length": 298
+}

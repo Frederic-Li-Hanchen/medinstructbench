@@ -1,0 +1,30 @@
+{
+  "sample_id": 65591,
+  "video_id": "OUoYy02OrvY",
+  "question": "how to apply a band-aid properly?",
+  "segment_start": "03:07",
+  "segment_end": "04:45",
+  "steps_list": [
+    {
+      "step_caption": "Take the band-aid out of its packaging.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Peel the backing off the band-aid without touching the center pad.",
+      "step_caption_start": "03:37",
+      "step_caption_end": "03:57"
+    },
+    {
+      "step_caption": "Remove one side of the backing to stick it to the skin, then pull the other side off.",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:13"
+    },
+    {
+      "step_caption": "Hold the edges of the backing and place the band-aid over the wound when applying it to someone else.",
+      "step_caption_start": "04:13",
+      "step_caption_end": "04:45"
+    }
+  ],
+  "video_length": 284
+}

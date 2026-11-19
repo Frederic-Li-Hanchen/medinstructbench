@@ -1,0 +1,45 @@
+{
+  "sample_id": 16154,
+  "video_id": "z3O3PCUWCk0",
+  "question": "how to use a hydraulic hand dynamometer?",
+  "segment_start": "00:20",
+  "segment_end": "02:11",
+  "steps_list": [
+    {
+      "step_caption": "Secure the safety strap around your wrist when using the dynamometer.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Adjust the handle position to fit your hand size by undoing and resecuring the clip.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Turn the center knob on the dial to set the red peak hold needle to zero.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Squeeze the dynamometer handles tightly to test your grip strength.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Record the measurement from the peak hold needle and reset the dial to zero.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Secure the pinch gauge using its safety strap before taking a measurement.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Press the pinch gauge button to measure pinch strength and reset the needle to zero.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "02:11"
+    }
+  ],
+  "video_length": 156
+}

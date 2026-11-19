@@ -1,0 +1,35 @@
+{
+  "sample_id": 64611,
+  "video_id": "iKLJEg9DQZs",
+  "question": "how to put on a finger splint?",
+  "segment_start": "01:37",
+  "segment_end": "05:08",
+  "steps_list": [
+    {
+      "step_caption": "Dry your hand and splint using a towel.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Dry your hand and splint using a hair dryer.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Slide the splint onto your finger.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Wrap a piece of tape around the splint.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:59"
+    },
+    {
+      "step_caption": "Cut a piece of gauze and tape to apply to your finger if the splint is too big.",
+      "step_caption_start": "03:59",
+      "step_caption_end": "05:08"
+    }
+  ],
+  "video_length": 381
+}

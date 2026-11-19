@@ -1,0 +1,25 @@
+{
+  "sample_id": 65629,
+  "video_id": "6QIxA5CrUDM",
+  "question": "how to put on a shoulder sling?",
+  "segment_start": "00:46",
+  "segment_end": "02:15",
+  "steps_list": [
+    {
+      "step_caption": "Hold the sling in position.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Wrap the sling belt around the waist.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Put the shoulder strap over your head.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:15"
+    }
+  ],
+  "video_length": 326
+}

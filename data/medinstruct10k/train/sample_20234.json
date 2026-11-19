@@ -1,0 +1,40 @@
+{
+  "sample_id": 20234,
+  "video_id": "KoduPsDdfSU",
+  "question": "how to perform adult one-rescuer CPR?",
+  "segment_start": "00:04",
+  "segment_end": "01:08",
+  "steps_list": [
+    {
+      "step_caption": "Assess the scene for safety",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:12"
+    },
+    {
+      "step_caption": "Check the victim for responsiveness",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Activate emergency medical services and call for an AED",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Perform thirty chest compressions",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Open the airway and deliver two rescue breaths",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Resume chest compressions",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:08"
+    }
+  ],
+  "video_length": 97
+}

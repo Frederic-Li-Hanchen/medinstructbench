@@ -1,0 +1,27 @@
+{
+  "sample_id": 1056,
+  "question": "How to reduce shoulder pain?",
+  "video_id": "ZE6G6xik7Sc",
+  "segment_start": "01:05",
+  "segment_end": "01:28",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the hand of the uninjured arm palm down on the table.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Relax the injured shoulder and let the arm hang down.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Rock your body weight forward and back so the relaxed arm sways gently.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:28"
+    }
+  ],
+  "video_length": 216
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 9329,
+  "video_id": "t5ug2F9vcOQ",
+  "question": "how to apply an ice pack to a sore arm to reduce swelling",
+  "segment_start": "01:07",
+  "segment_end": "01:23",
+  "steps_list": [
+    {
+      "step_caption": "Seal a plastic bag filled with ice.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Place the ice bag on the sore area.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:23"
+    }
+  ],
+  "video_length": 294
+}

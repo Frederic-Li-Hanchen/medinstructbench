@@ -1,0 +1,40 @@
+{
+  "sample_id": 50519,
+  "video_id": "c4kmQGsO058",
+  "question": "how to set up a sterile field",
+  "segment_start": "03:11",
+  "segment_end": "04:48",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the table to working height.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Prepare the workspace and supplies.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:47"
+    },
+    {
+      "step_caption": "Open the sterile drape and lay it on the table.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "03:57"
+    },
+    {
+      "step_caption": "Drop gauze and ABD pads onto the sterile field.",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:19"
+    },
+    {
+      "step_caption": "Drop Q-tips onto the sterile field.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:40"
+    },
+    {
+      "step_caption": "Prepare the sterile bowl.",
+      "step_caption_start": "04:40",
+      "step_caption_end": "04:48"
+    }
+  ],
+  "video_length": 720
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 1994,
+  "question": "How to get rid of muscle soreness using a massage gun?",
+  "video_id": "rJEMtk3aE40",
+  "segment_start": "06:50",
+  "segment_end": "08:25",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Apply the massage gun to the sore muscles, such as the quadriceps, instead of using your hands, a ball, or a foam roller.",
+      "step_caption_start": "06:50",
+      "step_caption_end": "07:33"
+    },
+    {
+      "step_caption": "Perform active recovery with low-intensity exercise of the same muscle group or a cool-down after the workout.",
+      "step_caption_start": "07:33",
+      "step_caption_end": "08:25"
+    }
+  ],
+  "video_length": 734
+}

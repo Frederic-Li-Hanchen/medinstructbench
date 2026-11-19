@@ -1,0 +1,27 @@
+{
+  "sample_id": 1831,
+  "question": "How to treat stiff shoulders with chest stretches?",
+  "video_id": "TIvREhFgho0",
+  "segment_start": "08:16",
+  "segment_end": "09:19",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Clasp your hands behind your back (or hold a towel between them) to set up the pec stretch.",
+      "step_caption_start": "08:16",
+      "step_caption_end": "08:59"
+    },
+    {
+      "step_caption": "Push your clasped hands down and away from your back.",
+      "step_caption_start": "08:59",
+      "step_caption_end": "09:04"
+    },
+    {
+      "step_caption": "Push your chest forward and hold the pec stretch for 30 seconds.",
+      "step_caption_start": "09:04",
+      "step_caption_end": "09:19"
+    }
+  ],
+  "video_length": 714
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 95,
+  "question": "How to do knee roll out for groin strain?",
+  "video_id": "YANA2VJeJRY",
+  "segment_start": "01:23",
+  "segment_end": "02:04",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Lying on your back with knees bent, slowly roll one knee out to the side while keeping the other knee in place.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Gently bring the knee back up to the starting position, repeating for about two sets of ten several times a day without pain.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "02:04"
+    }
+  ],
+  "video_length": 476
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 53190,
+  "video_id": "SsvYXEjeMvw",
+  "question": "how to perform CPR (cardiopulmonary resuscitation)",
+  "segment_start": "02:53",
+  "segment_end": "03:45",
+  "steps_list": [
+    {
+      "step_caption": "Blow twice in the mouth.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Perform chest compressions 30 times.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:45"
+    }
+  ],
+  "video_length": 375
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 72298,
+  "video_id": "IWLvRLP-tzM",
+  "question": "how to clean your sinuses with distilled water and sea salt?",
+  "segment_start": "04:35",
+  "segment_end": "06:55",
+  "steps_list": [
+    {
+      "step_caption": "Pour warm distilled water into a neti pot.",
+      "step_caption_start": "04:35",
+      "step_caption_end": "05:02"
+    },
+    {
+      "step_caption": "Add a teaspoon of sea salt to the neti pot and stir.",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:42"
+    },
+    {
+      "step_caption": "Lean over the sink and pour the solution into one nostril.",
+      "step_caption_start": "05:42",
+      "step_caption_end": "05:58"
+    },
+    {
+      "step_caption": "Switch sides and pour the solution into the other nostril.",
+      "step_caption_start": "05:58",
+      "step_caption_end": "06:17"
+    },
+    {
+      "step_caption": "Blow your nose gently into a tissue.",
+      "step_caption_start": "06:17",
+      "step_caption_end": "06:55"
+    }
+  ],
+  "video_length": 427
+}

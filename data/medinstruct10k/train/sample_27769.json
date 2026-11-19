@@ -1,0 +1,30 @@
+{
+  "sample_id": 27769,
+  "video_id": "mCvD6Bw3yG4",
+  "question": "how to check for breathing and give rescue breaths in an unconscious person",
+  "segment_start": "00:51",
+  "segment_end": "02:05",
+  "steps_list": [
+    {
+      "step_caption": "Open the patient's airway using the head-tilt, chin-lift maneuver.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Check for breathing by placing your cheek and ear next to the patient's mouth to look, listen, and feel for air.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "If the patient is not breathing, pinch their nose and give two rescue breaths.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Check the patient for signs of life, such as movement, coughing, or breathing.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:05"
+    }
+  ],
+  "video_length": 222
+}

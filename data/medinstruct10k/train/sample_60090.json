@@ -1,0 +1,35 @@
+{
+  "sample_id": 60090,
+  "video_id": "we3GK118V1c",
+  "question": "how to boil water for nasal irrigation?",
+  "segment_start": "01:13",
+  "segment_end": "01:50",
+  "steps_list": [
+    {
+      "step_caption": "Pour tap water into a clean pan.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Place the pan on the stove and bring the water to a boil.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Turn off the heat and add half a teaspoon of salt to the water.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Add half a teaspoon of baking soda and stir the mixture.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Cover the pan with a plate and let the solution cool down to body temperature.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:50"
+    }
+  ],
+  "video_length": 294
+}

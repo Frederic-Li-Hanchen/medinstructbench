@@ -1,0 +1,25 @@
+{
+  "sample_id": 44409,
+  "video_id": "WtU_xHaq_dI",
+  "question": "how to use a tea bag to treat gum disease?",
+  "segment_start": "01:47",
+  "segment_end": "02:13",
+  "steps_list": [
+    {
+      "step_caption": "Make a very strong cup of tea.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Remove the tea bag from the water.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Apply the tea bag to the infected gum.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:13"
+    }
+  ],
+  "video_length": 411
+}

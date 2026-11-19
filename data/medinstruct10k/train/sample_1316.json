@@ -1,0 +1,35 @@
+{
+  "sample_id": 1316,
+  "video_id": "d94Yhkx-jlY",
+  "question": "how to make a DIY cold pack using dish detergent",
+  "segment_start": "00:45",
+  "segment_end": "01:41",
+  "steps_list": [
+    {
+      "step_caption": "Open an empty slider storage bag.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Pour dish detergent into the bag until it is about three-quarters full.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Seal the bag completely.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Lay the bag flat in the freezer overnight.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Remove the frozen cold pack from the freezer.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:41"
+    }
+  ],
+  "video_length": 196
+}

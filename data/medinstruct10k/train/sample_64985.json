@@ -1,0 +1,55 @@
+{
+  "sample_id": 64985,
+  "video_id": "5DTaNWJLVh4",
+  "question": "how to wash cannulated instruments with an automatic multi-process washer?",
+  "segment_start": "01:00",
+  "segment_end": "03:03",
+  "steps_list": [
+    {
+      "step_caption": "Place non-cannulated instruments in the trays in the open position and push the button to start the automated wash sequence.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Fill the wash tank with 120-degree water dosed with enzymatic solution to loosen blood and debris.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Soak the cannulated instruments while directing a flow of enzymatic solution along their interior surfaces.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Flush the ports with a fresh water and air mixture to break up bioburden via ultrasonic action.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Flush the cannulated instruments with fresh water, repeating the water and air mixture process three times.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Wait for the wash tank to empty completely as the drains open.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Rinse the interior and exterior of the cannulated instruments with 196-degree fresh water.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Apply a cold water ozone spray to remove contaminants without leaving chemical deposits.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Wait for the wash cycle to complete, ensuring the instruments' cleanliness surpasses AAMI standards.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "03:03"
+    }
+  ],
+  "video_length": 185
+}

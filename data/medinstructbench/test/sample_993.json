@@ -1,0 +1,32 @@
+{
+  "sample_id": 993,
+  "question": "How to perform squats with a large yoga ball to treat osteoporosis?",
+  "video_id": "gv_0UT_bIXw",
+  "segment_start": "05:35",
+  "segment_end": "06:46",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place a large exercise ball against the wall behind your lower back.",
+      "step_caption_start": "05:35",
+      "step_caption_end": "05:55"
+    },
+    {
+      "step_caption": "Step your feet out away from the wall about shoulder-width apart.",
+      "step_caption_start": "05:55",
+      "step_caption_end": "06:00"
+    },
+    {
+      "step_caption": "Lean back into the ball and squat down, but not so far that you cannot get back up.",
+      "step_caption_start": "06:00",
+      "step_caption_end": "06:13"
+    },
+    {
+      "step_caption": "Hold a chair or cane for support and do shallow squats against the ball.",
+      "step_caption_start": "06:13",
+      "step_caption_end": "06:46"
+    }
+  ],
+  "video_length": 733
+}

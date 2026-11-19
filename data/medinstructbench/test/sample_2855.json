@@ -1,0 +1,22 @@
+{
+  "sample_id": 2855,
+  "question": "How can I do a high doorway stretch to help improve mobility in my shoulder?",
+  "video_id": "1PdyCdtkcGk",
+  "segment_start": "10:54",
+  "segment_end": "11:17",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Place both forearms up high on the doorframe.",
+      "step_caption_start": "10:54",
+      "step_caption_end": "10:57"
+    },
+    {
+      "step_caption": "Step into the doorway to stretch the front of the chest and shoulders, holding three times for 20 seconds.",
+      "step_caption_start": "10:57",
+      "step_caption_end": "11:17"
+    }
+  ],
+  "video_length": 824
+}

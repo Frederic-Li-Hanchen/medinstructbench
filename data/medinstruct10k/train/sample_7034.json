@@ -1,0 +1,45 @@
+{
+  "sample_id": 7034,
+  "video_id": "KeCLig08LEk",
+  "question": "how to use a nebulizer?",
+  "segment_start": "01:53",
+  "segment_end": "03:40",
+  "steps_list": [
+    {
+      "step_caption": "Supervise the setup and operation of the compressor nebulizer system.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Connect the plastic tubing to the compressor and the medicine cup.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Remove the top from the medicine cup and add the prescribed medicine.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Replace the top on the medicine cup and attach the mouthpiece.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Turn on the compressor to create a fine mist.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Place the mouthpiece in your mouth and take slow, deep breaths.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:27"
+    },
+    {
+      "step_caption": "Place the nebulizer in the holder and turn off the compressor.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:40"
+    }
+  ],
+  "video_length": 373
+}

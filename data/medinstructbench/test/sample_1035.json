@@ -1,0 +1,22 @@
+{
+  "sample_id": 1035,
+  "question": "How to massage with a massage gun to relieve the chest muscle pain?",
+  "video_id": "z-nSH9uhIYo",
+  "segment_start": "09:00",
+  "segment_end": "09:17",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Set the massage gun to level four with the round head attached.",
+      "step_caption_start": "09:00",
+      "step_caption_end": "09:06"
+    },
+    {
+      "step_caption": "Apply the massage gun to the chest muscle and work over it for a longer time.",
+      "step_caption_start": "09:06",
+      "step_caption_end": "09:17"
+    }
+  ],
+  "video_length": 649
+}

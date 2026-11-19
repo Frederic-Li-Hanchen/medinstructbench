@@ -1,0 +1,25 @@
+{
+  "sample_id": 54326,
+  "video_id": "Z57Ikkp-yr0",
+  "question": "how to perform mouth-to-mouth resuscitation using a hand-mask technique",
+  "segment_start": "01:16",
+  "segment_end": "02:52",
+  "steps_list": [
+    {
+      "step_caption": "Elevate the jaw and extend the neck.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Place the right hand over the chin and close the nose with the thumb and index finger.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Perform mouth-to-mouth resuscitation.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:52"
+    }
+  ],
+  "video_length": 173
+}

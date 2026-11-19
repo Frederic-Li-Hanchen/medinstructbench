@@ -1,0 +1,22 @@
+{
+  "sample_id": 457,
+  "question": "How to perform side skips exercise to recover from ACL reconstruction surgery?  ",
+  "video_id": "ZWu9MSC6WMw",
+  "segment_start": "01:26",
+  "segment_end": "01:35",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Side skip laterally across the field, leading with one side.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Side skip back in the opposite direction, leading with the other side, starting slowly and progressing in intensity.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:35"
+    }
+  ],
+  "video_length": 782
+}

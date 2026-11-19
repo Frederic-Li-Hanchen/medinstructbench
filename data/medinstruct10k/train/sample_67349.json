@@ -1,0 +1,30 @@
+{
+  "sample_id": 67349,
+  "video_id": "ftQ6Objq14E",
+  "question": "how to inject the needle directly into the skin using a sponge block?",
+  "segment_start": "01:33",
+  "segment_end": "01:55",
+  "steps_list": [
+    {
+      "step_caption": "Pick up a sponge block.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Inject the needle into the sponge block and push the button.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Wait two seconds before removing the needle.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Discard the needle.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "01:55"
+    }
+  ],
+  "video_length": 121
+}

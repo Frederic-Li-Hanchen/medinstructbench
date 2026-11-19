@@ -1,0 +1,30 @@
+{
+  "sample_id": 7022,
+  "video_id": "TrFBgzha2QQ",
+  "question": "how to use a nebulizer?",
+  "segment_start": "01:23",
+  "segment_end": "02:02",
+  "steps_list": [
+    {
+      "step_caption": "Turn the power switch to the ON position to start the nebulizer and create a mist.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Place the mouthpiece in your mouth or place a mask over your nose and mouth.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Sit upright, remain relaxed, and take slow, deep breaths through your mouth.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Turn the power switch to the OFF position if you need to pause or stop the treatment.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:02"
+    }
+  ],
+  "video_length": 217
+}

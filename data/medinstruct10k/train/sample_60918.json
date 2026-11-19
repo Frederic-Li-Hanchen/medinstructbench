@@ -1,0 +1,25 @@
+{
+  "sample_id": 60918,
+  "video_id": "SjrIit0fYgo",
+  "question": "how to perform a subcutaneous injection",
+  "segment_start": "03:49",
+  "segment_end": "04:26",
+  "steps_list": [
+    {
+      "step_caption": "Clean the skin at the injection site with an alcohol swab.",
+      "step_caption_start": "03:49",
+      "step_caption_end": "03:55"
+    },
+    {
+      "step_caption": "Pinch a fold of skin between your thumb and index finger.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:14"
+    },
+    {
+      "step_caption": "Inject the needle into the pinched skin at a 90-degree angle.",
+      "step_caption_start": "04:14",
+      "step_caption_end": "04:26"
+    }
+  ],
+  "video_length": 293
+}

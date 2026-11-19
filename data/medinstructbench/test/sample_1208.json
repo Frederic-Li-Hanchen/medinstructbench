@@ -1,0 +1,27 @@
+{
+  "sample_id": 1208,
+  "question": "How to put eye drops in your own eyes?",
+  "video_id": "e9q94usfZjk",
+  "segment_start": "02:25",
+  "segment_end": "02:48",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Rest your dominant hand holding the dropper on the back of the hand that is forming the eyelid pocket.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Point the dropper tip toward the eye without touching the eyeball or lashes.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Gently squeeze the center of the bottle to release a drop into the eyelid pocket.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "02:48"
+    }
+  ],
+  "video_length": 414
+}

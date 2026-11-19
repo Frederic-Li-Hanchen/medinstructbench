@@ -1,0 +1,30 @@
+{
+  "sample_id": 6932,
+  "video_id": "elXQXtp0shc",
+  "question": "how to use a nebulizer?",
+  "segment_start": "00:36",
+  "segment_end": "01:24",
+  "steps_list": [
+    {
+      "step_caption": "Inspect the mask and medication cup.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Unravel the connecting tube.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Connect one end of the tube to the compressor.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Connect the other end of the tube to the medication cup.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:24"
+    }
+  ],
+  "video_length": 277
+}

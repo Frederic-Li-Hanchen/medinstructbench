@@ -1,0 +1,22 @@
+{
+  "sample_id": 2244,
+  "question": "How to measure stoma using a measuring guide?",
+  "video_id": "nzUN7K6l0jY",
+  "segment_start": "01:52",
+  "segment_end": "02:07",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Measure the stoma at its base with the measuring guide, finding the opening that fits without touching the card to the skin.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Lift the measuring guide off the stoma and set it aside.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:07"
+    }
+  ],
+  "video_length": 247
+}

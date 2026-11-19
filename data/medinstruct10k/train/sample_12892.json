@@ -1,0 +1,40 @@
+{
+  "sample_id": 12892,
+  "video_id": "jQeYb5ZVq8E",
+  "question": "how to change a gastrostomy tube (G-tube) in a child",
+  "segment_start": "02:23",
+  "segment_end": "05:27",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the new G-tube and lubricating jelly.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:49"
+    },
+    {
+      "step_caption": "Use an empty syringe to draw water out of the balloon of the old G-tube.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Gently remove the old G-tube.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Apply lubricating jelly to the tip of the new G-tube.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "04:06"
+    },
+    {
+      "step_caption": "Insert the new G-tube gently into the stoma.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:52"
+    },
+    {
+      "step_caption": "Fill the balloon of the new G-tube with water using a filled syringe.",
+      "step_caption_start": "04:52",
+      "step_caption_end": "05:27"
+    }
+  ],
+  "video_length": 389
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 28419,
+  "video_id": "Ww2uUXztuRA",
+  "question": "how to measure the systolic pressure?",
+  "segment_start": "02:48",
+  "segment_end": "02:54",
+  "steps_list": [
+    {
+      "step_caption": "Record the systolic pressure at the first clear sound.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Continue deflating the cuff to measure the diastolic pressure.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "02:54"
+    }
+  ],
+  "video_length": 177
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 1224,
+  "video_id": "HimO1Ix8FrM",
+  "question": "how to treat a knee injury with ice and compression?",
+  "segment_start": "00:51",
+  "segment_end": "01:30",
+  "steps_list": [
+    {
+      "step_caption": "Apply ice to the injured knee.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Compress the ice onto the knee with a towel or bandage.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Lay back down and elevate the leg using pillows.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:30"
+    }
+  ],
+  "video_length": 98
+}

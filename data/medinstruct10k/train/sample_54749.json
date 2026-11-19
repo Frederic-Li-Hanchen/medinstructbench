@@ -1,0 +1,25 @@
+{
+  "sample_id": 54749,
+  "video_id": "CQyUQHwkqlU",
+  "question": "how to apply a cold pack to the knee for therapeutic recovery",
+  "segment_start": "03:37",
+  "segment_end": "04:54",
+  "steps_list": [
+    {
+      "step_caption": "Elevate the leg with a pillow to keep the knee straight.",
+      "step_caption_start": "03:37",
+      "step_caption_end": "04:09"
+    },
+    {
+      "step_caption": "Place a cold pack on top of the knee.",
+      "step_caption_start": "04:09",
+      "step_caption_end": "04:31"
+    },
+    {
+      "step_caption": "Place another cold pack under the knee and wrap it.",
+      "step_caption_start": "04:31",
+      "step_caption_end": "04:54"
+    }
+  ],
+  "video_length": 466
+}

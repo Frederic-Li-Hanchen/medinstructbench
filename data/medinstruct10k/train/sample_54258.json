@@ -1,0 +1,35 @@
+{
+  "sample_id": 54258,
+  "video_id": "2DJa0DX_j0I",
+  "question": "how to apply kinesiology tape for bicep pain relief?",
+  "segment_start": "00:43",
+  "segment_end": "02:20",
+  "steps_list": [
+    {
+      "step_caption": "Apply the anchor of the split tape just below the elbow without any stretch.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Extend the patient's arm backwards to stretch the bicep.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Apply the first tail of the tape with a 25% stretch up towards the top of the shoulder.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Apply the second tail of the tape with a 25% stretch towards the front of the shoulder.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Apply a smaller piece of tape horizontally across the point of pain with a 75% stretch.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "02:20"
+    }
+  ],
+  "video_length": 141
+}

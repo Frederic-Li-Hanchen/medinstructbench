@@ -1,0 +1,25 @@
+{
+  "sample_id": 27770,
+  "video_id": "mCvD6Bw3yG4",
+  "question": "how to perform chest compressions?",
+  "segment_start": "02:02",
+  "segment_end": "02:21",
+  "steps_list": [
+    {
+      "step_caption": "Locate the mid-chest, mid-nipple line for compressions",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Place one hand in the center and interlock the second hand on top",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Position yourself over the patient with your arms locked",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:21"
+    }
+  ],
+  "video_length": 222
+}

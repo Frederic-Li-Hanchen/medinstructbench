@@ -1,0 +1,32 @@
+{
+  "sample_id": 1290,
+  "question": "How to rotate the wrist with a stick for wrist pain relief?",
+  "video_id": "a-vJGH6ex_8",
+  "segment_start": "11:44",
+  "segment_end": "12:41",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Hold the stick vertically in front of you with the tip pointed toward the ceiling and the elbow straight.",
+      "step_caption_start": "11:44",
+      "step_caption_end": "11:59"
+    },
+    {
+      "step_caption": "Slowly rotate the stick inward as far as possible, then take about 10 seconds to return upright, repeating 3 to 5 times.",
+      "step_caption_start": "11:59",
+      "step_caption_end": "12:27"
+    },
+    {
+      "step_caption": "Rotate the stick outward to the other side as far as possible, then return slowly.",
+      "step_caption_start": "12:27",
+      "step_caption_end": "12:37"
+    },
+    {
+      "step_caption": "Rotate the stick inward again, alternating in and out on both sides.",
+      "step_caption_start": "12:37",
+      "step_caption_end": "12:41"
+    }
+  ],
+  "video_length": 773
+}

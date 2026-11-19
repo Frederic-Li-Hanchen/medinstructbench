@@ -1,0 +1,25 @@
+{
+  "sample_id": 7095,
+  "video_id": "CISwYfDk5q8",
+  "question": "how to use a nebulizer?",
+  "segment_start": "01:24",
+  "segment_end": "01:46",
+  "steps_list": [
+    {
+      "step_caption": "Press the power button to the on position.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Hold the nebulizer in your hand and start your treatments.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Use the groove on the handle of the nebulizer to help with treatments.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:46"
+    }
+  ],
+  "video_length": 107
+}

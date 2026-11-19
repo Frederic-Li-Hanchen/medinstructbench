@@ -1,0 +1,40 @@
+{
+  "sample_id": 11024,
+  "video_id": "Qvv-8_EqGvs",
+  "question": "how to make a heat pack from a sock?",
+  "segment_start": "00:16",
+  "segment_end": "01:34",
+  "steps_list": [
+    {
+      "step_caption": "Fill a sock with rice or another filler.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Tie the top of the sock shut.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Sew the top of the sock shut for a more permanent heat pack.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Heat the sock in the microwave.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Sew a sack out of material for a fancier heat pack.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Wrap the heat pack in a towel if it is too hot.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:34"
+    }
+  ],
+  "video_length": 230
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 11719,
+  "video_id": "iMbYD92gf9M",
+  "question": "how to test for hearing with a beep press response?",
+  "segment_start": "01:13",
+  "segment_end": "01:57",
+  "steps_list": [
+    {
+      "step_caption": "Explain the hearing test procedure.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Put on the headphones.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Press start and respond to the beeps.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Take off the headphones and review the test report.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "01:57"
+    }
+  ],
+  "video_length": 222
+}

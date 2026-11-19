@@ -1,0 +1,37 @@
+{
+  "sample_id": 1549,
+  "question": "How to lie 3/4 prone in bed when you have a spinal cord injury?",
+  "video_id": "mRiJqtOYegI",
+  "segment_start": "03:17",
+  "segment_end": "03:49",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie in the center of the bed with the head of the bed as flat as possible.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:26"
+    },
+    {
+      "step_caption": "Keep your legs straight with your knees flat.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Place a pillow lengthwise under one shoulder.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Place a second pillow along the hip and leg on the same side.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:40"
+    },
+    {
+      "step_caption": "Place your hands in a comfortable position, either by the head pillow or on the bed.",
+      "step_caption_start": "03:40",
+      "step_caption_end": "03:49"
+    }
+  ],
+  "video_length": 390
+}

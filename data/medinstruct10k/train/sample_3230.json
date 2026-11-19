@@ -1,0 +1,30 @@
+{
+  "sample_id": 3230,
+  "video_id": "GzF4jUWktL8",
+  "question": "how to use a digital thermometer?",
+  "segment_start": "02:10",
+  "segment_end": "03:06",
+  "steps_list": [
+    {
+      "step_caption": "Turn on the digital thermometer.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Put a little lubricant on the tip of the thermometer.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Insert the thermometer and squeeze the baby's buns together.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Wait for the beep, take the thermometer out, and read the number.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:06"
+    }
+  ],
+  "video_length": 237
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 1511,
+  "question": "How should you exercise muscles to increase the motion at the base of the spine?",
+  "video_id": "MAzt8pKZMyo",
+  "segment_start": "01:44",
+  "segment_end": "02:35",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Push the nose and chin as far forward as possible while keeping the shoulders completely still.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Retract the head by drawing the back of the head backward as far as possible, keeping the shoulders frozen, and repeat the motion 30 to 50 times.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:35"
+    }
+  ],
+  "video_length": 166
+}

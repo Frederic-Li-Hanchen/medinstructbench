@@ -1,0 +1,20 @@
+{
+  "sample_id": 16003,
+  "video_id": "rkluTQeC9o0",
+  "question": "how to measure the motion of the mpp joint using a goniometer",
+  "segment_start": "05:21",
+  "segment_end": "05:47",
+  "steps_list": [
+    {
+      "step_caption": "Position the subject seated with their forearm in 45 degrees of supination, wrist in neutral, and hand supported on a firm surface.",
+      "step_caption_start": "05:21",
+      "step_caption_end": "05:34"
+    },
+    {
+      "step_caption": "Align the goniometer's axis on the dorsal surface of the MP joint, the stationary bar over the thumb metacarpal, and the movable bar over the proximal phalanx.",
+      "step_caption_start": "05:34",
+      "step_caption_end": "05:47"
+    }
+  ],
+  "video_length": 506
+}

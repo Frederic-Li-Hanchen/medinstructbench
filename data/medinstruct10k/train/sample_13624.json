@@ -1,0 +1,30 @@
+{
+  "sample_id": 13624,
+  "video_id": "AftaVRDdat0",
+  "question": "how to perform dumbbell lunges to strengthen the legs?",
+  "segment_start": "00:09",
+  "segment_end": "00:45",
+  "steps_list": [
+    {
+      "step_caption": "Stand with your feet slightly narrower than shoulder-width apart.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Take a step forward and bend your back leg until the knee touches the ground.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Push off the front leg to return to the standing position.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Repeat the lunge motion on the opposite side.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:45"
+    }
+  ],
+  "video_length": 130
+}

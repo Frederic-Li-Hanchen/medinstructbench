@@ -1,0 +1,22 @@
+{
+  "sample_id": 1343,
+  "question": "How to identify if you spinal stenosis based on pain with standing?",
+  "video_id": "NrBFHksqyPg",
+  "segment_start": "02:53",
+  "segment_end": "03:55",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Check whether standing in one spot for a long time, such as while waiting during shopping, causes back pain that makes you need to sit down.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Perform the shopping cart test: lean forward on a cart with your back rounded and check whether this relieves the pain.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:55"
+    }
+  ],
+  "video_length": 333
+}

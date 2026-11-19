@@ -1,0 +1,30 @@
+{
+  "sample_id": 64165,
+  "video_id": "jog9G1m9H3A",
+  "question": "how to remove an earplug from an ear with tweezers?",
+  "segment_start": "00:23",
+  "segment_end": "00:59",
+  "steps_list": [
+    {
+      "step_caption": "Try to take the ear plug out using a tweezer",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Pull the ear sideways to have a better look inside the ear",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Use the tweezer and take the ear plug out",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Look at the camera and smile after taking the ear plug out",
+      "step_caption_start": "00:51",
+      "step_caption_end": "00:59"
+    }
+  ],
+  "video_length": 59
+}

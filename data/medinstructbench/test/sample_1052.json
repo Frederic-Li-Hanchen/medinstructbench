@@ -1,0 +1,27 @@
+{
+  "sample_id": 1052,
+  "question": "How to exercise the quadricep muscles for pain relief?",
+  "video_id": "_RN3AVn2ovM",
+  "segment_start": "04:11",
+  "segment_end": "05:17",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Sit on the mat and place a firm foam roll under the knee of the leg to be exercised.",
+      "step_caption_start": "04:11",
+      "step_caption_end": "04:34"
+    },
+    {
+      "step_caption": "Lean back onto your hands into a half-reclined position with the knee resting on the roll.",
+      "step_caption_start": "04:34",
+      "step_caption_end": "04:39"
+    },
+    {
+      "step_caption": "Keeping the knee on the roll, slowly straighten the leg with toes pulled up, then lower it with control, repeating about 10 times.",
+      "step_caption_start": "04:39",
+      "step_caption_end": "05:17"
+    }
+  ],
+  "video_length": 469
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 7880,
+  "video_id": "OQNFBjy4mSs",
+  "question": "how to attach the ear plugs to the ear?",
+  "segment_start": "02:41",
+  "segment_end": "03:33",
+  "steps_list": [
+    {
+      "step_caption": "Push the earplug firmly into your ear and maintain pressure for a few seconds.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Leave the earplug in your ear for 3 minutes to allow the plastic to mold before removing it.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Remove the letter from the earplug and place the earplugs in cold water for one minute to fully set.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:33"
+    }
+  ],
+  "video_length": 245
+}

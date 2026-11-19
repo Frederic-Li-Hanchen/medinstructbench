@@ -1,0 +1,45 @@
+{
+  "sample_id": 60825,
+  "video_id": "ixrPttlzxSQ",
+  "question": "how to clean a hearing aid?",
+  "segment_start": "00:16",
+  "segment_end": "01:49",
+  "steps_list": [
+    {
+      "step_caption": "Brush the exterior of the hearing aid.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Brush around the microphone opening.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Clean the white rubber part with a wire loop.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Thread a wire tool through the vent hole.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Practice brushing the hearing aid.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Practice using the wire loop to clean the device.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Practice threading the wire tool through the vent hole.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:49"
+    }
+  ],
+  "video_length": 109
+}

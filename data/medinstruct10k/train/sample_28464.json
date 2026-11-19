@@ -1,0 +1,30 @@
+{
+  "sample_id": 28464,
+  "video_id": "NlKLVRsaKOs",
+  "question": "how to measure the blood pressure using a man o meter?",
+  "segment_start": "02:01",
+  "segment_end": "02:28",
+  "steps_list": [
+    {
+      "step_caption": "Inflate the blood pressure cuff 30 millimeters of mercury above the baseline measurement.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Slowly loosen the pressure bulb valve and allow the needle to fall at a rate of 2 to 3 millimeters.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Note the point on the manometer when the first clear sound is heard to get the systolic reading.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Continue to deflate the cuff gradually to note the next measurement point.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:28"
+    }
+  ],
+  "video_length": 164
+}

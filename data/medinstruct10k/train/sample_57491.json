@@ -1,0 +1,25 @@
+{
+  "sample_id": 57491,
+  "video_id": "g0w7Q2aQCpo",
+  "question": "how to blow stuff out of the sinuses without a neti pot?",
+  "segment_start": "10:35",
+  "segment_end": "11:48",
+  "steps_list": [
+    {
+      "step_caption": "Put water into the mouth.",
+      "step_caption_start": "10:35",
+      "step_caption_end": "11:29"
+    },
+    {
+      "step_caption": "Force the water out through the nose.",
+      "step_caption_start": "11:29",
+      "step_caption_end": "11:40"
+    },
+    {
+      "step_caption": "Dry the face with a towel.",
+      "step_caption_start": "11:40",
+      "step_caption_end": "11:48"
+    }
+  ],
+  "video_length": 1288
+}

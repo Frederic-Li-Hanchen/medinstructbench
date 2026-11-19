@@ -1,0 +1,32 @@
+{
+  "sample_id": 509,
+  "question": "How to get neck pain relief by performing an upper trap stretch?",
+  "video_id": "was4RtzpfJs",
+  "segment_start": "02:14",
+  "segment_end": "03:17",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit on your hand and pull your ear toward the opposite shoulder.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Hold the stretch for 30 seconds, pulling your ear toward the opposite shoulder until you feel a gentle stretch in the upper trapezius without pain.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Switch sides and perform the upper trap stretch on the other side, sitting on that hand and pulling the head over.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Place your hand behind your back and pull your elbow down toward the chair.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:17"
+    }
+  ],
+  "video_length": 488
+}

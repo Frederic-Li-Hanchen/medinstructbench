@@ -1,0 +1,50 @@
+{
+  "sample_id": 72289,
+  "video_id": "kwH1mojvEU8",
+  "question": "how to collect a urine sample and remove a urinary catheter?",
+  "segment_start": "01:10",
+  "segment_end": "03:42",
+  "steps_list": [
+    {
+      "step_caption": "Clean the catheter and prepare a syringe for sample collection.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Insert the syringe into the catheter port and pull the sample.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Transfer the collected sample into a sterile container and dispose of the syringe.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Label the sample container with patient information.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Unhook the catheter tube from the patient's leg and place a cloth to catch any urine.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Connect a syringe to the balloon port and extract the saline.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Pinch the catheter tube and slowly pull out the catheter.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Dispose of the used catheter properly and cover the patient.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:42"
+    }
+  ],
+  "video_length": 226
+}

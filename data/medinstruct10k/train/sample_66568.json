@@ -1,0 +1,75 @@
+{
+  "sample_id": 66568,
+  "video_id": "aqGxlwKjtck",
+  "question": "how to collect a urine sample from an indwelling catheter?",
+  "segment_start": "00:35",
+  "segment_end": "06:08",
+  "steps_list": [
+    {
+      "step_caption": "Sanitize hands, check patient identification, and close the privacy curtain.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Put on gloves and explain the procedure to the patient.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Prepare the equipment and uncover the patient's lower body.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Clamp the catheter tubing just below the collection port.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Clean the collection port with an alcohol swab and open the sample container.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Attach the syringe to the catheter port.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Draw urine into the syringe and empty it into the sample container.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "04:32"
+    },
+    {
+      "step_caption": "Remove the syringe and secure the lid on the sample container.",
+      "step_caption_start": "04:32",
+      "step_caption_end": "04:56"
+    },
+    {
+      "step_caption": "Place the labeled sample container into a biohazard bag.",
+      "step_caption_start": "04:56",
+      "step_caption_end": "05:09"
+    },
+    {
+      "step_caption": "Dispose of the syringe in the sharps container.",
+      "step_caption_start": "05:09",
+      "step_caption_end": "05:22"
+    },
+    {
+      "step_caption": "Unclamp the catheter tubing.",
+      "step_caption_start": "05:22",
+      "step_caption_end": "05:30"
+    },
+    {
+      "step_caption": "Re-cover the patient and raise the bed rail.",
+      "step_caption_start": "05:30",
+      "step_caption_end": "05:52"
+    },
+    {
+      "step_caption": "Remove gloves and sanitize hands.",
+      "step_caption_start": "05:52",
+      "step_caption_end": "06:08"
+    }
+  ],
+  "video_length": 371
+}

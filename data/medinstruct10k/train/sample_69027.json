@@ -1,0 +1,35 @@
+{
+  "sample_id": 69027,
+  "video_id": "vsYg7UTPqKM",
+  "question": "how to self-administer a subcutaneous injection",
+  "segment_start": "01:56",
+  "segment_end": "02:42",
+  "steps_list": [
+    {
+      "step_caption": "Lift your shirt to expose the injection area.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Gently swab the injection site with an alcohol wipe.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Remove the cap from the syringe to expose the needle.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Hold the syringe securely using your index finger, middle finger, and thumb.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Pinch the skin and place the needle against the pinched area.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:42"
+    }
+  ],
+  "video_length": 226
+}

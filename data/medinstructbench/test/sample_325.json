@@ -1,0 +1,77 @@
+{
+  "sample_id": 325,
+  "question": "How to do isometric extension using foam roller for safe and effective stablization exercise?",
+  "video_id": "ozd0UcBUzpE",
+  "segment_start": "00:13",
+  "segment_end": "02:18",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back with the foam roller under your right knee and straighten the right leg as hard as possible.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Pull the right toes back toward you and hold the contraction for 30 seconds.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Press the straightened right leg down into the foam roller while holding the contraction.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Switch sides and straighten the left leg as hard as possible.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Press the left leg down into the foam roller, engaging the inner thigh, and hold.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Switch back to the right leg and straighten it as hard as possible.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Circle the right ankle while keeping the leg fully straightened.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Circle the right ankle in the opposite direction.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Switch to the left leg and straighten it as hard as possible.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Circle the left ankle while keeping the leg fully straightened.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Circle the left ankle in the opposite direction.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Pull the shoulders down, lift the chest, and breathe deeply while continuing.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Straighten the right leg again.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:18"
+    }
+  ],
+  "video_length": 1353
+}

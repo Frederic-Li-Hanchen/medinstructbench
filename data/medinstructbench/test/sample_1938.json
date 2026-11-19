@@ -1,0 +1,32 @@
+{
+  "sample_id": 1938,
+  "question": "How to strengthen the rotator cuff by performing serratus punches?",
+  "video_id": "6u8QpNmQy_g",
+  "segment_start": "09:27",
+  "segment_end": "10:19",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Wrap the resistance band around behind your back while seated.",
+      "step_caption_start": "09:27",
+      "step_caption_end": "10:01"
+    },
+    {
+      "step_caption": "Hold the band ends from above with your thumbs pointing up.",
+      "step_caption_start": "10:01",
+      "step_caption_end": "10:03"
+    },
+    {
+      "step_caption": "Straighten your arms out in front of you.",
+      "step_caption_start": "10:03",
+      "step_caption_end": "10:06"
+    },
+    {
+      "step_caption": "Keep your elbows locked and punch forward by protracting your shoulders.",
+      "step_caption_start": "10:06",
+      "step_caption_end": "10:19"
+    }
+  ],
+  "video_length": 690
+}

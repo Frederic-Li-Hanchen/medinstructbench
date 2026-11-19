@@ -1,0 +1,27 @@
+{
+  "sample_id": 2638,
+  "question": "How to check the AC joint for sports-related injuries?",
+  "video_id": "iDdCZkRonEg",
+  "segment_start": "00:06",
+  "segment_end": "00:27",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Inspect the standing patient's shoulders for any asymmetry.",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:12"
+    },
+    {
+      "step_caption": "Compare the height of both shoulders.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Follow the clavicle out to the acromioclavicular joint and look for an obvious step-off or separation.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:27"
+    }
+  ],
+  "video_length": 546
+}

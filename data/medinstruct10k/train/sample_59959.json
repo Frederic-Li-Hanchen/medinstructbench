@@ -1,0 +1,30 @@
+{
+  "sample_id": 59959,
+  "video_id": "NPmwI31hTVE",
+  "question": "how to put in and take out a dental retainer",
+  "segment_start": "03:22",
+  "segment_end": "04:50",
+  "steps_list": [
+    {
+      "step_caption": "Place the retainer on the roof of your mouth.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:49"
+    },
+    {
+      "step_caption": "Push the retainer up into your mouth.",
+      "step_caption_start": "03:49",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Pull the wires down to remove the retainer.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:42"
+    },
+    {
+      "step_caption": "Wash the retainer with a toothbrush and toothpaste.",
+      "step_caption_start": "04:42",
+      "step_caption_end": "04:50"
+    }
+  ],
+  "video_length": 728
+}

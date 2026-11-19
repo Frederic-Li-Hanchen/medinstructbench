@@ -1,0 +1,25 @@
+{
+  "sample_id": 11158,
+  "video_id": "YxM1aPXEFvA",
+  "question": "how to tape the calcaneus to treat plantar fasciitis?",
+  "segment_start": "00:09",
+  "segment_end": "01:24",
+  "steps_list": [
+    {
+      "step_caption": "Start taping on the lateral side of the foot",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Mold the tape around the calcaneus",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Apply a second piece of tape from the opposite side",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:24"
+    }
+  ],
+  "video_length": 83
+}

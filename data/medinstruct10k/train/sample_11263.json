@@ -1,0 +1,30 @@
+{
+  "sample_id": 11263,
+  "video_id": "bCgRjr6t0pg",
+  "question": "how to tape the heel to reduce plantar fasciitis?",
+  "segment_start": "01:02",
+  "segment_end": "02:24",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient's foot in a relaxed position and tear the end of the tape.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Place the torn end of the tape at the base of the toes.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Apply ten percent tension and wrap the tape around the heel to the Achilles.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Have the patient roll onto their back and bend their leg.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:24"
+    }
+  ],
+  "video_length": 348
+}

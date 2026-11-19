@@ -1,0 +1,35 @@
+{
+  "sample_id": 55768,
+  "video_id": "aOZqtphVkcg",
+  "question": "how to renew the earplugs?",
+  "segment_start": "00:30",
+  "segment_end": "02:04",
+  "steps_list": [
+    {
+      "step_caption": "Use the renewal tool to push out and remove the existing tip from the earplug.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Remove a new tip from the packaging and reinsert the tool into the earplug.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Align the new tip correctly and insert it firmly into the earplug coupler.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Repeat the tip removal process for the second earplug using the renewal tool.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Detach another new tip, align it, and press it into the second earplug to complete the renewal.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "02:04"
+    }
+  ],
+  "video_length": 123
+}

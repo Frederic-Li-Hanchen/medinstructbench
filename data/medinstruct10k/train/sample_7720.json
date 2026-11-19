@@ -1,0 +1,25 @@
+{
+  "sample_id": 7720,
+  "video_id": "xCWL1dvvesk",
+  "question": "how to remove the tape from the wound?",
+  "segment_start": "02:49",
+  "segment_end": "03:10",
+  "steps_list": [
+    {
+      "step_caption": "Pull the tape off",
+      "step_caption_start": "02:49",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Pull the tape towards the incision opening",
+      "step_caption_start": "02:54",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Remove the secondary dressing",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:10"
+    }
+  ],
+  "video_length": 513
+}

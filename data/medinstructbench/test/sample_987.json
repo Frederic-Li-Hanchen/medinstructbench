@@ -1,0 +1,27 @@
+{
+  "sample_id": 987,
+  "question": "How to relieve sacroiliac joint pain while seated?",
+  "video_id": "iUVY4CpI7vI",
+  "segment_start": "05:21",
+  "segment_end": "06:37",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit upright with good posture in a firm chair, not a couch or soft chair.",
+      "step_caption_start": "05:21",
+      "step_caption_end": "05:52"
+    },
+    {
+      "step_caption": "Lift the knee on the painful side up toward the chest.",
+      "step_caption_start": "05:52",
+      "step_caption_end": "05:59"
+    },
+    {
+      "step_caption": "Push down on the raised knee with your hand while resisting with the leg in an isometric hold for about five seconds, then relax, repeating every one to two hours.",
+      "step_caption_start": "05:59",
+      "step_caption_end": "06:37"
+    }
+  ],
+  "video_length": 701
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 11110,
+  "video_id": "NLCwtOvrWmk",
+  "question": "how to tape the foot for pain relief?",
+  "segment_start": "00:16",
+  "segment_end": "02:00",
+  "steps_list": [
+    {
+      "step_caption": "Pull back the toes.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Apply tape from the toe area to the heel.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Apply a second strip of tape starting from the big toe joint.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Stand up to test the taping.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:00"
+    }
+  ],
+  "video_length": 292
+}

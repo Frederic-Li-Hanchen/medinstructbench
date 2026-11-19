@@ -1,0 +1,25 @@
+{
+  "sample_id": 48300,
+  "video_id": "ae1uuF5WtQI",
+  "question": "how to administer a gravity g-tube feeding to a baby?",
+  "segment_start": "15:47",
+  "segment_end": "16:28",
+  "steps_list": [
+    {
+      "step_caption": "Give the baby a toy to keep their hands busy",
+      "step_caption_start": "15:47",
+      "step_caption_end": "15:57"
+    },
+    {
+      "step_caption": "Pour the remainder of the milk into the syringe",
+      "step_caption_start": "15:57",
+      "step_caption_end": "16:04"
+    },
+    {
+      "step_caption": "Allow the remainder of the liquid to enter the stomach",
+      "step_caption_start": "16:04",
+      "step_caption_end": "16:28"
+    }
+  ],
+  "video_length": 1478
+}

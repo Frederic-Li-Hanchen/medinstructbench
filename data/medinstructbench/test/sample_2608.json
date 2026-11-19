@@ -1,0 +1,37 @@
+{
+  "sample_id": 2608,
+  "question": "How to exercise the arms with bands for pain relief from osteoarthritis?",
+  "video_id": "G2tP1mJHbAg",
+  "segment_start": "06:47",
+  "segment_end": "08:23",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get a pair of resistance bands with soft handles for gentle joint strengthening.",
+      "step_caption_start": "06:47",
+      "step_caption_end": "07:34"
+    },
+    {
+      "step_caption": "Attach the band to a wall anchor at chest height.",
+      "step_caption_start": "07:34",
+      "step_caption_end": "07:40"
+    },
+    {
+      "step_caption": "Pull the band handles toward your body in a rowing motion.",
+      "step_caption_start": "07:40",
+      "step_caption_end": "07:52"
+    },
+    {
+      "step_caption": "Re-anchor the band low near the floor.",
+      "step_caption_start": "07:52",
+      "step_caption_end": "07:59"
+    },
+    {
+      "step_caption": "Perform bicep curls with the band instead of a barbell.",
+      "step_caption_start": "07:59",
+      "step_caption_end": "08:23"
+    }
+  ],
+  "video_length": 717
+}

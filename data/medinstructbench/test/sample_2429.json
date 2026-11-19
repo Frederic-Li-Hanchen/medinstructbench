@@ -1,0 +1,32 @@
+{
+  "sample_id": 2429,
+  "question": "How to do a shoulder stretch exercise that relieves muscle tension and pain in the shoulder?",
+  "video_id": "Q8m25MkEr0o",
+  "segment_start": "05:49",
+  "segment_end": "06:58",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Raise both arms overhead, grasp the opposite elbows and hold the overhead shoulder stretch for 10 to 15 seconds while breathing.",
+      "step_caption_start": "05:49",
+      "step_caption_end": "06:22"
+    },
+    {
+      "step_caption": "Change arms and hold the overhead shoulder stretch with the other arm on top.",
+      "step_caption_start": "06:22",
+      "step_caption_end": "06:34"
+    },
+    {
+      "step_caption": "Bend the trunk to the side with the arms overhead to stretch the lats and hold for 10 to 15 seconds.",
+      "step_caption_start": "06:34",
+      "step_caption_end": "06:47"
+    },
+    {
+      "step_caption": "Switch arms and perform the side bend stretch to the other side.",
+      "step_caption_start": "06:47",
+      "step_caption_end": "06:58"
+    }
+  ],
+  "video_length": 1315
+}

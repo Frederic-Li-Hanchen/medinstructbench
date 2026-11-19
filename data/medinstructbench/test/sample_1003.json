@@ -1,0 +1,57 @@
+{
+  "sample_id": 1003,
+  "question": "How to self-massage the foot with oil and a spoon for pain relief?",
+  "video_id": "JVeNUGCXDV0",
+  "segment_start": "00:36",
+  "segment_end": "03:27",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get a lubricant such as coconut oil, pain cream, or massage lotion.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Coat the bottom of the foot generously with the lubricant.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Get a large, thick metal spoon.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Stroke the spoon handle slowly downward from the outer heel toward the toes with moderate pressure.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Shift the strokes toward the middle and across the heel to the inner side.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Work the spoon down into the arch of the foot, from the inner side inward, pressing firmly into gritty adhesion spots to break them up.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Scrape the whole sole from heel to toes, adding repetitions on tight, achy spots.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "03:03"
+    },
+    {
+      "step_caption": "Massage around the ankle and the outside of the foot.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Lightly stroke the top of the foot while avoiding bony spots such as bunions and the ankle malleolus.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:27"
+    }
+  ],
+  "video_length": 789
+}

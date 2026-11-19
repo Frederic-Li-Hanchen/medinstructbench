@@ -1,0 +1,25 @@
+{
+  "sample_id": 44654,
+  "video_id": "DLglcYzn_DI",
+  "question": "how to walk with the crutches?",
+  "segment_start": "02:28",
+  "segment_end": "02:50",
+  "steps_list": [
+    {
+      "step_caption": "Keep crutches shoulder-width apart with slightly bent elbows",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Ensure a two-finger width gap between the crutch pad and the armpit",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Bring the crutches forward to walk",
+      "step_caption_start": "02:46",
+      "step_caption_end": "02:50"
+    }
+  ],
+  "video_length": 356
+}

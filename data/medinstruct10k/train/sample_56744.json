@@ -1,0 +1,30 @@
+{
+  "sample_id": 56744,
+  "video_id": "CcyYT3uYo8A",
+  "question": "how to take a blood pressure?",
+  "segment_start": "00:08",
+  "segment_end": "02:44",
+  "steps_list": [
+    {
+      "step_caption": "Familiarize yourself with the necessary equipment.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Place the blood pressure cuff on the patient's arm.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Position the stethoscope on the patient's arm.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Inflate the cuff, slowly release the air to take the reading, and remove the equipment.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:44"
+    }
+  ],
+  "video_length": 185
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 54065,
+  "video_id": "ZwF40ZvaRZo",
+  "question": "how to make your own theives oil?",
+  "segment_start": "00:32",
+  "segment_end": "02:00",
+  "steps_list": [
+    {
+      "step_caption": "Uncover a bottle.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Add the first oil in it.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Add other essential ingredients.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Cover the bottle and mix well.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "02:00"
+    }
+  ],
+  "video_length": 125
+}

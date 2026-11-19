@@ -1,0 +1,20 @@
+{
+  "sample_id": 27630,
+  "video_id": "twHqPzSDEsk",
+  "question": "how to perform chest compressions?",
+  "segment_start": "01:25",
+  "segment_end": "01:51",
+  "steps_list": [
+    {
+      "step_caption": "Place the heel of one hand on the center of the chest and the other hand on top.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Spread your knees apart, lock your elbows, position your shoulders directly over the chest, and begin compressions.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:51"
+    }
+  ],
+  "video_length": 206
+}

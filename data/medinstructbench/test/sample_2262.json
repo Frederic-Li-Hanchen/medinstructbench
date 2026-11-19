@@ -1,0 +1,37 @@
+{
+  "sample_id": 2262,
+  "question": "How to pack a wound?",
+  "video_id": "Kj1WjTWMagA",
+  "segment_start": "00:32",
+  "segment_end": "01:07",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Take the gauze and form a ball of it over the actively bleeding wound.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Stick the gauze ball into the wound cavity.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Locate the bleeding artery on the side of the wound closest to the heart and press the gauze onto it.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Keep feeding gauze into the wound until the cavity is completely filled.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Hold firm direct pressure over the packed wound with both hands.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:07"
+    }
+  ],
+  "video_length": 74
+}

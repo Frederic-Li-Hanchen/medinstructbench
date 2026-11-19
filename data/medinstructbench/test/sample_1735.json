@@ -1,0 +1,52 @@
+{
+  "sample_id": 1735,
+  "question": "How to do lateral bending to fix a quadratus lumborum muscles?",
+  "video_id": "Iuc35AHAw0w",
+  "segment_start": "02:40",
+  "segment_end": "03:28",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand with your feet together.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Stand next to a door frame.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Press the side of your body nearest the door frame into it by pushing on the opposite hip with your hand.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Raise the arm closest to the door frame overhead.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "02:57"
+    },
+    {
+      "step_caption": "Lean your upper body away from the door frame into a lateral bend and hold for 20 seconds.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Come out of the stretch and take a brief breather.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Repeat the lateral bend stretch up to five times, stretching further each time within comfort.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Switch to the other side and repeat the stretch.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:28"
+    }
+  ],
+  "video_length": 643
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 5053,
+  "video_id": "pW47tjYezdI",
+  "question": "how to apply a band-aid",
+  "segment_start": "00:00",
+  "segment_end": "00:55",
+  "steps_list": [
+    {
+      "step_caption": "Get a band-aid.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:10"
+    },
+    {
+      "step_caption": "Unwrap the band-aid.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Remove the protective backing from the band-aid.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Place the band-aid over the wound.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:55"
+    }
+  ],
+  "video_length": 54
+}

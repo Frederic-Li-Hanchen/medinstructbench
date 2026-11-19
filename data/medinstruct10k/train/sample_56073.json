@@ -1,0 +1,25 @@
+{
+  "sample_id": 56073,
+  "video_id": "sTrZGyo4xU8",
+  "question": "how to clean a hearing aid?",
+  "segment_start": "00:21",
+  "segment_end": "01:28",
+  "steps_list": [
+    {
+      "step_caption": "Clean the hearing aid with a brush in a downward motion to remove debris.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Insert a vent cleaner through the bottom hole of the custom mold to push out wax.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Rotate a wire loop tool in both holes of the custom mold to flick out any wax.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:28"
+    }
+  ],
+  "video_length": 165
+}

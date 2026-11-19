@@ -1,0 +1,55 @@
+{
+  "sample_id": 9456,
+  "video_id": "G3fCe0P2jvk",
+  "question": "how to make a calming jar",
+  "segment_start": "00:42",
+  "segment_end": "02:57",
+  "steps_list": [
+    {
+      "step_caption": "Fill a jar with warm water.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Add glue to the jar.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Mix the glue and water.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Pour glitter into the jar.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Squeeze food coloring into the jar.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Stir the mixture well.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Fill the jar with a little more water.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Seal the jar tightly with a lid.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "02:49"
+    },
+    {
+      "step_caption": "Shake the jar to distribute the contents.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "02:57"
+    }
+  ],
+  "video_length": 314
+}

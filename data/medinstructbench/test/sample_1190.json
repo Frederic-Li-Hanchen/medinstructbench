@@ -1,0 +1,42 @@
+{
+  "sample_id": 1190,
+  "question": "How to fix rounded shoulders by performing chest openers?",
+  "video_id": "Lh6hm2sfAxA",
+  "segment_start": "07:34",
+  "segment_end": "08:48",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand and hold both arms out about 45 degrees from the body.",
+      "step_caption_start": "07:34",
+      "step_caption_end": "07:59"
+    },
+    {
+      "step_caption": "Turn the palms outward, away from you.",
+      "step_caption_start": "07:59",
+      "step_caption_end": "08:03"
+    },
+    {
+      "step_caption": "Draw the arms backward as far as possible, keeping the elbows straight.",
+      "step_caption_start": "08:03",
+      "step_caption_end": "08:12"
+    },
+    {
+      "step_caption": "Make fists with both hands.",
+      "step_caption_start": "08:12",
+      "step_caption_end": "08:16"
+    },
+    {
+      "step_caption": "Bend the elbows and place the fists in the small of the back.",
+      "step_caption_start": "08:16",
+      "step_caption_end": "08:20"
+    },
+    {
+      "step_caption": "Pull the elbows back as far as comfortable, hold for 15 to 20 seconds, and repeat three to five times.",
+      "step_caption_start": "08:20",
+      "step_caption_end": "08:48"
+    }
+  ],
+  "video_length": 615
+}

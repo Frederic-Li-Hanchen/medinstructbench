@@ -1,0 +1,35 @@
+{
+  "sample_id": 59139,
+  "video_id": "BjFxIiHnXng",
+  "question": "how to go up and down stairs with crutches?",
+  "segment_start": "03:05",
+  "segment_end": "03:34",
+  "steps_list": [
+    {
+      "step_caption": "Step down with the good leg.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:09"
+    },
+    {
+      "step_caption": "Bring the crutches and the injured leg down to the next step.",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Step down with the good leg.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Bring the crutches and the injured leg down to the next step.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Step down with the good leg to finish the descent.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:34"
+    }
+  ],
+  "video_length": 215
+}

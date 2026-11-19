@@ -1,0 +1,20 @@
+{
+  "sample_id": 11895,
+  "video_id": "hxHRS9epB6U",
+  "question": "how to turn on and use an automated external defibrillator (AED)",
+  "segment_start": "00:37",
+  "segment_end": "00:50",
+  "steps_list": [
+    {
+      "step_caption": "Press the 'on' button to turn on the AED.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Listen to the voice prompts and follow the instructions provided by the device.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:50"
+    }
+  ],
+  "video_length": 210
+}

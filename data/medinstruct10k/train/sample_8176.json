@@ -1,0 +1,30 @@
+{
+  "sample_id": 8176,
+  "video_id": "1Fm17dbV-0c",
+  "question": "how to measure yourself for walking with a crutch?",
+  "segment_start": "00:45",
+  "segment_end": "02:42",
+  "steps_list": [
+    {
+      "step_caption": "Stand up comfortably with walking shoes on and let your arms hang loosely.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Have a helper mark the location of your wrist crease.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Adjust the crutch so the handgrip lines up directly with your wrist crease.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Test the crutch to ensure your arm is slightly bent when bearing weight.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "02:42"
+    }
+  ],
+  "video_length": 167
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 8702,
+  "video_id": "ZJlhZkmJqwA",
+  "question": "how to insert contact lenses into the eye?",
+  "segment_start": "00:46",
+  "segment_end": "01:55",
+  "steps_list": [
+    {
+      "step_caption": "Remove the contact lens from the storage case.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Examine the lens to ensure it is not damaged or inside out.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Rinse the lens with sterile saline or a multi-purpose solution.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Hold your eyelids open with your fingers and gently place the lens onto your eye.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Close your eyes slowly, blink several times, and repeat for the second lens.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:55"
+    }
+  ],
+  "video_length": 254
+}

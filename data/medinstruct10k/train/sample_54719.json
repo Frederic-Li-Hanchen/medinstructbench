@@ -1,0 +1,35 @@
+{
+  "sample_id": 54719,
+  "video_id": "KMUHxsLiUBw",
+  "question": "how to measure ankle range of motion with a goniometer",
+  "segment_start": "01:04",
+  "segment_end": "02:52",
+  "steps_list": [
+    {
+      "step_caption": "Measure dorsiflexion by placing the goniometer on the lateral side of the foot and having the patient point their toes up.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Measure plantar flexion by having the patient point their toes down and aligning the moving arm with the fifth metatarsal.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Position the goniometer on the front of the ankle by placing the fulcrum between the malleoli and aligning the stationary arm with the tibial crest.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Measure ankle inversion by having the patient bring their toes inward and aligning the moving arm with the second metatarsal.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Measure ankle eversion by having the patient move their toes outward and aligning the moving arm with the second metatarsal.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:52"
+    }
+  ],
+  "video_length": 171
+}

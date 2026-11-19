@@ -1,0 +1,30 @@
+{
+  "sample_id": 7183,
+  "video_id": "0ff74mA1GN4",
+  "question": "how to assemble a nebulizer kit",
+  "segment_start": "00:31",
+  "segment_end": "01:12",
+  "steps_list": [
+    {
+      "step_caption": "Unbox the nebulizer kit components",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Connect the hose to the main nebulizer unit",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Attach the atomizer to the other end of the hose",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Attach the face mask to the atomizer and plug in the unit",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:12"
+    }
+  ],
+  "video_length": 105
+}

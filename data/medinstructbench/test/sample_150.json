@@ -1,0 +1,27 @@
+{
+  "sample_id": 150,
+  "question": "How to allow pain relief in the shoulder with a pipe?",
+  "video_id": "ZomUZSREvz4",
+  "segment_start": "08:38",
+  "segment_end": "09:33",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Hold the pipe vertically behind your back as in the internal rotation stretch, with the top hand palm forward behind the head and the bottom hand palm out, keeping the pipe slightly off to the side.",
+      "step_caption_start": "08:38",
+      "step_caption_end": "09:13"
+    },
+    {
+      "step_caption": "Pull the pipe upward with the top hand.",
+      "step_caption_start": "09:13",
+      "step_caption_end": "09:15"
+    },
+    {
+      "step_caption": "Lever the bottom end of the pipe out to the side to stretch the shoulder.",
+      "step_caption_start": "09:15",
+      "step_caption_end": "09:33"
+    }
+  ],
+  "video_length": 695
+}

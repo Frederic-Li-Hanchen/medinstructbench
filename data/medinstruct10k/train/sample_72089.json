@@ -1,0 +1,35 @@
+{
+  "sample_id": 72089,
+  "video_id": "0BXNf2SY0_Y",
+  "question": "how to use the crutches?",
+  "segment_start": "01:05",
+  "segment_end": "01:45",
+  "steps_list": [
+    {
+      "step_caption": "Place the strap in the forearms.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Ensure the knee rests are facing inward towards the body.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Place body weight on the healthy leg and move the crutches and injured leg forward.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Place body weight on the crutches and move the healthy leg forward until parallel to the crutches.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Move gently without jumping and repeat the cycle.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:45"
+    }
+  ],
+  "video_length": 119
+}

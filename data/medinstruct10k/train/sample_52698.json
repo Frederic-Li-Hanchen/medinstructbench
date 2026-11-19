@@ -1,0 +1,30 @@
+{
+  "sample_id": 52698,
+  "video_id": "rkluTQeC9o0",
+  "question": "how to measure forefinger metacarpal phalangeal flexion?",
+  "segment_start": "02:07",
+  "segment_end": "03:25",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient seated with their forearm supported in mid-position and wrist neutral.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Place the goniometer axis on the MP joint, aligning the stationary arm with the metacarpal and movable arm with the proximal phalanx.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Instruct the patient to flex their finger downwards in a sagittal plane.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Read the flexion measurement from the goniometer, then prepare the patient and goniometer for measuring hyperextension.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:25"
+    }
+  ],
+  "video_length": 506
+}

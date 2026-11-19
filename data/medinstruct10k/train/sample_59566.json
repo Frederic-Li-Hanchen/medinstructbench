@@ -1,0 +1,30 @@
+{
+  "sample_id": 59566,
+  "video_id": "tYqzUYIJgAo",
+  "question": "how to apply the contact lens on the eye?",
+  "segment_start": "03:15",
+  "segment_end": "03:41",
+  "steps_list": [
+    {
+      "step_caption": "Blink a few times to help the lens settle in your eye.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:20"
+    },
+    {
+      "step_caption": "Close your eyes and lightly massage your eyelids.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Cover one eye to check your vision, then repeat the process for the other eye.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:36"
+    },
+    {
+      "step_caption": "Throw away the empty contact lens packaging.",
+      "step_caption_start": "03:36",
+      "step_caption_end": "03:41"
+    }
+  ],
+  "video_length": 365
+}

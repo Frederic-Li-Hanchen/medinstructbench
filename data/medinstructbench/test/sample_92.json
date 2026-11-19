@@ -1,0 +1,42 @@
+{
+  "sample_id": 92,
+  "question": "How to use pillows and heat packs for lower back relief while in bed?",
+  "video_id": "hyhTY9VyhMA",
+  "segment_start": "07:38",
+  "segment_end": "09:52",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie down on your back in bed.",
+      "step_caption_start": "07:38",
+      "step_caption_end": "07:46"
+    },
+    {
+      "step_caption": "Place pillows underneath your legs.",
+      "step_caption_start": "07:46",
+      "step_caption_end": "07:56"
+    },
+    {
+      "step_caption": "Place a pillow under your head.",
+      "step_caption_start": "07:56",
+      "step_caption_end": "08:06"
+    },
+    {
+      "step_caption": "Place a leg wedge under your legs to relieve pressure.",
+      "step_caption_start": "08:06",
+      "step_caption_end": "08:24"
+    },
+    {
+      "step_caption": "Perform ankle pumps with your legs elevated.",
+      "step_caption_start": "08:24",
+      "step_caption_end": "08:33"
+    },
+    {
+      "step_caption": "Place a hot or cold pack under your lower back.",
+      "step_caption_start": "08:33",
+      "step_caption_end": "09:52"
+    }
+  ],
+  "video_length": 738
+}

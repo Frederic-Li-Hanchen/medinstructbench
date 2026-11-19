@@ -1,0 +1,35 @@
+{
+  "sample_id": 2917,
+  "video_id": "mjqnFj8mFWo",
+  "question": "how to document intraoperative tourniquet usage in a medical record system?",
+  "segment_start": "03:09",
+  "segment_end": "03:34",
+  "steps_list": [
+    {
+      "step_caption": "Navigate to the \"IntraOp Tourniquet\" section in the system.",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:12"
+    },
+    {
+      "step_caption": "Enter the tourniquet machine name.",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Input the serial number or designated unit number.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:22"
+    },
+    {
+      "step_caption": "Enter the cuff size and click 'Next'.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Type the pressure setting and select the application site.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:34"
+    }
+  ],
+  "video_length": 512
+}

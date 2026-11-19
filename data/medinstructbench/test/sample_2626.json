@@ -1,0 +1,32 @@
+{
+  "sample_id": 2626,
+  "question": "How to sit down with crutches?",
+  "video_id": "9XkvmpNJ-X8",
+  "segment_start": "02:25",
+  "segment_end": "02:43",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Move back toward the chair until the back of your knee touches it.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Place both crutches together in one hand.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Place your free hand on the chair armrest.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Lower yourself slowly onto the chair.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:43"
+    }
+  ],
+  "video_length": 321
+}

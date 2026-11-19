@@ -1,0 +1,50 @@
+{
+  "sample_id": 54537,
+  "video_id": "5TahRMklod8",
+  "question": "how to measure the systolic and diastolic blood pressure",
+  "segment_start": "01:03",
+  "segment_end": "03:20",
+  "steps_list": [
+    {
+      "step_caption": "Place the cuff over the brachial artery.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Insert the stethoscope in your ears and tap on the diaphragm to ensure it is positioned correctly.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Palpate the brachial artery and place the bell of the stethoscope over it.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Inflate the cuff to 30 millimeters of mercury above the loss of the pulse.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Deflate the cuff slowly and record the systolic and diastolic pressures.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Place the arm at heart level and wrap the correctly sized cuff over the brachial artery.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Palpate the brachial or radial artery while inflating the cuff to 30 millimeters of mercury above the loss of the pulse.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Deflate the cuff slowly and record the systolic pressure when you feel the return of the pulse.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:20"
+    }
+  ],
+  "video_length": 201
+}

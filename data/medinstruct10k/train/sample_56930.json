@@ -1,0 +1,40 @@
+{
+  "sample_id": 56930,
+  "video_id": "L-D3rIUg0zs",
+  "question": "how to listen to the heart with a stethoscope?",
+  "segment_start": "00:50",
+  "segment_end": "03:42",
+  "steps_list": [
+    {
+      "step_caption": "Locate and listen to the aortic valve.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Move the stethoscope to listen to the pulmonic valve.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Move the stethoscope to listen to Erb's point.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Move the stethoscope to listen to the tricuspid valve.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:03"
+    },
+    {
+      "step_caption": "Move the stethoscope to listen to the mitral valve.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:16"
+    },
+    {
+      "step_caption": "Instruct the patient to turn on their left side to hear the heart sounds more clearly.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:42"
+    }
+  ],
+  "video_length": 234
+}

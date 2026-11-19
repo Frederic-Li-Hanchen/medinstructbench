@@ -1,0 +1,30 @@
+{
+  "sample_id": 10834,
+  "video_id": "2p_RuWaaXP4",
+  "question": "how to apply a cold compress?",
+  "segment_start": "00:04",
+  "segment_end": "01:23",
+  "steps_list": [
+    {
+      "step_caption": "Fill a bowl with ice-cold water.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Dip a washcloth into the bowl and wring out the excess water.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Press the chilled washcloth to the inflamed area.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Refresh your cold water supply and reapply as needed.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:23"
+    }
+  ],
+  "video_length": 85
+}

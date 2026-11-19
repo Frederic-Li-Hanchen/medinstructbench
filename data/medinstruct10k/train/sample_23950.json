@@ -1,0 +1,40 @@
+{
+  "sample_id": 23950,
+  "video_id": "E9dsdx0ceCo",
+  "question": "how to prepare and administer a glucagon rescue kit injection?",
+  "segment_start": "02:46",
+  "segment_end": "04:29",
+  "steps_list": [
+    {
+      "step_caption": "Remove the caps from the vial and syringe",
+      "step_caption_start": "02:46",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Inject the fluid from the syringe into the vial",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:32"
+    },
+    {
+      "step_caption": "Swirl the vial to dissolve the powder",
+      "step_caption_start": "03:32",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Draw the medicine back up into the syringe",
+      "step_caption_start": "03:37",
+      "step_caption_end": "03:49"
+    },
+    {
+      "step_caption": "Inject the medicine into the thigh",
+      "step_caption_start": "03:49",
+      "step_caption_end": "04:06"
+    },
+    {
+      "step_caption": "Turn the person on their side",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:29"
+    }
+  ],
+  "video_length": 314
+}

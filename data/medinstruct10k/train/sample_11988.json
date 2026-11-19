@@ -1,0 +1,30 @@
+{
+  "sample_id": 11988,
+  "video_id": "0478QJoK4jA",
+  "question": "how to use an automated external defibrillator (AED)?",
+  "segment_start": "00:23",
+  "segment_end": "00:51",
+  "steps_list": [
+    {
+      "step_caption": "Check the patient for responsiveness and normal breathing.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Call emergency medical services.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Get an automated external defibrillator (AED).",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Turn on the automated external defibrillator (AED).",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:51"
+    }
+  ],
+  "video_length": 144
+}

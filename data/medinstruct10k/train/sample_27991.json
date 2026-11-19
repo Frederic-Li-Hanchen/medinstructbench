@@ -1,0 +1,30 @@
+{
+  "sample_id": 27991,
+  "video_id": "_Qkwh5W2sE0",
+  "question": "how to apply olive oil to the ear?",
+  "segment_start": "07:04",
+  "segment_end": "07:57",
+  "steps_list": [
+    {
+      "step_caption": "Check the ear using an otoscope",
+      "step_caption_start": "07:04",
+      "step_caption_end": "07:13"
+    },
+    {
+      "step_caption": "Hold the olive oil spray bottle in front of the patient",
+      "step_caption_start": "07:13",
+      "step_caption_end": "07:37"
+    },
+    {
+      "step_caption": "Apply the squirt of olive oil into the ear",
+      "step_caption_start": "07:37",
+      "step_caption_end": "07:43"
+    },
+    {
+      "step_caption": "Tilt the patient's head to one side and rub the area around the ear",
+      "step_caption_start": "07:43",
+      "step_caption_end": "07:57"
+    }
+  ],
+  "video_length": 479
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 63355,
+  "video_id": "M89ddjCEHzc",
+  "question": "how to apply and inflate a cold compression ankle cuff?",
+  "segment_start": "00:59",
+  "segment_end": "02:15",
+  "steps_list": [
+    {
+      "step_caption": "Slide your foot into the ankle cuff.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Pull the flaps over the foot.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Wrap the strap around the ankle and under the foot, then secure it in place.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Attach the hand pump to the valve and turn the switch to the on position.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Squeeze the pump to inflate the cuff to a comfortable pressure.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Turn the switch to the off position and disconnect the pump.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "02:15"
+    }
+  ],
+  "video_length": 135
+}

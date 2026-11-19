@@ -1,0 +1,30 @@
+{
+  "sample_id": 69786,
+  "video_id": "20x9k4cTdjY",
+  "question": "how to apply AED pads to a patient?",
+  "segment_start": "02:57",
+  "segment_end": "03:18",
+  "steps_list": [
+    {
+      "step_caption": "Peel one of the white pads completely from the blue plastic.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:03"
+    },
+    {
+      "step_caption": "Firmly place the pad without the blue plastic on the patient.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Peel the second white pad from the blue plastic.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Firmly place the second pad on the other location exactly as shown on the pads.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:18"
+    }
+  ],
+  "video_length": 288
+}

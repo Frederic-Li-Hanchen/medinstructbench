@@ -1,0 +1,25 @@
+{
+  "sample_id": 61085,
+  "video_id": "CMLWKML4YZY",
+  "question": "how to use the crutches on the stairs?",
+  "segment_start": "00:03",
+  "segment_end": "01:11",
+  "steps_list": [
+    {
+      "step_caption": "Demonstrate how to go down the stairs with a non-weight bearing leg.",
+      "step_caption_start": "00:03",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Demonstrate how to go down the stairs with a weight bearing injured leg.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Demonstrate how to go down the stairs using a handrail and crutches on one side.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:11"
+    }
+  ],
+  "video_length": 204
+}

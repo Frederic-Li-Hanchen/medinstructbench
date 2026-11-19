@@ -1,0 +1,50 @@
+{
+  "sample_id": 27795,
+  "video_id": "CB86Cj3FYus",
+  "question": "how to use a barrier device?",
+  "segment_start": "05:11",
+  "segment_end": "06:28",
+  "steps_list": [
+    {
+      "step_caption": "Perform chest compressions.",
+      "step_caption_start": "05:11",
+      "step_caption_end": "05:31"
+    },
+    {
+      "step_caption": "Place the barrier device over the patient's mouth.",
+      "step_caption_start": "05:31",
+      "step_caption_end": "05:36"
+    },
+    {
+      "step_caption": "Pinch the nose and lift the chin.",
+      "step_caption_start": "05:36",
+      "step_caption_end": "05:39"
+    },
+    {
+      "step_caption": "Ventilate the patient and watch for the chest to rise.",
+      "step_caption_start": "05:39",
+      "step_caption_end": "05:49"
+    },
+    {
+      "step_caption": "Perform chest compressions.",
+      "step_caption_start": "05:49",
+      "step_caption_end": "06:09"
+    },
+    {
+      "step_caption": "Place the barrier device over the patient's mouth.",
+      "step_caption_start": "06:09",
+      "step_caption_end": "06:13"
+    },
+    {
+      "step_caption": "Pinch the nose and lift the chin.",
+      "step_caption_start": "06:13",
+      "step_caption_end": "06:16"
+    },
+    {
+      "step_caption": "Ventilate the patient and watch for the chest to rise.",
+      "step_caption_start": "06:16",
+      "step_caption_end": "06:28"
+    }
+  ],
+  "video_length": 401
+}

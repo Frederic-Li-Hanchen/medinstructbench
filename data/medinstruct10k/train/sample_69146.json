@@ -1,0 +1,25 @@
+{
+  "sample_id": 69146,
+  "video_id": "jsYKvjP6-BA",
+  "question": "how to check if you have a lens in your eye?",
+  "segment_start": "00:25",
+  "segment_end": "01:16",
+  "steps_list": [
+    {
+      "step_caption": "Pull back your eyelids and look around.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Shine a light at your eyelid tissue to check for a reflection of the lens.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Tilt your head and look in the mirror in different ways to locate the lens.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "01:16"
+    }
+  ],
+  "video_length": 76
+}

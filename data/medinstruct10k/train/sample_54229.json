@@ -1,0 +1,45 @@
+{
+  "sample_id": 54229,
+  "video_id": "FsrW5seiYG8",
+  "question": "how to measure the distance between the cuff and the olecranon on forearm crutches",
+  "segment_start": "05:24",
+  "segment_end": "08:10",
+  "steps_list": [
+    {
+      "step_caption": "Identify the olecranon and the cuff.",
+      "step_caption_start": "05:24",
+      "step_caption_end": "06:45"
+    },
+    {
+      "step_caption": "Estimate the distance between the cuff and the olecranon using your fingers.",
+      "step_caption_start": "06:45",
+      "step_caption_end": "06:55"
+    },
+    {
+      "step_caption": "Instruct the patient to sit down.",
+      "step_caption_start": "06:55",
+      "step_caption_end": "07:06"
+    },
+    {
+      "step_caption": "Adjust the height of the cuff by moving the pin.",
+      "step_caption_start": "07:06",
+      "step_caption_end": "07:21"
+    },
+    {
+      "step_caption": "Have the patient stand back up with the crutches.",
+      "step_caption_start": "07:21",
+      "step_caption_end": "07:32"
+    },
+    {
+      "step_caption": "Position the crutch tips at a 45-degree angle and 6 inches away from the feet.",
+      "step_caption_start": "07:32",
+      "step_caption_end": "07:46"
+    },
+    {
+      "step_caption": "Re-evaluate the distance between the cuff and the olecranon to ensure a proper fit.",
+      "step_caption_start": "07:46",
+      "step_caption_end": "08:10"
+    }
+  ],
+  "video_length": 488
+}

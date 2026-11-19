@@ -1,0 +1,25 @@
+{
+  "sample_id": 6186,
+  "video_id": "qGWBS6ssQfA",
+  "question": "how to perform cerumen removal using a lighted curette",
+  "segment_start": "01:04",
+  "segment_end": "02:55",
+  "steps_list": [
+    {
+      "step_caption": "Inspect the ear canal using a lighted curette.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Use the lighted curette to scrape and extract the earwax.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Place the extracted earwax onto a gauze pad.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:55"
+    }
+  ],
+  "video_length": 173
+}

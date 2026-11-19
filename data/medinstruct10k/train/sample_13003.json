@@ -1,0 +1,25 @@
+{
+  "sample_id": 13003,
+  "video_id": "IHoE-jdZUqc",
+  "question": "how to identify gastrostomy button kit components and prepare the patient for a button change",
+  "segment_start": "00:36",
+  "segment_end": "01:23",
+  "steps_list": [
+    {
+      "step_caption": "Identify the regular extender, 30 ml catheter tip syringe, slip tip syringe, extra slip tip syringe, and the button itself.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Squeeze a small amount of Surgilube onto the button.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Pull down the patient's blanket and pull up their shirt to expose their stomach.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:23"
+    }
+  ],
+  "video_length": 226
+}

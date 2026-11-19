@@ -1,0 +1,30 @@
+{
+  "sample_id": 69399,
+  "video_id": "jtFJSvrW7Z0",
+  "question": "how to assess if a person is unconscious?",
+  "segment_start": "02:17",
+  "segment_end": "02:47",
+  "steps_list": [
+    {
+      "step_caption": "Look around for any danger or hazards in the surroundings.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Check if the patient is responsive by shouting and squeezing their shoulder.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Call for help if the patient is unresponsive.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Assess the airway and breathing of the patient.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:47"
+    }
+  ],
+  "video_length": 1228
+}

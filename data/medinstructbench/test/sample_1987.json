@@ -1,0 +1,72 @@
+{
+  "sample_id": 1987,
+  "question": "How to massage acupressure points to relieve neck tension?",
+  "video_id": "UrqSd-4cTNc",
+  "segment_start": "00:19",
+  "segment_end": "02:45",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Locate the GB20 (gallbladder 20) point by placing the thumbs at the base of the skull and moving just beneath the two bony bumps to the soft, tender area.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Massage the GB20 points with the thumbs in small circular motions for two to three minutes, using the other fingers to massage the skull.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Locate the GB21 point in the trapezius muscle, midway between the base of the neck and the shoulder.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Apply firm pressure to GB21 with two to three fingers in small circular motions for two to three minutes.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Massage GB21 on the other shoulder in small circular motions for two to three minutes.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Locate the LI4 (large intestine 4) point in the soft muscle belly between the thumb and index finger.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Massage LI4 in small circular motions for two to three minutes.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Switch to the other hand and massage LI4 in small circular motions for two to three minutes.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Make a fist and locate the SI3 (small intestine 3) point in the meaty area just off the outer edge of the hand bone.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Apply firm pressure to SI3 in small circular motions for two to three minutes.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Switch to the other hand, make a fist, and locate SI3 in the soft, meaty muscle just off the outer edge of the hand bone.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Massage SI3 on the other hand in small circular motions for two to three minutes.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:45"
+    }
+  ],
+  "video_length": 170
+}

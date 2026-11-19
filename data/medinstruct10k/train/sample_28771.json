@@ -1,0 +1,25 @@
+{
+  "sample_id": 28771,
+  "video_id": "52pb91V5VuY",
+  "question": "how to use a stethoscope bell to hear lower frequency sounds",
+  "segment_start": "05:38",
+  "segment_end": "06:20",
+  "steps_list": [
+    {
+      "step_caption": "Press the bell against the patient's skin to pick up lower tones.",
+      "step_caption_start": "05:38",
+      "step_caption_end": "05:54"
+    },
+    {
+      "step_caption": "Avoid pushing the bell firmly against the skin to prevent the skin from becoming taut and blocking lower sounds.",
+      "step_caption_start": "05:54",
+      "step_caption_end": "06:08"
+    },
+    {
+      "step_caption": "Hold the stethoscope gently against the skin to ensure proper sound transmission.",
+      "step_caption_start": "06:08",
+      "step_caption_end": "06:20"
+    }
+  ],
+  "video_length": 455
+}

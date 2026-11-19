@@ -1,0 +1,25 @@
+{
+  "sample_id": 7737,
+  "video_id": "xk9OaXUDjo8",
+  "question": "how to treat an embedded object in a wound",
+  "segment_start": "00:10",
+  "segment_end": "00:36",
+  "steps_list": [
+    {
+      "step_caption": "Help the casualty to sit down.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:14"
+    },
+    {
+      "step_caption": "Reassure the casualty and ask them to support their injured arm.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Do not apply direct pressure to the wound or attempt to remove the embedded object.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:36"
+    }
+  ],
+  "video_length": 169
+}

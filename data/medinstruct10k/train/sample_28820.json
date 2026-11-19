@@ -1,0 +1,35 @@
+{
+  "sample_id": 28820,
+  "video_id": "oOhWJSlVdu0",
+  "question": "how to perform ear irrigation with a manual ear washer?",
+  "segment_start": "00:49",
+  "segment_end": "01:45",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the manual ear washer.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Put a bib on the patient.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Place a basin under the ear.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Irrigate the ear with the manual ear washer.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Check the ear with an otoscope.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:45"
+    }
+  ],
+  "video_length": 184
+}

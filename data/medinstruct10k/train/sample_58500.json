@@ -1,0 +1,25 @@
+{
+  "sample_id": 58500,
+  "video_id": "3_83MqtTOGk",
+  "question": "how to handle defibrillator paddles safely during a resuscitation procedure?",
+  "segment_start": "01:15",
+  "segment_end": "01:26",
+  "steps_list": [
+    {
+      "step_caption": "Do not wave the paddles around in mid-air.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Do not hold both paddles in the same hand.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Do not leave the paddles unattended on a surface.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:26"
+    }
+  ],
+  "video_length": 358
+}

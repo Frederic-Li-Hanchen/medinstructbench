@@ -1,0 +1,20 @@
+{
+  "sample_id": 1320,
+  "video_id": "5PkTJ5BIvCI",
+  "question": "how to treat a black eye?",
+  "segment_start": "00:01",
+  "segment_end": "00:57",
+  "steps_list": [
+    {
+      "step_caption": "Get an instant cold pack or put crushed ice into a baggie.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Hold the cold pack on the eye.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:57"
+    }
+  ],
+  "video_length": 131
+}

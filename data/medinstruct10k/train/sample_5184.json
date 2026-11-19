@@ -1,0 +1,30 @@
+{
+  "sample_id": 5184,
+  "video_id": "nK7ORqQ4fTs",
+  "question": "how to put a band-aid on a wound?",
+  "segment_start": "00:25",
+  "segment_end": "01:55",
+  "steps_list": [
+    {
+      "step_caption": "Open the band-aid package.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Take out the band-aid from the package.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Peel off the protective strips from the band-aid.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Apply the band-aid onto your wound.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:55"
+    }
+  ],
+  "video_length": 119
+}

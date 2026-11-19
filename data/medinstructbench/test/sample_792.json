@@ -1,0 +1,27 @@
+{
+  "sample_id": 792,
+  "question": "How to do pigeon lunge stretches using a massage gun to mobilize your hips?",
+  "video_id": "ADIutkIxQFM",
+  "segment_start": "09:08",
+  "segment_end": "09:43",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Pick up the massage gun and apply it to the gluteal muscles of the front leg while in the pigeon position.",
+      "step_caption_start": "09:08",
+      "step_caption_end": "09:14"
+    },
+    {
+      "step_caption": "Lower your torso further into the pigeon stretch while continuing to massage the piriformis and gluteus medius.",
+      "step_caption_start": "09:14",
+      "step_caption_end": "09:40"
+    },
+    {
+      "step_caption": "Remove the massage gun and come out of the pigeon position onto your hands and knees.",
+      "step_caption_start": "09:40",
+      "step_caption_end": "09:43"
+    }
+  ],
+  "video_length": 744
+}

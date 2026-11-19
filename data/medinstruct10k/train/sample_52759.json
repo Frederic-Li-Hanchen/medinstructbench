@@ -1,0 +1,35 @@
+{
+  "sample_id": 52759,
+  "video_id": "JqbvQnNw2lc",
+  "question": "how to measure the range of motion for thumb carpometacarpal abduction and metacarpophalangeal flexion using a goniometer?",
+  "segment_start": "02:05",
+  "segment_end": "03:34",
+  "steps_list": [
+    {
+      "step_caption": "Observe the firm end feel and the expected range of motion of 35 degrees.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Position the patient in a sitting position with the forearm and hand resting on a supporting surface.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Ensure the wrist is in neutral flexion, extension, and deviation, with the joints at 0 degrees of flexion.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Identify the bony landmarks for stabilization to prevent wrist motions.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Align the stationary arm, moving arm, and fulcrum with the appropriate bony landmarks to measure the range of motion.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:34"
+    }
+  ],
+  "video_length": 457
+}

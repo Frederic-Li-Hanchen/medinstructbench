@@ -1,0 +1,30 @@
+{
+  "sample_id": 15969,
+  "video_id": "3w1XiJWQVx4",
+  "question": "how to measure knee flexion range of motion using a goniometer in a standing position",
+  "segment_start": "04:55",
+  "segment_end": "05:37",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient standing, facing a table or plinth.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "05:14"
+    },
+    {
+      "step_caption": "Have the patient actively flex their knee to determine their tolerance.",
+      "step_caption_start": "05:14",
+      "step_caption_end": "05:21"
+    },
+    {
+      "step_caption": "Stabilize the patient's pelvis and have them actively flex their knee to a point within their tolerance.",
+      "step_caption_start": "05:21",
+      "step_caption_end": "05:33"
+    },
+    {
+      "step_caption": "Align the goniometer on the patient's knee to take the measurement.",
+      "step_caption_start": "05:33",
+      "step_caption_end": "05:37"
+    }
+  ],
+  "video_length": 417
+}

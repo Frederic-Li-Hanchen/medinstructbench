@@ -1,0 +1,27 @@
+{
+  "sample_id": 2385,
+  "question": "How to treat a winged scapula with a lats stretch?",
+  "video_id": "0x67u3QLQnQ",
+  "segment_start": "04:27",
+  "segment_end": "05:53",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Kneel on the mat with your bottom on your heels to prepare for a child's pose lat stretch.",
+      "step_caption_start": "04:27",
+      "step_caption_end": "05:01"
+    },
+    {
+      "step_caption": "If kneeling is hard on your knees, start on hands and knees, reach your hands forward, then sit back.",
+      "step_caption_start": "05:01",
+      "step_caption_end": "05:19"
+    },
+    {
+      "step_caption": "Lower into child's pose with your arms reaching forward at an angle to stretch the lat on one side, and hold for 30 seconds.",
+      "step_caption_start": "05:19",
+      "step_caption_end": "05:53"
+    }
+  ],
+  "video_length": 835
+}

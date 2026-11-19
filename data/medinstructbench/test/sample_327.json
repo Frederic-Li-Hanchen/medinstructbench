@@ -1,0 +1,27 @@
+{
+  "sample_id": 327,
+  "question": "How can I do leg pulses for safe and effective knee stabilization?",
+  "video_id": "ozd0UcBUzpE",
+  "segment_start": "03:17",
+  "segment_end": "04:04",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Take the foam roller out and set it to your side.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Lift one straight leg and hold it below the knee to stretch the hamstring.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Pulse the legs by alternating them in a scissor motion, pulling each leg toward you while pressing the low back into the ground.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "04:04"
+    }
+  ],
+  "video_length": 1353
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 8674,
+  "video_id": "NLwffS4XOQc",
+  "question": "how to remove contact lenses",
+  "segment_start": "00:34",
+  "segment_end": "00:59",
+  "steps_list": [
+    {
+      "step_caption": "Hold the top eyelid up, pinch the contact lens to remove it, and discard it.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Repeat the process to remove the contact lens from the other eye.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:59"
+    }
+  ],
+  "video_length": 59
+}

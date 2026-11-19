@@ -1,0 +1,55 @@
+{
+  "sample_id": 27694,
+  "video_id": "NT9hsPtlCnQ",
+  "question": "how to perform chest compressions?",
+  "segment_start": "01:32",
+  "segment_end": "02:59",
+  "steps_list": [
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Follow with 2 rescue breaths.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Give 2 rescue breaths.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Follow with 2 rescue breaths.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Give 2 rescue breaths.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Switch roles after two minutes and continue.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "02:59"
+    }
+  ],
+  "video_length": 191
+}

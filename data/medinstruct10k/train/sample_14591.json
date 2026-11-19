@@ -1,0 +1,30 @@
+{
+  "sample_id": 14591,
+  "video_id": "0-8NcpqW9cI",
+  "question": "how to remove a urinary catheter",
+  "segment_start": "02:18",
+  "segment_end": "02:52",
+  "steps_list": [
+    {
+      "step_caption": "Attach a syringe to the catheter port to deflate the balloon.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Hold the catheter securely while the balloon deflates completely into the syringe.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Pinch the catheter and gently pull it out.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Keep the removed catheter in an upward position and inspect it to ensure it is intact.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:52"
+    }
+  ],
+  "video_length": 188
+}

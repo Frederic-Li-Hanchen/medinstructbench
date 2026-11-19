@@ -1,0 +1,22 @@
+{
+  "sample_id": 2590,
+  "question": "What exercises should people with piriformix syndrome avoid?",
+  "video_id": "Mx0PPNwfdvE",
+  "segment_start": "13:05",
+  "segment_end": "13:46",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Avoid curtsy lunges to prevent overstretching the piriformis.",
+      "step_caption_start": "13:05",
+      "step_caption_end": "13:13"
+    },
+    {
+      "step_caption": "Avoid single-leg RDLs with poor pelvic stability that let the pelvis rotate and the hip fall out.",
+      "step_caption_start": "13:13",
+      "step_caption_end": "13:46"
+    }
+  ],
+  "video_length": 849
+}

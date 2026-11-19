@@ -1,0 +1,25 @@
+{
+  "sample_id": 23509,
+  "video_id": "I9ZckJrqk34",
+  "question": "how to identify burns?",
+  "segment_start": "01:04",
+  "segment_end": "01:19",
+  "steps_list": [
+    {
+      "step_caption": "Identify a full-thickness burn by checking for visible fat, muscle, or bone, and observing if the skin is dry, leathery, charred black, or white.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Assess the casualty for a lack of pain to identify potential nerve damage.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Identify if the burn causes serious tissue damage or severe bleeding to determine if EMS should be called.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:19"
+    }
+  ],
+  "video_length": 185
+}

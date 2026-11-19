@@ -1,0 +1,50 @@
+{
+  "sample_id": 70745,
+  "video_id": "4oVakQjFNFM",
+  "question": "how to administer medication through a gastrostomy tube?",
+  "segment_start": "01:40",
+  "segment_end": "04:05",
+  "steps_list": [
+    {
+      "step_caption": "Position the student, put on gloves, and assess the abdomen and gastrostomy tube.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Measure the medication and draw it into a syringe.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Fill the extension tubing with water using a syringe.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Open the gastrostomy access port and attach the water-filled extension tube.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Insert the medication syringe into the port and slowly administer the medication.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Clamp the extension tube, remove the medication syringe, and attach a syringe filled with water.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:26"
+    },
+    {
+      "step_caption": "Open the clamp and slowly push the water to flush the tubing.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:40"
+    },
+    {
+      "step_caption": "Re-clamp the tubing, remove the extension set, replace the plug, and secure the medication.",
+      "step_caption_start": "03:40",
+      "step_caption_end": "04:05"
+    }
+  ],
+  "video_length": 271
+}

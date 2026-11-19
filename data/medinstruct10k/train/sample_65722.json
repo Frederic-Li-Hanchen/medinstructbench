@@ -1,0 +1,30 @@
+{
+  "sample_id": 65722,
+  "video_id": "w7pCsQy7i00",
+  "question": "how to identify impacted canine teeth?",
+  "segment_start": "00:33",
+  "segment_end": "01:44",
+  "steps_list": [
+    {
+      "step_caption": "Identify impacted canine teeth",
+      "step_caption_start": "00:33",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Schedule an examination",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Remove baby teeth",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Uncover the canine tooth",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 304
+}

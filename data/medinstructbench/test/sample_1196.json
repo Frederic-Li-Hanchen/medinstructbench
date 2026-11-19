@@ -1,0 +1,22 @@
+{
+  "sample_id": 1196,
+  "question": "How do i  stop severe bleeding with direct pressure?",
+  "video_id": "jYtJS1PtNq0",
+  "segment_start": "00:40",
+  "segment_end": "00:53",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Place gauze or any available clean material, such as a T-shirt, over the wound with your hand.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Push down on the wound as hard as you can to apply direct pressure.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:53"
+    }
+  ],
+  "video_length": 85
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 21917,
+  "video_id": "_fCqEIn7ccA",
+  "question": "how to mix insulin?",
+  "segment_start": "00:16",
+  "segment_end": "01:12",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands with soap and water or use an alcohol sanitation solution.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Remove the cap from the pen.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "If the insulin is cloudy, mix it by rolling the pen between your palms or gently tipping it back and forth.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Use an alcohol wipe.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:12"
+    }
+  ],
+  "video_length": 233
+}

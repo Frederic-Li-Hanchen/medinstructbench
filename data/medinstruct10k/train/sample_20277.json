@@ -1,0 +1,30 @@
+{
+  "sample_id": 20277,
+  "video_id": "7n3EwnlDauk",
+  "question": "how to treat someone who is not responding to verbal stimuli?",
+  "segment_start": "00:13",
+  "segment_end": "01:30",
+  "steps_list": [
+    {
+      "step_caption": "Check the patient for a verbal response.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Apply a painful stimuli to check for a response.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Perform a head-tilt chin-lift to open the airway.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Check the patient's breathing.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:30"
+    }
+  ],
+  "video_length": 92
+}

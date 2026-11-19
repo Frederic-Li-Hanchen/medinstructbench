@@ -1,0 +1,40 @@
+{
+  "sample_id": 5154,
+  "video_id": "7HrXuQx20ZE",
+  "question": "how to close a laceration with wound closure strips",
+  "segment_start": "02:22",
+  "segment_end": "03:37",
+  "steps_list": [
+    {
+      "step_caption": "Cut the wound closure strip in half with sterilized scissors",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Peel the paper backing off the first strip",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Apply the strip to the center of the wound and pull it tight",
+      "step_caption_start": "02:41",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Peel the paper backing off the second strip",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:16"
+    },
+    {
+      "step_caption": "Apply the second strip to the side of the wound and pull it tight",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Reposition the first strip to pull the wound tighter",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:37"
+    }
+  ],
+  "video_length": 522
+}

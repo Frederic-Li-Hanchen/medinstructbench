@@ -1,0 +1,25 @@
+{
+  "sample_id": 7355,
+  "video_id": "WSnm7WnrAr0",
+  "question": "how to apply wax to the brackets?",
+  "segment_start": "00:50",
+  "segment_end": "01:15",
+  "steps_list": [
+    {
+      "step_caption": "Break off a small piece of wax",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Roll the piece of wax into a ball",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Press the wax onto and around the bracket",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:15"
+    }
+  ],
+  "video_length": 256
+}

@@ -1,0 +1,55 @@
+{
+  "sample_id": 3402,
+  "video_id": "BzvzCOu_l5c",
+  "question": "how to remove a bedpan and provide perineal care",
+  "segment_start": "03:46",
+  "segment_end": "05:47",
+  "steps_list": [
+    {
+      "step_caption": "Lower the head of the bed to make turning more comfortable for the patient.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "04:13"
+    },
+    {
+      "step_caption": "Put on a pair of clean gloves.",
+      "step_caption_start": "04:13",
+      "step_caption_end": "04:23"
+    },
+    {
+      "step_caption": "Fold back the bed covers to expose the patient.",
+      "step_caption_start": "04:23",
+      "step_caption_end": "04:32"
+    },
+    {
+      "step_caption": "Hold the bedpan firmly with one hand while the patient rolls away from you.",
+      "step_caption_start": "04:32",
+      "step_caption_end": "04:56"
+    },
+    {
+      "step_caption": "Clean the perineal area from front to back.",
+      "step_caption_start": "04:56",
+      "step_caption_end": "05:07"
+    },
+    {
+      "step_caption": "Remove the bedpan.",
+      "step_caption_start": "05:07",
+      "step_caption_end": "05:12"
+    },
+    {
+      "step_caption": "Remove your gloves.",
+      "step_caption_start": "05:12",
+      "step_caption_end": "05:21"
+    },
+    {
+      "step_caption": "Help the patient roll back into a comfortable position.",
+      "step_caption_start": "05:21",
+      "step_caption_end": "05:32"
+    },
+    {
+      "step_caption": "Adjust the bed for patient comfort and safety.",
+      "step_caption_start": "05:32",
+      "step_caption_end": "05:47"
+    }
+  ],
+  "video_length": 384
+}

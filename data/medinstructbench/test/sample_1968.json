@@ -1,0 +1,22 @@
+{
+  "sample_id": 1968,
+  "question": "How to numb the injection area prior to an injection?",
+  "video_id": "5vq6rPKpUnc",
+  "segment_start": "02:21",
+  "segment_end": "02:36",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Apply firm thumb pressure on the chosen injection site for about 30 seconds immediately before the injection.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Apply an ice pack to the injection site before the injection to numb the area.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:36"
+    }
+  ],
+  "video_length": 536
+}

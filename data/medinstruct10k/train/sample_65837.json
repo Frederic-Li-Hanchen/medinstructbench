@@ -1,0 +1,25 @@
+{
+  "sample_id": 65837,
+  "video_id": "petDUyyPmA4",
+  "question": "how to remove the filter retention plate from a sterilization container for cleaning?",
+  "segment_start": "01:23",
+  "segment_end": "01:56",
+  "steps_list": [
+    {
+      "step_caption": "Place the filter retention plate into a basket for cleaning.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Push the latch to release and remove the filter retention plate.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Remove and discard the single-use filters.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:56"
+    }
+  ],
+  "video_length": 167
+}

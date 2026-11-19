@@ -1,0 +1,22 @@
+{
+  "sample_id": 2702,
+  "question": "How to hold your phone to avoid poor posture?",
+  "video_id": "EnAyXA3_Mo4",
+  "segment_start": "06:37",
+  "segment_end": "06:59",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Finish the wall slide by lowering the arms down from the wall.",
+      "step_caption_start": "06:37",
+      "step_caption_end": "06:39"
+    },
+    {
+      "step_caption": "Hold the phone up at eye level with bent arms, keeping the neck neutral instead of looking down.",
+      "step_caption_start": "06:39",
+      "step_caption_end": "06:59"
+    }
+  ],
+  "video_length": 600
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 58108,
+  "video_id": "AP0T09QpIfI",
+  "question": "how to use a nasal irrigation device?",
+  "segment_start": "00:48",
+  "segment_end": "01:24",
+  "steps_list": [
+    {
+      "step_caption": "Insert the device into one nostril and tilt your head sideways.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Blow your nose and refill the device with warm water.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Insert the device into the other nostril and repeat the process.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Blow your nose again and repeat the process as needed.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:24"
+    }
+  ],
+  "video_length": 205
+}

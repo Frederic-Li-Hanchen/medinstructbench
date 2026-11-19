@@ -1,0 +1,25 @@
+{
+  "sample_id": 68555,
+  "video_id": "mQ6m4Q2b_P4",
+  "question": "how to test if a soft contact lens is properly centered in the eye?",
+  "segment_start": "01:11",
+  "segment_end": "02:14",
+  "steps_list": [
+    {
+      "step_caption": "Ensure the soft contact lens is completely centered in all positions",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Perform a push-up test to indicate how tight or loose the contact lens is",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Remove the soft contact lens",
+      "step_caption_start": "01:45",
+      "step_caption_end": "02:14"
+    }
+  ],
+  "video_length": 134
+}

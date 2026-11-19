@@ -1,0 +1,25 @@
+{
+  "sample_id": 70059,
+  "video_id": "2m9wjWsrML0",
+  "question": "how to apply a poultice mixture to the affected area?",
+  "segment_start": "05:19",
+  "segment_end": "06:10",
+  "steps_list": [
+    {
+      "step_caption": "Place the poultice mixture onto a piece of gauze or cotton.",
+      "step_caption_start": "05:19",
+      "step_caption_end": "05:31"
+    },
+    {
+      "step_caption": "Apply the poultice to the affected area.",
+      "step_caption_start": "05:31",
+      "step_caption_end": "05:37"
+    },
+    {
+      "step_caption": "Wrap the area with plastic or flannel to secure the poultice.",
+      "step_caption_start": "05:37",
+      "step_caption_end": "06:10"
+    }
+  ],
+  "video_length": 464
+}

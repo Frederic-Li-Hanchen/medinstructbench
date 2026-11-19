@@ -1,0 +1,35 @@
+{
+  "sample_id": 4804,
+  "video_id": "OmHdOVEp06E",
+  "question": "how to use a neti pot to clean the nasal passages?",
+  "segment_start": "00:10",
+  "segment_end": "01:09",
+  "steps_list": [
+    {
+      "step_caption": "Fill a clean neti pot with boiled, clean water.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Add a pre-measured salt solution packet into the neti pot.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Place the spout of the neti pot securely into one nostril.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Tilt your head to the side so the opposite nostril is lower than your throat.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Pour the solution into your nostril and allow it to flow out the other side.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:09"
+    }
+  ],
+  "video_length": 104
+}

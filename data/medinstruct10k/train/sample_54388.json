@@ -1,0 +1,20 @@
+{
+  "sample_id": 54388,
+  "video_id": "8TPgS9fNMhk",
+  "question": "how to perform a daily check and reset on a defibrillator monitor?",
+  "segment_start": "00:13",
+  "segment_end": "00:57",
+  "steps_list": [
+    {
+      "step_caption": "Plug the cord into the test plug",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Check the function window and reset it",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:57"
+    }
+  ],
+  "video_length": 121
+}

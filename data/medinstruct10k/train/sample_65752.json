@@ -1,0 +1,25 @@
+{
+  "sample_id": 65752,
+  "video_id": "ld_8zROYDzw",
+  "question": "how to safely clean your ears",
+  "segment_start": "00:00",
+  "segment_end": "01:17",
+  "steps_list": [
+    {
+      "step_caption": "Wash your ears with soap and water while showering.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Wrap a towel around your finger to mop out the water.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "See a medical professional if your ear is clogged.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:17"
+    }
+  ],
+  "video_length": 76
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 7004,
+  "video_id": "p3yBBNM3l4Y",
+  "question": "how to prepare a nebulizer medication with Atrovent and normal saline",
+  "segment_start": "02:55",
+  "segment_end": "03:38",
+  "steps_list": [
+    {
+      "step_caption": "Dispense 1 ml of Atrovent into the nebulizer cup.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Draw 3 ml of normal saline and dispense it into the nebulizer cup.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Dispose of the needle without recapping it.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:38"
+    }
+  ],
+  "video_length": 602
+}

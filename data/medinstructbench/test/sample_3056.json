@@ -1,0 +1,77 @@
+{
+  "sample_id": 3056,
+  "question": "How to assess someone who has collapsed or is unconscious?",
+  "video_id": "ea1RJUOiNfQ",
+  "segment_start": "00:38",
+  "segment_end": "03:39",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Check for any danger to make sure it is safe to approach the casualty.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Check for a response by introducing yourself and asking the casualty questions as you approach.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Kneel down beside the casualty.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Gently shake the casualty's shoulders and speak to them.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Pinch the casualty's earlobe to check for a response to pain.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Open the casualty's airway by tilting the head back with one hand on the forehead and two fingers under the chin.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Check for normal breathing for up to 10 seconds with your ear and cheek over the nose and mouth while watching the chest.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Call for help if the casualty is not breathing normally.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Ask a helper to call 999 or 112 and bring an AED.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Begin CPR with chest compressions.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Check circulation by looking down the body for signs of severe bleeding.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Control any severe bleeding.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Call 999 or 112 for emergency help before continuing to treat the casualty.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:39"
+    }
+  ],
+  "video_length": 243
+}

@@ -1,0 +1,15 @@
+{
+  "sample_id": 12020,
+  "video_id": "zbXoSRov2Yc",
+  "question": "how to use an automated external defibrillator (AED)?",
+  "segment_start": "00:38",
+  "segment_end": "00:45",
+  "steps_list": [
+    {
+      "step_caption": "Press the shock button if the AED advises a shock, or continue CPR if no shock is advised.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:45"
+    }
+  ],
+  "video_length": 129
+}

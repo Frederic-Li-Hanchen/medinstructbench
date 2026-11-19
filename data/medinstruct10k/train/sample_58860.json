@@ -1,0 +1,25 @@
+{
+  "sample_id": 58860,
+  "video_id": "D5uywZB79HY",
+  "question": "how to measure the internal rotation of the humerus?",
+  "segment_start": "03:30",
+  "segment_end": "04:11",
+  "steps_list": [
+    {
+      "step_caption": "Swing the client's forearm towards their body to measure the internal rotation of the humerus.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:47"
+    },
+    {
+      "step_caption": "Have the client sit with their humerus abducted 90 degrees and elbow flexed 90 degrees as an alternate position.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "04:00"
+    },
+    {
+      "step_caption": "Place the axis of the goniometer on the olecranon process of the client's elbow.",
+      "step_caption_start": "04:00",
+      "step_caption_end": "04:11"
+    }
+  ],
+  "video_length": 463
+}

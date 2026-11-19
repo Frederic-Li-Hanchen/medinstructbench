@@ -1,0 +1,25 @@
+{
+  "sample_id": 48395,
+  "video_id": "s2wI73oI6po",
+  "question": "how to put on socks after applying foot cream",
+  "segment_start": "09:29",
+  "segment_end": "09:53",
+  "steps_list": [
+    {
+      "step_caption": "Apply a generous amount of foot cream to your feet.",
+      "step_caption_start": "09:29",
+      "step_caption_end": "09:38"
+    },
+    {
+      "step_caption": "Put a sock on one foot.",
+      "step_caption_start": "09:38",
+      "step_caption_end": "09:47"
+    },
+    {
+      "step_caption": "Put a sock on the other foot.",
+      "step_caption_start": "09:47",
+      "step_caption_end": "09:53"
+    }
+  ],
+  "video_length": 754
+}

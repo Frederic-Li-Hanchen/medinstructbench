@@ -1,0 +1,30 @@
+{
+  "sample_id": 16161,
+  "video_id": "DzpRjE5ekVk",
+  "question": "how to cool the burn?",
+  "segment_start": "00:13",
+  "segment_end": "00:42",
+  "steps_list": [
+    {
+      "step_caption": "Soothe the burn with water.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Cool the burn under running water for at least 10 minutes.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Loosely cover the burn with a sterile bandage.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Soak the burn with the bandage in cool water.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:42"
+    }
+  ],
+  "video_length": 71
+}

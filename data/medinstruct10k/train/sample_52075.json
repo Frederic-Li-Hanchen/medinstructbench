@@ -1,0 +1,25 @@
+{
+  "sample_id": 52075,
+  "video_id": "_R5mR2uFFS8",
+  "question": "how to correctly orient and place stethoscope ear tips",
+  "segment_start": "02:30",
+  "segment_end": "02:55",
+  "steps_list": [
+    {
+      "step_caption": "Orient the stethoscope ear tips to point forward.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Insert the ear tips into your ears to align with the angle of your ear canals.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Do not share the stethoscope to prevent transferring infections via the ear tips.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "02:55"
+    }
+  ],
+  "video_length": 435
+}

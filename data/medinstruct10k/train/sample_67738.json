@@ -1,0 +1,30 @@
+{
+  "sample_id": 67738,
+  "video_id": "W_CkSv3sBZ8",
+  "question": "how to prepare an AED trainer and follow its initial automated prompts?",
+  "segment_start": "02:06",
+  "segment_end": "02:33",
+  "steps_list": [
+    {
+      "step_caption": "Remove the lid from the AED trainer.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Follow the prompt to open the airway.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Follow the prompt to check for breathing.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Follow the prompt to attach the defib pads to the patient.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:33"
+    }
+  ],
+  "video_length": 284
+}

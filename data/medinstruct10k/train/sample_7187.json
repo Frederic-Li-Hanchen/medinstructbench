@@ -1,0 +1,30 @@
+{
+  "sample_id": 7187,
+  "video_id": "fz2WCNbBDBM",
+  "question": "how to clean and disinfect a nebulizer?",
+  "segment_start": "02:59",
+  "segment_end": "03:27",
+  "steps_list": [
+    {
+      "step_caption": "Wash all nebulizer parts with soap and warm water.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:09"
+    },
+    {
+      "step_caption": "Soak the nebulizer parts in a solution of distilled white vinegar and warm water.",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Rinse the parts with sterile water.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Shake off excess water and air dry the parts on a paper towel.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:27"
+    }
+  ],
+  "video_length": 214
+}

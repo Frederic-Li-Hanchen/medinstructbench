@@ -1,0 +1,25 @@
+{
+  "sample_id": 24174,
+  "video_id": "RDtgzNWmYBw",
+  "question": "how to identify the components of a sterile medical procedure kit?",
+  "segment_start": "00:28",
+  "segment_end": "00:52",
+  "steps_list": [
+    {
+      "step_caption": "Locate the chlorhexidine applicator and the sterile drape.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Identify the 1% lidocaine and 3 mL syringe for local anesthesia.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Identify the 5 mL non-Luer lock syringes.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:52"
+    }
+  ],
+  "video_length": 862
+}

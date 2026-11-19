@@ -1,0 +1,25 @@
+{
+  "sample_id": 5258,
+  "video_id": "HvaU7W635to",
+  "question": "how to remove a bandage from a wound using saline solution?",
+  "segment_start": "01:12",
+  "segment_end": "01:30",
+  "steps_list": [
+    {
+      "step_caption": "Get normal saline solution.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Soak the bandage in the solution and remove it.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Inspect the wound.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:30"
+    }
+  ],
+  "video_length": 890
+}

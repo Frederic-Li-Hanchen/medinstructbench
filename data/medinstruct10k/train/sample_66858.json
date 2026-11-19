@@ -1,0 +1,25 @@
+{
+  "sample_id": 66858,
+  "video_id": "wW5-QYmoCgU",
+  "question": "how to treat a snapping turtle bite?",
+  "segment_start": "07:51",
+  "segment_end": "09:16",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the first aid kit.",
+      "step_caption_start": "07:51",
+      "step_caption_end": "08:12"
+    },
+    {
+      "step_caption": "Clean the cut with water and apply a gauze.",
+      "step_caption_start": "08:12",
+      "step_caption_end": "08:23"
+    },
+    {
+      "step_caption": "Apply a compression bandage onto the wound to stop the bleeding.",
+      "step_caption_start": "08:23",
+      "step_caption_end": "09:16"
+    }
+  ],
+  "video_length": 895
+}

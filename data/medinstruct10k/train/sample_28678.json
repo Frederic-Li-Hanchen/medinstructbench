@@ -1,0 +1,30 @@
+{
+  "sample_id": 28678,
+  "video_id": "pQnb_MYdl6I",
+  "question": "how to check your radial pulse?",
+  "segment_start": "02:35",
+  "segment_end": "02:56",
+  "steps_list": [
+    {
+      "step_caption": "Hold up your arm.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Hold up the index and middle finger of the other hand.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Place those fingers on the inside of the opposite wrist.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Keep the fingers still to feel the pulse.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "02:56"
+    }
+  ],
+  "video_length": 431
+}

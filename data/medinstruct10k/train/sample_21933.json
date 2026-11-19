@@ -1,0 +1,25 @@
+{
+  "sample_id": 21933,
+  "video_id": "08IbfaAILhs",
+  "question": "how to dispose of used medical needles in a makeshift sharps container?",
+  "segment_start": "06:13",
+  "segment_end": "06:46",
+  "steps_list": [
+    {
+      "step_caption": "Remove the used lancet from the lancing device.",
+      "step_caption_start": "06:13",
+      "step_caption_end": "06:28"
+    },
+    {
+      "step_caption": "Retrieve an empty test strip container to serve as a makeshift sharps container.",
+      "step_caption_start": "06:28",
+      "step_caption_end": "06:40"
+    },
+    {
+      "step_caption": "Place the used lancet into the test strip container.",
+      "step_caption_start": "06:40",
+      "step_caption_end": "06:46"
+    }
+  ],
+  "video_length": 511
+}

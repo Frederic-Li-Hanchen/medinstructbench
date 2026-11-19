@@ -1,0 +1,25 @@
+{
+  "sample_id": 60250,
+  "video_id": "fkZA-C0hj6E",
+  "question": "how to help an infant who is choking?",
+  "segment_start": "00:19",
+  "segment_end": "00:47",
+  "steps_list": [
+    {
+      "step_caption": "Take the infant over your forearm and hold his head with your hand.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Place him at a 45 degree angle.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Give him 5 back slaps between the shoulder blades.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:47"
+    }
+  ],
+  "video_length": 178
+}

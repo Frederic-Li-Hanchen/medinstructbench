@@ -1,0 +1,20 @@
+{
+  "sample_id": 58159,
+  "video_id": "zuJkjrwTXN8",
+  "question": "how to clean a wound",
+  "segment_start": "00:08",
+  "segment_end": "00:36",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands and remove the dressing from your wound.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Use the wrapper of the gauze to keep it sterile while you wet it with saline for cleaning.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:36"
+    }
+  ],
+  "video_length": 94
+}

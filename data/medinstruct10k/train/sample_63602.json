@@ -1,0 +1,30 @@
+{
+  "sample_id": 63602,
+  "video_id": "CnbkWUGW4dQ",
+  "question": "how do i revive a baby?",
+  "segment_start": "01:38",
+  "segment_end": "02:30",
+  "steps_list": [
+    {
+      "step_caption": "Tilt the baby's head back slightly",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Cover the baby's nose and mouth with your mouth and blow gently twice",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions and two breaths",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Continue cardiopulmonary resuscitation until help arrives or the baby shows signs of life",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:30"
+    }
+  ],
+  "video_length": 149
+}

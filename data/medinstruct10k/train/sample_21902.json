@@ -1,0 +1,20 @@
+{
+  "sample_id": 21902,
+  "video_id": "sNRcISDZbXk",
+  "question": "how to draw up insulin?",
+  "segment_start": "00:57",
+  "segment_end": "01:19",
+  "steps_list": [
+    {
+      "step_caption": "Slowly insert the syringe into the insulin.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Draw up the appropriate amount of insulin.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:19"
+    }
+  ],
+  "video_length": 148
+}

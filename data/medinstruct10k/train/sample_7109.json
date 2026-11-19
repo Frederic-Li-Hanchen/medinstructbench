@@ -1,0 +1,35 @@
+{
+  "sample_id": 7109,
+  "video_id": "KCALJSjGZNc",
+  "question": "how to use a face mask with a child?",
+  "segment_start": "00:09",
+  "segment_end": "01:29",
+  "steps_list": [
+    {
+      "step_caption": "Plug the compressor in and connect the nebulizer cup, mask, and tubing.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Place the mask on the child's face and slip the strap over their head.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Adjust the strap to ensure the mask fits comfortably.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Provide the child with a book or activity to keep them occupied during the treatment.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Turn on the compressor to start the treatment and ensure the child is breathing comfortably.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:29"
+    }
+  ],
+  "video_length": 92
+}

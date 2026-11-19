@@ -1,0 +1,32 @@
+{
+  "sample_id": 776,
+  "question": "How to get rid of knots in the upper back and shoulders with a ball and sock?",
+  "video_id": "fBpYx1XsMqg",
+  "segment_start": "07:32",
+  "segment_end": "08:31",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place a lacrosse ball or tennis ball inside a sock.",
+      "step_caption_start": "07:32",
+      "step_caption_end": "07:53"
+    },
+    {
+      "step_caption": "Swing the sock over your shoulder so the ball rests on the tight upper back muscle.",
+      "step_caption_start": "07:53",
+      "step_caption_end": "08:00"
+    },
+    {
+      "step_caption": "Lean back against the wall with the ball pinned over the trigger point.",
+      "step_caption_start": "08:00",
+      "step_caption_end": "08:12"
+    },
+    {
+      "step_caption": "Massage the area by moving against the ball, or hold steady pressure on the trigger point.",
+      "step_caption_start": "08:12",
+      "step_caption_end": "08:31"
+    }
+  ],
+  "video_length": 719
+}

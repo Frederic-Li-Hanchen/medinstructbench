@@ -1,0 +1,25 @@
+{
+  "sample_id": 1706,
+  "video_id": "tnEre7FHUAQ",
+  "question": "how to use a nasal spray?",
+  "segment_start": "00:29",
+  "segment_end": "01:19",
+  "steps_list": [
+    {
+      "step_caption": "Shake the liquid-based nasal spray.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Prime the nasal spray by pushing it down until a mist comes out.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Tilt your head down and pull your nostril outwards.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:19"
+    }
+  ],
+  "video_length": 188
+}

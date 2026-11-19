@@ -1,0 +1,30 @@
+{
+  "sample_id": 69667,
+  "video_id": "NfASnq6fxzU",
+  "question": "how to perform lunges correctly?",
+  "segment_start": "00:37",
+  "segment_end": "01:32",
+  "steps_list": [
+    {
+      "step_caption": "Step out with one leg, lower your back knee toward the ground, and push back up to the starting position.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Maintain a straight posture throughout the entire movement, avoiding any forward lean.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Avoid taking a short step to prevent your front knee from extending past your toes, which places unnecessary stress on the joint.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Take a large step forward and lower yourself until your front knee forms a 90-degree angle, ensuring it does not move forward or backward.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:32"
+    }
+  ],
+  "video_length": 158
+}

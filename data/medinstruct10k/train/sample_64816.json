@@ -1,0 +1,30 @@
+{
+  "sample_id": 64816,
+  "video_id": "76g_tNWMhCE",
+  "question": "how to check for breast cancer?",
+  "segment_start": "01:28",
+  "segment_end": "05:25",
+  "steps_list": [
+    {
+      "step_caption": "Palpate the first breast.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Palpate the other breast.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Examine the axillary lymph nodes.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "04:02"
+    },
+    {
+      "step_caption": "Examine the regional lymph nodes.",
+      "step_caption_start": "04:02",
+      "step_caption_end": "05:25"
+    }
+  ],
+  "video_length": 339
+}

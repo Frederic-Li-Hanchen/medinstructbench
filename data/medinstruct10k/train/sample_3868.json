@@ -1,0 +1,25 @@
+{
+  "sample_id": 3868,
+  "video_id": "9S1lrliT9w0",
+  "question": "how to tell if a piece of skin is an egg or dandruff",
+  "segment_start": "01:47",
+  "segment_end": "02:38",
+  "steps_list": [
+    {
+      "step_caption": "Inspect the hair strands to locate a tiny white particle.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Pinch the particle and attempt to slide it along the hair; if it does not move, it is an egg.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Test another particle using the same method to determine if it is an egg or dandruff.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:38"
+    }
+  ],
+  "video_length": 200
+}

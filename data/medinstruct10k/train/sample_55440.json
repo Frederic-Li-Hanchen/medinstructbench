@@ -1,0 +1,30 @@
+{
+  "sample_id": 55440,
+  "video_id": "_D7khergri4",
+  "question": "how to replace the cuff on a forearm crutch?",
+  "segment_start": "05:01",
+  "segment_end": "06:35",
+  "steps_list": [
+    {
+      "step_caption": "Slide the piece onto the crutch.",
+      "step_caption_start": "05:01",
+      "step_caption_end": "05:08"
+    },
+    {
+      "step_caption": "Replace the cuff by sliding it onto the crutch, lining up the holes, and inserting the Allen bolt.",
+      "step_caption_start": "05:08",
+      "step_caption_end": "05:25"
+    },
+    {
+      "step_caption": "Tighten the bolt with an Allen key until it is snug.",
+      "step_caption_start": "05:25",
+      "step_caption_end": "06:06"
+    },
+    {
+      "step_caption": "Insert the lower tube into the upper tube and tighten the Allen bolt.",
+      "step_caption_start": "06:06",
+      "step_caption_end": "06:35"
+    }
+  ],
+  "video_length": 400
+}

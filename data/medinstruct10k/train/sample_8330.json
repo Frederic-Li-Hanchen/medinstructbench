@@ -1,0 +1,40 @@
+{
+  "sample_id": 8330,
+  "video_id": "CJ_QT_NRkis",
+  "question": "how to put in a new pair of contact lenses?",
+  "segment_start": "05:55",
+  "segment_end": "08:21",
+  "steps_list": [
+    {
+      "step_caption": "Remove the contact lens from its storage case.",
+      "step_caption_start": "05:55",
+      "step_caption_end": "06:16"
+    },
+    {
+      "step_caption": "Put a few drops of contact lens solution into the palm of your hand.",
+      "step_caption_start": "06:16",
+      "step_caption_end": "06:27"
+    },
+    {
+      "step_caption": "Gently rub both sides of the contact lens in the solution using your finger.",
+      "step_caption_start": "06:27",
+      "step_caption_end": "07:16"
+    },
+    {
+      "step_caption": "Place the lens on your fingertip to ensure it is shaped correctly and free of debris.",
+      "step_caption_start": "07:16",
+      "step_caption_end": "07:27"
+    },
+    {
+      "step_caption": "Add a few drops of solution directly into the bowl of the lens.",
+      "step_caption_start": "07:27",
+      "step_caption_end": "07:44"
+    },
+    {
+      "step_caption": "Hold your eyelids open, place the lens on your eye, gently dry the area, and blink.",
+      "step_caption_start": "07:44",
+      "step_caption_end": "08:21"
+    }
+  ],
+  "video_length": 707
+}

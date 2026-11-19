@@ -1,0 +1,30 @@
+{
+  "sample_id": 27996,
+  "video_id": "ddY1kuI-a4U",
+  "question": "how to change the battery in a hearing aid",
+  "segment_start": "03:14",
+  "segment_end": "03:42",
+  "steps_list": [
+    {
+      "step_caption": "Open up the battery drawer and lift the battery out",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:16"
+    },
+    {
+      "step_caption": "Take a new battery out of the packet and peel off the sticker",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Ensure the flat positive side is facing upwards",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Do not force it to close if it is wrong, turn it over and try again",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:42"
+    }
+  ],
+  "video_length": 497
+}

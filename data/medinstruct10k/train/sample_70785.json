@@ -1,0 +1,35 @@
+{
+  "sample_id": 70785,
+  "video_id": "MiLqejlU7xE",
+  "question": "how to clean the teeth with a tooth brush?",
+  "segment_start": "00:20",
+  "segment_end": "01:27",
+  "steps_list": [
+    {
+      "step_caption": "Position the toothbrush in front of the tooth and touch the gum.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Pull the lip away to prevent it from pushing the brush.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Move the brush slowly along the shape of the front of the teeth.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Brush the back side of each tooth.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Hold the brush against the chewing surfaces of the back teeth.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:27"
+    }
+  ],
+  "video_length": 92
+}

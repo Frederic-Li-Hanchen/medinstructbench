@@ -1,0 +1,30 @@
+{
+  "sample_id": 7885,
+  "video_id": "aOZqtphVkcg",
+  "question": "how to renew the earplugs?",
+  "segment_start": "00:30",
+  "segment_end": "01:59",
+  "steps_list": [
+    {
+      "step_caption": "Use the renewal tool to push the old filter out of the right earplug",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Remove a new tip from the right side and attach it to the right earplug",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Use the renewal tool to push the old filter out of the left earplug",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Remove a new tip from the left side and attach it to the left earplug",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:59"
+    }
+  ],
+  "video_length": 123
+}

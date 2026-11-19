@@ -1,0 +1,20 @@
+{
+  "sample_id": 7632,
+  "video_id": "U4mEECAQeaI",
+  "question": "how to treat a bruise?",
+  "segment_start": "01:56",
+  "segment_end": "02:33",
+  "steps_list": [
+    {
+      "step_caption": "Make a paste of crushed spinach leaves, apply on the bruise, leave it for 20 minutes, and wash off.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Tie up ice cubes in a piece of cloth, apply on the bruise for 5 minutes, and follow by applying a hot compress after 1 hour.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:33"
+    }
+  ],
+  "video_length": 180
+}

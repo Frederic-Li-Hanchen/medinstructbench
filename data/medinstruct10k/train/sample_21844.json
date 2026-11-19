@@ -1,0 +1,35 @@
+{
+  "sample_id": 21844,
+  "video_id": "8MPdw-0HbTg",
+  "question": "how to inject insulin into the body?",
+  "segment_start": "00:50",
+  "segment_end": "02:15",
+  "steps_list": [
+    {
+      "step_caption": "Identify the injection spot.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Clean the injection area with an alcohol prep.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Uncap the insulin syringe.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Pinch the skin.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Inject the insulin.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:15"
+    }
+  ],
+  "video_length": 171
+}

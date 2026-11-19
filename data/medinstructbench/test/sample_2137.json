@@ -1,0 +1,32 @@
+{
+  "sample_id": 2137,
+  "question": "How should you do lower back decompressions for leg pain relief?",
+  "video_id": "ovhjbpXKdz0",
+  "segment_start": "00:09",
+  "segment_end": "01:52",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place a pillow on the floor and lie face down with your stomach over it so it presses against your pelvis.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Relax your whole body and take deep, long breaths for 1 to 3 minutes, repeating 3 to 4 times.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "If you don't feel the stretch, add an extra pillow or bolster on top of the first one.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Lie face down over the stacked pillows to increase hip and lower back flexion, and breathe deeply.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:52"
+    }
+  ],
+  "video_length": 746
+}

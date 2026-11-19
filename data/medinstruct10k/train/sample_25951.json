@@ -1,0 +1,30 @@
+{
+  "sample_id": 25951,
+  "video_id": "xIw05RJH22c",
+  "question": "how to adjust the length of the crutches?",
+  "segment_start": "01:04",
+  "segment_end": "02:35",
+  "steps_list": [
+    {
+      "step_caption": "Assess the initial crutch length to ensure a two-finger gap below the armpit.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Adjust the crutch length to match the user's height using the marked settings.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Re-test the adjusted crutch to confirm the proper two-finger gap.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Adjust the second crutch to match the height setting of the first crutch.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:35"
+    }
+  ],
+  "video_length": 384
+}

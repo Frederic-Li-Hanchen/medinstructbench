@@ -1,0 +1,35 @@
+{
+  "sample_id": 68999,
+  "video_id": "JSC79hBbAuU",
+  "question": "how to apply an adhesive bandage to a finger to ensure a secure fit",
+  "segment_start": "02:08",
+  "segment_end": "03:09",
+  "steps_list": [
+    {
+      "step_caption": "Wrap a split-end bandage around a finger joint by crossing the strips into an 'X' shape.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Recognize that a standard bandage leaves gaps on a tapering fingertip.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Secure the fingertip by crossing the split ends of the bandage to eliminate gaps.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Observe that bending a finger with a standard bandage on the joint causes it to bulge and create gaps.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Ensure the crossed bandage on the joint remains secure and gap-free when bent.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:09"
+    }
+  ],
+  "video_length": 190
+}

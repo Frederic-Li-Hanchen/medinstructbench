@@ -1,0 +1,35 @@
+{
+  "sample_id": 67389,
+  "video_id": "QBFipHPFC9U",
+  "question": "how to prepare soup for a sore throat?",
+  "segment_start": "01:11",
+  "segment_end": "01:43",
+  "steps_list": [
+    {
+      "step_caption": "Pour water into a pressure cooker.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Add chopped carrot and chopped tomato.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Include spinach leaves and chopped beetroots.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Pressure cook for 2-3 whistles and allow it to cool.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Blend the ingredients together.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:43"
+    }
+  ],
+  "video_length": 201
+}

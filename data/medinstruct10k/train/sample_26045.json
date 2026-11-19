@@ -1,0 +1,30 @@
+{
+  "sample_id": 26045,
+  "video_id": "Wcsn10sfI0A",
+  "question": "how to adjust the depth of the hand grip on a crutches?",
+  "segment_start": "00:11",
+  "segment_end": "01:34",
+  "steps_list": [
+    {
+      "step_caption": "Identify the main components of the arthritic crutch, including the arm rest and velcro strap.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Loosen the two screws with the provided Allen key and slide the hand grip to adjust its depth.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Loosen the side screw to pivot the hand grip to a comfortable angle, then tighten the screw to lock it.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Place your forearm into the upper arm rest and grip the handle to test the crutch.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:34"
+    }
+  ],
+  "video_length": 153
+}

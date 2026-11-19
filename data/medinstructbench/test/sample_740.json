@@ -1,0 +1,42 @@
+{
+  "sample_id": 740,
+  "question": "How to prepare for and check into a bone density scan?",
+  "video_id": "n6F6DO4BUAU",
+  "segment_start": "00:11",
+  "segment_end": "00:54",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Wear a two-piece outfit to your bone density scan appointment.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:20"
+    },
+    {
+      "step_caption": "Avoid clothing with metal grommets, zippers or underwire bras, and remove all jewelry and body piercings.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Have any previous outside imaging sent to the hospital in advance.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Check in at the front desk of the imaging facility.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Fill out the paperwork, including the medical history form and the reason for the scan.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Wait in the waiting area until the technologist calls you, then go with them.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:54"
+    }
+  ],
+  "video_length": 112
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 6929,
+  "video_id": "Nfuc1lPY5cA",
+  "question": "how to use a nebulizer?",
+  "segment_start": "17:08",
+  "segment_end": "18:54",
+  "steps_list": [
+    {
+      "step_caption": "Unscrew the top of the nebulizer dosing cup.",
+      "step_caption_start": "17:08",
+      "step_caption_end": "17:26"
+    },
+    {
+      "step_caption": "Pour the liquid medication into the dosing cup.",
+      "step_caption_start": "17:26",
+      "step_caption_end": "17:52"
+    },
+    {
+      "step_caption": "Screw the top back onto the nebulizer cup securely.",
+      "step_caption_start": "17:52",
+      "step_caption_end": "17:59"
+    },
+    {
+      "step_caption": "Attach a face mask or a mouthpiece to the top of the nebulizer cup.",
+      "step_caption_start": "17:59",
+      "step_caption_end": "18:26"
+    },
+    {
+      "step_caption": "Turn on the nebulizer and ensure aerosol mist is flowing while keeping the cup upright.",
+      "step_caption_start": "18:26",
+      "step_caption_end": "18:54"
+    }
+  ],
+  "video_length": 1481
+}

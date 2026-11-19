@@ -1,0 +1,35 @@
+{
+  "sample_id": 70230,
+  "video_id": "THoVkxRzk8g",
+  "question": "how to pack an open wound and apply a dressing?",
+  "segment_start": "02:33",
+  "segment_end": "05:51",
+  "steps_list": [
+    {
+      "step_caption": "Wet a strip of gauze with saline",
+      "step_caption_start": "02:33",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Pack the wound with the wet gauze",
+      "step_caption_start": "03:08",
+      "step_caption_end": "04:27"
+    },
+    {
+      "step_caption": "Place dry gauze over the wound",
+      "step_caption_start": "04:27",
+      "step_caption_end": "05:03"
+    },
+    {
+      "step_caption": "Place an ABD pad over the dry gauze",
+      "step_caption_start": "05:03",
+      "step_caption_end": "05:32"
+    },
+    {
+      "step_caption": "Tape down the ABD pad",
+      "step_caption_start": "05:32",
+      "step_caption_end": "05:51"
+    }
+  ],
+  "video_length": 352
+}

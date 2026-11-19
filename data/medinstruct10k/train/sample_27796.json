@@ -1,0 +1,30 @@
+{
+  "sample_id": 27796,
+  "video_id": "NVD2wkNgE-o",
+  "question": "how to perform chest compressions?",
+  "segment_start": "01:01",
+  "segment_end": "02:15",
+  "steps_list": [
+    {
+      "step_caption": "Give compressions at a rate of 100 to 120 compressions a minute.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Allow the chest to return to its natural position between compressions.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Stop after 30 compressions and open the airway using the head-tilt-chin-lift maneuver.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Use the jaw-thrust maneuver if a neck injury is suspected, give two breaths, and resume chest compressions.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:15"
+    }
+  ],
+  "video_length": 159
+}

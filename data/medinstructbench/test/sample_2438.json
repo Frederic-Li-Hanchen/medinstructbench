@@ -1,0 +1,32 @@
+{
+  "sample_id": 2438,
+  "question": "How to do hip stretch exercises that activate the glutes?",
+  "video_id": "Q8m25MkEr0o",
+  "segment_start": "16:46",
+  "segment_end": "17:50",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back and hug one knee to your chest, working the hip around in the position that feels stiffest.",
+      "step_caption_start": "16:46",
+      "step_caption_end": "16:58"
+    },
+    {
+      "step_caption": "Rotate the bent knee across the body to the opposite side with arms out, and hold the stretch while breathing.",
+      "step_caption_start": "16:58",
+      "step_caption_end": "17:15"
+    },
+    {
+      "step_caption": "Change legs and hug the opposite knee to your chest, holding and breathing for 10\u201320 seconds.",
+      "step_caption_start": "17:15",
+      "step_caption_end": "17:46"
+    },
+    {
+      "step_caption": "Sit up and bring the soles of your feet together for the adductor stretch.",
+      "step_caption_start": "17:46",
+      "step_caption_end": "17:50"
+    }
+  ],
+  "video_length": 1315
+}

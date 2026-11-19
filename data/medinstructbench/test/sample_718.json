@@ -1,0 +1,32 @@
+{
+  "sample_id": 718,
+  "question": "How should you do lower back twisting stretches that work on the lower back and glutes muscles?",
+  "video_id": "sOGyQ0sLk6c",
+  "segment_start": "07:20",
+  "segment_end": "08:20",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on the ground and pull the opposite leg over your body with the opposite arm.",
+      "step_caption_start": "07:20",
+      "step_caption_end": "07:26"
+    },
+    {
+      "step_caption": "Keep the knee bent and keep the upper back flat against the floor.",
+      "step_caption_start": "07:26",
+      "step_caption_end": "07:33"
+    },
+    {
+      "step_caption": "Stretch the other arm out straight in the opposite direction.",
+      "step_caption_start": "07:33",
+      "step_caption_end": "07:55"
+    },
+    {
+      "step_caption": "Extend the crossed leg out further to deepen the stretch in the lower back and glutes, then hold.",
+      "step_caption_start": "07:55",
+      "step_caption_end": "08:20"
+    }
+  ],
+  "video_length": 699
+}

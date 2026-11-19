@@ -1,0 +1,35 @@
+{
+  "sample_id": 24391,
+  "video_id": "L-Ha9fghKew",
+  "question": "how to secure a urinary catheter drainage bag and collect a urine sample?",
+  "segment_start": "03:34",
+  "segment_end": "04:59",
+  "steps_list": [
+    {
+      "step_caption": "Inflate the catheter balloon",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Remove sterile gloves",
+      "step_caption_start": "03:45",
+      "step_caption_end": "04:07"
+    },
+    {
+      "step_caption": "Secure the catheter to the patient's leg",
+      "step_caption_start": "04:07",
+      "step_caption_end": "04:17"
+    },
+    {
+      "step_caption": "Hang the drainage bag on the bed frame",
+      "step_caption_start": "04:17",
+      "step_caption_end": "04:28"
+    },
+    {
+      "step_caption": "Collect a urine sample from the drainage bag",
+      "step_caption_start": "04:28",
+      "step_caption_end": "04:59"
+    }
+  ],
+  "video_length": 333
+}

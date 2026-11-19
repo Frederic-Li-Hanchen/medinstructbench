@@ -1,0 +1,25 @@
+{
+  "sample_id": 1556,
+  "video_id": "foD9k8wbSp4",
+  "question": "how to identify a coudé tip catheter",
+  "segment_start": "01:50",
+  "segment_end": "02:09",
+  "steps_list": [
+    {
+      "step_caption": "Bring out the two types of male catheters.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Identify the coudé tip catheter, which has a bent tip.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Identify the smooth tip catheter, which is straight.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:09"
+    }
+  ],
+  "video_length": 300
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 2388,
+  "question": "How to treat a winged scapula with an serratus anterior muscle exercise?",
+  "video_id": "0x67u3QLQnQ",
+  "segment_start": "09:07",
+  "segment_end": "10:28",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit tall with arms straight out in front at 90 degrees, elbows locked, and protract the shoulders forward to work the serratus anterior.",
+      "step_caption_start": "09:07",
+      "step_caption_end": "09:45"
+    },
+    {
+      "step_caption": "Raise the straight arms to about 120\u2013140 degrees and punch up toward the ceiling corner, protracting the shoulder blades forward and slowly returning.",
+      "step_caption_start": "09:45",
+      "step_caption_end": "10:28"
+    }
+  ],
+  "video_length": 835
+}

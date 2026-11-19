@@ -1,0 +1,25 @@
+{
+  "sample_id": 22518,
+  "video_id": "9DMmfWuvxgI",
+  "question": "how to use the steri pen?",
+  "segment_start": "03:55",
+  "segment_end": "04:32",
+  "steps_list": [
+    {
+      "step_caption": "Take your water bottle to a stream to fill it up.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:10"
+    },
+    {
+      "step_caption": "Wipe the threads of the bottle dry.",
+      "step_caption_start": "04:10",
+      "step_caption_end": "04:18"
+    },
+    {
+      "step_caption": "Put the SteriPEN into the bottle and hold it for 90 seconds.",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:32"
+    }
+  ],
+  "video_length": 525
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 107,
+  "question": "How to examine the enlarged spleen?",
+  "video_id": "WSi42C9Nzv8",
+  "segment_start": "05:19",
+  "segment_end": "05:33",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Begin palpating for a suspected enlarged spleen further down in the abdomen.",
+      "step_caption_start": "05:19",
+      "step_caption_end": "05:24"
+    },
+    {
+      "step_caption": "Gently lift the patient's left flank ventrally with the left hand while palpating the spleen with the right hand.",
+      "step_caption_start": "05:24",
+      "step_caption_end": "05:33"
+    }
+  ],
+  "video_length": 353
+}

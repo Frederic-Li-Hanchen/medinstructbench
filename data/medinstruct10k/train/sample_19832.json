@@ -1,0 +1,25 @@
+{
+  "sample_id": 19832,
+  "video_id": "qKMQdbnYD_Q",
+  "question": "how to clean a mouthguard with hot water?",
+  "segment_start": "00:41",
+  "segment_end": "02:31",
+  "steps_list": [
+    {
+      "step_caption": "Fill a cup with hot water",
+      "step_caption_start": "00:41",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Examine the mouthguard",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Dip the mouthguard into the hot water",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:31"
+    }
+  ],
+  "video_length": 287
+}

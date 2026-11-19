@@ -1,0 +1,40 @@
+{
+  "sample_id": 58511,
+  "video_id": "WXaN4Niz9V0",
+  "question": "how to use a nebulizer?",
+  "segment_start": "05:40",
+  "segment_end": "07:49",
+  "steps_list": [
+    {
+      "step_caption": "Unscrew the mask",
+      "step_caption_start": "05:40",
+      "step_caption_end": "05:43"
+    },
+    {
+      "step_caption": "Dump the solution in the cup",
+      "step_caption_start": "05:43",
+      "step_caption_end": "06:08"
+    },
+    {
+      "step_caption": "Twist the mask onto the nebulizer",
+      "step_caption_start": "06:08",
+      "step_caption_end": "06:12"
+    },
+    {
+      "step_caption": "Put the mask over the nose and mouth",
+      "step_caption_start": "06:12",
+      "step_caption_end": "06:24"
+    },
+    {
+      "step_caption": "Turn on the nebulizer",
+      "step_caption_start": "06:24",
+      "step_caption_end": "07:39"
+    },
+    {
+      "step_caption": "Run the nebulizer until the medication is gone",
+      "step_caption_start": "07:39",
+      "step_caption_end": "07:49"
+    }
+  ],
+  "video_length": 500
+}

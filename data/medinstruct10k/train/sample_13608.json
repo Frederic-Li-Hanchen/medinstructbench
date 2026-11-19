@@ -1,0 +1,25 @@
+{
+  "sample_id": 13608,
+  "video_id": "5wb_R09tujo",
+  "question": "how to perform triple lunges?",
+  "segment_start": "00:59",
+  "segment_end": "01:14",
+  "steps_list": [
+    {
+      "step_caption": "Step forward into a front lunge.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Step to the side into a side lunge.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Step backward into a reverse lunge.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:14"
+    }
+  ],
+  "video_length": 99
+}

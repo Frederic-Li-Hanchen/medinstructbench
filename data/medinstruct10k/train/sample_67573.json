@@ -1,0 +1,30 @@
+{
+  "sample_id": 67573,
+  "video_id": "naURIiD1G_0",
+  "question": "how to prepare the insulin syringe?",
+  "segment_start": "01:46",
+  "segment_end": "03:47",
+  "steps_list": [
+    {
+      "step_caption": "Wipe off the top of the vial.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Open the syringe.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Inject 20 units of air into the vial.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "03:22"
+    },
+    {
+      "step_caption": "Draw 20 units of insulin and recap the needle.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:47"
+    }
+  ],
+  "video_length": 430
+}

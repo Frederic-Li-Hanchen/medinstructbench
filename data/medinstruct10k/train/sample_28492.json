@@ -1,0 +1,20 @@
+{
+  "sample_id": 28492,
+  "video_id": "lKtfwiwHjLI",
+  "question": "how to take a blood pressure in the arm?",
+  "segment_start": "08:30",
+  "segment_end": "08:50",
+  "steps_list": [
+    {
+      "step_caption": "Have the patient uncross their legs and rest their arms by their sides.",
+      "step_caption_start": "08:30",
+      "step_caption_end": "08:36"
+    },
+    {
+      "step_caption": "Ask the patient which arm they prefer to use for the blood pressure reading.",
+      "step_caption_start": "08:36",
+      "step_caption_end": "08:50"
+    }
+  ],
+  "video_length": 792
+}

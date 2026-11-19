@@ -1,0 +1,30 @@
+{
+  "sample_id": 27716,
+  "video_id": "qQ8xu-tLTc0",
+  "question": "how to reoxygenate a baby?",
+  "segment_start": "01:34",
+  "segment_end": "02:47",
+  "steps_list": [
+    {
+      "step_caption": "Place your mouth over the baby's mouth and nose.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Open the airway by tilting the baby's head to a horizontal position.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Breathe five gentle puffs of air into the baby.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Push down hard and fast on the center of the chest.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:47"
+    }
+  ],
+  "video_length": 266
+}

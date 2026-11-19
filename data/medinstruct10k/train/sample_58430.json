@@ -1,0 +1,30 @@
+{
+  "sample_id": 58430,
+  "video_id": "RDtgzNWmYBw",
+  "question": "how to insert a subclavian central venous line",
+  "segment_start": "09:43",
+  "segment_end": "10:49",
+  "steps_list": [
+    {
+      "step_caption": "Identify anatomical landmarks for the procedure.",
+      "step_caption_start": "09:43",
+      "step_caption_end": "09:52"
+    },
+    {
+      "step_caption": "Insert the introducer needle inferior to the clavicle.",
+      "step_caption_start": "09:52",
+      "step_caption_end": "10:06"
+    },
+    {
+      "step_caption": "Angle the needle and advance it along the clavicle.",
+      "step_caption_start": "10:06",
+      "step_caption_end": "10:27"
+    },
+    {
+      "step_caption": "Aspirate the syringe while advancing the needle into the vessel.",
+      "step_caption_start": "10:27",
+      "step_caption_end": "10:49"
+    }
+  ],
+  "video_length": 862
+}

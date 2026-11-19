@@ -1,0 +1,37 @@
+{
+  "sample_id": 3037,
+  "question": "How to fix neck stiffness by performing neck turns with a towel?",
+  "video_id": "AtKU8zw2Jxg",
+  "segment_start": "05:16",
+  "segment_end": "06:25",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Grasp both ends of the towel draped around your neck to prepare for chin-tuck neck turns.",
+      "step_caption_start": "05:16",
+      "step_caption_end": "05:33"
+    },
+    {
+      "step_caption": "Stabilize the towel with one hand and tuck in your chin.",
+      "step_caption_start": "05:33",
+      "step_caption_end": "05:43"
+    },
+    {
+      "step_caption": "Pull the towel with the other hand to turn your head to the side while keeping the chin tucked, then return.",
+      "step_caption_start": "05:43",
+      "step_caption_end": "06:01"
+    },
+    {
+      "step_caption": "Switch sides, stabilizing the towel with the opposite hand and tucking your chin.",
+      "step_caption_start": "06:01",
+      "step_caption_end": "06:06"
+    },
+    {
+      "step_caption": "Use the towel to turn your head to the other side, pause briefly, then return to center and relax.",
+      "step_caption_start": "06:06",
+      "step_caption_end": "06:25"
+    }
+  ],
+  "video_length": 595
+}

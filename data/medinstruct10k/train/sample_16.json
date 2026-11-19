@@ -1,0 +1,25 @@
+{
+  "sample_id": 16,
+  "video_id": "ooCPEwN25CU",
+  "question": "how to use a vibrating power flosser to clean between teeth",
+  "segment_start": "00:07",
+  "segment_end": "00:50",
+  "steps_list": [
+    {
+      "step_caption": "Take off and put on flossing tip.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Put flosser in mouth.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Push button on flosser to vibrate.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:50"
+    }
+  ],
+  "video_length": 106
+}

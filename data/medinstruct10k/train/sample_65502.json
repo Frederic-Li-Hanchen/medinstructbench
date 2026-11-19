@@ -1,0 +1,30 @@
+{
+  "sample_id": 65502,
+  "video_id": "JYLUrzT9nm0",
+  "question": "how to clean the top of a contact case?",
+  "segment_start": "02:01",
+  "segment_end": "02:45",
+  "steps_list": [
+    {
+      "step_caption": "Clean the white cap of the contact lens case.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Clean the green cap of the contact lens case.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Allow the contact lens case to air dry.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Fill the contact lens case with solution and close the caps.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:45"
+    }
+  ],
+  "video_length": 211
+}

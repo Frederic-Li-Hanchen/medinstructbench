@@ -1,0 +1,25 @@
+{
+  "sample_id": 64519,
+  "video_id": "35YaIbe8mOU",
+  "question": "how to remove earwax from the ear?",
+  "segment_start": "02:14",
+  "segment_end": "04:10",
+  "steps_list": [
+    {
+      "step_caption": "Fill a plastic bottle with warm water to use for ear irrigation.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Insert the smooth tip of a pen into the bottle cap to create an irrigation nozzle.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Position the nozzle near the ear canal and squeeze the bottle to irrigate the ear and flush out the earwax.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "04:10"
+    }
+  ],
+  "video_length": 339
+}

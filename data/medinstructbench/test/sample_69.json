@@ -1,0 +1,47 @@
+{
+  "sample_id": 69,
+  "question": "How to relieve neck pain by performing rotation mobilization and stretching?",
+  "video_id": "EO36FXqu81M",
+  "segment_start": "03:51",
+  "segment_end": "05:58",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Drape a pillowcase or towel around the back of your neck.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "04:07"
+    },
+    {
+      "step_caption": "Position the towel directly on the spinous process at the back of your neck.",
+      "step_caption_start": "04:07",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Hold the left end of the towel down against your chest with your right hand.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:29"
+    },
+    {
+      "step_caption": "Rotate your head to the left while pulling the towel to push the vertebra slightly further, in small pulses for three sets of five.",
+      "step_caption_start": "04:29",
+      "step_caption_end": "05:12"
+    },
+    {
+      "step_caption": "Let go of the towel, cross your arms, and grab the towel ends again.",
+      "step_caption_start": "05:12",
+      "step_caption_end": "05:20"
+    },
+    {
+      "step_caption": "Keep the towel end held against your chest with your right hand.",
+      "step_caption_start": "05:20",
+      "step_caption_end": "05:23"
+    },
+    {
+      "step_caption": "Pull the towel with your left hand across your cheekbone and behind you to stretch your neck into rotation, holding for 20 seconds three times.",
+      "step_caption_start": "05:23",
+      "step_caption_end": "05:58"
+    }
+  ],
+  "video_length": 586
+}

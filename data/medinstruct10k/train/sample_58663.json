@@ -1,0 +1,35 @@
+{
+  "sample_id": 58663,
+  "video_id": "uCFPeWmCDl8",
+  "question": "how to properly put in a contact lens?",
+  "segment_start": "00:04",
+  "segment_end": "02:56",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands and flick them dry without a towel.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Clean the contact lens with solution in the palm of your hand.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Check the orientation of the lens to ensure it is not inside out.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Hold your eyelids open and place the contact lens onto your eye.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Use a multi-purpose solution for cleaning and storing your lenses.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:56"
+    }
+  ],
+  "video_length": 191
+}

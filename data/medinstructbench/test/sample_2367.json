@@ -1,0 +1,42 @@
+{
+  "sample_id": 2367,
+  "question": "How to identify if you have a pinched femoral nerve or meralgie paresthetica?",
+  "video_id": "WHnHHh7Rgoc",
+  "segment_start": "04:22",
+  "segment_end": "05:53",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit and kick the symptomatic leg straight out and back down as a manual muscle test of the quadriceps.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:45"
+    },
+    {
+      "step_caption": "Compare the kick-out strength of one leg with the other.",
+      "step_caption_start": "04:45",
+      "step_caption_end": "05:05"
+    },
+    {
+      "step_caption": "Perform a single-leg sit-to-stand on the good leg, pushing up with both arms.",
+      "step_caption_start": "05:05",
+      "step_caption_end": "05:29"
+    },
+    {
+      "step_caption": "Repeat the single-leg stand using only one arm for support.",
+      "step_caption_start": "05:29",
+      "step_caption_end": "05:32"
+    },
+    {
+      "step_caption": "Repeat the single-leg stand using only fingertip support.",
+      "step_caption_start": "05:32",
+      "step_caption_end": "05:39"
+    },
+    {
+      "step_caption": "Perform the single-leg sit-to-stand on the affected leg and compare how much arm support you need.",
+      "step_caption_start": "05:39",
+      "step_caption_end": "05:53"
+    }
+  ],
+  "video_length": 750
+}

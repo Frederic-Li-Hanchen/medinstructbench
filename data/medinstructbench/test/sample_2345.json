@@ -1,0 +1,27 @@
+{
+  "sample_id": 2345,
+  "question": "How to do rectus stretches to treat pain?",
+  "video_id": "XMfZT9Hysnc",
+  "segment_start": "02:31",
+  "segment_end": "03:03",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Tie a bed sheet or towel around the ankle of the involved leg.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Lie down on your stomach.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Pull slowly on the sheet to bend the knee until you feel a gentle stretch in the front of the thigh, and hold for 30 seconds.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "03:03"
+    }
+  ],
+  "video_length": 562
+}

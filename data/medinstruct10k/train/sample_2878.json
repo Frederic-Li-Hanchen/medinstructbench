@@ -1,0 +1,40 @@
+{
+  "sample_id": 2878,
+  "video_id": "6EvCdTsE3ow",
+  "question": "how to apply a tourniquet to stop bleeding?",
+  "segment_start": "00:00",
+  "segment_end": "00:51",
+  "steps_list": [
+    {
+      "step_caption": "Apply direct pressure to the wound to attempt to stop the bleeding.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:14"
+    },
+    {
+      "step_caption": "If bleeding persists, prepare to apply a tourniquet above the injury.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Wrap a suitable material, such as a bandage or strip of cloth, around the limb.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Insert a stick into the wrapping and twist it to tighten the tourniquet until the bleeding stops.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Secure the stick and tie the tourniquet firmly in place so it does not loosen.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Mark the patient's forehead with a \"T\" to indicate a tourniquet has been applied.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:51"
+    }
+  ],
+  "video_length": 51
+}

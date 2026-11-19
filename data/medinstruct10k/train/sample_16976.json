@@ -1,0 +1,25 @@
+{
+  "sample_id": 16976,
+  "video_id": "GBtNcgoqND4",
+  "question": "how to perform ear irrigation for earwax removal?",
+  "segment_start": "00:26",
+  "segment_end": "00:49",
+  "steps_list": [
+    {
+      "step_caption": "Flush the ear with fluid.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Allow the fluid to drain into a basin.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Continue to flush the ear with fluid.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:49"
+    }
+  ],
+  "video_length": 130
+}

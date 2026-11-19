@@ -1,0 +1,30 @@
+{
+  "sample_id": 70417,
+  "video_id": "Kih6922gd5c",
+  "question": "how to perform CPR and set up a cardiac monitor during resuscitation",
+  "segment_start": "04:57",
+  "segment_end": "05:12",
+  "steps_list": [
+    {
+      "step_caption": "Switch on the cardiac monitor.",
+      "step_caption_start": "04:57",
+      "step_caption_end": "05:00"
+    },
+    {
+      "step_caption": "Select the appropriate lead on the monitor.",
+      "step_caption_start": "05:00",
+      "step_caption_end": "05:05"
+    },
+    {
+      "step_caption": "Select the appropriate sensitivity on the monitor.",
+      "step_caption_start": "05:05",
+      "step_caption_end": "05:08"
+    },
+    {
+      "step_caption": "Stop CPR to analyze the patient's rhythm.",
+      "step_caption_start": "05:08",
+      "step_caption_end": "05:12"
+    }
+  ],
+  "video_length": 356
+}

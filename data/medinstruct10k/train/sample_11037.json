@@ -1,0 +1,25 @@
+{
+  "sample_id": 11037,
+  "video_id": "ta2EzwkvxIc",
+  "question": "how to transition from lying down to standing to avoid dizziness and nausea",
+  "segment_start": "03:47",
+  "segment_end": "04:16",
+  "steps_list": [
+    {
+      "step_caption": "Rise slowly and plant your feet on the ground",
+      "step_caption_start": "03:47",
+      "step_caption_end": "04:01"
+    },
+    {
+      "step_caption": "Sit for a minute",
+      "step_caption_start": "04:01",
+      "step_caption_end": "04:04"
+    },
+    {
+      "step_caption": "Grab a trash can and a water bottle and walk away slowly",
+      "step_caption_start": "04:04",
+      "step_caption_end": "04:16"
+    }
+  ],
+  "video_length": 354
+}

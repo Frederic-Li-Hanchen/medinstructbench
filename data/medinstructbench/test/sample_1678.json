@@ -1,0 +1,77 @@
+{
+  "sample_id": 1678,
+  "question": "How to use an improvised tourniquet to prevent blood loss?",
+  "video_id": "DVBJ-9fNAxM",
+  "segment_start": "00:04",
+  "segment_end": "03:49",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Use an improvised tourniquet made from strong, pliable material at least 5 cm wide, such as a triangular bandage, only if direct pressure has failed.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Fold a triangular bandage into a band at least 5 cm wide.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Place the bandage on the mid-shaft of the upper arm, above the wound and away from the joint.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Wrap the bandage around the arm and tie a tight half knot on top.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Lay a rigid object such as a knife over the half knot to act as a windlass.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Tie the bandage ends over the windlass to secure it.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Twist the windlass to wind the bandage and increase pressure.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Keep twisting the windlass until all blood flow stops, reassuring the casualty.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Use the bandage tails to wrap and tie the windlass securely in position.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Leave the tourniquet in place and do not remove it until the casualty reaches hospital.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Keep the tourniquet uncovered so it remains visible.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:27"
+    },
+    {
+      "step_caption": "Tell the paramedics that a tourniquet has been applied.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Write a T and the application time on the casualty's forehead.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:49"
+    }
+  ],
+  "video_length": 235
+}

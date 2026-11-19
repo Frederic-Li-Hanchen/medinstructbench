@@ -1,0 +1,30 @@
+{
+  "sample_id": 53574,
+  "video_id": "cmp1GLJ70QI",
+  "question": "how to form a mouth guard?",
+  "segment_start": "00:00",
+  "segment_end": "02:20",
+  "steps_list": [
+    {
+      "step_caption": "Put the mouth guard in hot water.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Put the mouth guard in mouth and let it form.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Put the mouth guard under cold water.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Show the well-formed mouth guard.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "02:20"
+    }
+  ],
+  "video_length": 139
+}

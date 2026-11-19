@@ -1,0 +1,25 @@
+{
+  "sample_id": 28499,
+  "video_id": "vllaT2_LDdk",
+  "question": "how to assess for respiratory rate?",
+  "segment_start": "00:25",
+  "segment_end": "00:41",
+  "steps_list": [
+    {
+      "step_caption": "Hold the arm and bring it up to the chest.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Count the rise and fall of the chest as one.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Assess for rate, rhythm, and quality for 30 seconds and multiply it by two.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:41"
+    }
+  ],
+  "video_length": 267
+}

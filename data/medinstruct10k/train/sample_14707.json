@@ -1,0 +1,40 @@
+{
+  "sample_id": 14707,
+  "video_id": "HqnD5Zm0vUg",
+  "question": "how to remove the catheter from the body?",
+  "segment_start": "02:23",
+  "segment_end": "03:43",
+  "steps_list": [
+    {
+      "step_caption": "Check the patient's notes to determine the amount of fluid in the balloon and obtain a syringe.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Attach the syringe to the port and draw out the fluid.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:57"
+    },
+    {
+      "step_caption": "Drain the catheter bag before removing the catheter.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:12"
+    },
+    {
+      "step_caption": "Ask the patient to take a deep breath and gently pull the catheter out.",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Examine the tip of the catheter to ensure it is fully intact.",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Dispose of the catheter and bag in a biohazard bag.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:43"
+    }
+  ],
+  "video_length": 226
+}

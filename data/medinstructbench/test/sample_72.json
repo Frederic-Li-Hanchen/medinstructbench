@@ -1,0 +1,37 @@
+{
+  "sample_id": 72,
+  "question": "How to avoid aggravating\nback pain while coughing and sneezing if you are suffering from slipped disc?",
+  "video_id": "CnT2rJb7aZo",
+  "segment_start": "01:36",
+  "segment_end": "02:13",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Support yourself by placing your hands on your upper thighs.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Stick your buttocks out slightly to arch your lower back.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Cough or sneeze while holding this stabilized position.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Support yourself again by placing your hands on your upper thighs.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Stick your buttocks out slightly to stabilize your lower back before coughing or sneezing.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:13"
+    }
+  ],
+  "video_length": 260
+}

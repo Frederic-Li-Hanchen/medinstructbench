@@ -1,0 +1,45 @@
+{
+  "sample_id": 55383,
+  "video_id": "CuUXdQI5LLs",
+  "question": "how to perform chest compressions?",
+  "segment_start": "02:25",
+  "segment_end": "04:17",
+  "steps_list": [
+    {
+      "step_caption": "Call 911 and get an AED.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Check the patient's breathing.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Position hands correctly for chest compressions.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Maintain appropriate compression depth and speed.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Allow proper chest recoil after each compression.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:40"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "03:40",
+      "step_caption_end": "03:59"
+    },
+    {
+      "step_caption": "Prepare a pocket mask to provide breaths.",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:17"
+    }
+  ],
+  "video_length": 540
+}

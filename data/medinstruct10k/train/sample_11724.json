@@ -1,0 +1,30 @@
+{
+  "sample_id": 11724,
+  "video_id": "b8mgMokpUWk",
+  "question": "how to properly place earplugs in the ear?",
+  "segment_start": "00:05",
+  "segment_end": "00:55",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the earplug cap to the open or closed position based on the noise environment.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Reach the opposite hand behind the head and pull up and back on the ear.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Gently push the earplug into the ear canal until the first two flanges are inside.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Gently tug on the earplug to ensure it does not slide out or move around.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:55"
+    }
+  ],
+  "video_length": 59
+}

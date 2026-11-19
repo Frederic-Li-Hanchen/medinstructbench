@@ -1,0 +1,25 @@
+{
+  "sample_id": 12086,
+  "video_id": "7LRP1zbsdO0",
+  "question": "how to administer shock to the patient?",
+  "segment_start": "12:04",
+  "segment_end": "12:46",
+  "steps_list": [
+    {
+      "step_caption": "Place the second pad on the patient's chest.",
+      "step_caption_start": "12:04",
+      "step_caption_end": "12:09"
+    },
+    {
+      "step_caption": "Do not touch the patient while the AED analyzes the heart rhythm and delivers a shock.",
+      "step_caption_start": "12:09",
+      "step_caption_end": "12:26"
+    },
+    {
+      "step_caption": "Perform CPR compressions as instructed by the AED.",
+      "step_caption_start": "12:26",
+      "step_caption_end": "12:46"
+    }
+  ],
+  "video_length": 805
+}

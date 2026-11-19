@@ -1,0 +1,42 @@
+{
+  "sample_id": 192,
+  "question": "How do you increase the flexibility of the hamstring by doing standing hamstring stretches?",
+  "video_id": "tiMclTAs5Ms",
+  "segment_start": "03:17",
+  "segment_end": "05:03",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place your heel on a stool or chair, keeping your leg straight and your knee extended.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Anteriorly tilt your pelvis by rotating your hips forward.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:48"
+    },
+    {
+      "step_caption": "Lean your body forward with your chest up and back straight, and hold the stretch.",
+      "step_caption_start": "03:48",
+      "step_caption_end": "04:10"
+    },
+    {
+      "step_caption": "Press your heel down into the chair with 30-40% force for 6-8 seconds.",
+      "step_caption_start": "04:10",
+      "step_caption_end": "04:23"
+    },
+    {
+      "step_caption": "Return to the stretch and hold it again for 20-30 seconds, keeping your shoulders square to the leg.",
+      "step_caption_start": "04:23",
+      "step_caption_end": "04:57"
+    },
+    {
+      "step_caption": "Relax for 30 seconds, then repeat the stretch on each leg.",
+      "step_caption_start": "04:57",
+      "step_caption_end": "05:03"
+    }
+  ],
+  "video_length": 371
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 54261,
+  "video_id": "EuvnDYlEz5Y",
+  "question": "how to open and close the mouth to treat tmj?",
+  "segment_start": "00:15",
+  "segment_end": "00:31",
+  "steps_list": [
+    {
+      "step_caption": "Bring the teeth end to end",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Open the mouth as wide as possible",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:20"
+    },
+    {
+      "step_caption": "Close the mouth",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Relax the jaw muscles",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:31"
+    }
+  ],
+  "video_length": 83
+}

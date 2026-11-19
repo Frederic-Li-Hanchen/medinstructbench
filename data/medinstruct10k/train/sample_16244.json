@@ -1,0 +1,35 @@
+{
+  "sample_id": 16244,
+  "video_id": "gh9mmCxwIt0",
+  "question": "how to make a waterproof bandage out of two bandages?",
+  "segment_start": "01:55",
+  "segment_end": "03:19",
+  "steps_list": [
+    {
+      "step_caption": "Clean the wound by debriding it with a razor and wiping it.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Cut off the non-adhesive side of the first bandage.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Cut off the non-adhesive side of the second bandage.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Overlay the two bandages together to create a single large bandage.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "03:03"
+    },
+    {
+      "step_caption": "Retrieve antibiotic ointment and a moist towelette from a first aid kit.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:19"
+    }
+  ],
+  "video_length": 277
+}

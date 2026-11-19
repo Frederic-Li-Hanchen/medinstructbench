@@ -1,0 +1,35 @@
+{
+  "sample_id": 20237,
+  "video_id": "22r0TjoXcxI",
+  "question": "how to perform infant chest compressions on a mannequin?",
+  "segment_start": "00:39",
+  "segment_end": "01:45",
+  "steps_list": [
+    {
+      "step_caption": "Identify the correct finger placement on the infant's chest",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Level the fingers to ensure even compression",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Support the infant's head backward",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Plan to deliver two rescue breaths and review the compression technique",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:45"
+    }
+  ],
+  "video_length": 105
+}

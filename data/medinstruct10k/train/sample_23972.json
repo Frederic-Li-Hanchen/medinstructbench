@@ -1,0 +1,40 @@
+{
+  "sample_id": 23972,
+  "video_id": "6v_sSbIVlZ0",
+  "question": "how to perform an injection using an insulin pen",
+  "segment_start": "03:25",
+  "segment_end": "04:08",
+  "steps_list": [
+    {
+      "step_caption": "Remove the cap from the insulin pen.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:38"
+    },
+    {
+      "step_caption": "Press the needle into the skin until the pen is flush.",
+      "step_caption_start": "03:38",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Press the injection button until the dial reaches zero.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "03:53"
+    },
+    {
+      "step_caption": "Hold the pen in place for six seconds.",
+      "step_caption_start": "03:53",
+      "step_caption_end": "04:01"
+    },
+    {
+      "step_caption": "Remove the needle from the skin.",
+      "step_caption_start": "04:01",
+      "step_caption_end": "04:04"
+    },
+    {
+      "step_caption": "Check the red indicator on the pen.",
+      "step_caption_start": "04:04",
+      "step_caption_end": "04:08"
+    }
+  ],
+  "video_length": 275
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 58841,
+  "video_id": "OzmpVa7N-l0",
+  "question": "how to measure axillary body temperature with a thermometer",
+  "segment_start": "12:36",
+  "segment_end": "14:34",
+  "steps_list": [
+    {
+      "step_caption": "Clean the thermometer using a cotton ball soaked in alcohol from the bulb to the stem.",
+      "step_caption_start": "12:36",
+      "step_caption_end": "13:14"
+    },
+    {
+      "step_caption": "Check the temperature on the thermometer at eye level.",
+      "step_caption_start": "13:14",
+      "step_caption_end": "13:25"
+    },
+    {
+      "step_caption": "Shake the thermometer downwards to bring the temperature below 35 degrees Celsius.",
+      "step_caption_start": "13:25",
+      "step_caption_end": "13:52"
+    },
+    {
+      "step_caption": "Insert the thermometer into the patient's axilla and position their arm against their chest.",
+      "step_caption_start": "13:52",
+      "step_caption_end": "14:34"
+    }
+  ],
+  "video_length": 1252
+}

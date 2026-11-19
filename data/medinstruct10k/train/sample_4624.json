@@ -1,0 +1,35 @@
+{
+  "sample_id": 4624,
+  "video_id": "OW7-psFueNw",
+  "question": "how to perform a nasal rinse on a child using a squeeze bottle",
+  "segment_start": "01:07",
+  "segment_end": "03:02",
+  "steps_list": [
+    {
+      "step_caption": "Instruct the child to lean over the sink and breathe exclusively through their mouth.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Insert the bottle nozzle into one nostril and gently squeeze until the solution flows out the opposite nostril.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Pause the rinse and instruct the child to blow their nose into a tissue.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Position the nozzle in the other nostril and repeat the nasal rinse.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:57"
+    },
+    {
+      "step_caption": "Have the child blow their nose again to remove any remaining liquid.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:02"
+    }
+  ],
+  "video_length": 182
+}

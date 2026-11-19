@@ -1,0 +1,27 @@
+{
+  "sample_id": 210,
+  "question": "How to sit against a wall while on your phone to fix hunchback posture?",
+  "video_id": "H_JxoRCVTYA",
+  "segment_start": "02:57",
+  "segment_end": "03:24",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit upright with your back against a wall while using your phone.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Tuck your chin and pull your head back against the wall.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Keep your knees bent in front of you and maintain this aligned posture.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:24"
+    }
+  ],
+  "video_length": 295
+}

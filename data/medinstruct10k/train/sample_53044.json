@@ -1,0 +1,30 @@
+{
+  "sample_id": 53044,
+  "video_id": "QIt-FCJjLsg",
+  "question": "how to perform CPR",
+  "segment_start": "01:41",
+  "segment_end": "02:57",
+  "steps_list": [
+    {
+      "step_caption": "Open the patient's airway, apply a face shield, pinch the nose, and deliver two rescue breaths.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Assess the scene for safety, then tap the patient and shout to check for responsiveness.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Direct a specific bystander to call 911 and retrieve an AED.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Perform 30 continuous chest compressions at a steady pace.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:57"
+    }
+  ],
+  "video_length": 217
+}

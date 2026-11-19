@@ -1,0 +1,35 @@
+{
+  "sample_id": 50523,
+  "video_id": "c4kmQGsO058",
+  "question": "how to secure an abdominal dressing and perform a skin assessment?",
+  "segment_start": "07:26",
+  "segment_end": "08:29",
+  "steps_list": [
+    {
+      "step_caption": "Remove your gloves and perform hand hygiene.",
+      "step_caption_start": "07:26",
+      "step_caption_end": "07:41"
+    },
+    {
+      "step_caption": "Secure the abdominal dressing by gently tying the Montgomery straps.",
+      "step_caption_start": "07:41",
+      "step_caption_end": "07:53"
+    },
+    {
+      "step_caption": "Apply a piece of tape to the dressing labeled with your initials, the date, and the time.",
+      "step_caption_start": "07:53",
+      "step_caption_end": "08:05"
+    },
+    {
+      "step_caption": "Assess the skin surrounding the abdomen for color and any lesions.",
+      "step_caption_start": "08:05",
+      "step_caption_end": "08:18"
+    },
+    {
+      "step_caption": "Assess skin turgor by pinching the skin on the patient's upper chest.",
+      "step_caption_start": "08:18",
+      "step_caption_end": "08:29"
+    }
+  ],
+  "video_length": 720
+}

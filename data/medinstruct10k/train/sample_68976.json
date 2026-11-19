@@ -1,0 +1,35 @@
+{
+  "sample_id": 68976,
+  "video_id": "alJwmmNFJY0",
+  "question": "how to assemble and use a tabletop nebulizer",
+  "segment_start": "03:30",
+  "segment_end": "04:14",
+  "steps_list": [
+    {
+      "step_caption": "Plug the nebulizer into a power outlet.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:48"
+    },
+    {
+      "step_caption": "Connect one end of the tubing to the nebulizer device.",
+      "step_caption_start": "03:48",
+      "step_caption_end": "03:52"
+    },
+    {
+      "step_caption": "Attach the medication cup to the other end of the tubing.",
+      "step_caption_start": "03:52",
+      "step_caption_end": "03:55"
+    },
+    {
+      "step_caption": "Pour the prescribed medication into the medication cup.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "03:58"
+    },
+    {
+      "step_caption": "Twist the mouthpiece onto the medication cup.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:14"
+    }
+  ],
+  "video_length": 287
+}

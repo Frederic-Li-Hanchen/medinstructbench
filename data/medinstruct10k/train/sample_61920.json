@@ -1,0 +1,25 @@
+{
+  "sample_id": 61920,
+  "video_id": "fhWoRMGSbwo",
+  "question": "how to apply a bag mask to the victim?",
+  "segment_start": "02:40",
+  "segment_end": "02:54",
+  "steps_list": [
+    {
+      "step_caption": "Position yourself at the top of the victim's head.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Open the airway and apply the mask.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Create a tight seal around the mask.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "02:54"
+    }
+  ],
+  "video_length": 220
+}

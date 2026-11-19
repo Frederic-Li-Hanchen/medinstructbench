@@ -1,0 +1,37 @@
+{
+  "sample_id": 2343,
+  "question": "How to prevent skin cancer?",
+  "video_id": "Y3hWv26Bs9E",
+  "segment_start": "05:23",
+  "segment_end": "06:04",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Slip on protective clothing to shield the skin from the sun.",
+      "step_caption_start": "05:23",
+      "step_caption_end": "05:34"
+    },
+    {
+      "step_caption": "Apply SPF 30 sunscreen generously and reapply every 2\u20134 hours.",
+      "step_caption_start": "05:34",
+      "step_caption_end": "05:53"
+    },
+    {
+      "step_caption": "Put on a hat to protect the head, face, and ears.",
+      "step_caption_start": "05:53",
+      "step_caption_end": "05:58"
+    },
+    {
+      "step_caption": "Seek shade, especially between 10 a.m. and 4 p.m.",
+      "step_caption_start": "05:58",
+      "step_caption_end": "06:02"
+    },
+    {
+      "step_caption": "Put on sunglasses to protect your eyes.",
+      "step_caption_start": "06:02",
+      "step_caption_end": "06:04"
+    }
+  ],
+  "video_length": 491
+}

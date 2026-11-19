@@ -1,0 +1,27 @@
+{
+  "sample_id": 2708,
+  "question": "How to do CPR when the victim becomes unconscious during choking?",
+  "video_id": "-9lL22o4DZg",
+  "segment_start": "03:43",
+  "segment_end": "04:10",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Perform standard CPR chest compressions about 2 inches deep at 100\u2013120 per minute in a 30:2 cycle.",
+      "step_caption_start": "03:43",
+      "step_caption_end": "03:53"
+    },
+    {
+      "step_caption": "Before each set of breaths, open the victim's mouth and look for the obstruction, removing it if visible.",
+      "step_caption_start": "03:53",
+      "step_caption_end": "04:01"
+    },
+    {
+      "step_caption": "Tilt the head and give rescue breaths to the victim.",
+      "step_caption_start": "04:01",
+      "step_caption_end": "04:10"
+    }
+  ],
+  "video_length": 266
+}

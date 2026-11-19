@@ -1,0 +1,72 @@
+{
+  "sample_id": 783,
+  "question": "How to place a person in the recovery position? ",
+  "video_id": "GmqXqwSV3bo",
+  "segment_start": "00:19",
+  "segment_end": "01:53",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Kneel on the floor next to the casualty.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Remove the casualty's glasses and any bulky objects from their pockets.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Make sure both of the casualty's legs are straight.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Place the nearest arm at a right angle to the body with the palm facing upwards.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Bring the far arm across the chest and hold the back of the hand against the nearest cheek.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Lift the far knee until the foot is flat on the floor.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Pull on the far leg to roll the casualty towards you onto their side while keeping their hand pressed against the cheek.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Adjust the top leg so the hip and knee are at right angles.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Tilt the casualty's head back to keep the airway open.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Adjust the hand under the cheek to help keep the airway open.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Call 999 or 112 for emergency help.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Keep checking the casualty's level of response until help arrives.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "01:53"
+    }
+  ],
+  "video_length": 152
+}

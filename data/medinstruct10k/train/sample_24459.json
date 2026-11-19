@@ -1,0 +1,25 @@
+{
+  "sample_id": 24459,
+  "video_id": "Asy6zYelcbg",
+  "question": "how to insert the catheter?",
+  "segment_start": "02:31",
+  "segment_end": "04:10",
+  "steps_list": [
+    {
+      "step_caption": "Clean the patient's area using three different swabs",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Take out the catheter from its packaging",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Insert the catheter into the patient",
+      "step_caption_start": "03:25",
+      "step_caption_end": "04:10"
+    }
+  ],
+  "video_length": 308
+}

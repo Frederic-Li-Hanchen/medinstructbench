@@ -1,0 +1,27 @@
+{
+  "sample_id": 2322,
+  "question": "How to press up while lying down to aid constipation?",
+  "video_id": "Hp-bXOTuQck",
+  "segment_start": "05:14",
+  "segment_end": "05:42",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Roll over from your back onto your stomach.",
+      "step_caption_start": "05:14",
+      "step_caption_end": "05:22"
+    },
+    {
+      "step_caption": "Place your hands on the table underneath your shoulders.",
+      "step_caption_start": "05:22",
+      "step_caption_end": "05:25"
+    },
+    {
+      "step_caption": "Breathe in, then exhale and press up onto your forearms to stretch the belly, repeating with the chin tucked.",
+      "step_caption_start": "05:25",
+      "step_caption_end": "05:42"
+    }
+  ],
+  "video_length": 598
+}

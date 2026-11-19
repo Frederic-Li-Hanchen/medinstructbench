@@ -1,0 +1,30 @@
+{
+  "sample_id": 18889,
+  "video_id": "rcKmI1w56SE",
+  "question": "how to apply tape to treat shin splints?",
+  "segment_start": "00:03",
+  "segment_end": "01:21",
+  "steps_list": [
+    {
+      "step_caption": "Put the leg into a stretch position",
+      "step_caption_start": "00:03",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Apply stabilization tape",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Apply a decompression strip",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Apply a second decompression strip if necessary",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:21"
+    }
+  ],
+  "video_length": 85
+}

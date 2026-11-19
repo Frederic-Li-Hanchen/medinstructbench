@@ -1,0 +1,55 @@
+{
+  "sample_id": 54455,
+  "video_id": "cphd-ZE5R2k",
+  "question": "how to prepare and inject insulin using a syringe?",
+  "segment_start": "05:41",
+  "segment_end": "08:16",
+  "steps_list": [
+    {
+      "step_caption": "Clean the insulin vials with an alcohol swab.",
+      "step_caption_start": "05:41",
+      "step_caption_end": "05:47"
+    },
+    {
+      "step_caption": "Roll the cloudy insulin vial.",
+      "step_caption_start": "05:47",
+      "step_caption_end": "06:04"
+    },
+    {
+      "step_caption": "Pull back the syringe.",
+      "step_caption_start": "06:04",
+      "step_caption_end": "06:17"
+    },
+    {
+      "step_caption": "Inject air into the cloudy insulin vial.",
+      "step_caption_start": "06:17",
+      "step_caption_end": "06:34"
+    },
+    {
+      "step_caption": "Inject air and extract insulin from the clear insulin vial.",
+      "step_caption_start": "06:34",
+      "step_caption_end": "06:55"
+    },
+    {
+      "step_caption": "Extract insulin from the cloudy insulin vial.",
+      "step_caption_start": "06:55",
+      "step_caption_end": "07:17"
+    },
+    {
+      "step_caption": "Clean the injection site with an alcohol swab.",
+      "step_caption_start": "07:17",
+      "step_caption_end": "07:29"
+    },
+    {
+      "step_caption": "Pinch the site and inject the insulin.",
+      "step_caption_start": "07:29",
+      "step_caption_end": "07:55"
+    },
+    {
+      "step_caption": "Dispose of the syringe.",
+      "step_caption_start": "07:55",
+      "step_caption_end": "08:16"
+    }
+  ],
+  "video_length": 519
+}

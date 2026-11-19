@@ -1,0 +1,35 @@
+{
+  "sample_id": 70101,
+  "video_id": "IVJqd8PqDG8",
+  "question": "how to perform a sacrocolpopexy procedure?",
+  "segment_start": "06:16",
+  "segment_end": "08:28",
+  "steps_list": [
+    {
+      "step_caption": "Attach the mesh to the back wall of the vagina",
+      "step_caption_start": "06:16",
+      "step_caption_end": "07:04"
+    },
+    {
+      "step_caption": "Attach the mesh to the front vaginal wall",
+      "step_caption_start": "07:04",
+      "step_caption_end": "07:22"
+    },
+    {
+      "step_caption": "Attach the mesh straps to the sacrum",
+      "step_caption_start": "07:22",
+      "step_caption_end": "07:44"
+    },
+    {
+      "step_caption": "Cover the mesh with tissue",
+      "step_caption_start": "07:44",
+      "step_caption_end": "07:53"
+    },
+    {
+      "step_caption": "Look inside the bladder to make sure the ureters are working",
+      "step_caption_start": "07:53",
+      "step_caption_end": "08:28"
+    }
+  ],
+  "video_length": 571
+}

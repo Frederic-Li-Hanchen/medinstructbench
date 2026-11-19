@@ -1,0 +1,22 @@
+{
+  "sample_id": 2241,
+  "question": "How to perform wrist circles for wrist pain relief?",
+  "video_id": "cOcRxCzVzYA",
+  "segment_start": "06:12",
+  "segment_end": "06:48",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Make slow wrist circles, starting small and working bigger in both directions.",
+      "step_caption_start": "06:12",
+      "step_caption_end": "06:36"
+    },
+    {
+      "step_caption": "Extend the arms forward with loose fists pointing down, then rotate the fists outward to stretch the forearms.",
+      "step_caption_start": "06:36",
+      "step_caption_end": "06:48"
+    }
+  ],
+  "video_length": 615
+}

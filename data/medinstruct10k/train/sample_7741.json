@@ -1,0 +1,20 @@
+{
+  "sample_id": 7741,
+  "video_id": "o0OdoTk3VQU",
+  "question": "how to apply a bandage to the wound?",
+  "segment_start": "02:41",
+  "segment_end": "03:13",
+  "steps_list": [
+    {
+      "step_caption": "Stretch open the elastic tubular bandage.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Slide the elastic tubular bandage over the hand and fingers.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:13"
+    }
+  ],
+  "video_length": 203
+}

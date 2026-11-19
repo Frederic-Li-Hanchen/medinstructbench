@@ -1,0 +1,40 @@
+{
+  "sample_id": 2675,
+  "video_id": "NoJ0HjBsn5s",
+  "question": "how to apply a tourniquet?",
+  "segment_start": "00:37",
+  "segment_end": "01:25",
+  "steps_list": [
+    {
+      "step_caption": "Open the tourniquet.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Slide the tourniquet onto the arm.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Position the red tip of the tourniquet towards the heart.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Pull the strap tight to apply initial pressure.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Wrap and secure the remaining strap around the arm.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Undo the time strap and secure it to the side.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:25"
+    }
+  ],
+  "video_length": 343
+}

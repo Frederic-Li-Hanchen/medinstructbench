@@ -1,0 +1,30 @@
+{
+  "sample_id": 68654,
+  "video_id": "svrRIuLu5LA",
+  "question": "how to measure wrist pronation using a goniometer?",
+  "segment_start": "00:07",
+  "segment_end": "02:18",
+  "steps_list": [
+    {
+      "step_caption": "Position the elbow at the side, bent at 90 degrees.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Keep the stationary arm vertical, perpendicular to the floor.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Place the moving arm on the dorsal surface, just proximal to the styloid processes.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Note the normal pronation ROM, which is 0-80 degrees.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:18"
+    }
+  ],
+  "video_length": 159
+}

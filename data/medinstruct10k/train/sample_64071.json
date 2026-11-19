@@ -1,0 +1,30 @@
+{
+  "sample_id": 64071,
+  "video_id": "z4RK9ScVyXo",
+  "question": "how to wrap a sling around the shoulder for pain relief?",
+  "segment_start": "00:59",
+  "segment_end": "02:05",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the bandage over the injured shoulder and down around the torso",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Catch the elbow and hand with the bandage",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Wrap the bandage over the uninjured shoulder",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Secure the end of the bandage into the wrap",
+      "step_caption_start": "01:37",
+      "step_caption_end": "02:05"
+    }
+  ],
+  "video_length": 125
+}

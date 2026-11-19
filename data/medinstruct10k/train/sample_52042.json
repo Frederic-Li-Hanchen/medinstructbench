@@ -1,0 +1,30 @@
+{
+  "sample_id": 52042,
+  "video_id": "OSRvlEQBER8",
+  "question": "how to attach a wire to your hearing aids?",
+  "segment_start": "06:12",
+  "segment_end": "06:53",
+  "steps_list": [
+    {
+      "step_caption": "Locate the connection point on the bottom of your hearing aid.",
+      "step_caption_start": "06:12",
+      "step_caption_end": "06:23"
+    },
+    {
+      "step_caption": "Insert the small piece of the wire into the hearing aid.",
+      "step_caption_start": "06:23",
+      "step_caption_end": "06:35"
+    },
+    {
+      "step_caption": "Plug the audio jack on the other end of the wire into the device.",
+      "step_caption_start": "06:35",
+      "step_caption_end": "06:41"
+    },
+    {
+      "step_caption": "Adjust the wire around your ear to carry the device comfortably.",
+      "step_caption_start": "06:41",
+      "step_caption_end": "06:53"
+    }
+  ],
+  "video_length": 865
+}

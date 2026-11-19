@@ -1,0 +1,20 @@
+{
+  "sample_id": 42529,
+  "video_id": "cvBYWa3nsd4",
+  "question": "how to perform cancer screening procedures such as a colonoscopy and a mammogram",
+  "segment_start": "01:37",
+  "segment_end": "01:55",
+  "steps_list": [
+    {
+      "step_caption": "Perform a colonoscopy to detect and remove growths.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Administer a mammogram and review the resulting images to spot potential cancers.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:55"
+    }
+  ],
+  "video_length": 166
+}

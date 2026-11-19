@@ -1,0 +1,25 @@
+{
+  "sample_id": 21620,
+  "video_id": "5eBf4NLfGjQ",
+  "question": "how to suture a chin laceration",
+  "segment_start": "04:55",
+  "segment_end": "06:09",
+  "steps_list": [
+    {
+      "step_caption": "Tie the suture knot",
+      "step_caption_start": "04:55",
+      "step_caption_end": "05:49"
+    },
+    {
+      "step_caption": "Cut the suture threads",
+      "step_caption_start": "05:49",
+      "step_caption_end": "05:56"
+    },
+    {
+      "step_caption": "Clean the sutured area",
+      "step_caption_start": "05:56",
+      "step_caption_end": "06:09"
+    }
+  ],
+  "video_length": 369
+}

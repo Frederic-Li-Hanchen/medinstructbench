@@ -1,0 +1,25 @@
+{
+  "sample_id": 52993,
+  "video_id": "kjMjOACvwhU",
+  "question": "how to clean a nebulizer",
+  "segment_start": "03:40",
+  "segment_end": "03:59",
+  "steps_list": [
+    {
+      "step_caption": "Rinse the nebulizer parts with sterile water",
+      "step_caption_start": "03:40",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Boil tap water to make sterile water",
+      "step_caption_start": "03:44",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Shake off excess water and air dry the parts on a paper towel",
+      "step_caption_start": "03:51",
+      "step_caption_end": "03:59"
+    }
+  ],
+  "video_length": 280
+}

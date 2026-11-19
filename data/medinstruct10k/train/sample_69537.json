@@ -1,0 +1,60 @@
+{
+  "sample_id": 69537,
+  "video_id": "0bmT_eMVSEM",
+  "question": "how to insert a urinary catheter?",
+  "segment_start": "00:19",
+  "segment_end": "04:24",
+  "steps_list": [
+    {
+      "step_caption": "Wash hands and put on clean gloves.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Expose the patient and position their legs.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Open the outer wrapping of the sterile kit.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Place the sterile drape under the patient.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Wash hands and put on sterile gloves.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Prepare the sterile supplies in the kit.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Clean the meatus with iodine swabs.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Insert the lubricated catheter into the urethra.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:53"
+    },
+    {
+      "step_caption": "Inflate the catheter balloon.",
+      "step_caption_start": "03:53",
+      "step_caption_end": "04:11"
+    },
+    {
+      "step_caption": "Remove the syringe and clear the supplies.",
+      "step_caption_start": "04:11",
+      "step_caption_end": "04:24"
+    }
+  ],
+  "video_length": 263
+}

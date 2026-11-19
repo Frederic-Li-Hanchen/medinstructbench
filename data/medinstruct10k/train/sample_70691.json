@@ -1,0 +1,20 @@
+{
+  "sample_id": 70691,
+  "video_id": "CB86Cj3FYus",
+  "question": "how to assess if someone is not breathing?",
+  "segment_start": "02:01",
+  "segment_end": "04:12",
+  "steps_list": [
+    {
+      "step_caption": "Perform a head tilt and chin lift, then look, listen, and feel for breathing.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Begin CPR with chest compressions if the person is not breathing.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "04:12"
+    }
+  ],
+  "video_length": 401
+}

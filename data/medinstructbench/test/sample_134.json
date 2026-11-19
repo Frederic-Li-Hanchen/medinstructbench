@@ -1,0 +1,37 @@
+{
+  "sample_id": 134,
+  "question": "How can I do sumo squat to strengthen the pelvic muscle?",
+  "video_id": "qNmNLR4cCIg",
+  "segment_start": "09:56",
+  "segment_end": "10:54",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get into a wide squatting position.",
+      "step_caption_start": "09:56",
+      "step_caption_end": "09:58"
+    },
+    {
+      "step_caption": "Shift your weight onto your toes.",
+      "step_caption_start": "09:58",
+      "step_caption_end": "10:00"
+    },
+    {
+      "step_caption": "Press your elbows into the inner knees and drive the knees outward to stretch the groin.",
+      "step_caption_start": "10:00",
+      "step_caption_end": "10:14"
+    },
+    {
+      "step_caption": "Slowly rock your weight from side to side on your feet for about 10 repetitions each side, then shift your weight forward and backward.",
+      "step_caption_start": "10:14",
+      "step_caption_end": "10:45"
+    },
+    {
+      "step_caption": "Move your hips in a circular hula-hoop motion while driving the knees out.",
+      "step_caption_start": "10:45",
+      "step_caption_end": "10:54"
+    }
+  ],
+  "video_length": 669
+}

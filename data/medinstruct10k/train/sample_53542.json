@@ -1,0 +1,35 @@
+{
+  "sample_id": 53542,
+  "video_id": "AJ0COyme_vw",
+  "question": "how to reconstitute glucagon for intramuscular injection",
+  "segment_start": "00:00",
+  "segment_end": "02:46",
+  "steps_list": [
+    {
+      "step_caption": "Verify the medication and the solvent to ensure correct dosage and expiration dates.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Remove the caps from the medication and solvent vials and disinfect the tops with an alcohol swab.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Uncap the pre-filled solvent syringe.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Inject the solvent into the medication vial slowly, aiming for the side of the vial.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Gently roll the vial between your hands to mix the solution until it is clear.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:46"
+    }
+  ],
+  "video_length": 250
+}

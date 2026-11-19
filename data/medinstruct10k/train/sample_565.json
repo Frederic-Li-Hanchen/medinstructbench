@@ -1,0 +1,30 @@
+{
+  "sample_id": 565,
+  "video_id": "113TaiOJmIw",
+  "question": "how to perform dry needling and electrical stimulation on the masseter muscle?",
+  "segment_start": "02:43",
+  "segment_end": "03:53",
+  "steps_list": [
+    {
+      "step_caption": "Perform an intra-oral manual release of the masseter muscle.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Assess the patient's jaw mobility by having them open and close their mouth.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Identify the masseter motor point and insert a needle.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:48"
+    },
+    {
+      "step_caption": "Apply electrical stimulation using a handheld point stimulator.",
+      "step_caption_start": "03:48",
+      "step_caption_end": "03:53"
+    }
+  ],
+  "video_length": 301
+}

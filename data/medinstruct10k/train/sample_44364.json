@@ -1,0 +1,25 @@
+{
+  "sample_id": 44364,
+  "video_id": "Q1Hg8jx-m8E",
+  "question": "how to insert a nasogastric (NG) tube",
+  "segment_start": "00:17",
+  "segment_end": "01:20",
+  "steps_list": [
+    {
+      "step_caption": "Measure the tube.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Lubricate the tube.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Feed the tube down the nose while drinking water.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:20"
+    }
+  ],
+  "video_length": 120
+}

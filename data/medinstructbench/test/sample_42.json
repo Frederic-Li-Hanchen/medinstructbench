@@ -1,0 +1,42 @@
+{
+  "sample_id": 42,
+  "question": "How to use a wall to correct your posture and treat neck pain from a pinched nerve?",
+  "video_id": "u7Gy9Q_Yhck",
+  "segment_start": "06:18",
+  "segment_end": "07:39",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Move over to a wall so you can use it to check your posture.",
+      "step_caption_start": "06:18",
+      "step_caption_end": "06:30"
+    },
+    {
+      "step_caption": "Stand with your buttocks against the wall.",
+      "step_caption_start": "06:30",
+      "step_caption_end": "06:34"
+    },
+    {
+      "step_caption": "Bring your shoulder blades against the wall, pulling your shoulders back rather than rounded forward.",
+      "step_caption_start": "06:34",
+      "step_caption_end": "06:47"
+    },
+    {
+      "step_caption": "Tuck your chin slightly and bring the back of your head to touch the wall.",
+      "step_caption_start": "06:47",
+      "step_caption_end": "06:57"
+    },
+    {
+      "step_caption": "Place your arms in a W position against the wall, with elbows and hands touching it.",
+      "step_caption_start": "06:57",
+      "step_caption_end": "07:09"
+    },
+    {
+      "step_caption": "Perform wall angels by sliding your arms up and down the wall for 5 to 10 repetitions.",
+      "step_caption_start": "07:09",
+      "step_caption_end": "07:39"
+    }
+  ],
+  "video_length": 874
+}

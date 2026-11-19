@@ -1,0 +1,22 @@
+{
+  "sample_id": 1339,
+  "question": "How to get out of bed in the morning when you are suffering from sciatica pain?",
+  "video_id": "w4EUi7XcVmA",
+  "segment_start": "01:46",
+  "segment_end": "02:00",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Roll over onto one side instead of sitting straight up by bending at the waist.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Lower the legs off the side of the bed and push up with the arms to slowly rise to sitting.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:00"
+    }
+  ],
+  "video_length": 131
+}

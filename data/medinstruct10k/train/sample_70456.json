@@ -1,0 +1,30 @@
+{
+  "sample_id": 70456,
+  "video_id": "zUG_cQY8rdw",
+  "question": "how to insert a foley catheter in a male",
+  "segment_start": "01:04",
+  "segment_end": "03:16",
+  "steps_list": [
+    {
+      "step_caption": "Provide pericare to the patient.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Open the sterile kit.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Apply sterile gloves.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Apply the drape over the patient's groin.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:16"
+    }
+  ],
+  "video_length": 790
+}

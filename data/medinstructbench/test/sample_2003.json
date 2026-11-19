@@ -1,0 +1,27 @@
+{
+  "sample_id": 2003,
+  "question": "How to sit properly with a towel to prevent a bulging or herniated disc?",
+  "video_id": "l18hECSryX4",
+  "segment_start": "04:05",
+  "segment_end": "05:35",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit correctly in your chair to avoid prolonged poor sitting posture.",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Prepare a rolled towel, taping it so it holds its shape, to use as a lumbar support.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:56"
+    },
+    {
+      "step_caption": "Place the rolled towel behind your low back at belt level while sitting.",
+      "step_caption_start": "04:56",
+      "step_caption_end": "05:35"
+    }
+  ],
+  "video_length": 653
+}

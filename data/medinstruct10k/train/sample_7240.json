@@ -1,0 +1,35 @@
+{
+  "sample_id": 7240,
+  "video_id": "EKx0SOwQ7dM",
+  "question": "how to use a mirror to tone liquid as a plaque test?",
+  "segment_start": "00:02",
+  "segment_end": "01:06",
+  "steps_list": [
+    {
+      "step_caption": "Protect the lips with Vaseline to prevent discoloration.",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:14"
+    },
+    {
+      "step_caption": "Apply Mira-2-Ton liquid to the teeth using an applicator.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Aspirate the excess solution and rinse the teeth with water.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Allow the patient to observe the stained areas in a hand mirror.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Thoroughly remove the color-stained plaque using a dental instrument.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:06"
+    }
+  ],
+  "video_length": 65
+}

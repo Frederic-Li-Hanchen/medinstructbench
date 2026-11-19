@@ -1,0 +1,30 @@
+{
+  "sample_id": 21897,
+  "video_id": "3mDuvoCAEbg",
+  "question": "how to use a land set device?",
+  "segment_start": "00:52",
+  "segment_end": "02:23",
+  "steps_list": [
+    {
+      "step_caption": "Put the cover back on the lancet device.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Adjust the needle depth.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Insert a test strip into the glucose meter.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Prick your finger with the lancet device.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:23"
+    }
+  ],
+  "video_length": 350
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 28607,
+  "video_id": "jlHe2extUIg",
+  "question": "how to check a patient's breathing rate?",
+  "segment_start": "00:09",
+  "segment_end": "00:49",
+  "steps_list": [
+    {
+      "step_caption": "Hold the patient's arm as if taking their pulse.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Observe the patient's chest and belly for rise and fall.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Count the breaths for 15, 30, or 60 seconds to calculate the rate per minute.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Determine if the breathing rate is within the normal range of 12 to 20 breaths per minute.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:49"
+    }
+  ],
+  "video_length": 77
+}

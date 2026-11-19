@@ -1,0 +1,30 @@
+{
+  "sample_id": 7762,
+  "video_id": "CJt7XySKqYI",
+  "question": "how to treat a burn?",
+  "segment_start": "00:12",
+  "segment_end": "01:43",
+  "steps_list": [
+    {
+      "step_caption": "Cool the burn injury with a clean material soaked in water.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Apply a sterile dressing to the burn area.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Tape the dressing down.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Wrap the area with gauze material to keep it clean.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:43"
+    }
+  ],
+  "video_length": 116
+}

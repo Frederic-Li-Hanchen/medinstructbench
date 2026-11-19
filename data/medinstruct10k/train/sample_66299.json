@@ -1,0 +1,30 @@
+{
+  "sample_id": 66299,
+  "video_id": "QC2NjBPXyqs",
+  "question": "how to use a wireless scale?",
+  "segment_start": "00:05",
+  "segment_end": "01:24",
+  "steps_list": [
+    {
+      "step_caption": "Find a spot to place your scale",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Step on the scale to get your measurements",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "View the automatically uploaded results on the app",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Set a weight goal on the app",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:24"
+    }
+  ],
+  "video_length": 83
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 38063,
+  "video_id": "yRxxqxossQc",
+  "question": "how to identify protective movement patterns when raising the arm",
+  "segment_start": "10:11",
+  "segment_end": "10:24",
+  "steps_list": [
+    {
+      "step_caption": "Observe a normal arm raising movement.",
+      "step_caption_start": "10:11",
+      "step_caption_end": "10:15"
+    },
+    {
+      "step_caption": "Identify a protective pattern related to a shoulder or neck injury.",
+      "step_caption_start": "10:15",
+      "step_caption_end": "10:19"
+    },
+    {
+      "step_caption": "Observe arm raising with a protective pattern.",
+      "step_caption_start": "10:19",
+      "step_caption_end": "10:24"
+    }
+  ],
+  "video_length": 893
+}

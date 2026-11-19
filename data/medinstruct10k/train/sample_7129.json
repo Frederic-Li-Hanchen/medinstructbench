@@ -1,0 +1,40 @@
+{
+  "sample_id": 7129,
+  "video_id": "OFN7UfwHS0k",
+  "question": "how to use a nebulizer?",
+  "segment_start": "01:01",
+  "segment_end": "02:19",
+  "steps_list": [
+    {
+      "step_caption": "Replace the top back on the medicine cup",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Attach the mouthpiece to the nebulizer outlet",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Turn on the compressor",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Place the mouthpiece in your mouth",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Take two or three slow deep breaths between normal breaths",
+      "step_caption_start": "01:44",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Turn off the compressor",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:19"
+    }
+  ],
+  "video_length": 140
+}

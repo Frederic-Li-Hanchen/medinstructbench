@@ -1,0 +1,35 @@
+{
+  "sample_id": 19018,
+  "video_id": "thCltEiB2T0",
+  "question": "how to apply kinesiology tape to treat Achilles tendinopathy?",
+  "segment_start": "00:00",
+  "segment_end": "03:46",
+  "steps_list": [
+    {
+      "step_caption": "Identify and mark the specific area of pain on the patient's Achilles tendon.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Dorsiflex the patient's foot to stretch the calf muscles and prepare the three required strips of kinesiology tape.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Anchor the long I-strip to the heel without stretch, apply it up the Achilles tendon over the pain point with slight stretch, and rub to activate the adhesive.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Anchor the base of the Y-strip to the heel and wrap its two tails around the lateral and medial sides of the calf with 75 percent stretch.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Apply the center of the short I-strip horizontally over the marked pain point with significant stretch, lay the ends flat without stretch, and rub to secure.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "03:46"
+    }
+  ],
+  "video_length": 230
+}

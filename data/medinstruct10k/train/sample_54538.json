@@ -1,0 +1,30 @@
+{
+  "sample_id": 54538,
+  "video_id": "_A3t-KNzTPY",
+  "question": "how to insert and remove a retainer?",
+  "segment_start": "00:05",
+  "segment_end": "01:02",
+  "steps_list": [
+    {
+      "step_caption": "Insert the lower Essix retainer.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Remove the lower Essix retainer.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Insert the Hawley wrap around retainer.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Remove the Hawley wrap around retainer.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:02"
+    }
+  ],
+  "video_length": 69
+}

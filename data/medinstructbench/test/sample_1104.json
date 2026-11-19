@@ -1,0 +1,32 @@
+{
+  "sample_id": 1104,
+  "question": "How to move the wrist side to side for stroke hand recovery?",
+  "video_id": "ZKR1nOtCNKU",
+  "segment_start": "00:44",
+  "segment_end": "03:01",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the affected hand palm down on the table.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Move the wrist side to side across the table, assisting with the unaffected hand only as much as needed.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Place a washcloth under the affected hand to reduce friction on the table.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Move the wrist side to side with the hand on the washcloth.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "03:01"
+    }
+  ],
+  "video_length": 520
+}

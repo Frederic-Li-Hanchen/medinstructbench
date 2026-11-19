@@ -1,0 +1,35 @@
+{
+  "sample_id": 67292,
+  "video_id": "zKRib8of1SA",
+  "question": "how to use an automated external defibrillator (AED) and perform CPR?",
+  "segment_start": "01:42",
+  "segment_end": "03:02",
+  "steps_list": [
+    {
+      "step_caption": "Turn on the automated external defibrillator (AED).",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Place the electrodes on the patient's chest and plug into the machine.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Stand clear of the patient while the machine analyzes the heart rhythm and charges.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Press the orange button to deliver a shock to the patient.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Immediately resume CPR, starting with chest compressions.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "03:02"
+    }
+  ],
+  "video_length": 205
+}

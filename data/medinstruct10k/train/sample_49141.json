@@ -1,0 +1,25 @@
+{
+  "sample_id": 49141,
+  "video_id": "vugJ3e0dvx0",
+  "question": "how to make a butterfly bandage?",
+  "segment_start": "00:00",
+  "segment_end": "00:52",
+  "steps_list": [
+    {
+      "step_caption": "Cut a piece of tape.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:11"
+    },
+    {
+      "step_caption": "Cut small notches in the middle of the tape on both sides.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Fold the center tabs inward.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:52"
+    }
+  ],
+  "video_length": 56
+}

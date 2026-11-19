@@ -1,0 +1,30 @@
+{
+  "sample_id": 24310,
+  "video_id": "lHz5OaPyqS0",
+  "question": "how to insert a coudé catheter into a male?",
+  "segment_start": "00:19",
+  "segment_end": "02:35",
+  "steps_list": [
+    {
+      "step_caption": "Swab the meatus.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Hold the penis in a perpendicular position and slowly insert the Urojet to lubricate the urethral tract.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Orient the coudé catheter so the J point is pointing to 12 o'clock and the balloon port is upright.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Slowly insert the catheter into the penis all the way to the hub.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:35"
+    }
+  ],
+  "video_length": 259
+}

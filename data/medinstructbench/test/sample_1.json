@@ -1,0 +1,52 @@
+{
+  "sample_id": 1,
+  "question": "How to perform epley maneuver for vertigo?",
+  "video_id": "lbPbM8018CE",
+  "segment_start": "00:12",
+  "segment_end": "01:48",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Turn the patient's head 45 degrees toward the affected side with 20 degrees of extension.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Have the patient hold your arm.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Quickly lower the patient into the supine head-hanging position and hold it for at least 30 seconds or until the symptoms subside.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Rapidly turn the patient's head to the opposite side.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "After 30 seconds, have the patient bend the right knee.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Roll the patient onto the left side.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Tilt the patient's head down toward the left shoulder.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "After 30 seconds, have the patient sit up on the edge of the bed with the head kept tilted toward the left.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:48"
+    }
+  ],
+  "video_length": 121
+}

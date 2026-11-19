@@ -1,0 +1,35 @@
+{
+  "sample_id": 8756,
+  "video_id": "sabAU4_Obic",
+  "question": "how to put a contact lens in the eye?",
+  "segment_start": "03:36",
+  "segment_end": "06:29",
+  "steps_list": [
+    {
+      "step_caption": "Place the contact lens on the side of your pointer finger.",
+      "step_caption_start": "03:36",
+      "step_caption_end": "03:55"
+    },
+    {
+      "step_caption": "Lean in towards the mirror, pull down your lower lid, and push the right lens onto your eye.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:28"
+    },
+    {
+      "step_caption": "Place the other contact lens on the side of your left pointer finger.",
+      "step_caption_start": "04:28",
+      "step_caption_end": "05:23"
+    },
+    {
+      "step_caption": "Lean in towards the mirror, pull down your lower lid, and push the left lens onto your eye.",
+      "step_caption_start": "05:23",
+      "step_caption_end": "05:45"
+    },
+    {
+      "step_caption": "Move the lens around in your eye to dislodge any debris if it feels uncomfortable.",
+      "step_caption_start": "05:45",
+      "step_caption_end": "06:29"
+    }
+  ],
+  "video_length": 730
+}

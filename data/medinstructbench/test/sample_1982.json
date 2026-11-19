@@ -1,0 +1,22 @@
+{
+  "sample_id": 1982,
+  "question": "How to do dynamic stretching for a groin pull?",
+  "video_id": "H29Th36wzfs",
+  "segment_start": "08:25",
+  "segment_end": "09:08",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Holding a chair for support, swing the relaxed leg forward and backward.",
+      "step_caption_start": "08:25",
+      "step_caption_end": "08:43"
+    },
+    {
+      "step_caption": "Swing the relaxed leg side to side across the front of the body, starting with small swings and progressing to larger ones.",
+      "step_caption_start": "08:43",
+      "step_caption_end": "09:08"
+    }
+  ],
+  "video_length": 696
+}

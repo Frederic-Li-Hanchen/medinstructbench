@@ -1,0 +1,25 @@
+{
+  "sample_id": 2858,
+  "video_id": "QP2XjUegmoA",
+  "question": "how to tie a tourniquet?",
+  "segment_start": "00:48",
+  "segment_end": "01:22",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the tourniquet around the affected limb.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Tie a simple knot.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Place a stick on top of the simple knot and tie a second knot.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:22"
+    }
+  ],
+  "video_length": 337
+}

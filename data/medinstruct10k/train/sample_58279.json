@@ -1,0 +1,35 @@
+{
+  "sample_id": 58279,
+  "video_id": "lnRGOEX28Zw",
+  "question": "how to clean your hearing aid?",
+  "segment_start": "00:08",
+  "segment_end": "01:09",
+  "steps_list": [
+    {
+      "step_caption": "Wipe off any debris or stickiness from the shell with a disinfectant wipe",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Use a brush to clean the filter and remove wax",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Brush over the microphones",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Use a pick to remove wax from the vent",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Do not use the pick on the filter",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:09"
+    }
+  ],
+  "video_length": 77
+}

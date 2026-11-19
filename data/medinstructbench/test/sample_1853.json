@@ -1,0 +1,27 @@
+{
+  "sample_id": 1853,
+  "question": "How can I do lung packing exercise  to increase lung capacity?",
+  "video_id": "0zfhriBrMMY",
+  "segment_start": "09:16",
+  "segment_end": "09:56",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Place your hands on your lower back and inhale fully to the limit of your lung capacity.",
+      "step_caption_start": "09:16",
+      "step_caption_end": "09:18"
+    },
+    {
+      "step_caption": "Take a big breath in, sip in extra air several times, then exhale, repeating the cycle for several rounds.",
+      "step_caption_start": "09:18",
+      "step_caption_end": "09:53"
+    },
+    {
+      "step_caption": "Return to your natural breathing rhythm.",
+      "step_caption_start": "09:53",
+      "step_caption_end": "09:56"
+    }
+  ],
+  "video_length": 624
+}

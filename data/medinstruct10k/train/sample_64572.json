@@ -1,0 +1,25 @@
+{
+  "sample_id": 64572,
+  "video_id": "jFBD1wZvXIc",
+  "question": "how to measure hip internal rotation using a goniometer?",
+  "segment_start": "00:26",
+  "segment_end": "01:44",
+  "steps_list": [
+    {
+      "step_caption": "Place a towel under the distal femur.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Bring the foot outward to achieve internal rotation.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Align the goniometer and measure the angle.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 147
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 206,
+  "question": "How to prepare an incentive spirometer?",
+  "video_id": "FTBuv-8nfjo",
+  "segment_start": "00:09",
+  "segment_end": "00:26",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Remove the incentive spirometer and its tubing from the plastic packaging.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:13"
+    },
+    {
+      "step_caption": "Expand the incentive spirometer's tubing.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Connect the tubing to the outlet on the right side of the base.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:26"
+    }
+  ],
+  "video_length": 170
+}

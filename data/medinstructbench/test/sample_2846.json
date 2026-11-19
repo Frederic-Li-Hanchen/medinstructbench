@@ -1,0 +1,27 @@
+{
+  "sample_id": 2846,
+  "question": "How to relieve neck pain with isometric side bends? ",
+  "video_id": "xYFeFFzFftw",
+  "segment_start": "07:31",
+  "segment_end": "09:09",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Place your hand on the side of your forehead at the temple area.",
+      "step_caption_start": "07:31",
+      "step_caption_end": "08:22"
+    },
+    {
+      "step_caption": "Push your head sideways into your hand without letting it move, holding for 3 to 5 seconds at light effort.",
+      "step_caption_start": "08:22",
+      "step_caption_end": "08:50"
+    },
+    {
+      "step_caption": "Repeat the isometric push on the other side, alternating sides.",
+      "step_caption_start": "08:50",
+      "step_caption_end": "09:09"
+    }
+  ],
+  "video_length": 565
+}

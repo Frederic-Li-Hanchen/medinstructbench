@@ -1,0 +1,30 @@
+{
+  "sample_id": 24215,
+  "video_id": "qnkb3vH4NGY",
+  "question": "how to remove the protective sleeve from a catheter while maintaining a sterile field?",
+  "segment_start": "03:16",
+  "segment_end": "03:50",
+  "steps_list": [
+    {
+      "step_caption": "Begin removing the blue protective sleeve from the catheter.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Pull the sleeve completely off with one hand while controlling the catheter with the other.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:35"
+    },
+    {
+      "step_caption": "Discard the removed protective sleeve into the trash.",
+      "step_caption_start": "03:35",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Coil the catheter back in its box or lay it in the lubricant to keep it sterile.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:50"
+    }
+  ],
+  "video_length": 473
+}

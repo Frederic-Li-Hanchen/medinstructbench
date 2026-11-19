@@ -1,0 +1,35 @@
+{
+  "sample_id": 70302,
+  "video_id": "2UToukmyD9U",
+  "question": "how to unclog the nose using a neti pot?",
+  "segment_start": "00:01",
+  "segment_end": "01:28",
+  "steps_list": [
+    {
+      "step_caption": "Pour water into the neti pot.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:14"
+    },
+    {
+      "step_caption": "Add a packet of saline into the neti pot and mix.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Pour the solution into one nostril while breathing through your mouth.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Blow out through your nose to clear the solution.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Repeat the process on the other nostril.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:28"
+    }
+  ],
+  "video_length": 87
+}

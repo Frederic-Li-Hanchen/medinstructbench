@@ -1,0 +1,35 @@
+{
+  "sample_id": 30896,
+  "video_id": "62ONh0hzTEI",
+  "question": "how to identify and organize surgical instruments like knife handles and clamps",
+  "segment_start": "00:06",
+  "segment_end": "00:41",
+  "steps_list": [
+    {
+      "step_caption": "Identify number 3 knife handles.",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:12"
+    },
+    {
+      "step_caption": "Identify Kelly clamps.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:20"
+    },
+    {
+      "step_caption": "Identify Mayo clamps.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Identify Tonsil clamps.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Identify Pean clamps.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:41"
+    }
+  ],
+  "video_length": 1386
+}

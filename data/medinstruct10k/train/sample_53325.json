@@ -1,0 +1,45 @@
+{
+  "sample_id": 53325,
+  "video_id": "R9L6Vlknl20",
+  "question": "how to give an insulin injection with a pen",
+  "segment_start": "07:11",
+  "segment_end": "08:34",
+  "steps_list": [
+    {
+      "step_caption": "Wipe the injection site with an alcohol wipe",
+      "step_caption_start": "07:11",
+      "step_caption_end": "07:20"
+    },
+    {
+      "step_caption": "Prime the insulin pen",
+      "step_caption_start": "07:20",
+      "step_caption_end": "07:38"
+    },
+    {
+      "step_caption": "Set the dose",
+      "step_caption_start": "07:38",
+      "step_caption_end": "07:45"
+    },
+    {
+      "step_caption": "Pinch the skin and position the pen at a 90-degree angle",
+      "step_caption_start": "07:45",
+      "step_caption_end": "08:05"
+    },
+    {
+      "step_caption": "Inject the medicine and hold for 5 seconds",
+      "step_caption_start": "08:05",
+      "step_caption_end": "08:21"
+    },
+    {
+      "step_caption": "Wipe the injection site again",
+      "step_caption_start": "08:21",
+      "step_caption_end": "08:27"
+    },
+    {
+      "step_caption": "Replace the cap on the insulin pen",
+      "step_caption_start": "08:27",
+      "step_caption_end": "08:34"
+    }
+  ],
+  "video_length": 901
+}

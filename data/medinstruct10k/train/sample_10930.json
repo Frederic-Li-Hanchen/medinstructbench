@@ -1,0 +1,30 @@
+{
+  "sample_id": 10930,
+  "video_id": "9C39TqtrLJg",
+  "question": "how to treat a swollen back with a cold pack?",
+  "segment_start": "04:24",
+  "segment_end": "06:32",
+  "steps_list": [
+    {
+      "step_caption": "Rest your swollen back on the cold pack.",
+      "step_caption_start": "04:24",
+      "step_caption_end": "04:54"
+    },
+    {
+      "step_caption": "Use a cold pack cover equipped with velcro straps.",
+      "step_caption_start": "04:54",
+      "step_caption_end": "05:15"
+    },
+    {
+      "step_caption": "Lay down to let your body weight compress the cold pack.",
+      "step_caption_start": "05:15",
+      "step_caption_end": "06:08"
+    },
+    {
+      "step_caption": "Secure the cold pack to your body using the velcro straps.",
+      "step_caption_start": "06:08",
+      "step_caption_end": "06:32"
+    }
+  ],
+  "video_length": 564
+}

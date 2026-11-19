@@ -1,0 +1,25 @@
+{
+  "sample_id": 26027,
+  "video_id": "GYVrHCylwOA",
+  "question": "how to adjust the height and handgrip of axillary crutches",
+  "segment_start": "02:42",
+  "segment_end": "04:00",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the height of the crutches.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Adjust the hand support of the crutches.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Adjust the other crutch.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "04:00"
+    }
+  ],
+  "video_length": 240
+}

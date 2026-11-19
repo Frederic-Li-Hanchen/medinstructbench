@@ -1,0 +1,35 @@
+{
+  "sample_id": 68344,
+  "video_id": "RDtgzNWmYBw",
+  "question": "how to insert a triple lumen catheter?",
+  "segment_start": "12:34",
+  "segment_end": "14:17",
+  "steps_list": [
+    {
+      "step_caption": "Enlarge the puncture site.",
+      "step_caption_start": "12:34",
+      "step_caption_end": "12:50"
+    },
+    {
+      "step_caption": "Advance a dilator over the guidewire to dilate the vessel and then remove the dilator.",
+      "step_caption_start": "12:50",
+      "step_caption_end": "13:24"
+    },
+    {
+      "step_caption": "Advance the triple-lumen catheter over the guidewire and then remove the guidewire.",
+      "step_caption_start": "13:24",
+      "step_caption_end": "13:47"
+    },
+    {
+      "step_caption": "Place an end cap, flush ports, secure the line, and place a sterile dressing.",
+      "step_caption_start": "13:47",
+      "step_caption_end": "14:02"
+    },
+    {
+      "step_caption": "Obtain a chest radiograph to assess positioning and check for pneumothorax.",
+      "step_caption_start": "14:02",
+      "step_caption_end": "14:17"
+    }
+  ],
+  "video_length": 862
+}

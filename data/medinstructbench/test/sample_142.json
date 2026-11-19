@@ -1,0 +1,22 @@
+{
+  "sample_id": 142,
+  "question": "How to perform partial situps to prevent knee osteoarthritis?",
+  "video_id": "P9AstEWm3vo",
+  "segment_start": "06:40",
+  "segment_end": "07:28",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Perform partial sit-ups by lowering until your hips just touch the chair, then stand back up, keeping your knees in line with your feet.",
+      "step_caption_start": "06:40",
+      "step_caption_end": "07:09"
+    },
+    {
+      "step_caption": "Place a pillow on the chair to raise its height and continue the partial sit-ups.",
+      "step_caption_start": "07:09",
+      "step_caption_end": "07:28"
+    }
+  ],
+  "video_length": 627
+}

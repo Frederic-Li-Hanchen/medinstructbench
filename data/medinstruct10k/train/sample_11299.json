@@ -1,0 +1,25 @@
+{
+  "sample_id": 11299,
+  "video_id": "zi1X5JK6jA8",
+  "question": "how to wrap arch strips on the foot?",
+  "segment_start": "00:23",
+  "segment_end": "01:40",
+  "steps_list": [
+    {
+      "step_caption": "Wrap a piece of tape around the arch of the foot to make a loop",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Wrap a second piece of tape around the arch slightly overlapping the first one",
+      "step_caption_start": "00:42",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Wrap a third piece of tape around the arch slightly overlapping the second one",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:40"
+    }
+  ],
+  "video_length": 99
+}

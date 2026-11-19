@@ -1,0 +1,40 @@
+{
+  "sample_id": 27625,
+  "video_id": "wwXr1sr5VKs",
+  "question": "how to check for normal breathing in an unconscious person?",
+  "segment_start": "00:01",
+  "segment_end": "00:41",
+  "steps_list": [
+    {
+      "step_caption": "Check the person for responsiveness.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:06"
+    },
+    {
+      "step_caption": "Direct someone to call EMS and get an AED.",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:11"
+    },
+    {
+      "step_caption": "Open the airway using the head-tilt/chin-lift maneuver.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:17"
+    },
+    {
+      "step_caption": "Check for normal breathing by looking, listening, and feeling for air for 5 to 10 seconds.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Pinch the nose, cover the mouth, and deliver two rescue breaths.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Start CPR by beginning chest compressions.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:41"
+    }
+  ],
+  "video_length": 152
+}

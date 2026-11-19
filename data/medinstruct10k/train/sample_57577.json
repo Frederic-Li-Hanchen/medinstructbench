@@ -1,0 +1,25 @@
+{
+  "sample_id": 57577,
+  "video_id": "CQyUQHwkqlU",
+  "question": "how to elevate the knee after a knee replacement?",
+  "segment_start": "01:57",
+  "segment_end": "03:36",
+  "steps_list": [
+    {
+      "step_caption": "Lay down in a supine position.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Do not place the pillow underneath the knee.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Place the pillow underneath the ankle instead to elevate the leg.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:36"
+    }
+  ],
+  "video_length": 466
+}

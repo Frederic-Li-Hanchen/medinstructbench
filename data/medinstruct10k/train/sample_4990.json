@@ -1,0 +1,30 @@
+{
+  "sample_id": 4990,
+  "video_id": "1A8uowo2Kgc",
+  "question": "how to close a wound with superglue?",
+  "segment_start": "02:07",
+  "segment_end": "05:41",
+  "steps_list": [
+    {
+      "step_caption": "Pour hydrogen peroxide over the wound to disinfect it.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "03:22"
+    },
+    {
+      "step_caption": "Wipe off the hydrogen peroxide with a clean tissue.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:42"
+    },
+    {
+      "step_caption": "Hold the wound closed and apply a drop of super glue.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "04:46"
+    },
+    {
+      "step_caption": "Apply a second coat of super glue and allow it to dry completely.",
+      "step_caption_start": "04:46",
+      "step_caption_end": "05:41"
+    }
+  ],
+  "video_length": 480
+}

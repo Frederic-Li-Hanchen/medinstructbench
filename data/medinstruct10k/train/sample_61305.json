@@ -1,0 +1,35 @@
+{
+  "sample_id": 61305,
+  "video_id": "S60aOwgztv0",
+  "question": "how to perform a goniometric assessment of the shoulder",
+  "segment_start": "00:02",
+  "segment_end": "03:39",
+  "steps_list": [
+    {
+      "step_caption": "Measure shoulder flexion.",
+      "step_caption_start": "00:02",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Measure shoulder extension.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Measure shoulder abduction.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Measure shoulder external rotation.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Measure shoulder internal rotation.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:39"
+    }
+  ],
+  "video_length": 786
+}

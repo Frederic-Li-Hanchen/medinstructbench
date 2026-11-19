@@ -1,0 +1,65 @@
+{
+  "sample_id": 54674,
+  "video_id": "IfWiEqnVJYo",
+  "question": "how to inject insulin into a student?",
+  "segment_start": "00:53",
+  "segment_end": "02:57",
+  "steps_list": [
+    {
+      "step_caption": "Clean the top of the insulin vial with an alcohol wipe.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Choose where the student wants their injection.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Clean the injection site with an alcohol wipe.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Check the dose with the student's diabetes medical management plan.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Take the cap off the syringe and pull the plunger down to the desired amount of insulin.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Push the needle into the vial and push the air in.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Turn the vial upside down, draw out the prescribed amount of insulin, and pull out the syringe.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Pinch up the skin and push the needle into the skin at a 90-degree angle.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Release the pinch, push down on the plunger, and count to five.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Take the needle out and dispose of the syringe properly.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Enter the required information into the student's log.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:57"
+    }
+  ],
+  "video_length": 186
+}

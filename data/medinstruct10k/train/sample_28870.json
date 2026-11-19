@@ -1,0 +1,25 @@
+{
+  "sample_id": 28870,
+  "video_id": "3t_HdSaszhg",
+  "question": "how to clean your ear with a q-tip?",
+  "segment_start": "03:49",
+  "segment_end": "04:41",
+  "steps_list": [
+    {
+      "step_caption": "Grab a q-tip and dunk it in a warm glass of water.",
+      "step_caption_start": "03:49",
+      "step_caption_end": "04:08"
+    },
+    {
+      "step_caption": "Run the wet q-tip around the lining of the ear cartilage.",
+      "step_caption_start": "04:08",
+      "step_caption_end": "04:21"
+    },
+    {
+      "step_caption": "Rub the q-tip on the outside of the ear hole.",
+      "step_caption_start": "04:21",
+      "step_caption_end": "04:41"
+    }
+  ],
+  "video_length": 336
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 111,
+  "question": "How to apply a pad on the anterior part of the body?",
+  "video_id": "21s9tRvo_x4",
+  "segment_start": "07:30",
+  "segment_end": "08:20",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the anterior pad on the patient's right upper chest, below the collarbone and above the nipple.",
+      "step_caption_start": "07:30",
+      "step_caption_end": "07:37"
+    },
+    {
+      "step_caption": "Place the second pad on the left lateral chest at the mid-axillary line, just below and to the side of the left nipple.",
+      "step_caption_start": "07:37",
+      "step_caption_end": "08:20"
+    }
+  ],
+  "video_length": 1046
+}

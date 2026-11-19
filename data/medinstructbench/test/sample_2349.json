@@ -1,0 +1,27 @@
+{
+  "sample_id": 2349,
+  "question": "How to do step-up exercises to treat pain?",
+  "video_id": "XMfZT9Hysnc",
+  "segment_start": "05:45",
+  "segment_end": "06:25",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand in front of the step, lift the involved leg onto it, and slowly step up.",
+      "step_caption_start": "05:45",
+      "step_caption_end": "05:53"
+    },
+    {
+      "step_caption": "Step down by lowering the uninvolved leg first and slowly descending, keeping the knees in line with the feet and hips.",
+      "step_caption_start": "05:53",
+      "step_caption_end": "06:17"
+    },
+    {
+      "step_caption": "Repeat the step-up 10 times for 3 sets.",
+      "step_caption_start": "06:17",
+      "step_caption_end": "06:25"
+    }
+  ],
+  "video_length": 562
+}

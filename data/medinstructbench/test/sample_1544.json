@@ -1,0 +1,27 @@
+{
+  "sample_id": 1544,
+  "question": "How to assess shoulder arthritis?",
+  "video_id": "kH334xC4yKk",
+  "segment_start": "03:35",
+  "segment_end": "04:38",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Check the shoulder's external rotation by keeping the elbow in at the side and turning the forearm outward, noting any limitation.",
+      "step_caption_start": "03:35",
+      "step_caption_end": "04:16"
+    },
+    {
+      "step_caption": "Check shoulder abduction by raising the arm out to the side and overhead, noting where motion stops.",
+      "step_caption_start": "04:16",
+      "step_caption_end": "04:34"
+    },
+    {
+      "step_caption": "Check shoulder internal rotation by rotating the forearms downward.",
+      "step_caption_start": "04:34",
+      "step_caption_end": "04:38"
+    }
+  ],
+  "video_length": 436
+}

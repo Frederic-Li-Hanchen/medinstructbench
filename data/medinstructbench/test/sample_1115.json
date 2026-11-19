@@ -1,0 +1,32 @@
+{
+  "sample_id": 1115,
+  "question": "How to combat your addiction to cracking your neck by squeezing the neck?",
+  "video_id": "yPm8Fftp4Dk",
+  "segment_start": "03:26",
+  "segment_end": "04:20",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Clasp your fingers together around the back of your neck.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:33"
+    },
+    {
+      "step_caption": "Push into and squeeze the neck muscles with your clasped hands.",
+      "step_caption_start": "03:33",
+      "step_caption_end": "03:40"
+    },
+    {
+      "step_caption": "Bring your chin to your chest while continuing to squeeze the neck muscles, and hold about 30 seconds.",
+      "step_caption_start": "03:40",
+      "step_caption_end": "03:55"
+    },
+    {
+      "step_caption": "Take deep breaths and blow them out while squeezing with your chin on your chest for about 30 seconds.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:20"
+    }
+  ],
+  "video_length": 468
+}

@@ -1,0 +1,32 @@
+{
+  "sample_id": 3116,
+  "question": "How to perform the huff coughing technique to remove mucus or phlegm in the throat?",
+  "video_id": "O02y-FXjm6M",
+  "segment_start": "02:10",
+  "segment_end": "02:52",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Take a breath slightly deeper than your normal tidal volume breath to begin the huff coughing technique.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Use your diaphragm and abdominal muscles to make a series of three rapid huffing exhalations with an open airway.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Perform a series of controlled diaphragmatic breaths.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Perform a deep cough once the secretions start to loosen.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:52"
+    }
+  ],
+  "video_length": 601
+}

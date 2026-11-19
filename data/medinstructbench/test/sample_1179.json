@@ -1,0 +1,32 @@
+{
+  "sample_id": 1179,
+  "question": "How to perform dip exercise using chair for osteoporosis?",
+  "video_id": "Hy_TdbU6ALA",
+  "segment_start": "05:07",
+  "segment_end": "05:42",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Position yourself in front of a stable chair.",
+      "step_caption_start": "05:07",
+      "step_caption_end": "05:09"
+    },
+    {
+      "step_caption": "Place your hands on the front edge of the chair beside your hips.",
+      "step_caption_start": "05:09",
+      "step_caption_end": "05:13"
+    },
+    {
+      "step_caption": "Slowly lower your body by bending your elbows and push back up, keeping close to the chair with your back tall, for 3 sets of 8 repetitions.",
+      "step_caption_start": "05:13",
+      "step_caption_end": "05:39"
+    },
+    {
+      "step_caption": "Sit back down on the chair seat to finish the exercise.",
+      "step_caption_start": "05:39",
+      "step_caption_end": "05:42"
+    }
+  ],
+  "video_length": 667
+}

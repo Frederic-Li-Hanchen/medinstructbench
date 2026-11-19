@@ -1,0 +1,30 @@
+{
+  "sample_id": 58003,
+  "video_id": "6_Ygyex9Pws",
+  "question": "how to prepare a tourniquet for use",
+  "segment_start": "02:56",
+  "segment_end": "03:51",
+  "steps_list": [
+    {
+      "step_caption": "Slide the strap through the buckle.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Pull the strap out and secure the velcro.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:36"
+    },
+    {
+      "step_caption": "Fold the tourniquet in half.",
+      "step_caption_start": "03:36",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Put the time strap over the top.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "03:51"
+    }
+  ],
+  "video_length": 415
+}

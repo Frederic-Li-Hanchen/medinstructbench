@@ -1,0 +1,25 @@
+{
+  "sample_id": 7346,
+  "video_id": "baKKZD4Izt8",
+  "question": "how to identify dental plaque locations using a disclosing agent",
+  "segment_start": "03:37",
+  "segment_end": "04:38",
+  "steps_list": [
+    {
+      "step_caption": "Identify plaque accumulation along the gumline of the side teeth.",
+      "step_caption_start": "03:37",
+      "step_caption_end": "03:47"
+    },
+    {
+      "step_caption": "Observe plaque buildup around the gumline of the front teeth.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "04:07"
+    },
+    {
+      "step_caption": "Locate plaque on the biting surfaces and pits of the back teeth.",
+      "step_caption_start": "04:07",
+      "step_caption_end": "04:38"
+    }
+  ],
+  "video_length": 278
+}

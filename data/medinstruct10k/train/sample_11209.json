@@ -1,0 +1,35 @@
+{
+  "sample_id": 11209,
+  "video_id": "5Ukn3_dGRNk",
+  "question": "how to fix heel pain by using anchor strips?",
+  "segment_start": "01:02",
+  "segment_end": "02:30",
+  "steps_list": [
+    {
+      "step_caption": "Put an anchor strip on the bottom of the foot.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Anchor another strip around the heel.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Overlap a second strip around the heel.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Anchor a third strip down the arch.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Lock the steps with an extra anchor strip.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:30"
+    }
+  ],
+  "video_length": 157
+}

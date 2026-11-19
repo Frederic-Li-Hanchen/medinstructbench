@@ -1,0 +1,35 @@
+{
+  "sample_id": 2821,
+  "video_id": "QbgsMTUWKKs",
+  "question": "how to apply a tourniquet?",
+  "segment_start": "01:27",
+  "segment_end": "03:35",
+  "steps_list": [
+    {
+      "step_caption": "Position the tourniquet on the arm at least 5 centimeters above the elbow.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Pull the strap tightly around the arm and secure it using the Velcro.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Twist the rod continuously to apply tension until the tourniquet is tight.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Lock the rod securely in place within the clip.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Secure the white strap over the clip, record the time of application, and verify that the bleeding has stopped.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "03:35"
+    }
+  ],
+  "video_length": 342
+}

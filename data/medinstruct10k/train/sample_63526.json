@@ -1,0 +1,30 @@
+{
+  "sample_id": 63526,
+  "video_id": "2uubCtzOzX0",
+  "question": "how to use a robotic surgery cleaning system?",
+  "segment_start": "00:00",
+  "segment_end": "01:31",
+  "steps_list": [
+    {
+      "step_caption": "Load the medical tools into the cleaning basket.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Connect the tools to the flushing ports and press the foot pedal to lower the basket.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Connect the manifold to the flushing mechanism.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Press the foot pedal to initiate the cleaning cycle.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:31"
+    }
+  ],
+  "video_length": 332
+}

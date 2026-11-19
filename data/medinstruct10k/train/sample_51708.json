@@ -1,0 +1,30 @@
+{
+  "sample_id": 51708,
+  "video_id": "g0w7Q2aQCpo",
+  "question": "how to draw water from a neti pot into the nostrils?",
+  "segment_start": "09:04",
+  "segment_end": "09:51",
+  "steps_list": [
+    {
+      "step_caption": "Test the water in the neti pot for saltiness.",
+      "step_caption_start": "09:04",
+      "step_caption_end": "09:12"
+    },
+    {
+      "step_caption": "Place the spout of the neti pot into the nostril.",
+      "step_caption_start": "09:12",
+      "step_caption_end": "09:27"
+    },
+    {
+      "step_caption": "Tilt the head back, close the other nostril, and draw water through the nose and spit it out.",
+      "step_caption_start": "09:27",
+      "step_caption_end": "09:36"
+    },
+    {
+      "step_caption": "Breathe in through the nose to create suction.",
+      "step_caption_start": "09:36",
+      "step_caption_end": "09:51"
+    }
+  ],
+  "video_length": 1288
+}

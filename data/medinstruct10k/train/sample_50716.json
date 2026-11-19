@@ -1,0 +1,35 @@
+{
+  "sample_id": 50716,
+  "video_id": "rG2gbinGOGw",
+  "question": "how to perform coffee and water enemas?",
+  "segment_start": "15:45",
+  "segment_end": "18:09",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the coffee enema mixture",
+      "step_caption_start": "15:45",
+      "step_caption_end": "16:10"
+    },
+    {
+      "step_caption": "Filter the grounds and fill the bucket",
+      "step_caption_start": "16:10",
+      "step_caption_end": "16:21"
+    },
+    {
+      "step_caption": "Retain the coffee enema and release it",
+      "step_caption_start": "16:21",
+      "step_caption_end": "17:31"
+    },
+    {
+      "step_caption": "Prepare the cleaning solution with hydrogen peroxide",
+      "step_caption_start": "17:31",
+      "step_caption_end": "17:39"
+    },
+    {
+      "step_caption": "Clean the enema bucket and hose",
+      "step_caption_start": "17:39",
+      "step_caption_end": "18:09"
+    }
+  ],
+  "video_length": 1107
+}

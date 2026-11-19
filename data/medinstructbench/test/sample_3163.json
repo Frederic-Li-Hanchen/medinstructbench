@@ -1,0 +1,27 @@
+{
+  "sample_id": 3163,
+  "question": "How to use knee glide for hamstring strength after surgery?",
+  "video_id": "lfhDPB8LaTk",
+  "segment_start": "02:47",
+  "segment_end": "03:35",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Slide the foot back and forth on the knee glide, emphasizing pulling the heel back to strengthen the hamstring.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "02:57"
+    },
+    {
+      "step_caption": "Place the knee glide on an incline and slide the foot downhill to bend the knee.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:22"
+    },
+    {
+      "step_caption": "Place the strong leg over the surgical leg and use it to push the knee into passive flexion.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:35"
+    }
+  ],
+  "video_length": 391
+}

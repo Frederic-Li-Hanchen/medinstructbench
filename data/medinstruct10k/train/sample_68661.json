@@ -1,0 +1,20 @@
+{
+  "sample_id": 68661,
+  "video_id": "SW9YOdZGd0k",
+  "question": "how to inject glucagon?",
+  "segment_start": "02:14",
+  "segment_end": "02:49",
+  "steps_list": [
+    {
+      "step_caption": "Clean the injection site, insert the needle at a 90-degree angle, and inject the medication.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Place the used needle into the red box, close the box, and place the patient on their side.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:49"
+    }
+  ],
+  "video_length": 278
+}

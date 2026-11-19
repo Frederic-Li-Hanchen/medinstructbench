@@ -1,0 +1,45 @@
+{
+  "sample_id": 69914,
+  "video_id": "fE5bcsy-wOs",
+  "question": "how to change the battery on an alto hearing aid?",
+  "segment_start": "00:25",
+  "segment_end": "01:40",
+  "steps_list": [
+    {
+      "step_caption": "Open the battery door by applying downward pressure.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Use the magnetic end of the cleaning brush to extract the old battery.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Insert a new battery into the compartment with the plus side facing up.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Peel the sticker off the newly inserted battery.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Close the battery door until you hear it click.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Flip the old dome inside out and pull it off the receiver end.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Push a new dome onto the receiver end of the hearing aid.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:40"
+    }
+  ],
+  "video_length": 107
+}

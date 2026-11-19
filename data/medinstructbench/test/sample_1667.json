@@ -1,0 +1,37 @@
+{
+  "sample_id": 1667,
+  "question": "How to get rid of a stiff neck by extending the neck backward with a belt?",
+  "video_id": "jc_YQ3PiDNA",
+  "segment_start": "06:42",
+  "segment_end": "09:34",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get a thin cloth strap or belt to use for the neck extension.",
+      "step_caption_start": "06:42",
+      "step_caption_end": "07:05"
+    },
+    {
+      "step_caption": "Place the thin strap behind the neck at a specific lower level, holding both ends in front of you.",
+      "step_caption_start": "07:05",
+      "step_caption_end": "07:19"
+    },
+    {
+      "step_caption": "Pull the strap forward while tilting the head back, testing different neck levels to find the one that feels better and allows more motion.",
+      "step_caption_start": "07:19",
+      "step_caption_end": "07:43"
+    },
+    {
+      "step_caption": "Move the strap up about an inch to a higher neck level and repeat the backward extension.",
+      "step_caption_start": "07:43",
+      "step_caption_end": "08:33"
+    },
+    {
+      "step_caption": "Pull the strap forward and upward along the joint angle while tilting the head back, keeping the hands moving with the eyes.",
+      "step_caption_start": "08:33",
+      "step_caption_end": "09:34"
+    }
+  ],
+  "video_length": 671
+}

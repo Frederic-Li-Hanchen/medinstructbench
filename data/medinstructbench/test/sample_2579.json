@@ -1,0 +1,62 @@
+{
+  "sample_id": 2579,
+  "question": "How do I make an arm sling?",
+  "video_id": "XsYNTNF1TTU",
+  "segment_start": "00:08",
+  "segment_end": "02:02",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Cut a large piece of cloth into a square at least 40 inches on each side.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Dress any wounds or apply a splint before putting the arm in a sling.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Fold the cloth diagonally in half to form a triangle.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Drape the triangle down the chest with the top corner over the uninjured shoulder and the opposite corner between the torso and the injured elbow.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Gently support the injured arm at the elbow across the torso.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Lift the bottom corner up so the sling cradles the injured arm.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Drape the lifted corner over and behind the shoulder of the injured arm.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Tie the two corners together behind the neck, adjusting the knot so the elbow is bent at a right angle.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Alternatively, tie the sleeves of a long-sleeved shirt behind the neck and cradle the arm in the shirt body.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Wrap a long, thin piece of cloth around the body to secure the arm against the torso.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:02"
+    }
+  ],
+  "video_length": 139
+}

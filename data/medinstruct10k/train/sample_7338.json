@@ -1,0 +1,25 @@
+{
+  "sample_id": 7338,
+  "video_id": "MGD8L5JhSSQ",
+  "question": "how to brush and floss a toddler's teeth?",
+  "segment_start": "01:39",
+  "segment_end": "02:26",
+  "steps_list": [
+    {
+      "step_caption": "Have the toddler lay flat on their back on the floor.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Secure the toddler's arms under your thighs and position their head between your legs.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Brush the toddler's teeth thoroughly along the gum line without toothpaste.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:26"
+    }
+  ],
+  "video_length": 319
+}

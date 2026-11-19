@@ -1,0 +1,35 @@
+{
+  "sample_id": 69520,
+  "video_id": "QIkYNleLdtU",
+  "question": "how to use an interdental aide?",
+  "segment_start": "01:08",
+  "segment_end": "03:29",
+  "steps_list": [
+    {
+      "step_caption": "Use string floss and floss harps.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Use a rubber stick.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Use interdental brushes.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Use a tufted brush.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Use an air floss pro.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "03:29"
+    }
+  ],
+  "video_length": 234
+}

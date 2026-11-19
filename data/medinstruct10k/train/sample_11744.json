@@ -1,0 +1,20 @@
+{
+  "sample_id": 11744,
+  "video_id": "dkv2BrgLKa4",
+  "question": "how to use an automated external defibrillator?",
+  "segment_start": "03:41",
+  "segment_end": "03:51",
+  "steps_list": [
+    {
+      "step_caption": "Turn the AED on and follow its instructions.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "03:47"
+    },
+    {
+      "step_caption": "Wait for emergency medical responders to arrive.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "03:51"
+    }
+  ],
+  "video_length": 259
+}

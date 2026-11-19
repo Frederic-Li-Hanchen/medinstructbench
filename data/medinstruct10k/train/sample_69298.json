@@ -1,0 +1,25 @@
+{
+  "sample_id": 69298,
+  "video_id": "_uP5Snp37Ns",
+  "question": "how to package a gel pack in a double ziplock bag?",
+  "segment_start": "01:42",
+  "segment_end": "02:33",
+  "steps_list": [
+    {
+      "step_caption": "Pour the gel into a ziplock bag.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Place the filled gel pack into a second ziplock bag.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Squeeze the air bubbles out and seal the double ziplock bag.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:33"
+    }
+  ],
+  "video_length": 168
+}

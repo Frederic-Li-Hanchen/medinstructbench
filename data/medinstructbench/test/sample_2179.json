@@ -1,0 +1,22 @@
+{
+  "sample_id": 2179,
+  "question": "How to check for motor sensation before stabilizing an impaled object?",
+  "video_id": "ySsrP5PSDpY",
+  "segment_start": "00:44",
+  "segment_end": "00:51",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Check motor function by having the patient push the foot down against your hand like pressing a gas pedal.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Have the patient pull the foot up against your hand placed on top of the foot.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:51"
+    }
+  ],
+  "video_length": 135
+}

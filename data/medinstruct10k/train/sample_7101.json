@@ -1,0 +1,70 @@
+{
+  "sample_id": 7101,
+  "video_id": "0U9GiNJ6k64",
+  "question": "how to use a nebulizer?",
+  "segment_start": "01:45",
+  "segment_end": "03:58",
+  "steps_list": [
+    {
+      "step_caption": "Connect the plastic tubing to the bottom of the medicine cup",
+      "step_caption_start": "01:45",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Connect the other end of the tubing to the compressor",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Remove the cap from the medicine cup",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Add the prescribed medication to the medicine cup",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Put the cap back on the medicine cup",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Attach the mouthpiece to the top of the medicine cup",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Turn on the compressor to start the mist",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:03"
+    },
+    {
+      "step_caption": "Place the mouthpiece in your mouth and breathe slowly",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Turn off the compressor and place the nebulizer in the holder if you need to stop",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:33"
+    },
+    {
+      "step_caption": "Continue breathing through the mouthpiece until you hear a sputtering sound",
+      "step_caption_start": "03:33",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Tap the side of the cup to make sure all the medication is used",
+      "step_caption_start": "03:44",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Turn off the compressor when the treatment is finished",
+      "step_caption_start": "03:56",
+      "step_caption_end": "03:58"
+    }
+  ],
+  "video_length": 323
+}

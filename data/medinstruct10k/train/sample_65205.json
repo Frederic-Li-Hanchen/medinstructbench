@@ -1,0 +1,25 @@
+{
+  "sample_id": 65205,
+  "video_id": "5FdB5mnJ55c",
+  "question": "how to apply pads to the skin?",
+  "segment_start": "00:37",
+  "segment_end": "01:14",
+  "steps_list": [
+    {
+      "step_caption": "Peel the first pad and apply it firmly to the patient's bare chest as shown.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Peel the second pad and apply it firmly to the patient's bare chest as shown.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Stand clear of the patient while the device analyzes the heart rhythm and deliver a shock if advised.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:14"
+    }
+  ],
+  "video_length": 100
+}

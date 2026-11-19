@@ -1,0 +1,50 @@
+{
+  "sample_id": 7191,
+  "video_id": "gHKFQ1CsHEU",
+  "question": "how to use a nebulizer for respiratory treatment?",
+  "segment_start": "00:43",
+  "segment_end": "01:29",
+  "steps_list": [
+    {
+      "step_caption": "Connect one end of the tubing to the compressor.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Connect the other end of the tubing to the bottom of the medication cup.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Attach the mouthpiece to the top of the medication cup.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Twist off the top part of the medication cup.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Pour the medication into the cup.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Place the cap back on the medication cup.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Turn the unit on and breathe in the vapor until the treatment is complete.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Turn the unit off when the treatment is finished.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:29"
+    }
+  ],
+  "video_length": 267
+}

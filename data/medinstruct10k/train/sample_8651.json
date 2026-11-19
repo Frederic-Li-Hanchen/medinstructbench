@@ -1,0 +1,20 @@
+{
+  "sample_id": 8651,
+  "video_id": "OrQ9nr9lQzY",
+  "question": "how to wash your hands before wearing contact lenses?",
+  "segment_start": "00:21",
+  "segment_end": "00:40",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands thoroughly with mild soap.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Rinse and dry your hands completely with a lint-free towel.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:40"
+    }
+  ],
+  "video_length": 256
+}

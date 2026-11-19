@@ -1,0 +1,30 @@
+{
+  "sample_id": 56603,
+  "video_id": "zsrH2CJrCW8",
+  "question": "how to create and use an improvised tarp litter to transport a person?",
+  "segment_start": "00:10",
+  "segment_end": "01:54",
+  "steps_list": [
+    {
+      "step_caption": "Fold one side of the tarp over the first pole and tuck the excess underneath both poles.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Fold the remaining side of the tarp over the second pole.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Have the person carefully lie down on the completed tarp litter.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Lift the person using the tarp litter and transport them.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:54"
+    }
+  ],
+  "video_length": 150
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 65036,
+  "video_id": "esjNmgzEZmU",
+  "question": "how to inject insulin into the arm?",
+  "segment_start": "01:00",
+  "segment_end": "02:36",
+  "steps_list": [
+    {
+      "step_caption": "Find the right place on the arm to inject",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Put the needle on the pen and set the dose",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Inject the insulin and count down from 10",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Take the pen out and get rid of the needle",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:36"
+    }
+  ],
+  "video_length": 160
+}

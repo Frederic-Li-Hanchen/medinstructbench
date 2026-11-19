@@ -1,0 +1,22 @@
+{
+  "sample_id": 1430,
+  "question": "How to regain bending in the knee through flexion hangs after surgery?",
+  "video_id": "7TAslg8p2Vo",
+  "segment_start": "03:46",
+  "segment_end": "04:01",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Sit with your legs over the side of a table and let gravity lower the operative foot toward the floor to bend the knee.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "03:52"
+    },
+    {
+      "step_caption": "Use the opposite leg to gently push the operative leg back and increase knee bending.",
+      "step_caption_start": "03:52",
+      "step_caption_end": "04:01"
+    }
+  ],
+  "video_length": 304
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 7738,
+  "video_id": "xk9OaXUDjo8",
+  "question": "how to bandage a wound with an embedded object?",
+  "segment_start": "00:42",
+  "segment_end": "01:08",
+  "steps_list": [
+    {
+      "step_caption": "Place rolled bandages on both sides of the embedded object.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Have the casualty hold the bandages in place.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Get a large bandage to cover the rolled bandages.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:08"
+    }
+  ],
+  "video_length": 169
+}

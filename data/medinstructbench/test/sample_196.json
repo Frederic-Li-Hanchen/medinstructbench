@@ -1,0 +1,32 @@
+{
+  "sample_id": 196,
+  "question": "How to do the chest compressions in the choking unconscious adult?",
+  "video_id": "5kmsKNvKAvU",
+  "segment_start": "02:10",
+  "segment_end": "02:34",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Perform 30 chest compressions on the center of the chest.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Open the airway with a head tilt-chin lift.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Look in the mouth for a visible obstruction.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Attempt a rescue breath using the pocket mask.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:34"
+    }
+  ],
+  "video_length": 217
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 1303,
+  "video_id": "b7_AWrlPzBI",
+  "question": "how to treat rib pain with a cold compress?",
+  "segment_start": "00:26",
+  "segment_end": "01:21",
+  "steps_list": [
+    {
+      "step_caption": "Remove the patient's hands to assess the rib area.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Wrap a cold pack in a cloth to avoid direct contact with the skin.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Place the wrapped cold pack over the injured rib area.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Remove the cold pack after 15 minutes to allow the skin to rewarm.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:21"
+    }
+  ],
+  "video_length": 130
+}

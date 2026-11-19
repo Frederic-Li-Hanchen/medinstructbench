@@ -1,0 +1,32 @@
+{
+  "sample_id": 575,
+  "question": "How can I do exercise to get hip pain relief instantly without using a broomstick?",
+  "video_id": "QbTekGrsKi8",
+  "segment_start": "03:08",
+  "segment_end": "04:12",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back with knees bent and cross one leg over the other so the inside of the ankle rests at the outside of the opposite knee.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:27"
+    },
+    {
+      "step_caption": "Use the strength of the bottom leg to rotate the crossed leg away into a hip internal rotation stretch.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "04:03"
+    },
+    {
+      "step_caption": "Return to the starting position and repeat the stretch three to five times.",
+      "step_caption_start": "04:03",
+      "step_caption_end": "04:08"
+    },
+    {
+      "step_caption": "Switch sides and stretch the other hip.",
+      "step_caption_start": "04:08",
+      "step_caption_end": "04:12"
+    }
+  ],
+  "video_length": 269
+}

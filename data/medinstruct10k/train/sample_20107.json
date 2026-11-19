@@ -1,0 +1,25 @@
+{
+  "sample_id": 20107,
+  "video_id": "noQ2cFjnbfU",
+  "question": "how to care for a skin tear on the hand?",
+  "segment_start": "02:02",
+  "segment_end": "02:18",
+  "steps_list": [
+    {
+      "step_caption": "Apply cream to the tear.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Clean the tear and cover it overnight.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Keep the tear uncovered after 24 hours.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:18"
+    }
+  ],
+  "video_length": 189
+}

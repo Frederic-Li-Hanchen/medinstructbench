@@ -1,0 +1,30 @@
+{
+  "sample_id": 11284,
+  "video_id": "lFGVaQs-h9E",
+  "question": "how to tape the arch of the foot?",
+  "segment_start": "00:54",
+  "segment_end": "02:02",
+  "steps_list": [
+    {
+      "step_caption": "Apply the first piece of tape under the foot, leaving a small gap on top.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Keep your toe flexed to maintain the arch.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Apply a second piece of tape, overlapping the front half of the first piece.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Apply a third piece of tape, overlapping the back half of the first piece.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:02"
+    }
+  ],
+  "video_length": 204
+}

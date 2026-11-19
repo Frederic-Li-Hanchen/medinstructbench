@@ -1,0 +1,25 @@
+{
+  "sample_id": 17680,
+  "video_id": "HLjpt8pbsCY",
+  "question": "how to perform ear irrigation for wax removal",
+  "segment_start": "01:27",
+  "segment_end": "02:14",
+  "steps_list": [
+    {
+      "step_caption": "Squirt water into the ear using a syringe and collect the drained water and wax in a basin.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Remove the basin and empty the collected water and wax.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Inspect the ear canal with an otoscope to verify wax removal.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:14"
+    }
+  ],
+  "video_length": 150
+}

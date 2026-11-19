@@ -1,0 +1,45 @@
+{
+  "sample_id": 58938,
+  "video_id": "mjqnFj8mFWo",
+  "question": "how to use the interop tourniquet?",
+  "segment_start": "00:48",
+  "segment_end": "04:52",
+  "steps_list": [
+    {
+      "step_caption": "Familiarize yourself with the features and controls of the tourniquet machine.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Press and hold the ON/STANDBY button for two seconds to power on the unit and initiate the self-test.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Press and hold the pressure button for more than two seconds, then turn the shuttle knob to set the default pressure.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Press and hold the time button, then turn the shuttle knob to set the default time.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Press the pressure or time button once and use the shuttle knob to adjust the settings.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Navigate to the intraoperative nursing record and document the tourniquet setup and usage details.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "04:13"
+    },
+    {
+      "step_caption": "Select the appropriate tourniquet cuff size and inspect the equipment for any damage before application.",
+      "step_caption_start": "04:13",
+      "step_caption_end": "04:52"
+    }
+  ],
+  "video_length": 512
+}

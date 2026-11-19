@@ -1,0 +1,27 @@
+{
+  "sample_id": 1841,
+  "question": "How one can get rid of tartar using mouthwash and hydrogen peroxide solution?",
+  "video_id": "CChuqOX449w",
+  "segment_start": "05:00",
+  "segment_end": "05:16",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Mix one tablespoon of antiseptic mouthwash with three tablespoons of 3% hydrogen peroxide solution.",
+      "step_caption_start": "05:00",
+      "step_caption_end": "05:05"
+    },
+    {
+      "step_caption": "Gargle the mixture for a couple of minutes.",
+      "step_caption_start": "05:05",
+      "step_caption_end": "05:07"
+    },
+    {
+      "step_caption": "Rinse your mouth with clean water.",
+      "step_caption_start": "05:07",
+      "step_caption_end": "05:16"
+    }
+  ],
+  "video_length": 535
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 21918,
+  "video_id": "_fCqEIn7ccA",
+  "question": "how to prepare and prime an insulin pen for injection",
+  "segment_start": "01:35",
+  "segment_end": "02:19",
+  "steps_list": [
+    {
+      "step_caption": "Dial the dose indicator to two units for a safety check.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Remove the outer and inner needle caps.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Push the injector button to release insulin and verify there is no air in the system.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Dial the pen to the prescribed insulin dose.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:19"
+    }
+  ],
+  "video_length": 233
+}

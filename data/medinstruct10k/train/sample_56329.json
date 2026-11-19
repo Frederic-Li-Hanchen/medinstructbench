@@ -1,0 +1,40 @@
+{
+  "sample_id": 56329,
+  "video_id": "cD7QlyQ_jTs",
+  "question": "how to use cell ox on a wound?",
+  "segment_start": "00:27",
+  "segment_end": "01:56",
+  "steps_list": [
+    {
+      "step_caption": "Wipe away the pooled blood from the wound.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Pour Celox into the wound.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Apply compression for 5 minutes.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Inspect the wound and wipe away any excess powder.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Test the tensile strength of the wound.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Remove the clot from the wound.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:56"
+    }
+  ],
+  "video_length": 173
+}

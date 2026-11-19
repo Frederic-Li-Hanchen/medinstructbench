@@ -1,0 +1,40 @@
+{
+  "sample_id": 8174,
+  "video_id": "xuCIJRoyHyg",
+  "question": "how to check the crutches?",
+  "segment_start": "00:22",
+  "segment_end": "01:37",
+  "steps_list": [
+    {
+      "step_caption": "Check the tip of the crutch for any damage.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Check the crutch body for straightness.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Inspect the armpit pads for cushioning.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Examine the hand grips for cracks.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Ensure all screws are tight.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Check the fit and height of the crutch on the patient.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:37"
+    }
+  ],
+  "video_length": 284
+}

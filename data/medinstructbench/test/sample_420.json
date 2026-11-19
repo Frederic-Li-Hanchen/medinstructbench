@@ -1,0 +1,32 @@
+{
+  "sample_id": 420,
+  "question": "How to get some arthritic knee relief with a towel?",
+  "video_id": "nSZkzh4BaxU",
+  "segment_start": "02:57",
+  "segment_end": "03:55",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand next to a bed, bend the affected knee, and place it up on the bed.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Place the rolled towel behind the knee, sandwiching it between the calf and the thigh.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Keep the shin flat and lower your buttocks toward the floor with your body weight to traction the knee, holding for 10 to 15 seconds.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Relax out of the stretch and repeat up to five times.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "03:55"
+    }
+  ],
+  "video_length": 265
+}

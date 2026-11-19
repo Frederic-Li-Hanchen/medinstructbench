@@ -1,0 +1,22 @@
+{
+  "sample_id": 1649,
+  "question": "How should you do a half-kneeling ball toss exercise to improve shoulder range of motion?",
+  "video_id": "uEZq0VH9yHA",
+  "segment_start": "01:48",
+  "segment_end": "02:12",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Get into a half-kneeling position beside the wall, holding the ball with the throwing arm raised at 90/90.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Toss the ball repeatedly against the wall, keeping the core and shoulder stable and varying the speed.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:12"
+    }
+  ],
+  "video_length": 336
+}

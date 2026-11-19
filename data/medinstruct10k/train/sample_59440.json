@@ -1,0 +1,40 @@
+{
+  "sample_id": 59440,
+  "video_id": "NgN-waVAs8w",
+  "question": "how to use an insulin pen for injection",
+  "segment_start": "01:32",
+  "segment_end": "03:32",
+  "steps_list": [
+    {
+      "step_caption": "Clean an injection site with alcohol.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Remove the cap from the pen, and put the pen needle on the pen.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Dial 2 units and squirt them out in the air to make sure the pen is working.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Dial up your dose.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Inject into the skin at a 90 degree angle, push the button in, and hold for 10 seconds.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Put the cap back on the needle, remove it, throw it away in a sharps container, and replace the pen cap.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:32"
+    }
+  ],
+  "video_length": 252
+}

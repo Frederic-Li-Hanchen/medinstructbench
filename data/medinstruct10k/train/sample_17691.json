@@ -1,0 +1,50 @@
+{
+  "sample_id": 17691,
+  "video_id": "szxNhHWzqzU",
+  "question": "how to remove earwax with a bulb syringe?",
+  "segment_start": "02:00",
+  "segment_end": "03:27",
+  "steps_list": [
+    {
+      "step_caption": "Flush the ear with the bulb syringe",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Inspect the sink for expelled earwax",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Fill the bulb syringe with water",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Flush the ear with the bulb syringe",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Refill the bulb syringe with water",
+      "step_caption_start": "02:52",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Flush the ear with the bulb syringe",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:09"
+    },
+    {
+      "step_caption": "Refill the bulb syringe with water",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Flush the ear with the bulb syringe",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:27"
+    }
+  ],
+  "video_length": 324
+}

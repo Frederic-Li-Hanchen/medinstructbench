@@ -1,0 +1,25 @@
+{
+  "sample_id": 15761,
+  "video_id": "e90_BjHm81M",
+  "question": "how to zero the goniometer?",
+  "segment_start": "02:26",
+  "segment_end": "02:59",
+  "steps_list": [
+    {
+      "step_caption": "Hold the goniometer straight out at 180 degrees.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Tap on the meter screen.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Tap 'Zero' to zero the goniometer.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "02:59"
+    }
+  ],
+  "video_length": 443
+}

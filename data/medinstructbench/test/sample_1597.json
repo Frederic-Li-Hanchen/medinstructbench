@@ -1,0 +1,27 @@
+{
+  "sample_id": 1597,
+  "question": "How to check for shoulder internal rotators?",
+  "video_id": "t4vkWn8eKZM",
+  "segment_start": "04:48",
+  "segment_end": "05:14",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Place the patient's arm in the chicken-wing position to test shoulder internal rotation strength.",
+      "step_caption_start": "04:48",
+      "step_caption_end": "04:52"
+    },
+    {
+      "step_caption": "Have the patient hold strong while you push the arm down, retesting at different angles if it is painful.",
+      "step_caption_start": "04:52",
+      "step_caption_end": "05:10"
+    },
+    {
+      "step_caption": "Set up a more specific test for the supraspinatus.",
+      "step_caption_start": "05:10",
+      "step_caption_end": "05:14"
+    }
+  ],
+  "video_length": 610
+}

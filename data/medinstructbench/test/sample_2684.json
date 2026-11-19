@@ -1,0 +1,27 @@
+{
+  "sample_id": 2684,
+  "question": "How to do the set of exercises that helps strengthen the hip muscles?",
+  "video_id": "0ChA291UHiw",
+  "segment_start": "02:37",
+  "segment_end": "03:10",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Facing the wall with an ankle weight on, move the leg out to the side and back across the body for hip abduction and adduction, holding the end position briefly.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Standing sideways with one hand on the wall, swing the weighted leg forward into hip flexion and then back into hip extension.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Holding the back of a chair for support, rise up onto your toes to perform calf raises.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:10"
+    }
+  ],
+  "video_length": 263
+}

@@ -1,0 +1,72 @@
+{
+  "sample_id": 2354,
+  "question": "How to treat a herniated disc or pinched nerve with a stretch?",
+  "video_id": "QJhRnkzNYjA",
+  "segment_start": "00:55",
+  "segment_end": "02:31",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie down on your back on the bed to prepare for the stretch.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Get into the figure-four position by placing your right ankle on your left knee.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Optionally press the crossed knee outward to stretch the hip.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Pull the bottom knee up toward your chest to feel the stretch.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Sit upright with good posture and cross your ankle over the opposite knee.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Push the crossed knee down to stretch.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Get up and walk around to check whether your symptoms improve.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Cross over the leg on the side the pain travels down.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Lie down on your back.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "For right-leg pain, cross the right ankle over the left knee.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "For left-leg pain, cross the left ankle over the right knee instead.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Pull the knee up toward your chest.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:31"
+    }
+  ],
+  "video_length": 367
+}

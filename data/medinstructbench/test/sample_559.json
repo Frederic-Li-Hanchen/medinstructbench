@@ -1,0 +1,32 @@
+{
+  "sample_id": 559,
+  "question": "How to sleep properly on your back to prevent pain from a pinched nerve?",
+  "video_id": "drP_sp-nPog",
+  "segment_start": "04:32",
+  "segment_end": "05:28",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Use only one thin pillow under your head when sleeping on your back.",
+      "step_caption_start": "04:32",
+      "step_caption_end": "04:50"
+    },
+    {
+      "step_caption": "Lie down on your back.",
+      "step_caption_start": "04:50",
+      "step_caption_end": "04:53"
+    },
+    {
+      "step_caption": "Place a pillow underneath your legs.",
+      "step_caption_start": "04:53",
+      "step_caption_end": "04:56"
+    },
+    {
+      "step_caption": "Place a pillow under your arm so it is supported.",
+      "step_caption_start": "04:56",
+      "step_caption_end": "05:28"
+    }
+  ],
+  "video_length": 849
+}

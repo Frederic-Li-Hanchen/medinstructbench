@@ -1,0 +1,40 @@
+{
+  "sample_id": 63716,
+  "video_id": "wGoHiesVm5o",
+  "question": "how to insert a Foley catheter in a male patient?",
+  "segment_start": "08:50",
+  "segment_end": "12:48",
+  "steps_list": [
+    {
+      "step_caption": "Clean the urethral meatus using three swab sticks.",
+      "step_caption_start": "08:50",
+      "step_caption_end": "10:08"
+    },
+    {
+      "step_caption": "Lubricate the Foley catheter.",
+      "step_caption_start": "10:08",
+      "step_caption_end": "10:35"
+    },
+    {
+      "step_caption": "Insert the catheter into the penis.",
+      "step_caption_start": "10:35",
+      "step_caption_end": "11:35"
+    },
+    {
+      "step_caption": "Inflate the balloon with sterile water.",
+      "step_caption_start": "11:35",
+      "step_caption_end": "12:10"
+    },
+    {
+      "step_caption": "Tape the catheter to the patient's leg.",
+      "step_caption_start": "12:10",
+      "step_caption_end": "12:32"
+    },
+    {
+      "step_caption": "Hang the drainage bag on the bed frame.",
+      "step_caption_start": "12:32",
+      "step_caption_end": "12:48"
+    }
+  ],
+  "video_length": 905
+}

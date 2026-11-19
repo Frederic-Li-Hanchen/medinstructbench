@@ -1,0 +1,25 @@
+{
+  "sample_id": 8028,
+  "video_id": "jbTFDsBlIws",
+  "question": "how to walk with crutches?",
+  "segment_start": "00:00",
+  "segment_end": "01:25",
+  "steps_list": [
+    {
+      "step_caption": "Walk forward with crutches using the step-through method.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Step up leading with your unaffected leg.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Step down leading with the crutches and affected leg.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:25"
+    }
+  ],
+  "video_length": 87
+}

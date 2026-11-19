@@ -1,0 +1,30 @@
+{
+  "sample_id": 53702,
+  "video_id": "52PKQSgDQbE",
+  "question": "how to use a nebulizer?",
+  "segment_start": "00:00",
+  "segment_end": "01:26",
+  "steps_list": [
+    {
+      "step_caption": "Turn on the nebulizer.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Breathe the medicine through the mouthpiece.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Turn the mouthpiece 90 degrees to pause the nebulizer.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Put the mouthpiece back into your mouth and continue to breathe.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:26"
+    }
+  ],
+  "video_length": 97
+}

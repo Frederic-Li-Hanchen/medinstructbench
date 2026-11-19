@@ -1,0 +1,30 @@
+{
+  "sample_id": 18959,
+  "video_id": "RJ3JQVIobwU",
+  "question": "how to attach the tape to the spine?",
+  "segment_start": "02:56",
+  "segment_end": "03:59",
+  "steps_list": [
+    {
+      "step_caption": "Attach the tail ends of the tape to the bottom of the spine.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:22"
+    },
+    {
+      "step_caption": "Lay the first strip of tape evenly along the spine with no stretch.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Lay the second strip of tape evenly along the other side of the spine with no stretch.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Rub the tape to activate the glue and stand up.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "03:59"
+    }
+  ],
+  "video_length": 279
+}

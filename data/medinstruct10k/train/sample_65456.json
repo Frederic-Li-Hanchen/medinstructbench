@@ -1,0 +1,35 @@
+{
+  "sample_id": 65456,
+  "video_id": "QiZalNGflk4",
+  "question": "how to load liquid medicine into a nebulizer?",
+  "segment_start": "00:19",
+  "segment_end": "02:47",
+  "steps_list": [
+    {
+      "step_caption": "Connect one end of the hose to the air exhaust on the nebulizer.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Attach the other end of the hose to the bottom of the medicine cup.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Open the medicine vial and pour the liquid medicine into the side of the medicine cup.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Place the cap on top of the medicine cup and screw it on tightly.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Attach the mouthpiece or mask to the top of the cap and turn on the nebulizer.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "02:47"
+    }
+  ],
+  "video_length": 172
+}

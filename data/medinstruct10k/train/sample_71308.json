@@ -1,0 +1,35 @@
+{
+  "sample_id": 71308,
+  "video_id": "gq0Fs7MBcYU",
+  "question": "how to load a suture?",
+  "segment_start": "04:18",
+  "segment_end": "05:42",
+  "steps_list": [
+    {
+      "step_caption": "Grasp the needle from the packaging using the needle holder, gripping it two-thirds of the way from the tip.",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:46"
+    },
+    {
+      "step_caption": "Identify the cutting tip, rectangular middle, and round base of the needle to ensure proper handling.",
+      "step_caption_start": "04:46",
+      "step_caption_end": "05:04"
+    },
+    {
+      "step_caption": "Grip the needle on its rectangular middle section to prevent it from rotating during use.",
+      "step_caption_start": "05:04",
+      "step_caption_end": "05:20"
+    },
+    {
+      "step_caption": "Hold the needle holder by placing the thumb and ring finger in the rings and the index finger along the shank.",
+      "step_caption_start": "05:20",
+      "step_caption_end": "05:28"
+    },
+    {
+      "step_caption": "Close the needle holder until a single click is heard to secure the needle without damaging the instrument.",
+      "step_caption_start": "05:28",
+      "step_caption_end": "05:42"
+    }
+  ],
+  "video_length": 405
+}

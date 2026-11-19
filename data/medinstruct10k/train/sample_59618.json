@@ -1,0 +1,40 @@
+{
+  "sample_id": 59618,
+  "video_id": "vDCaysOAOFo",
+  "question": "how to apply controlled cold compression on an ankle sprain?",
+  "segment_start": "01:11",
+  "segment_end": "03:11",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the cold compression machine and turn it on.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Set the therapy time, temperature, and compression level.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Place the patient's elevated leg into the open ankle cuff.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Assess the skin temperature, color, and sensation of the affected area.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Wrap the ankle cuff securely around the patient's ankle.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Start the machine to begin the cold compression therapy.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:11"
+    }
+  ],
+  "video_length": 190
+}

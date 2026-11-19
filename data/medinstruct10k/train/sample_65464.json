@@ -1,0 +1,25 @@
+{
+  "sample_id": 65464,
+  "video_id": "w-kPdvCWRfU",
+  "question": "how to clean your retainer with vinegar and a toothbrush",
+  "segment_start": "01:47",
+  "segment_end": "02:18",
+  "steps_list": [
+    {
+      "step_caption": "Pour some vinegar into a bowl.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Place the retainer in the vinegar and let it sit for about 5 minutes.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Take a toothbrush and toothpaste, and scrub the retainer.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:18"
+    }
+  ],
+  "video_length": 250
+}

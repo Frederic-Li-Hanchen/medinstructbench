@@ -1,0 +1,25 @@
+{
+  "sample_id": 7941,
+  "video_id": "Jkmzk9KUhsk",
+  "question": "how to sit down with the crutches?",
+  "segment_start": "01:45",
+  "segment_end": "02:27",
+  "steps_list": [
+    {
+      "step_caption": "Slowly back up towards the chair.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Pull the crutches out from under your arms and sit down.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Place the crutches nearby in an accessible location.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:27"
+    }
+  ],
+  "video_length": 335
+}

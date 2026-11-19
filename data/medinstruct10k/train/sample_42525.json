@@ -1,0 +1,20 @@
+{
+  "sample_id": 42525,
+  "video_id": "cvBYWa3nsd4",
+  "question": "how to examine cell samples under a microscope for cancer screening",
+  "segment_start": "00:32",
+  "segment_end": "00:43",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the slide tray for examination.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Place the slide under the microscope.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:43"
+    }
+  ],
+  "video_length": 166
+}

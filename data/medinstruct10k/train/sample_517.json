@@ -1,0 +1,25 @@
+{
+  "sample_id": 517,
+  "video_id": "PedbSROD6wE",
+  "question": "how to treat jaw pain by performing trigger point therapy?",
+  "segment_start": "02:29",
+  "segment_end": "05:17",
+  "steps_list": [
+    {
+      "step_caption": "Warm up the jaw muscles with a slow release massage.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Locate tender points in the masseter muscle and apply pressure.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "04:12"
+    },
+    {
+      "step_caption": "Perform a pin and stretch on the masseter by opening and closing the jaw.",
+      "step_caption_start": "04:12",
+      "step_caption_end": "05:17"
+    }
+  ],
+  "video_length": 322
+}

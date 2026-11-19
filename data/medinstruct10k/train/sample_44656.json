@@ -1,0 +1,25 @@
+{
+  "sample_id": 44656,
+  "video_id": "DLglcYzn_DI",
+  "question": "how to put the crutches on the injured leg?",
+  "segment_start": "03:07",
+  "segment_end": "03:31",
+  "steps_list": [
+    {
+      "step_caption": "Place both crutches on the same side as your injured leg.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Place both crutch tips firmly on the ground.",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Grasp both crutch handles.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:31"
+    }
+  ],
+  "video_length": 356
+}

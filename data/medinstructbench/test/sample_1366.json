@@ -1,0 +1,27 @@
+{
+  "sample_id": 1366,
+  "question": "How to sleep with a neck brace?",
+  "video_id": "umSaxdL0tVM",
+  "segment_start": "03:17",
+  "segment_end": "04:03",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back using only one pillow under your head so your ears stay in line with your shoulders.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Roll onto your side.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "03:54"
+    },
+    {
+      "step_caption": "When side-lying, use two pillows under your head to fill the gap and keep your neck in line.",
+      "step_caption_start": "03:54",
+      "step_caption_end": "04:03"
+    }
+  ],
+  "video_length": 333
+}

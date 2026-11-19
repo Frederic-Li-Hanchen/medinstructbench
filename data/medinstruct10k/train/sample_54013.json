@@ -1,0 +1,25 @@
+{
+  "sample_id": 54013,
+  "video_id": "RWtDlmpi-i0",
+  "question": "how to check for dental plaque using disclosing tablets?",
+  "segment_start": "01:19",
+  "segment_end": "02:21",
+  "steps_list": [
+    {
+      "step_caption": "Chew the disclosing tablet.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Spit the contents into a cup.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Check your teeth for purple stains.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "02:21"
+    }
+  ],
+  "video_length": 176
+}

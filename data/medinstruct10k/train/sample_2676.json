@@ -1,0 +1,30 @@
+{
+  "sample_id": 2676,
+  "video_id": "NoJ0HjBsn5s",
+  "question": "how to stage a CAT tourniquet",
+  "segment_start": "01:34",
+  "segment_end": "02:31",
+  "steps_list": [
+    {
+      "step_caption": "Pull out 6 to 8 inches of the tail end of the tourniquet.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Fold the velcro back onto itself and stick it together.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Run the strap through the buckle.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Fold the tourniquet in half, and then fold it back on top of itself.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:31"
+    }
+  ],
+  "video_length": 343
+}

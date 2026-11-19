@@ -1,0 +1,22 @@
+{
+  "sample_id": 1683,
+  "question": "How to do an internal and external rotation of your shoulder?",
+  "video_id": "wmVM9YxxqQE",
+  "segment_start": "04:19",
+  "segment_end": "05:26",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Extend both arms forward and repeatedly rotate them internally and externally as far as your range allows.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:51"
+    },
+    {
+      "step_caption": "Perform 3 sets of 15 repetitions, trying to improve your range with each.",
+      "step_caption_start": "04:51",
+      "step_caption_end": "05:26"
+    }
+  ],
+  "video_length": 970
+}

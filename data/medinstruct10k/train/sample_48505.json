@@ -1,0 +1,35 @@
+{
+  "sample_id": 48505,
+  "video_id": "i75MYCbEjvQ",
+  "question": "how to treat fruits and vegetables with ozone gas?",
+  "segment_start": "04:55",
+  "segment_end": "06:44",
+  "steps_list": [
+    {
+      "step_caption": "Place fruits and vegetables in the sink.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "05:30"
+    },
+    {
+      "step_caption": "Fill the sink with water over the level of the fruits and vegetables.",
+      "step_caption_start": "05:30",
+      "step_caption_end": "05:43"
+    },
+    {
+      "step_caption": "Place the ozone stone down into the sink strainer.",
+      "step_caption_start": "05:43",
+      "step_caption_end": "05:55"
+    },
+    {
+      "step_caption": "Turn on the button to start flooding the water with ozone gas.",
+      "step_caption_start": "05:55",
+      "step_caption_end": "06:09"
+    },
+    {
+      "step_caption": "Set a timer for 20 minutes.",
+      "step_caption_start": "06:09",
+      "step_caption_end": "06:44"
+    }
+  ],
+  "video_length": 674
+}

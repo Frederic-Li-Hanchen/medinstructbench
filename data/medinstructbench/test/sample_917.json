@@ -1,0 +1,37 @@
+{
+  "sample_id": 917,
+  "question": "How to shrug and retract the shoulder to treat muscle knots?",
+  "video_id": "9PC9Mn0VO00",
+  "segment_start": "05:50",
+  "segment_end": "06:54",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Shrug the shoulders up toward the ears.",
+      "step_caption_start": "05:50",
+      "step_caption_end": "06:15"
+    },
+    {
+      "step_caption": "Shrug the shoulders up, squeeze the shoulder blades together, hold for three seconds, and relax.",
+      "step_caption_start": "06:15",
+      "step_caption_end": "06:29"
+    },
+    {
+      "step_caption": "Shrug the shoulders up again to add another muscle contraction.",
+      "step_caption_start": "06:29",
+      "step_caption_end": "06:33"
+    },
+    {
+      "step_caption": "Tilt the ear toward the side of the knot while keeping the shrug.",
+      "step_caption_start": "06:33",
+      "step_caption_end": "06:37"
+    },
+    {
+      "step_caption": "Retract the shoulder blades from this position, hold for three seconds, then come back down.",
+      "step_caption_start": "06:37",
+      "step_caption_end": "06:54"
+    }
+  ],
+  "video_length": 922
+}

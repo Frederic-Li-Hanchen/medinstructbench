@@ -1,0 +1,35 @@
+{
+  "sample_id": 44377,
+  "video_id": "N_b9CKZE2Yo",
+  "question": "how to verify the placement of an ng tube?",
+  "segment_start": "03:12",
+  "segment_end": "06:31",
+  "steps_list": [
+    {
+      "step_caption": "Check the mark made on the tubing.",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:59"
+    },
+    {
+      "step_caption": "Place a stethoscope over the stomach area and inject air into the tube.",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:25"
+    },
+    {
+      "step_caption": "Flush the tubing to ensure patency.",
+      "step_caption_start": "04:25",
+      "step_caption_end": "05:16"
+    },
+    {
+      "step_caption": "Administer the medications one at a time, flushing between each dose.",
+      "step_caption_start": "05:16",
+      "step_caption_end": "06:17"
+    },
+    {
+      "step_caption": "Administer a final water flush.",
+      "step_caption_start": "06:17",
+      "step_caption_end": "06:31"
+    }
+  ],
+  "video_length": 454
+}

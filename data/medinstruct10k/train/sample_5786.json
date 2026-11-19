@@ -1,0 +1,25 @@
+{
+  "sample_id": 5786,
+  "video_id": "-x6MIQE8Whs",
+  "question": "how to wash a shoulder immobilizer?",
+  "segment_start": "01:56",
+  "segment_end": "02:12",
+  "steps_list": [
+    {
+      "step_caption": "Handwash in mild soapy water.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Rinse thoroughly.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Air dry.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:12"
+    }
+  ],
+  "video_length": 483
+}

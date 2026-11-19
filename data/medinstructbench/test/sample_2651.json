@@ -1,0 +1,47 @@
+{
+  "sample_id": 2651,
+  "question": "How to improve the sense of smell?",
+  "video_id": "ynrbxy36erE",
+  "segment_start": "01:26",
+  "segment_end": "04:02",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Bring your nose close to the odor source, such as surfaces, objects, food, or people.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Take one or two sharp, solid sniffs to draw odor molecules up to the olfactory receptors.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Dwell on the smell by noticing, describing, naming, and locating its source.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "Gather non-toxic ingredients from your kitchen, such as spices, vanilla, or fruit.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "03:48"
+    },
+    {
+      "step_caption": "Close your eyes.",
+      "step_caption_start": "03:48",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Have someone hold the ingredient under your nose.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "03:52"
+    },
+    {
+      "step_caption": "Sniff the ingredient and try to name its source.",
+      "step_caption_start": "03:52",
+      "step_caption_end": "04:02"
+    }
+  ],
+  "video_length": 274
+}

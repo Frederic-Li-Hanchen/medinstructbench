@@ -1,0 +1,30 @@
+{
+  "sample_id": 622,
+  "video_id": "S6hv6Y2ulRg",
+  "question": "how can i relieve tmj and neck pain with a neck lift?",
+  "segment_start": "00:01",
+  "segment_end": "04:00",
+  "steps_list": [
+    {
+      "step_caption": "Perform a cervical extension.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Perform a lateral flexion.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Perform a cervical rotation.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Perform a cervical flexion.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "04:00"
+    }
+  ],
+  "video_length": 239
+}

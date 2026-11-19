@@ -1,0 +1,50 @@
+{
+  "sample_id": 27958,
+  "video_id": "yzOlB3pl8wM",
+  "question": "how to remove earwax from the ear?",
+  "segment_start": "00:30",
+  "segment_end": "03:05",
+  "steps_list": [
+    {
+      "step_caption": "Examine the ear with an otoscope to locate the earwax",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Use a curette to manually loosen and extract the earwax",
+      "step_caption_start": "00:40",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Re-examine the ear with the otoscope to ensure the eardrum is visible",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Use a curette to extract earwax from the other ear",
+      "step_caption_start": "01:37",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Examine the second ear with the otoscope to locate any remaining wax flakes",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Flush the ear canal with water using an irrigation syringe",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Use forceps to grasp and manually remove the remaining flakes of wax",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Perform a final examination of the ear canal with the otoscope",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:05"
+    }
+  ],
+  "video_length": 261
+}

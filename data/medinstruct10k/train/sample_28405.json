@@ -1,0 +1,20 @@
+{
+  "sample_id": 28405,
+  "video_id": "mYiEQaAQFxY",
+  "question": "how to properly wash and rinse hands for hygiene",
+  "segment_start": "01:02",
+  "segment_end": "01:21",
+  "steps_list": [
+    {
+      "step_caption": "Wash hands for 15 to 20 seconds.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Rinse hands thoroughly under running water with fingers pointed downward.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:21"
+    }
+  ],
+  "video_length": 150
+}

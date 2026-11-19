@@ -1,0 +1,30 @@
+{
+  "sample_id": 55287,
+  "video_id": "u9PYkrLj28g",
+  "question": "how to measure proper hand grips height?",
+  "segment_start": "00:12",
+  "segment_end": "00:50",
+  "steps_list": [
+    {
+      "step_caption": "Use a gait belt to measure proper hand grip height.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:20"
+    },
+    {
+      "step_caption": "Measure from the outside of the ankle to the hip bone.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Use this measurement to measure from the bottom of the crutches to where the hand grip should be positioned.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Adjust the crutches after the patient stands up.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:50"
+    }
+  ],
+  "video_length": 50
+}

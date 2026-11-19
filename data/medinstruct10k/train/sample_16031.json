@@ -1,0 +1,30 @@
+{
+  "sample_id": 16031,
+  "video_id": "XqI3VnCODys",
+  "question": "how to measure cervical flexion range of motion using inclinometers?",
+  "segment_start": "01:53",
+  "segment_end": "02:52",
+  "steps_list": [
+    {
+      "step_caption": "Place the first inclinometer on the spinous process of T1 and place the second inclinometer on the occiput.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Line up the scale on the inclinometers to ensure the zero is on the outside for both.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Zero both inclinometers while the patient maintains a neutral neck posture.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Instruct the patient to perform cervical flexion by bringing their chin towards their chest and read the measurement from the top inclinometer.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:52"
+    }
+  ],
+  "video_length": 305
+}

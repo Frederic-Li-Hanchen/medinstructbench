@@ -1,0 +1,35 @@
+{
+  "sample_id": 54267,
+  "video_id": "OVaImhnTKKE",
+  "question": "how to measure the length of the crutches?",
+  "segment_start": "01:50",
+  "segment_end": "03:29",
+  "steps_list": [
+    {
+      "step_caption": "Place one arm up at a 90-degree angle, bent at the elbow.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Put the other arm straight out to the side with fingertips extended.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Place the crutch against the arms to check the length and adjust to the appropriate height.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Adjust the second crutch to match the same height.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Check the condition of the crutches, including the pads and bottom grips, before use.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:29"
+    }
+  ],
+  "video_length": 359
+}

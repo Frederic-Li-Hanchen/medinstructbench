@@ -1,0 +1,30 @@
+{
+  "sample_id": 7099,
+  "video_id": "0U9GiNJ6k64",
+  "question": "how to connect the inspiration elite to an electrical outlet?",
+  "segment_start": "00:32",
+  "segment_end": "01:01",
+  "steps_list": [
+    {
+      "step_caption": "Place the Inspiration Elite on a hard, flat surface.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Remove the power cord from the rear storage compartment.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Plug the compressor into an appropriate electrical outlet.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Ensure the air vents on either side of the compressor are not blocked.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:01"
+    }
+  ],
+  "video_length": 323
+}

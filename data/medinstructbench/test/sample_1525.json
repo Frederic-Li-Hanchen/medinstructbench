@@ -1,0 +1,22 @@
+{
+  "sample_id": 1525,
+  "question": "How to detect if someone is having a stroke based on the face?",
+  "video_id": "bL7yQRbYJCo",
+  "segment_start": "01:02",
+  "segment_end": "01:26",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Look at the person's face and check for any asymmetry, such as drooping of the mouth on one side.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Ask the person to smile and look for drooping on one side of the face.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:26"
+    }
+  ],
+  "video_length": 273
+}

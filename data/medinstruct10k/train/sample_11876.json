@@ -1,0 +1,30 @@
+{
+  "sample_id": 11876,
+  "video_id": "7USfIbhaA6Q",
+  "question": "how to apply a defibrillator on the chest?",
+  "segment_start": "03:04",
+  "segment_end": "03:54",
+  "steps_list": [
+    {
+      "step_caption": "Peel the pads from the plastic liner.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:12"
+    },
+    {
+      "step_caption": "Place the first pad on the right side of the patient's chest.",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Place the second pad below the rib cage of the patient.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Wait for the defibrillator to advise a shock and press the flashing orange button.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:54"
+    }
+  ],
+  "video_length": 312
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 70256,
+  "video_id": "KyzUNJh0EVQ",
+  "question": "how to take a contact out of the eye?",
+  "segment_start": "05:50",
+  "segment_end": "06:25",
+  "steps_list": [
+    {
+      "step_caption": "Pull down the lower eyelid.",
+      "step_caption_start": "05:50",
+      "step_caption_end": "06:06"
+    },
+    {
+      "step_caption": "Place finger on the contact lens while looking up.",
+      "step_caption_start": "06:06",
+      "step_caption_end": "06:09"
+    },
+    {
+      "step_caption": "Drag the contact lens down and pinch it out.",
+      "step_caption_start": "06:09",
+      "step_caption_end": "06:25"
+    }
+  ],
+  "video_length": 384
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 2255,
+  "question": "How to apply gauze to the wound?",
+  "video_id": "0tpiWsGWwaw",
+  "segment_start": "01:27",
+  "segment_end": "02:12",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Wrap the roller gauze around the arm starting at the distal end, snug enough to hold the dressing firmly in place.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Cut the gauze with scissors.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Tuck the cut end of the gauze into the bandage.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:12"
+    }
+  ],
+  "video_length": 168
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 49053,
+  "video_id": "iZOwys-DyAQ",
+  "question": "how to apply bandages on the injured wrist?",
+  "segment_start": "00:33",
+  "segment_end": "01:20",
+  "steps_list": [
+    {
+      "step_caption": "Start wrapping the bandage around the wrist and smooth out any creases.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Wrap the bandage up around the thumb and back around the wrist in a figure eight pattern.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Ensure the bandage is smooth and properly secured.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:20"
+    }
+  ],
+  "video_length": 122
+}

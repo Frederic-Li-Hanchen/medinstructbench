@@ -1,0 +1,40 @@
+{
+  "sample_id": 21909,
+  "video_id": "5MskeRVZHwU",
+  "question": "how to inject the medication?",
+  "segment_start": "01:55",
+  "segment_end": "02:59",
+  "steps_list": [
+    {
+      "step_caption": "Dial the prescribed dose on the pen and select an appropriate injection site.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Wipe the injection area with an alcohol swab.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Curl your fingers around the upper end of the pen and place your thumb above the dose knob.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Pinch the skin with your free hand and insert the needle straight in at a 90-degree angle.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Release the pinch, press down on the dose knob, and hold for 10 seconds after the window shows zero.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Pull the needle straight out and apply a tissue to the site if there is any blood.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "02:59"
+    }
+  ],
+  "video_length": 238
+}

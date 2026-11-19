@@ -1,0 +1,25 @@
+{
+  "sample_id": 72532,
+  "video_id": "I5JYp5leswM",
+  "question": "how to use crutches to walk and climb stairs",
+  "segment_start": "01:15",
+  "segment_end": "02:00",
+  "steps_list": [
+    {
+      "step_caption": "Walk using the step-to technique.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Walk normally using alternating feet.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Grab the hand rail and hold both crutches in one hand.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:00"
+    }
+  ],
+  "video_length": 208
+}

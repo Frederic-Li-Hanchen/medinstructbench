@@ -1,0 +1,25 @@
+{
+  "sample_id": 7756,
+  "video_id": "noDxydboLrA",
+  "question": "how to perform a thoracentesis?",
+  "segment_start": "06:06",
+  "segment_end": "07:30",
+  "steps_list": [
+    {
+      "step_caption": "Drain the pleural fluid.",
+      "step_caption_start": "06:06",
+      "step_caption_end": "06:35"
+    },
+    {
+      "step_caption": "Switch the vacuum bottle.",
+      "step_caption_start": "06:35",
+      "step_caption_end": "06:46"
+    },
+    {
+      "step_caption": "Reposition the catheter to drain the remaining fluid.",
+      "step_caption_start": "06:46",
+      "step_caption_end": "07:30"
+    }
+  ],
+  "video_length": 537
+}

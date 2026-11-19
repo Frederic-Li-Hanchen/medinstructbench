@@ -1,0 +1,22 @@
+{
+  "sample_id": 2077,
+  "question": "How to determine if you have shoulder pain from impingement?",
+  "video_id": "hPlmEFOeK0s",
+  "segment_start": "07:48",
+  "segment_end": "08:46",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the hand of the painful arm on the opposite shoulder to set up the impingement self-test.",
+      "step_caption_start": "07:48",
+      "step_caption_end": "08:26"
+    },
+    {
+      "step_caption": "Lift the elbow up with the other arm, keeping the hand planted on the shoulder, and check for pain or pinching.",
+      "step_caption_start": "08:26",
+      "step_caption_end": "08:46"
+    }
+  ],
+  "video_length": 684
+}

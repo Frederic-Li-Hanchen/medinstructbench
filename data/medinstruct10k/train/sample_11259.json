@@ -1,0 +1,30 @@
+{
+  "sample_id": 11259,
+  "video_id": "3f5AUKjBqf4",
+  "question": "how to tape the foot for pain relief?",
+  "segment_start": "03:40",
+  "segment_end": "05:44",
+  "steps_list": [
+    {
+      "step_caption": "Apply tape across the ball of the foot.",
+      "step_caption_start": "03:40",
+      "step_caption_end": "04:28"
+    },
+    {
+      "step_caption": "Apply tape from the toes to the heel.",
+      "step_caption_start": "04:28",
+      "step_caption_end": "05:05"
+    },
+    {
+      "step_caption": "Apply tape across the middle of the arch.",
+      "step_caption_start": "05:05",
+      "step_caption_end": "05:32"
+    },
+    {
+      "step_caption": "Cover the taped area with wider tape.",
+      "step_caption_start": "05:32",
+      "step_caption_end": "05:44"
+    }
+  ],
+  "video_length": 488
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 14670,
+  "video_id": "LRGSDAwcvVU",
+  "question": "how to collect a urine sample from a Foley catheter",
+  "segment_start": "03:15",
+  "segment_end": "04:10",
+  "steps_list": [
+    {
+      "step_caption": "Clean the catheter port with an alcohol swab.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Insert the needle into the port at a downward angle.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:35"
+    },
+    {
+      "step_caption": "Withdraw the required amount of urine into the syringe.",
+      "step_caption_start": "03:35",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Empty the collected urine into a specimen cup.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "04:03"
+    },
+    {
+      "step_caption": "Cap the needle and secure the lid on the specimen cup.",
+      "step_caption_start": "04:03",
+      "step_caption_end": "04:10"
+    }
+  ],
+  "video_length": 374
+}

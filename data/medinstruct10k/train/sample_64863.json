@@ -1,0 +1,30 @@
+{
+  "sample_id": 64863,
+  "video_id": "jyFx1ohzNnI",
+  "question": "how to administer a shock to the unconscious person?",
+  "segment_start": "01:28",
+  "segment_end": "03:28",
+  "steps_list": [
+    {
+      "step_caption": "Give chest compressions and breaths to the unconscious person.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Take the first pad from the plastic liner and place it on the bare upper chest and take the second pad and place it on the bare lower chest.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Do not touch the patient while analyzing the rhythm and press the shock button when told.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Resume CPR with compressions and breaths until emergency medical services take over.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "03:28"
+    }
+  ],
+  "video_length": 247
+}

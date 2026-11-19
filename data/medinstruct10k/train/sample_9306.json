@@ -1,0 +1,20 @@
+{
+  "sample_id": 9306,
+  "video_id": "zYH0zDyFMd8",
+  "question": "how to wrap the wound?",
+  "segment_start": "04:47",
+  "segment_end": "05:33",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the bandage around the limb from a distal to proximal direction.",
+      "step_caption_start": "04:47",
+      "step_caption_end": "04:58"
+    },
+    {
+      "step_caption": "Elevate the injured limb above the height of the heart and consult your doctor regarding pain medications.",
+      "step_caption_start": "04:58",
+      "step_caption_end": "05:33"
+    }
+  ],
+  "video_length": 457
+}

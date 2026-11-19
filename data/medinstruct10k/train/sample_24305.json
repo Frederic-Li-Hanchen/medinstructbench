@@ -1,0 +1,35 @@
+{
+  "sample_id": 24305,
+  "video_id": "XR9VEE4taG8",
+  "question": "how to insert the catheter in the urethral opening?",
+  "segment_start": "04:12",
+  "segment_end": "05:29",
+  "steps_list": [
+    {
+      "step_caption": "Insert the catheter in the urethral opening.",
+      "step_caption_start": "04:12",
+      "step_caption_end": "04:25"
+    },
+    {
+      "step_caption": "Slide the blue sleeve back and continue insertion.",
+      "step_caption_start": "04:25",
+      "step_caption_end": "04:42"
+    },
+    {
+      "step_caption": "Advance the catheter and direct fluid to the toilet.",
+      "step_caption_start": "04:42",
+      "step_caption_end": "04:53"
+    },
+    {
+      "step_caption": "Pull the catheter out slightly to check for remaining fluid.",
+      "step_caption_start": "04:53",
+      "step_caption_end": "05:06"
+    },
+    {
+      "step_caption": "Remove the catheter using a tissue to catch drips.",
+      "step_caption_start": "05:06",
+      "step_caption_end": "05:29"
+    }
+  ],
+  "video_length": 355
+}

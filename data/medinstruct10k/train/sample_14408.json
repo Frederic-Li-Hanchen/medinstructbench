@@ -1,0 +1,40 @@
+{
+  "sample_id": 14408,
+  "video_id": "bYRYS6YglnQ",
+  "question": "how to open the airway and give rescue breaths during CPR",
+  "segment_start": "00:25",
+  "segment_end": "01:16",
+  "steps_list": [
+    {
+      "step_caption": "Place one hand on the forehead and your fingers on the bony part of the chin.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Gently tilt the head back while lifting from the chin to open the airway.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Hold the airway open and pinch the nose shut.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Take a deep breath and seal your mouth tightly around their mouth.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Blow into their mouth for one second and watch for the chest to rise.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Repeat with a second breath, repositioning the airway if the chest does not rise.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:16"
+    }
+  ],
+  "video_length": 120
+}

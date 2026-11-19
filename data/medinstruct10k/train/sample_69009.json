@@ -1,0 +1,30 @@
+{
+  "sample_id": 69009,
+  "video_id": "5ioZYvpSk-w",
+  "question": "how to take out your contact lenses?",
+  "segment_start": "02:20",
+  "segment_end": "02:59",
+  "steps_list": [
+    {
+      "step_caption": "Thoroughly wash your hands with soap and water.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Dry your hands with a clean towel.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Fill your contact lens case with fresh contact lens solution.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Hold your upper eyelid with your alternate hand to prevent blinking.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "02:59"
+    }
+  ],
+  "video_length": 220
+}

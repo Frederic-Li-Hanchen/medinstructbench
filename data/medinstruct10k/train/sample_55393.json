@@ -1,0 +1,25 @@
+{
+  "sample_id": 55393,
+  "video_id": "DHhiLrgewd0",
+  "question": "how to treat a hickey",
+  "segment_start": "00:11",
+  "segment_end": "00:39",
+  "steps_list": [
+    {
+      "step_caption": "Apply ice to the hickey.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:17"
+    },
+    {
+      "step_caption": "Brush the hickey and surrounding area with a toothbrush.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Scrape the hickey with a coin.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:39"
+    }
+  ],
+  "video_length": 96
+}

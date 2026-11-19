@@ -1,0 +1,25 @@
+{
+  "sample_id": 70432,
+  "video_id": "nBp3eEqAg2g",
+  "question": "how to treat children with eczema?",
+  "segment_start": "00:01",
+  "segment_end": "00:23",
+  "steps_list": [
+    {
+      "step_caption": "Provide good skin care to improve your child's eczema",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:14"
+    },
+    {
+      "step_caption": "Bathe your child in warm, not hot water, for 5 to 10 minutes",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:20"
+    },
+    {
+      "step_caption": "Use a mild, fragrance-free cleanser only when needed",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:23"
+    }
+  ],
+  "video_length": 166
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 47142,
+  "video_id": "po2iLU4Ur9w",
+  "question": "how to apply an improvised tourniquet using a bandage",
+  "segment_start": "06:23",
+  "segment_end": "07:17",
+  "steps_list": [
+    {
+      "step_caption": "Place the bandage around the arm just above the bleeding site.",
+      "step_caption_start": "06:23",
+      "step_caption_end": "06:38"
+    },
+    {
+      "step_caption": "Tie an overhand knot.",
+      "step_caption_start": "06:38",
+      "step_caption_end": "06:43"
+    },
+    {
+      "step_caption": "Place a pen on the knot.",
+      "step_caption_start": "06:43",
+      "step_caption_end": "06:48"
+    },
+    {
+      "step_caption": "Tie another overhand knot.",
+      "step_caption_start": "06:48",
+      "step_caption_end": "06:53"
+    },
+    {
+      "step_caption": "Rotate the pen to tighten the tourniquet and secure it.",
+      "step_caption_start": "06:53",
+      "step_caption_end": "07:17"
+    }
+  ],
+  "video_length": 649
+}

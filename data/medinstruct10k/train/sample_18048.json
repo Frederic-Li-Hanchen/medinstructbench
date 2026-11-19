@@ -1,0 +1,20 @@
+{
+  "sample_id": 18048,
+  "video_id": "kyBpDjlLxVg",
+  "question": "how to wrap a surgical set?",
+  "segment_start": "02:25",
+  "segment_end": "02:45",
+  "steps_list": [
+    {
+      "step_caption": "Arrange the surgical instruments on the drape",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Open all tools with hinges",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:45"
+    }
+  ],
+  "video_length": 559
+}

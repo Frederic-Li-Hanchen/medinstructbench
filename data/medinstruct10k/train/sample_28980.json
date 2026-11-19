@@ -1,0 +1,30 @@
+{
+  "sample_id": 28980,
+  "video_id": "Pq4sqZn4vfw",
+  "question": "how to make a rice heating pad",
+  "segment_start": "07:00",
+  "segment_end": "08:29",
+  "steps_list": [
+    {
+      "step_caption": "Fill the bag with rice.",
+      "step_caption_start": "07:00",
+      "step_caption_end": "07:21"
+    },
+    {
+      "step_caption": "Pin the opening of the bag closed.",
+      "step_caption_start": "07:21",
+      "step_caption_end": "07:30"
+    },
+    {
+      "step_caption": "Make a knot at the end of the thread.",
+      "step_caption_start": "07:30",
+      "step_caption_end": "07:39"
+    },
+    {
+      "step_caption": "Stitch the opening closed.",
+      "step_caption_start": "07:39",
+      "step_caption_end": "08:29"
+    }
+  ],
+  "video_length": 509
+}

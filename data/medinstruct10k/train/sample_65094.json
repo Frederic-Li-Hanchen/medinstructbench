@@ -1,0 +1,40 @@
+{
+  "sample_id": 65094,
+  "video_id": "T7YE7CcbiGg",
+  "question": "how to calculate the macronutrients in a serving?",
+  "segment_start": "01:10",
+  "segment_end": "02:23",
+  "steps_list": [
+    {
+      "step_caption": "Set the scale to zero and units to grams.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Add one serving of your food.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Reset the scale to zero.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Read the serving size of the milk and change the scale unit to ounces.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Add one serving of milk.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Add up all the macronutrients.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:23"
+    }
+  ],
+  "video_length": 154
+}

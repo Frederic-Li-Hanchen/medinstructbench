@@ -1,0 +1,22 @@
+{
+  "sample_id": 2663,
+  "question": "How to remove a bandage after Mohs surgery?",
+  "video_id": "paMq6S_LEG8",
+  "segment_start": "00:53",
+  "segment_end": "01:31",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Gently remove the old dressing, peeling the tape from its outside edges toward the edges of the incision site.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Lift away the gauze to expose the incision site.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:31"
+    }
+  ],
+  "video_length": 294
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 59479,
+  "video_id": "hAazHARwDLA",
+  "question": "how to bolus feed using a syringe and feeding tube",
+  "segment_start": "00:57",
+  "segment_end": "03:03",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands, clean the top of the formula can, shake it well, and open it.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Remove the syringe plunger, clamp the feeding tube, insert the syringe, unclamp, and flush with water.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Pour the prescribed amount of formula into the syringe.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Let gravity draw the formula through the tube, gently using the plunger if needed, until the prescribed amount is given.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Flush the feeding tube with water and replace the cap on the port.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "03:03"
+    }
+  ],
+  "video_length": 191
+}

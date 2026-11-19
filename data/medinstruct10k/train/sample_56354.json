@@ -1,0 +1,25 @@
+{
+  "sample_id": 56354,
+  "video_id": "0ujTZ4DN7gw",
+  "question": "how to make a flexible sponge ice pack?",
+  "segment_start": "00:17",
+  "segment_end": "01:08",
+  "steps_list": [
+    {
+      "step_caption": "Soak a clean sponge in water.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Place the wet sponge in a zip-lock plastic bag and seal it securely.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Put the bag in the freezer until the sponge is completely frozen.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "01:08"
+    }
+  ],
+  "video_length": 98
+}

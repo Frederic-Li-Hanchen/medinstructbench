@@ -1,0 +1,172 @@
+{
+  "sample_id": 3045,
+  "question": "How to draw arterial blood from a radial artery for a blood gas sample?",
+  "video_id": "71LlfdW548U",
+  "segment_start": "00:10",
+  "segment_end": "04:20",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Greet the patient.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Introduce yourself to the patient.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Positively identify the patient by checking the identification wristband.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Confirm the correct procedure on the requisition form.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Perform an Allen's test on the wrist.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Open a clean work surface cover.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Gather, open and assemble the equipment on the cover.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Tear open an alcohol prep swab sachet.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Position the patient's arm extended, wrist up, with the skin over the radial artery taut.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Perform hand hygiene.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Don sterile gloves.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Disinfect the puncture site with an alcohol wipe for 30 seconds.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Allow the site to dry completely.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Palpate the radial artery with the gloved non-dominant fingertips to find maximal pulsation.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Hold the syringe with exposed needle like a pencil in your dominant hand.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Approach the skin at 30\u201345 degrees in line with the radial artery, pointing toward the elbow.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Keep the skin taut and puncture the skin with a brisk movement.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Gently advance the needle toward the radial artery until flashback appears.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Instruct the patient not to move the arm or wrist.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Allow the blood gas syringe to fill automatically to about 2 mL.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Stabilize the syringe with the non-dominant hand and gently withdraw the plunger.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Hold the syringe steady and withdraw the needle.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Place a gauze pad over the site and apply firm pressure for 5\u201310 minutes.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Secure the gauze pad with adhesive tape.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:32"
+    },
+    {
+      "step_caption": "Place the syringe onto ice.",
+      "step_caption_start": "03:32",
+      "step_caption_end": "03:36"
+    },
+    {
+      "step_caption": "Pack ice cubes over the syringe.",
+      "step_caption_start": "03:36",
+      "step_caption_end": "03:38"
+    },
+    {
+      "step_caption": "Send the sample to the lab right away.",
+      "step_caption_start": "03:38",
+      "step_caption_end": "03:48"
+    },
+    {
+      "step_caption": "Discard sharps into the puncture-resistant sharps waste container.",
+      "step_caption_start": "03:48",
+      "step_caption_end": "03:58"
+    },
+    {
+      "step_caption": "Dispose of gloves and contaminated items in the infectious waste bag.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:06"
+    },
+    {
+      "step_caption": "Recheck labels and requisition forms for accuracy.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:09"
+    },
+    {
+      "step_caption": "Perform hand hygiene.",
+      "step_caption_start": "04:09",
+      "step_caption_end": "04:12"
+    },
+    {
+      "step_caption": "Monitor the puncture site and extremity for circulatory problems, nerve damage or other complications.",
+      "step_caption_start": "04:12",
+      "step_caption_end": "04:20"
+    }
+  ],
+  "video_length": 311
+}

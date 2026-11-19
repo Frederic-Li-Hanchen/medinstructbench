@@ -1,0 +1,30 @@
+{
+  "sample_id": 59994,
+  "video_id": "Eux8IktOmGI",
+  "question": "how to perform strength-endurance interval training?",
+  "segment_start": "03:47",
+  "segment_end": "04:45",
+  "steps_list": [
+    {
+      "step_caption": "Do 3 to 6 intervals, each lasting 5 minutes.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "04:04"
+    },
+    {
+      "step_caption": "Maintain a cadence of 50-60 RPM at an effort level of 7 out of 10.",
+      "step_caption_start": "04:04",
+      "step_caption_end": "04:14"
+    },
+    {
+      "step_caption": "Rest for a shorter period than the effort time.",
+      "step_caption_start": "04:14",
+      "step_caption_end": "04:19"
+    },
+    {
+      "step_caption": "Gauge your effort based on how you feel.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:45"
+    }
+  ],
+  "video_length": 406
+}

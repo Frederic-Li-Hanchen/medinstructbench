@@ -1,0 +1,25 @@
+{
+  "sample_id": 1625,
+  "video_id": "eefLoy5EsI8",
+  "question": "how to attach a vaginal applicator to a medication tube?",
+  "segment_start": "00:18",
+  "segment_end": "00:46",
+  "steps_list": [
+    {
+      "step_caption": "Unscrew the top of the medication tube.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Attach the vaginal applicator by screwing it onto the tube.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Check that the applicator is firmly attached and observe the measurement markings.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:46"
+    }
+  ],
+  "video_length": 95
+}

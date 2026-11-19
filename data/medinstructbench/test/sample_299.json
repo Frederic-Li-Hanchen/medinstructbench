@@ -1,0 +1,27 @@
+{
+  "sample_id": 299,
+  "question": "How to identify proper posture for the upper body?",
+  "video_id": "GCwtiDEyty0",
+  "segment_start": "02:36",
+  "segment_end": "03:46",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place your hands just below your chest at the sternum to keep the rib cage from flaring up.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Drive your chest and neck backwards.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Tuck your chin while holding the corrected upright posture.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:46"
+    }
+  ],
+  "video_length": 654
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 5134,
+  "video_id": "zuJkjrwTXN8",
+  "question": "how to clean a wound?",
+  "segment_start": "00:31",
+  "segment_end": "01:28",
+  "steps_list": [
+    {
+      "step_caption": "Gently clean the injured area.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Remove additional dirt with a gauze sponge.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Pat the area dry.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Apply pressure in case of bleeding.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Treat the wound with an ointment.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Cover the wound with a clean bandage.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:28"
+    }
+  ],
+  "video_length": 94
+}

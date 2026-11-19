@@ -1,0 +1,30 @@
+{
+  "sample_id": 52899,
+  "video_id": "AVbZYs397Bg",
+  "question": "how to make a reusable ice pack using water and rubbing alcohol",
+  "segment_start": "00:47",
+  "segment_end": "01:32",
+  "steps_list": [
+    {
+      "step_caption": "Open an empty ziploc bag.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Add 1.5 cups of water and 0.5 cup of rubbing alcohol into the bag, seal it, and mix thoroughly.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Place the sealed bag into the freezer for about 4 hours.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Remove the slushy ice pack and wrap it in a towel before applying it.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:32"
+    }
+  ],
+  "video_length": 113
+}

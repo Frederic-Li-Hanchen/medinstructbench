@@ -1,0 +1,30 @@
+{
+  "sample_id": 69278,
+  "video_id": "_Ins-KtuYwo",
+  "question": "how to make a sling for a broken arm?",
+  "segment_start": "01:00",
+  "segment_end": "02:59",
+  "steps_list": [
+    {
+      "step_caption": "Hold up the t-shirt to start making a sling.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Put the shirt through your neck like a necklace.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Put your arm in the shirt hole.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Use a hair tie to tie around to make it tighter.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:59"
+    }
+  ],
+  "video_length": 179
+}

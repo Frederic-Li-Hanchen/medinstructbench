@@ -1,0 +1,40 @@
+{
+  "sample_id": 70070,
+  "video_id": "uG6sTRBa2pY",
+  "question": "how to perform adult cpr?",
+  "segment_start": "00:06",
+  "segment_end": "02:07",
+  "steps_list": [
+    {
+      "step_caption": "Assess the scene for safety.",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Check the victim for response and breathing.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Check for a pulse.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Open the airway and give 2 rescue breaths.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Turn on the AED and follow its prompts.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "02:07"
+    }
+  ],
+  "video_length": 128
+}

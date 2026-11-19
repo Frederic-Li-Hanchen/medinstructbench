@@ -1,0 +1,45 @@
+{
+  "sample_id": 20033,
+  "video_id": "n2mHlu0aL-Y",
+  "question": "how to apply a patch to repair a tear on a medical training mannequin?",
+  "segment_start": "01:18",
+  "segment_end": "02:30",
+  "steps_list": [
+    {
+      "step_caption": "Cover the workspace with newspaper.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Remove the skin and foam assembly.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Measure the tear and cut a patch of skin to cover the tear.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Roughen the area around the tear and the patch with sandpaper.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Clean the surfaces with spirits.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Apply a thin layer of glue to the patch.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Bring the edges of the tear together and apply the patch.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:30"
+    }
+  ],
+  "video_length": 333
+}

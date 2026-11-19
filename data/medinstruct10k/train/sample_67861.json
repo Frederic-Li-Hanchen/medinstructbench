@@ -1,0 +1,30 @@
+{
+  "sample_id": 67861,
+  "video_id": "O1x-a7aOE4Q",
+  "question": "how to make vegetable clear soup for a wet cough?",
+  "segment_start": "01:01",
+  "segment_end": "01:22",
+  "steps_list": [
+    {
+      "step_caption": "Pour two cups of water in a pan.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Add two chopped spring onions.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Add one crushed garlic clove.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Add one small piece of ginger.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:22"
+    }
+  ],
+  "video_length": 160
+}

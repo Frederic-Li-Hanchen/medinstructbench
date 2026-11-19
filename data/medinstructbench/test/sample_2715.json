@@ -1,0 +1,22 @@
+{
+  "sample_id": 2715,
+  "question": "How can I do stretching of piriformis muscles to get rid of lower back pain?",
+  "video_id": "Se3kf5X4PCc",
+  "segment_start": "01:15",
+  "segment_end": "01:33",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Sit in a chair and cross the right leg over the left leg.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Slowly lean forward with the arms reaching out to a good stretch, hold, and repeat 3 to 5 times.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:33"
+    }
+  ],
+  "video_length": 123
+}

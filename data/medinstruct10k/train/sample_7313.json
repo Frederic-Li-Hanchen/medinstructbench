@@ -1,0 +1,25 @@
+{
+  "sample_id": 7313,
+  "video_id": "ZGD_pzsLKgQ",
+  "question": "how to remove tartar from teeth?",
+  "segment_start": "00:20",
+  "segment_end": "00:52",
+  "steps_list": [
+    {
+      "step_caption": "Visit a dentist or hygienist to professionally remove hardened tartar.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Brush your teeth to remove plaque from the surfaces.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Floss between your teeth to clean away remaining plaque.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:52"
+    }
+  ],
+  "video_length": 57
+}

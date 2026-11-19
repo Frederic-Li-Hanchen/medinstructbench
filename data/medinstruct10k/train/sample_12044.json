@@ -1,0 +1,25 @@
+{
+  "sample_id": 12044,
+  "video_id": "jRfdcpVOQpo",
+  "question": "how to deliver a shock using an AED",
+  "segment_start": "03:30",
+  "segment_end": "03:44",
+  "steps_list": [
+    {
+      "step_caption": "Ensure everyone is standing clear of the patient.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Press the shock button on the AED to deliver a shock.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Prepare to resume CPR immediately after the shock is delivered.",
+      "step_caption_start": "03:37",
+      "step_caption_end": "03:44"
+    }
+  ],
+  "video_length": 444
+}

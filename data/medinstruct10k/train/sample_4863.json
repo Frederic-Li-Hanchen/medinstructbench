@@ -1,0 +1,30 @@
+{
+  "sample_id": 4863,
+  "video_id": "WA44cMcgOiY",
+  "question": "how to do a nasal rinse?",
+  "segment_start": "00:59",
+  "segment_end": "02:11",
+  "steps_list": [
+    {
+      "step_caption": "Lean over the sink, tilting your head.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Insert the neti pot in your nostril.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Pour the water and let it flow.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Gently blow out any extra water.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:11"
+    }
+  ],
+  "video_length": 161
+}

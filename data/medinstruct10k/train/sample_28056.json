@@ -1,0 +1,25 @@
+{
+  "sample_id": 28056,
+  "video_id": "xB3O6lyEnFQ",
+  "question": "how to change the filter on a hearing aid?",
+  "segment_start": "07:59",
+  "segment_end": "08:31",
+  "steps_list": [
+    {
+      "step_caption": "Push the empty end of the tool into the existing filter.",
+      "step_caption_start": "07:59",
+      "step_caption_end": "08:09"
+    },
+    {
+      "step_caption": "Pull the tool to remove the old filter.",
+      "step_caption_start": "08:09",
+      "step_caption_end": "08:13"
+    },
+    {
+      "step_caption": "Turn the tool around, push the new filter into the hole, and remove the tool.",
+      "step_caption_start": "08:13",
+      "step_caption_end": "08:31"
+    }
+  ],
+  "video_length": 571
+}

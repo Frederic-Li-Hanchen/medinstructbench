@@ -1,0 +1,25 @@
+{
+  "sample_id": 70501,
+  "video_id": "foD9k8wbSp4",
+  "question": "how to prepare for a mail catheter insertion?",
+  "segment_start": "01:40",
+  "segment_end": "02:33",
+  "steps_list": [
+    {
+      "step_caption": "Sit in a comfortable position and pick up the catheters to examine the coude tip.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Examine the smooth tip catheter.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Select the appropriate catheter size and prepare your supplies.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:33"
+    }
+  ],
+  "video_length": 300
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 8074,
+  "video_id": "0BXNf2SY0_Y",
+  "question": "how to use forearm crutches for a three-point gait?",
+  "segment_start": "00:18",
+  "segment_end": "01:42",
+  "steps_list": [
+    {
+      "step_caption": "Stand up straight and ensure the crutches are facing forward.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Place the crutch straps securely on your forearms.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Adjust the knee rests so they face inward towards your body.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Place your weight on the healthy leg and move the crutches and injured leg forward.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Shift your body weight onto the crutches and gently move your healthy leg forward.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:42"
+    }
+  ],
+  "video_length": 119
+}

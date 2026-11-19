@@ -1,0 +1,37 @@
+{
+  "sample_id": 1313,
+  "question": "How can i decompress my neck using the edge of my bed? ",
+  "video_id": "vnb03kWEOlo",
+  "segment_start": "05:50",
+  "segment_end": "07:02",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie prone on the couch or bed and position your chest and shoulders slightly off the edge.",
+      "step_caption_start": "05:50",
+      "step_caption_end": "06:07"
+    },
+    {
+      "step_caption": "Place the towel behind the back of your head, holding both ends.",
+      "step_caption_start": "06:07",
+      "step_caption_end": "06:11"
+    },
+    {
+      "step_caption": "Perform a slight chin tuck.",
+      "step_caption_start": "06:11",
+      "step_caption_end": "06:14"
+    },
+    {
+      "step_caption": "Pull both ends of the towel forward to traction the neck, holding up to 30 seconds, then relax and repeat up to five times.",
+      "step_caption_start": "06:14",
+      "step_caption_end": "06:37"
+    },
+    {
+      "step_caption": "Hold one towel end stationary and pull the other at an angle to target one direction, holding 30 seconds and repeating up to five times.",
+      "step_caption_start": "06:37",
+      "step_caption_end": "07:02"
+    }
+  ],
+  "video_length": 553
+}

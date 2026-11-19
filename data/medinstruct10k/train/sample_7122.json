@@ -1,0 +1,30 @@
+{
+  "sample_id": 7122,
+  "video_id": "FArgvKvvqGU",
+  "question": "how to use a nebulizer?",
+  "segment_start": "01:16",
+  "segment_end": "01:55",
+  "steps_list": [
+    {
+      "step_caption": "Put the corrugated tubing into the T-piece.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Connect the T-piece to the nebulizer cup.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Check if the nebulizer is misting.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Breathe normally in and out through the mouth.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:55"
+    }
+  ],
+  "video_length": 806
+}

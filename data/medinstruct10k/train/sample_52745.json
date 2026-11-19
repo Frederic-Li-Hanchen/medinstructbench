@@ -1,0 +1,20 @@
+{
+  "sample_id": 52745,
+  "video_id": "qaZrzoH8Jvk",
+  "question": "how to check the pulse?",
+  "segment_start": "00:36",
+  "segment_end": "01:16",
+  "steps_list": [
+    {
+      "step_caption": "Put two fingers on your wrist to locate your pulse.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Feel the pulse for 30 seconds to check if the rhythm is regular or irregular.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "01:16"
+    }
+  ],
+  "video_length": 103
+}

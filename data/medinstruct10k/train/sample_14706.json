@@ -1,0 +1,30 @@
+{
+  "sample_id": 14706,
+  "video_id": "HqnD5Zm0vUg",
+  "question": "how to collect urine from a catheter?",
+  "segment_start": "00:09",
+  "segment_end": "01:07",
+  "steps_list": [
+    {
+      "step_caption": "Clamp the catheter tubing to collect urine.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Swab the port on the catheter in a circular motion.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Remove the syringe from its packaging and uncap the needle.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Insert the needle into the catheter port.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:07"
+    }
+  ],
+  "video_length": 226
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 55111,
+  "video_id": "XGRzcpMSGKU",
+  "question": "how to check for responsiveness and breathing during a medical emergency?",
+  "segment_start": "00:17",
+  "segment_end": "00:28",
+  "steps_list": [
+    {
+      "step_caption": "Check for responsiveness, call 911, and get an AED.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Check for breathing.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:28"
+    }
+  ],
+  "video_length": 148
+}

@@ -1,0 +1,45 @@
+{
+  "sample_id": 60663,
+  "video_id": "OeFSwUmFANk",
+  "question": "how to clean and wash your contact lenses?",
+  "segment_start": "01:43",
+  "segment_end": "05:08",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands before starting.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Remove the contact lens from the right side of the case.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Dump the old solution and rinse the case and cap with new solution.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Apply the lens on the palm of your hand, add solution, and gently rub it for 20 seconds.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:53"
+    },
+    {
+      "step_caption": "Rinse the lens with solution for 15 seconds.",
+      "step_caption_start": "03:53",
+      "step_caption_end": "04:12"
+    },
+    {
+      "step_caption": "Place the lens back in the case, add more solution, and close the cap.",
+      "step_caption_start": "04:12",
+      "step_caption_end": "04:28"
+    },
+    {
+      "step_caption": "Repeat the same steps for the left side of the case.",
+      "step_caption_start": "04:28",
+      "step_caption_end": "05:08"
+    }
+  ],
+  "video_length": 324
+}

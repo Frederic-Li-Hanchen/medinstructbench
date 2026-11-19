@@ -1,0 +1,25 @@
+{
+  "sample_id": 69006,
+  "video_id": "5ioZYvpSk-w",
+  "question": "how to tell if your contact lens is inside out?",
+  "segment_start": "00:37",
+  "segment_end": "01:24",
+  "steps_list": [
+    {
+      "step_caption": "Check if the contact lens forms a U shape when placed on your fingertip.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Perform the taco test by pinching the contact lens between your thumb and forefinger.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Inspect the contact lens for laser markings to verify they are not backward.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:24"
+    }
+  ],
+  "video_length": 220
+}

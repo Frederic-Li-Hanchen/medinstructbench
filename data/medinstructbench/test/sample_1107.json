@@ -1,0 +1,27 @@
+{
+  "sample_id": 1107,
+  "question": "How to open and close the hand for stroke hand recovery?",
+  "video_id": "ZKR1nOtCNKU",
+  "segment_start": "06:20",
+  "segment_end": "07:03",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Curl the fingers into a loose fist slowly, using the other hand to press on the fingertips and guide them in.",
+      "step_caption_start": "06:20",
+      "step_caption_end": "06:50"
+    },
+    {
+      "step_caption": "Bring the thumb out of the fist.",
+      "step_caption_start": "06:50",
+      "step_caption_end": "06:53"
+    },
+    {
+      "step_caption": "Extend the fingers flat, using the washcloth to help if needed.",
+      "step_caption_start": "06:53",
+      "step_caption_end": "07:03"
+    }
+  ],
+  "video_length": 520
+}

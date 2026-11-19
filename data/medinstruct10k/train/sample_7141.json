@@ -1,0 +1,25 @@
+{
+  "sample_id": 7141,
+  "video_id": "Yj8_YCyqJqA",
+  "question": "how to check if a nebulizer is working properly?",
+  "segment_start": "04:40",
+  "segment_end": "05:48",
+  "steps_list": [
+    {
+      "step_caption": "Ensure the green baffle is securely placed inside the nebulizer cup.",
+      "step_caption_start": "04:40",
+      "step_caption_end": "05:11"
+    },
+    {
+      "step_caption": "Turn on the nebulizer and verify it produces a fine mist instead of just bubbling.",
+      "step_caption_start": "05:11",
+      "step_caption_end": "05:31"
+    },
+    {
+      "step_caption": "Replace the nebulizer kit every 30 days to ensure proper medication delivery.",
+      "step_caption_start": "05:31",
+      "step_caption_end": "05:48"
+    }
+  ],
+  "video_length": 418
+}

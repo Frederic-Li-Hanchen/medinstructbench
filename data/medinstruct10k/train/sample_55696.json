@@ -1,0 +1,30 @@
+{
+  "sample_id": 55696,
+  "video_id": "sabAU4_Obic",
+  "question": "how to put the other lens in the eye?",
+  "segment_start": "04:37",
+  "segment_end": "06:29",
+  "steps_list": [
+    {
+      "step_caption": "Place the lens on the side of your finger and ensure it is not inside out or ripped.",
+      "step_caption_start": "04:37",
+      "step_caption_end": "05:23"
+    },
+    {
+      "step_caption": "Lean in, pull down your lower lid, and gently push the lens onto your eye.",
+      "step_caption_start": "05:23",
+      "step_caption_end": "05:42"
+    },
+    {
+      "step_caption": "Reposition the lens by moving it to the side and back into place to dislodge any debris.",
+      "step_caption_start": "05:42",
+      "step_caption_end": "06:13"
+    },
+    {
+      "step_caption": "Remove the lens, rinse it with solution, and reinsert it if discomfort persists.",
+      "step_caption_start": "06:13",
+      "step_caption_end": "06:29"
+    }
+  ],
+  "video_length": 730
+}

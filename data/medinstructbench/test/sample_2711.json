@@ -1,0 +1,27 @@
+{
+  "sample_id": 2711,
+  "question": "How to perform chin tucks to treat neck pain?",
+  "video_id": "h5MvX50zTLM",
+  "segment_start": "00:07",
+  "segment_end": "01:13",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Lie flat on your back with a rolled towel placed behind the arch of your neck.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Tuck your chin straight back into the towel and hold for ten seconds.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Relax your neck to release the chin tuck.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:13"
+    }
+  ],
+  "video_length": 186
+}

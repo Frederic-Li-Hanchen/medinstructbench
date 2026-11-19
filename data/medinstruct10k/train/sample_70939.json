@@ -1,0 +1,35 @@
+{
+  "sample_id": 70939,
+  "video_id": "0IbsCT1IkEw",
+  "question": "how to walk with crutches?",
+  "segment_start": "01:29",
+  "segment_end": "02:43",
+  "steps_list": [
+    {
+      "step_caption": "Walk with crutches on a level surface",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Climb stairs with crutches",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Climb stairs with crutches and a secure railing",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Descend stairs with crutches",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Descend stairs with crutches and a secure railing",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:43"
+    }
+  ],
+  "video_length": 295
+}

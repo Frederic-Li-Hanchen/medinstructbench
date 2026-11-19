@@ -1,0 +1,25 @@
+{
+  "sample_id": 24455,
+  "video_id": "zwnzQlEGHa8",
+  "question": "how to prepare a sterile field on a patient?",
+  "segment_start": "00:34",
+  "segment_end": "01:19",
+  "steps_list": [
+    {
+      "step_caption": "Flex the patient's knees up and bend their legs outward to position them.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Set up the kit on a table and unfold the wrapper, ensuring you only touch the outer 1-inch margin.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Prepare the sterile gloves by opening their outer packaging.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:19"
+    }
+  ],
+  "video_length": 274
+}

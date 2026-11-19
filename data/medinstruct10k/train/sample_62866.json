@@ -1,0 +1,40 @@
+{
+  "sample_id": 62866,
+  "video_id": "1T4C0VnrFIM",
+  "question": "how to measure hip flexion?",
+  "segment_start": "00:05",
+  "segment_end": "01:40",
+  "steps_list": [
+    {
+      "step_caption": "Demonstrate the hip flexion motion by bringing the knee towards the chest, noting the involved muscles and soft end feel.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Position the patient in a standing posture parallel to the table for support.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Instruct the patient to maintain a neutral spine by standing straight up with their shoulders back.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Identify the landmark to bisect the pelvis for aligning the stationary arm of the goniometer.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Trace the lateral side of the femur down to the femoral condyle to establish the alignment for the moving arm.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Locate the greater trochanter to serve as the fulcrum point for the goniometer.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:40"
+    }
+  ],
+  "video_length": 340
+}

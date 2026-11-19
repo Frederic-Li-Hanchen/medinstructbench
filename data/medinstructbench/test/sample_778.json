@@ -1,0 +1,22 @@
+{
+  "sample_id": 778,
+  "question": "How to do a sweep test to diagnose swelling?",
+  "video_id": "sJR7oMWQ2i8",
+  "segment_start": "02:07",
+  "segment_end": "02:23",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Sweep the fluid upward along the medial side of the knee to begin the sweep test.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Brush down the lateral side of the knee and watch the medial side for a fluid bulge.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:23"
+    }
+  ],
+  "video_length": 750
+}

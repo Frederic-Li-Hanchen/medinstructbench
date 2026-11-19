@@ -1,0 +1,50 @@
+{
+  "sample_id": 53507,
+  "video_id": "wAa_C0SIqiE",
+  "question": "how to use an aed?",
+  "segment_start": "01:01",
+  "segment_end": "02:16",
+  "steps_list": [
+    {
+      "step_caption": "Listen to the AED instructions.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Open the person's shirt and wipe the chest bare.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Shave the person's chest.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Apply the pads to the person's bare, dry chest.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Plug in the connector.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Push the analyze button.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Stand clear and press the shock button.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Begin CPR.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:16"
+    }
+  ],
+  "video_length": 161
+}

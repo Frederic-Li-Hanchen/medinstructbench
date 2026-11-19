@@ -1,0 +1,30 @@
+{
+  "sample_id": 11933,
+  "video_id": "WJfNaEYui8Y",
+  "question": "how to use a defibrillator?",
+  "segment_start": "06:19",
+  "segment_end": "06:38",
+  "steps_list": [
+    {
+      "step_caption": "Select the energy level on the defibrillator.",
+      "step_caption_start": "06:19",
+      "step_caption_end": "06:23"
+    },
+    {
+      "step_caption": "Charge the defibrillator machine.",
+      "step_caption_start": "06:23",
+      "step_caption_end": "06:27"
+    },
+    {
+      "step_caption": "Press the synchronous button if necessary.",
+      "step_caption_start": "06:27",
+      "step_caption_end": "06:32"
+    },
+    {
+      "step_caption": "Apply the paddles and deliver a shock.",
+      "step_caption_start": "06:32",
+      "step_caption_end": "06:38"
+    }
+  ],
+  "video_length": 407
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 6288,
+  "video_id": "ia-QSS2p_34",
+  "question": "how to remove a plug from the ear using a syringe",
+  "segment_start": "04:15",
+  "segment_end": "05:32",
+  "steps_list": [
+    {
+      "step_caption": "Aim the syringe towards the side of the ear canal to flush water around the plug",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:53"
+    },
+    {
+      "step_caption": "Hold your head over a sink or bowl to catch the flushed water",
+      "step_caption_start": "04:53",
+      "step_caption_end": "05:03"
+    },
+    {
+      "step_caption": "Read and follow the directions on the back of the earwax removal kit",
+      "step_caption_start": "05:03",
+      "step_caption_end": "05:11"
+    },
+    {
+      "step_caption": "Apply the drops into the ear and hold your head tilted for five to ten minutes",
+      "step_caption_start": "05:11",
+      "step_caption_end": "05:16"
+    },
+    {
+      "step_caption": "Drain the ear and flush it with clean warm water using the syringe",
+      "step_caption_start": "05:16",
+      "step_caption_end": "05:32"
+    }
+  ],
+  "video_length": 360
+}

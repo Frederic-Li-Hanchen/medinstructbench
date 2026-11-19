@@ -1,0 +1,30 @@
+{
+  "sample_id": 11858,
+  "video_id": "HEqDZsWKJWQ",
+  "question": "how to set up the Fluke Impulse 7000DP analyzer for pacer testing?",
+  "segment_start": "04:32",
+  "segment_end": "05:10",
+  "steps_list": [
+    {
+      "step_caption": "Unplug the connection cables from the 50-ohm load jacks.",
+      "step_caption_start": "04:32",
+      "step_caption_end": "04:42"
+    },
+    {
+      "step_caption": "Connect the cables to the pacer input jacks.",
+      "step_caption_start": "04:42",
+      "step_caption_end": "04:50"
+    },
+    {
+      "step_caption": "Press the Input Jacks button to indicate the use of the pacer posts.",
+      "step_caption_start": "04:50",
+      "step_caption_end": "05:06"
+    },
+    {
+      "step_caption": "Press the Done button to complete the setup.",
+      "step_caption_start": "05:06",
+      "step_caption_end": "05:10"
+    }
+  ],
+  "video_length": 427
+}

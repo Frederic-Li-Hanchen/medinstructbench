@@ -1,0 +1,30 @@
+{
+  "sample_id": 24095,
+  "video_id": "VjRKxSo8yhQ",
+  "question": "how to remove a urinary catheter",
+  "segment_start": "02:19",
+  "segment_end": "03:06",
+  "steps_list": [
+    {
+      "step_caption": "Remove the catheter in one smooth pull.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Check the catheter tip to ensure it is intact and clean.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Dispose of the catheter and remove your gloves.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Cover the patient and clean your hands.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:06"
+    }
+  ],
+  "video_length": 187
+}

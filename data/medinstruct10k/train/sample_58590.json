@@ -1,0 +1,30 @@
+{
+  "sample_id": 58590,
+  "video_id": "n65HW1iJUuY",
+  "question": "how to check if an infant is breathing?",
+  "segment_start": "00:13",
+  "segment_end": "00:49",
+  "steps_list": [
+    {
+      "step_caption": "Check for consciousness by gently tapping the infant's shoulder, flicking the heel, and shouting.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Direct someone to call 911 immediately if the infant is unresponsive.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Place the infant onto their back on a hard, flat surface.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Watch the infant's chest to check for breathing and signs of life for no more than ten seconds.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:49"
+    }
+  ],
+  "video_length": 120
+}

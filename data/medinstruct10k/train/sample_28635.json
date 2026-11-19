@@ -1,0 +1,45 @@
+{
+  "sample_id": 28635,
+  "video_id": "B74iB7VMQeU",
+  "question": "how to place an inflatable brachial artery cuff on the patient?",
+  "segment_start": "00:18",
+  "segment_end": "01:25",
+  "steps_list": [
+    {
+      "step_caption": "Seat the patient with feet flat on the floor and ensure the arm is free of clothing",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Palpate the brachial artery to confirm a viable pulse",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Position the arm so the brachial artery at the antecubital crease is at heart level",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Rest the patient's arm on a table to support it",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Center the inflatable bladder over the brachial artery and secure the cuff snugly above the antecubital crease",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Flex the patient's arm slightly at the elbow",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Palpate the radial artery and prepare the pressure bulb to estimate the systolic pressure",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:25"
+    }
+  ],
+  "video_length": 396
+}

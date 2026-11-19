@@ -1,0 +1,30 @@
+{
+  "sample_id": 62101,
+  "video_id": "LSrD38iDPPQ",
+  "question": "how to inject insulin into the body?",
+  "segment_start": "00:40",
+  "segment_end": "01:18",
+  "steps_list": [
+    {
+      "step_caption": "Make sure the syringe has the right amount of insulin.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Grab the skin where you want to give the injection.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Insert the needle and press the plunger to inject the insulin.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Discard the used syringe.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:18"
+    }
+  ],
+  "video_length": 104
+}

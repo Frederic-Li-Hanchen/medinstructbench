@@ -1,0 +1,25 @@
+{
+  "sample_id": 65546,
+  "video_id": "BQNNOh8c8ks",
+  "question": "how to give rescue breaths in an unconscious person?",
+  "segment_start": "01:26",
+  "segment_end": "02:57",
+  "steps_list": [
+    {
+      "step_caption": "Open the airway by tilting the head back and lifting the chin.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Pinch the soft part of the nose and allow the mouth to fall open.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Seal your lips around their mouth, give a rescue breath, and continue alternating with chest compressions.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:57"
+    }
+  ],
+  "video_length": 235
+}

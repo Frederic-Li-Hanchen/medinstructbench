@@ -1,0 +1,45 @@
+{
+  "sample_id": 24386,
+  "video_id": "dcTvagIYcuA",
+  "question": "how to insert the catheter into the breakaway sheath?",
+  "segment_start": "10:01",
+  "segment_end": "11:39",
+  "steps_list": [
+    {
+      "step_caption": "Insert the introducer into the breakaway sheath",
+      "step_caption_start": "10:01",
+      "step_caption_end": "10:09"
+    },
+    {
+      "step_caption": "Place the introducer and sheath assembly over the guidewire and insert it into the pleural space",
+      "step_caption_start": "10:09",
+      "step_caption_end": "10:24"
+    },
+    {
+      "step_caption": "Remove the introducer from the breakaway sheath",
+      "step_caption_start": "10:24",
+      "step_caption_end": "10:31"
+    },
+    {
+      "step_caption": "Remove the guidewire",
+      "step_caption_start": "10:31",
+      "step_caption_end": "10:35"
+    },
+    {
+      "step_caption": "Insert the pleural catheter into the breakaway sheath",
+      "step_caption_start": "10:35",
+      "step_caption_end": "10:55"
+    },
+    {
+      "step_caption": "Break away the sheath while continuing to insert the catheter",
+      "step_caption_start": "10:55",
+      "step_caption_end": "11:17"
+    },
+    {
+      "step_caption": "Ensure the catheter is securely placed underneath the skin without any kinks",
+      "step_caption_start": "11:17",
+      "step_caption_end": "11:39"
+    }
+  ],
+  "video_length": 889
+}

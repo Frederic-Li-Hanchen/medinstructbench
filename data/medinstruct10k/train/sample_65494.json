@@ -1,0 +1,25 @@
+{
+  "sample_id": 65494,
+  "video_id": "LpUwAWmF3uU",
+  "question": "how to perform chiropractic spinal adjustments on a child",
+  "segment_start": "03:15",
+  "segment_end": "04:47",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the neck while the child lies flat on his back.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:52"
+    },
+    {
+      "step_caption": "Turn the child on his side to adjust the lower back.",
+      "step_caption_start": "03:52",
+      "step_caption_end": "04:18"
+    },
+    {
+      "step_caption": "Adjust the child's upper back with him lying flat on his stomach.",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:47"
+    }
+  ],
+  "video_length": 523
+}

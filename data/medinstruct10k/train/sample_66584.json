@@ -1,0 +1,25 @@
+{
+  "sample_id": 66584,
+  "video_id": "rMugXYWeTv8",
+  "question": "how to check a person's airway?",
+  "segment_start": "01:43",
+  "segment_end": "02:06",
+  "steps_list": [
+    {
+      "step_caption": "Approach the victim.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Open the victim's mouth and clear the airway.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Check if the victim is breathing.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:06"
+    }
+  ],
+  "video_length": 313
+}

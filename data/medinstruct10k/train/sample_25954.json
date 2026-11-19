@@ -1,0 +1,25 @@
+{
+  "sample_id": 25954,
+  "video_id": "xIw05RJH22c",
+  "question": "how to adjust the handgrip height of a crutch?",
+  "segment_start": "03:40",
+  "segment_end": "04:01",
+  "steps_list": [
+    {
+      "step_caption": "Place the nylon washer on the handgrip bolt.",
+      "step_caption_start": "03:40",
+      "step_caption_end": "03:47"
+    },
+    {
+      "step_caption": "Tighten the wing nut on the handgrip.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "03:55"
+    },
+    {
+      "step_caption": "Test the handgrip to ensure it is securely attached.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:01"
+    }
+  ],
+  "video_length": 384
+}

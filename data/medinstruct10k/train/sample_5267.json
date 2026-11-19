@@ -1,0 +1,30 @@
+{
+  "sample_id": 5267,
+  "video_id": "HvaU7W635to",
+  "question": "how to put on a bandage to treat burns?",
+  "segment_start": "13:54",
+  "segment_end": "14:45",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the bandage around the fingers.",
+      "step_caption_start": "13:54",
+      "step_caption_end": "13:58"
+    },
+    {
+      "step_caption": "Rip a hole for the thumb in the bandage.",
+      "step_caption_start": "13:58",
+      "step_caption_end": "14:04"
+    },
+    {
+      "step_caption": "Put on the bandage over the hand.",
+      "step_caption_start": "14:04",
+      "step_caption_end": "14:34"
+    },
+    {
+      "step_caption": "Keep the bandage on.",
+      "step_caption_start": "14:34",
+      "step_caption_end": "14:45"
+    }
+  ],
+  "video_length": 890
+}

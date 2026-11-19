@@ -1,0 +1,27 @@
+{
+  "sample_id": 1022,
+  "question": "How can i relax back muscles?",
+  "video_id": "FoKI5iMco-Q",
+  "segment_start": "03:39",
+  "segment_end": "04:26",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back with your knees bent, feet flat, and arms crossed over your chest to prepare for an optional exercise.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:47"
+    },
+    {
+      "step_caption": "Perform 10 gentle crunches, lifting your head and shoulders to contract the abdominal muscles.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "04:06"
+    },
+    {
+      "step_caption": "Alternatively, keep your head down and march your legs, lifting each foot up and down alternately.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:26"
+    }
+  ],
+  "video_length": 637
+}

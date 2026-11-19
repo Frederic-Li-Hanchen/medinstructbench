@@ -1,0 +1,25 @@
+{
+  "sample_id": 24214,
+  "video_id": "qnkb3vH4NGY",
+  "question": "how to don sterile gloves",
+  "segment_start": "02:13",
+  "segment_end": "02:27",
+  "steps_list": [
+    {
+      "step_caption": "Grasp the second sterile glove by the cuff.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Insert the opposite hand into the glove, keeping the thumb outward, and pull it up.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Adjust the gloves on both hands and proceed to the sterile field.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:27"
+    }
+  ],
+  "video_length": 473
+}

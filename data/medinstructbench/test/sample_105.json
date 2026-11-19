@@ -1,0 +1,42 @@
+{
+  "sample_id": 105,
+  "question": "How to examine the lymph node under the arms?",
+  "video_id": "WSi42C9Nzv8",
+  "segment_start": "03:30",
+  "segment_end": "03:57",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Palpate the pectoral lymph node group behind the lateral edge of the pectoralis major muscle.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Palpate the central axillary lymph node group.",
+      "step_caption_start": "03:37",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "Palpate the posterior axillary lymph node group along the posterior axillary fold.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Palpate the brachial (lateral) axillary lymph node group along the upper arm.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "03:48"
+    },
+    {
+      "step_caption": "Lower the patient's arm to relax it.",
+      "step_caption_start": "03:48",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Palpate the axilla with the arm relaxed and lowered to distinguish lymph nodes from the surrounding muscles.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "03:57"
+    }
+  ],
+  "video_length": 353
+}

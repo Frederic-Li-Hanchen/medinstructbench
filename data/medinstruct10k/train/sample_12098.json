@@ -1,0 +1,30 @@
+{
+  "sample_id": 12098,
+  "video_id": "zKRib8of1SA",
+  "question": "how to apply AED electrode pads to a patient",
+  "segment_start": "01:53",
+  "segment_end": "02:13",
+  "steps_list": [
+    {
+      "step_caption": "Retrieve the electrode pads and peel the first pad from the liner.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Apply the first electrode pad to the upper right side of the patient's chest.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Peel the second electrode pad from the liner.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Apply the second electrode pad to the lower left side of the patient's chest.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:13"
+    }
+  ],
+  "video_length": 205
+}

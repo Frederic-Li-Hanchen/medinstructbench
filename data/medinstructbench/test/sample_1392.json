@@ -1,0 +1,32 @@
+{
+  "sample_id": 1392,
+  "question": "How to perform modified lachman maneuver to diagnose sports-related injuries?",
+  "video_id": "NpW7rSF1PXs",
+  "segment_start": "08:51",
+  "segment_end": "09:21",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Perform the modified Lachman maneuver by grasping around the tibia.",
+      "step_caption_start": "08:51",
+      "step_caption_end": "09:09"
+    },
+    {
+      "step_caption": "Begin the pivot shift test by leaning into the long axis of the injured leg.",
+      "step_caption_start": "09:09",
+      "step_caption_end": "09:15"
+    },
+    {
+      "step_caption": "Internally rotate the hip slightly.",
+      "step_caption_start": "09:15",
+      "step_caption_end": "09:18"
+    },
+    {
+      "step_caption": "Apply a gentle valgus stress to the knee.",
+      "step_caption_start": "09:18",
+      "step_caption_end": "09:21"
+    }
+  ],
+  "video_length": 616
+}

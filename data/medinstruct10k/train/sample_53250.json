@@ -1,0 +1,45 @@
+{
+  "sample_id": 53250,
+  "video_id": "L-Ha9fghKew",
+  "question": "how to perform urinary catheter maintenance and urine specimen collection",
+  "segment_start": "03:34",
+  "segment_end": "05:13",
+  "steps_list": [
+    {
+      "step_caption": "Advance the catheter an additional one to two inches.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:40"
+    },
+    {
+      "step_caption": "Inflate the catheter balloon using the attached syringe.",
+      "step_caption_start": "03:40",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Remove soiled gloves, perform hand hygiene, and don clean gloves.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "04:06"
+    },
+    {
+      "step_caption": "Secure the catheter tubing to the patient's leg.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:18"
+    },
+    {
+      "step_caption": "Hang the drainage bag on the bed frame and clip the tubing to the bed sheet.",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:28"
+    },
+    {
+      "step_caption": "Clean the sampling port with alcohol and collect a urine specimen using a transfer device and vacuum tube.",
+      "step_caption_start": "04:28",
+      "step_caption_end": "04:58"
+    },
+    {
+      "step_caption": "Label the urine specimen and perform perineal care.",
+      "step_caption_start": "04:58",
+      "step_caption_end": "05:13"
+    }
+  ],
+  "video_length": 333
+}

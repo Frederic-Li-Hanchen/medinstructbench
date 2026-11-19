@@ -1,0 +1,60 @@
+{
+  "sample_id": 7047,
+  "video_id": "HGZSCe98CWU",
+  "question": "how to use a nebulizer?",
+  "segment_start": "01:05",
+  "segment_end": "02:23",
+  "steps_list": [
+    {
+      "step_caption": "Put the medicine into the nebulizer chamber.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Connect one end of the tubing to the nebulizer chamber and the other end to the compressor.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Attach the face mask to the nebulizer chamber.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Place the mask over the nose and mouth.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Turn on the compressor and breathe slowly through the mouth.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "After every three or four normal breaths, take a deep breath.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Tap the nebulizer three or four times when the mist stops coming out.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Remove the mask and turn off the compressor.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Use a damp cloth to remove any residual medication on the face.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Rinse with water, gargle, and spit out.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:23"
+    }
+  ],
+  "video_length": 292
+}

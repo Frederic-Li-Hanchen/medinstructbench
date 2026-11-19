@@ -1,0 +1,30 @@
+{
+  "sample_id": 56622,
+  "video_id": "5bJ7fR9gAiM",
+  "question": "how to make a foot stretcher from elasticated fabric?",
+  "segment_start": "02:23",
+  "segment_end": "04:54",
+  "steps_list": [
+    {
+      "step_caption": "Place the board over the un-elasticated fabric and staple",
+      "step_caption_start": "02:23",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Sew the elasticated fabric",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:57"
+    },
+    {
+      "step_caption": "Wrap the elasticated sleeve on the board and staple",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:46"
+    },
+    {
+      "step_caption": "Put the foot in the elasticated sleeve over the board",
+      "step_caption_start": "04:46",
+      "step_caption_end": "04:54"
+    }
+  ],
+  "video_length": 320
+}

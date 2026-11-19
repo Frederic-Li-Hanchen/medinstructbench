@@ -1,0 +1,27 @@
+{
+  "sample_id": 238,
+  "question": "How one can exercise for wrist/elbow alignment using a kettlebell?",
+  "video_id": "MKfwTY8zAe8",
+  "segment_start": "08:42",
+  "segment_end": "09:18",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your side next to the kettlebell and cradle it close to your chest with both hands.",
+      "step_caption_start": "08:42",
+      "step_caption_end": "08:52"
+    },
+    {
+      "step_caption": "Roll flat onto your back while holding the kettlebell against your chest.",
+      "step_caption_start": "08:52",
+      "step_caption_end": "08:55"
+    },
+    {
+      "step_caption": "Press the kettlebell straight up and keep the knuckles facing the ceiling with a neutral wrist.",
+      "step_caption_start": "08:55",
+      "step_caption_end": "09:18"
+    }
+  ],
+  "video_length": 887
+}

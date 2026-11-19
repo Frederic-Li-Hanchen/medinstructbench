@@ -1,0 +1,52 @@
+{
+  "sample_id": 1568,
+  "question": "How to inject the insulin?",
+  "video_id": "y4_y-QqnV14",
+  "segment_start": "03:27",
+  "segment_end": "04:09",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Clean the injection site with an alcohol swab.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Hold the syringe in one hand.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:36"
+    },
+    {
+      "step_caption": "Gently pinch up a fold of abdominal skin with the other hand.",
+      "step_caption_start": "03:36",
+      "step_caption_end": "03:43"
+    },
+    {
+      "step_caption": "Insert the needle straight into the pinched skin.",
+      "step_caption_start": "03:43",
+      "step_caption_end": "03:49"
+    },
+    {
+      "step_caption": "Slowly push the plunger down to inject the insulin.",
+      "step_caption_start": "03:49",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Remove the needle from the skin.",
+      "step_caption_start": "03:56",
+      "step_caption_end": "03:59"
+    },
+    {
+      "step_caption": "Relax the skin pinch.",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:02"
+    },
+    {
+      "step_caption": "Press on the injection site with a swab without rubbing if there is bleeding.",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:09"
+    }
+  ],
+  "video_length": 368
+}

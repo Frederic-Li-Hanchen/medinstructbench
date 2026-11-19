@@ -1,0 +1,35 @@
+{
+  "sample_id": 68888,
+  "video_id": "A5TLBEzulcE",
+  "question": "how to clean the g-tube with cotton swabs?",
+  "segment_start": "03:14",
+  "segment_end": "03:45",
+  "steps_list": [
+    {
+      "step_caption": "Dip the first cotton swab into the soap and water mixture.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Clean around the g-tube using the first cotton swab.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:32"
+    },
+    {
+      "step_caption": "Dip the second cotton swab into plain water.",
+      "step_caption_start": "03:32",
+      "step_caption_end": "03:35"
+    },
+    {
+      "step_caption": "Clean around the g-tube using the second cotton swab.",
+      "step_caption_start": "03:35",
+      "step_caption_end": "03:42"
+    },
+    {
+      "step_caption": "Dry around the g-tube using the third cotton swab.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "03:45"
+    }
+  ],
+  "video_length": 834
+}

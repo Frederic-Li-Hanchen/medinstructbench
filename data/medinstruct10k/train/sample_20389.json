@@ -1,0 +1,25 @@
+{
+  "sample_id": 20389,
+  "video_id": "0aV9NS0ogiM",
+  "question": "how to give chest compressions to an unconscious person?",
+  "segment_start": "02:11",
+  "segment_end": "02:54",
+  "steps_list": [
+    {
+      "step_caption": "Perform 30 chest compressions at a rate of 100 to 120 beats per minute.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Open the airway and deliver two rescue breaths.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Continue alternating 30 compressions with 2 rescue breaths, and call for emergency help.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:54"
+    }
+  ],
+  "video_length": 262
+}

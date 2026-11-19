@@ -1,0 +1,32 @@
+{
+  "sample_id": 213,
+  "question": "How to use nasal drops to their own self?",
+  "video_id": "GW2PiOFhFtY",
+  "segment_start": "03:17",
+  "segment_end": "03:38",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie back on a bed or couch with your head tipped slightly over the edge.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:22"
+    },
+    {
+      "step_caption": "Place the prescribed number of drops into the nostril.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:26"
+    },
+    {
+      "step_caption": "Keep your head tipped back in this position for one minute.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Squeeze the bottle to instil drops into the nostril.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:38"
+    }
+  ],
+  "video_length": 275
+}

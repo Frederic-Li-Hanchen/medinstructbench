@@ -1,0 +1,47 @@
+{
+  "sample_id": 3128,
+  "question": "How to perform hip flexion exercises for pain relief from hip arthritis?",
+  "video_id": "ompjhYbkYJQ",
+  "segment_start": "02:39",
+  "segment_end": "04:02",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Set up next to a chair and grasp its backrest for balance.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Place one foot up on the chair seat with the knee bent.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Lean forward over the raised knee to stretch into hip flexion while extending the opposite hip.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Lean your trunk in toward the raised knee to deepen the stretch.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Lie on your back on the table.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:38"
+    },
+    {
+      "step_caption": "Pull one knee toward your chest with your hands.",
+      "step_caption_start": "03:38",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Grab underneath the knee and pull the thigh toward your chest.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "04:02"
+    }
+  ],
+  "video_length": 487
+}

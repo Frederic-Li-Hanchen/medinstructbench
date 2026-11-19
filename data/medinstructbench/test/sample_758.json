@@ -1,0 +1,27 @@
+{
+  "sample_id": 758,
+  "question": "How one can do flexion and extension to get rid of instant neck pain?",
+  "video_id": "qFQf59FwOpI",
+  "segment_start": "01:00",
+  "segment_end": "01:24",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Flex your neck by bringing your chin toward your chest and hold for 10 to 15 seconds.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Return upright, then extend your neck by tilting your head back and hold for 10 to 15 seconds.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Repeat the neck flexion by bringing your chin toward your chest.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:24"
+    }
+  ],
+  "video_length": 93
+}

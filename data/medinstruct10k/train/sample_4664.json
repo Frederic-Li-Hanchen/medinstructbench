@@ -1,0 +1,25 @@
+{
+  "sample_id": 4664,
+  "video_id": "x5pxNDSWDPc",
+  "question": "how to administer a sinus drainage solution?",
+  "segment_start": "03:20",
+  "segment_end": "05:43",
+  "steps_list": [
+    {
+      "step_caption": "Have tissues ready beforehand to wipe your nose after the sinuses are drained.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Place the nozzle fully into one nostril, breathe entirely through your mouth, and allow gravity to drain the solution out the other nostril.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "04:58"
+    },
+    {
+      "step_caption": "Use half of the solution for each nostril, then wash the pot thoroughly and let it air dry to prevent bacterial growth.",
+      "step_caption_start": "04:58",
+      "step_caption_end": "05:43"
+    }
+  ],
+  "video_length": 346
+}

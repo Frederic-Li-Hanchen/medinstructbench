@@ -1,0 +1,47 @@
+{
+  "sample_id": 1570,
+  "question": "How to tell if you have a frozen shoulder with a mirror and shoulder movement?",
+  "video_id": "aOcVz5rFlcY",
+  "segment_start": "00:52",
+  "segment_end": "02:44",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand in front of a mirror to perform the shoulder tests.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Raise the uninvolved arm forward first and note how far it goes up.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Raise the involved arm forward and compare its range with the other arm.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Raise the uninvolved arm out to the side with the thumb up as far as it can go.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Raise the involved arm out to the side with the thumb up and compare its range.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Bend both elbows to 90 degrees with the arms at the sides.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Rotate both forearms outward, keeping the elbows against the ribs, and compare the two sides.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:44"
+    }
+  ],
+  "video_length": 372
+}

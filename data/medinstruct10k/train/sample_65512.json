@@ -1,0 +1,20 @@
+{
+  "sample_id": 65512,
+  "video_id": "zYwX63Q3xec",
+  "question": "how to practice giving insulin injections with an orange",
+  "segment_start": "00:02",
+  "segment_end": "00:45",
+  "steps_list": [
+    {
+      "step_caption": "Hold an orange and an insulin syringe to prepare for a practice session.",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:20"
+    },
+    {
+      "step_caption": "Puncture the orange with the syringe to simulate the feeling of giving an injection.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:45"
+    }
+  ],
+  "video_length": 44
+}

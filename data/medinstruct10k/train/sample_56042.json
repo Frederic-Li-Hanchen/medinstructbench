@@ -1,0 +1,30 @@
+{
+  "sample_id": 56042,
+  "video_id": "pf2MnHi1Dfk",
+  "question": "how to make a paste with lemon juice and baking soda?",
+  "segment_start": "00:46",
+  "segment_end": "01:43",
+  "steps_list": [
+    {
+      "step_caption": "Slice a lemon in half.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Squeeze the lemon juice into a bowl of baking soda.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Leave the mixture to rest.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Apply the mixture onto your finger or a toothbrush and brush normally.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:43"
+    }
+  ],
+  "video_length": 139
+}

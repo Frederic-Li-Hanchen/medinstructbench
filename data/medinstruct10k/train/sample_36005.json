@@ -1,0 +1,25 @@
+{
+  "sample_id": 36005,
+  "video_id": "MiLqejlU7xE",
+  "question": "how to clean your teeth with an electric toothbrush?",
+  "segment_start": "00:00",
+  "segment_end": "01:27",
+  "steps_list": [
+    {
+      "step_caption": "Brush the front side of your teeth.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Brush the back side of each tooth.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Brush the chewing surfaces of your back teeth.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:27"
+    }
+  ],
+  "video_length": 92
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 24453,
+  "video_id": "zUG_cQY8rdw",
+  "question": "how to remove a Foley catheter",
+  "segment_start": "11:40",
+  "segment_end": "12:24",
+  "steps_list": [
+    {
+      "step_caption": "Withdraw the fluid with a syringe.",
+      "step_caption_start": "11:40",
+      "step_caption_end": "12:00"
+    },
+    {
+      "step_caption": "Take out the tube and throw it in a hazard bag.",
+      "step_caption_start": "12:00",
+      "step_caption_end": "12:09"
+    },
+    {
+      "step_caption": "Provide peri care and cover the patient up.",
+      "step_caption_start": "12:09",
+      "step_caption_end": "12:24"
+    }
+  ],
+  "video_length": 790
+}

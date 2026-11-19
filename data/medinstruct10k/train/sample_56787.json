@@ -1,0 +1,30 @@
+{
+  "sample_id": 56787,
+  "video_id": "CMLWKML4YZY",
+  "question": "how to go up stairs with crutches",
+  "segment_start": "02:28",
+  "segment_end": "02:41",
+  "steps_list": [
+    {
+      "step_caption": "Step up with the good leg.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Bring the crutches and the injured leg up.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Put weight through the crutches and step up with the good leg.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Bring the crutches and the injured leg up.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:41"
+    }
+  ],
+  "video_length": 204
+}

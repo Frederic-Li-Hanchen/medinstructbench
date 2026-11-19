@@ -1,0 +1,32 @@
+{
+  "sample_id": 894,
+  "question": "How should you do radial nerve slider exercise for thumb pain?",
+  "video_id": "S_N7iKrxa_I",
+  "segment_start": "02:47",
+  "segment_end": "03:41",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Extend the arm and flick the hand back behind you as if flicking water off the fingertips.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Tilt your ear down toward the shoulder of the extended arm, then bring the head back up and repeat the nerve slide.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Bring the arm farther behind you to lengthen the radial nerve if you don't feel enough stretch.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Add the head tilt toward the shoulder with the arm extended back, repeating for about 10 to 15 repetitions as comfortable.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:41"
+    }
+  ],
+  "video_length": 456
+}

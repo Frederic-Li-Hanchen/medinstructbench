@@ -1,0 +1,30 @@
+{
+  "sample_id": 72108,
+  "video_id": "mcndOfBoMlo",
+  "question": "how to measure hyperextension with a goniometer?",
+  "segment_start": "01:01",
+  "segment_end": "02:56",
+  "steps_list": [
+    {
+      "step_caption": "Learn about the goniometer with a space that can measure hyperextension.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Use the goniometer with a space to measure hyperextension on top of the finger.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Place the other goniometers on the side of the finger to measure hyperextension.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Measure hyperextension from the palmer surface with a goniometer without a space.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:56"
+    }
+  ],
+  "video_length": 179
+}

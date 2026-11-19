@@ -1,0 +1,25 @@
+{
+  "sample_id": 64783,
+  "video_id": "9-MACGAGCSI",
+  "question": "how to measure the distance between C7 and S1 spinous processes for spinal mobility?",
+  "segment_start": "02:57",
+  "segment_end": "03:36",
+  "steps_list": [
+    {
+      "step_caption": "Instruct the patient to look at a spot on the wall and arch their back without moving their neck.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:12"
+    },
+    {
+      "step_caption": "Have the patient practice the backward extension while keeping their eyes fixed on the spot.",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:20"
+    },
+    {
+      "step_caption": "Stand behind the patient and measure the distance from the C7 spinous process to the S1 spinous process using a tape measure.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:36"
+    }
+  ],
+  "video_length": 244
+}

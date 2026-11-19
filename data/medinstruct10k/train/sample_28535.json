@@ -1,0 +1,20 @@
+{
+  "sample_id": 28535,
+  "video_id": "r3xyL1J76BU",
+  "question": "how to count the pulse?",
+  "segment_start": "02:16",
+  "segment_end": "02:33",
+  "steps_list": [
+    {
+      "step_caption": "Assess the heart rate by counting the number of pulses you feel in one minute, or count the number of beats in 30 seconds and double that number.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Count the number of beats in 15 seconds and multiply that number.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:33"
+    }
+  ],
+  "video_length": 165
+}

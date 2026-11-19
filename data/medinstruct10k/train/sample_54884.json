@@ -1,0 +1,35 @@
+{
+  "sample_id": 54884,
+  "video_id": "xfvu5FCQs6o",
+  "question": "how to use an aed?",
+  "segment_start": "01:51",
+  "segment_end": "03:04",
+  "steps_list": [
+    {
+      "step_caption": "Call 911 if someone is unresponsive.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Remove the patient's clothing from the chest.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Take the AED out of the case.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Remove the AED pads from the package.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Place the pads on the victim's bare chest.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "03:04"
+    }
+  ],
+  "video_length": 281
+}

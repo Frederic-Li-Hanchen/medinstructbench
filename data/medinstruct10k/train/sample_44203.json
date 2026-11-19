@@ -1,0 +1,30 @@
+{
+  "sample_id": 44203,
+  "video_id": "54BQkN2GGT0",
+  "question": "how to rinse your mouth with Listerine?",
+  "segment_start": "08:05",
+  "segment_end": "08:56",
+  "steps_list": [
+    {
+      "step_caption": "Pour mouthwash into the cap.",
+      "step_caption_start": "08:05",
+      "step_caption_end": "08:11"
+    },
+    {
+      "step_caption": "Put it into your mouth and rinse thoroughly.",
+      "step_caption_start": "08:11",
+      "step_caption_end": "08:28"
+    },
+    {
+      "step_caption": "Spit the mouthwash into the sink.",
+      "step_caption_start": "08:28",
+      "step_caption_end": "08:34"
+    },
+    {
+      "step_caption": "Rinse your mouth with water.",
+      "step_caption_start": "08:34",
+      "step_caption_end": "08:56"
+    }
+  ],
+  "video_length": 548
+}

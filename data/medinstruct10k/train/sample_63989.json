@@ -1,0 +1,30 @@
+{
+  "sample_id": 63989,
+  "video_id": "I9Fjq4MjOkM",
+  "question": "how to apply vinegar socks to the feet",
+  "segment_start": "02:23",
+  "segment_end": "03:30",
+  "steps_list": [
+    {
+      "step_caption": "Put on gloves.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:57"
+    },
+    {
+      "step_caption": "Put the socks in the vinegar.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Take the socks out of the vinegar and squeeze the excess vinegar out.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Put the sock on the foot.",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:30"
+    }
+  ],
+  "video_length": 497
+}

@@ -1,0 +1,37 @@
+{
+  "sample_id": 2251,
+  "question": "How to fold the bottom of the colostomy bag?",
+  "video_id": "nzUN7K6l0jY",
+  "segment_start": "03:49",
+  "segment_end": "03:57",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Fold the bottom of the bag up once.",
+      "step_caption_start": "03:49",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Apply a clamp to the folded bottom.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "03:52"
+    },
+    {
+      "step_caption": "Close the clamp over the folded outlet.",
+      "step_caption_start": "03:52",
+      "step_caption_end": "03:53"
+    },
+    {
+      "step_caption": "Remove gloves and wash hands.",
+      "step_caption_start": "03:53",
+      "step_caption_end": "03:54"
+    },
+    {
+      "step_caption": "Observe the stoma every 6 to 12 hours.",
+      "step_caption_start": "03:54",
+      "step_caption_end": "03:57"
+    }
+  ],
+  "video_length": 247
+}

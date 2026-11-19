@@ -1,0 +1,32 @@
+{
+  "sample_id": 1710,
+  "question": "How to perform a levator scapulae stretch?",
+  "video_id": "7otHwtg72wM",
+  "segment_start": "06:33",
+  "segment_end": "08:21",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Raise the arm on the side to be stretched, bending it so the elbow points toward the ceiling.",
+      "step_caption_start": "06:33",
+      "step_caption_end": "07:21"
+    },
+    {
+      "step_caption": "Place the other hand behind your head.",
+      "step_caption_start": "07:21",
+      "step_caption_end": "07:27"
+    },
+    {
+      "step_caption": "Pull your head down at a 45-degree angle, turning the nose toward the opposite knee, and hold for 30 seconds.",
+      "step_caption_start": "07:27",
+      "step_caption_end": "08:06"
+    },
+    {
+      "step_caption": "Repeat the stretch on the other side, three times per side.",
+      "step_caption_start": "08:06",
+      "step_caption_end": "08:21"
+    }
+  ],
+  "video_length": 601
+}

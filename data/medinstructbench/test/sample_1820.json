@@ -1,0 +1,62 @@
+{
+  "sample_id": 1820,
+  "question": "How to do belly breathing to restore lung functions?",
+  "video_id": "Ji30UiIW6rs",
+  "segment_start": "01:15",
+  "segment_end": "03:32",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Massage the tight core muscles if you cannot expand your belly.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Exhale all the air to empty your lungs.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Hold your breath for 2-3 seconds and relax without inhaling so the air flows back in and pushes your belly forward.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Breathe in to grow the feeling of your belly coming forward.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Exhale all the air again to empty your lungs.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Hold your breath and relax so the air fills back in.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Breathe in to grow the belly expansion.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Place a paper roll on your belly and practice breathing without using your chest.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Take small belly breaths while keeping your chest still.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Push the paper roll against your stomach while breathing in to train the diaphragm against resistance.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:32"
+    }
+  ],
+  "video_length": 602
+}

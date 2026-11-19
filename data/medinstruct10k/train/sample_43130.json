@@ -1,0 +1,25 @@
+{
+  "sample_id": 43130,
+  "video_id": "r-9OxwOQX9c",
+  "question": "how to use crutches on stairs",
+  "segment_start": "07:27",
+  "segment_end": "08:37",
+  "steps_list": [
+    {
+      "step_caption": "Go down stairs with a railing by leading with the crutch, then the sore foot, and finally the good foot.",
+      "step_caption_start": "07:27",
+      "step_caption_end": "07:44"
+    },
+    {
+      "step_caption": "Go up stairs without a railing by placing weight on both hands, stepping up with the good foot, and following with the crutches and sore foot.",
+      "step_caption_start": "07:44",
+      "step_caption_end": "08:04"
+    },
+    {
+      "step_caption": "Go down stairs without a railing by lowering both crutches to the next stair, stepping down with the sore foot, and following with the good foot.",
+      "step_caption_start": "08:04",
+      "step_caption_end": "08:37"
+    }
+  ],
+  "video_length": 730
+}

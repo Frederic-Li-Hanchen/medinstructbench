@@ -1,0 +1,35 @@
+{
+  "sample_id": 25611,
+  "video_id": "4gTHEt6np5o",
+  "question": "how to use an electric toothbrush?",
+  "segment_start": "00:21",
+  "segment_end": "02:29",
+  "steps_list": [
+    {
+      "step_caption": "Align the toothbrush against the gum line and the tooth surface.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Move the brush slowly to each quadrant without scrubbing.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Brush the outside and inside surfaces of the teeth and gums.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Hold the brush vertically in narrow arch areas.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Complete the entire two-minute brushing cycle.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "02:29"
+    }
+  ],
+  "video_length": 147
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 1471,
+  "video_id": "XvH7HS8Qi9o",
+  "question": "how to apply drawing salve to a skin lesion",
+  "segment_start": "01:18",
+  "segment_end": "02:24",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands with soap and water.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Uncap the tube of drawing salve.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Squeeze the drawing salve directly onto the skin lesion.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:24"
+    }
+  ],
+  "video_length": 248
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 68041,
+  "video_id": "3Pxsqr9Snk4",
+  "question": "how to perform mouth-to-tube resuscitation using a resuscitube airway?",
+  "segment_start": "08:05",
+  "segment_end": "09:05",
+  "steps_list": [
+    {
+      "step_caption": "Insert the resuscitube into the patient's mouth over the tongue.",
+      "step_caption_start": "08:05",
+      "step_caption_end": "08:10"
+    },
+    {
+      "step_caption": "Hold the tongue forward and keep the flange cupped over the mouth.",
+      "step_caption_start": "08:10",
+      "step_caption_end": "08:20"
+    },
+    {
+      "step_caption": "Pinch the patient's nose, press the flange over the mouth, and tilt the head backward.",
+      "step_caption_start": "08:20",
+      "step_caption_end": "08:34"
+    },
+    {
+      "step_caption": "Blow into the mouthpiece while observing the patient's chest.",
+      "step_caption_start": "08:34",
+      "step_caption_end": "08:49"
+    },
+    {
+      "step_caption": "Remove your mouth to allow the patient to exhale and repeat the inflations.",
+      "step_caption_start": "08:49",
+      "step_caption_end": "09:05"
+    }
+  ],
+  "video_length": 753
+}

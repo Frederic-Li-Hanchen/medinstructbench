@@ -1,0 +1,35 @@
+{
+  "sample_id": 1203,
+  "video_id": "CcyYT3uYo8A",
+  "question": "how to take a blood pressure reading?",
+  "segment_start": "01:32",
+  "segment_end": "02:44",
+  "steps_list": [
+    {
+      "step_caption": "Locate the artery on the patient's arm.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Place the stethoscope on the patient's arm.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Pump the sphygmomanometer up to 160.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Slowly let the air out and take the reading.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Remove the blood pressure cuff from the patient's arm.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:44"
+    }
+  ],
+  "video_length": 185
+}

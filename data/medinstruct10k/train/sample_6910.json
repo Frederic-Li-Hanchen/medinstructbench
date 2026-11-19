@@ -1,0 +1,65 @@
+{
+  "sample_id": 6910,
+  "video_id": "fgxNMJyL6lU",
+  "question": "how to use an ultrasonic nebulizer",
+  "segment_start": "00:21",
+  "segment_end": "05:08",
+  "steps_list": [
+    {
+      "step_caption": "Review the nebulizer components and prepare the medicine and water.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Hold the main unit and remove the cover.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Fill the water tank with water until the red level indicator is reached.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Put medicine in a disposable medicine cup and place it into the water tank.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Close the water tank with the cover properly.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Insert the air connection tube into the mouthpiece or the mask connector and mask.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "03:09"
+    },
+    {
+      "step_caption": "Connect the transformer to a power source and plug the power supply into the nebulizer.",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Press the power button to switch on the nebulizer and ensure the warning light is on.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:58"
+    },
+    {
+      "step_caption": "Attach the air connection tube to the nebulizer.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:09"
+    },
+    {
+      "step_caption": "Put the mask on covering your mouth and nose, and breathe slowly and deeply.",
+      "step_caption_start": "04:09",
+      "step_caption_end": "05:01"
+    },
+    {
+      "step_caption": "Switch off the nebulizer by pressing the power button when the therapy is finished.",
+      "step_caption_start": "05:01",
+      "step_caption_end": "05:08"
+    }
+  ],
+  "video_length": 399
+}

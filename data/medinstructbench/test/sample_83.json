@@ -1,0 +1,22 @@
+{
+  "sample_id": 83,
+  "question": "How to treat cervical disc herniations with neck side bends?",
+  "video_id": "0SLairHEutE",
+  "segment_start": "05:47",
+  "segment_end": "07:05",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Perform a couple of chin tucks.",
+      "step_caption_start": "05:47",
+      "step_caption_end": "06:08"
+    },
+    {
+      "step_caption": "Gently side bend the neck, bringing the ear down toward the shoulder on the painful side, without forcing it.",
+      "step_caption_start": "06:08",
+      "step_caption_end": "07:05"
+    }
+  ],
+  "video_length": 716
+}

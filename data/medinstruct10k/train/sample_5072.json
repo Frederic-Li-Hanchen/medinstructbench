@@ -1,0 +1,25 @@
+{
+  "sample_id": 5072,
+  "video_id": "0rEa-d6Db2c",
+  "question": "how to remove the sap from the finger?",
+  "segment_start": "05:08",
+  "segment_end": "05:29",
+  "steps_list": [
+    {
+      "step_caption": "Roll the sap-covered finger in the dirt.",
+      "step_caption_start": "05:08",
+      "step_caption_end": "05:19"
+    },
+    {
+      "step_caption": "Apply saliva to the sap on your fingers.",
+      "step_caption_start": "05:19",
+      "step_caption_end": "05:25"
+    },
+    {
+      "step_caption": "Rub your fingers together to clean off the sap.",
+      "step_caption_start": "05:25",
+      "step_caption_end": "05:29"
+    }
+  ],
+  "video_length": 419
+}

@@ -1,0 +1,37 @@
+{
+  "sample_id": 2507,
+  "question": "How to treat the neck trigger point in the front of the neck with your hand?",
+  "video_id": "WDsdNz2xzZ8",
+  "segment_start": "00:53",
+  "segment_end": "03:20",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Turn your head to locate the sternocleidomastoid muscle, using only your fingers.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Apply light resistance with your hand against your head to make the sternocleidomastoid pop out more.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Pinch the sternocleidomastoid between your fingers from the collarbone up to the mastoid, holding tender spots for 30 seconds to a minute.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Press with two fingers just outside the sternocleidomastoid, working from the bottom up and avoiding the carotid pulse.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Press with three fingers to work several spots along the muscle at once.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:20"
+    }
+  ],
+  "video_length": 311
+}

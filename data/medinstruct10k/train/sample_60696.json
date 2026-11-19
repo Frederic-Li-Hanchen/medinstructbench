@@ -1,0 +1,30 @@
+{
+  "sample_id": 60696,
+  "video_id": "Rd7U1nvPlqw",
+  "question": "how to bandage an ankle sprain?",
+  "segment_start": "00:22",
+  "segment_end": "01:31",
+  "steps_list": [
+    {
+      "step_caption": "Instruct the person to keep the foot still",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Wrap the foot in an elastic bandage",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Secure the elastic bandage to the foot",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Check the person's toes for feeling",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:31"
+    }
+  ],
+  "video_length": 90
+}

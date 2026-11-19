@@ -1,0 +1,30 @@
+{
+  "sample_id": 57948,
+  "video_id": "F10lTBoxllw",
+  "question": "how to put on and remove dental retainers?",
+  "segment_start": "02:40",
+  "segment_end": "05:19",
+  "steps_list": [
+    {
+      "step_caption": "Line up the top retainer with your upper teeth and push it in.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "03:26"
+    },
+    {
+      "step_caption": "Line up the bottom retainer with your bottom teeth and push it in.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:33"
+    },
+    {
+      "step_caption": "Pull down on the back of the top retainer to remove it.",
+      "step_caption_start": "03:33",
+      "step_caption_end": "04:01"
+    },
+    {
+      "step_caption": "Pull up on the back of the bottom retainer to remove it.",
+      "step_caption_start": "04:01",
+      "step_caption_end": "05:19"
+    }
+  ],
+  "video_length": 372
+}

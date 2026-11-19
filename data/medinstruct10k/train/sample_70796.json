@@ -1,0 +1,35 @@
+{
+  "sample_id": 70796,
+  "video_id": "3cnG4QjEofQ",
+  "question": "how to use a UV light to purify water?",
+  "segment_start": "03:27",
+  "segment_end": "07:15",
+  "steps_list": [
+    {
+      "step_caption": "Fill the water bottle.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "04:10"
+    },
+    {
+      "step_caption": "Screw on the cap and press the start button.",
+      "step_caption_start": "04:10",
+      "step_caption_end": "04:44"
+    },
+    {
+      "step_caption": "Agitate the water in the bottle every 10 seconds.",
+      "step_caption_start": "04:44",
+      "step_caption_end": "05:25"
+    },
+    {
+      "step_caption": "Take out the purifier top and replace with the regular water bottle top.",
+      "step_caption_start": "05:25",
+      "step_caption_end": "05:53"
+    },
+    {
+      "step_caption": "Drink the purified water.",
+      "step_caption_start": "05:53",
+      "step_caption_end": "07:15"
+    }
+  ],
+  "video_length": 635
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 55067,
+  "video_id": "B76oGAFKb28",
+  "question": "how to perform a clinical examination of the knee?",
+  "segment_start": "02:51",
+  "segment_end": "05:00",
+  "steps_list": [
+    {
+      "step_caption": "Assess the patient's active knee movement by having them flex and extend their knees.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Assess passive knee movement by manually flexing and extending the patient's knees.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:35"
+    },
+    {
+      "step_caption": "Lift the patient's ankles to check for knee hyperextension.",
+      "step_caption_start": "03:35",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Perform anterior and posterior drawer tests to assess the cruciate ligaments.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "04:10"
+    },
+    {
+      "step_caption": "Assess the lateral collateral ligaments for instability by moving the lower leg.",
+      "step_caption_start": "04:10",
+      "step_caption_end": "04:40"
+    },
+    {
+      "step_caption": "Conclude the examination, wash your hands, and summarize the findings.",
+      "step_caption_start": "04:40",
+      "step_caption_end": "05:00"
+    }
+  ],
+  "video_length": 326
+}

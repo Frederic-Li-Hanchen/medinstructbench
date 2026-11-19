@@ -1,0 +1,42 @@
+{
+  "sample_id": 3139,
+  "question": "How to stretch the upper back muscles while seated for pain relief?",
+  "video_id": "2AN6nO_3t8s",
+  "segment_start": "03:16",
+  "segment_end": "04:05",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit upright in a chair with good posture.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Place your hands behind your head and wing the elbows out into the starting position.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:36"
+    },
+    {
+      "step_caption": "Lean forward while bringing the elbows together.",
+      "step_caption_start": "03:36",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "Come back up, wing the elbows out and extend the upper back into a backward bend.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "03:49"
+    },
+    {
+      "step_caption": "Lean forward again bringing the elbows together.",
+      "step_caption_start": "03:49",
+      "step_caption_end": "03:53"
+    },
+    {
+      "step_caption": "Return upright with elbows winged out and extend the back, holding 15-30 seconds and repeating 3-5 times.",
+      "step_caption_start": "03:53",
+      "step_caption_end": "04:05"
+    }
+  ],
+  "video_length": 353
+}

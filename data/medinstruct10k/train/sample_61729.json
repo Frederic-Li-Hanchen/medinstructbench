@@ -1,0 +1,30 @@
+{
+  "sample_id": 61729,
+  "video_id": "-T6UXTqUxVg",
+  "question": "how to apply cellophane over the burn?",
+  "segment_start": "01:37",
+  "segment_end": "03:02",
+  "steps_list": [
+    {
+      "step_caption": "Mix Orajel and honey in a plastic bag.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Poke a small hole in the corner of the bag with a knife.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Squeeze the mixture onto the burn.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Place a piece of cellophane over the burn.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "03:02"
+    }
+  ],
+  "video_length": 180
+}

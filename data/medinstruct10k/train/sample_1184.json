@@ -1,0 +1,30 @@
+{
+  "sample_id": 1184,
+  "video_id": "DewBQdAPw4c",
+  "question": "how to measure the blood pressure using a cuff?",
+  "segment_start": "00:54",
+  "segment_end": "02:37",
+  "steps_list": [
+    {
+      "step_caption": "Determine the correct cuff size, wrap the cuff around the patient's arm, and support the arm at heart level.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Palpate the radial artery and inflate the cuff to estimate the systolic blood pressure.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Position the stethoscope and inflate the cuff 20 to 30 mmHg above the estimated systolic pressure.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Slowly deflate the cuff while listening for the Korotkoff sounds to determine the systolic and diastolic blood pressures.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:37"
+    }
+  ],
+  "video_length": 156
+}

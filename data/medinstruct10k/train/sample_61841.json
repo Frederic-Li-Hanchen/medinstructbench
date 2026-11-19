@@ -1,0 +1,25 @@
+{
+  "sample_id": 61841,
+  "video_id": "skPsYkdMh5g",
+  "question": "how to walk with crutches?",
+  "segment_start": "01:01",
+  "segment_end": "01:36",
+  "steps_list": [
+    {
+      "step_caption": "Position the crutch pads slightly below your armpits to prevent pressure and rubbing.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Advance the crutches and step forward with the uninjured foot using a normal heel-to-toe gait.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Secure long hair back to prevent it from tangling in the crutch pads while walking.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:36"
+    }
+  ],
+  "video_length": 112
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 1780,
+  "question": "How to self-massage shoulder trigger points with a tennis ball?",
+  "video_id": "HzVO9DU-bog",
+  "segment_start": "01:53",
+  "segment_end": "02:59",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Palpate the shoulder muscle belly to locate the hard, tender trigger point.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Place the tennis ball on the trigger point and trap it between the wall and your back.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Lean into the wall to apply sustained pressure on the trigger point for 30 seconds to two minutes.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:59"
+    }
+  ],
+  "video_length": 265
+}

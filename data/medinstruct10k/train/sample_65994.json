@@ -1,0 +1,25 @@
+{
+  "sample_id": 65994,
+  "video_id": "ZMAhHaLg0lQ",
+  "question": "how to prepare a medication pen and injection site?",
+  "segment_start": "01:04",
+  "segment_end": "01:46",
+  "steps_list": [
+    {
+      "step_caption": "Prepare your pen",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Measure your dose",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Clean injection site",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:46"
+    }
+  ],
+  "video_length": 164
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 66193,
+  "video_id": "U25kRylCg04",
+  "question": "how to wrap a broken bone to prevent it from moving?",
+  "segment_start": "14:22",
+  "segment_end": "15:15",
+  "steps_list": [
+    {
+      "step_caption": "Place a bandage over the broken bone.",
+      "step_caption_start": "14:22",
+      "step_caption_end": "14:28"
+    },
+    {
+      "step_caption": "Wrap the bandage around the leg and splint.",
+      "step_caption_start": "14:28",
+      "step_caption_end": "14:41"
+    },
+    {
+      "step_caption": "Tie the bandage together to secure the splint.",
+      "step_caption_start": "14:41",
+      "step_caption_end": "15:15"
+    }
+  ],
+  "video_length": 1069
+}

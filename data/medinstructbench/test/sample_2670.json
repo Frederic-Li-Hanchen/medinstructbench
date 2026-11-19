@@ -1,0 +1,22 @@
+{
+  "sample_id": 2670,
+  "question": "How to stretch the lower back while standing?",
+  "video_id": "sUQlgaZm624",
+  "segment_start": "02:52",
+  "segment_end": "03:07",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Stand upright and place both hands on the small of your lower back.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "02:57"
+    },
+    {
+      "step_caption": "Slowly arch backward to extend your lower back, hold for 15\u201330 seconds, relax, and repeat 3\u20135 times.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:07"
+    }
+  ],
+  "video_length": 260
+}

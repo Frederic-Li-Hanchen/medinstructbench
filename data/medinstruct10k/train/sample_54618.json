@@ -1,0 +1,50 @@
+{
+  "sample_id": 54618,
+  "video_id": "OUT-tvoTlxM",
+  "question": "how to prepare a feeding bag or enema bag?",
+  "segment_start": "01:01",
+  "segment_end": "05:55",
+  "steps_list": [
+    {
+      "step_caption": "Ready the enema bag and fill it",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Run water (or saline) through tube",
+      "step_caption_start": "01:39",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Make sure the balloon catheter works",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Lubricate the catheter",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Insert the catheter into your child",
+      "step_caption_start": "03:15",
+      "step_caption_end": "04:00"
+    },
+    {
+      "step_caption": "Attach bag to catheter and begin infusion",
+      "step_caption_start": "04:00",
+      "step_caption_end": "05:10"
+    },
+    {
+      "step_caption": "Deflate and remove catheter",
+      "step_caption_start": "05:10",
+      "step_caption_end": "05:42"
+    },
+    {
+      "step_caption": "Clean catheter",
+      "step_caption_start": "05:42",
+      "step_caption_end": "05:55"
+    }
+  ],
+  "video_length": 391
+}

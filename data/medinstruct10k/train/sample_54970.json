@@ -1,0 +1,30 @@
+{
+  "sample_id": 54970,
+  "video_id": "VRALDs2g4Oo",
+  "question": "how to remove an insect from the ear canal?",
+  "segment_start": "00:24",
+  "segment_end": "02:42",
+  "steps_list": [
+    {
+      "step_caption": "Extract the bug from the ear using forceps",
+      "step_caption_start": "00:24",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Observe the extracted bug",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Check the ear canal for any remaining bugs",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Put ear drops in the ear",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:42"
+    }
+  ],
+  "video_length": 172
+}

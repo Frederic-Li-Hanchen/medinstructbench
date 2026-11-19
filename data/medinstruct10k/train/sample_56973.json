@@ -1,0 +1,25 @@
+{
+  "sample_id": 56973,
+  "video_id": "6OXCKjCapqI",
+  "question": "how to use an AED and perform CPR?",
+  "segment_start": "05:48",
+  "segment_end": "07:17",
+  "steps_list": [
+    {
+      "step_caption": "Attach the AED pads.",
+      "step_caption_start": "05:48",
+      "step_caption_end": "05:51"
+    },
+    {
+      "step_caption": "Turn on the AED and follow the voice prompts.",
+      "step_caption_start": "05:51",
+      "step_caption_end": "06:18"
+    },
+    {
+      "step_caption": "Perform CPR.",
+      "step_caption_start": "06:18",
+      "step_caption_end": "07:17"
+    }
+  ],
+  "video_length": 547
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 56021,
+  "video_id": "P0xO9bZsTnU",
+  "question": "how to remove the contact lens using a plunger?",
+  "segment_start": "04:58",
+  "segment_end": "05:30",
+  "steps_list": [
+    {
+      "step_caption": "Look straight ahead before attaching the plunger to the lens.",
+      "step_caption_start": "04:58",
+      "step_caption_end": "05:08"
+    },
+    {
+      "step_caption": "Wet the tip of the plunger with saline, attach it to the lower third of the lens, and pull up and out.",
+      "step_caption_start": "05:08",
+      "step_caption_end": "05:21"
+    },
+    {
+      "step_caption": "Press in on the eye to release suction while pulling the lens out.",
+      "step_caption_start": "05:21",
+      "step_caption_end": "05:30"
+    }
+  ],
+  "video_length": 602
+}

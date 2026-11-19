@@ -1,0 +1,20 @@
+{
+  "sample_id": 17932,
+  "video_id": "euiE-pYsB6Q",
+  "question": "how to fill an ultrasonic cleaner with water?",
+  "segment_start": "00:25",
+  "segment_end": "00:56",
+  "steps_list": [
+    {
+      "step_caption": "Ensure that the switch on the ultrasonic cleaner is closed before filling it up with water.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Pour the water into the ultrasonic cleaner.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:56"
+    }
+  ],
+  "video_length": 131
+}

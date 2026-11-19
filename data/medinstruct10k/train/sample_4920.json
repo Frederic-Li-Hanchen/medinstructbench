@@ -1,0 +1,25 @@
+{
+  "sample_id": 4920,
+  "video_id": "ZISbTH3GGq4",
+  "question": "how to remove a disposable auto-injector from the injection site and engage the needle cover?",
+  "segment_start": "02:14",
+  "segment_end": "02:50",
+  "steps_list": [
+    {
+      "step_caption": "Hold the device in place until you hear the second click signaling the end of the injection.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Remove the device from the injection site.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Verify that the needle cover has automatically extended and locked to prevent needle exposure.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:50"
+    }
+  ],
+  "video_length": 175
+}

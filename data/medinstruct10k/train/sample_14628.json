@@ -1,0 +1,20 @@
+{
+  "sample_id": 14628,
+  "video_id": "pkn4hYvcaD0",
+  "question": "how to check a person's bladder?",
+  "segment_start": "00:29",
+  "segment_end": "00:52",
+  "steps_list": [
+    {
+      "step_caption": "Explain the procedure to the patient and verify their identity by checking the wristband.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Confirm the patient has no allergies and palpate the lower abdomen to check the bladder.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:52"
+    }
+  ],
+  "video_length": 386
+}

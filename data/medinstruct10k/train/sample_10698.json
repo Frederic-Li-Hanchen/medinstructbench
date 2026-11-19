@@ -1,0 +1,40 @@
+{
+  "sample_id": 10698,
+  "video_id": "pwHtqPlWHQw",
+  "question": "how to put on a splint?",
+  "segment_start": "00:33",
+  "segment_end": "02:02",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Prepare the required splinting supplies.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Drape the patient's leg with a chux.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Place the splint on the patient's leg.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Bend the patient's knee and hold their foot at a 90-degree angle.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Wrap the splint with Ace bandages and secure it with tape.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:02"
+    }
+  ],
+  "video_length": 215
+}

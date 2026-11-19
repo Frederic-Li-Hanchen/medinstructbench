@@ -1,0 +1,32 @@
+{
+  "sample_id": 3138,
+  "question": "How to stretch the trapezius muscles for upper back pain relief?",
+  "video_id": "2AN6nO_3t8s",
+  "segment_start": "02:28",
+  "segment_end": "03:16",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Shrug both shoulders straight up toward the ears to stretch the trapezius muscles.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Draw the shoulders backward and pinch the shoulder blades together.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Shrug the shoulders up again.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:03"
+    },
+    {
+      "step_caption": "Bring the shoulders back to pinch the shoulder blades together and hold for 15\u201330 seconds, repeating 3\u20135 times.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:16"
+    }
+  ],
+  "video_length": 353
+}

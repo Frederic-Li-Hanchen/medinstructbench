@@ -1,0 +1,20 @@
+{
+  "sample_id": 14427,
+  "video_id": "0oHGivpnAEE",
+  "question": "how to check if a patient is breathing properly?",
+  "segment_start": "05:48",
+  "segment_end": "05:55",
+  "steps_list": [
+    {
+      "step_caption": "Keep the patient's airway open.",
+      "step_caption_start": "05:48",
+      "step_caption_end": "05:51"
+    },
+    {
+      "step_caption": "Listen and feel for breath from the mouth.",
+      "step_caption_start": "05:51",
+      "step_caption_end": "05:55"
+    }
+  ],
+  "video_length": 587
+}

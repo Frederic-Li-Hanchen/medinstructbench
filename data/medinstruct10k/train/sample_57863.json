@@ -1,0 +1,30 @@
+{
+  "sample_id": 57863,
+  "video_id": "784-9G9cdNQ",
+  "question": "how to measure how far you can look without moving your shoulders?",
+  "segment_start": "03:33",
+  "segment_end": "04:03",
+  "steps_list": [
+    {
+      "step_caption": "Explain the procedure for measuring cervical rotation and introduce the goniometer.",
+      "step_caption_start": "03:33",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Ensure the patient's acromion processes are exposed to serve as anatomical landmarks.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "03:55"
+    },
+    {
+      "step_caption": "Instruct the patient to maintain an upright posture and look straight ahead.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "03:59"
+    },
+    {
+      "step_caption": "Stabilize the patient's shoulders manually to prevent compensatory movements during the measurement.",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:03"
+    }
+  ],
+  "video_length": 366
+}

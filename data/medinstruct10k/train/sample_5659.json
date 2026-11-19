@@ -1,0 +1,40 @@
+{
+  "sample_id": 5659,
+  "video_id": "WjWpQHzGgv8",
+  "question": "how to treat a splinter?",
+  "segment_start": "00:16",
+  "segment_end": "01:24",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Wash the area with soap and water.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Disinfect tweezers.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Loosen skin then remove the splinter with tweezers.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Apply antibiotic ointment.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Cover with an adhesive bandage.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:24"
+    }
+  ],
+  "video_length": 83
+}

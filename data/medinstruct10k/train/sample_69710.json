@@ -1,0 +1,25 @@
+{
+  "sample_id": 69710,
+  "video_id": "iDBWBvuYOQk",
+  "question": "how to use an electric toothbrush?",
+  "segment_start": "00:07",
+  "segment_end": "01:03",
+  "steps_list": [
+    {
+      "step_caption": "Turn on the toothbrush.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Brush your teeth in a circular motion if using a vibrating toothbrush.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Hold the toothbrush on each individual tooth if using a spinning head toothbrush.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "01:03"
+    }
+  ],
+  "video_length": 69
+}

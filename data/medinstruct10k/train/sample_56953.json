@@ -1,0 +1,35 @@
+{
+  "sample_id": 56953,
+  "video_id": "qgxaplAtRpg",
+  "question": "how to use a nebulizer to treat a baby's cough and cold",
+  "segment_start": "00:20",
+  "segment_end": "02:15",
+  "steps_list": [
+    {
+      "step_caption": "Pour liquid medicine prescribed by pediatrician",
+      "step_caption_start": "00:20",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Attach tube to main device",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Attach mask to main device from top",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Attach tube to electronic device",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Place the mask near baby's face in an upright position",
+      "step_caption_start": "01:36",
+      "step_caption_end": "02:15"
+    }
+  ],
+  "video_length": 161
+}

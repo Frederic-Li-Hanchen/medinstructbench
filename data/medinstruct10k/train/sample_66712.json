@@ -1,0 +1,30 @@
+{
+  "sample_id": 66712,
+  "video_id": "wSNEZvkdJvE",
+  "question": "how to use an automated external defibrillator?",
+  "segment_start": "00:37",
+  "segment_end": "02:08",
+  "steps_list": [
+    {
+      "step_caption": "Transport the aed to the scene",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Pull the green handle to activate the aed",
+      "step_caption_start": "00:44",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Remove the protective cover and take out the adhesive pads",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Check the blinking green ready light",
+      "step_caption_start": "01:33",
+      "step_caption_end": "02:08"
+    }
+  ],
+  "video_length": 141
+}

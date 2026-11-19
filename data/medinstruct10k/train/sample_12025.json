@@ -1,0 +1,20 @@
+{
+  "sample_id": 12025,
+  "video_id": "RqQ3hVGB6E4",
+  "question": "how to use an aed?",
+  "segment_start": "01:03",
+  "segment_end": "01:33",
+  "steps_list": [
+    {
+      "step_caption": "Check the victim for breathing by observing chest rise and listening for air.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Place the AED lid under the victim's shoulders to help maintain an open airway, unless a spinal injury is suspected.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:33"
+    }
+  ],
+  "video_length": 223
+}

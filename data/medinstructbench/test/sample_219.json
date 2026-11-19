@@ -1,0 +1,32 @@
+{
+  "sample_id": 219,
+  "question": "How should you do inverted kettlebell press exercise for shoulder muscles?",
+  "video_id": "usPBPVElGfM",
+  "segment_start": "01:10",
+  "segment_end": "01:45",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Set yourself up in a split stance position with the kettlebell on the floor.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Bring the kettlebell up, bottom-up, into a 90-90 position at the shoulder and stabilize it.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Press the inverted kettlebell overhead with the scapular muscles engaged, lower it to the 90-90 position, and repeat.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Lower the kettlebell back down to the floor.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:45"
+    }
+  ],
+  "video_length": 240
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 36,
+  "video_id": "tf0RIri4NhI",
+  "question": "how to lubricate the pump?",
+  "segment_start": "08:04",
+  "segment_end": "08:21",
+  "steps_list": [
+    {
+      "step_caption": "Locate the lubrication points on the device's internal mechanism.",
+      "step_caption_start": "08:04",
+      "step_caption_end": "08:10"
+    },
+    {
+      "step_caption": "Detach the pump from the assembly to apply lubricant.",
+      "step_caption_start": "08:10",
+      "step_caption_end": "08:18"
+    },
+    {
+      "step_caption": "Reassemble the device after lubricating the pump.",
+      "step_caption_start": "08:18",
+      "step_caption_end": "08:21"
+    }
+  ],
+  "video_length": 529
+}

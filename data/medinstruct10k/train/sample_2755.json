@@ -1,0 +1,30 @@
+{
+  "sample_id": 2755,
+  "video_id": "YFs_SM1TDW8",
+  "question": "how to adjust a CAT tourniquet",
+  "segment_start": "02:08",
+  "segment_end": "03:29",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the old version of the tourniquet",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Adjust the newer generation of the tourniquet",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Note the enhanced windlass rod on the newer model",
+      "step_caption_start": "02:35",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Note the enhanced windlass clip on the newer model",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:29"
+    }
+  ],
+  "video_length": 355
+}

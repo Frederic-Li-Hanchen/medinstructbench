@@ -1,0 +1,35 @@
+{
+  "sample_id": 65633,
+  "video_id": "RjdS2yxmWdE",
+  "question": "how to treat a bleeding wound?",
+  "segment_start": "00:17",
+  "segment_end": "01:56",
+  "steps_list": [
+    {
+      "step_caption": "Inspect the wound for any sharp objects.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Put on protective gloves.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Apply pressure to the wound to prevent further bleeding.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Clean the wound using saline solution.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Elevate the wound and wrap it with a sterile bandage.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:56"
+    }
+  ],
+  "video_length": 123
+}

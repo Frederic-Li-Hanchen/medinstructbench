@@ -1,0 +1,25 @@
+{
+  "sample_id": 3438,
+  "video_id": "eL8rG17SLaE",
+  "question": "how to use a sauna with a flap?",
+  "segment_start": "02:58",
+  "segment_end": "03:22",
+  "steps_list": [
+    {
+      "step_caption": "Use the top flap to keep your head out.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Sit inside and fully enclose yourself by placing the flap down.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Unzip the front slots to let your hands out.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:22"
+    }
+  ],
+  "video_length": 443
+}

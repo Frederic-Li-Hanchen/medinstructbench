@@ -1,0 +1,30 @@
+{
+  "sample_id": 5799,
+  "video_id": "HT8TtiCyNqs",
+  "question": "how to correctly apply and adjust a medical arm sling",
+  "segment_start": "00:00",
+  "segment_end": "02:56",
+  "steps_list": [
+    {
+      "step_caption": "Position the arm in the sling and hold the straps straight.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Bring the straps over the shoulders, crisscross them in the back, and bring them to the front.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Loop the straps through the rings on the sling and tie them securely.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Wrap the waist strap around the back, catch the elbow underneath, and secure it to stabilize the arm.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "02:56"
+    }
+  ],
+  "video_length": 175
+}

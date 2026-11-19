@@ -1,0 +1,35 @@
+{
+  "sample_id": 63301,
+  "video_id": "_awYxceZjds",
+  "question": "how to perform nasal irrigation using a sinus rinse bottle",
+  "segment_start": "00:24",
+  "segment_end": "01:37",
+  "steps_list": [
+    {
+      "step_caption": "Lean over a sink and insert the tip of the sinus rinse bottle into your nostril.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Breathe through your mouth and tilt the bottle higher to help the liquid flow.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Squeeze the bottle gently to push the solution into your nasal cavity.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Keep your mouth open and let the liquid drain from your opposite nostril.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Adjust the bottle angle and continue squeezing until the solution flows out consistently.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:37"
+    }
+  ],
+  "video_length": 96
+}

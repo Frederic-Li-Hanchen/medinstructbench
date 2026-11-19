@@ -1,0 +1,27 @@
+{
+  "sample_id": 1861,
+  "question": "How to do adduction exercise for hip with injured foot or ankles?",
+  "video_id": "KpQMdt3n3qE",
+  "segment_start": "04:30",
+  "segment_end": "05:10",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Holding a stick for balance, raise the leg straight out to the side (not forward) for 10 to 15 repetitions.",
+      "step_caption_start": "04:30",
+      "step_caption_end": "04:59"
+    },
+    {
+      "step_caption": "Step farther away from the band anchor to increase the resistance.",
+      "step_caption_start": "04:59",
+      "step_caption_end": "05:03"
+    },
+    {
+      "step_caption": "Resume the side leg raises at the farther position.",
+      "step_caption_start": "05:03",
+      "step_caption_end": "05:10"
+    }
+  ],
+  "video_length": 597
+}

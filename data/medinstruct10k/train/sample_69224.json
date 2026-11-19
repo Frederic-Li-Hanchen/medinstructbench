@@ -1,0 +1,35 @@
+{
+  "sample_id": 69224,
+  "video_id": "FmyoRYB1cE8",
+  "question": "how to create a dental model using plaster of paris",
+  "segment_start": "15:42",
+  "segment_end": "19:57",
+  "steps_list": [
+    {
+      "step_caption": "Mix plaster of Paris and water.",
+      "step_caption_start": "15:42",
+      "step_caption_end": "16:40"
+    },
+    {
+      "step_caption": "Tap the cup on the table to eliminate air bubbles.",
+      "step_caption_start": "16:40",
+      "step_caption_end": "17:07"
+    },
+    {
+      "step_caption": "Work the plaster into the mold using a toothpick and tap it to remove air bubbles.",
+      "step_caption_start": "17:07",
+      "step_caption_end": "17:46"
+    },
+    {
+      "step_caption": "Pour the remaining plaster into the mold and smooth the surface.",
+      "step_caption_start": "17:46",
+      "step_caption_end": "18:48"
+    },
+    {
+      "step_caption": "Peel away the alginate mold once the plaster has set.",
+      "step_caption_start": "18:48",
+      "step_caption_end": "19:57"
+    }
+  ],
+  "video_length": 1916
+}

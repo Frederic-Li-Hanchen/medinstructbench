@@ -1,0 +1,57 @@
+{
+  "sample_id": 1663,
+  "question": "How to prepare a cold pack by yourself at home?",
+  "video_id": "bLVbNoDJ25I",
+  "segment_start": "01:47",
+  "segment_end": "04:01",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Gather a heavy-duty gallon freezer bag, a measuring cup, tap water, and rubbing alcohol or salt.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Have someone hold the freezer bag open.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:16"
+    },
+    {
+      "step_caption": "Pour four cups of tap water into the bag.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Add one cup of rubbing alcohol to the bag.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Press the air out of the bag.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:35"
+    },
+    {
+      "step_caption": "Zip the bag shut.",
+      "step_caption_start": "03:35",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Mix the contents so the alcohol dilutes in the water.",
+      "step_caption_start": "03:37",
+      "step_caption_end": "03:42"
+    },
+    {
+      "step_caption": "Place the filled bag inside a second freezer bag to double-bag it.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "03:48"
+    },
+    {
+      "step_caption": "Lay the bag flat in the freezer for a few hours or overnight until it becomes slush.",
+      "step_caption_start": "03:48",
+      "step_caption_end": "04:01"
+    }
+  ],
+  "video_length": 651
+}

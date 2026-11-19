@@ -1,0 +1,27 @@
+{
+  "sample_id": 895,
+  "question": "How one can do the Finkelstein stretch to reduce thumb pain?",
+  "video_id": "S_N7iKrxa_I",
+  "segment_start": "03:57",
+  "segment_end": "04:29",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Make a fist with the thumb tucked inside the fingers.",
+      "step_caption_start": "03:57",
+      "step_caption_end": "03:59"
+    },
+    {
+      "step_caption": "Rest the forearm and relaxed hand over the edge of the seat.",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:02"
+    },
+    {
+      "step_caption": "Gently bend the wrist down toward the little-finger side to stretch the thumb tendons, holding about 5\u201310 seconds.",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:29"
+    }
+  ],
+  "video_length": 456
+}

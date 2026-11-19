@@ -1,0 +1,22 @@
+{
+  "sample_id": 1382,
+  "question": "How to place a knee pad when you have Osgood Schlatter's disease?",
+  "video_id": "AcTLP5Fsz7A",
+  "segment_start": "07:24",
+  "segment_end": "07:45",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Get a cushioned knee pad to wear over the knee.",
+      "step_caption_start": "07:24",
+      "step_caption_end": "07:34"
+    },
+    {
+      "step_caption": "Place the knee pad directly over the tibial tubercle to protect it.",
+      "step_caption_start": "07:34",
+      "step_caption_end": "07:45"
+    }
+  ],
+  "video_length": 608
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 7163,
+  "video_id": "4cFDTzxzQYo",
+  "question": "how to use a nebulizer for respiratory treatment?",
+  "segment_start": "09:09",
+  "segment_end": "10:29",
+  "steps_list": [
+    {
+      "step_caption": "Put the top on the nebulizer cup.",
+      "step_caption_start": "09:09",
+      "step_caption_end": "09:22"
+    },
+    {
+      "step_caption": "Turn on the machine and inhale and exhale deeply through the mouthpiece.",
+      "step_caption_start": "09:22",
+      "step_caption_end": "09:57"
+    },
+    {
+      "step_caption": "Turn off the machine when the treatment is complete.",
+      "step_caption_start": "09:57",
+      "step_caption_end": "10:29"
+    }
+  ],
+  "video_length": 701
+}

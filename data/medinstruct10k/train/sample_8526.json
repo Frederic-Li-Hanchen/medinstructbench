@@ -1,0 +1,25 @@
+{
+  "sample_id": 8526,
+  "video_id": "sxHnoJP4t7I",
+  "question": "how to insert a contact lens in an infant's eye?",
+  "segment_start": "01:32",
+  "segment_end": "01:59",
+  "steps_list": [
+    {
+      "step_caption": "Hold the contact lens between two fingers.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Gently open and close the infant's eye.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Lift up the top eyelid and place the contact down into the eye.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "01:59"
+    }
+  ],
+  "video_length": 373
+}

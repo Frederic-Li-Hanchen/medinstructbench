@@ -1,0 +1,30 @@
+{
+  "sample_id": 71677,
+  "video_id": "_FyEuG37fXE",
+  "question": "how to induce labor using prostaglandin gel?",
+  "segment_start": "01:41",
+  "segment_end": "04:09",
+  "steps_list": [
+    {
+      "step_caption": "Perform a vaginal examination to check the softness and dilation of the cervix.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Insert prostaglandin gel down by the neck of the womb to soften the cervix.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Stay on the monitor to monitor contractions and observe the effectiveness of the first dose of prostaglandin gel.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "If no significant changes occur after six hours, insert a further dose of prostaglandin gel.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "04:09"
+    }
+  ],
+  "video_length": 421
+}

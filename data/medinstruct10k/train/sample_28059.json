@@ -1,0 +1,30 @@
+{
+  "sample_id": 28059,
+  "video_id": "eD8wUxiwi5c",
+  "question": "how to insert a battery into an HD210 hearing aid",
+  "segment_start": "00:23",
+  "segment_end": "01:05",
+  "steps_list": [
+    {
+      "step_caption": "Remove the tab from the size ten battery.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Open the battery door on the hearing aid.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Insert the battery into the door and close it until it clicks.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Note the push button on the back for volume adjustments.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:05"
+    }
+  ],
+  "video_length": 204
+}

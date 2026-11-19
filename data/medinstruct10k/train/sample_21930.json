@@ -1,0 +1,30 @@
+{
+  "sample_id": 21930,
+  "video_id": "08IbfaAILhs",
+  "question": "how to attach the needle to the pen?",
+  "segment_start": "02:07",
+  "segment_end": "03:09",
+  "steps_list": [
+    {
+      "step_caption": "Pull the cap off the pen.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Pull the tab off the needle.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Push the needle onto the pen and twist it on tight.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Pull the outer cap off the needle.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:09"
+    }
+  ],
+  "video_length": 511
+}

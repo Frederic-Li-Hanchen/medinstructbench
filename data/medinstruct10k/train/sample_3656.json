@@ -1,0 +1,25 @@
+{
+  "sample_id": 3656,
+  "video_id": "k-EsznYy6VM",
+  "question": "how to clean your contact lenses before using them?",
+  "segment_start": "00:04",
+  "segment_end": "01:21",
+  "steps_list": [
+    {
+      "step_caption": "Place the contact lens in your palm and apply a few drops of cleaning solution.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Gently rub both sides of the lens with your finger for 10-15 seconds.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Place the cleaned lens into the storage container, fill it with fresh solution, and seal it.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:21"
+    }
+  ],
+  "video_length": 83
+}

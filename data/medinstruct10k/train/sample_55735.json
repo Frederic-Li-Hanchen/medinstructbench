@@ -1,0 +1,30 @@
+{
+  "sample_id": 55735,
+  "video_id": "mfKRHhMYpaM",
+  "question": "how to climb stairs with the crutches?",
+  "segment_start": "00:36",
+  "segment_end": "01:34",
+  "steps_list": [
+    {
+      "step_caption": "Walk forward by moving both crutches ahead and hopping the non-injured foot between them.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Turn around using slow, controlled hops.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Approach the stairs, form a 'T' shape with the crutches in one hand, and grasp the bannister.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Hop up one step with the non-injured leg, then bring the crutch up to the same step.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:34"
+    }
+  ],
+  "video_length": 169
+}

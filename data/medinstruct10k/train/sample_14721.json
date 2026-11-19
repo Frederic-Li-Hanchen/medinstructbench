@@ -1,0 +1,25 @@
+{
+  "sample_id": 14721,
+  "video_id": "B3vBdt1GQng",
+  "question": "how to collect a sample of urine during a health screening?",
+  "segment_start": "00:06",
+  "segment_end": "00:29",
+  "steps_list": [
+    {
+      "step_caption": "Receive a specimen bag containing a container.",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Remove the specimen container from the bag.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Release urine until mid-stream to collect the sample.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:29"
+    }
+  ],
+  "video_length": 108
+}

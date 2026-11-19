@@ -1,0 +1,35 @@
+{
+  "sample_id": 14578,
+  "video_id": "4e8GhNdSUCs",
+  "question": "how to perform post-procedure hygiene and patient care after using a bedpan or urinal?",
+  "segment_start": "09:26",
+  "segment_end": "09:48",
+  "steps_list": [
+    {
+      "step_caption": "Clean the bedpan, urinal, or specimen collector and return it to its proper storage.",
+      "step_caption_start": "09:26",
+      "step_caption_end": "09:33"
+    },
+    {
+      "step_caption": "Remove your gloves and wash your hands.",
+      "step_caption_start": "09:33",
+      "step_caption_end": "09:37"
+    },
+    {
+      "step_caption": "Make the patient comfortable and replace the signal cord.",
+      "step_caption_start": "09:37",
+      "step_caption_end": "09:41"
+    },
+    {
+      "step_caption": "Assist the patient in washing their hands.",
+      "step_caption_start": "09:41",
+      "step_caption_end": "09:45"
+    },
+    {
+      "step_caption": "Wash your hands again.",
+      "step_caption_start": "09:45",
+      "step_caption_end": "09:48"
+    }
+  ],
+  "video_length": 593
+}

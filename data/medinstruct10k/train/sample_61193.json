@@ -1,0 +1,30 @@
+{
+  "sample_id": 61193,
+  "video_id": "S2_EU1T-o-g",
+  "question": "how to apply an emergency bandage",
+  "segment_start": "03:20",
+  "segment_end": "04:12",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the bandage as normal.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:38"
+    },
+    {
+      "step_caption": "Lift two or three folds of fabric, insert the closure bar, and twist as you would a tourniquet.",
+      "step_caption_start": "03:38",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Close the wrap with the closure bar when you are unable to continue twisting.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Place the stationary pad on the exit wound and slide the mobile pad to the entry wound.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "04:12"
+    }
+  ],
+  "video_length": 408
+}

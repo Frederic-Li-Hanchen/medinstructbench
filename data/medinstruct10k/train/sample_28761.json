@@ -1,0 +1,20 @@
+{
+  "sample_id": 28761,
+  "video_id": "PBI1I-Y7KE4",
+  "question": "how to check for a fracture with a tuning fork?",
+  "segment_start": "00:48",
+  "segment_end": "01:08",
+  "steps_list": [
+    {
+      "step_caption": "Hit a tuning fork",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Press the tuning fork on the patient where the fracture is suspected",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:08"
+    }
+  ],
+  "video_length": 420
+}

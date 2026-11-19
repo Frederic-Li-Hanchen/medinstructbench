@@ -1,0 +1,25 @@
+{
+  "sample_id": 69007,
+  "video_id": "5ioZYvpSk-w",
+  "question": "how to put in a contact lens?",
+  "segment_start": "01:24",
+  "segment_end": "01:42",
+  "steps_list": [
+    {
+      "step_caption": "Hold your upper eyelid with your alternate hand to prevent blinking.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Use the hand you are putting in your contact lenses with to pull down your lower eyelid.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Place the contact lens onto the front of your eye.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:42"
+    }
+  ],
+  "video_length": 220
+}

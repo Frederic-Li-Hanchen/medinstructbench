@@ -1,0 +1,30 @@
+{
+  "sample_id": 63062,
+  "video_id": "4NLOEK1_Bbs",
+  "question": "how to perform post-procedural nursing care and patient safety steps?",
+  "segment_start": "11:29",
+  "segment_end": "11:39",
+  "steps_list": [
+    {
+      "step_caption": "Remove your gloves.",
+      "step_caption_start": "11:29",
+      "step_caption_end": "11:31"
+    },
+    {
+      "step_caption": "Redrape the patient and ensure their comfort.",
+      "step_caption_start": "11:31",
+      "step_caption_end": "11:33"
+    },
+    {
+      "step_caption": "Lower the bed to its lowest setting.",
+      "step_caption_start": "11:33",
+      "step_caption_end": "11:36"
+    },
+    {
+      "step_caption": "Raise the side rails and verify the patient's well-being.",
+      "step_caption_start": "11:36",
+      "step_caption_end": "11:39"
+    }
+  ],
+  "video_length": 1259
+}

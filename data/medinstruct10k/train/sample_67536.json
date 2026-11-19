@@ -1,0 +1,45 @@
+{
+  "sample_id": 67536,
+  "video_id": "YACtesAiLlU",
+  "question": "how to perform a foley catheter insertion?",
+  "segment_start": "03:10",
+  "segment_end": "06:26",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the lubrication for the foley catheter",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Test the catheter balloon",
+      "step_caption_start": "03:29",
+      "step_caption_end": "04:04"
+    },
+    {
+      "step_caption": "Clean the urinary meatus",
+      "step_caption_start": "04:04",
+      "step_caption_end": "04:52"
+    },
+    {
+      "step_caption": "Lubricate the catheter",
+      "step_caption_start": "04:52",
+      "step_caption_end": "05:06"
+    },
+    {
+      "step_caption": "Insert the foley catheter",
+      "step_caption_start": "05:06",
+      "step_caption_end": "05:34"
+    },
+    {
+      "step_caption": "Inflate the catheter balloon",
+      "step_caption_start": "05:34",
+      "step_caption_end": "06:10"
+    },
+    {
+      "step_caption": "Disconnect the syringe",
+      "step_caption_start": "06:10",
+      "step_caption_end": "06:26"
+    }
+  ],
+  "video_length": 533
+}

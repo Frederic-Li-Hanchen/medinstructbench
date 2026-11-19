@@ -1,0 +1,47 @@
+{
+  "sample_id": 1944,
+  "question": "How to dress chest in case of burn?",
+  "video_id": "BfT2ozkc6Sg",
+  "segment_start": "14:05",
+  "segment_end": "14:48",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Apply the medicated Vaseline gauze layer to the burn wound.",
+      "step_caption_start": "14:05",
+      "step_caption_end": "14:09"
+    },
+    {
+      "step_caption": "Cover the chest with burn gauze.",
+      "step_caption_start": "14:09",
+      "step_caption_end": "14:17"
+    },
+    {
+      "step_caption": "Select a larger-size tubular netting to hold the dressing in place.",
+      "step_caption_start": "14:17",
+      "step_caption_end": "14:23"
+    },
+    {
+      "step_caption": "Measure the netting against the trunk.",
+      "step_caption_start": "14:23",
+      "step_caption_end": "14:30"
+    },
+    {
+      "step_caption": "Cut the first armhole in the top of the netting to form a shirt.",
+      "step_caption_start": "14:30",
+      "step_caption_end": "14:35"
+    },
+    {
+      "step_caption": "Cut the second armhole in the netting.",
+      "step_caption_start": "14:35",
+      "step_caption_end": "14:41"
+    },
+    {
+      "step_caption": "Stretch the netting shirt open to fit it over the chest.",
+      "step_caption_start": "14:41",
+      "step_caption_end": "14:48"
+    }
+  ],
+  "video_length": 1027
+}

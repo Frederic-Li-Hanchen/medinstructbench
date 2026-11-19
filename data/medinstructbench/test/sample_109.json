@@ -1,0 +1,22 @@
+{
+  "sample_id": 109,
+  "question": "How to do deep breathing that helps to improve the oxygen levels?",
+  "video_id": "sFgDV68gIQY",
+  "segment_start": "02:23",
+  "segment_end": "03:48",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Sit upright in the chair with your back supported, facing forward.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Take slow, deep breaths in and out, letting the chest and abdomen expand and relax with each breath.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "03:48"
+    }
+  ],
+  "video_length": 446
+}

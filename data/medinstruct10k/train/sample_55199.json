@@ -1,0 +1,35 @@
+{
+  "sample_id": 55199,
+  "video_id": "9Jw8gpbrdgM",
+  "question": "how to perform cpr on an unconscious person?",
+  "segment_start": "00:31",
+  "segment_end": "01:38",
+  "steps_list": [
+    {
+      "step_caption": "Check the person's responsiveness by shaking their shoulders and shouting.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Direct a bystander to call 911 or call emergency services yourself.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Open the person's airway by gently tilting their head back.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Lean close to the person's face to look, listen, and feel for signs of breathing.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Pinch the person's nose closed and prepare a face shield to deliver rescue breaths.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:38"
+    }
+  ],
+  "video_length": 230
+}

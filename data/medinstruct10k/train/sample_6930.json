@@ -1,0 +1,30 @@
+{
+  "sample_id": 6930,
+  "video_id": "Nfuc1lPY5cA",
+  "question": "how to use a nebulizer with a mouthpiece to inhale medication?",
+  "segment_start": "19:30",
+  "segment_end": "20:14",
+  "steps_list": [
+    {
+      "step_caption": "Attach the mouthpiece to the nebulizer.",
+      "step_caption_start": "19:30",
+      "step_caption_end": "19:35"
+    },
+    {
+      "step_caption": "Turn on the nebulizer machine to start aerosolizing the medication.",
+      "step_caption_start": "19:35",
+      "step_caption_end": "19:49"
+    },
+    {
+      "step_caption": "Continue inhaling the mist until all the liquid in the cup is used.",
+      "step_caption_start": "19:49",
+      "step_caption_end": "20:11"
+    },
+    {
+      "step_caption": "Turn off the nebulizer machine once the treatment is complete.",
+      "step_caption_start": "20:11",
+      "step_caption_end": "20:14"
+    }
+  ],
+  "video_length": 1481
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 11228,
+  "video_id": "Z9l4HKoB2Is",
+  "question": "how to apply tape to a person's foot?",
+  "segment_start": "01:06",
+  "segment_end": "02:39",
+  "steps_list": [
+    {
+      "step_caption": "Position the person face down with their foot relaxed at a 90-degree angle.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Apply a brace piece of tape across the base of the toes.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Apply a second brace piece of tape over the first one to secure it.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Attach a piece of tape at the base of the big toe, pull it tight around the heel, and secure it back at the starting point.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:39"
+    }
+  ],
+  "video_length": 255
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 15789,
+  "video_id": "Llae42gRjDA",
+  "question": "how to measure the lateral deviation of the jaw?",
+  "segment_start": "02:12",
+  "segment_end": "04:26",
+  "steps_list": [
+    {
+      "step_caption": "Establish the starting point by aligning the midline of the top and bottom teeth in a normal bite",
+      "step_caption_start": "02:12",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Instruct the patient to move their jaw to the left and measure the deviation from the midline",
+      "step_caption_start": "03:37",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Instruct the patient to move their jaw to the right and measure the deviation from the midline",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:26"
+    }
+  ],
+  "video_length": 265
+}

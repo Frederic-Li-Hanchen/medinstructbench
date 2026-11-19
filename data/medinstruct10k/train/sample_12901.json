@@ -1,0 +1,25 @@
+{
+  "sample_id": 12901,
+  "video_id": "f2x_zdty8Uc",
+  "question": "how to prepare q-tips for g-tube care?",
+  "segment_start": "00:34",
+  "segment_end": "01:18",
+  "steps_list": [
+    {
+      "step_caption": "Put out two medicine cups",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Get regular Q-tips instead of sterile ones",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Grab a water-moistened washcloth",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:18"
+    }
+  ],
+  "video_length": 398
+}

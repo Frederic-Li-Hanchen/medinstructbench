@@ -1,0 +1,30 @@
+{
+  "sample_id": 3779,
+  "video_id": "DPsELugeW68",
+  "question": "how to identify if you have lyme disease?",
+  "segment_start": "01:39",
+  "segment_end": "02:58",
+  "steps_list": [
+    {
+      "step_caption": "Check for a small red spot at the site of the tick bite.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Monitor the bite for a developing red ring or bullseye rash over 5 to 7 days.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Take a photograph of the rash with your mobile phone.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Contact your doctor to schedule an appointment for diagnosis and treatment.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:58"
+    }
+  ],
+  "video_length": 178
+}

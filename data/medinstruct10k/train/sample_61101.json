@@ -1,0 +1,25 @@
+{
+  "sample_id": 61101,
+  "video_id": "8MPdw-0HbTg",
+  "question": "how to inject insulin into the body?",
+  "segment_start": "00:50",
+  "segment_end": "01:18",
+  "steps_list": [
+    {
+      "step_caption": "Draw the medicine in a syringe.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Put gloves and get alcohol prep.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Find an area two inches away from the umbilical area.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:18"
+    }
+  ],
+  "video_length": 171
+}

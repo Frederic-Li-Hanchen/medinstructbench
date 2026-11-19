@@ -1,0 +1,20 @@
+{
+  "sample_id": 24309,
+  "video_id": "Pb9qS_x5-nE",
+  "question": "how to perform urinary catheterization on a medical manikin",
+  "segment_start": "02:09",
+  "segment_end": "02:21",
+  "steps_list": [
+    {
+      "step_caption": "Withdraw the urinary catheter from the medical manikin.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Pull the remaining portion of the urinary catheter out completely.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:21"
+    }
+  ],
+  "video_length": 211
+}

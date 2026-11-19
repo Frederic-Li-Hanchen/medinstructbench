@@ -1,0 +1,35 @@
+{
+  "sample_id": 52918,
+  "video_id": "1XQ13_zXvy4",
+  "question": "how to prepare and administer a glucagon injection",
+  "segment_start": "02:09",
+  "segment_end": "03:25",
+  "steps_list": [
+    {
+      "step_caption": "Rub the vial between your fingers until the liquid is dissolved",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Remove the cap off the needle",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Insert the needle into the vial",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Draw the liquid down into the needle",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Inject the needle into the thigh",
+      "step_caption_start": "02:52",
+      "step_caption_end": "03:25"
+    }
+  ],
+  "video_length": 204
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 52273,
+  "video_id": "rDbYYqjleO0",
+  "question": "how to perform a dental tooth extraction?",
+  "segment_start": "04:53",
+  "segment_end": "07:58",
+  "steps_list": [
+    {
+      "step_caption": "Administer local anesthesia to numb the area around the tooth.",
+      "step_caption_start": "04:53",
+      "step_caption_end": "05:39"
+    },
+    {
+      "step_caption": "Wait for the anesthesia to take effect and verify the patient feels numb.",
+      "step_caption_start": "05:39",
+      "step_caption_end": "06:14"
+    },
+    {
+      "step_caption": "Check the tooth and surrounding gums with an explorer to ensure complete numbness.",
+      "step_caption_start": "06:14",
+      "step_caption_end": "06:39"
+    },
+    {
+      "step_caption": "Use an elevator instrument to gently loosen the tooth from its socket.",
+      "step_caption_start": "06:39",
+      "step_caption_end": "07:16"
+    },
+    {
+      "step_caption": "Grasp the loosened tooth with forceps and carefully extract it.",
+      "step_caption_start": "07:16",
+      "step_caption_end": "07:58"
+    }
+  ],
+  "video_length": 621
+}

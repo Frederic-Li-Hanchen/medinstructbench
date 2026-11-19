@@ -1,0 +1,40 @@
+{
+  "sample_id": 2608,
+  "video_id": "aaz63UZP7gs",
+  "question": "how to apply a tourniquet?",
+  "segment_start": "01:27",
+  "segment_end": "02:19",
+  "steps_list": [
+    {
+      "step_caption": "Pass the band through the inside slit of the buckle.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Pass the band through the outside slit of the buckle.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Pull the band tight and securely fasten it back on itself.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Twist the rod until the bleeding stops and the distal pulse is eliminated.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Place the rod inside the clip to lock it in place.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Secure the rod inside the clip with the strap.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:19"
+    }
+  ],
+  "video_length": 507
+}

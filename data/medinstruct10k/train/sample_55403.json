@@ -1,0 +1,30 @@
+{
+  "sample_id": 55403,
+  "video_id": "PYwrxgG9q0g",
+  "question": "how to apply a tourniquet?",
+  "segment_start": "00:14",
+  "segment_end": "02:01",
+  "steps_list": [
+    {
+      "step_caption": "Thread the webbing through the buckle to prepare the tourniquet.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Place the tourniquet at least 5 cm above the bleeding site and pull the webbing tight.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Twist the rod until the bleeding stops and secure it in a triangle holder.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Release the rod from the triangle holder and twist it further if bleeding continues.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "02:01"
+    }
+  ],
+  "video_length": 130
+}

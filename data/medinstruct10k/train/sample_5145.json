@@ -1,0 +1,25 @@
+{
+  "sample_id": 5145,
+  "video_id": "U25kRylCg04",
+  "question": "how to apply a bandage on a head wound?",
+  "segment_start": "06:04",
+  "segment_end": "06:48",
+  "steps_list": [
+    {
+      "step_caption": "Place the bandage on the head.",
+      "step_caption_start": "06:04",
+      "step_caption_end": "06:12"
+    },
+    {
+      "step_caption": "Wrap the bandage under the chin.",
+      "step_caption_start": "06:12",
+      "step_caption_end": "06:23"
+    },
+    {
+      "step_caption": "Wrap the bandage back around the head and tie it securely.",
+      "step_caption_start": "06:23",
+      "step_caption_end": "06:48"
+    }
+  ],
+  "video_length": 1069
+}

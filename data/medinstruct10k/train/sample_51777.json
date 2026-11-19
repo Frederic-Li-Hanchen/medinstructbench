@@ -1,0 +1,35 @@
+{
+  "sample_id": 51777,
+  "video_id": "9RIHRw2mNFM",
+  "question": "how to get on the bed pan with a bed pan?",
+  "segment_start": "01:13",
+  "segment_end": "02:07",
+  "steps_list": [
+    {
+      "step_caption": "Put on gloves",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Get a bed pan",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Lift the hip and place the bed pan",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Alternative method, place the patient on side",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Ask patient to roll toward you, place the bed pan and roll back",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:07"
+    }
+  ],
+  "video_length": 659
+}

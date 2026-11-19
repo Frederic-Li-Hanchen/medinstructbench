@@ -1,0 +1,35 @@
+{
+  "sample_id": 24079,
+  "video_id": "u9QPorRPVps",
+  "question": "how to inject glucagon into the muscle?",
+  "segment_start": "01:31",
+  "segment_end": "02:51",
+  "steps_list": [
+    {
+      "step_caption": "Insert the syringe into the vial and push down.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Shake the vial to dissolve the powder.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Withdraw the medicine from the vial.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Wipe the injection site, insert the needle straight in, and administer the medicine.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Dispose of the syringe in a sharps container.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:51"
+    }
+  ],
+  "video_length": 178
+}

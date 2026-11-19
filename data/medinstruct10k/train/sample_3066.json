@@ -1,0 +1,35 @@
+{
+  "sample_id": 3066,
+  "video_id": "lPghk5qINZU",
+  "question": "how to treat a finger cut with honey?",
+  "segment_start": "00:15",
+  "segment_end": "01:40",
+  "steps_list": [
+    {
+      "step_caption": "Clean the cut with a tissue.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Pour honey onto the cut.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Place the cut finger onto a tissue.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Wrap the tissue around the finger.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Secure the tissue with tape.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:40"
+    }
+  ],
+  "video_length": 157
+}

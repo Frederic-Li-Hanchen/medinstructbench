@@ -1,0 +1,47 @@
+{
+  "sample_id": 301,
+  "question": "How to identify proper back posture while on your knees?",
+  "video_id": "GCwtiDEyty0",
+  "segment_start": "07:05",
+  "segment_end": "08:27",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Move the chair out of the way.",
+      "step_caption_start": "07:05",
+      "step_caption_end": "07:08"
+    },
+    {
+      "step_caption": "Get into a quadruped position on hands and knees.",
+      "step_caption_start": "07:08",
+      "step_caption_end": "07:13"
+    },
+    {
+      "step_caption": "Rock back onto the heels.",
+      "step_caption_start": "07:13",
+      "step_caption_end": "07:16"
+    },
+    {
+      "step_caption": "Lower the elbows down to the floor.",
+      "step_caption_start": "07:16",
+      "step_caption_end": "07:24"
+    },
+    {
+      "step_caption": "Drive through the sternum and neck area.",
+      "step_caption_start": "07:24",
+      "step_caption_end": "07:28"
+    },
+    {
+      "step_caption": "Push the head back and tuck the chin.",
+      "step_caption_start": "07:28",
+      "step_caption_end": "07:34"
+    },
+    {
+      "step_caption": "Hold this position and breathe, keeping the hips tucked back.",
+      "step_caption_start": "07:34",
+      "step_caption_end": "08:27"
+    }
+  ],
+  "video_length": 654
+}

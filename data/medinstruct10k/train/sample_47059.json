@@ -1,0 +1,30 @@
+{
+  "sample_id": 47059,
+  "video_id": "LpUwAWmF3uU",
+  "question": "how to perform a chiropractic adjustment on a child?",
+  "segment_start": "03:21",
+  "segment_end": "04:21",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the right side of the neck.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Adjust the left side of the neck.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:52"
+    },
+    {
+      "step_caption": "Prepare the child for a mid-back adjustment.",
+      "step_caption_start": "03:52",
+      "step_caption_end": "04:07"
+    },
+    {
+      "step_caption": "Perform the mid-back adjustment.",
+      "step_caption_start": "04:07",
+      "step_caption_end": "04:21"
+    }
+  ],
+  "video_length": 523
+}

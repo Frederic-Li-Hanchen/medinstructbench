@@ -1,0 +1,25 @@
+{
+  "sample_id": 49050,
+  "video_id": "-ZnH3C0hruo",
+  "question": "how to treat and bandage a finger wound using tubular gauze",
+  "segment_start": "00:18",
+  "segment_end": "00:42",
+  "steps_list": [
+    {
+      "step_caption": "Wash the wound, apply antibiotic ointment, and cover it with a large adhesive bandage.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Apply tubular gauze over the adhesive bandage and secure it with first aid tape.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Use an extra waterproof cover over the dressing when needed, such as during handwashing.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:42"
+    }
+  ],
+  "video_length": 468
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 25559,
+  "video_id": "2fr1mk_qApU",
+  "question": "how to pair the app with the toothbrush?",
+  "segment_start": "05:44",
+  "segment_end": "06:13",
+  "steps_list": [
+    {
+      "step_caption": "Wait for the app to connect and pair with the toothbrush.",
+      "step_caption_start": "05:44",
+      "step_caption_end": "06:04"
+    },
+    {
+      "step_caption": "Turn on the toothbrush to automatically start the app timer.",
+      "step_caption_start": "06:04",
+      "step_caption_end": "06:13"
+    }
+  ],
+  "video_length": 460
+}

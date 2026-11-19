@@ -1,0 +1,35 @@
+{
+  "sample_id": 60018,
+  "video_id": "wYYTGbwe3OY",
+  "question": "how to shower with a waterproof bandage?",
+  "segment_start": "00:32",
+  "segment_end": "01:45",
+  "steps_list": [
+    {
+      "step_caption": "Apply a waterproof bandage.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Seal the bandage securely from all sides.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Dry the bandaged area.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Discard the bandage.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Apply a gauze pad or surgical dressing.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:45"
+    }
+  ],
+  "video_length": 106
+}

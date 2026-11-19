@@ -1,0 +1,40 @@
+{
+  "sample_id": 7728,
+  "video_id": "xCWL1dvvesk",
+  "question": "how to irrigate a wound and clean the peri-wound area?",
+  "segment_start": "07:04",
+  "segment_end": "08:34",
+  "steps_list": [
+    {
+      "step_caption": "Position the syringe approximately one inch from the wound.",
+      "step_caption_start": "07:04",
+      "step_caption_end": "07:17"
+    },
+    {
+      "step_caption": "Irrigate the wound from top to bottom.",
+      "step_caption_start": "07:17",
+      "step_caption_end": "07:42"
+    },
+    {
+      "step_caption": "Set aside the syringe.",
+      "step_caption_start": "07:42",
+      "step_caption_end": "07:48"
+    },
+    {
+      "step_caption": "Open a package of gauze pads to clean the peri-wound area.",
+      "step_caption_start": "07:48",
+      "step_caption_end": "08:02"
+    },
+    {
+      "step_caption": "Wipe the peri-wound area clean using the gauze pads.",
+      "step_caption_start": "08:02",
+      "step_caption_end": "08:21"
+    },
+    {
+      "step_caption": "Remove the basin and prepare the area for wound packing.",
+      "step_caption_start": "08:21",
+      "step_caption_end": "08:34"
+    }
+  ],
+  "video_length": 513
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 14407,
+  "video_id": "c7Q1s7ppSwc",
+  "question": "how to perform cpr on a child?",
+  "segment_start": "00:40",
+  "segment_end": "01:38",
+  "steps_list": [
+    {
+      "step_caption": "Check the child for breathing or signs of life.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Place your hands on the center of the chest and perform 30 compressions.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Tilt the head back, lift the chin, pinch the nose, and give two gentle breaths.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Continue with cycles of 30 compressions and two breaths.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:38"
+    }
+  ],
+  "video_length": 120
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 18896,
+  "video_id": "VNDepVGf7Ak",
+  "question": "how to apply kinesiology tape for a medial collateral ligament (MCL) sprain?",
+  "segment_start": "01:41",
+  "segment_end": "02:45",
+  "steps_list": [
+    {
+      "step_caption": "Split the tape into half and peel back one end and then the other.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Stretch the tape, cross the area, and apply no stretch on the ends.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Split the tape and peel back the ends.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Hold onto the ends, cross the area to form a cross, and apply no stretch on the ends.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:45"
+    }
+  ],
+  "video_length": 165
+}

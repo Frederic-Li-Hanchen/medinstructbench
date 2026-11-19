@@ -1,0 +1,35 @@
+{
+  "sample_id": 54128,
+  "video_id": "5Cpa7Kij7Xw",
+  "question": "how to properly care for a wound?",
+  "segment_start": "00:27",
+  "segment_end": "01:49",
+  "steps_list": [
+    {
+      "step_caption": "Determine what stage of healing your wound is in.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Choose the appropriate gauze for your stage of healing.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Choose a gauze size that fits your wound.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Choose the tape with the right adhesion to seal the bandage.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Change your dressing two times per day or as recommended by your doctor.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:49"
+    }
+  ],
+  "video_length": 115
+}

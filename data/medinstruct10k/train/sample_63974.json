@@ -1,0 +1,35 @@
+{
+  "sample_id": 63974,
+  "video_id": "inv_L4YqZWE",
+  "question": "how to use the streamer with your hearing aids?",
+  "segment_start": "01:11",
+  "segment_end": "02:29",
+  "steps_list": [
+    {
+      "step_caption": "Open the hearing aid app on your smartphone to view the available programs.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Turn on the streamer device and wear it around your neck.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Connect one end of the audio cable to the streamer device.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Connect the opposite end of the audio cable to the digital stethoscope and turn the stethoscope on.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Select the streamer program in the hearing aid app to transmit the stethoscope audio to your hearing aids.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:29"
+    }
+  ],
+  "video_length": 154
+}

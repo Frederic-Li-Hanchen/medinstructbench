@@ -1,0 +1,22 @@
+{
+  "sample_id": 3058,
+  "question": "How to apply moist heat to reduce muscle tension in case of a locked jaw?",
+  "video_id": "SH-zKg26KCE",
+  "segment_start": "03:08",
+  "segment_end": "03:48",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Heat the corn-filled moist-heat bag in the microwave for about 1.5 to 2 minutes.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:36"
+    },
+    {
+      "step_caption": "Tie the warm bag's ribbon over your head so the bag wraps around your jaw.",
+      "step_caption_start": "03:36",
+      "step_caption_end": "03:48"
+    }
+  ],
+  "video_length": 465
+}

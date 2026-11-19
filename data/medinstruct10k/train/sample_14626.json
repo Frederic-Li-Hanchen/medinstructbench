@@ -1,0 +1,30 @@
+{
+  "sample_id": 14626,
+  "video_id": "5b_Xi-iXpHU",
+  "question": "how to take a sample from a medical access port",
+  "segment_start": "00:35",
+  "segment_end": "01:02",
+  "steps_list": [
+    {
+      "step_caption": "Place a towel underneath the access port.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Wipe down the surface of the access port with an alcohol pad.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Puncture the access port using a needle.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Pull back on the syringe to take a sample.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:02"
+    }
+  ],
+  "video_length": 61
+}

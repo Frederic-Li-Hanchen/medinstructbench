@@ -1,0 +1,30 @@
+{
+  "sample_id": 67110,
+  "video_id": "KBhqVVtXB-0",
+  "question": "how to use the corporal rx to treat wrist tendonitis and carpal",
+  "segment_start": "02:13",
+  "segment_end": "03:49",
+  "steps_list": [
+    {
+      "step_caption": "Plug it in.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Slide it on.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:33"
+    },
+    {
+      "step_caption": "Strap it in.",
+      "step_caption_start": "03:33",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Relax.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:49"
+    }
+  ],
+  "video_length": 245
+}

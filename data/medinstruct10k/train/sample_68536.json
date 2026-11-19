@@ -1,0 +1,35 @@
+{
+  "sample_id": 68536,
+  "video_id": "jTPmYSYoG3U",
+  "question": "how to use an automated external defibrillator (aed)",
+  "segment_start": "02:06",
+  "segment_end": "02:48",
+  "steps_list": [
+    {
+      "step_caption": "Take out the defibrillator pads from the package.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Attach the defibrillator pads to the patient's bare chest.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Do not touch the patient while the AED is analyzing.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Press the flashing shock button to deliver a shock.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Start CPR by doing chest compressions.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:48"
+    }
+  ],
+  "video_length": 483
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 27761,
+  "video_id": "OaSovqEimyA",
+  "question": "how to perform chest compressions if you do not feel a pulse?",
+  "segment_start": "02:50",
+  "segment_end": "03:09",
+  "steps_list": [
+    {
+      "step_caption": "Feel the pulse of the person.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Find the center of the chest.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Interlock your fingers.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Begin 30 chest compressions at least two inches deep and at least 100 times a minute.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:09"
+    }
+  ],
+  "video_length": 390
+}

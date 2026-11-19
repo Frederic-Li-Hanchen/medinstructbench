@@ -1,0 +1,27 @@
+{
+  "sample_id": 856,
+  "question": "How to do tricep stretch or inferior capsule stretch?",
+  "video_id": "6jHsraw2NIk",
+  "segment_start": "03:18",
+  "segment_end": "04:22",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Raise the right arm overhead, bend the elbow behind the head, and push the elbow back with the other hand to stretch the triceps and inferior shoulder capsule.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:49"
+    },
+    {
+      "step_caption": "Switch sides: raise the left arm overhead, bend the elbow behind the head, and push or pull the elbow back with the other hand to stretch.",
+      "step_caption_start": "03:49",
+      "step_caption_end": "04:17"
+    },
+    {
+      "step_caption": "Lower the arms and shake them out.",
+      "step_caption_start": "04:17",
+      "step_caption_end": "04:22"
+    }
+  ],
+  "video_length": 485
+}

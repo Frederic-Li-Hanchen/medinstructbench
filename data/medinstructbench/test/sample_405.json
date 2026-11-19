@@ -1,0 +1,22 @@
+{
+  "sample_id": 405,
+  "question": "How should you assess the patient's circulation or pulse?",
+  "video_id": "lKLO-wmKXBk",
+  "segment_start": "01:05",
+  "segment_end": "01:39",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place two fingers alongside the neck to feel the carotid artery for a pulse.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "For an infant, check the brachial pulse between the elbow and armpit using two fingers, not the thumb.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:39"
+    }
+  ],
+  "video_length": 113
+}

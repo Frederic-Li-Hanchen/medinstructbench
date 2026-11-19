@@ -1,0 +1,32 @@
+{
+  "sample_id": 3028,
+  "question": "How to reset forward rounded shoulders by leaning into a doorframe?",
+  "video_id": "tr7JKUxwqwA",
+  "segment_start": "03:33",
+  "segment_end": "04:48",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Place your arms against the doorframe with the triceps about parallel to the floor.",
+      "step_caption_start": "03:33",
+      "step_caption_end": "04:03"
+    },
+    {
+      "step_caption": "Put your feet together.",
+      "step_caption_start": "04:03",
+      "step_caption_end": "04:07"
+    },
+    {
+      "step_caption": "Lean your body weight into the doorframe to stretch the chest and mid-back, holding for 15 to 30 seconds.",
+      "step_caption_start": "04:07",
+      "step_caption_end": "04:38"
+    },
+    {
+      "step_caption": "Relax and repeat the stretch three to five times.",
+      "step_caption_start": "04:38",
+      "step_caption_end": "04:48"
+    }
+  ],
+  "video_length": 302
+}

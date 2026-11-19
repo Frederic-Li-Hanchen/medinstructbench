@@ -1,0 +1,30 @@
+{
+  "sample_id": 4885,
+  "video_id": "xESFzgNvxDU",
+  "question": "how to perform nasal irrigation using a squeeze bottle?",
+  "segment_start": "02:05",
+  "segment_end": "03:29",
+  "steps_list": [
+    {
+      "step_caption": "Squeeze the bottle to push the solution into one nostril and let it drain out.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Allow the excess solution to drain naturally from your nasal passages into the sink.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Gently blow your nose without pinching your nostrils, and sniff in any residual solution.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Wipe your nose and face clean with a tissue.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:29"
+    }
+  ],
+  "video_length": 222
+}

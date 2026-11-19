@@ -1,0 +1,30 @@
+{
+  "sample_id": 62545,
+  "video_id": "CJ_QT_NRkis",
+  "question": "how to identify the proper way to put in a contact lens?",
+  "segment_start": "03:10",
+  "segment_end": "05:14",
+  "steps_list": [
+    {
+      "step_caption": "Take the contact lens out of its packaging.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:33"
+    },
+    {
+      "step_caption": "Note the contact lens's thinness, flexibility, and tint.",
+      "step_caption_start": "03:33",
+      "step_caption_end": "04:18"
+    },
+    {
+      "step_caption": "Check for a logo on the outside of the contact lens.",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:41"
+    },
+    {
+      "step_caption": "Check the shape of the contact lens.",
+      "step_caption_start": "04:41",
+      "step_caption_end": "05:14"
+    }
+  ],
+  "video_length": 707
+}

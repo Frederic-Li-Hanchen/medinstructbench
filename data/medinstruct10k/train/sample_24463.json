@@ -1,0 +1,35 @@
+{
+  "sample_id": 24463,
+  "video_id": "wqDwMGkBGQs",
+  "question": "how to place an absorbent pad between a patient's legs?",
+  "segment_start": "03:29",
+  "segment_end": "04:17",
+  "steps_list": [
+    {
+      "step_caption": "Remove any unnecessary items from the sterile field.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:38"
+    },
+    {
+      "step_caption": "Pick up the absorbent pad by the corner and pull it out.",
+      "step_caption_start": "03:38",
+      "step_caption_end": "03:47"
+    },
+    {
+      "step_caption": "Turn the absorbent pad so the shiny side faces you.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "03:55"
+    },
+    {
+      "step_caption": "Fold the pad and place it carefully between the patient's legs.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:05"
+    },
+    {
+      "step_caption": "Leave the pad in place without attempting to straighten it.",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:17"
+    }
+  ],
+  "video_length": 861
+}

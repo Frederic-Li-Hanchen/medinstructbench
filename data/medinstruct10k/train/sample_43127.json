@@ -1,0 +1,35 @@
+{
+  "sample_id": 43127,
+  "video_id": "r-9OxwOQX9c",
+  "question": "how to use stairs with a cane?",
+  "segment_start": "01:10",
+  "segment_end": "03:08",
+  "steps_list": [
+    {
+      "step_caption": "Remember the general rule \"Up with the good, DOWN with the bad\" when using stairs with a cane.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "To go down stairs with a railing, hold the railing, place the cane down one step, move the sore foot down, and then step down with the good foot.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "To go down stairs without a railing, put the cane down one step, followed by the sore foot, and finally bring the good foot down.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "To go up stairs without a railing, step up with the good foot, then bring the cane and sore foot up together.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "To go up stairs with a railing, hold the railing, step forward with the good foot, and then bring the sore foot and cane up.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "03:08"
+    }
+  ],
+  "video_length": 730
+}

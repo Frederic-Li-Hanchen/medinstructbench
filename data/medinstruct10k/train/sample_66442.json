@@ -1,0 +1,30 @@
+{
+  "sample_id": 66442,
+  "video_id": "lKEL7rONx5c",
+  "question": "how to apply a shock to an unconscious person?",
+  "segment_start": "01:54",
+  "segment_end": "02:22",
+  "steps_list": [
+    {
+      "step_caption": "Peel one pad from the plastic liner and place it on the bare upper chest.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Peel the second pad and place it on the bare lower chest.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Do not touch the patient while the AED analyzes the rhythm and charges.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Stand clear and push the flashing button to deliver the shock.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:22"
+    }
+  ],
+  "video_length": 166
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 27989,
+  "video_id": "_Qkwh5W2sE0",
+  "question": "how to remove the wax from the ear?",
+  "segment_start": "02:24",
+  "segment_end": "03:15",
+  "steps_list": [
+    {
+      "step_caption": "Apply spray and massage to soften the ear",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Examine the ear canal with an otoscope",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Prepare a small hooked instrument to remove the wax",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Put on a headlamp for better visibility",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:15"
+    }
+  ],
+  "video_length": 479
+}

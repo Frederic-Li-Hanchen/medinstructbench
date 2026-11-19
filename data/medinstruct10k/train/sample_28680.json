@@ -1,0 +1,20 @@
+{
+  "sample_id": 28680,
+  "video_id": "pQnb_MYdl6I",
+  "question": "how to use a sphygmomanometer?",
+  "segment_start": "04:42",
+  "segment_end": "04:50",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the blood pressure cuff around the patient's arm.",
+      "step_caption_start": "04:42",
+      "step_caption_end": "04:45"
+    },
+    {
+      "step_caption": "Hold the pressure gauge and the pump bulb.",
+      "step_caption_start": "04:45",
+      "step_caption_end": "04:50"
+    }
+  ],
+  "video_length": 431
+}

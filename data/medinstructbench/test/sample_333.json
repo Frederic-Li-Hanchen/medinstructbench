@@ -1,0 +1,52 @@
+{
+  "sample_id": 333,
+  "question": "How can I do bridges exercise with foam roller for safe and effective knee stabilization?",
+  "video_id": "ozd0UcBUzpE",
+  "segment_start": "10:25",
+  "segment_end": "12:02",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back with the foam roller between your knees and bring your heels close to your hips.",
+      "step_caption_start": "10:25",
+      "step_caption_end": "10:29"
+    },
+    {
+      "step_caption": "Lift your hips up into a bridge.",
+      "step_caption_start": "10:29",
+      "step_caption_end": "10:31"
+    },
+    {
+      "step_caption": "Lift and straighten the right leg into a single-leg bridge, pushing down through the left foot.",
+      "step_caption_start": "10:31",
+      "step_caption_end": "10:40"
+    },
+    {
+      "step_caption": "Raise both arms straight up and hold the single-leg bridge on your shoulders.",
+      "step_caption_start": "10:40",
+      "step_caption_end": "11:15"
+    },
+    {
+      "step_caption": "Lower the right foot back down to the mat.",
+      "step_caption_start": "11:15",
+      "step_caption_end": "11:17"
+    },
+    {
+      "step_caption": "Lift and straighten the left leg into a single-leg bridge, pushing down hard through the right heel with arms raised.",
+      "step_caption_start": "11:17",
+      "step_caption_end": "11:58"
+    },
+    {
+      "step_caption": "Lower the hips and left leg back down to the mat.",
+      "step_caption_start": "11:58",
+      "step_caption_end": "11:59"
+    },
+    {
+      "step_caption": "Remove the foam roller from between your knees and roll onto your side.",
+      "step_caption_start": "11:59",
+      "step_caption_end": "12:02"
+    }
+  ],
+  "video_length": 1353
+}

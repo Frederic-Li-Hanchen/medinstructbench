@@ -1,0 +1,27 @@
+{
+  "sample_id": 532,
+  "question": "How to do pendulum exercise to cure Your Shoulder Tendonitis, Bursitis, & Impingement?",
+  "video_id": "K8-ruqhKhF4",
+  "segment_start": "03:34",
+  "segment_end": "04:03",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Bend forward at the waist, supporting your upper body with the other hand on a table.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:42"
+    },
+    {
+      "step_caption": "Let the affected arm hang down and relax the shoulder.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Gently swing the hanging arm side to side, forward and backward, or in small circles.",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:03"
+    }
+  ],
+  "video_length": 795
+}

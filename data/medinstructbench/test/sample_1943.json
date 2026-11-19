@@ -1,0 +1,37 @@
+{
+  "sample_id": 1943,
+  "question": "How to wrap the forearm with a thick gauze in case of burn?",
+  "video_id": "BfT2ozkc6Sg",
+  "segment_start": "10:30",
+  "segment_end": "11:20",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Peel the thick burn gauze package to the thickness needed.",
+      "step_caption_start": "10:30",
+      "step_caption_end": "10:47"
+    },
+    {
+      "step_caption": "Layer the burn gauze over the top of the forearm.",
+      "step_caption_start": "10:47",
+      "step_caption_end": "10:58"
+    },
+    {
+      "step_caption": "Secure the gauze with a Kerlix roll, wrapping once around the wrist.",
+      "step_caption_start": "10:58",
+      "step_caption_end": "11:06"
+    },
+    {
+      "step_caption": "Wrap the roll once around the thumb web space without making it too tight.",
+      "step_caption_start": "11:06",
+      "step_caption_end": "11:11"
+    },
+    {
+      "step_caption": "Wrap the forearm in a loose, non-compressive spiral pattern.",
+      "step_caption_start": "11:11",
+      "step_caption_end": "11:20"
+    }
+  ],
+  "video_length": 1027
+}

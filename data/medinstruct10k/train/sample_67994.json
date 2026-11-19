@@ -1,0 +1,30 @@
+{
+  "sample_id": 67994,
+  "video_id": "Dvl9-BuDXCQ",
+  "question": "how to measure pronation and supination of the forearm?",
+  "segment_start": "00:00",
+  "segment_end": "01:10",
+  "steps_list": [
+    {
+      "step_caption": "Ensure that the person has their elbow at 90 degrees.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:09"
+    },
+    {
+      "step_caption": "Open the goniometer and make one arm perpendicular to the floor.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Turn the hand palm up and let the goniometer lay flat right across the forearm.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Place the goniometer inside the forearm to measure supination.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:10"
+    }
+  ],
+  "video_length": 157
+}

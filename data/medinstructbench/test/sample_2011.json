@@ -1,0 +1,42 @@
+{
+  "sample_id": 2011,
+  "question": "How to fit your crutches?",
+  "video_id": "Za2-OVjaTPc",
+  "segment_start": "02:08",
+  "segment_end": "02:31",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Wear shoes with low heels and good support.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Place the crutches under your arms.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Relax your arms and let them hang down over the crutches.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Check for a two-inch space between the armpit and the top of the crutch.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Check that the hand grips are at wrist level with the arms hanging relaxed.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Hold the hand grips with the elbows slightly bent.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:31"
+    }
+  ],
+  "video_length": 409
+}

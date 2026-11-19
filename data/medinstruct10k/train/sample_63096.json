@@ -1,0 +1,35 @@
+{
+  "sample_id": 63096,
+  "video_id": "qI2FWt_fy4E",
+  "question": "how to inhale ozone to fight cancer?",
+  "segment_start": "03:03",
+  "segment_end": "05:08",
+  "steps_list": [
+    {
+      "step_caption": "Get the tube from the ozone machine.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Put the mask on your face.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Breathe the ozone.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "04:27"
+    },
+    {
+      "step_caption": "Take off the mask.",
+      "step_caption_start": "04:27",
+      "step_caption_end": "04:30"
+    },
+    {
+      "step_caption": "Turn off the machine.",
+      "step_caption_start": "04:30",
+      "step_caption_end": "05:08"
+    }
+  ],
+  "video_length": 308
+}

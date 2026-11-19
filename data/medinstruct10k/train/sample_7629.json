@@ -1,0 +1,30 @@
+{
+  "sample_id": 7629,
+  "video_id": "YXbsujadP8Y",
+  "question": "how to dress a minor wound?",
+  "segment_start": "04:52",
+  "segment_end": "05:36",
+  "steps_list": [
+    {
+      "step_caption": "Expose the wound.",
+      "step_caption_start": "04:52",
+      "step_caption_end": "05:09"
+    },
+    {
+      "step_caption": "Assess the bleeding.",
+      "step_caption_start": "05:09",
+      "step_caption_end": "05:14"
+    },
+    {
+      "step_caption": "Cover the wound with a dressing and apply pressure.",
+      "step_caption_start": "05:14",
+      "step_caption_end": "05:21"
+    },
+    {
+      "step_caption": "Clean the area around the wound and reapply pressure.",
+      "step_caption_start": "05:21",
+      "step_caption_end": "05:36"
+    }
+  ],
+  "video_length": 542
+}

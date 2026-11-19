@@ -1,0 +1,42 @@
+{
+  "sample_id": 2780,
+  "question": "How to relieve calf strain or pain by palpating your tender spot?",
+  "video_id": "VYXSyQmTAXQ",
+  "segment_start": "05:08",
+  "segment_end": "07:10",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Lying supine, flex the knee by drawing it toward the chest.",
+      "step_caption_start": "05:08",
+      "step_caption_end": "05:19"
+    },
+    {
+      "step_caption": "Plantar flex the foot maximally to fully shorten the calf muscles.",
+      "step_caption_start": "05:19",
+      "step_caption_end": "05:26"
+    },
+    {
+      "step_caption": "Evert or invert the foot to find the position that feels best.",
+      "step_caption_start": "05:26",
+      "step_caption_end": "06:01"
+    },
+    {
+      "step_caption": "Hold the position and relax for at least 90 seconds, breathing comfortably.",
+      "step_caption_start": "06:01",
+      "step_caption_end": "06:39"
+    },
+    {
+      "step_caption": "Slowly release the leg and lower it back down.",
+      "step_caption_start": "06:39",
+      "step_caption_end": "06:45"
+    },
+    {
+      "step_caption": "Gently wiggle the ankle up and down.",
+      "step_caption_start": "06:45",
+      "step_caption_end": "07:10"
+    }
+  ],
+  "video_length": 568
+}

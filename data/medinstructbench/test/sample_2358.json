@@ -1,0 +1,22 @@
+{
+  "sample_id": 2358,
+  "question": "How to roll an insulin bottle if it appears cloudly?",
+  "video_id": "RyGx--K75wM",
+  "segment_start": "02:12",
+  "segment_end": "02:27",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Roll the cloudy insulin bottle between your hands and turn it from side to side for one full minute.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Remove the plastic cap from a new insulin bottle.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:27"
+    }
+  ],
+  "video_length": 452
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 63433,
+  "video_id": "HzcrIGBGUyY",
+  "question": "how to record plaque on the buccal and lingual surfaces of the teeth?",
+  "segment_start": "06:00",
+  "segment_end": "08:28",
+  "steps_list": [
+    {
+      "step_caption": "Record plaque on the buccal surfaces of the teeth.",
+      "step_caption_start": "06:00",
+      "step_caption_end": "06:57"
+    },
+    {
+      "step_caption": "Record plaque on the lingual surfaces of the teeth.",
+      "step_caption_start": "06:57",
+      "step_caption_end": "07:36"
+    },
+    {
+      "step_caption": "Record plaque on the mesial and distal surfaces of the teeth.",
+      "step_caption_start": "07:36",
+      "step_caption_end": "08:28"
+    }
+  ],
+  "video_length": 681
+}

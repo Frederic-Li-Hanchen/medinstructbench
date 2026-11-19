@@ -1,0 +1,22 @@
+{
+  "sample_id": 1584,
+  "question": "How to clean and prepare the ear for draining?",
+  "video_id": "VEt0NICJtdM",
+  "segment_start": "02:11",
+  "segment_end": "02:38",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Wearing clean gloves, swab the front and back of the ear, including the planned drainage site, with alcohol.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Palpate the ear to locate the site for aspirating the fluid.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:38"
+    }
+  ],
+  "video_length": 457
+}

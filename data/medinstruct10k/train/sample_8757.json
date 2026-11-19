@@ -1,0 +1,20 @@
+{
+  "sample_id": 8757,
+  "video_id": "sabAU4_Obic",
+  "question": "how to tell if the contact lens is in or not?",
+  "segment_start": "06:34",
+  "segment_end": "07:04",
+  "steps_list": [
+    {
+      "step_caption": "Look at something far away and cover the other eye.",
+      "step_caption_start": "06:34",
+      "step_caption_end": "06:50"
+    },
+    {
+      "step_caption": "Get close to the mirror and look for the edge of the contact lens.",
+      "step_caption_start": "06:50",
+      "step_caption_end": "07:04"
+    }
+  ],
+  "video_length": 730
+}

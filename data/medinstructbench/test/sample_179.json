@@ -1,0 +1,27 @@
+{
+  "sample_id": 179,
+  "question": "How to flex the wrists to fix wrist pain?",
+  "video_id": "OLV03UgOLRE",
+  "segment_start": "01:36",
+  "segment_end": "02:04",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit and extend both arms straight out in front of you.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "With fingers straight, flex the wrists down and then extend them up, repeating three to five times.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Make fists and flex and extend the wrists, repeating five to ten times.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:04"
+    }
+  ],
+  "video_length": 432
+}

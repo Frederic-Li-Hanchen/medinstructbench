@@ -1,0 +1,22 @@
+{
+  "sample_id": 1895,
+  "question": "How to close the ostomy bag?",
+  "video_id": "h8CtsPAaa5Y",
+  "segment_start": "08:52",
+  "segment_end": "09:18",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Place the clip at the end of the ostomy bag and fold the bag end over it.",
+      "step_caption_start": "08:52",
+      "step_caption_end": "09:10"
+    },
+    {
+      "step_caption": "Press the clip down until it snaps closed.",
+      "step_caption_start": "09:10",
+      "step_caption_end": "09:18"
+    }
+  ],
+  "video_length": 671
+}

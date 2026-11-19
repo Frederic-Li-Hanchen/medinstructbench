@@ -1,0 +1,30 @@
+{
+  "sample_id": 25946,
+  "video_id": "1lF3d0S10Vc",
+  "question": "how to walk properly with crutches",
+  "segment_start": "01:34",
+  "segment_end": "02:11",
+  "steps_list": [
+    {
+      "step_caption": "Line up your wrists with the handle bar.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Walk forward using the crutches.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Avoid leaning on your armpits while using crutches to prevent damage to nerves and arteries.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Place the crutches an inch or two in front of you to maintain your balance.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:11"
+    }
+  ],
+  "video_length": 200
+}

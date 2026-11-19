@@ -1,0 +1,27 @@
+{
+  "sample_id": 900,
+  "question": "How can I do compressions in an unconscious choking infant?",
+  "video_id": "LRRmKki-23I",
+  "segment_start": "01:08",
+  "segment_end": "01:32",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Place two fingers on the lower third of the infant's sternum.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Perform 30 two-finger chest compressions at one third of chest depth and 100 to 120 per minute, counting aloud.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Place a face shield over the infant's mouth and nose.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:32"
+    }
+  ],
+  "video_length": 245
+}

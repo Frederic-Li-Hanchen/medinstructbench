@@ -1,0 +1,25 @@
+{
+  "sample_id": 66809,
+  "video_id": "PGhiU0dc_ic",
+  "question": "How to position yourself at the bedside based on your dominant hand during a medical procedure?",
+  "segment_start": "01:28",
+  "segment_end": "02:00",
+  "steps_list": [
+    {
+      "step_caption": "Arrange the work area, place a trash can near your dominant hand, and raise the bed to an appropriate height.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Stand on the side of the bed so your dominant hand is closest to the foot of the bed, and your non-dominant hand is closest to the head.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "If you are right-handed, position yourself on the left side of the bed.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:00"
+    }
+  ],
+  "video_length": 179
+}

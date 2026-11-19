@@ -1,0 +1,142 @@
+{
+  "sample_id": 3100,
+  "question": "How can I do head to toe assessment?",
+  "video_id": "UrC0lUVWZ00",
+  "segment_start": "00:10",
+  "segment_end": "03:55",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Palpate the head for bumps, bruises, deformities and bleeding, periodically checking your gloves for blood or fluid.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Inspect the ears and face, checking for facial symmetry.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Inspect the front of the neck on both sides for symmetry and abnormalities.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Palpate the back of the neck, reaching all the way around.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Palpate the shoulder and down the arm for bleeding and deformities.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Walk around to the other side of the patient instead of reaching over her.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Palpate the other shoulder and arm.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Walk back around to the original side.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Palpate the chest.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Palpate the ribs.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Press into the abdomen on both sides to check for rebound tenderness or masses.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Press down and in on the hips to check for crepitus or instability.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Palpate the groin and inner pelvis so no injury or bleeding is missed.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Palpate down the leg to the foot.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Remove the patient's shoe.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Check the foot for warmth.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Walk to the other side of the patient.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Palpate the other leg for blood, deformities, abrasions and bruises.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Remove the shoe from the other foot.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Check the other foot for warmth and movement.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Move the already-checked arm up over the patient's head to prepare for checking the back.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Log-roll the patient toward you in unison, keeping the head, neck and back straight.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:26"
+    },
+    {
+      "step_caption": "Recheck the back of the head.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Palpate down the back for bleeding, bumps, bruises or crepitus.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Roll the patient back down onto her back.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "Place the patient in a position of comfort and cover her to keep her warm.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "03:55"
+    }
+  ],
+  "video_length": 263
+}

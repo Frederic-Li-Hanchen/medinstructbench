@@ -1,0 +1,32 @@
+{
+  "sample_id": 1278,
+  "question": "How to treat neck pain by performing levator scapulae stretches?",
+  "video_id": "2NOsE-VPpkE",
+  "segment_start": "03:30",
+  "segment_end": "04:35",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the hand of the arm on the painful side up on your shoulder.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "04:00"
+    },
+    {
+      "step_caption": "Place your other hand on the back of your head.",
+      "step_caption_start": "04:00",
+      "step_caption_end": "04:06"
+    },
+    {
+      "step_caption": "Pull your head down toward the opposite knee at about a 45-degree angle and hold for 30 seconds, 3 times.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:33"
+    },
+    {
+      "step_caption": "Repeat the stretch on the other side.",
+      "step_caption_start": "04:33",
+      "step_caption_end": "04:35"
+    }
+  ],
+  "video_length": 295
+}

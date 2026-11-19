@@ -1,0 +1,20 @@
+{
+  "sample_id": 227,
+  "video_id": "b6G88qVl3m8",
+  "question": "how to distinguish between long and short lines?",
+  "segment_start": "02:22",
+  "segment_end": "02:40",
+  "steps_list": [
+    {
+      "step_caption": "Observe the sizes of the lines.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Identify the long bold lines.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:40"
+    }
+  ],
+  "video_length": 338
+}

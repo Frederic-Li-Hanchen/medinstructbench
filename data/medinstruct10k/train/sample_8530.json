@@ -1,0 +1,25 @@
+{
+  "sample_id": 8530,
+  "video_id": "sxHnoJP4t7I",
+  "question": "how to place a contact lens in a child's eye",
+  "segment_start": "04:26",
+  "segment_end": "04:52",
+  "steps_list": [
+    {
+      "step_caption": "Open the child's eyelids",
+      "step_caption_start": "04:26",
+      "step_caption_end": "04:33"
+    },
+    {
+      "step_caption": "Place the contact lens on the child's eye",
+      "step_caption_start": "04:33",
+      "step_caption_end": "04:40"
+    },
+    {
+      "step_caption": "Slide the contact lens up to place it correctly",
+      "step_caption_start": "04:40",
+      "step_caption_end": "04:52"
+    }
+  ],
+  "video_length": 373
+}

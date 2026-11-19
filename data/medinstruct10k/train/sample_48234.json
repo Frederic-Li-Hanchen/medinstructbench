@@ -1,0 +1,35 @@
+{
+  "sample_id": 48234,
+  "video_id": "VQJQ7Dx0K48",
+  "question": "how to flush the feeding tube with water?",
+  "segment_start": "06:34",
+  "segment_end": "11:46",
+  "steps_list": [
+    {
+      "step_caption": "Flush the feeding tube with 30 milliliters of water.",
+      "step_caption_start": "06:34",
+      "step_caption_end": "07:26"
+    },
+    {
+      "step_caption": "Start the feeding by connecting the feeding set and opening the clamps.",
+      "step_caption_start": "07:26",
+      "step_caption_end": "08:39"
+    },
+    {
+      "step_caption": "Stop the feeding by closing the clamps and disconnecting the feeding set.",
+      "step_caption_start": "08:39",
+      "step_caption_end": "09:14"
+    },
+    {
+      "step_caption": "Flush the feeding tube with another 30 milliliters of water after the feeding is complete.",
+      "step_caption_start": "09:14",
+      "step_caption_end": "10:33"
+    },
+    {
+      "step_caption": "Clean the feeding bag and tubing by rinsing them with water.",
+      "step_caption_start": "10:33",
+      "step_caption_end": "11:46"
+    }
+  ],
+  "video_length": 779
+}

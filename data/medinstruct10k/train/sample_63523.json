@@ -1,0 +1,30 @@
+{
+  "sample_id": 63523,
+  "video_id": "XfWBKEETjdo",
+  "question": "how to adjust the hinge tension of a physical therapy goniometer",
+  "segment_start": "04:41",
+  "segment_end": "05:25",
+  "steps_list": [
+    {
+      "step_caption": "Place the goniometer hinge on a piece of steel and tap it with a hammer.",
+      "step_caption_start": "04:41",
+      "step_caption_end": "04:48"
+    },
+    {
+      "step_caption": "Check the tension by moving the goniometer arms.",
+      "step_caption_start": "04:48",
+      "step_caption_end": "04:53"
+    },
+    {
+      "step_caption": "Avoid tapping too hard to ensure the arms can still move easily.",
+      "step_caption_start": "04:53",
+      "step_caption_end": "05:01"
+    },
+    {
+      "step_caption": "Give the hinge one small tap at a time until the desired tension is reached.",
+      "step_caption_start": "05:01",
+      "step_caption_end": "05:25"
+    }
+  ],
+  "video_length": 325
+}

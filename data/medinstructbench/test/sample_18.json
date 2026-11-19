@@ -1,0 +1,52 @@
+{
+  "sample_id": 18,
+  "question": "How to transfer the injured person using log roll techniques on to a spine board?",
+  "video_id": "tR4O9pvnFuw",
+  "segment_start": "08:07",
+  "segment_end": "09:02",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Designate the first medical responder on scene as the leader who issues all commands.",
+      "step_caption_start": "08:07",
+      "step_caption_end": "08:15"
+    },
+    {
+      "step_caption": "Have the leader take control of the injured person's head, holding it firmly with both hands to prevent any motion.",
+      "step_caption_start": "08:15",
+      "step_caption_end": "08:25"
+    },
+    {
+      "step_caption": "Position the other rescuers on one side of the injured person at the chest, pelvis and legs.",
+      "step_caption_start": "08:25",
+      "step_caption_end": "08:34"
+    },
+    {
+      "step_caption": "Place the spine board along the other side of the injured person as close as possible.",
+      "step_caption_start": "08:34",
+      "step_caption_end": "08:41"
+    },
+    {
+      "step_caption": "Direct the rescuers to reach across the injured person and grasp the upper arm and shoulder, pelvis and leg.",
+      "step_caption_start": "08:41",
+      "step_caption_end": "08:50"
+    },
+    {
+      "step_caption": "On the leader's count of three, log roll the injured person onto their side toward the rescuers.",
+      "step_caption_start": "08:50",
+      "step_caption_end": "08:52"
+    },
+    {
+      "step_caption": "Slide the spine board in against the injured person's back.",
+      "step_caption_start": "08:52",
+      "step_caption_end": "08:55"
+    },
+    {
+      "step_caption": "On a second count of three, roll the injured person down onto the spine board.",
+      "step_caption_start": "08:55",
+      "step_caption_end": "09:02"
+    }
+  ],
+  "video_length": 742
+}

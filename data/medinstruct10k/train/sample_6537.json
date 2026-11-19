@@ -1,0 +1,30 @@
+{
+  "sample_id": 6537,
+  "video_id": "trSC2L3PGKo",
+  "question": "how to prepare and use plantain for a toothache?",
+  "segment_start": "00:48",
+  "segment_end": "02:55",
+  "steps_list": [
+    {
+      "step_caption": "Gather the plantain.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Remove the grass and old leaves from the gathered plantain.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Wash the plantain and put a wire through them to dry them.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Chew up a piece of the plantain and place it on your tooth.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:55"
+    }
+  ],
+  "video_length": 173
+}

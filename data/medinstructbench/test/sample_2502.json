@@ -1,0 +1,47 @@
+{
+  "sample_id": 2502,
+  "question": "How to treat uneven shoulders with a resistance tube?",
+  "video_id": "yL7hpJU50qc",
+  "segment_start": "05:13",
+  "segment_end": "05:55",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get a theratubing or other stretch tubing.",
+      "step_caption_start": "05:13",
+      "step_caption_end": "05:23"
+    },
+    {
+      "step_caption": "Anchor the tubing to a door.",
+      "step_caption_start": "05:23",
+      "step_caption_end": "05:29"
+    },
+    {
+      "step_caption": "Pull the handles back while squeezing the shoulder blades together.",
+      "step_caption_start": "05:29",
+      "step_caption_end": "05:37"
+    },
+    {
+      "step_caption": "Pull the tubing back with the arms raised high.",
+      "step_caption_start": "05:37",
+      "step_caption_end": "05:41"
+    },
+    {
+      "step_caption": "Pull the tubing back with the arms held low.",
+      "step_caption_start": "05:41",
+      "step_caption_end": "05:42"
+    },
+    {
+      "step_caption": "Pull the tubing back with your arms straight down by your sides.",
+      "step_caption_start": "05:42",
+      "step_caption_end": "05:47"
+    },
+    {
+      "step_caption": "Pull the tubing down low once more.",
+      "step_caption_start": "05:47",
+      "step_caption_end": "05:55"
+    }
+  ],
+  "video_length": 380
+}

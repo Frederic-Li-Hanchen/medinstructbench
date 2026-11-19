@@ -1,0 +1,35 @@
+{
+  "sample_id": 63638,
+  "video_id": "WlgreyBTsTY",
+  "question": "how to prepare instruments for sterilization in the autoclave?",
+  "segment_start": "00:33",
+  "segment_end": "02:44",
+  "steps_list": [
+    {
+      "step_caption": "Make the cleaning solution using multi-enzymatic cleaner.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Scrub each instrument thoroughly with a brush.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Dry the instruments, package them in a sterilization pouch, seal it, and initial the pouch.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Check the steam indicator on the back of the sterilization pouch.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Place the pouch in the autoclave, fill the autoclave with water, and start the cycle.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:44"
+    }
+  ],
+  "video_length": 195
+}

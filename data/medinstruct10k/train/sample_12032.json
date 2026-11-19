@@ -1,0 +1,20 @@
+{
+  "sample_id": 12032,
+  "video_id": "09IzljIcL74",
+  "question": "how to treat someone who is unconscious?",
+  "segment_start": "01:42",
+  "segment_end": "01:50",
+  "steps_list": [
+    {
+      "step_caption": "Assess if the person is unconscious, unresponsive, and not breathing normally.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Begin chest compressions and instruct someone to get an AED.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:50"
+    }
+  ],
+  "video_length": 329
+}

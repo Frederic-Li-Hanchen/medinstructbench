@@ -1,0 +1,52 @@
+{
+  "sample_id": 2402,
+  "question": "How to perform straight leg raises for pain relief from bone-on-bone arthritis?",
+  "video_id": "atsK-VOq7Qo",
+  "segment_start": "04:57",
+  "segment_end": "07:03",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back on a table, bed or the floor to begin straight leg raises.",
+      "step_caption_start": "04:57",
+      "step_caption_end": "05:09"
+    },
+    {
+      "step_caption": "Bend the opposite knee with that foot flat on the surface.",
+      "step_caption_start": "05:09",
+      "step_caption_end": "05:20"
+    },
+    {
+      "step_caption": "Raise the straight leg with toes pointing up, hold for a count of ten, then lower it.",
+      "step_caption_start": "05:20",
+      "step_caption_end": "05:44"
+    },
+    {
+      "step_caption": "Roll onto your side.",
+      "step_caption_start": "05:44",
+      "step_caption_end": "05:49"
+    },
+    {
+      "step_caption": "Lift the straight top leg up to the side and lower it, keeping the bottom leg bent for stability.",
+      "step_caption_start": "05:49",
+      "step_caption_end": "06:13"
+    },
+    {
+      "step_caption": "Roll onto your stomach, resting on your elbows if comfortable.",
+      "step_caption_start": "06:13",
+      "step_caption_end": "06:16"
+    },
+    {
+      "step_caption": "Raise the straight leg backward while lying prone, hold, and lower it, keeping the knee straight.",
+      "step_caption_start": "06:16",
+      "step_caption_end": "06:41"
+    },
+    {
+      "step_caption": "Repeat the exercises on both legs for about ten repetitions each, adding Velcro ankle weights as you get stronger.",
+      "step_caption_start": "06:41",
+      "step_caption_end": "07:03"
+    }
+  ],
+  "video_length": 432
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 64205,
+  "video_id": "SliQWGrBPkE",
+  "question": "how to hook up a nebulizer to a CPAP machine",
+  "segment_start": "00:00",
+  "segment_end": "01:21",
+  "steps_list": [
+    {
+      "step_caption": "Gather a regular nebulizer kit and assemble it.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Disconnect the CPAP mask below the PEEP valve and insert the nebulizer inline.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Turn on the oxygen to the nebulizer and verify misting.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Maintain the nebulizer in a straight position parallel to the floor.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Route the oxygen tubing behind the patient's head.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:21"
+    }
+  ],
+  "video_length": 248
+}

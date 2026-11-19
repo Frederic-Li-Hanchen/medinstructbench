@@ -1,0 +1,30 @@
+{
+  "sample_id": 27763,
+  "video_id": "OaSovqEimyA",
+  "question": "how to perform chest compressions if there is no pulse?",
+  "segment_start": "05:24",
+  "segment_end": "06:25",
+  "steps_list": [
+    {
+      "step_caption": "Call 911 and check for a pulse.",
+      "step_caption_start": "05:24",
+      "step_caption_end": "05:38"
+    },
+    {
+      "step_caption": "Give thirty chest compressions.",
+      "step_caption_start": "05:38",
+      "step_caption_end": "05:53"
+    },
+    {
+      "step_caption": "Give two rescue breaths.",
+      "step_caption_start": "05:53",
+      "step_caption_end": "06:05"
+    },
+    {
+      "step_caption": "Continue with thirty more chest compressions and repeat the cycle.",
+      "step_caption_start": "06:05",
+      "step_caption_end": "06:25"
+    }
+  ],
+  "video_length": 390
+}

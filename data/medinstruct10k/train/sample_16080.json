@@ -1,0 +1,25 @@
+{
+  "sample_id": 16080,
+  "video_id": "1ppBZq2K4CI",
+  "question": "how to measure thumb range of motion using a goniometer?",
+  "segment_start": "01:13",
+  "segment_end": "01:56",
+  "steps_list": [
+    {
+      "step_caption": "Hold the goniometer parallel to the metacarpal and line the fulcrum up at the joint.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Bend the thumb into flexion and read the measurement on the goniometer.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Reposition the goniometer to measure the thumb's extension.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:56"
+    }
+  ],
+  "video_length": 136
+}

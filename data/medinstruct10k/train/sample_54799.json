@@ -1,0 +1,30 @@
+{
+  "sample_id": 54799,
+  "video_id": "d4OiGdVJPBs",
+  "question": "how to use a universal arm sling?",
+  "segment_start": "00:05",
+  "segment_end": "01:12",
+  "steps_list": [
+    {
+      "step_caption": "Unfasten the strap of the arm sling",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Fasten the velcro loop to the arm sling",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Wear the arm sling loop over the neck",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Place your arm inside the arm sling loop",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:12"
+    }
+  ],
+  "video_length": 79
+}

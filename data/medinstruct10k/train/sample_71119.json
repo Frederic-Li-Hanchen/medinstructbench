@@ -1,0 +1,40 @@
+{
+  "sample_id": 71119,
+  "video_id": "IO_HPrGXQB4",
+  "question": "how to inject a filler in the tear trough area of the face?",
+  "segment_start": "00:06",
+  "segment_end": "03:05",
+  "steps_list": [
+    {
+      "step_caption": "Assess the tear trough area for excess skin laxity and edema.",
+      "step_caption_start": "00:06",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Apply a topical anesthetic to the injection site.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Inject the filler deep into the tear trough area while guarding the orbital rim.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Inject the contralateral tear trough area, taking care to avoid the infraorbital canal and angular arteries.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Inject the palpable malar groove to address lateral volume loss.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:49"
+    },
+    {
+      "step_caption": "Gently massage the treated area and apply ice.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "03:05"
+    }
+  ],
+  "video_length": 201
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 30898,
+  "video_id": "62ONh0hzTEI",
+  "question": "how to use different types of surgical clamps and needle holders?",
+  "segment_start": "02:16",
+  "segment_end": "04:30",
+  "steps_list": [
+    {
+      "step_caption": "Grasp fine tissue using the Allis clamp.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Handle tubular structures without crushing them using the Babcock clamp.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Secure surgical needles using Hegar needle holders.",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:23"
+    },
+    {
+      "step_caption": "Identify the curved Heaney needle holder.",
+      "step_caption_start": "04:23",
+      "step_caption_end": "04:30"
+    }
+  ],
+  "video_length": 1386
+}

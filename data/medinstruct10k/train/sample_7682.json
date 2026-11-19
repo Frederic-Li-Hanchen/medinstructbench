@@ -1,0 +1,25 @@
+{
+  "sample_id": 7682,
+  "video_id": "ETC0b1a2tFc",
+  "question": "how to identify epidural hematoma?",
+  "segment_start": "00:14",
+  "segment_end": "00:40",
+  "steps_list": [
+    {
+      "step_caption": "Look for T1, T2, and STIR hyperintense collections.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Look for contact, displacement, and mild deformation of the spinal cord.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Look for smaller ventral epidural hematomas.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:40"
+    }
+  ],
+  "video_length": 75
+}

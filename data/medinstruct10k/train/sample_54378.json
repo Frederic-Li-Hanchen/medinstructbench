@@ -1,0 +1,20 @@
+{
+  "sample_id": 54378,
+  "video_id": "elGPkPwXYLs",
+  "question": "how to walk with the crutches?",
+  "segment_start": "00:43",
+  "segment_end": "02:16",
+  "steps_list": [
+    {
+      "step_caption": "Walk on a flat surface.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Go up the stairs with crutches.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "02:16"
+    }
+  ],
+  "video_length": 354
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 59522,
+  "video_id": "Di8lzf6CrNQ",
+  "question": "how to prepare kinesiology tape?",
+  "segment_start": "00:00",
+  "segment_end": "03:47",
+  "steps_list": [
+    {
+      "step_caption": "Cut an I strip to size and round the corners",
+      "step_caption_start": "00:00",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Cut a smaller I strip and round the corners",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Cut a Y strip by splitting it down the center and rounding the ends",
+      "step_caption_start": "01:46",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Cut a fan strip by making multiple cuts down the tape",
+      "step_caption_start": "02:42",
+      "step_caption_end": "03:47"
+    }
+  ],
+  "video_length": 228
+}

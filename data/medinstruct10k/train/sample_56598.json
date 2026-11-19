@@ -1,0 +1,30 @@
+{
+  "sample_id": 56598,
+  "video_id": "HcC37Fc442o",
+  "question": "how to apply an eye patch?",
+  "segment_start": "00:31",
+  "segment_end": "02:18",
+  "steps_list": [
+    {
+      "step_caption": "Remove the two sterile eye pads from their package.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Have the patient close their eyes and place the eye pads down over the eye.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Apply tape in a diagonal fashion across the eyebrow and down across the cheek.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Apply several other pieces of tape in the shape of an ellipse or football.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "02:18"
+    }
+  ],
+  "video_length": 148
+}

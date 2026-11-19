@@ -1,0 +1,20 @@
+{
+  "sample_id": 45059,
+  "video_id": "v2mY1h0BdTw",
+  "question": "how to treat a third-degree burn?",
+  "segment_start": "01:23",
+  "segment_end": "01:59",
+  "steps_list": [
+    {
+      "step_caption": "Remove any jewelry from the affected arm and cut around any clothing stuck to the burn.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Run the burn under running tap water for at least 10 minutes.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:59"
+    }
+  ],
+  "video_length": 646
+}

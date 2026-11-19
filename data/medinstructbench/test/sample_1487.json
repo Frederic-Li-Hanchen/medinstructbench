@@ -1,0 +1,47 @@
+{
+  "sample_id": 1487,
+  "question": "How to use a foam roller to improve blood flow in the legs?",
+  "video_id": "SWvj8N96rLs",
+  "segment_start": "05:48",
+  "segment_end": "07:34",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Climb onto the table on hands and knees and set the foam roller down.",
+      "step_caption_start": "05:48",
+      "step_caption_end": "05:51"
+    },
+    {
+      "step_caption": "Sit with the foam roller under the ankles and roll the calves, working upward.",
+      "step_caption_start": "05:51",
+      "step_caption_end": "06:10"
+    },
+    {
+      "step_caption": "Cross one leg over the other to roll one calf more aggressively.",
+      "step_caption_start": "06:10",
+      "step_caption_end": "06:20"
+    },
+    {
+      "step_caption": "Move the roller up under the thighs and roll the hamstrings one leg at a time with the legs crossed.",
+      "step_caption_start": "06:20",
+      "step_caption_end": "06:47"
+    },
+    {
+      "step_caption": "Turn face down on the forearms with the foam roller under the front of the thighs and roll the quadriceps.",
+      "step_caption_start": "06:47",
+      "step_caption_end": "06:57"
+    },
+    {
+      "step_caption": "Shift the roller toward the outer thigh to roll the IT band.",
+      "step_caption_start": "06:57",
+      "step_caption_end": "07:00"
+    },
+    {
+      "step_caption": "Kneel with the roller under one shin and roll the anterior tibialis, just to the side of the shin bone.",
+      "step_caption_start": "07:00",
+      "step_caption_end": "07:34"
+    }
+  ],
+  "video_length": 791
+}

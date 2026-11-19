@@ -1,0 +1,20 @@
+{
+  "sample_id": 69607,
+  "video_id": "meGt1WF_W1I",
+  "question": "how to perform mouth-to-mouth cpr?",
+  "segment_start": "01:20",
+  "segment_end": "02:31",
+  "steps_list": [
+    {
+      "step_caption": "Open the victim's airway by placing one hand on their forehead and your fingers on the bony part of their chin, then gently tilting their head back.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Hold the airway open, pinch their nose shut, seal your mouth around theirs, and give two one-second breaths while watching the chest rise.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:31"
+    }
+  ],
+  "video_length": 436
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 7088,
+  "video_id": "VbuhUXLrCx8",
+  "question": "how to use a nebulizer machine",
+  "segment_start": "03:57",
+  "segment_end": "04:46",
+  "steps_list": [
+    {
+      "step_caption": "Inhale vaporized medicine from the mouthpiece",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:20"
+    },
+    {
+      "step_caption": "Shake the nebulizer cup to get all the medication",
+      "step_caption_start": "04:20",
+      "step_caption_end": "04:29"
+    },
+    {
+      "step_caption": "Place the nebulizer cup back onto the holder",
+      "step_caption_start": "04:29",
+      "step_caption_end": "04:33"
+    },
+    {
+      "step_caption": "Wash all the pieces with soapy water and allow them to dry",
+      "step_caption_start": "04:33",
+      "step_caption_end": "04:46"
+    }
+  ],
+  "video_length": 336
+}

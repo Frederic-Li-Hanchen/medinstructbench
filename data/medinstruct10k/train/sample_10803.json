@@ -1,0 +1,20 @@
+{
+  "sample_id": 10803,
+  "video_id": "jFYmnUDRj2E",
+  "question": "how to hydrate a reusable ice pack?",
+  "segment_start": "03:21",
+  "segment_end": "03:33",
+  "steps_list": [
+    {
+      "step_caption": "Scrunch ice pack in water",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Remove ice pack from water",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:33"
+    }
+  ],
+  "video_length": 485
+}

@@ -1,0 +1,45 @@
+{
+  "sample_id": 71648,
+  "video_id": "nJ5IsNETswA",
+  "question": "how to measure the pulse?",
+  "segment_start": "00:40",
+  "segment_end": "01:58",
+  "steps_list": [
+    {
+      "step_caption": "Locate the radial pulse on the wrist",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Locate the brachial pulse on the arm",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Locate the carotid pulse on the neck",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Locate the femoral pulse on the leg",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Locate the popliteal pulse behind the knee",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Locate the pedal pulse on the top of the foot",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Apply slight pressure to feel for a pulse",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:58"
+    }
+  ],
+  "video_length": 155
+}

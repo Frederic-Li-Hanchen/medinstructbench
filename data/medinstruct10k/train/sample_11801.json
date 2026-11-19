@@ -1,0 +1,20 @@
+{
+  "sample_id": 11801,
+  "video_id": "pckAUFifflI",
+  "question": "how to remove clothing from chest to expose bare skin?",
+  "segment_start": "00:59",
+  "segment_end": "01:18",
+  "steps_list": [
+    {
+      "step_caption": "Remove clothing from patient's chest to expose bare skin.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Pull green tab to remove pads.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:18"
+    }
+  ],
+  "video_length": 148
+}

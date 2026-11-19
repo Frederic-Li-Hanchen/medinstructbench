@@ -1,0 +1,30 @@
+{
+  "sample_id": 164,
+  "video_id": "WGuemnwhcK8",
+  "question": "how to use the connected balance?",
+  "segment_start": "00:06",
+  "segment_end": "00:49",
+  "steps_list": [
+    {
+      "step_caption": "Place the scale on the floor and use the provided carpet feet if needed.",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Step onto the scale and adjust your position until the position control arrows disappear.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Select your user profile by leaning left or right until validated.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "View your results which are automatically uploaded to the app.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:49"
+    }
+  ],
+  "video_length": 86
+}

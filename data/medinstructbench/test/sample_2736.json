@@ -1,0 +1,22 @@
+{
+  "sample_id": 2736,
+  "question": "How to bend the fingers at the knuckles to strengthen the fingers after an injury, stroke, cast removal, etc.?",
+  "video_id": "VykLxY9mzug",
+  "segment_start": "04:01",
+  "segment_end": "04:25",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Bend only the PIP (middle) joints of the fingers while keeping the knuckles straight, repeating the motion.",
+      "step_caption_start": "04:01",
+      "step_caption_end": "04:20"
+    },
+    {
+      "step_caption": "Hold one finger joint steady with the other hand while working on bending the next joint.",
+      "step_caption_start": "04:20",
+      "step_caption_end": "04:25"
+    }
+  ],
+  "video_length": 741
+}

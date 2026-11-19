@@ -1,0 +1,30 @@
+{
+  "sample_id": 58992,
+  "video_id": "p88706wcWtk",
+  "question": "how to make a home remedy for a toothache",
+  "segment_start": "00:08",
+  "segment_end": "01:54",
+  "steps_list": [
+    {
+      "step_caption": "Pour whole cloves into a mortar.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Crush the cloves with a pestle.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Measure out 1/4 cup of the crushed cloves.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Pour the measured cloves into a glass jar.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:54"
+    }
+  ],
+  "video_length": 345
+}

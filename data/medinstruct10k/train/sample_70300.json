@@ -1,0 +1,30 @@
+{
+  "sample_id": 70300,
+  "video_id": "d-UxYNxhJuM",
+  "question": "how to remove a tourniquet from a wound?",
+  "segment_start": "18:48",
+  "segment_end": "19:48",
+  "steps_list": [
+    {
+      "step_caption": "Place a pressure dressing over the wound.",
+      "step_caption_start": "18:48",
+      "step_caption_end": "19:08"
+    },
+    {
+      "step_caption": "Gradually loosen the tourniquet.",
+      "step_caption_start": "19:08",
+      "step_caption_end": "19:13"
+    },
+    {
+      "step_caption": "Retighten the tourniquet if bleeding occurs.",
+      "step_caption_start": "19:13",
+      "step_caption_end": "19:19"
+    },
+    {
+      "step_caption": "Leave the tourniquet loosely in place in case bleeding recurs.",
+      "step_caption_start": "19:19",
+      "step_caption_end": "19:48"
+    }
+  ],
+  "video_length": 1687
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 64913,
+  "video_id": "VNDepVGf7Ak",
+  "question": "how to apply kinesiology tape to the knee?",
+  "segment_start": "00:33",
+  "segment_end": "02:45",
+  "steps_list": [
+    {
+      "step_caption": "Tear off the first part of the backing of a large strip of kinesiology tape.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Apply the first square of tape to the side of the calf with no stretch.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Remove the backing and apply the rest of the tape around the knee with 10% stretch.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Tear the backing of a small strip of tape in half and apply the tape across the area of pain.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Tear the backing of another small strip of tape in half and apply the tape across the area of pain to form a cross.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:45"
+    }
+  ],
+  "video_length": 165
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 68950,
+  "video_id": "KeCLig08LEk",
+  "question": "how to clean and disinfect medical equipment?",
+  "segment_start": "05:02",
+  "segment_end": "05:34",
+  "steps_list": [
+    {
+      "step_caption": "Wash nebulizer parts in warm soapy water.",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:10"
+    },
+    {
+      "step_caption": "Rinse the parts thoroughly in clean water.",
+      "step_caption_start": "05:10",
+      "step_caption_end": "05:18"
+    },
+    {
+      "step_caption": "Allow the parts to air dry on a clean towel.",
+      "step_caption_start": "05:18",
+      "step_caption_end": "05:22"
+    },
+    {
+      "step_caption": "Disinfect the nebulizer parts weekly, avoiding the tubing.",
+      "step_caption_start": "05:22",
+      "step_caption_end": "05:34"
+    }
+  ],
+  "video_length": 373
+}

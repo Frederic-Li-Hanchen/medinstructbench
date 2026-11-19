@@ -1,0 +1,35 @@
+{
+  "sample_id": 70240,
+  "video_id": "P7MzuOsW-Kk",
+  "question": "how to clean a thermometer and measure a radial pulse",
+  "segment_start": "01:43",
+  "segment_end": "02:30",
+  "steps_list": [
+    {
+      "step_caption": "Clean the thermometer with an alcohol-soaked cotton ball from the bulb towards the tip.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Check the thermometer to ensure it reads 35.5 degrees Celsius or 96 degrees Fahrenheit.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Adjust the client's sleeve and pat the axillary skin dry if necessary.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Palpate the radial artery on the lateral flexor surface of the wrist.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Count the radial pulse for one minute and the respirations for another minute.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:30"
+    }
+  ],
+  "video_length": 316
+}

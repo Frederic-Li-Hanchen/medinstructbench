@@ -1,0 +1,27 @@
+{
+  "sample_id": 288,
+  "question": "How to put the ball on the back?",
+  "video_id": "4HWQvO2lLlA",
+  "segment_start": "09:09",
+  "segment_end": "09:37",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Locate the target area on the muscle between the scapula and the spine, where the ribs connect to the vertebrae.",
+      "step_caption_start": "09:09",
+      "step_caption_end": "09:20"
+    },
+    {
+      "step_caption": "Place the ball on the back beside the spine at shoulder-blade level to start.",
+      "step_caption_start": "09:20",
+      "step_caption_end": "09:25"
+    },
+    {
+      "step_caption": "Roll the ball up and down beside the spine at high, middle and low positions.",
+      "step_caption_start": "09:25",
+      "step_caption_end": "09:37"
+    }
+  ],
+  "video_length": 831
+}

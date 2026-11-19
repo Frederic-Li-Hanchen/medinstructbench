@@ -1,0 +1,30 @@
+{
+  "sample_id": 63150,
+  "video_id": "70yxJHUbwHA",
+  "question": "how to wear a night guard?",
+  "segment_start": "00:15",
+  "segment_end": "01:27",
+  "steps_list": [
+    {
+      "step_caption": "Position the night guard over your lower dental arch.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Apply downward pressure to securely seat the night guard on the lower teeth.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Position the night guard on your upper dental arch and bite down to ensure correct placement.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Apply firm pressure to fully seat the night guard and prevent temporomandibular joint (TMJ) discomfort.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:27"
+    }
+  ],
+  "video_length": 89
+}

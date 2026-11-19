@@ -1,0 +1,52 @@
+{
+  "sample_id": 708,
+  "question": "How to use a defibrillator in an unconscious person?",
+  "video_id": "CcxEh0gYYeU",
+  "segment_start": "01:26",
+  "segment_end": "02:14",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Switch on the defibrillator and follow its instructions.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Take the electrode pads out of their packaging.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Peel the protective film off the electrode pads.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Place the first electrode on the upper right chest as shown in the diagram.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Place the second electrode on the lower left side of the chest.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Plug the electrode cable into the defibrillator connector.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Make sure nobody touches the casualty while the defibrillator analyzes the heart rhythm.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Follow the device's prompts to deliver a shock or continue chest compressions.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:14"
+    }
+  ],
+  "video_length": 182
+}

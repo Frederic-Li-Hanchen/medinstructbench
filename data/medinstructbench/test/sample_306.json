@@ -1,0 +1,47 @@
+{
+  "sample_id": 306,
+  "question": "What is the first aid for a broken arm?",
+  "video_id": "B5efga4xygE",
+  "segment_start": "00:25",
+  "segment_end": "01:10",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Keep the injured arm still without bending or extending it.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Use the victim's upper garment to hold the injured arm securely in place.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Secure the injured arm in place with a scarf.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Call the emergency services or a doctor and follow their instructions.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Carefully remove any jewelry from the affected limb.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Tie the scarf sling behind the victim's neck.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Do not give the victim anything to eat or drink.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:10"
+    }
+  ],
+  "video_length": 88
+}

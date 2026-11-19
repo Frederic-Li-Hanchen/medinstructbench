@@ -1,0 +1,52 @@
+{
+  "sample_id": 2454,
+  "question": "How to control the swelling and inflammation from an ankle sprain?",
+  "video_id": "Ehan_VI7p4c",
+  "segment_start": "03:32",
+  "segment_end": "05:14",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Rest the sprained ankle and avoid any activity that causes pain.",
+      "step_caption_start": "03:32",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Ice the ankle with an ice pack for 20 minutes on and 20 minutes off several times a day.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "03:58"
+    },
+    {
+      "step_caption": "Apply compression by sliding an ankle brace onto the foot.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:15"
+    },
+    {
+      "step_caption": "Tighten the laces on the front of the brace.",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Wrap the first brace strap down under the foot and up the side of the ankle, keeping it straight.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:35"
+    },
+    {
+      "step_caption": "Secure the end of the second strap against the side of the ankle.",
+      "step_caption_start": "04:35",
+      "step_caption_end": "04:36"
+    },
+    {
+      "step_caption": "Fasten the final strap around the front of the ankle to lock the brace in place.",
+      "step_caption_start": "04:36",
+      "step_caption_end": "05:03"
+    },
+    {
+      "step_caption": "Elevate the ankle for 20-30 minutes once or twice a day to drain swelling.",
+      "step_caption_start": "05:03",
+      "step_caption_end": "05:14"
+    }
+  ],
+  "video_length": 723
+}

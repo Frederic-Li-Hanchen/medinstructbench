@@ -1,0 +1,30 @@
+{
+  "sample_id": 23827,
+  "video_id": "hjJLjPWSY_Y",
+  "question": "how to treat a burn with an egg crack?",
+  "segment_start": "00:24",
+  "segment_end": "00:58",
+  "steps_list": [
+    {
+      "step_caption": "Crack an egg.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Separate the yolk from the egg white into a small bowl.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Dab a finger into the egg white.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Smear the egg white on the burn to relieve the pain.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:58"
+    }
+  ],
+  "video_length": 77
+}

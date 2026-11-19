@@ -1,0 +1,22 @@
+{
+  "sample_id": 2851,
+  "question": "How can I do overhead flexion stretch to help improve mobility in my shoulder?",
+  "video_id": "1PdyCdtkcGk",
+  "segment_start": "07:36",
+  "segment_end": "08:01",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Lying on your back holding the stick with both hands, raise both arms overhead as high as is pain-free, letting the unaffected arm do the lifting, and hold for 20 seconds.",
+      "step_caption_start": "07:36",
+      "step_caption_end": "07:59"
+    },
+    {
+      "step_caption": "Lower the stick back down over the chest and repeat the stretch three times.",
+      "step_caption_start": "07:59",
+      "step_caption_end": "08:01"
+    }
+  ],
+  "video_length": 824
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 71953,
+  "video_id": "uvqmDJSXMj4",
+  "question": "how to perform adult CPR?",
+  "segment_start": "00:28",
+  "segment_end": "02:16",
+  "steps_list": [
+    {
+      "step_caption": "Shout for help and open the airway",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Check for breathing for a maximum of 10 seconds",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Call for emergency help and request a defibrillator if available",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Give 30 chest compressions aiming for a rate of 100 to 120 compressions per minute",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Give two effective rescue breaths",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Continue with chest compressions until help arrives or the casualty resumes normal breathing",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:16"
+    }
+  ],
+  "video_length": 146
+}

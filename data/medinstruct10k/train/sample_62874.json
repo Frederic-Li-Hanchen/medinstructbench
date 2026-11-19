@@ -1,0 +1,30 @@
+{
+  "sample_id": 62874,
+  "video_id": "Qit70bQJHjw",
+  "question": "how to perform chest compressions on an infant during CPR",
+  "segment_start": "02:06",
+  "segment_end": "02:51",
+  "steps_list": [
+    {
+      "step_caption": "Perform chest compressions on a child using one or two hands",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Locate the nipple line on the infant and place your fingers just below it",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Use two fingers to perform chest compressions on the infant",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Tilt the infant's head back slightly and begin compressions",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:51"
+    }
+  ],
+  "video_length": 174
+}

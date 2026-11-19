@@ -1,0 +1,30 @@
+{
+  "sample_id": 57699,
+  "video_id": "L-Jg_ZyzHQE",
+  "question": "how to properly brush the teeth using a sonicare toothbrush?",
+  "segment_start": "00:24",
+  "segment_end": "02:59",
+  "steps_list": [
+    {
+      "step_caption": "Brush the outer and chewing surfaces of the lower teeth",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Brush the inner surfaces of the lower teeth",
+      "step_caption_start": "00:44",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Brush the outer and chewing surfaces of the upper teeth",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Brush the inner surfaces of the upper teeth and understand the brushing modes",
+      "step_caption_start": "01:32",
+      "step_caption_end": "02:59"
+    }
+  ],
+  "video_length": 183
+}

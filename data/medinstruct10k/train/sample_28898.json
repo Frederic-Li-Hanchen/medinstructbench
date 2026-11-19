@@ -1,0 +1,25 @@
+{
+  "sample_id": 28898,
+  "video_id": "J0A2Nz2xiCg",
+  "question": "how to remove an insect from the ear?",
+  "segment_start": "00:15",
+  "segment_end": "00:38",
+  "steps_list": [
+    {
+      "step_caption": "Insert alligator forceps into the ear canal to reach the insect.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Grasp the insect firmly with the forceps.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Gently pull the insect out of the ear.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:38"
+    }
+  ],
+  "video_length": 53
+}

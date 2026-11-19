@@ -1,0 +1,25 @@
+{
+  "sample_id": 29971,
+  "video_id": "hxQj1OD1H5k",
+  "question": "how to clean the eye with a cotton ball?",
+  "segment_start": "03:24",
+  "segment_end": "03:58",
+  "steps_list": [
+    {
+      "step_caption": "Dip a cotton ball in water.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:27"
+    },
+    {
+      "step_caption": "Gently wipe from the inside of the eye to the outside of the eye to dislodge the crust.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Use a new cotton ball or flip it over to ensure it stays clean.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "03:58"
+    }
+  ],
+  "video_length": 262
+}

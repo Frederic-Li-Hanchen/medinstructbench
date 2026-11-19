@@ -1,0 +1,27 @@
+{
+  "sample_id": 27,
+  "question": "How to walk with a cane?",
+  "video_id": "6GzDzV1wBOs",
+  "segment_start": "02:33",
+  "segment_end": "03:28",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get a cane and adjust it so the handle is at wrist level while standing tall.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Hold the cane in the hand opposite the painful hip.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Walk normally, placing the cane down as the affected leg steps forward to take weight off it.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:28"
+    }
+  ],
+  "video_length": 727
+}

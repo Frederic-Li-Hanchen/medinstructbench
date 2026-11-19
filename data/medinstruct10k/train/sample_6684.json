@@ -1,0 +1,35 @@
+{
+  "sample_id": 6684,
+  "video_id": "BE2fdYKLAXI",
+  "question": "how to make a paste from ground ivy leaves using a coffee grinder?",
+  "segment_start": "01:26",
+  "segment_end": "02:23",
+  "steps_list": [
+    {
+      "step_caption": "Wash the ground ivy leaves and pat them dry.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Chop the leaves using a knife.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Place the chopped leaves into a coffee grinder.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Grind the leaves in the coffee grinder.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Open the grinder to check the paste.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:23"
+    }
+  ],
+  "video_length": 403
+}

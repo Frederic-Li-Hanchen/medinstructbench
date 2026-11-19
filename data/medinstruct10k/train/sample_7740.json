@@ -1,0 +1,25 @@
+{
+  "sample_id": 7740,
+  "video_id": "o0OdoTk3VQU",
+  "question": "how to apply proper hand dressing over the wound?",
+  "segment_start": "00:38",
+  "segment_end": "01:49",
+  "steps_list": [
+    {
+      "step_caption": "Apply a pad over the wound.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Take another pad and apply it over the first pad.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Wrap the bandage around the hand to cover the wound completely.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:49"
+    }
+  ],
+  "video_length": 203
+}

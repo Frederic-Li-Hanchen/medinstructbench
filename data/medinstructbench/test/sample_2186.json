@@ -1,0 +1,32 @@
+{
+  "sample_id": 2186,
+  "question": "How to treat burns after the electric shock?",
+  "video_id": "Qld84UtmFpE",
+  "segment_start": "03:47",
+  "segment_end": "04:12",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Move the casualty away from the source of heat.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Cool the burn under cold running water for at least 10 minutes.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "04:03"
+    },
+    {
+      "step_caption": "Remove clothing from around the burn unless it is stuck to the skin.",
+      "step_caption_start": "04:03",
+      "step_caption_end": "04:09"
+    },
+    {
+      "step_caption": "Cover the burn with cling film or a clean plastic bag.",
+      "step_caption_start": "04:09",
+      "step_caption_end": "04:12"
+    }
+  ],
+  "video_length": 309
+}

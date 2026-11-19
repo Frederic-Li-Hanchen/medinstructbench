@@ -1,0 +1,25 @@
+{
+  "sample_id": 6949,
+  "video_id": "tuskS2Txz1k",
+  "question": "how to prepare a nebulizer for medication treatment?",
+  "segment_start": "00:43",
+  "segment_end": "01:06",
+  "steps_list": [
+    {
+      "step_caption": "Pour the medication into the nebulizer cup.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Assemble the nebulizer.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Hold the nebulizer upright to prevent spilling.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:06"
+    }
+  ],
+  "video_length": 94
+}

@@ -1,0 +1,45 @@
+{
+  "sample_id": 57750,
+  "video_id": "yvgbxMydcPA",
+  "question": "how to insert the contact lenses?",
+  "segment_start": "00:45",
+  "segment_end": "02:01",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands with a non-oily, non-scented, antiseptic soap.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Choose a well-lit, clean environment and remove the contact lens from its case.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Check that the lens is not inside out by gently bending it.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Place the contact lens on your index finger.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Look up slightly and pull your lower eyelid down with your middle finger.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Gently place the lens onto the white part of your eye, just below the colored section.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Slowly blink to allow the lens to settle into the correct position.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:01"
+    }
+  ],
+  "video_length": 484
+}

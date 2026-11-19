@@ -1,0 +1,25 @@
+{
+  "sample_id": 15990,
+  "video_id": "b79_Imrc_7M",
+  "question": "how to use the ghost feature on the rate fast going i ometer?",
+  "segment_start": "02:10",
+  "segment_end": "03:18",
+  "steps_list": [
+    {
+      "step_caption": "Touch the camera icon to turn on ghost mode.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Center the angle and touch start.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Size the angle to the terminus to get the final measurement.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:18"
+    }
+  ],
+  "video_length": 210
+}

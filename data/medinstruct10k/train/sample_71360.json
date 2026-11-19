@@ -1,0 +1,25 @@
+{
+  "sample_id": 71360,
+  "video_id": "Pd8w09Q_gtM",
+  "question": "how to identify if you have a wrist ligament tear?",
+  "segment_start": "01:05",
+  "segment_end": "02:23",
+  "steps_list": [
+    {
+      "step_caption": "Locate the scapholunate and lunotriquetral ligaments on an anatomical model of the wrist.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Identify a ligament tear on an MRI arthrogram by observing abnormal fluid leakage between the bones.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Examine a normal scapholunate ligament using an arthroscopic view.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:23"
+    }
+  ],
+  "video_length": 308
+}

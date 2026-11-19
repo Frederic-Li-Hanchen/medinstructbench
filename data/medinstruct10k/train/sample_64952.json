@@ -1,0 +1,45 @@
+{
+  "sample_id": 64952,
+  "video_id": "cHmdBMJe1Pg",
+  "question": "how to load an insulin pen?",
+  "segment_start": "00:48",
+  "segment_end": "02:53",
+  "steps_list": [
+    {
+      "step_caption": "Remove the pen cap.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Twist apart the holder from the pen body.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Put the cartridge into the holder and attach it to the pen body.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Mix cloudy insulin by rolling and tipping the pen.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Remove the seal from the needle.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Screw the needle onto the pen.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Remove the outer and inner caps from the needle.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:53"
+    }
+  ],
+  "video_length": 458
+}

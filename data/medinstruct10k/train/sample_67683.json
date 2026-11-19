@@ -1,0 +1,35 @@
+{
+  "sample_id": 67683,
+  "video_id": "rDbYYqjleO0",
+  "question": "how to perform a primary tooth extraction using local anesthesia?",
+  "segment_start": "03:26",
+  "segment_end": "07:16",
+  "steps_list": [
+    {
+      "step_caption": "Examine the tooth",
+      "step_caption_start": "03:26",
+      "step_caption_end": "04:09"
+    },
+    {
+      "step_caption": "Apply a topical anesthetic",
+      "step_caption_start": "04:09",
+      "step_caption_end": "04:19"
+    },
+    {
+      "step_caption": "Inject the local anesthetic",
+      "step_caption_start": "04:19",
+      "step_caption_end": "05:49"
+    },
+    {
+      "step_caption": "Poke the gums to ensure numbness",
+      "step_caption_start": "05:49",
+      "step_caption_end": "06:28"
+    },
+    {
+      "step_caption": "Wiggle the tooth to extract it",
+      "step_caption_start": "06:28",
+      "step_caption_end": "07:16"
+    }
+  ],
+  "video_length": 621
+}

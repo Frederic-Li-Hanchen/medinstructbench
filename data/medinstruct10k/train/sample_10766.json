@@ -1,0 +1,25 @@
+{
+  "sample_id": 10766,
+  "video_id": "du0GYBqdpiA",
+  "question": "how to organize and identify ring splints for finger joints?",
+  "segment_start": "00:59",
+  "segment_end": "01:38",
+  "steps_list": [
+    {
+      "step_caption": "Write down the initial of the finger.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Take off the splint and write down the joint initial.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Put the splint next to the corresponding initial.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:38"
+    }
+  ],
+  "video_length": 285
+}

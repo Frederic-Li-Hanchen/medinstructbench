@@ -1,0 +1,32 @@
+{
+  "sample_id": 2832,
+  "question": "How one can do swimmer exercise that helps in strengthening the spine?",
+  "video_id": "CWRWeoaqi8k",
+  "segment_start": "04:30",
+  "segment_end": "05:34",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Lie face down on your stomach with your legs straight and your arms extended overhead.",
+      "step_caption_start": "04:30",
+      "step_caption_end": "04:40"
+    },
+    {
+      "step_caption": "Lift your right arm and left leg off the floor at the same time, then lower them back down.",
+      "step_caption_start": "04:40",
+      "step_caption_end": "04:49"
+    },
+    {
+      "step_caption": "Lift your left arm and right leg off the floor.",
+      "step_caption_start": "04:49",
+      "step_caption_end": "04:53"
+    },
+    {
+      "step_caption": "Continue alternating opposite arm and leg lifts for 10-20 repetitions on each side, for 3 sets.",
+      "step_caption_start": "04:53",
+      "step_caption_end": "05:34"
+    }
+  ],
+  "video_length": 422
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 18042,
+  "video_id": "petDUyyPmA4",
+  "question": "how to wash and dry a container?",
+  "segment_start": "02:24",
+  "segment_end": "02:47",
+  "steps_list": [
+    {
+      "step_caption": "Remove all detergent agent with a thorough rinsing.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Wash and dry the container upside down to avoid water collections.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Use a soft cloth to dry all components of the container.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:47"
+    }
+  ],
+  "video_length": 167
+}

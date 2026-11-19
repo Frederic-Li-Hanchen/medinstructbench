@@ -1,0 +1,35 @@
+{
+  "sample_id": 67307,
+  "video_id": "qWdRVA6AfOs",
+  "question": "how to measure thoracic rotation using a goniometer?",
+  "segment_start": "02:28",
+  "segment_end": "03:43",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient with their arms crossed over their chest and hips firmly planted in the chair.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Instruct the patient to rotate their upper body to the side as far as possible without moving their hips.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Identify the reference lines: understand that the stationary arm aligns with the pelvis and the moving arm aligns with the acromions.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Align the goniometer axis over the center of the head, placing the stationary arm parallel to the ASIS and the moving arm parallel to the acromions.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Review the measurement setup using an actual goniometer to visualize the alignment.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:43"
+    }
+  ],
+  "video_length": 242
+}

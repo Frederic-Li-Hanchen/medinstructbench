@@ -1,0 +1,32 @@
+{
+  "sample_id": 959,
+  "question": "How to reactivate the bulb section?",
+  "video_id": "khhgqXuZk2g",
+  "segment_start": "12:30",
+  "segment_end": "13:00",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Wipe the bulb's emptying port opening with an alcohol swab.",
+      "step_caption_start": "12:30",
+      "step_caption_end": "12:42"
+    },
+    {
+      "step_caption": "Gently squeeze the bulb and flatten it as completely as possible.",
+      "step_caption_start": "12:42",
+      "step_caption_end": "12:47"
+    },
+    {
+      "step_caption": "While keeping the bulb flattened, insert the stopper fully into the emptying port.",
+      "step_caption_start": "12:47",
+      "step_caption_end": "12:53"
+    },
+    {
+      "step_caption": "Release your grip on the bulb and check that it stays flattened.",
+      "step_caption_start": "12:53",
+      "step_caption_end": "13:00"
+    }
+  ],
+  "video_length": 1011
+}

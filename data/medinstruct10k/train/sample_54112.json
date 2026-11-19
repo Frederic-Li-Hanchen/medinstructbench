@@ -1,0 +1,25 @@
+{
+  "sample_id": 54112,
+  "video_id": "PB4UNNlrh2Y",
+  "question": "how to wrap a wound with a rap?",
+  "segment_start": "01:01",
+  "segment_end": "01:53",
+  "steps_list": [
+    {
+      "step_caption": "Choose the right wrap for your needs.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Apply wrap over gauze to keep it in place.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Use rolled gauze without a gauze pad for later stages of healing.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:53"
+    }
+  ],
+  "video_length": 113
+}

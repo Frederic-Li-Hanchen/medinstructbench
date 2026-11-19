@@ -1,0 +1,42 @@
+{
+  "sample_id": 309,
+  "question": "How one can do an internal rotation stretch to fix the shoulder pain?",
+  "video_id": "FnOq_VZm-nk",
+  "segment_start": "03:12",
+  "segment_end": "04:10",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your side on the floor with the affected arm underneath, elbow bent at 90 degrees, to set up the sleeper stretch.",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Press the back of the bottom wrist gently toward the floor with the other hand and hold for 15 seconds.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Release the stretch after the first 15 seconds and take a brief rest.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:33"
+    },
+    {
+      "step_caption": "Tuck the shoulder blade down, keep the elbow at 90 degrees, and gently press the back of the wrist toward the floor for a second 15-second hold.",
+      "step_caption_start": "03:33",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Release the stretch and rest for 5 seconds.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "03:55"
+    },
+    {
+      "step_caption": "Repeat the sleeper stretch for a third and final 15-second hold, feeling the stretch in the back and top of the shoulder.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:10"
+    }
+  ],
+  "video_length": 538
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 1626,
+  "video_id": "eefLoy5EsI8",
+  "question": "how to use an applicator to apply medication cream",
+  "segment_start": "00:53",
+  "segment_end": "01:21",
+  "steps_list": [
+    {
+      "step_caption": "Pull the plunger out to the appropriate dose.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Unscrew the applicator from the tube.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Push the plunger to insert the cream.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:21"
+    }
+  ],
+  "video_length": 95
+}

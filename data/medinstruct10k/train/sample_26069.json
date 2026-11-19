@@ -1,0 +1,25 @@
+{
+  "sample_id": 26069,
+  "video_id": "FsrW5seiYG8",
+  "question": "how to check the hand grip of the crutches?",
+  "segment_start": "02:41",
+  "segment_end": "03:34",
+  "steps_list": [
+    {
+      "step_caption": "Relax the patient's arm to check if the hand grip matches up with the styloid process.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Have the patient grab onto the hand grip to see if his elbow is at a 20 to 30 degree bend.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Unscrew the bolt to change the hand grip if you have to change it.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:34"
+    }
+  ],
+  "video_length": 488
+}

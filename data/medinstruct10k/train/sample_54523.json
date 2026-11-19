@@ -1,0 +1,35 @@
+{
+  "sample_id": 54523,
+  "video_id": "r-9OxwOQX9c",
+  "question": "how to sit with a walker?",
+  "segment_start": "09:28",
+  "segment_end": "10:09",
+  "steps_list": [
+    {
+      "step_caption": "Back up to the chair.",
+      "step_caption_start": "09:28",
+      "step_caption_end": "09:34"
+    },
+    {
+      "step_caption": "Reach back for the armrests with both hands and sit down carefully.",
+      "step_caption_start": "09:34",
+      "step_caption_end": "09:39"
+    },
+    {
+      "step_caption": "Do not hold onto the walker while sitting or standing, as it may tip over.",
+      "step_caption_start": "09:39",
+      "step_caption_end": "09:47"
+    },
+    {
+      "step_caption": "To stand up, place both hands on the chair's armrests.",
+      "step_caption_start": "09:47",
+      "step_caption_end": "09:55"
+    },
+    {
+      "step_caption": "Push yourself up to a standing position before taking hold of the walker.",
+      "step_caption_start": "09:55",
+      "step_caption_end": "10:09"
+    }
+  ],
+  "video_length": 730
+}

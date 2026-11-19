@@ -1,0 +1,27 @@
+{
+  "sample_id": 2211,
+  "question": "How to treat sweating or moist feet to prevent foot blisters?",
+  "video_id": "HCfS1qQVSb4",
+  "segment_start": "07:40",
+  "segment_end": "08:17",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Wear moisture-wicking socks to control foot sweating.",
+      "step_caption_start": "07:40",
+      "step_caption_end": "07:53"
+    },
+    {
+      "step_caption": "Apply talcum powder, cornstarch, or anti-sweat powder to the feet.",
+      "step_caption_start": "07:53",
+      "step_caption_end": "08:00"
+    },
+    {
+      "step_caption": "Spray antiperspirant on the feet in the morning.",
+      "step_caption_start": "08:00",
+      "step_caption_end": "08:17"
+    }
+  ],
+  "video_length": 588
+}

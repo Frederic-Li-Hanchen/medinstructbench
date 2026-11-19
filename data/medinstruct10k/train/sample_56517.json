@@ -1,0 +1,30 @@
+{
+  "sample_id": 56517,
+  "video_id": "CskYLjHa9GQ",
+  "question": "how to make fenugreek ginger tea?",
+  "segment_start": "07:38",
+  "segment_end": "08:11",
+  "steps_list": [
+    {
+      "step_caption": "Add water and fenugreek powder in a bowl and mix.",
+      "step_caption_start": "07:38",
+      "step_caption_end": "07:48"
+    },
+    {
+      "step_caption": "Add grated ginger to it, transfer it to a pan and simmer.",
+      "step_caption_start": "07:48",
+      "step_caption_end": "07:54"
+    },
+    {
+      "step_caption": "Strain the liquid into a bowl.",
+      "step_caption_start": "07:54",
+      "step_caption_end": "07:58"
+    },
+    {
+      "step_caption": "Add lemon juice and honey, mix well, and serve.",
+      "step_caption_start": "07:58",
+      "step_caption_end": "08:11"
+    }
+  ],
+  "video_length": 794
+}

@@ -1,0 +1,67 @@
+{
+  "sample_id": 1738,
+  "question": "How can I do full back stretching exercise to relieve your whole back pain?",
+  "video_id": "Iuc35AHAw0w",
+  "segment_start": "09:05",
+  "segment_end": "10:28",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Kneel down beside a wall.",
+      "step_caption_start": "09:05",
+      "step_caption_end": "09:07"
+    },
+    {
+      "step_caption": "Bend the knee closest to the wall to 90 degrees.",
+      "step_caption_start": "09:07",
+      "step_caption_end": "09:11"
+    },
+    {
+      "step_caption": "Align the knee, hip and shoulder flush against the wall.",
+      "step_caption_start": "09:11",
+      "step_caption_end": "09:13"
+    },
+    {
+      "step_caption": "Bend the other knee to 90 degrees with a pillow or towel under it.",
+      "step_caption_start": "09:13",
+      "step_caption_end": "09:19"
+    },
+    {
+      "step_caption": "Sit upright with good posture.",
+      "step_caption_start": "09:19",
+      "step_caption_end": "09:23"
+    },
+    {
+      "step_caption": "Tuck the chin slightly.",
+      "step_caption_start": "09:23",
+      "step_caption_end": "09:25"
+    },
+    {
+      "step_caption": "Straighten both arms forward along the wall with the hands overlapping.",
+      "step_caption_start": "09:25",
+      "step_caption_end": "09:32"
+    },
+    {
+      "step_caption": "Lunge your body weight forward to stretch the hip flexors.",
+      "step_caption_start": "09:32",
+      "step_caption_end": "09:46"
+    },
+    {
+      "step_caption": "Rotate your whole body away from the wall, opening the free arm to the other side, and hold for 20 seconds.",
+      "step_caption_start": "09:46",
+      "step_caption_end": "10:13"
+    },
+    {
+      "step_caption": "Slowly return to the start position and lunge further forward on the next repetition.",
+      "step_caption_start": "10:13",
+      "step_caption_end": "10:17"
+    },
+    {
+      "step_caption": "Rotate away from the wall even further, repeating the stretch slowly for three to five repetitions.",
+      "step_caption_start": "10:17",
+      "step_caption_end": "10:28"
+    }
+  ],
+  "video_length": 643
+}

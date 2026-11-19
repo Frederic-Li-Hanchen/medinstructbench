@@ -1,0 +1,30 @@
+{
+  "sample_id": 63345,
+  "video_id": "PJyMz97hJFs",
+  "question": "how to flush your sinuses with a saline solution?",
+  "segment_start": "00:46",
+  "segment_end": "02:18",
+  "steps_list": [
+    {
+      "step_caption": "Tilt your head to the side, place the neti pot in your upper nostril, and tilt it back to allow gravity to flow the water through your nostril while keeping your mouth open.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Repeat the process on the other side.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Shake your head to get most of the water out.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Blow your nose to help the rest of everything come out.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:18"
+    }
+  ],
+  "video_length": 138
+}

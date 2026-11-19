@@ -1,0 +1,35 @@
+{
+  "sample_id": 60329,
+  "video_id": "zAouN81I09E",
+  "question": "how to perform two rescuer cpr?",
+  "segment_start": "00:26",
+  "segment_end": "01:29",
+  "steps_list": [
+    {
+      "step_caption": "Second rescuer retrieve the AED and prepare it for use",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Deliver chest compressions counting outloud",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Second rescuer apply the AED pads",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "After 30 chest compressions, open airway and give two rescue breaths",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Switch positions every 5 cycles",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:29"
+    }
+  ],
+  "video_length": 147
+}

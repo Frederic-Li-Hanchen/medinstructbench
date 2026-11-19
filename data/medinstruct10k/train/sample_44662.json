@@ -1,0 +1,25 @@
+{
+  "sample_id": 44662,
+  "video_id": "JIrJGjxh2VY",
+  "question": "how to adjust the crutches?",
+  "segment_start": "02:56",
+  "segment_end": "05:17",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the leg length of the crutch to the correct height.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "04:21"
+    },
+    {
+      "step_caption": "Tighten the collar on the crutch leg to secure the height.",
+      "step_caption_start": "04:21",
+      "step_caption_end": "04:36"
+    },
+    {
+      "step_caption": "Adjust the cuff height of the crutch and tighten the collar.",
+      "step_caption_start": "04:36",
+      "step_caption_end": "05:17"
+    }
+  ],
+  "video_length": 903
+}

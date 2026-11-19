@@ -1,0 +1,35 @@
+{
+  "sample_id": 3705,
+  "video_id": "Y9TpdNMlx8E",
+  "question": "how to clean the contact lens properly?",
+  "segment_start": "00:21",
+  "segment_end": "01:59",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands thoroughly with soap and water before handling contact lenses.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Place the contact lens in the palm of your hand, apply contact lens solution, and gently rub both sides.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Place the contact lens in its case, fill the case with solution until the lens is completely submerged, and screw the cap on securely.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Keep the contact lens case upright and avoid turning it upside down or on its side.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Allow the contact lens to soak in the solution overnight or for the recommended amount of time.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:59"
+    }
+  ],
+  "video_length": 119
+}

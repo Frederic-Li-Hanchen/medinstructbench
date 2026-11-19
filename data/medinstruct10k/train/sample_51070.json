@@ -1,0 +1,25 @@
+{
+  "sample_id": 51070,
+  "video_id": "v1ZygBXcgr8",
+  "question": "how to cure a sore throat with cloves?",
+  "segment_start": "04:29",
+  "segment_end": "05:04",
+  "steps_list": [
+    {
+      "step_caption": "Open a small bottle.",
+      "step_caption_start": "04:29",
+      "step_caption_end": "04:42"
+    },
+    {
+      "step_caption": "Place cloves in the bottle.",
+      "step_caption_start": "04:42",
+      "step_caption_end": "04:56"
+    },
+    {
+      "step_caption": "Take olive oil to pour into the bottle.",
+      "step_caption_start": "04:56",
+      "step_caption_end": "05:04"
+    }
+  ],
+  "video_length": 841
+}

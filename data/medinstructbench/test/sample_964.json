@@ -1,0 +1,27 @@
+{
+  "sample_id": 964,
+  "question": "How to rest thumbs on the face?",
+  "video_id": "2J8Ue5i5wDI",
+  "segment_start": "00:36",
+  "segment_end": "00:58",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Rest your head on your thumbs at the sensitive spots where the eyes meet the nose.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Let your head rest and move your thumbs in small circles back and forth.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Slowly move your thumbs outward along the brow, focusing on sensitive spots.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:58"
+    }
+  ],
+  "video_length": 119
+}

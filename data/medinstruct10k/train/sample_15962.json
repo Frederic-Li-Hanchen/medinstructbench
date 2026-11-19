@@ -1,0 +1,25 @@
+{
+  "sample_id": 15962,
+  "video_id": "JqbvQnNw2lc",
+  "question": "how to perform carpal metacarpal flexion?",
+  "segment_start": "00:00",
+  "segment_end": "00:24",
+  "steps_list": [
+    {
+      "step_caption": "Sit with the forearm and hand resting on a supporting surface.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:09"
+    },
+    {
+      "step_caption": "Position the wrist in neutral flexion and extension, and radial and ulnar deviation.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Ensure the radioulnar joint is in full supination and the carpometacarpal joint is in zero degrees of abduction.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:24"
+    }
+  ],
+  "video_length": 457
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 4826,
+  "video_id": "IfrP8_5AsII",
+  "question": "how to dissolve salt in warm water?",
+  "segment_start": "03:43",
+  "segment_end": "04:45",
+  "steps_list": [
+    {
+      "step_caption": "Add warm water to the salt.",
+      "step_caption_start": "03:43",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Swirl the container or use a spoon to mix the salt and water.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "04:11"
+    },
+    {
+      "step_caption": "Continue swirling until the salt is fully dissolved and the water is clear.",
+      "step_caption_start": "04:11",
+      "step_caption_end": "04:45"
+    }
+  ],
+  "video_length": 575
+}

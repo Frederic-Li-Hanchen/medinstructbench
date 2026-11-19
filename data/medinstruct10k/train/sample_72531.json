@@ -1,0 +1,25 @@
+{
+  "sample_id": 72531,
+  "video_id": "I5JYp5leswM",
+  "question": "how to walk with crutches",
+  "segment_start": "00:54",
+  "segment_end": "01:21",
+  "steps_list": [
+    {
+      "step_caption": "Move the crutches forward first, followed by the injured leg.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Alternatively, move the crutches and the injured leg forward simultaneously.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Step past the crutches with your uninjured leg to walk with alternating feet.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:21"
+    }
+  ],
+  "video_length": 208
+}

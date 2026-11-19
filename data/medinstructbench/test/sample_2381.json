@@ -1,0 +1,22 @@
+{
+  "sample_id": 2381,
+  "question": "How to identify labored breathing?",
+  "video_id": "IDFaPKFbIO8",
+  "segment_start": "00:33",
+  "segment_end": "00:48",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Observe the patient's chest for visible up-and-down movement as a sign of labored breathing.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Check whether the patient is breathing in and out through the mouth.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:48"
+    }
+  ],
+  "video_length": 333
+}

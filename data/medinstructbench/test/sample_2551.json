@@ -1,0 +1,22 @@
+{
+  "sample_id": 2551,
+  "question": "How to progress to walking after a stroke by using a chair and bed?",
+  "video_id": "95RhbMsH4CQ",
+  "segment_start": "07:26",
+  "segment_end": "08:27",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit on a regular-height surface.",
+      "step_caption_start": "07:26",
+      "step_caption_end": "07:32"
+    },
+    {
+      "step_caption": "Place the affected foot up on the step while keeping the uninvolved leg more extended.",
+      "step_caption_start": "07:32",
+      "step_caption_end": "08:27"
+    }
+  ],
+  "video_length": 815
+}

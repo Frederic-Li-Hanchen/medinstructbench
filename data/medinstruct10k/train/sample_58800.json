@@ -1,0 +1,30 @@
+{
+  "sample_id": 58800,
+  "video_id": "X3L6qLdtUfA",
+  "question": "how to use a defibrillator?",
+  "segment_start": "00:33",
+  "segment_end": "01:15",
+  "steps_list": [
+    {
+      "step_caption": "Verify the patient is not breathing and has no pulse.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Turn on the defibrillator and bare the patient's chest.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Place the electrodes on the patient's chest.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Wait for the analyze message and push the analyze button.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:15"
+    }
+  ],
+  "video_length": 348
+}

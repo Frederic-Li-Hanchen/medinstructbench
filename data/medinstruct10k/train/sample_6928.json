@@ -1,0 +1,25 @@
+{
+  "sample_id": 6928,
+  "video_id": "Nfuc1lPY5cA",
+  "question": "how to seal an ampule?",
+  "segment_start": "16:17",
+  "segment_end": "16:49",
+  "steps_list": [
+    {
+      "step_caption": "Twist the cap to open the ampule.",
+      "step_caption_start": "16:17",
+      "step_caption_end": "16:25"
+    },
+    {
+      "step_caption": "Squeeze the ampule to dispense the liquid.",
+      "step_caption_start": "16:25",
+      "step_caption_end": "16:38"
+    },
+    {
+      "step_caption": "Invert the cap and insert the spike into the ampule to seal it.",
+      "step_caption_start": "16:38",
+      "step_caption_end": "16:49"
+    }
+  ],
+  "video_length": 1481
+}

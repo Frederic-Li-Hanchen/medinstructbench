@@ -1,0 +1,45 @@
+{
+  "sample_id": 64597,
+  "video_id": "P7Sonwu53FE",
+  "question": "how to perform a neurovascular assessment of the hand",
+  "segment_start": "00:36",
+  "segment_end": "01:27",
+  "steps_list": [
+    {
+      "step_caption": "Remove jewelry from the hand",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Check the temperature of the hand",
+      "step_caption_start": "00:54",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Assess the capillary refill time",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Test the patient's sensation",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Ask the patient to squeeze your fingers",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Instruct the patient to wiggle their fingers",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Inquire about any tingling or abnormal sensations",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:27"
+    }
+  ],
+  "video_length": 89
+}

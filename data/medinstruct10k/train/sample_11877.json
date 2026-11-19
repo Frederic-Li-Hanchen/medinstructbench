@@ -1,0 +1,25 @@
+{
+  "sample_id": 11877,
+  "video_id": "7USfIbhaA6Q",
+  "question": "how to place AED pads on an infant",
+  "segment_start": "04:32",
+  "segment_end": "04:52",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the AED pads",
+      "step_caption_start": "04:32",
+      "step_caption_end": "04:37"
+    },
+    {
+      "step_caption": "Place pad on the middle of chest",
+      "step_caption_start": "04:37",
+      "step_caption_end": "04:45"
+    },
+    {
+      "step_caption": "Place the other pad on the center of back",
+      "step_caption_start": "04:45",
+      "step_caption_end": "04:52"
+    }
+  ],
+  "video_length": 312
+}

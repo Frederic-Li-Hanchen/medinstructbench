@@ -1,0 +1,35 @@
+{
+  "sample_id": 53529,
+  "video_id": "p2ZAiA-iFIo",
+  "question": "how to apply a cat tourniquet?",
+  "segment_start": "03:15",
+  "segment_end": "04:31",
+  "steps_list": [
+    {
+      "step_caption": "Apply the tourniquet to a lower extremity.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:38"
+    },
+    {
+      "step_caption": "Tighten the windlass.",
+      "step_caption_start": "03:38",
+      "step_caption_end": "03:58"
+    },
+    {
+      "step_caption": "Secure the windlass, excess strap, and time stamp.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:06"
+    },
+    {
+      "step_caption": "Apply the tourniquet to an upper extremity.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:25"
+    },
+    {
+      "step_caption": "Review the generation 6 and 7 CAT tourniquets.",
+      "step_caption_start": "04:25",
+      "step_caption_end": "04:31"
+    }
+  ],
+  "video_length": 325
+}

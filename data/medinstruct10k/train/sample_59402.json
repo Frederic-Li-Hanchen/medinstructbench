@@ -1,0 +1,20 @@
+{
+  "sample_id": 59402,
+  "video_id": "09IzljIcL74",
+  "question": "how to use an automated external defibrillator (AED)?",
+  "segment_start": "02:05",
+  "segment_end": "02:22",
+  "steps_list": [
+    {
+      "step_caption": "Press the ON/OFF button to turn the AED on.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Take the pads out of the case.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:22"
+    }
+  ],
+  "video_length": 329
+}

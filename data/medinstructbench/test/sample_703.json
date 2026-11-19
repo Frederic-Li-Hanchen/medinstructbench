@@ -1,0 +1,37 @@
+{
+  "sample_id": 703,
+  "question": "How can i relieve sore back with knee tp chest stretch?",
+  "video_id": "TmNq_5anc7A",
+  "segment_start": "04:38",
+  "segment_end": "06:00",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Bring one knee up toward your chest, grabbing underneath the knee with your hands.",
+      "step_caption_start": "04:38",
+      "step_caption_end": "04:55"
+    },
+    {
+      "step_caption": "Straighten the other leg down flat to add a hip flexor stretch on that side.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "05:02"
+    },
+    {
+      "step_caption": "Bend the other knee back up and hold the knee-to-chest stretch for 30 seconds, pulling only with your hands.",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:31"
+    },
+    {
+      "step_caption": "Switch sides and bring the other knee toward your chest, alternating sides for 30 seconds three times each.",
+      "step_caption_start": "05:31",
+      "step_caption_end": "05:55"
+    },
+    {
+      "step_caption": "Slide the other leg down straight to ease a pinch in the groin.",
+      "step_caption_start": "05:55",
+      "step_caption_end": "06:00"
+    }
+  ],
+  "video_length": 448
+}

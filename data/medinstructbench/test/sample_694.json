@@ -1,0 +1,32 @@
+{
+  "sample_id": 694,
+  "question": "How to obtain an impression of the ear using ear splintz assembly?",
+  "video_id": "mbM-G6OJdwg",
+  "segment_start": "01:57",
+  "segment_end": "02:27",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Gently push the impression material along the portions of the ear where support is desired, such as the outer perimeter.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Close the assembly over the ear while the impression material is still malleable to obtain an impression.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Hold the closed assembly firmly in place by hand for about 5 minutes until the impression material sets.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Open the Ear Splintz assembly.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:27"
+    }
+  ],
+  "video_length": 185
+}

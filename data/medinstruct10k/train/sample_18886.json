@@ -1,0 +1,30 @@
+{
+  "sample_id": 18886,
+  "video_id": "D2JyGtWsF6g",
+  "question": "how to apply kinesiology tape to the leg?",
+  "segment_start": "02:11",
+  "segment_end": "03:15",
+  "steps_list": [
+    {
+      "step_caption": "Apply the first piece of black tape diagonally across the knee.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Prepare the second piece of black tape.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Apply the second piece of black tape diagonally to form an X.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Rub the tape to warm it up and finish.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:15"
+    }
+  ],
+  "video_length": 199
+}

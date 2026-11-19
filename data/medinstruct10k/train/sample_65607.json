@@ -1,0 +1,25 @@
+{
+  "sample_id": 65607,
+  "video_id": "wA6ik0mzv7k",
+  "question": "how to apply medical tape to the arch of the foot for support?",
+  "segment_start": "08:33",
+  "segment_end": "09:07",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the tape around the foot and tear the tape off.",
+      "step_caption_start": "08:33",
+      "step_caption_end": "08:38"
+    },
+    {
+      "step_caption": "Press down on the tape to secure it.",
+      "step_caption_start": "08:38",
+      "step_caption_end": "08:53"
+    },
+    {
+      "step_caption": "Stand on the foot to test the tape's support.",
+      "step_caption_start": "08:53",
+      "step_caption_end": "09:07"
+    }
+  ],
+  "video_length": 550
+}

@@ -1,0 +1,67 @@
+{
+  "sample_id": 1804,
+  "question": "How to stretch the lower back with a modified child's pose for pain relief?",
+  "video_id": "VhLEmrt1tjA",
+  "segment_start": "05:43",
+  "segment_end": "08:02",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Kneel on the floor to begin the child's pose stretch.",
+      "step_caption_start": "05:43",
+      "step_caption_end": "05:54"
+    },
+    {
+      "step_caption": "Place a thick towel or pillow under your knees for comfort.",
+      "step_caption_start": "05:54",
+      "step_caption_end": "06:09"
+    },
+    {
+      "step_caption": "Get down on all fours.",
+      "step_caption_start": "06:09",
+      "step_caption_end": "06:13"
+    },
+    {
+      "step_caption": "Stretch your arms forward as far as you can.",
+      "step_caption_start": "06:13",
+      "step_caption_end": "06:21"
+    },
+    {
+      "step_caption": "Lower your buttocks toward your heels while keeping your arms straight.",
+      "step_caption_start": "06:21",
+      "step_caption_end": "06:31"
+    },
+    {
+      "step_caption": "Tuck your chin toward your chest and hold the stretch for 15 to 60 seconds.",
+      "step_caption_start": "06:31",
+      "step_caption_end": "07:04"
+    },
+    {
+      "step_caption": "Relax out of the stretch and repeat it three to five times until the lower back tightness eases.",
+      "step_caption_start": "07:04",
+      "step_caption_end": "07:21"
+    },
+    {
+      "step_caption": "From all fours, angle your upper body and arms toward the right side.",
+      "step_caption_start": "07:21",
+      "step_caption_end": "07:29"
+    },
+    {
+      "step_caption": "Sink back into the stretch angled to the right and hold it for up to 60 seconds.",
+      "step_caption_start": "07:29",
+      "step_caption_end": "07:46"
+    },
+    {
+      "step_caption": "Relax and repeat the angled stretch three to five times.",
+      "step_caption_start": "07:46",
+      "step_caption_end": "07:50"
+    },
+    {
+      "step_caption": "Switch to the other side, angling to the left, and repeat the same stretch.",
+      "step_caption_start": "07:50",
+      "step_caption_end": "08:02"
+    }
+  ],
+  "video_length": 724
+}

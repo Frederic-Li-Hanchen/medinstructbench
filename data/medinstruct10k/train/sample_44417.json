@@ -1,0 +1,25 @@
+{
+  "sample_id": 44417,
+  "video_id": "1gelaCAiFHE",
+  "question": "how to administer oral glucose",
+  "segment_start": "02:09",
+  "segment_end": "02:34",
+  "steps_list": [
+    {
+      "step_caption": "Explain the procedure and remove the patient's oxygen mask.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Hand the patient the oral glucose to consume.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Replace the patient's oxygen mask once the glucose is consumed.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:34"
+    }
+  ],
+  "video_length": 180
+}

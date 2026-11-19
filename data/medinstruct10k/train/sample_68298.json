@@ -1,0 +1,25 @@
+{
+  "sample_id": 68298,
+  "video_id": "EEzZ_cfBSw4",
+  "question": "how to clean the hearing aid?",
+  "segment_start": "00:23",
+  "segment_end": "00:47",
+  "steps_list": [
+    {
+      "step_caption": "Open the container of cleaning wipes.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Pull out a single wipe from the container.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Gently wipe the surface of the hearing aid.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:47"
+    }
+  ],
+  "video_length": 87
+}

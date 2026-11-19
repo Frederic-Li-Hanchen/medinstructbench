@@ -1,0 +1,27 @@
+{
+  "sample_id": 1928,
+  "question": "How to strengthen back muscles to relieve back pain?",
+  "video_id": "9H9IiU0gsMI",
+  "segment_start": "02:31",
+  "segment_end": "03:25",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Find the position in which your back feels best: standing, sitting, lying on your back, or on your hands and knees.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "In that position, flex your spine by arching it up and bringing your head down.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Extend your spine by sagging your back into a backbend with your head coming up.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:25"
+    }
+  ],
+  "video_length": 467
+}

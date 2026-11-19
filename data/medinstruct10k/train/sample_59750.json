@@ -1,0 +1,40 @@
+{
+  "sample_id": 59750,
+  "video_id": "mQePmndIM-E",
+  "question": "how to use a samaritan aed?",
+  "segment_start": "01:51",
+  "segment_end": "03:12",
+  "steps_list": [
+    {
+      "step_caption": "Allow the AED to assess the patient's heart rhythm without touching them.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Stand clear and press the shock button when advised.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Resume CPR once the shock is delivered.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Remove the used pad pack from the AED.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Insert a new pad pack into the unit.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Download the heart rate data from the device.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:12"
+    }
+  ],
+  "video_length": 241
+}

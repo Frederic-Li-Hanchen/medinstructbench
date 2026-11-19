@@ -1,0 +1,45 @@
+{
+  "sample_id": 28513,
+  "video_id": "exGe5O86yaA",
+  "question": "how to remove a medical gown and gloves?",
+  "segment_start": "02:29",
+  "segment_end": "04:43",
+  "steps_list": [
+    {
+      "step_caption": "Remove and dispose of gloves",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Untie the neck and waist ties of the gown",
+      "step_caption_start": "02:43",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Remove the gown by slipping fingers under the cuffs and rolling it inside out",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:42"
+    },
+    {
+      "step_caption": "Discard the gown in a biohazard container",
+      "step_caption_start": "03:42",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Perform hand hygiene",
+      "step_caption_start": "03:45",
+      "step_caption_end": "04:06"
+    },
+    {
+      "step_caption": "Alternate method: Untie the neck and waist ties while keeping gloves on",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:18"
+    },
+    {
+      "step_caption": "Alternate method: Remove the gown and gloves simultaneously by pulling the gown inside out over the gloved hands",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:43"
+    }
+  ],
+  "video_length": 292
+}

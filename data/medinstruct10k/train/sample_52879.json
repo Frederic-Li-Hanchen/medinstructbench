@@ -1,0 +1,30 @@
+{
+  "sample_id": 52879,
+  "video_id": "SeA8a3rWJlM",
+  "question": "how to walk with crutches?",
+  "segment_start": "00:16",
+  "segment_end": "01:50",
+  "steps_list": [
+    {
+      "step_caption": "Place the crutches under the arm and hold the handles.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Lift the injured foot and leave three fingers of space under the arm.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Place the crutches slightly in front of the foot and hop forward on the good foot.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Step down a stair using the crutches.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:50"
+    }
+  ],
+  "video_length": 133
+}

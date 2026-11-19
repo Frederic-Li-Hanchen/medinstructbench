@@ -1,0 +1,30 @@
+{
+  "sample_id": 2598,
+  "video_id": "TiLaImh2III",
+  "question": "how to wrap a tourniquet?",
+  "segment_start": "01:55",
+  "segment_end": "02:32",
+  "steps_list": [
+    {
+      "step_caption": "Run the end through the loop",
+      "step_caption_start": "01:55",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Cinch the loop closed",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Wrap until you run out of material",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Cleat off the material like a boat cleat",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:32"
+    }
+  ],
+  "video_length": 534
+}

@@ -1,0 +1,52 @@
+{
+  "sample_id": 2790,
+  "question": "How to treat a foot sprain properly?",
+  "video_id": "bUgV89cdfTM",
+  "segment_start": "00:15",
+  "segment_end": "01:30",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Rest the sprained foot as much as possible, sitting whenever you can.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Elevate the foot to chest level with a pillow under the heel.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Apply ice to the top of the foot and around the ankle, 30 minutes on and 30 minutes off for the first 48 hours.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Take aspirin or acetaminophen for pain.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Apply warm compresses to the foot after 48 hours.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Walk with the support of an arm, cane or crutches for the first week.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Wrap an elastic bandage around the foot when walking to support the arch.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Check the foot's color for adequate circulation and call a doctor if it is gray or bluish.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:30"
+    }
+  ],
+  "video_length": 104
+}

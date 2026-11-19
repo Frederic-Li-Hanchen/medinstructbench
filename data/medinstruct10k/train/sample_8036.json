@@ -1,0 +1,30 @@
+{
+  "sample_id": 8036,
+  "video_id": "BjFxIiHnXng",
+  "question": "how to walk with crutches on stairs with no handrail?",
+  "segment_start": "00:15",
+  "segment_end": "02:20",
+  "steps_list": [
+    {
+      "step_caption": "Listen to the instructions and walk up the stairs by stepping up with the good leg first, followed by the injured leg and crutches.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Turn around on the stairs.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Walk down the stairs by lowering the crutches and injured leg first, then follow with the good leg.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Prepare for the next scenario by placing both crutches under one arm to use the handrail.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:20"
+    }
+  ],
+  "video_length": 215
+}

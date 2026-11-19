@@ -1,0 +1,35 @@
+{
+  "sample_id": 3353,
+  "video_id": "n9wJNhsSpHQ",
+  "question": "how to change a diaper on a toddler?",
+  "segment_start": "00:11",
+  "segment_end": "02:09",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the necessary supplies and have the toddler lie down.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Unfasten and open the soiled diaper.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Wipe the toddler clean with baby wipes.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Remove the soiled diaper from under the toddler.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Slide a new diaper under the toddler and fasten it securely.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "02:09"
+    }
+  ],
+  "video_length": 138
+}

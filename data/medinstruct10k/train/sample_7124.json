@@ -1,0 +1,25 @@
+{
+  "sample_id": 7124,
+  "video_id": "FArgvKvvqGU",
+  "question": "how to properly use an inhaler?",
+  "segment_start": "04:05",
+  "segment_end": "05:01",
+  "steps_list": [
+    {
+      "step_caption": "Shake the inhaler well before each use.",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:20"
+    },
+    {
+      "step_caption": "Press the button to release a mist once before using.",
+      "step_caption_start": "04:20",
+      "step_caption_end": "04:31"
+    },
+    {
+      "step_caption": "Use a spacer with the inhaler to ensure the medication reaches your lungs.",
+      "step_caption_start": "04:31",
+      "step_caption_end": "05:01"
+    }
+  ],
+  "video_length": 806
+}

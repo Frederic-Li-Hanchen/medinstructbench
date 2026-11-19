@@ -1,0 +1,27 @@
+{
+  "sample_id": 1894,
+  "question": "How to cut of the skin barrier?",
+  "video_id": "h8CtsPAaa5Y",
+  "segment_start": "07:48",
+  "segment_end": "08:40",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Cut around the 45 mm mark on the skin barrier with ostomy scissors.",
+      "step_caption_start": "07:48",
+      "step_caption_end": "08:25"
+    },
+    {
+      "step_caption": "Remove the cut-out center piece of the skin barrier.",
+      "step_caption_start": "08:25",
+      "step_caption_end": "08:27"
+    },
+    {
+      "step_caption": "Trim around the opening again to make it round with no jagged edges.",
+      "step_caption_start": "08:27",
+      "step_caption_end": "08:40"
+    }
+  ],
+  "video_length": 671
+}

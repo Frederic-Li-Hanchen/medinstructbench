@@ -1,0 +1,25 @@
+{
+  "sample_id": 55251,
+  "video_id": "RayiCruyRL4",
+  "question": "how to care for a surgical wound after stitches?",
+  "segment_start": "02:58",
+  "segment_end": "05:16",
+  "steps_list": [
+    {
+      "step_caption": "Keep stitches covered and dry.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Put a pressure bandage over the thin tan bandage.",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:10"
+    },
+    {
+      "step_caption": "Apply direct and consistent pressure in case of bleeding.",
+      "step_caption_start": "04:10",
+      "step_caption_end": "05:16"
+    }
+  ],
+  "video_length": 341
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 28400,
+  "video_id": "5a7FUHtwKpo",
+  "question": "how to measure the regularity of the heart rate?",
+  "segment_start": "01:46",
+  "segment_end": "02:24",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient's arm away from their body.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Palpate the radial pulse on the patient's wrist using your index and middle fingers.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Count the pulse beats for one full minute to determine the heart rate and assess its regularity.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:24"
+    }
+  ],
+  "video_length": 244
+}

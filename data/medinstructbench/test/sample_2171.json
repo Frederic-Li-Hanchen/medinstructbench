@@ -1,0 +1,32 @@
+{
+  "sample_id": 2171,
+  "question": "How can one make their hand fingers flexible with exercise?",
+  "video_id": "MKqbN_pnz8c",
+  "segment_start": "03:38",
+  "segment_end": "04:05",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Rest your hands sideways on the table.",
+      "step_caption_start": "03:38",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Curl the fingertips in as far as you can to make a hook.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Roll the fingers in from the big knuckles to make a fist.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Straighten the fingers back out, and repeat the sequence five times.",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:05"
+    }
+  ],
+  "video_length": 450
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 11781,
+  "video_id": "3uhZPzvyu10",
+  "question": "how to prepare a patient's chest and open the AED electrode bag?",
+  "segment_start": "00:43",
+  "segment_end": "00:50",
+  "steps_list": [
+    {
+      "step_caption": "Remove the clothing from the patient's chest.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Pull the red handle to open the bag.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:50"
+    }
+  ],
+  "video_length": 243
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 63174,
+  "video_id": "fT2zw5kpG-U",
+  "question": "how to use ginger to treat coughs and colds?",
+  "segment_start": "00:30",
+  "segment_end": "02:07",
+  "steps_list": [
+    {
+      "step_caption": "Bite into a piece of ginger.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Release the juice from the ginger.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Swallow the ginger juice.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Feel the soothing heat in your throat.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "02:07"
+    }
+  ],
+  "video_length": 194
+}

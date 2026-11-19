@@ -1,0 +1,40 @@
+{
+  "sample_id": 7167,
+  "video_id": "sqed2nv7azM",
+  "question": "how to set up and use a nebulizer for a child",
+  "segment_start": "01:18",
+  "segment_end": "03:12",
+  "steps_list": [
+    {
+      "step_caption": "Identify the face mask and unscrew the nebulizer cup.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Connect the tubing to the bottom of the nebulizer cup.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Review the prescription label on the medication box.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Open the medication vial and squeeze the liquid into the nebulizer cup.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Screw the face mask back onto the nebulizer cup.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Place the face mask on the child and adjust for a secure fit.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "03:12"
+    }
+  ],
+  "video_length": 419
+}

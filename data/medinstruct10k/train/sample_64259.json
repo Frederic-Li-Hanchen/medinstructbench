@@ -1,0 +1,25 @@
+{
+  "sample_id": 64259,
+  "video_id": "jRfdcpVOQpo",
+  "question": "how to prepare a patient's chest for a defibrillator?",
+  "segment_start": "01:11",
+  "segment_end": "02:30",
+  "steps_list": [
+    {
+      "step_caption": "Remove the patient's clothing and shave their chest where the pads will be applied",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Dry the patient's chest if it is wet",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Remove any jewelry or medication patches and turn on the defibrillator",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:30"
+    }
+  ],
+  "video_length": 444
+}

@@ -1,0 +1,37 @@
+{
+  "sample_id": 974,
+  "question": "How to perform a staggered box squat with a chair to strengthen the knee?",
+  "video_id": "baC7EzG8v-w",
+  "segment_start": "10:27",
+  "segment_end": "11:21",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "While sitting, bend the knee to 90 degrees while sliding the other leg slightly forward.",
+      "step_caption_start": "10:27",
+      "step_caption_end": "10:46"
+    },
+    {
+      "step_caption": "Place the heel of the extended leg directly down into the floor.",
+      "step_caption_start": "10:46",
+      "step_caption_end": "10:50"
+    },
+    {
+      "step_caption": "Stand up from the chair while keeping the staggered foot position.",
+      "step_caption_start": "10:50",
+      "step_caption_end": "10:54"
+    },
+    {
+      "step_caption": "Extend your arms forward and slowly lower back down to the chair, repeating for 10 to 15 repetitions and two to three sets within your comfort level.",
+      "step_caption_start": "10:54",
+      "step_caption_end": "11:15"
+    },
+    {
+      "step_caption": "Switch to the other knee and repeat the staggered box squat.",
+      "step_caption_start": "11:15",
+      "step_caption_end": "11:21"
+    }
+  ],
+  "video_length": 692
+}

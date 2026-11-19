@@ -1,0 +1,25 @@
+{
+  "sample_id": 7697,
+  "video_id": "z7zp15B5VaE",
+  "question": "how to treat a puncture wound?",
+  "segment_start": "00:29",
+  "segment_end": "01:46",
+  "steps_list": [
+    {
+      "step_caption": "Clean the affected area with sterilized water.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Squeeze the skin gently with tweezers to encourage bleeding and flush out debris.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Apply a sterile dressing to the wound and secure it with medical tape or gauze wrap.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:46"
+    }
+  ],
+  "video_length": 118
+}

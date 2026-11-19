@@ -1,0 +1,25 @@
+{
+  "sample_id": 64791,
+  "video_id": "IiPCxyzhXxc",
+  "question": "how to perform core and pelvic floor exercises while driving?",
+  "segment_start": "00:22",
+  "segment_end": "00:58",
+  "steps_list": [
+    {
+      "step_caption": "Do the stomach vacuum exercise",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Do glute squeezes",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Perform Kegel exercises",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:58"
+    }
+  ],
+  "video_length": 107
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 8525,
+  "video_id": "sxHnoJP4t7I",
+  "question": "how to put in contacts in an infant and toddler?",
+  "segment_start": "00:00",
+  "segment_end": "01:39",
+  "steps_list": [
+    {
+      "step_caption": "Wash hands and dry them with a paper towel.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Place the contact between your thumb and pointer finger.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Gently open the infant's eye with your fingers.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Lift up the top lid, slide the contact into the eye, and blink the eye a few times.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:39"
+    }
+  ],
+  "video_length": 373
+}

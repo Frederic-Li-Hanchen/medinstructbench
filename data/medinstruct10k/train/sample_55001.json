@@ -1,0 +1,35 @@
+{
+  "sample_id": 55001,
+  "video_id": "P1ULBG48TT4",
+  "question": "how to use a goniometer to measure joint range of motion?",
+  "segment_start": "00:17",
+  "segment_end": "01:34",
+  "steps_list": [
+    {
+      "step_caption": "Identify the stationary and movable arms of the goniometer.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Identify the three markers on the movable arm.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Use the large black arrow to measure hip, knee, and elbow flexion and extension.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Use the small black triangle to measure shoulder flexion and elbow pronation and supination.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Use the red arrow to measure ankle dorsiflexion and plantar flexion.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:34"
+    }
+  ],
+  "video_length": 95
+}

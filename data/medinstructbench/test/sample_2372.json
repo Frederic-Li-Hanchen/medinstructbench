@@ -1,0 +1,37 @@
+{
+  "sample_id": 2372,
+  "question": "How to use eye drops properly in the laying position?",
+  "video_id": "SQ7NXQcUomM",
+  "segment_start": "04:10",
+  "segment_end": "04:32",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie down on your back with your head tilted toward the ceiling and eyes closed.",
+      "step_caption_start": "04:10",
+      "step_caption_end": "04:14"
+    },
+    {
+      "step_caption": "Place a single drop into the inner corner of the closed eye near the nose.",
+      "step_caption_start": "04:14",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Open your eyes to let the drop spread across the eye surface.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:28"
+    },
+    {
+      "step_caption": "Close your eyes again after the drop has spread.",
+      "step_caption_start": "04:28",
+      "step_caption_end": "04:29"
+    },
+    {
+      "step_caption": "Press a fingertip on the inner corner of the eye by the nose for about 30 seconds to apply punctal occlusion.",
+      "step_caption_start": "04:29",
+      "step_caption_end": "04:32"
+    }
+  ],
+  "video_length": 430
+}

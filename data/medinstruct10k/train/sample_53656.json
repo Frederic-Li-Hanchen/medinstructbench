@@ -1,0 +1,30 @@
+{
+  "sample_id": 53656,
+  "video_id": "CMLWKML4YZY",
+  "question": "how to go down stairs with crutches and a handrail",
+  "segment_start": "01:06",
+  "segment_end": "01:32",
+  "steps_list": [
+    {
+      "step_caption": "Extend your bad leg in front of you and place your crutches on the step below.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Bear weight on the handrail and crutches, and step down with your good leg.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "If you can bear weight on your bad leg, place your crutches and bad leg on the step below.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Step down with your good leg.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:32"
+    }
+  ],
+  "video_length": 204
+}

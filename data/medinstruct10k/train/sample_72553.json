@@ -1,0 +1,35 @@
+{
+  "sample_id": 72553,
+  "video_id": "HTnI-aC54xM",
+  "question": "how to use a nebulizer face mask",
+  "segment_start": "00:42",
+  "segment_end": "01:38",
+  "steps_list": [
+    {
+      "step_caption": "Close the medicine cup.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Put the mask over your mouth and adjust the strap behind your head.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Turn on the nebulizer device.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Breathe in the medicine through the mask.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Alternatively, use a mouthpiece attachment instead of the mask.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:38"
+    }
+  ],
+  "video_length": 102
+}

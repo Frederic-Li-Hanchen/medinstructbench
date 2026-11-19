@@ -1,0 +1,35 @@
+{
+  "sample_id": 1221,
+  "video_id": "dQRx-U9dkVw",
+  "question": "how to prepare and apply an ice bag",
+  "segment_start": "01:28",
+  "segment_end": "03:09",
+  "steps_list": [
+    {
+      "step_caption": "Empty the water from the ice cap.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Fill the ice cap with ice chips until it is two-thirds full.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Expel the air from the ice cap and secure the lid.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Wrap the ice cap with a towel in an envelope style.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Apply the wrapped ice cap to the specified area.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:09"
+    }
+  ],
+  "video_length": 447
+}

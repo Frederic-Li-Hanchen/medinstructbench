@@ -1,0 +1,30 @@
+{
+  "sample_id": 62390,
+  "video_id": "_jYYJJSjp6M",
+  "question": "how to pull a loose tooth",
+  "segment_start": "00:30",
+  "segment_end": "01:39",
+  "steps_list": [
+    {
+      "step_caption": "Wiggle the tooth with your fingers.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Grab the tooth with a tissue and pull.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Continue wiggling the tooth to loosen it.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Pull the tooth completely out.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:39"
+    }
+  ],
+  "video_length": 98
+}

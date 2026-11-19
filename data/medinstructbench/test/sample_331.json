@@ -1,0 +1,32 @@
+{
+  "sample_id": 331,
+  "question": "How can I do single leg bridge exercise for safe and effective knee stabilization?",
+  "video_id": "ozd0UcBUzpE",
+  "segment_start": "07:11",
+  "segment_end": "08:50",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "With the foam roller between the knees, lift the hips into a bridge with the chest up and the low back arched.",
+      "step_caption_start": "07:11",
+      "step_caption_end": "07:21"
+    },
+    {
+      "step_caption": "Straighten the raised leg and hold the single leg bridge, pushing down through the bent leg to drive the hips toward the ceiling.",
+      "step_caption_start": "07:21",
+      "step_caption_end": "07:58"
+    },
+    {
+      "step_caption": "Switch legs and hold the single leg bridge with the opposite leg straightened.",
+      "step_caption_start": "07:58",
+      "step_caption_end": "08:46"
+    },
+    {
+      "step_caption": "Lower the hips and put the foam roller aside.",
+      "step_caption_start": "08:46",
+      "step_caption_end": "08:50"
+    }
+  ],
+  "video_length": 1353
+}

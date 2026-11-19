@@ -1,0 +1,40 @@
+{
+  "sample_id": 69930,
+  "video_id": "B3vBdt1GQng",
+  "question": "how to collect a sample of your urine for a health screening?",
+  "segment_start": "00:06",
+  "segment_end": "01:31",
+  "steps_list": [
+    {
+      "step_caption": "Remove the urine sample container from the provided bag.",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Collect about one-third bottle full of urine mid-stream.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Place the urine container back into the bag, seal it, and drop it into the collection box.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Remove the stool sample bottle from the package.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Uncap the bottle, use the attached scoop to collect a small amount of stool, and recap the bottle.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Place the stool sample bottle back into the bag, seal it, and drop it into the collection box.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:31"
+    }
+  ],
+  "video_length": 108
+}

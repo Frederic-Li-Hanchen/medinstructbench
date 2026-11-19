@@ -1,0 +1,40 @@
+{
+  "sample_id": 4682,
+  "video_id": "QRLp2kcG4Nc",
+  "question": "how to perform saline irrigation to treat a blocked nose?",
+  "segment_start": "02:40",
+  "segment_end": "04:19",
+  "steps_list": [
+    {
+      "step_caption": "Pour the saline solution into the neti pot.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Put the neti pot opening inside one nostril.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Keep a tissue handy and tilt your head forward and side.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Start pouring the water so it comes out through the other nostril.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Squeeze the water out and blow your nose.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "03:59"
+    },
+    {
+      "step_caption": "Breathe through your mouth and repeat the process for the other nostril.",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:19"
+    }
+  ],
+  "video_length": 292
+}

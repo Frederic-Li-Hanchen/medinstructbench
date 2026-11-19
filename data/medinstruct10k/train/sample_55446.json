@@ -1,0 +1,30 @@
+{
+  "sample_id": 55446,
+  "video_id": "qrmjDYhxuNQ",
+  "question": "how to use steripen sidewinder to purify water?",
+  "segment_start": "00:14",
+  "segment_end": "01:48",
+  "steps_list": [
+    {
+      "step_caption": "Wipe the bottle threads and screw the bottle onto the SteriPEN Sidewinder.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Flip the bottle upside down and swirl it.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Unfold the handle and crank to power the UV lamp until the green LEDs flash.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Flip the Sidewinder over, unscrew the bottle, and drink the purified water.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:48"
+    }
+  ],
+  "video_length": 112
+}

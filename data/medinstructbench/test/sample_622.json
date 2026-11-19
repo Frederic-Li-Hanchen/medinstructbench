@@ -1,0 +1,52 @@
+{
+  "sample_id": 622,
+  "question": "How one can do a bench press exercise without shoulder pain?",
+  "video_id": "RogD_jjARi0",
+  "segment_start": "00:31",
+  "segment_end": "01:49",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on the bench and tuck your feet in to keep the pelvis stable.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Scoot down on the bench so the bar is at about eye height.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Bring the arms out to the sides to set hand width on the bar.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Raise the arms straight up and grip the barbell.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Lift the barbell off the rack.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Bend the bar by driving the hands in toward each other.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Retract the shoulder blades.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Lower the bar under control to just below nipple height and press it back up.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:49"
+    }
+  ],
+  "video_length": 370
+}

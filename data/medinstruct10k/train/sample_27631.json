@@ -1,0 +1,25 @@
+{
+  "sample_id": 27631,
+  "video_id": "twHqPzSDEsk",
+  "question": "how to perform cardiopulmonary resuscitation (CPR) on an adult?",
+  "segment_start": "02:02",
+  "segment_end": "02:28",
+  "steps_list": [
+    {
+      "step_caption": "Open the airway and deliver two rescue breaths.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Deliver two more rescue breaths.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:28"
+    }
+  ],
+  "video_length": 206
+}

@@ -1,0 +1,57 @@
+{
+  "sample_id": 676,
+  "question": "What to do for a fingertip injury?",
+  "video_id": "2Bknb6EQzYo",
+  "segment_start": "01:18",
+  "segment_end": "02:48",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Obtain an IV3000 semi-porous transparent dressing.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Peel the backing off the first IV3000 dressing.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Lay the dressing adhesive side up on the table.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Have the patient place their finger on the dressing, ensuring the dressing stays distal to the PIP joint.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Place a second IV3000 dressing over the wound.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Press the two dressings together to sandwich the finger.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Remove the tougher outer covering from the dressing.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Fold the soft dressing edges up around the finger.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Cover the dressing with a bandaid.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:48"
+    }
+  ],
+  "video_length": 241
+}

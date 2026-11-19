@@ -1,0 +1,25 @@
+{
+  "sample_id": 7637,
+  "video_id": "EYd7OnCt7ug",
+  "question": "how to prepare for an aspiration procedure?",
+  "segment_start": "00:51",
+  "segment_end": "01:31",
+  "steps_list": [
+    {
+      "step_caption": "Inject local anesthesia directly into the aspiration site.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Angle the needle in four directions to expand the numbed area.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Make a small incision in the skin using a scalpel blade.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:31"
+    }
+  ],
+  "video_length": 276
+}

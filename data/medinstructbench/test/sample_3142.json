@@ -1,0 +1,27 @@
+{
+  "sample_id": 3142,
+  "question": "How to prepare to wear ortho-k lens?",
+  "video_id": "GZsHRoAXj3Y",
+  "segment_start": "00:00",
+  "segment_end": "00:44",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Set up the contact lens station with a face-down mirror, the lenses and saline solution.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:16"
+    },
+    {
+      "step_caption": "Wash your hands with soap and water.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Dry your hands thoroughly with a lint-free paper towel.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:44"
+    }
+  ],
+  "video_length": 157
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 75,
+  "question": "How to perform controlled breathing to reduce pain?",
+  "video_id": "6wurtXEnBYw",
+  "segment_start": "04:24",
+  "segment_end": "05:29",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit down to begin controlled breathing.",
+      "step_caption_start": "04:24",
+      "step_caption_end": "04:41"
+    },
+    {
+      "step_caption": "Take slow breaths and concentrate fully on each breath.",
+      "step_caption_start": "04:41",
+      "step_caption_end": "05:17"
+    },
+    {
+      "step_caption": "Each day, breathe in, pause, then breathe out with focused attention.",
+      "step_caption_start": "05:17",
+      "step_caption_end": "05:29"
+    }
+  ],
+  "video_length": 624
+}

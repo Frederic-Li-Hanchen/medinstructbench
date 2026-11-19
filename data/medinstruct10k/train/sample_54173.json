@@ -1,0 +1,30 @@
+{
+  "sample_id": 54173,
+  "video_id": "tLMFmKhb_uA",
+  "question": "how to remove a cast from the arm?",
+  "segment_start": "02:18",
+  "segment_end": "03:56",
+  "steps_list": [
+    {
+      "step_caption": "Cut the cast from bottom to top using scissors",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Cut the cast from top to bottom using scissors",
+      "step_caption_start": "02:46",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Pull the arm out of the cast",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:12"
+    },
+    {
+      "step_caption": "Test the movement of the arm",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:56"
+    }
+  ],
+  "video_length": 236
+}

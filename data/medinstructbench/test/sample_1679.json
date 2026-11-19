@@ -1,0 +1,37 @@
+{
+  "sample_id": 1679,
+  "question": "How to use a home oxygen concentrator?",
+  "video_id": "mjcsf3JR92M",
+  "segment_start": "00:37",
+  "segment_end": "01:00",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Fill the humidifier bottle with distilled water.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Attach the humidifier bottle to the oxygen outlet.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Plug the home oxygen concentrator into an electrical outlet.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Attach the nasal cannula or face mask.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Set the oxygen flow rate on the flowmeter.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:00"
+    }
+  ],
+  "video_length": 189
+}

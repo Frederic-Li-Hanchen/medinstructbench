@@ -1,0 +1,35 @@
+{
+  "sample_id": 4688,
+  "video_id": "wtOlKVAYoUI",
+  "question": "how to perform nasal irrigation with a squeeze bottle to relieve congestion?",
+  "segment_start": "05:38",
+  "segment_end": "07:10",
+  "steps_list": [
+    {
+      "step_caption": "Add the solution into the squeeze bottle.",
+      "step_caption_start": "05:38",
+      "step_caption_end": "05:47"
+    },
+    {
+      "step_caption": "Shake the squeeze bottle well to mix the solution.",
+      "step_caption_start": "05:47",
+      "step_caption_end": "05:53"
+    },
+    {
+      "step_caption": "Place the bottle against your nostril and tilt your head appropriately.",
+      "step_caption_start": "05:53",
+      "step_caption_end": "06:12"
+    },
+    {
+      "step_caption": "Squeeze the bottle to let the solution flow through your nasal passages.",
+      "step_caption_start": "06:12",
+      "step_caption_end": "06:19"
+    },
+    {
+      "step_caption": "Wipe your nose with a towel and repeat the irrigation process on the other side.",
+      "step_caption_start": "06:19",
+      "step_caption_end": "07:10"
+    }
+  ],
+  "video_length": 551
+}

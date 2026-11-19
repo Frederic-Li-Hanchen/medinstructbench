@@ -1,0 +1,40 @@
+{
+  "sample_id": 65716,
+  "video_id": "QXivmf7Evgw",
+  "question": "how to insert a tube into the stomach?",
+  "segment_start": "00:23",
+  "segment_end": "02:12",
+  "steps_list": [
+    {
+      "step_caption": "Sterilize the G-tube site.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Inject distilled water into the tube using a syringe to inflate the bubble.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Check for any leaks and withdraw the water from the balloon.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Slip the G-tube inside the stomach.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Inflate the bubble to anchor the tube inside the stomach.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Slide the flange down so that the tube gets secured.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:12"
+    }
+  ],
+  "video_length": 601
+}

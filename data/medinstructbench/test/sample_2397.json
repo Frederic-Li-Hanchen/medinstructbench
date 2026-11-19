@@ -1,0 +1,27 @@
+{
+  "sample_id": 2397,
+  "question": "How to internally rotate the hips to treat bowed legs while seated?",
+  "video_id": "JnO9-wL2xRo",
+  "segment_start": "05:31",
+  "segment_end": "06:23",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "While seated, rotate the foot outward to internally rotate the hip, keeping the knee fairly still.",
+      "step_caption_start": "05:31",
+      "step_caption_end": "06:02"
+    },
+    {
+      "step_caption": "Loop a light resistance band around both feet.",
+      "step_caption_start": "06:02",
+      "step_caption_end": "06:07"
+    },
+    {
+      "step_caption": "Anchor the band with the other foot and rotate the working foot outward against the resistance.",
+      "step_caption_start": "06:07",
+      "step_caption_end": "06:23"
+    }
+  ],
+  "video_length": 515
+}

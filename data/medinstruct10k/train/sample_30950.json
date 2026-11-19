@@ -1,0 +1,30 @@
+{
+  "sample_id": 30950,
+  "video_id": "XDTWRMs07XU",
+  "question": "how to use Langenbeck and Morris retractors to retract tissue",
+  "segment_start": "11:00",
+  "segment_end": "12:26",
+  "steps_list": [
+    {
+      "step_caption": "Hold the Langenbeck retractor by the handle.",
+      "step_caption_start": "11:00",
+      "step_caption_end": "11:15"
+    },
+    {
+      "step_caption": "Hook the end under the tissue to be retracted and pull it backward.",
+      "step_caption_start": "11:15",
+      "step_caption_end": "11:49"
+    },
+    {
+      "step_caption": "Hold the Morris retractor by the handle.",
+      "step_caption_start": "11:49",
+      "step_caption_end": "12:13"
+    },
+    {
+      "step_caption": "Hook the lip underneath the tissue and pull it backward.",
+      "step_caption_start": "12:13",
+      "step_caption_end": "12:26"
+    }
+  ],
+  "video_length": 1022
+}

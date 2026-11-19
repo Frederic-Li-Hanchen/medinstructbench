@@ -1,0 +1,30 @@
+{
+  "sample_id": 61100,
+  "video_id": "NgaopTervAU",
+  "question": "how to clean and care for a dental retainer?",
+  "segment_start": "00:53",
+  "segment_end": "01:25",
+  "steps_list": [
+    {
+      "step_caption": "Gently brush the retainer",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Soak the retainer in a denture cleaning tablet or whitening mouthwash",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Dry the retainer before placing it in the retainer case",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Wash the retainer case occasionally",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:25"
+    }
+  ],
+  "video_length": 88
+}

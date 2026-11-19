@@ -1,0 +1,30 @@
+{
+  "sample_id": 2866,
+  "video_id": "xhs85-eAh4w",
+  "question": "how to use a SWAT-T tourniquet",
+  "segment_start": "01:34",
+  "segment_end": "04:40",
+  "steps_list": [
+    {
+      "step_caption": "Open the SWAT-T tourniquet package.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Review the pressure indicator markings to understand when adequate pressure is applied.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Wrap the tourniquet tightly around the limb and tuck the end to secure it.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "04:16"
+    },
+    {
+      "step_caption": "Identify the correct placement position on the exposed limb.",
+      "step_caption_start": "04:16",
+      "step_caption_end": "04:40"
+    }
+  ],
+  "video_length": 372
+}

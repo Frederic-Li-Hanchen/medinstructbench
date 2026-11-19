@@ -1,0 +1,25 @@
+{
+  "sample_id": 64759,
+  "video_id": "UpPXIB0hZNA",
+  "question": "how to treat a black eye with a piece of pineapple?",
+  "segment_start": "01:03",
+  "segment_end": "02:20",
+  "steps_list": [
+    {
+      "step_caption": "Cut a small piece of pineapple.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Rub the piece of pineapple on your skin.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Massage it in.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:20"
+    }
+  ],
+  "video_length": 256
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 72533,
+  "video_id": "I5JYp5leswM",
+  "question": "how to put two crutches in one hand?",
+  "segment_start": "01:57",
+  "segment_end": "02:18",
+  "steps_list": [
+    {
+      "step_caption": "Place both crutches vertically in one hand to free the other for the handrail.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Carry the second crutch horizontally or hand it to an assistant.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Keep the active crutch on the affected side to support the injured leg.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:18"
+    }
+  ],
+  "video_length": 208
+}

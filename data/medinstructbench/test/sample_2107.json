@@ -1,0 +1,22 @@
+{
+  "sample_id": 2107,
+  "question": "How to check for the pulse in an unconscious child?",
+  "video_id": "Xu9WTPOCxwU",
+  "segment_start": "01:24",
+  "segment_end": "01:44",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Locate the carotid pulse by placing your fingers on the windpipe and sliding them into the groove beside the sternocleidomastoid muscle.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Feel for the carotid pulse with the flat part of two fingers using moderate pressure for no more than 10 seconds.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 165
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 51745,
+  "video_id": "hLbbwq9bchw",
+  "question": "how to perform rescue breaths on a manikin",
+  "segment_start": "04:40",
+  "segment_end": "05:00",
+  "steps_list": [
+    {
+      "step_caption": "Open the manikin's mouth.",
+      "step_caption_start": "04:40",
+      "step_caption_end": "04:47"
+    },
+    {
+      "step_caption": "Pinch the manikin's nose and seal your mouth over its mouth.",
+      "step_caption_start": "04:47",
+      "step_caption_end": "04:50"
+    },
+    {
+      "step_caption": "Perform a rescue breath.",
+      "step_caption_start": "04:50",
+      "step_caption_end": "05:00"
+    }
+  ],
+  "video_length": 768
+}

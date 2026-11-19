@@ -1,0 +1,45 @@
+{
+  "sample_id": 70224,
+  "video_id": "c5K4CQZNEg8",
+  "question": "how to perform cpr on a mannequin?",
+  "segment_start": "03:36",
+  "segment_end": "05:30",
+  "steps_list": [
+    {
+      "step_caption": "Ensure the area is safe before proceeding",
+      "step_caption_start": "03:36",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Check for a response from the victim and call for medical help",
+      "step_caption_start": "03:51",
+      "step_caption_end": "04:10"
+    },
+    {
+      "step_caption": "Clear the airway and prepare for breathing check",
+      "step_caption_start": "04:10",
+      "step_caption_end": "04:21"
+    },
+    {
+      "step_caption": "Check for breathing by placing your hand on the chest and listening for air",
+      "step_caption_start": "04:21",
+      "step_caption_end": "04:31"
+    },
+    {
+      "step_caption": "Begin chest compressions in the center of the chest",
+      "step_caption_start": "04:31",
+      "step_caption_end": "04:56"
+    },
+    {
+      "step_caption": "Provide two rescue breaths to the victim",
+      "step_caption_start": "04:56",
+      "step_caption_end": "05:03"
+    },
+    {
+      "step_caption": "Continue chest compressions until help arrives",
+      "step_caption_start": "05:03",
+      "step_caption_end": "05:30"
+    }
+  ],
+  "video_length": 346
+}

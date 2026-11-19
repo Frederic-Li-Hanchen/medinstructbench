@@ -1,0 +1,35 @@
+{
+  "sample_id": 462,
+  "video_id": "qqpL12muPhg",
+  "question": "how to use an analog weighing machine?",
+  "segment_start": "00:00",
+  "segment_end": "03:17",
+  "steps_list": [
+    {
+      "step_caption": "Step onto the weighing machine.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Move the lower sliding block to an estimated weight.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Adjust the lower sliding block if the pointer stays up.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Move the upper sliding block to fine-tune the weight.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Adjust the upper sliding block until the pointer balances perfectly.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:17"
+    }
+  ],
+  "video_length": 205
+}

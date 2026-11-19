@@ -1,0 +1,25 @@
+{
+  "sample_id": 44020,
+  "video_id": "K1vGuNHrjo4",
+  "question": "how to use a nasal spray?",
+  "segment_start": "00:59",
+  "segment_end": "02:02",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the nasal spray device.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Obstruct the opposite nostril.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Inhale and administer the spray.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "02:02"
+    }
+  ],
+  "video_length": 122
+}

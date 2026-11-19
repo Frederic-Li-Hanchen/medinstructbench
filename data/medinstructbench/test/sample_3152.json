@@ -1,0 +1,32 @@
+{
+  "sample_id": 3152,
+  "question": "How can I do crunch exercise to treat sciatic nerve pain?",
+  "video_id": "bgY7uWPOlRA",
+  "segment_start": "12:15",
+  "segment_end": "13:08",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie supine with knees bent and reach both hands down toward the thighs.",
+      "step_caption_start": "12:15",
+      "step_caption_end": "12:27"
+    },
+    {
+      "step_caption": "Perform a posterior pelvic tilt and tighten the abdominal muscles.",
+      "step_caption_start": "12:27",
+      "step_caption_end": "12:33"
+    },
+    {
+      "step_caption": "Lift the shoulder blades off the table, sliding the fingertips up to the kneecaps, then lower back down.",
+      "step_caption_start": "12:33",
+      "step_caption_end": "12:38"
+    },
+    {
+      "step_caption": "Repeat the crunches with the pelvis tilted, keeping the neck relaxed and the face looking up at the ceiling.",
+      "step_caption_start": "12:38",
+      "step_caption_end": "13:08"
+    }
+  ],
+  "video_length": 841
+}

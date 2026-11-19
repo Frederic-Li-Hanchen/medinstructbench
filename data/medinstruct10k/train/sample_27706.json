@@ -1,0 +1,30 @@
+{
+  "sample_id": 27706,
+  "video_id": "w4PczDTP7Kk",
+  "question": "how to perform chest compressions",
+  "segment_start": "01:23",
+  "segment_end": "01:48",
+  "steps_list": [
+    {
+      "step_caption": "Place the palm of your hand on the center of the sternum.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Interlace your fingers and pull them up.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Lean over the patient.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Deliver compressions at a depth of 2 to 2.4 inches and a rate of 100 to 120 times per minute.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:48"
+    }
+  ],
+  "video_length": 160
+}

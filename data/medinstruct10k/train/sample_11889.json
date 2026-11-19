@@ -1,0 +1,25 @@
+{
+  "sample_id": 11889,
+  "video_id": "MBINXunrse8",
+  "question": "how to read the compression depth indicator on a ZOLL AED Plus?",
+  "segment_start": "05:22",
+  "segment_end": "05:55",
+  "steps_list": [
+    {
+      "step_caption": "Perform chest compressions in sync with the AED metronome to generate a depth reading.",
+      "step_caption_start": "05:22",
+      "step_caption_end": "05:47"
+    },
+    {
+      "step_caption": "Identify the upper line on the compression depth indicator as representing 2 inches.",
+      "step_caption_start": "05:47",
+      "step_caption_end": "05:51"
+    },
+    {
+      "step_caption": "Identify the lower line on the compression depth indicator as representing 2.4 inches.",
+      "step_caption_start": "05:51",
+      "step_caption_end": "05:55"
+    }
+  ],
+  "video_length": 896
+}

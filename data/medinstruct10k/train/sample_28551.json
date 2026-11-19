@@ -1,0 +1,25 @@
+{
+  "sample_id": 28551,
+  "video_id": "VDaxj1pfsa4",
+  "question": "how to count the number of respirations?",
+  "segment_start": "01:25",
+  "segment_end": "01:47",
+  "steps_list": [
+    {
+      "step_caption": "Place your hand on the patient's chest or back.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Count every time the chest rises as one respiration and continue counting for one minute.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Alternatively, count for 30 seconds and multiply the number by 2.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:47"
+    }
+  ],
+  "video_length": 115
+}

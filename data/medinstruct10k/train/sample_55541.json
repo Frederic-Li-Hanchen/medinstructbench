@@ -1,0 +1,35 @@
+{
+  "sample_id": 55541,
+  "video_id": "cRyny3LFuEU",
+  "question": "how to transfer a person using a raised toilet seat with arm?",
+  "segment_start": "00:10",
+  "segment_end": "02:10",
+  "steps_list": [
+    {
+      "step_caption": "Lock the brakes on the wheelchair.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Remove the leg rests.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Position your knees to guard the weak leg and your hands at the hips.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Ask the patient to shift forward to the edge of the seat.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Ensure legs are tucked under the seat and prepare to stand up.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:10"
+    }
+  ],
+  "video_length": 160
+}

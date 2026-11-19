@@ -1,0 +1,35 @@
+{
+  "sample_id": 58249,
+  "video_id": "i-prMigMM2k",
+  "question": "how to perform an intra-oral manual therapy technique for the jaw to treat tmj?",
+  "segment_start": "04:57",
+  "segment_end": "06:03",
+  "steps_list": [
+    {
+      "step_caption": "Instruct the patient to take a deep breath in before the technique begins.",
+      "step_caption_start": "04:57",
+      "step_caption_end": "05:06"
+    },
+    {
+      "step_caption": "Have the patient lift their feet slightly and contract their abdominal muscles to suppress the gag reflex.",
+      "step_caption_start": "05:06",
+      "step_caption_end": "05:26"
+    },
+    {
+      "step_caption": "Ask the patient to open their mouth and deviate their lower jaw, then slide your index finger to the topmost muscle attachment point.",
+      "step_caption_start": "05:26",
+      "step_caption_end": "05:41"
+    },
+    {
+      "step_caption": "Remove your finger to give the patient a chance to swallow.",
+      "step_caption_start": "05:41",
+      "step_caption_end": "05:47"
+    },
+    {
+      "step_caption": "Reinsert your finger, ask the patient to take a deep breath in and exhale slowly, then remove your finger.",
+      "step_caption_start": "05:47",
+      "step_caption_end": "06:03"
+    }
+  ],
+  "video_length": 407
+}

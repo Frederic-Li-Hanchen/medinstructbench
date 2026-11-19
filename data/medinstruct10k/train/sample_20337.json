@@ -1,0 +1,30 @@
+{
+  "sample_id": 20337,
+  "video_id": "DLEZ9z63FNg",
+  "question": "how to check if a newborn is conscious before giving CPR?",
+  "segment_start": "00:13",
+  "segment_end": "01:07",
+  "steps_list": [
+    {
+      "step_caption": "Flick the soles of the newborn's feet to check for consciousness.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Perform a head tilt-chin lift and look, listen, and feel for breathing.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Give the newborn two quick breaths and check for chest rise.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Locate the center of the baby's chest and use two fingers to begin compressions.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:07"
+    }
+  ],
+  "video_length": 110
+}

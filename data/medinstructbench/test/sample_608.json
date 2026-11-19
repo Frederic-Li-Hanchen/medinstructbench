@@ -1,0 +1,27 @@
+{
+  "sample_id": 608,
+  "question": "How to get a squeeze in the quads during a knee extension exercise?",
+  "video_id": "VWMxjFuYHPc",
+  "segment_start": "09:44",
+  "segment_end": "10:10",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Straighten the knee fully and pull the toes up toward you to contract the quadriceps.",
+      "step_caption_start": "09:44",
+      "step_caption_end": "09:52"
+    },
+    {
+      "step_caption": "Optionally, extend the knee without pulling the toes up.",
+      "step_caption_start": "09:52",
+      "step_caption_end": "09:58"
+    },
+    {
+      "step_caption": "Extend the knee again while pulling the toes up to maximize the quadriceps squeeze.",
+      "step_caption_start": "09:58",
+      "step_caption_end": "10:10"
+    }
+  ],
+  "video_length": 806
+}

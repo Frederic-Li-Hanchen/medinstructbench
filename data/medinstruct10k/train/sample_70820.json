@@ -1,0 +1,30 @@
+{
+  "sample_id": 70820,
+  "video_id": "YfI6bsAbRFE",
+  "question": "how to clean night guard trays?",
+  "segment_start": "00:00",
+  "segment_end": "01:37",
+  "steps_list": [
+    {
+      "step_caption": "Brush the night guard trays.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Fill a cup with water.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Take out the denture cleaner tablet.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Place the tablet and the night guard trays in the cup.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:37"
+    }
+  ],
+  "video_length": 98
+}

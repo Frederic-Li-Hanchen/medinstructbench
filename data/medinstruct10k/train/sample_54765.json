@@ -1,0 +1,30 @@
+{
+  "sample_id": 54765,
+  "video_id": "AWt-ZcIfo3o",
+  "question": "how to use a test strip to check someone's blood sugar?",
+  "segment_start": "02:13",
+  "segment_end": "03:07",
+  "steps_list": [
+    {
+      "step_caption": "Take a test strip out of its container.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Insert the test strip into the meter.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Verify the code on the meter matches the code on the test strip container.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Prepare the lancing device.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:07"
+    }
+  ],
+  "video_length": 891
+}

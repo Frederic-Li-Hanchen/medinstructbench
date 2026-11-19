@@ -1,0 +1,35 @@
+{
+  "sample_id": 24405,
+  "video_id": "4YjFZoQ47do",
+  "question": "how to prepare for the insertion of the catheter?",
+  "segment_start": "08:39",
+  "segment_end": "10:06",
+  "steps_list": [
+    {
+      "step_caption": "Take the betadine out of the bag and set it aside.",
+      "step_caption_start": "08:39",
+      "step_caption_end": "08:55"
+    },
+    {
+      "step_caption": "Pull the plastic cover off the catheter.",
+      "step_caption_start": "08:55",
+      "step_caption_end": "09:06"
+    },
+    {
+      "step_caption": "Put the lubricant on the end of the catheter.",
+      "step_caption_start": "09:06",
+      "step_caption_end": "09:15"
+    },
+    {
+      "step_caption": "Clean the surrounding area of the urethra with the betadine.",
+      "step_caption_start": "09:15",
+      "step_caption_end": "09:54"
+    },
+    {
+      "step_caption": "Insert the catheter into the urethra.",
+      "step_caption_start": "09:54",
+      "step_caption_end": "10:06"
+    }
+  ],
+  "video_length": 819
+}

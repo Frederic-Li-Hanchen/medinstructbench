@@ -1,0 +1,20 @@
+{
+  "sample_id": 14238,
+  "video_id": "fxqTK_iEPDY",
+  "question": "how to dump the contents of a capsule into a white bowl?",
+  "segment_start": "01:14",
+  "segment_end": "01:31",
+  "steps_list": [
+    {
+      "step_caption": "Hold a capsule and a white bowl.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Open the capsule and dump the contents into the bowl.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:31"
+    }
+  ],
+  "video_length": 309
+}

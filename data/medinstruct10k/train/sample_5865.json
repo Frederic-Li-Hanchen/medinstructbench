@@ -1,0 +1,35 @@
+{
+  "sample_id": 5865,
+  "video_id": "W35V_4Qlqxg",
+  "question": "how to apply a triangular bandage arm sling",
+  "segment_start": "00:00",
+  "segment_end": "01:08",
+  "steps_list": [
+    {
+      "step_caption": "Position the triangular bandage under the injured arm and over the opposite shoulder.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:11"
+    },
+    {
+      "step_caption": "Tie a knot at the apex of the bandage to secure the elbow.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Retrieve and place padding on the back of the patient's neck to prevent chafing.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Tie the ends of the bandage together behind the patient's neck.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Adjust the sling to ensure the arm is slightly elevated and properly supported.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:08"
+    }
+  ],
+  "video_length": 67
+}

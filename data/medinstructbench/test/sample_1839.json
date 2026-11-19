@@ -1,0 +1,32 @@
+{
+  "sample_id": 1839,
+  "question": "How to remove tartar from teeth using lemon juice?",
+  "video_id": "CChuqOX449w",
+  "segment_start": "03:20",
+  "segment_end": "03:37",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Note that lemon acids dissolve plaque and whiten teeth.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Dip the toothbrush in fresh lemon juice and gently rub it over the teeth.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Leave the lemon juice on the teeth for a minute.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:33"
+    },
+    {
+      "step_caption": "Rinse the mouth.",
+      "step_caption_start": "03:33",
+      "step_caption_end": "03:37"
+    }
+  ],
+  "video_length": 535
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 2028,
+  "question": "How one can do wrist external stretches to keep the mobility and flexibility of stretch up the wrist flexors?",
+  "video_id": "OpxmlvkufE4",
+  "segment_start": "01:06",
+  "segment_end": "01:26",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Place your palms down on a flat surface with the fingers pointing outwards.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Lean your body from side to side over the hands to stretch the wrist flexors.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:26"
+    }
+  ],
+  "video_length": 186
+}

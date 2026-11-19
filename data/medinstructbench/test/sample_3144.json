@@ -1,0 +1,47 @@
+{
+  "sample_id": 3144,
+  "question": "How to detect the key signs of a stroke?",
+  "video_id": "PhH9a0kIwmk",
+  "segment_start": "00:26",
+  "segment_end": "01:36",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Use the FAST guide, starting by checking the face for weakness such as a droopy mouth or eye or an uneven smile.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Check for arm weakness by asking the casualty to raise both arms.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Check for speech problems by asking the casualty a simple question, such as their name.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Call 999 or 112 for emergency help and tell them you suspect a stroke.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Keep the casualty comfortable and supported, and reassure them.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Do not give the casualty anything to eat or drink.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Monitor the casualty's level of response until help arrives.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:36"
+    }
+  ],
+  "video_length": 140
+}

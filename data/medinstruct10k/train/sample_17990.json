@@ -1,0 +1,25 @@
+{
+  "sample_id": 17990,
+  "video_id": "2uubCtzOzX0",
+  "question": "how to dry an instrument?",
+  "segment_start": "04:33",
+  "segment_end": "05:23",
+  "steps_list": [
+    {
+      "step_caption": "Dry the instruments by purging them with nitrogen or compressed air.",
+      "step_caption_start": "04:33",
+      "step_caption_end": "04:57"
+    },
+    {
+      "step_caption": "Allow the instrument basket to automatically raise out of the tank upon cycle completion.",
+      "step_caption_start": "04:57",
+      "step_caption_end": "05:11"
+    },
+    {
+      "step_caption": "Remove the dried instruments from the tank for the next processing step.",
+      "step_caption_start": "05:11",
+      "step_caption_end": "05:23"
+    }
+  ],
+  "video_length": 332
+}

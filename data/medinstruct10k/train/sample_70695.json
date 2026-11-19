@@ -1,0 +1,25 @@
+{
+  "sample_id": 70695,
+  "video_id": "CB86Cj3FYus",
+  "question": "how to perform cpr on an unconscious adult?",
+  "segment_start": "06:02",
+  "segment_end": "06:41",
+  "steps_list": [
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "06:02",
+      "step_caption_end": "06:09"
+    },
+    {
+      "step_caption": "Place a barrier device over the mouth, pinch the nose, and tilt the head back to open the airway.",
+      "step_caption_start": "06:09",
+      "step_caption_end": "06:17"
+    },
+    {
+      "step_caption": "Give two rescue breaths while watching for the chest to rise, and continue this process until help arrives.",
+      "step_caption_start": "06:17",
+      "step_caption_end": "06:41"
+    }
+  ],
+  "video_length": 401
+}

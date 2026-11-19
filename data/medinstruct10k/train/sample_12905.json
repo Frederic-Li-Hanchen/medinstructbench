@@ -1,0 +1,35 @@
+{
+  "sample_id": 12905,
+  "video_id": "f2x_zdty8Uc",
+  "question": "how to clean a g-tube with a q-tip?",
+  "segment_start": "04:54",
+  "segment_end": "05:39",
+  "steps_list": [
+    {
+      "step_caption": "Clean the bottom half around the g-tube with a Q-tip.",
+      "step_caption_start": "04:54",
+      "step_caption_end": "05:04"
+    },
+    {
+      "step_caption": "Clean the top half around the g-tube with a new Q-tip.",
+      "step_caption_start": "05:04",
+      "step_caption_end": "05:13"
+    },
+    {
+      "step_caption": "Rinse the bottom half around the g-tube with a clean Q-tip.",
+      "step_caption_start": "05:13",
+      "step_caption_end": "05:25"
+    },
+    {
+      "step_caption": "Rinse the top half around the g-tube with another clean Q-tip.",
+      "step_caption_start": "05:25",
+      "step_caption_end": "05:36"
+    },
+    {
+      "step_caption": "Use a dry Q-tip to dry the area around the g-tube.",
+      "step_caption_start": "05:36",
+      "step_caption_end": "05:39"
+    }
+  ],
+  "video_length": 398
+}

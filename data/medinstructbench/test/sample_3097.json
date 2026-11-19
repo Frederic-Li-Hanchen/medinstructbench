@@ -1,0 +1,32 @@
+{
+  "sample_id": 3097,
+  "question": "How to do an isometric contraction on the head that helps to get rid of neck pain?",
+  "video_id": "NLlb2KdLbVc",
+  "segment_start": "14:07",
+  "segment_end": "15:37",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Place your left hand on your forehead and push your head forward against it in an isometric hold, keeping shoulders down and chest up.",
+      "step_caption_start": "14:07",
+      "step_caption_end": "14:36"
+    },
+    {
+      "step_caption": "Place your hand on the side of your head and push your head sideways toward the left shoulder against it isometrically.",
+      "step_caption_start": "14:36",
+      "step_caption_end": "15:01"
+    },
+    {
+      "step_caption": "Place your right hand on the other side of your head and push your head sideways against it isometrically with upright posture.",
+      "step_caption_start": "15:01",
+      "step_caption_end": "15:25"
+    },
+    {
+      "step_caption": "Place your hand on your forehead again and push your head forward against it isometrically.",
+      "step_caption_start": "15:25",
+      "step_caption_end": "15:37"
+    }
+  ],
+  "video_length": 1062
+}

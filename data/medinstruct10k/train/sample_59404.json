@@ -1,0 +1,25 @@
+{
+  "sample_id": 59404,
+  "video_id": "zRuStCoI6uQ",
+  "question": "how to pair an ios device with a blood pressure monitor?",
+  "segment_start": "00:00",
+  "segment_end": "00:45",
+  "steps_list": [
+    {
+      "step_caption": "Go to devices in the patientMpower app.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Press and hold the start button on the blood pressure monitor.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Select the blood pressure monitor on the app and complete the pairing.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:45"
+    }
+  ],
+  "video_length": 46
+}

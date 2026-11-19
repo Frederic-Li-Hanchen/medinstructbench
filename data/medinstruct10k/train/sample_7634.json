@@ -1,0 +1,35 @@
+{
+  "sample_id": 7634,
+  "video_id": "g0ujRLO--5w",
+  "question": "how to use a glove to irrigate a wound?",
+  "segment_start": "00:44",
+  "segment_end": "02:12",
+  "steps_list": [
+    {
+      "step_caption": "Prepare a clean examination glove and open a bottle of clean water.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Pour the clean water into the glove.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Seal and twist the top of the glove to hold the water.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Puncture a small hole in the glove using a sharp tool.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Squeeze the glove to create a stream of water and irrigate the wound.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "02:12"
+    }
+  ],
+  "video_length": 133
+}

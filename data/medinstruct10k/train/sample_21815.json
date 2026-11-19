@@ -1,0 +1,30 @@
+{
+  "sample_id": 21815,
+  "video_id": "BS39qXij-Jg",
+  "question": "how to prepare a new needle for a victoza pen?",
+  "segment_start": "00:00",
+  "segment_end": "00:35",
+  "steps_list": [
+    {
+      "step_caption": "Check the pen label to verify it is your Victoza pen.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:11"
+    },
+    {
+      "step_caption": "Check the needle cap and paper tab to identify the needle you are using.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:17"
+    },
+    {
+      "step_caption": "Attach a new NovoTwist needle with a simple one-twist attachment.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Screw on a new NovoFine needle onto the pen.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:35"
+    }
+  ],
+  "video_length": 140
+}

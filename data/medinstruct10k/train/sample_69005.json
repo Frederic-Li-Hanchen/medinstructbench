@@ -1,0 +1,35 @@
+{
+  "sample_id": 69005,
+  "video_id": "5ioZYvpSk-w",
+  "question": "how to check if a contact lens is inside out?",
+  "segment_start": "00:07",
+  "segment_end": "00:37",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands with soap and water.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:10"
+    },
+    {
+      "step_caption": "Dry your hands with a clean towel.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Remove your contact lens from its package or case.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:20"
+    },
+    {
+      "step_caption": "Rinse the contact lens off with contact lens solution.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Check to make sure your contact lens isn't inside out by looking for a U over a V shape.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:37"
+    }
+  ],
+  "video_length": 220
+}

@@ -1,0 +1,32 @@
+{
+  "sample_id": 2813,
+  "question": "How to self-diagnose shoulder pain as shoulder impingement?",
+  "video_id": "4h3V6F4Rl_k",
+  "segment_start": "05:22",
+  "segment_end": "06:26",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Place your right hand on your left shoulder to test the right shoulder for impingement.",
+      "step_caption_start": "05:22",
+      "step_caption_end": "05:59"
+    },
+    {
+      "step_caption": "Raise the elbow up while keeping the hand on the opposite shoulder and check for pain.",
+      "step_caption_start": "05:59",
+      "step_caption_end": "06:07"
+    },
+    {
+      "step_caption": "Perform the drop arm test by lifting the arm all the way up overhead using the other hand.",
+      "step_caption_start": "06:07",
+      "step_caption_end": "06:15"
+    },
+    {
+      "step_caption": "Slowly lower the arm and note any painful arc or inability to hold it up.",
+      "step_caption_start": "06:15",
+      "step_caption_end": "06:26"
+    }
+  ],
+  "video_length": 405
+}

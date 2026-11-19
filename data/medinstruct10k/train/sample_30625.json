@@ -1,0 +1,30 @@
+{
+  "sample_id": 30625,
+  "video_id": "YnCHaiAMS4I",
+  "question": "how to scan a prescription bottle with a smart phone?",
+  "segment_start": "10:06",
+  "segment_end": "10:52",
+  "steps_list": [
+    {
+      "step_caption": "Use good lighting to take a picture of the prescription bottle.",
+      "step_caption_start": "10:06",
+      "step_caption_end": "10:15"
+    },
+    {
+      "step_caption": "Avoid blocking the label with your fingers.",
+      "step_caption_start": "10:15",
+      "step_caption_end": "10:22"
+    },
+    {
+      "step_caption": "Frame and focus the label while taking the picture.",
+      "step_caption_start": "10:22",
+      "step_caption_end": "10:38"
+    },
+    {
+      "step_caption": "Take multiple pictures to capture all the details of the prescription.",
+      "step_caption_start": "10:38",
+      "step_caption_end": "10:52"
+    }
+  ],
+  "video_length": 888
+}

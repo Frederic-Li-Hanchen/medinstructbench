@@ -1,0 +1,35 @@
+{
+  "sample_id": 70159,
+  "video_id": "VGLJO6MhtwE",
+  "question": "how items are prepped and packed for sterilization?",
+  "segment_start": "00:32",
+  "segment_end": "04:36",
+  "steps_list": [
+    {
+      "step_caption": "Clean items and put them in a washer.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Sort the items in the prep and pack section.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Wrap the items in specialized cloth.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "03:26"
+    },
+    {
+      "step_caption": "Put the wrapped items in a sterilizer.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "04:05"
+    },
+    {
+      "step_caption": "Store the sterile items.",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:36"
+    }
+  ],
+  "video_length": 287
+}

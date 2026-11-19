@@ -1,0 +1,25 @@
+{
+  "sample_id": 4903,
+  "video_id": "utzwA3q88IU",
+  "question": "how to perform nasal irrigation to flush out irritants",
+  "segment_start": "02:23",
+  "segment_end": "03:02",
+  "steps_list": [
+    {
+      "step_caption": "Tilt your head significantly to one side.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Begin pouring the saline solution into the upper nostril.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Pour the solution quickly to completely flush irritants out the other nostril.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "03:02"
+    }
+  ],
+  "video_length": 242
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 64793,
+  "video_id": "iKLJEg9DQZs",
+  "question": "how to attach the splint to the finger?",
+  "segment_start": "04:59",
+  "segment_end": "06:18",
+  "steps_list": [
+    {
+      "step_caption": "Keep the hand on the towel and lift the finger.",
+      "step_caption_start": "04:59",
+      "step_caption_end": "05:04"
+    },
+    {
+      "step_caption": "Wrap tape around the finger below the nail.",
+      "step_caption_start": "05:04",
+      "step_caption_end": "05:26"
+    },
+    {
+      "step_caption": "Slide the splint over the finger.",
+      "step_caption_start": "05:26",
+      "step_caption_end": "05:42"
+    },
+    {
+      "step_caption": "Secure the splint with a second piece of tape.",
+      "step_caption_start": "05:42",
+      "step_caption_end": "06:18"
+    }
+  ],
+  "video_length": 381
+}

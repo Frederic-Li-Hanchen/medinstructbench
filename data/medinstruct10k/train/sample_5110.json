@@ -1,0 +1,40 @@
+{
+  "sample_id": 5110,
+  "video_id": "OUoYy02OrvY",
+  "question": "how to apply a band-aid properly?",
+  "segment_start": "02:49",
+  "segment_end": "04:45",
+  "steps_list": [
+    {
+      "step_caption": "Select a suitably sized band-aid to ensure proper wound coverage.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "03:32"
+    },
+    {
+      "step_caption": "Tear open the wrapper and remove the band-aid.",
+      "step_caption_start": "03:32",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "Hold the band-aid by the paper tabs and fold them back.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "03:54"
+    },
+    {
+      "step_caption": "Peel off one paper tab and stick the exposed adhesive to the skin.",
+      "step_caption_start": "03:54",
+      "step_caption_end": "04:04"
+    },
+    {
+      "step_caption": "Pull off the second paper tab to completely secure the band-aid.",
+      "step_caption_start": "04:04",
+      "step_caption_end": "04:14"
+    },
+    {
+      "step_caption": "Press the exposed pad onto the skin and pull both tabs to apply the band-aid to someone else.",
+      "step_caption_start": "04:14",
+      "step_caption_end": "04:45"
+    }
+  ],
+  "video_length": 284
+}

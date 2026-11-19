@@ -1,0 +1,30 @@
+{
+  "sample_id": 63014,
+  "video_id": "bvtCcN4lvpA",
+  "question": "how to walk with the crutches?",
+  "segment_start": "01:06",
+  "segment_end": "01:25",
+  "steps_list": [
+    {
+      "step_caption": "Hold the crutches to the sides of your body.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Place the crutches forward to maintain balance.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Step forward between the crutches with the operative leg, using hands and wrists to control the body weight placed on it.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Step forward with the non-operative leg to meet the operative leg.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:25"
+    }
+  ],
+  "video_length": 185
+}

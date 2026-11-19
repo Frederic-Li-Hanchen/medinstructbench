@@ -1,0 +1,30 @@
+{
+  "sample_id": 57318,
+  "video_id": "D24WcMPOQW8",
+  "question": "how to prevent skin burns from surgical microscopes?",
+  "segment_start": "00:06",
+  "segment_end": "01:52",
+  "steps_list": [
+    {
+      "step_caption": "Start the microscope with minimal light and increase it gradually",
+      "step_caption_start": "00:06",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Focus the light only on the surgical area and turn it off when not needed",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Keep the surgical incision site cool with wet sponges or towels",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Minimize the use of metal instruments and keep them moist throughout the procedure",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:52"
+    }
+  ],
+  "video_length": 112
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 55323,
+  "video_id": "t9chmk8iFno",
+  "question": "how to prepare a sterile catheter?",
+  "segment_start": "03:03",
+  "segment_end": "04:59",
+  "steps_list": [
+    {
+      "step_caption": "Open the drape and place it under the patient.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Take out the sterile gloves and lay them down.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "04:03"
+    },
+    {
+      "step_caption": "Remove the box containing cotton balls, iodine, and lubricating jelly.",
+      "step_caption_start": "04:03",
+      "step_caption_end": "04:24"
+    },
+    {
+      "step_caption": "Remove the blue sterile covering from the catheter.",
+      "step_caption_start": "04:24",
+      "step_caption_end": "04:59"
+    }
+  ],
+  "video_length": 462
+}

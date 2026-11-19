@@ -1,0 +1,30 @@
+{
+  "sample_id": 66449,
+  "video_id": "elGPkPwXYLs",
+  "question": "how to perform crutches through swing through crutches?",
+  "segment_start": "05:47",
+  "segment_end": "05:53",
+  "steps_list": [
+    {
+      "step_caption": "Place both crutches forward.",
+      "step_caption_start": "05:47",
+      "step_caption_end": "05:48"
+    },
+    {
+      "step_caption": "Swing your body through the crutches.",
+      "step_caption_start": "05:48",
+      "step_caption_end": "05:49"
+    },
+    {
+      "step_caption": "Place both crutches forward again.",
+      "step_caption_start": "05:49",
+      "step_caption_end": "05:51"
+    },
+    {
+      "step_caption": "Swing your body through the crutches again.",
+      "step_caption_start": "05:51",
+      "step_caption_end": "05:53"
+    }
+  ],
+  "video_length": 354
+}

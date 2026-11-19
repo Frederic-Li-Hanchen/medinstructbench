@@ -1,0 +1,25 @@
+{
+  "sample_id": 11631,
+  "video_id": "5iid_kRPpOQ",
+  "question": "how to measure the concha bowl of the ear?",
+  "segment_start": "02:06",
+  "segment_end": "02:29",
+  "steps_list": [
+    {
+      "step_caption": "Find the concha bowl or helix bowl.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Identify the bottom point on the ear and the point where the loop intersects.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Measure the distance between these two points.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:29"
+    }
+  ],
+  "video_length": 267
+}

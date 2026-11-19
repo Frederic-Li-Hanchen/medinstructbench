@@ -1,0 +1,22 @@
+{
+  "sample_id": 2004,
+  "question": "How to lift anything properly to prevent a bulging or herniated disc?",
+  "video_id": "l18hECSryX4",
+  "segment_start": "05:35",
+  "segment_end": "06:28",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Limit how much lifting you do.",
+      "step_caption_start": "05:35",
+      "step_caption_end": "05:40"
+    },
+    {
+      "step_caption": "Lift correctly by keeping your spine straight, with head, mid back and low back aligned, instead of rounding your back.",
+      "step_caption_start": "05:40",
+      "step_caption_end": "06:28"
+    }
+  ],
+  "video_length": 653
+}

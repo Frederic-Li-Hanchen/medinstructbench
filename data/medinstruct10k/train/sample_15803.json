@@ -1,0 +1,30 @@
+{
+  "sample_id": 15803,
+  "video_id": "urUo3o-Cyvs",
+  "question": "how to measure lumbar flexion with a goniometer?",
+  "segment_start": "02:18",
+  "segment_end": "03:09",
+  "steps_list": [
+    {
+      "step_caption": "Place the axis of the goniometer on the iliac crest and the stationary arm bisecting the ASIS and PSIS.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Align the mobile arm with the mid-axillary line.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Instruct the patient to bend forward.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Read the measurement on the goniometer.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:09"
+    }
+  ],
+  "video_length": 190
+}

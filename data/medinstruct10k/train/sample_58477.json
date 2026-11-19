@@ -1,0 +1,20 @@
+{
+  "sample_id": 58477,
+  "video_id": "GO403T2tlQo",
+  "question": "how to walk with crutches?",
+  "segment_start": "02:17",
+  "segment_end": "03:23",
+  "steps_list": [
+    {
+      "step_caption": "Hop forward with the crutches.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Walk with toe-touch weight bearing.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "03:23"
+    }
+  ],
+  "video_length": 303
+}

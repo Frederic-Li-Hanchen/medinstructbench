@@ -1,0 +1,67 @@
+{
+  "sample_id": 1975,
+  "question": "How to massage the foot with a sports ball for bone spur pain relief?",
+  "video_id": "pNzch7ACov4",
+  "segment_start": "02:31",
+  "segment_end": "04:08",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get a tennis or lacrosse ball to use instead of the thumbs.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Place the ball on the floor in front of the foot.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Place the arch of the foot on the ball and apply sustained pressure.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Roll the ball back and forth under the foot, working around very tender spots.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Hold pressure on one spot for 12 to 30 seconds, then move the ball to the next location.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Perform a cross-friction massage with the ball.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Roll the foot forward and backward over the ball.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "Place the Body Track massage device with a ball under the foot.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Add a second ball to the track.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "03:57"
+    },
+    {
+      "step_caption": "Move the balls to the wider or narrower tracks to set their spacing.",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:01"
+    },
+    {
+      "step_caption": "Roll the foot over the balls in the device.",
+      "step_caption_start": "04:01",
+      "step_caption_end": "04:08"
+    }
+  ],
+  "video_length": 384
+}

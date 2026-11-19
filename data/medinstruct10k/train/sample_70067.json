@@ -1,0 +1,25 @@
+{
+  "sample_id": 70067,
+  "video_id": "71ciePI5KHc",
+  "question": "how to place the pads without the blue plastic on the patients?",
+  "segment_start": "01:15",
+  "segment_end": "01:50",
+  "steps_list": [
+    {
+      "step_caption": "Take off the plastic covers on both pads and put one pad on the chest.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Put the second pad on the patient's chest.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Plug the pad into the AED device.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:50"
+    }
+  ],
+  "video_length": 195
+}

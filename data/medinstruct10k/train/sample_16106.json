@@ -1,0 +1,30 @@
+{
+  "sample_id": 16106,
+  "video_id": "FlNXMZ_cUGM",
+  "question": "how to measure lumbar extension range of motion using inclinometers?",
+  "segment_start": "03:08",
+  "segment_end": "03:40",
+  "steps_list": [
+    {
+      "step_caption": "Instruct the patient to place their hands on their hips for stability.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Position the inclinometers on the spine and zero them out.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Instruct the patient to perform lumbar extension.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:35"
+    },
+    {
+      "step_caption": "Calculate the true lumbar extension by subtracting the lower inclinometer reading from the upper reading.",
+      "step_caption_start": "03:35",
+      "step_caption_end": "03:40"
+    }
+  ],
+  "video_length": 228
+}

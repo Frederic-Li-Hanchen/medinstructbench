@@ -1,0 +1,27 @@
+{
+  "sample_id": 2782,
+  "question": "How to treat a herniated disc with an exercise while lying down?",
+  "video_id": "kyEF16tBBxo",
+  "segment_start": "00:31",
+  "segment_end": "01:45",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Lie flat on your stomach in the prone position.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Keeping your hips down, prop up on your elbows and hold for about 30 seconds, repeating about 3 times with rests.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Progress to a prone push-up, pressing up on your hands while keeping your hips down, and repeat with short rests.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:45"
+    }
+  ],
+  "video_length": 207
+}

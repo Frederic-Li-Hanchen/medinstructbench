@@ -1,0 +1,40 @@
+{
+  "sample_id": 27746,
+  "video_id": "Osb2aQC169k",
+  "question": "how to perform adult cpr",
+  "segment_start": "00:03",
+  "segment_end": "00:55",
+  "steps_list": [
+    {
+      "step_caption": "Check for danger and assess consciousness by gently shaking the person's shoulders and speaking to them.",
+      "step_caption_start": "00:03",
+      "step_caption_end": "00:12"
+    },
+    {
+      "step_caption": "If the person is unconscious, open their airway by tilting their head back and lifting their chin.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:21"
+    },
+    {
+      "step_caption": "Check for breathing by looking, listening, and feeling for normal breaths for up to ten seconds.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "If unresponsive and not breathing, begin CPR with thirty chest compressions and direct someone to call an ambulance.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Pinch the person's nose and give two rescue breaths, then continue cycles of thirty compressions and two breaths.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Ask a bystander to fetch a defibrillator if one is available nearby while you continue CPR.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:55"
+    }
+  ],
+  "video_length": 57
+}

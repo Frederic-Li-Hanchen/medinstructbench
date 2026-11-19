@@ -1,0 +1,35 @@
+{
+  "sample_id": 56439,
+  "video_id": "Wo6zMbBCGkc",
+  "question": "how to dress a baby?",
+  "segment_start": "00:14",
+  "segment_end": "02:08",
+  "steps_list": [
+    {
+      "step_caption": "Decide what your baby should wear based on the situation.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Lie the baby down on a safe surface.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Change your baby's diaper first.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Dress the baby in a one-piece outfit.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Put on the top first if you choose a two-piece outfit.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:08"
+    }
+  ],
+  "video_length": 226
+}

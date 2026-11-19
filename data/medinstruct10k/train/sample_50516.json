@@ -1,0 +1,30 @@
+{
+  "sample_id": 50516,
+  "video_id": "THoVkxRzk8g",
+  "question": "how to irrigate and pack an open surgical wound",
+  "segment_start": "00:20",
+  "segment_end": "01:51",
+  "steps_list": [
+    {
+      "step_caption": "Place gauze below the wound to catch irrigation runoff",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Spray wound cleanser to irrigate the wound",
+      "step_caption_start": "00:43",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Pat the wound dry with clean gauze",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Pack the wound with a continuous strip of gauze",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:51"
+    }
+  ],
+  "video_length": 352
+}

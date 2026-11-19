@@ -1,0 +1,75 @@
+{
+  "sample_id": 14630,
+  "video_id": "pkn4hYvcaD0",
+  "question": "how to take a urine sample?",
+  "segment_start": "03:04",
+  "segment_end": "05:33",
+  "steps_list": [
+    {
+      "step_caption": "Remove the sterile syringe from its packaging.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Twist the catheter tubing to access the sample port.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:27"
+    },
+    {
+      "step_caption": "Clean the sample port with an alcohol swab.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:40"
+    },
+    {
+      "step_caption": "Remove the cap from the syringe and insert the needle into the sample port.",
+      "step_caption_start": "03:40",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Pull back the plunger to draw the urine sample into the syringe.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "03:58"
+    },
+    {
+      "step_caption": "Remove the syringe from the port and carefully replace the needle cap.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:06"
+    },
+    {
+      "step_caption": "Unscrew the needle and dispose of it in a sharps container.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:14"
+    },
+    {
+      "step_caption": "Dispense the urine from the syringe into a specimen cup.",
+      "step_caption_start": "04:14",
+      "step_caption_end": "04:27"
+    },
+    {
+      "step_caption": "Dispose of the empty syringe in the sharps container.",
+      "step_caption_start": "04:27",
+      "step_caption_end": "04:31"
+    },
+    {
+      "step_caption": "Securely close the specimen cup with its lid.",
+      "step_caption_start": "04:31",
+      "step_caption_end": "04:39"
+    },
+    {
+      "step_caption": "Label the specimen cup with the patient's information.",
+      "step_caption_start": "04:39",
+      "step_caption_end": "05:02"
+    },
+    {
+      "step_caption": "Place the specimen cup and a lab slip into a biohazard bag.",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:26"
+    },
+    {
+      "step_caption": "Unclamp the catheter tubing.",
+      "step_caption_start": "05:26",
+      "step_caption_end": "05:33"
+    }
+  ],
+  "video_length": 386
+}

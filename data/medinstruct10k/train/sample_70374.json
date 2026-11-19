@@ -1,0 +1,35 @@
+{
+  "sample_id": 70374,
+  "video_id": "DL-WGO_Jg0U",
+  "question": "how to get an insect out of the ear?",
+  "segment_start": "00:28",
+  "segment_end": "02:35",
+  "steps_list": [
+    {
+      "step_caption": "Shine a torch directly into the ear.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Drip olive oil into the ear canal.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Alternatively, drip a mixture of salt and cooled boiled water into the ear.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Place a tissue over the ear and turn the head over.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Lift the tissue to check if the insect has come out.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:35"
+    }
+  ],
+  "video_length": 155
+}

@@ -1,0 +1,45 @@
+{
+  "sample_id": 60439,
+  "video_id": "S60aOwgztv0",
+  "question": "how to measure the thumb using a goniometer?",
+  "segment_start": "12:19",
+  "segment_end": "13:03",
+  "steps_list": [
+    {
+      "step_caption": "Seat the patient with their forearm fully pronated and resting on a table.",
+      "step_caption_start": "12:19",
+      "step_caption_end": "12:28"
+    },
+    {
+      "step_caption": "Place the axis of the goniometer on the dorsal surface of the CMC joint of the thumb.",
+      "step_caption_start": "12:28",
+      "step_caption_end": "12:34"
+    },
+    {
+      "step_caption": "Align the stationary arm on the dorsal surface in line with the forearm.",
+      "step_caption_start": "12:34",
+      "step_caption_end": "12:39"
+    },
+    {
+      "step_caption": "Align the movable arm on the dorsal surface of the first metacarpal.",
+      "step_caption_start": "12:39",
+      "step_caption_end": "12:44"
+    },
+    {
+      "step_caption": "Record the starting position as 0 degrees.",
+      "step_caption_start": "12:44",
+      "step_caption_end": "12:49"
+    },
+    {
+      "step_caption": "Instruct the patient to move their thumb away from the hand as far as possible.",
+      "step_caption_start": "12:49",
+      "step_caption_end": "12:57"
+    },
+    {
+      "step_caption": "Measure and record the ending position.",
+      "step_caption_start": "12:57",
+      "step_caption_end": "13:03"
+    }
+  ],
+  "video_length": 786
+}

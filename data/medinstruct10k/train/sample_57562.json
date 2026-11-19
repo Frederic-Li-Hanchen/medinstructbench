@@ -1,0 +1,35 @@
+{
+  "sample_id": 57562,
+  "video_id": "DNFllBnbV1o",
+  "question": "how to hold the eyelids open for eye procedures?",
+  "segment_start": "04:59",
+  "segment_end": "05:37",
+  "steps_list": [
+    {
+      "step_caption": "Pull the lower eyelid down using the ring or index finger.",
+      "step_caption_start": "04:59",
+      "step_caption_end": "05:09"
+    },
+    {
+      "step_caption": "Pull the upper eyelid up and out of the way.",
+      "step_caption_start": "05:09",
+      "step_caption_end": "05:16"
+    },
+    {
+      "step_caption": "Grasp the lower eyelid at the lashes and pin it to the bone underneath.",
+      "step_caption_start": "05:16",
+      "step_caption_end": "05:22"
+    },
+    {
+      "step_caption": "Grasp the upper eyelid at the lashes and pin it to the bone above.",
+      "step_caption_start": "05:22",
+      "step_caption_end": "05:29"
+    },
+    {
+      "step_caption": "Attempt to blink to verify that the eyelids are securely pinned.",
+      "step_caption_start": "05:29",
+      "step_caption_end": "05:37"
+    }
+  ],
+  "video_length": 580
+}

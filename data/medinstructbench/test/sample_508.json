@@ -1,0 +1,27 @@
+{
+  "sample_id": 508,
+  "question": "How to get neck pain relief by rotating and bending the neck?",
+  "video_id": "was4RtzpfJs",
+  "segment_start": "01:24",
+  "segment_end": "02:14",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Warm up by turning the head side to side, about five times each way.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Bend the neck sideways, bringing the ear toward the shoulder, about five times each side.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Roll the shoulders a few times.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:14"
+    }
+  ],
+  "video_length": 488
+}

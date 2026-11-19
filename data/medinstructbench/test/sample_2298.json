@@ -1,0 +1,42 @@
+{
+  "sample_id": 2298,
+  "question": "How to perform the y-, t-, and a-pose exercises to strengthen the rotator cuff?",
+  "video_id": "Aq6RMo7RJ9c",
+  "segment_start": "08:52",
+  "segment_end": "10:19",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie prone on your stomach with your arms at your sides in the A position.",
+      "step_caption_start": "08:52",
+      "step_caption_end": "09:07"
+    },
+    {
+      "step_caption": "Keep your arms straight and lift them off the floor, hold for three seconds, then lower them, repeating.",
+      "step_caption_start": "09:07",
+      "step_caption_end": "09:30"
+    },
+    {
+      "step_caption": "Move into the T position by bringing your arms straight out to the sides at about 90 degrees.",
+      "step_caption_start": "09:30",
+      "step_caption_end": "09:37"
+    },
+    {
+      "step_caption": "Lift your straight arms off the floor in the T position, pinching the shoulder blades together, then lower them, repeating.",
+      "step_caption_start": "09:37",
+      "step_caption_end": "09:50"
+    },
+    {
+      "step_caption": "Lie on your stomach with your arms overhead in the Y position.",
+      "step_caption_start": "09:50",
+      "step_caption_end": "10:01"
+    },
+    {
+      "step_caption": "Keep your arms straight and lift them off the floor in the Y position, hold two to three seconds, then lower them, doing 3 sets of 10 in each position.",
+      "step_caption_start": "10:01",
+      "step_caption_end": "10:19"
+    }
+  ],
+  "video_length": 870
+}

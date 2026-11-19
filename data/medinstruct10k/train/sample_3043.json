@@ -1,0 +1,20 @@
+{
+  "sample_id": 3043,
+  "video_id": "gcSlx0ayfn0",
+  "question": "how to dry the wound?",
+  "segment_start": "04:02",
+  "segment_end": "04:24",
+  "steps_list": [
+    {
+      "step_caption": "Take a clean piece of cotton.",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:12"
+    },
+    {
+      "step_caption": "Pat the wound dry.",
+      "step_caption_start": "04:12",
+      "step_caption_end": "04:24"
+    }
+  ],
+  "video_length": 298
+}

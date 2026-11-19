@@ -1,0 +1,25 @@
+{
+  "sample_id": 16128,
+  "video_id": "0eWUi8sWjvY",
+  "question": "how to measure shoulder internal and external rotation with a goniometer?",
+  "segment_start": "00:27",
+  "segment_end": "02:18",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient supine with the shoulder abducted to 90 degrees, elbow flexed to 90 degrees, and a towel roll under the distal humerus.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Instruct the patient to perform external rotation, align the goniometer with the olecranon and ulnar styloid process, and record the measurement.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Instruct the patient to perform internal rotation, stop the movement when compensation occurs, and set up the goniometer similarly to measure the angle.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "02:18"
+    }
+  ],
+  "video_length": 157
+}

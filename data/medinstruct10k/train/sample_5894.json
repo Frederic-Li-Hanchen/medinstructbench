@@ -1,0 +1,35 @@
+{
+  "sample_id": 5894,
+  "video_id": "xQSXgfWk-zA",
+  "question": "how to apply a shoulder sling?",
+  "segment_start": "00:07",
+  "segment_end": "02:10",
+  "steps_list": [
+    {
+      "step_caption": "Place the body of the sling onto the injured arm and attach the securing fastener.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Feed the shoulder strap across the back and over the shoulder before securing it.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Apply the second securing fastener to the proximal aspect of the forearm.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Shorten the length of the sling by positioning the hook buttons and folding the end.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Fit the waist strap by feeding it through the buckle, around the waist, and securing it.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "02:10"
+    }
+  ],
+  "video_length": 146
+}

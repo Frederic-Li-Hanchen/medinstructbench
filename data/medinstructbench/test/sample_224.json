@@ -1,0 +1,22 @@
+{
+  "sample_id": 224,
+  "question": "How to do breathing exercises?",
+  "video_id": "uXuM2rgQ3Ao",
+  "segment_start": "02:04",
+  "segment_end": "02:15",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Inhale slowly through the nose.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Exhale through the mouth for 7 seconds.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:15"
+    }
+  ],
+  "video_length": 173
+}

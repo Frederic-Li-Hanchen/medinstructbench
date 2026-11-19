@@ -1,0 +1,25 @@
+{
+  "sample_id": 11802,
+  "video_id": "pckAUFifflI",
+  "question": "how to shock a child?",
+  "segment_start": "01:46",
+  "segment_end": "02:13",
+  "steps_list": [
+    {
+      "step_caption": "Wait for the AED to advise standing clear and announce that a shock is advised.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Press the orange shock button when the AED prompts you to do so.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Wait for the AED to confirm the shock has been delivered and state that it is safe to touch the patient.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:13"
+    }
+  ],
+  "video_length": 148
+}

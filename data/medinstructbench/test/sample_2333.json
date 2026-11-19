@@ -1,0 +1,32 @@
+{
+  "sample_id": 2333,
+  "question": "How to perform a cobra pose exercise for tailbone pain relief?",
+  "video_id": "XJoHj3sBtnw",
+  "segment_start": "03:25",
+  "segment_end": "04:21",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get down from kneeling and lie face down on your stomach.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Push up with your arms into cobra pose, dropping your hips to stretch.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Lower onto your forearms into a prone prop position as an easier option.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "03:55"
+    },
+    {
+      "step_caption": "Push back up into the full cobra position and hold for the stretch, about 30 seconds or shorter at first, and repeat.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:21"
+    }
+  ],
+  "video_length": 390
+}

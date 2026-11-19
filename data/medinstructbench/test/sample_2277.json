@@ -1,0 +1,22 @@
+{
+  "sample_id": 2277,
+  "question": "How to relieve tension in the neck and shoulders with shoulder rolls?",
+  "video_id": "faf_CS4Z0yc",
+  "segment_start": "01:05",
+  "segment_end": "01:22",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Roll both shoulders in circles in one direction.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Reverse and roll the shoulders in the opposite direction.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:22"
+    }
+  ],
+  "video_length": 245
+}

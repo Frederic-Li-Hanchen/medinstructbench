@@ -1,0 +1,32 @@
+{
+  "sample_id": 29,
+  "question": "How to stretch the hip for pain relief?",
+  "video_id": "6GzDzV1wBOs",
+  "segment_start": "05:39",
+  "segment_end": "06:55",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back in bed with your knees bent.",
+      "step_caption_start": "05:39",
+      "step_caption_end": "05:50"
+    },
+    {
+      "step_caption": "Pull one knee toward your chest to see how far it goes.",
+      "step_caption_start": "05:50",
+      "step_caption_end": "05:58"
+    },
+    {
+      "step_caption": "Compare it with the other knee to find the tight, painful hip that stops short, and target that side.",
+      "step_caption_start": "05:58",
+      "step_caption_end": "06:17"
+    },
+    {
+      "step_caption": "Pull the tight knee toward your chest, hold and relax for about 10 repetitions, doing it two to three times a day.",
+      "step_caption_start": "06:17",
+      "step_caption_end": "06:55"
+    }
+  ],
+  "video_length": 727
+}

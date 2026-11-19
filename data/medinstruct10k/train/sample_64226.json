@@ -1,0 +1,45 @@
+{
+  "sample_id": 64226,
+  "video_id": "TWeZljr7ZSo",
+  "question": "how to properly put in and remove contact lenses?",
+  "segment_start": "00:32",
+  "segment_end": "02:13",
+  "steps_list": [
+    {
+      "step_caption": "Wash and dry hands before handling contact lenses.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Use your fingertips to handle the contact lens.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Inspect the contact lens to ensure it is clean and right side out.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Place the contact lens onto your eye and blink to set it.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Rinse the contact lens case with solution and allow it to air dry.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Wash your hands prior to removing the contact lenses.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Slide the contact lens down, gently pinch it, and remove it from the eye.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:13"
+    }
+  ],
+  "video_length": 168
+}

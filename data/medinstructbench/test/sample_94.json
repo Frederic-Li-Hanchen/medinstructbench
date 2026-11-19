@@ -1,0 +1,32 @@
+{
+  "sample_id": 94,
+  "question": "How to do stretching for a groin strain?",
+  "video_id": "YANA2VJeJRY",
+  "segment_start": "00:18",
+  "segment_end": "01:10",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back in a hook-lying position with your knees bent and feet flat on the mat.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Gently let your knees fall out to the sides into a lying butterfly stretch and hold for 30 seconds.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Place your hands on your inner thighs and gently push down to deepen the stretch.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Repeat the lying butterfly stretch three times, holding each for 30 seconds.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:10"
+    }
+  ],
+  "video_length": 476
+}

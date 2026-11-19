@@ -1,0 +1,30 @@
+{
+  "sample_id": 11901,
+  "video_id": "0oqEuTHtrwQ",
+  "question": "how to check the victim's airway?",
+  "segment_start": "01:28",
+  "segment_end": "01:45",
+  "steps_list": [
+    {
+      "step_caption": "Gently shake the shoulders and ask loudly if the victim is alright.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Turn the victim onto his back and open the airway by tilting his head back and lifting his chin.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Keep the airway open, and look, listen, and feel for breathing.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Shout for help and call the emergency number if the victim does not respond.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:45"
+    }
+  ],
+  "video_length": 277
+}

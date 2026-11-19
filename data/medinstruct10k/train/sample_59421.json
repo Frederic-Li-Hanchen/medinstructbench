@@ -1,0 +1,25 @@
+{
+  "sample_id": 59421,
+  "video_id": "53I0H5HlbAA",
+  "question": "how to treat a wound with saline and four by fours?",
+  "segment_start": "01:02",
+  "segment_end": "01:57",
+  "steps_list": [
+    {
+      "step_caption": "Cleanse the wound using saline and four by fours.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Irrigate the wound with normal saline using a syringe.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Remove the dirty gloves and clean hands.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:57"
+    }
+  ],
+  "video_length": 221
+}

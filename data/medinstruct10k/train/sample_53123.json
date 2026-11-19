@@ -1,0 +1,25 @@
+{
+  "sample_id": 53123,
+  "video_id": "bZ5OpIh5aoo",
+  "question": "how to perform lunges to recover from acl reconstruction surgery?",
+  "segment_start": "00:41",
+  "segment_end": "01:18",
+  "steps_list": [
+    {
+      "step_caption": "Take your legs out.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Make sure your heel is on the ground and your knee is straight rather than pushing it out.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Keep your knee straight to put pressure on the quad.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:18"
+    }
+  ],
+  "video_length": 273
+}

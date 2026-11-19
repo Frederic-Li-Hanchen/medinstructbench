@@ -1,0 +1,25 @@
+{
+  "sample_id": 63,
+  "video_id": "35YaIbe8mOU",
+  "question": "how to use a straw to get water into the ear?",
+  "segment_start": "02:04",
+  "segment_end": "02:45",
+  "steps_list": [
+    {
+      "step_caption": "Cut a hole in the bottle lid, fill the bottle with warm water, and insert a straw through the hole.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Tip the bottle towards the ear, but note that the straw may be too sharp and difficult to squeeze.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Use the top of a pen instead of a straw by inserting it into the bottle lid for a better fit.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:45"
+    }
+  ],
+  "video_length": 339
+}

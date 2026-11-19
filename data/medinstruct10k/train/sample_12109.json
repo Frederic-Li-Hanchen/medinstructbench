@@ -1,0 +1,20 @@
+{
+  "sample_id": 12109,
+  "video_id": "gUSgPXaICEU",
+  "question": "how to turn on a LifePak 15 and place defibrillator pads on a patient?",
+  "segment_start": "00:03",
+  "segment_end": "00:12",
+  "steps_list": [
+    {
+      "step_caption": "Turn on the LifePak 15 machine by pressing the ON button.",
+      "step_caption_start": "00:03",
+      "step_caption_end": "00:09"
+    },
+    {
+      "step_caption": "Place defibrillator pads on the patient according to the diagram on the pads.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:12"
+    }
+  ],
+  "video_length": 77
+}

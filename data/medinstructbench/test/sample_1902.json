@@ -1,0 +1,52 @@
+{
+  "sample_id": 1902,
+  "question": "How to use the stretch strap for quad stretch?",
+  "video_id": "X7ZIQySz2s0",
+  "segment_start": "05:24",
+  "segment_end": "06:38",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Loop the stretch strap around the ankle of the leg to be stretched.",
+      "step_caption_start": "05:24",
+      "step_caption_end": "05:34"
+    },
+    {
+      "step_caption": "Roll over onto your stomach.",
+      "step_caption_start": "05:34",
+      "step_caption_end": "05:39"
+    },
+    {
+      "step_caption": "Bring the strap up over your shoulder.",
+      "step_caption_start": "05:39",
+      "step_caption_end": "05:43"
+    },
+    {
+      "step_caption": "Bend the knee to bring the leg up and settle into a comfortable position.",
+      "step_caption_start": "05:43",
+      "step_caption_end": "06:00"
+    },
+    {
+      "step_caption": "Gently pull the strap until you feel tension in the quadriceps, hold for 30 seconds, release, and repeat three times.",
+      "step_caption_start": "06:00",
+      "step_caption_end": "06:33"
+    },
+    {
+      "step_caption": "Remove the strap from your shoulder.",
+      "step_caption_start": "06:33",
+      "step_caption_end": "06:34"
+    },
+    {
+      "step_caption": "Roll onto your side.",
+      "step_caption_start": "06:34",
+      "step_caption_end": "06:35"
+    },
+    {
+      "step_caption": "Take the strap off your foot.",
+      "step_caption_start": "06:35",
+      "step_caption_end": "06:38"
+    }
+  ],
+  "video_length": 725
+}

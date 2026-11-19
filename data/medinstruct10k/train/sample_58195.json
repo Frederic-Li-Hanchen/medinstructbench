@@ -1,0 +1,25 @@
+{
+  "sample_id": 58195,
+  "video_id": "dcTvagIYcuA",
+  "question": "how to prepare a pleural tunneling kit?",
+  "segment_start": "00:49",
+  "segment_end": "02:29",
+  "steps_list": [
+    {
+      "step_caption": "Position and mark the patient appropriately.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Open the kit.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Take out the contents of the kit.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "02:29"
+    }
+  ],
+  "video_length": 889
+}

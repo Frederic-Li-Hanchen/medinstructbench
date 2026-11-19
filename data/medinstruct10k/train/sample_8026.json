@@ -1,0 +1,20 @@
+{
+  "sample_id": 8026,
+  "video_id": "_NkUe2CKnQk",
+  "question": "how to open a car door while using crutches",
+  "segment_start": "00:19",
+  "segment_end": "00:43",
+  "steps_list": [
+    {
+      "step_caption": "Unlock the car door.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Pull the door handle and step back to let the door open.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:43"
+    }
+  ],
+  "video_length": 211
+}

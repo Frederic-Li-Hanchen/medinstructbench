@@ -1,0 +1,30 @@
+{
+  "sample_id": 64462,
+  "video_id": "BLm4fCyj1CY",
+  "question": "how to package a sussman's test tube?",
+  "segment_start": "02:11",
+  "segment_end": "02:43",
+  "steps_list": [
+    {
+      "step_caption": "Check that the tube is tightly closed.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Wash your hands thoroughly.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Place the tube in a biohazard bag with an absorbent cloth.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Close the biohazard bag securely and place the test requisition form in the side pocket of the biohazard bag.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:43"
+    }
+  ],
+  "video_length": 288
+}

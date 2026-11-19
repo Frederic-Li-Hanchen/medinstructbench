@@ -1,0 +1,25 @@
+{
+  "sample_id": 67471,
+  "video_id": "ljbLES8ae7w",
+  "question": "how to use side sticks for walking?",
+  "segment_start": "00:28",
+  "segment_end": "01:56",
+  "steps_list": [
+    {
+      "step_caption": "Assemble the upper part of the side sticks.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Assemble the articulating rotating feet.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Walk using the side sticks.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:56"
+    }
+  ],
+  "video_length": 146
+}

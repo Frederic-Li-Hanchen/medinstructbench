@@ -1,0 +1,30 @@
+{
+  "sample_id": 13871,
+  "video_id": "HmJzTls46ms",
+  "question": "how to treat itchy eyes with a face cloth and cold water?",
+  "segment_start": "00:33",
+  "segment_end": "01:39",
+  "steps_list": [
+    {
+      "step_caption": "Fold the face cloth in half twice.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Wet the cloth with cold water.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Wring out the excess water.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Dab the cloth on your eyes.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:39"
+    }
+  ],
+  "video_length": 110
+}

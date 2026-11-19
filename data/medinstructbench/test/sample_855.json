@@ -1,0 +1,22 @@
+{
+  "sample_id": 855,
+  "question": "How to do upper trap stretch?",
+  "video_id": "6jHsraw2NIk",
+  "segment_start": "06:53",
+  "segment_end": "07:45",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "While sitting on one hand to hold that shoulder down, gently side-bend your head away from it by pulling with the opposite hand.",
+      "step_caption_start": "06:53",
+      "step_caption_end": "07:18"
+    },
+    {
+      "step_caption": "Place the hand behind your lower back instead and gently side-bend your head toward the opposite side with the other hand.",
+      "step_caption_start": "07:18",
+      "step_caption_end": "07:45"
+    }
+  ],
+  "video_length": 485
+}

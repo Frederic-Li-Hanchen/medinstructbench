@@ -1,0 +1,55 @@
+{
+  "sample_id": 24399,
+  "video_id": "lRCtvr79trU",
+  "question": "how to insert the catheter into the suprapubic site?",
+  "segment_start": "01:51",
+  "segment_end": "03:03",
+  "steps_list": [
+    {
+      "step_caption": "Discard gloves, clean hands, and apply new sterile gloves.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Insert the catheter into the suprapubic site using non-touch technique.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Inflate the balloon with 3 to 5 mls of water.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Adjust the catheter insertion if there is any resistance.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Gently pull back to feel the catheter balloon anchor to the inside of the bladder wall.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Totally inflate the balloon.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Attach a new sterile drainage bag or valve.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Ensure that urine drains from the catheter.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Fix the catheter to the patient's abdomen.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:03"
+    }
+  ],
+  "video_length": 227
+}

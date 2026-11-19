@@ -1,0 +1,45 @@
+{
+  "sample_id": 12896,
+  "video_id": "zS9vVHxG1ac",
+  "question": "how to insert a gastrostomy feeding tube into a stoma?",
+  "segment_start": "01:08",
+  "segment_end": "02:37",
+  "steps_list": [
+    {
+      "step_caption": "Deflate the balloon of the old feeding tube using a syringe.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Remove the old feeding tube from the stoma.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Apply lubricant to the new feeding tube.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Insert the lubricated new feeding tube into the stoma.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Inflate the balloon of the new tube with water using a syringe.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Wipe clean the area around the stoma.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Connect the extension set to the new feeding tube.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:37"
+    }
+  ],
+  "video_length": 173
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 11180,
+  "video_id": "JVe0Yiu9Wos",
+  "question": "how to tape the foot for pain relief?",
+  "segment_start": "00:23",
+  "segment_end": "02:52",
+  "steps_list": [
+    {
+      "step_caption": "cross leg and apply the first strip of tape to the foot",
+      "step_caption_start": "00:23",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "apply the second strip of tape to the foot",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "apply the third strip of tape to the foot",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:52"
+    }
+  ],
+  "video_length": 181
+}

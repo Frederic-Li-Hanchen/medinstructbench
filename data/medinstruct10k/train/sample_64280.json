@@ -1,0 +1,30 @@
+{
+  "sample_id": 64280,
+  "video_id": "qq5Dv-zlLFs",
+  "question": "how to use a stethoscope?",
+  "segment_start": "03:21",
+  "segment_end": "04:21",
+  "steps_list": [
+    {
+      "step_caption": "Locate the stem of the stethoscope where the tubing attaches.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:36"
+    },
+    {
+      "step_caption": "Rotate the chest piece at the stem to switch the active side.",
+      "step_caption_start": "03:36",
+      "step_caption_end": "03:52"
+    },
+    {
+      "step_caption": "Insert the earpieces and gently tap the chest piece to verify the active side.",
+      "step_caption_start": "03:52",
+      "step_caption_end": "04:10"
+    },
+    {
+      "step_caption": "Identify the diaphragm on the chest piece.",
+      "step_caption_start": "04:10",
+      "step_caption_end": "04:21"
+    }
+  ],
+  "video_length": 344
+}

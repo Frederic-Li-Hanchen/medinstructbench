@@ -1,0 +1,25 @@
+{
+  "sample_id": 12017,
+  "video_id": "rOfZ_IUpvns",
+  "question": "how to use a defibrillator?",
+  "segment_start": "00:37",
+  "segment_end": "01:16",
+  "steps_list": [
+    {
+      "step_caption": "Turn on the defibrillator and select the appropriate energy level",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Securely place the defibrillation pads on the patient's chest",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Press the charge button and wait for the machine to fully charge",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:16"
+    }
+  ],
+  "video_length": 99
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 61153,
+  "video_id": "cuqfKMH62tM",
+  "question": "how to reconstitute a powdered medication and administer an injection?",
+  "segment_start": "00:34",
+  "segment_end": "02:58",
+  "steps_list": [
+    {
+      "step_caption": "Inject the saline into the vial containing the powder.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Shake the vial to mix the solution.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Change the needle on the syringe.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Draw the mixed medication up into the syringe.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Tap the syringe to remove air bubbles.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Wipe the injection site to sanitize the skin.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:58"
+    }
+  ],
+  "video_length": 178
+}

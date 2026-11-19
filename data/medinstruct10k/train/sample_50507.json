@@ -1,0 +1,35 @@
+{
+  "sample_id": 50507,
+  "video_id": "evD9cklswwc",
+  "question": "how to dress a wound?",
+  "segment_start": "06:17",
+  "segment_end": "09:58",
+  "steps_list": [
+    {
+      "step_caption": "Decontaminate hands",
+      "step_caption_start": "06:17",
+      "step_caption_end": "06:38"
+    },
+    {
+      "step_caption": "Apply sterile gloves",
+      "step_caption_start": "06:38",
+      "step_caption_end": "06:57"
+    },
+    {
+      "step_caption": "Redress the wound",
+      "step_caption_start": "06:57",
+      "step_caption_end": "08:11"
+    },
+    {
+      "step_caption": "Dispose of equipment",
+      "step_caption_start": "08:11",
+      "step_caption_end": "09:34"
+    },
+    {
+      "step_caption": "Wash hands",
+      "step_caption_start": "09:34",
+      "step_caption_end": "09:58"
+    }
+  ],
+  "video_length": 625
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 8754,
+  "video_id": "sabAU4_Obic",
+  "question": "how to check if your contact lenses are inside out?",
+  "segment_start": "01:58",
+  "segment_end": "03:15",
+  "steps_list": [
+    {
+      "step_caption": "Take the contact lens out of its packaging.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Place the contact lens on the tip of your finger to check if it forms a correct cup shape.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Observe the edges of the lens to see if they flare out, indicating it is inside out.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "03:15"
+    }
+  ],
+  "video_length": 730
+}

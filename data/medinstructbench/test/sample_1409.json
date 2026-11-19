@@ -1,0 +1,32 @@
+{
+  "sample_id": 1409,
+  "question": "How to identify if upper body pain is from a pinched nerve or muscle based on the Spurling test?",
+  "video_id": "bKnMOaeQ3ZY",
+  "segment_start": "02:48",
+  "segment_end": "03:22",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Rotate the patient's head slightly toward the painful (right) side and extend the neck backward.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "03:03"
+    },
+    {
+      "step_caption": "Apply gentle downward pressure on top of the head and check whether neck or arm symptoms increase.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Rotate the head toward the other side and extend the neck.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Apply gentle downward pressure on top of the head on this side.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:22"
+    }
+  ],
+  "video_length": 719
+}

@@ -1,0 +1,47 @@
+{
+  "sample_id": 2332,
+  "question": "How to perform a child's pose exercise for tailbone pain relief?",
+  "video_id": "XJoHj3sBtnw",
+  "segment_start": "02:23",
+  "segment_end": "03:25",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Move from sitting onto your hands and knees to prepare for a full child's pose.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Sit your hips back toward your heels, dropping them as far toward the floor as possible.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Stretch your arms out forward along the floor into the child's pose.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Alternatively, from hands and knees, reach your arms out forward first.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Sit back into the child's (prayer) pose and hold the stretch for about 30 seconds.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Come back up onto your hands and knees to release the stretch.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Repeat the child's pose, sitting your bottom as far toward the floor as comfortable, spreading your feet if flexible enough.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:25"
+    }
+  ],
+  "video_length": 390
+}

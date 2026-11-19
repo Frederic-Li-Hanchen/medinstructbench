@@ -1,0 +1,22 @@
+{
+  "sample_id": 2164,
+  "question": "How one can test for ankle mobility issues?",
+  "video_id": "cWUrmjwKLWc",
+  "segment_start": "00:28",
+  "segment_end": "00:52",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Squat down and check whether your heels lift off the floor, indicating limited ankle mobility.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Lift your forefeet off the floor while standing and check whether you must lean back, indicating dorsiflexion restriction.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:52"
+    }
+  ],
+  "video_length": 196
+}

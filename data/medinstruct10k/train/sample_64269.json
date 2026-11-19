@@ -1,0 +1,35 @@
+{
+  "sample_id": 64269,
+  "video_id": "mYiEQaAQFxY",
+  "question": "how to wash your hands properly?",
+  "segment_start": "00:29",
+  "segment_end": "01:41",
+  "steps_list": [
+    {
+      "step_caption": "Wet your hands with clean, running water.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Apply liquid soap to your hands.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Rub your hands together using friction and interlace your fingers pointing downwards.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Wash all surfaces of your hands and wrists, including your fingernails, with liquid soap for 15 to 20 seconds.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Rinse your hands thoroughly under running water with your fingers pointed downward.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:41"
+    }
+  ],
+  "video_length": 150
+}

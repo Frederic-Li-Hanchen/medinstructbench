@@ -1,0 +1,27 @@
+{
+  "sample_id": 2120,
+  "question": "How to determine if you have rotated pelvis by looking at your thighs?",
+  "video_id": "5DTwZztVnoY",
+  "segment_start": "02:10",
+  "segment_end": "02:38",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand with your feet about 20 centimeters apart and your toes level on the same line.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Look down towards your toes.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Compare your thighs to see whether one is more prominent than the other, which indicates a rotated pelvis.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:38"
+    }
+  ],
+  "video_length": 728
+}

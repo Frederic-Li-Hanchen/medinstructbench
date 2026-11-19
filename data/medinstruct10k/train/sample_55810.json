@@ -1,0 +1,35 @@
+{
+  "sample_id": 55810,
+  "video_id": "lRCtvr79trU",
+  "question": "how to prepare the suprapubic site for a procedure",
+  "segment_start": "01:28",
+  "segment_end": "01:58",
+  "steps_list": [
+    {
+      "step_caption": "Discard your gloves, clean your hands, and put on sterile gloves.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Apply a sterile towel around the suprapubic site.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Clean around the site with saline and gauze.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Apply Optilube gel to the suprapubic site.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Discard your gloves, clean your hands, and apply new sterile gloves.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "01:58"
+    }
+  ],
+  "video_length": 227
+}

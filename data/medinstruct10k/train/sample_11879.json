@@ -1,0 +1,25 @@
+{
+  "sample_id": 11879,
+  "video_id": "8LQtFLyYhNs",
+  "question": "how to open the package and apply the AED pads?",
+  "segment_start": "00:20",
+  "segment_end": "00:27",
+  "steps_list": [
+    {
+      "step_caption": "Open the AED pads package.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:21"
+    },
+    {
+      "step_caption": "Peel the pads off the package.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Place the pads on the victim.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:27"
+    }
+  ],
+  "video_length": 229
+}

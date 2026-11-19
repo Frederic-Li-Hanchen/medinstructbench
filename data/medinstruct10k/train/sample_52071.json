@@ -1,0 +1,30 @@
+{
+  "sample_id": 52071,
+  "video_id": "BotYnPhByWg",
+  "question": "how to attach a stethoscope head to tubing and switch between the diaphragm and bell?",
+  "segment_start": "02:30",
+  "segment_end": "03:56",
+  "steps_list": [
+    {
+      "step_caption": "Identify the diaphragm and bell sides of the stethoscope head",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Rotate the stethoscope head to switch between the diaphragm and bell",
+      "step_caption_start": "02:42",
+      "step_caption_end": "03:12"
+    },
+    {
+      "step_caption": "Insert the stethoscope head partially into the tubing",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:33"
+    },
+    {
+      "step_caption": "Push the stethoscope head fully onto the tubing",
+      "step_caption_start": "03:33",
+      "step_caption_end": "03:56"
+    }
+  ],
+  "video_length": 329
+}

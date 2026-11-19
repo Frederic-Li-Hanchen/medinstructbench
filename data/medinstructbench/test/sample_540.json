@@ -1,0 +1,22 @@
+{
+  "sample_id": 540,
+  "question": "How to detect if your hip abductor muscles are weak with a squat or lunge?",
+  "video_id": "zzoRfu1gzC0",
+  "segment_start": "03:00",
+  "segment_end": "03:31",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Perform a squat and observe whether your knees stay directly over your toes or buckle inward.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Perform a forward lunge and check that the front knee stays in line with the toes without buckling inward.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:31"
+    }
+  ],
+  "video_length": 464
+}

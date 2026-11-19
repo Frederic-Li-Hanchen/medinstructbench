@@ -1,0 +1,30 @@
+{
+  "sample_id": 54824,
+  "video_id": "IKEi2e2tafw",
+  "question": "how to perform compressions on a baby?",
+  "segment_start": "01:47",
+  "segment_end": "02:25",
+  "steps_list": [
+    {
+      "step_caption": "Place the baby on its back and prepare to use two fingers.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Locate the breastbone just below the nipples and place two fingers there.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Perform 30 rapid, hard compressions, pushing down one-third to one-half the depth of the chest.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Use the heel of the hand for compressions on a child older than one year.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:25"
+    }
+  ],
+  "video_length": 316
+}

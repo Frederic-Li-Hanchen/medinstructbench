@@ -1,0 +1,22 @@
+{
+  "sample_id": 2419,
+  "question": "How one can find their tennis elbow area?",
+  "video_id": "T1k2Sy1k8xc",
+  "segment_start": "01:02",
+  "segment_end": "01:10",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Move the middle and ring fingers and observe the movement on the outer forearm.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Place the ball on the identified spot of the forearm extensor muscle where tennis elbow pain occurs.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:10"
+    }
+  ],
+  "video_length": 254
+}

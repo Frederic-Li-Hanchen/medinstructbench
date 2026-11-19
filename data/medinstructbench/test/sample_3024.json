@@ -1,0 +1,27 @@
+{
+  "sample_id": 3024,
+  "question": "How to apply a tourniquet properly to better find veins?",
+  "video_id": "7lGE4OH0uJw",
+  "segment_start": "02:00",
+  "segment_end": "02:40",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Apply a tourniquet around the arm to block venous outflow while keeping arterial inflow, engorging the peripheral veins.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Apply a blood pressure cuff around the upper arm as the tourniquet.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Inflate the cuff to about 90 mmHg, roughly 10 mmHg below the diastolic blood pressure.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:40"
+    }
+  ],
+  "video_length": 501
+}

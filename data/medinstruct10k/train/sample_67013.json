@@ -1,0 +1,20 @@
+{
+  "sample_id": 67013,
+  "video_id": "gWu4aCppzZk",
+  "question": "how to clean the wound using wet gauze pads?",
+  "segment_start": "01:04",
+  "segment_end": "01:57",
+  "steps_list": [
+    {
+      "step_caption": "Wipe the blood around the wound using a wet gauze pad.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Wipe the wound again using another wet gauze pad.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:57"
+    }
+  ],
+  "video_length": 333
+}

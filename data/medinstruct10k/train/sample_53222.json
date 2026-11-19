@@ -1,0 +1,35 @@
+{
+  "sample_id": 53222,
+  "video_id": "nUnig5EJBoE",
+  "question": "how to perform nasal irrigation using a neti pot?",
+  "segment_start": "00:00",
+  "segment_end": "02:13",
+  "steps_list": [
+    {
+      "step_caption": "Hold the neti pot and sit in front of a bucket.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:08"
+    },
+    {
+      "step_caption": "Place the opening of the neti pot in your nostril and pour it in.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Start pouring again and tilt your head sideways.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Place the opening of the neti pot in your nostril again, tilt your head sideways, and pour it in.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Breathe through your mouth while pouring.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:13"
+    }
+  ],
+  "video_length": 188
+}

@@ -1,0 +1,50 @@
+{
+  "sample_id": 52708,
+  "video_id": "UZNwhN2ZQI4",
+  "question": "How to insert a Foley catheter in a female patient?",
+  "segment_start": "04:53",
+  "segment_end": "08:30",
+  "steps_list": [
+    {
+      "step_caption": "Place a drape underneath the patient",
+      "step_caption_start": "04:53",
+      "step_caption_end": "05:29"
+    },
+    {
+      "step_caption": "Place the package on the bed",
+      "step_caption_start": "05:29",
+      "step_caption_end": "05:53"
+    },
+    {
+      "step_caption": "Separate the labia",
+      "step_caption_start": "05:53",
+      "step_caption_end": "06:08"
+    },
+    {
+      "step_caption": "Clean the perineal area",
+      "step_caption_start": "06:08",
+      "step_caption_end": "06:49"
+    },
+    {
+      "step_caption": "Insert the Foley catheter",
+      "step_caption_start": "06:49",
+      "step_caption_end": "07:40"
+    },
+    {
+      "step_caption": "Inflate the balloon",
+      "step_caption_start": "07:40",
+      "step_caption_end": "08:00"
+    },
+    {
+      "step_caption": "Pull on the catheter to make sure it is anchored",
+      "step_caption_start": "08:00",
+      "step_caption_end": "08:10"
+    },
+    {
+      "step_caption": "Secure the bag to the bed",
+      "step_caption_start": "08:10",
+      "step_caption_end": "08:30"
+    }
+  ],
+  "video_length": 598
+}

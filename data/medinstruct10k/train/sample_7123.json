@@ -1,0 +1,25 @@
+{
+  "sample_id": 7123,
+  "video_id": "FArgvKvvqGU",
+  "question": "how to use a nebulizer?",
+  "segment_start": "02:01",
+  "segment_end": "03:24",
+  "steps_list": [
+    {
+      "step_caption": "Breathe normally and take deep breaths using the nebulizer mouthpiece.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Remove the mouthpiece and attach the nebulizer mask.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Place the mask over your face and breathe through your mouth.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:24"
+    }
+  ],
+  "video_length": 806
+}

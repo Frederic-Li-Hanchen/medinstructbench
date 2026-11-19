@@ -1,0 +1,27 @@
+{
+  "sample_id": 7,
+  "question": "How to do basic squat to prevent ACL injuries?",
+  "video_id": "xWBSf4BfKRk",
+  "segment_start": "01:02",
+  "segment_end": "01:26",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lower into a basic squat by dropping the hips back as if sitting in a chair, keeping the knees from coming forward and the head up.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Drive up through the heels to return to standing.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Squat again by dropping the hips back rather than bending at the knees, with the head and shoulders forward.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:26"
+    }
+  ],
+  "video_length": 243
+}

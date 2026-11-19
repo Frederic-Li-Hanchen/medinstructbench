@@ -1,0 +1,22 @@
+{
+  "sample_id": 415,
+  "question": "How to do child's pose breathing \n exercises that relax the body?",
+  "video_id": "vBm0H8Z48c8",
+  "segment_start": "15:07",
+  "segment_end": "16:33",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stretch your hands out in front, then sit your hips back toward your heels into child's pose, hold for 30 seconds, and come back up to hands and knees.",
+      "step_caption_start": "15:07",
+      "step_caption_end": "15:57"
+    },
+    {
+      "step_caption": "Sit back into child's pose while sliding your hands forward, and hold for 30 seconds.",
+      "step_caption_start": "15:57",
+      "step_caption_end": "16:33"
+    }
+  ],
+  "video_length": 1112
+}

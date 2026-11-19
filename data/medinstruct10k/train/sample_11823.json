@@ -1,0 +1,30 @@
+{
+  "sample_id": 11823,
+  "video_id": "Kih6922gd5c",
+  "question": "how to perform manual defibrillation and chest compressions during resuscitation?",
+  "segment_start": "05:12",
+  "segment_end": "05:23",
+  "steps_list": [
+    {
+      "step_caption": "Perform continuous chest compressions",
+      "step_caption_start": "05:12",
+      "step_caption_end": "05:15"
+    },
+    {
+      "step_caption": "Set the required energy level on the defibrillator",
+      "step_caption_start": "05:15",
+      "step_caption_end": "05:18"
+    },
+    {
+      "step_caption": "Charge the defibrillator",
+      "step_caption_start": "05:18",
+      "step_caption_end": "05:20"
+    },
+    {
+      "step_caption": "Apply conductive gel to the defibrillator paddles",
+      "step_caption_start": "05:20",
+      "step_caption_end": "05:23"
+    }
+  ],
+  "video_length": 356
+}

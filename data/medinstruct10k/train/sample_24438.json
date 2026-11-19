@@ -1,0 +1,30 @@
+{
+  "sample_id": 24438,
+  "video_id": "ruNWGrE7wvw",
+  "question": "how to remove a catheter from the body using a balloon port?",
+  "segment_start": "01:12",
+  "segment_end": "01:57",
+  "steps_list": [
+    {
+      "step_caption": "Identify the balloon port.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Cut the tubing connecting the balloon port to the remainder of the catheter.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Wait until the sterile water stops leaking out.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Pull the catheter out of the body.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:57"
+    }
+  ],
+  "video_length": 152
+}

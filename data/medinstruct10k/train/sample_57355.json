@@ -1,0 +1,35 @@
+{
+  "sample_id": 57355,
+  "video_id": "jAfTVPtXXgA",
+  "question": "how to adjust the forearm of a smart crutch?",
+  "segment_start": "01:48",
+  "segment_end": "03:25",
+  "steps_list": [
+    {
+      "step_caption": "Place arm in the crutch and check elbow position",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Loosen and remove the silver wingnut and bolt",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Slide the grip to a new position and align the holes",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Reinstall the bolt and wingnut and tighten it securely",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Repeat the process for the second crutch and test drive",
+      "step_caption_start": "02:37",
+      "step_caption_end": "03:25"
+    }
+  ],
+  "video_length": 215
+}

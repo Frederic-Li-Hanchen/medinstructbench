@@ -1,0 +1,27 @@
+{
+  "sample_id": 3148,
+  "question": "How can I do a pair of formas to stretch to treat sciatic nerve pain due to the generative disc?",
+  "video_id": "bgY7uWPOlRA",
+  "segment_start": "08:00",
+  "segment_end": "08:22",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back with knees bent and cross the left leg over the right knee.",
+      "step_caption_start": "08:00",
+      "step_caption_end": "08:01"
+    },
+    {
+      "step_caption": "Reach through the gap to clasp your hands behind your right thigh.",
+      "step_caption_start": "08:01",
+      "step_caption_end": "08:03"
+    },
+    {
+      "step_caption": "Pull the right knee toward the right shoulder and hold the stretch in the left glute for 20 seconds, three times.",
+      "step_caption_start": "08:03",
+      "step_caption_end": "08:22"
+    }
+  ],
+  "video_length": 841
+}

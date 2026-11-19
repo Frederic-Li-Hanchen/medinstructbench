@@ -1,0 +1,35 @@
+{
+  "sample_id": 58094,
+  "video_id": "Msxm1Zn9qlY",
+  "question": "how to apply tape to the arch of the foot for pain relief?",
+  "segment_start": "00:45",
+  "segment_end": "03:07",
+  "steps_list": [
+    {
+      "step_caption": "Position the foot in a neutral position.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Apply three strips of tape around the heel, starting from the lateral aspect and finishing on the medial aspect.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Apply overlapping strips of tape across the plantar surface of the arch from the lateral to the medial side.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Apply a continuous strip of tape around the border of the foot to secure the plantar strips.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "03:03"
+    },
+    {
+      "step_caption": "Apply a final locking strip of tape across the top of the foot to secure the application.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:07"
+    }
+  ],
+  "video_length": 282
+}

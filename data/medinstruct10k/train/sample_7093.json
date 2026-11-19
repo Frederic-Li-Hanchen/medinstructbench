@@ -1,0 +1,40 @@
+{
+  "sample_id": 7093,
+  "video_id": "IDFrFxRBqlI",
+  "question": "how to use an oxygen mask?",
+  "segment_start": "00:35",
+  "segment_end": "02:27",
+  "steps_list": [
+    {
+      "step_caption": "Check the fit of the mask on the patient.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Remove the mask to put the medication in.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Pour the medication into the medication canister.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Screw the mask part onto the top of the canister.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Place the mask onto the patient's face.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Plug the tube into the wall and turn the oxygen on.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:27"
+    }
+  ],
+  "video_length": 162
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 67858,
+  "video_id": "O5F7miluMnY",
+  "question": "how to apply a tourniquet?",
+  "segment_start": "02:18",
+  "segment_end": "04:23",
+  "steps_list": [
+    {
+      "step_caption": "Place the tourniquet two inches above the wound.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Crank the windlass until the bleeding has stopped.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "04:06"
+    },
+    {
+      "step_caption": "Secure the windlass into the hook.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:13"
+    },
+    {
+      "step_caption": "Secure the webbing and the windlass with the time tab.",
+      "step_caption_start": "04:13",
+      "step_caption_end": "04:23"
+    }
+  ],
+  "video_length": 364
+}

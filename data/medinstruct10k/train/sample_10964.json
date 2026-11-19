@@ -1,0 +1,40 @@
+{
+  "sample_id": 10964,
+  "video_id": "y7LVUKNx2Kw",
+  "question": "how to make a slush from rubbing alcohol and water?",
+  "segment_start": "01:05",
+  "segment_end": "04:05",
+  "steps_list": [
+    {
+      "step_caption": "Pour rubbing alcohol into a ziplock bag.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Add three parts of water to the bag.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Squeeze the air out and zip the bag tightly.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Place the bag in the freezer to freeze for a few hours.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Take the bag out of the freezer.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:33"
+    },
+    {
+      "step_caption": "Mold the slush pack and apply it as an ice pack.",
+      "step_caption_start": "03:33",
+      "step_caption_end": "04:05"
+    }
+  ],
+  "video_length": 245
+}

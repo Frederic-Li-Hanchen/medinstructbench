@@ -1,0 +1,25 @@
+{
+  "sample_id": 6986,
+  "video_id": "5b56zDs9jaI",
+  "question": "how to put medicine in a nebulizer?",
+  "segment_start": "01:14",
+  "segment_end": "01:39",
+  "steps_list": [
+    {
+      "step_caption": "Open the medicine bottle.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Squeeze the medicine in the nebulizer.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Put the other medicine in the nebulizer.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:39"
+    }
+  ],
+  "video_length": 275
+}

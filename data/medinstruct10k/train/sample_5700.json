@@ -1,0 +1,25 @@
+{
+  "sample_id": 5700,
+  "video_id": "Kme8xHkosxg",
+  "question": "how to attach the sling to the body?",
+  "segment_start": "03:32",
+  "segment_end": "04:37",
+  "steps_list": [
+    {
+      "step_caption": "Orient the sling so the white tag is against your back.",
+      "step_caption_start": "03:32",
+      "step_caption_end": "03:52"
+    },
+    {
+      "step_caption": "Put the loop on the right side of the sling around your good arm.",
+      "step_caption_start": "03:52",
+      "step_caption_end": "04:16"
+    },
+    {
+      "step_caption": "Adjust the sling so the blue ring rests in the middle of your back.",
+      "step_caption_start": "04:16",
+      "step_caption_end": "04:37"
+    }
+  ],
+  "video_length": 465
+}

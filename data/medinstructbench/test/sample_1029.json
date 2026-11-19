@@ -1,0 +1,27 @@
+{
+  "sample_id": 1029,
+  "question": "How to identify a herniated disk by walking on your toes or heels?",
+  "video_id": "hb4eiJFWqS8",
+  "segment_start": "02:13",
+  "segment_end": "03:11",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get up from the table and stand on the floor to prepare for the heel and toe walking test.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Walk on your heels with the toes lifted off the floor.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Walk on your toes, checking for weakness or pain on one side.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "03:11"
+    }
+  ],
+  "video_length": 378
+}

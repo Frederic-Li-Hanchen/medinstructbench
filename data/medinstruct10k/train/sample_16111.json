@@ -1,0 +1,35 @@
+{
+  "sample_id": 16111,
+  "video_id": "Tz6yCrcT2ek",
+  "question": "how to measure the shoulder with a goniometer?",
+  "segment_start": "00:00",
+  "segment_end": "01:27",
+  "steps_list": [
+    {
+      "step_caption": "Place the goniometer on the side of the shoulder.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Position the stationary arm perpendicular to the floor.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Align the movable arm with the midline of the humerus as the arm is raised.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Ensure the axis of the goniometer is aligned correctly with the bone.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Identify the correct numbers to read for the measurement.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:27"
+    }
+  ],
+  "video_length": 170
+}

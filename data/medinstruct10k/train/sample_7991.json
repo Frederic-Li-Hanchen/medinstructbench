@@ -1,0 +1,20 @@
+{
+  "sample_id": 7991,
+  "video_id": "bvtCcN4lvpA",
+  "question": "how to walk with crutches?",
+  "segment_start": "00:23",
+  "segment_end": "00:44",
+  "steps_list": [
+    {
+      "step_caption": "Grasp the padded hand grip and squeeze the top of the crutches against your body.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Hold the crutches to the sides of your body and place them forward.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:44"
+    }
+  ],
+  "video_length": 185
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 68569,
+  "video_id": "wD17hkI5ElA",
+  "question": "how to perform cardio pulmonary resuscitation on an adult?",
+  "segment_start": "00:57",
+  "segment_end": "01:35",
+  "steps_list": [
+    {
+      "step_caption": "Perform chest compressions",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Provide rescue breaths",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Resume chest compressions",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:35"
+    }
+  ],
+  "video_length": 112
+}

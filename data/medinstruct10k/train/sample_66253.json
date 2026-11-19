@@ -1,0 +1,25 @@
+{
+  "sample_id": 66253,
+  "video_id": "IjagQ3-px-A",
+  "question": "how to apply tourniquet to the wound?",
+  "segment_start": "03:58",
+  "segment_end": "04:29",
+  "steps_list": [
+    {
+      "step_caption": "Identify the wound and determine the application site 2 inches distal to it.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:03"
+    },
+    {
+      "step_caption": "Wrap a protective soft bandage around the arm at the application site.",
+      "step_caption_start": "04:03",
+      "step_caption_end": "04:15"
+    },
+    {
+      "step_caption": "Position and apply the tourniquet over the protective bandage.",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:29"
+    }
+  ],
+  "video_length": 292
+}

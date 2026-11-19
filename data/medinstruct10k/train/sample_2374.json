@@ -1,0 +1,40 @@
+{
+  "sample_id": 2374,
+  "video_id": "-hKkI1rGJh8",
+  "question": "how to extract a loose baby molar with a football?",
+  "segment_start": "00:03",
+  "segment_end": "02:01",
+  "steps_list": [
+    {
+      "step_caption": "Tie a piece of floss securely around the loose baby molar.",
+      "step_caption_start": "00:03",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Secure the opposite end of the floss to a small football.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Guide the child outside and have them prepare to throw the football.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Instruct the child to throw the football to pull the tooth out.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Inspect the child's mouth to verify the tooth was successfully extracted.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Search the surrounding area to locate the extracted tooth.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "02:01"
+    }
+  ],
+  "video_length": 218
+}

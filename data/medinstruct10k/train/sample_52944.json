@@ -1,0 +1,30 @@
+{
+  "sample_id": 52944,
+  "video_id": "X2nei1wBY5M",
+  "question": "how to prepare hydrogen peroxide solution for contact lenses?",
+  "segment_start": "00:53",
+  "segment_end": "01:44",
+  "steps_list": [
+    {
+      "step_caption": "Examine the contact lens case.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Fill the case with hydrogen peroxide solution.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Place the lenses into the case.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Remove the lenses from the case.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 137
+}

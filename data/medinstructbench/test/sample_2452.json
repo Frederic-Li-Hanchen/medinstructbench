@@ -1,0 +1,27 @@
+{
+  "sample_id": 2452,
+  "question": "What is the right way to circle my ankles  relieve ankle pain?",
+  "video_id": "4v2ep276TI0",
+  "segment_start": "02:20",
+  "segment_end": "03:23",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit with the leg extended, point the toes down, and keep the toes relaxed.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Start making very small, controlled circles with the ankle.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "If needed, hold on to the back of your leg with both hands to support it.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "03:23"
+    }
+  ],
+  "video_length": 358
+}

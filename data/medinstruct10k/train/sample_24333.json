@@ -1,0 +1,35 @@
+{
+  "sample_id": 24333,
+  "video_id": "d-kwJADWkFM",
+  "question": "how to set up a catheter kit?",
+  "segment_start": "06:41",
+  "segment_end": "07:57",
+  "steps_list": [
+    {
+      "step_caption": "Arrange the contents of the catheter kit.",
+      "step_caption_start": "06:41",
+      "step_caption_end": "06:56"
+    },
+    {
+      "step_caption": "Open the cleaning swabsticks and place them in the kit.",
+      "step_caption_start": "06:56",
+      "step_caption_end": "07:11"
+    },
+    {
+      "step_caption": "Dispose of the packaging without crossing the sterile field.",
+      "step_caption_start": "07:11",
+      "step_caption_end": "07:23"
+    },
+    {
+      "step_caption": "Attach the syringe to the foley catheter.",
+      "step_caption_start": "07:23",
+      "step_caption_end": "07:50"
+    },
+    {
+      "step_caption": "Open and prepare the lubrication.",
+      "step_caption_start": "07:50",
+      "step_caption_end": "07:57"
+    }
+  ],
+  "video_length": 868
+}

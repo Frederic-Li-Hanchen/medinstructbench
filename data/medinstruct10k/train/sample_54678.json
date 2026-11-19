@@ -1,0 +1,30 @@
+{
+  "sample_id": 54678,
+  "video_id": "k5zLIgj7XDw",
+  "question": "how to make a DIY salt water ice pack?",
+  "segment_start": "00:04",
+  "segment_end": "00:36",
+  "steps_list": [
+    {
+      "step_caption": "Open a ziploc bag",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Pour 2 cups of water into the bag",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Add 2 tbsp of salt",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Seal the ziploc bag",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:36"
+    }
+  ],
+  "video_length": 292
+}

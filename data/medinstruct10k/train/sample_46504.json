@@ -1,0 +1,20 @@
+{
+  "sample_id": 46504,
+  "video_id": "1baNBdhxvwI",
+  "question": "how to tighten a windlass tourniquet?",
+  "segment_start": "10:25",
+  "segment_end": "10:47",
+  "steps_list": [
+    {
+      "step_caption": "Twist the windlass rod",
+      "step_caption_start": "10:25",
+      "step_caption_end": "10:39"
+    },
+    {
+      "step_caption": "Keep turning the windlass rod",
+      "step_caption_start": "10:39",
+      "step_caption_end": "10:47"
+    }
+  ],
+  "video_length": 760
+}

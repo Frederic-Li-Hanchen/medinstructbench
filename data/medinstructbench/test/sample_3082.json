@@ -1,0 +1,27 @@
+{
+  "sample_id": 3082,
+  "question": "How to sleep properly on your back for pain relief from shoulder bursitis?",
+  "video_id": "m9ml29HVKH4",
+  "segment_start": "06:46",
+  "segment_end": "07:17",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Roll from side-lying onto your back.",
+      "step_caption_start": "06:46",
+      "step_caption_end": "06:49"
+    },
+    {
+      "step_caption": "Hug a pillow across your chest to support the painful arm while lying on your back.",
+      "step_caption_start": "06:49",
+      "step_caption_end": "07:02"
+    },
+    {
+      "step_caption": "Place a second pillow underneath the painful arm for extra support.",
+      "step_caption_start": "07:02",
+      "step_caption_end": "07:17"
+    }
+  ],
+  "video_length": 731
+}

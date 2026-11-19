@@ -1,0 +1,42 @@
+{
+  "sample_id": 3,
+  "question": "How to calf roll back stretch exercise for instant calf tightness relief?",
+  "video_id": "PoSgyRG27-E",
+  "segment_start": "04:45",
+  "segment_end": "06:10",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Start on all fours on the floor.",
+      "step_caption_start": "04:45",
+      "step_caption_end": "04:51"
+    },
+    {
+      "step_caption": "Move into a push-up position with your feet out and your weight on your toes.",
+      "step_caption_start": "04:51",
+      "step_caption_end": "05:03"
+    },
+    {
+      "step_caption": "Lift the opposite leg and place that foot over the calf of the straight target leg.",
+      "step_caption_start": "05:03",
+      "step_caption_end": "05:11"
+    },
+    {
+      "step_caption": "Rock your whole body forward by driving through your toes and hold for 3-5 seconds.",
+      "step_caption_start": "05:11",
+      "step_caption_end": "05:34"
+    },
+    {
+      "step_caption": "Rock back, pressing through your hands to lower the heel toward the floor for a deep calf stretch, hold 3-5 seconds, and repeat the forward-and-back rocking for about 15 repetitions.",
+      "step_caption_start": "05:34",
+      "step_caption_end": "06:05"
+    },
+    {
+      "step_caption": "Switch legs and repeat the exercise on the other side.",
+      "step_caption_start": "06:05",
+      "step_caption_end": "06:10"
+    }
+  ],
+  "video_length": 775
+}

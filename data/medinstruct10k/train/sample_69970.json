@@ -1,0 +1,25 @@
+{
+  "sample_id": 69970,
+  "video_id": "VhhZV8tx67g",
+  "question": "how to apply ointment to the feet for cough relief",
+  "segment_start": "00:00",
+  "segment_end": "01:36",
+  "steps_list": [
+    {
+      "step_caption": "Open the Vicks VapoRub jar.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Apply the Vicks VapoRub to the sole of the foot.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Put on a pair of socks and go to sleep.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:36"
+    }
+  ],
+  "video_length": 95
+}

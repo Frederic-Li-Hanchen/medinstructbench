@@ -1,0 +1,40 @@
+{
+  "sample_id": 60583,
+  "video_id": "ziaYBkgEZNU",
+  "question": "how to perform a thyroid physical examination?",
+  "segment_start": "00:30",
+  "segment_end": "02:11",
+  "steps_list": [
+    {
+      "step_caption": "Gain consent and inspect the patient.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Inspect the hands for a peripheral tremor.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Inspect the palms of the hands.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Take the patient's pulse.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Inspect the patient's face.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Inspect the eyes for exophthalmos and lid retraction.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "02:11"
+    }
+  ],
+  "video_length": 389
+}

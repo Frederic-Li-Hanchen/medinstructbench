@@ -1,0 +1,30 @@
+{
+  "sample_id": 67959,
+  "video_id": "F50et8JuQfs",
+  "question": "how to determine the level of consciousness in an unconscious person?",
+  "segment_start": "00:02",
+  "segment_end": "02:02",
+  "steps_list": [
+    {
+      "step_caption": "Ask questions to determine if the person is alert.",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Observe if the person responds to verbal stimuli.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Apply painful stimuli to check for a response.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Classify the person as unconscious if they do not respond to any stimuli.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "02:02"
+    }
+  ],
+  "video_length": 123
+}

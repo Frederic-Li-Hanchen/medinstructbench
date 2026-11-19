@@ -1,0 +1,30 @@
+{
+  "sample_id": 65433,
+  "video_id": "yf8pI7Q3IFI",
+  "question": "how to make your own clove oil at home?",
+  "segment_start": "01:50",
+  "segment_end": "04:14",
+  "steps_list": [
+    {
+      "step_caption": "Place a satchel of cloves into a small jar containing olive oil.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Seal the jar with a piece of doubled-over aluminum foil, shaping it to be convex.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Place the sealed jar into a double boiler and let it heat for 45 minutes.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Remove the foil lid and use an eyedropper to extract the clove oil for application.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "04:14"
+    }
+  ],
+  "video_length": 279
+}

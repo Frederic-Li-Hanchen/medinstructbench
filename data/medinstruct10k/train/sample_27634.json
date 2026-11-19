@@ -1,0 +1,35 @@
+{
+  "sample_id": 27634,
+  "video_id": "CuUXdQI5LLs",
+  "question": "how to perform chest compressions on an adult?",
+  "segment_start": "02:25",
+  "segment_end": "03:38",
+  "steps_list": [
+    {
+      "step_caption": "Call 911 and get an AED.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Check for breathing by looking for chest rise and fall.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Place the heel of the palm on the lower half of the breastbone.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Push down at least 2 inches for 30 compressions.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:16"
+    },
+    {
+      "step_caption": "Maintain a rate of at least 100 beats per minute and allow the chest to fully recoil.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:38"
+    }
+  ],
+  "video_length": 540
+}

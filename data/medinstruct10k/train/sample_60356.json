@@ -1,0 +1,75 @@
+{
+  "sample_id": 60356,
+  "video_id": "XOefpxm38bc",
+  "question": "how to examine a person's tummy?",
+  "segment_start": "02:49",
+  "segment_end": "06:22",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient supine",
+      "step_caption_start": "02:49",
+      "step_caption_end": "02:57"
+    },
+    {
+      "step_caption": "Inspect the abdomen",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Lightly palpate the abdomen",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Deeply palpate the abdomen",
+      "step_caption_start": "03:37",
+      "step_caption_end": "03:57"
+    },
+    {
+      "step_caption": "Palpate the liver",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:14"
+    },
+    {
+      "step_caption": "Palpate the spleen",
+      "step_caption_start": "04:14",
+      "step_caption_end": "04:32"
+    },
+    {
+      "step_caption": "Ballot the kidneys",
+      "step_caption_start": "04:32",
+      "step_caption_end": "04:38"
+    },
+    {
+      "step_caption": "Palpate the aorta",
+      "step_caption_start": "04:38",
+      "step_caption_end": "04:45"
+    },
+    {
+      "step_caption": "Percuss the liver",
+      "step_caption_start": "04:45",
+      "step_caption_end": "05:00"
+    },
+    {
+      "step_caption": "Percuss the spleen",
+      "step_caption_start": "05:00",
+      "step_caption_end": "05:11"
+    },
+    {
+      "step_caption": "Percuss the bladder",
+      "step_caption_start": "05:11",
+      "step_caption_end": "05:18"
+    },
+    {
+      "step_caption": "Perform shifting dullness",
+      "step_caption_start": "05:18",
+      "step_caption_end": "05:41"
+    },
+    {
+      "step_caption": "Auscultate the abdomen",
+      "step_caption_start": "05:41",
+      "step_caption_end": "06:22"
+    }
+  ],
+  "video_length": 416
+}

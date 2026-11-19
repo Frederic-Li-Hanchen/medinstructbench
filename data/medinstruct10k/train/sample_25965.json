@@ -1,0 +1,35 @@
+{
+  "sample_id": 25965,
+  "video_id": "XouRk_KYkd8",
+  "question": "how to walk with four-point crutches?",
+  "segment_start": "00:00",
+  "segment_end": "01:36",
+  "steps_list": [
+    {
+      "step_caption": "Stand straight with the crutches facing forward.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Position the knee rests inward and secure the forearm straps.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Distribute your body weight and move the left crutch forward.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Shift your weight to the crutches and left leg, then step forward with the right leg.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Repeat the walking cycle smoothly without jumping.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:36"
+    }
+  ],
+  "video_length": 126
+}

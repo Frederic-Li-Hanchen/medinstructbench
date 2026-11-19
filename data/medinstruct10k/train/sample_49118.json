@@ -1,0 +1,25 @@
+{
+  "sample_id": 49118,
+  "video_id": "l4JnvbH1M_k",
+  "question": "how to make a handyman band-aid?",
+  "segment_start": "00:05",
+  "segment_end": "02:20",
+  "steps_list": [
+    {
+      "step_caption": "Fold a cotton cleaning patch and wrap it around the wound.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Wrap electrical tape around the cotton on the finger.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Seal the tip of the finger with tape to make it waterproof.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "02:20"
+    }
+  ],
+  "video_length": 251
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 59494,
+  "video_id": "rfNxfw-qIwA",
+  "question": "how to perform cardiopulmonary resuscitation (cpr)?",
+  "segment_start": "01:21",
+  "segment_end": "02:59",
+  "steps_list": [
+    {
+      "step_caption": "Deliver a shock to the patient using the AED.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Begin CPR and press the information button for guidance.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Place your hands on the center of the patient's chest.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Perform chest compressions keeping time with the beat.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Give two full rescue breaths.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Continue with chest compressions.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:59"
+    }
+  ],
+  "video_length": 178
+}

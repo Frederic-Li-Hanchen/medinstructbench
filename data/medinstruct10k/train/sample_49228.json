@@ -1,0 +1,20 @@
+{
+  "sample_id": 49228,
+  "video_id": "PBvuOfCgSLU",
+  "question": "how to make a lemon cough medicine?",
+  "segment_start": "00:11",
+  "segment_end": "00:45",
+  "steps_list": [
+    {
+      "step_caption": "Grate a lemon to get a fine rind.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Put the grated lemon rind into a pot with a fine filter.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:45"
+    }
+  ],
+  "video_length": 474
+}

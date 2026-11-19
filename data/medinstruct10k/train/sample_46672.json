@@ -1,0 +1,25 @@
+{
+  "sample_id": 46672,
+  "video_id": "OEwSHkwwFno",
+  "question": "how to read the urine strip?",
+  "segment_start": "07:12",
+  "segment_end": "07:48",
+  "steps_list": [
+    {
+      "step_caption": "Read the strip from the top to the bottom.",
+      "step_caption_start": "07:12",
+      "step_caption_end": "07:22"
+    },
+    {
+      "step_caption": "Avoid touching the used strip to the container.",
+      "step_caption_start": "07:22",
+      "step_caption_end": "07:38"
+    },
+    {
+      "step_caption": "Discard the used strip and send the remaining sample to the lab.",
+      "step_caption_start": "07:38",
+      "step_caption_end": "07:48"
+    }
+  ],
+  "video_length": 630
+}

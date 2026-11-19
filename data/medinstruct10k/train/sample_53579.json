@@ -1,0 +1,25 @@
+{
+  "sample_id": 53579,
+  "video_id": "0OVd_-nhsyI",
+  "question": "how to flush out wax from the ear?",
+  "segment_start": "00:31",
+  "segment_end": "01:48",
+  "steps_list": [
+    {
+      "step_caption": "Fill the bottle with warm water.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Place a container under the ear.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Flush the ear with the warm water.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:48"
+    }
+  ],
+  "video_length": 512
+}

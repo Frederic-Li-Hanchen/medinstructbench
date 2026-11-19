@@ -1,0 +1,27 @@
+{
+  "sample_id": 1590,
+  "question": "When to call the emergency if someone is going into shock?",
+  "video_id": "myq7NBgsMD0",
+  "segment_start": "00:55",
+  "segment_end": "01:15",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Call 911 as soon as the person becomes pale or starts losing consciousness.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Instruct the bystander to bring back an AED if one can be found.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Reassess the patient.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:15"
+    }
+  ],
+  "video_length": 175
+}

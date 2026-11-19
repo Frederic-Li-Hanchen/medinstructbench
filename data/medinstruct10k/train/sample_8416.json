@@ -1,0 +1,30 @@
+{
+  "sample_id": 8416,
+  "video_id": "DNFllBnbV1o",
+  "question": "how to insert the contact lens in the morning?",
+  "segment_start": "03:32",
+  "segment_end": "04:25",
+  "steps_list": [
+    {
+      "step_caption": "Take the contact lens out of the case in the morning.",
+      "step_caption_start": "03:32",
+      "step_caption_end": "03:42"
+    },
+    {
+      "step_caption": "Apply lens solution and gently rub the lens for 20 seconds to clean it.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "03:58"
+    },
+    {
+      "step_caption": "Prepare to insert the lens by selecting your dominant hand.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:12"
+    },
+    {
+      "step_caption": "Place the moist contact lens on the tip of your dry index finger.",
+      "step_caption_start": "04:12",
+      "step_caption_end": "04:25"
+    }
+  ],
+  "video_length": 580
+}

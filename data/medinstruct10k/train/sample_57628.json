@@ -1,0 +1,45 @@
+{
+  "sample_id": 57628,
+  "video_id": "RwO5JJ66VZA",
+  "question": "how to use an automated external defibrillator?",
+  "segment_start": "03:41",
+  "segment_end": "06:29",
+  "steps_list": [
+    {
+      "step_caption": "Make sure the airway is open and clear.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "04:12"
+    },
+    {
+      "step_caption": "Check for breathing.",
+      "step_caption_start": "04:12",
+      "step_caption_end": "04:36"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "04:36",
+      "step_caption_end": "04:50"
+    },
+    {
+      "step_caption": "Turn on the automated external defibrillator.",
+      "step_caption_start": "04:50",
+      "step_caption_end": "04:56"
+    },
+    {
+      "step_caption": "Remove or cut off all clothing from the casualty's chest.",
+      "step_caption_start": "04:56",
+      "step_caption_end": "05:33"
+    },
+    {
+      "step_caption": "Place the pads on the casualty's chest as shown in the picture.",
+      "step_caption_start": "05:33",
+      "step_caption_end": "06:05"
+    },
+    {
+      "step_caption": "Do not touch the casualty while the AED analyzes.",
+      "step_caption_start": "06:05",
+      "step_caption_end": "06:29"
+    }
+  ],
+  "video_length": 1067
+}

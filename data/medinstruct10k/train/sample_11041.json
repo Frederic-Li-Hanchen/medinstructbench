@@ -1,0 +1,25 @@
+{
+  "sample_id": 11041,
+  "video_id": "Sb_iFSQ82gM",
+  "question": "how to make sugar syrup for cold packs?",
+  "segment_start": "01:09",
+  "segment_end": "02:16",
+  "steps_list": [
+    {
+      "step_caption": "Combine water and sugar in a saucepan and bring the mixture to a boil to dissolve the crystals.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Cool the syrup in the refrigerator and optionally add flavorings.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Apply the finished syrup in a sealed plastic bag as a flexible cold pack.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "02:16"
+    }
+  ],
+  "video_length": 153
+}

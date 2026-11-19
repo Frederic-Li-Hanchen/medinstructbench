@@ -1,0 +1,25 @@
+{
+  "sample_id": 53931,
+  "video_id": "L9ZBQQbRwfs",
+  "question": "how to use an automated external defibrillator (aed)?",
+  "segment_start": "01:43",
+  "segment_end": "02:07",
+  "steps_list": [
+    {
+      "step_caption": "Expose the patient's chest.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Wipe off any sweat from the patient's chest with a towel.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Place the AED pads on the patient's chest.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:07"
+    }
+  ],
+  "video_length": 423
+}

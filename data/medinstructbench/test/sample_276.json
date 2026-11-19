@@ -1,0 +1,27 @@
+{
+  "sample_id": 276,
+  "question": "How to test if the sacral iliac belt would help in back pain?",
+  "video_id": "RRpLyC2xxO8",
+  "segment_start": "04:39",
+  "segment_end": "05:26",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Have the patient stand up to test whether a sacroiliac belt would help.",
+      "step_caption_start": "04:39",
+      "step_caption_end": "04:47"
+    },
+    {
+      "step_caption": "Have a helper press firmly inward on both sides of the patient's pelvis.",
+      "step_caption_start": "04:47",
+      "step_caption_end": "04:55"
+    },
+    {
+      "step_caption": "Have the patient walk while the pelvis is compressed and check whether the pain is reduced.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "05:26"
+    }
+  ],
+  "video_length": 348
+}

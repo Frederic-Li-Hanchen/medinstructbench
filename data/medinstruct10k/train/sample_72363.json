@@ -1,0 +1,20 @@
+{
+  "sample_id": 72363,
+  "video_id": "zUM46d1Z-1I",
+  "question": "how to treat a scraped knee?",
+  "segment_start": "00:17",
+  "segment_end": "01:28",
+  "steps_list": [
+    {
+      "step_caption": "Wash the scrape with cool water.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Pat the scrape dry with a towel.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:28"
+    }
+  ],
+  "video_length": 282
+}

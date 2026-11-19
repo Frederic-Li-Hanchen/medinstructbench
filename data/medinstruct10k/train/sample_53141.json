@@ -1,0 +1,35 @@
+{
+  "sample_id": 53141,
+  "video_id": "hyVbQ4kDsbY",
+  "question": "how to perform a sequence of cervical and mandible rehabilitation exercises",
+  "segment_start": "05:45",
+  "segment_end": "06:27",
+  "steps_list": [
+    {
+      "step_caption": "Perform cervical retraction.",
+      "step_caption_start": "05:45",
+      "step_caption_end": "05:49"
+    },
+    {
+      "step_caption": "Execute cervical retraction combined with mandible protrusion.",
+      "step_caption_start": "05:49",
+      "step_caption_end": "05:54"
+    },
+    {
+      "step_caption": "Perform cervical retraction with isometric mandible protrusion.",
+      "step_caption_start": "05:54",
+      "step_caption_end": "06:02"
+    },
+    {
+      "step_caption": "Execute isometric mandible depression.",
+      "step_caption_start": "06:02",
+      "step_caption_end": "06:11"
+    },
+    {
+      "step_caption": "Perform functional mobilization.",
+      "step_caption_start": "06:11",
+      "step_caption_end": "06:27"
+    }
+  ],
+  "video_length": 419
+}

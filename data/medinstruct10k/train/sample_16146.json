@@ -1,0 +1,30 @@
+{
+  "sample_id": 16146,
+  "video_id": "tPH8GtW-BVw",
+  "question": "how to perform a goniometric assessment of wrist extension?",
+  "segment_start": "06:55",
+  "segment_end": "08:20",
+  "steps_list": [
+    {
+      "step_caption": "Perform a visual estimation of the wrist extension angle",
+      "step_caption_start": "06:55",
+      "step_caption_end": "07:04"
+    },
+    {
+      "step_caption": "Assess the end feel of the wrist extension",
+      "step_caption_start": "07:04",
+      "step_caption_end": "07:31"
+    },
+    {
+      "step_caption": "Set the goniometer to the estimated angle",
+      "step_caption_start": "07:31",
+      "step_caption_end": "07:47"
+    },
+    {
+      "step_caption": "Align the goniometer and measure the wrist extension",
+      "step_caption_start": "07:47",
+      "step_caption_end": "08:20"
+    }
+  ],
+  "video_length": 581
+}

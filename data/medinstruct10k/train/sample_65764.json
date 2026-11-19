@@ -1,0 +1,35 @@
+{
+  "sample_id": 65764,
+  "video_id": "o_AgLYBvYx8",
+  "question": "how to inject 20 units of hcg into the body?",
+  "segment_start": "00:07",
+  "segment_end": "01:39",
+  "steps_list": [
+    {
+      "step_caption": "Pull the syringe back to 20 to draw air.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Inject the air into the HCG vial.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Tip the vial upside down and draw 20 units of HCG.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Wipe the injection site with an alcohol pad.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Ensure the bevel of the needle is up and pinch the stomach area.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:39"
+    }
+  ],
+  "video_length": 145
+}

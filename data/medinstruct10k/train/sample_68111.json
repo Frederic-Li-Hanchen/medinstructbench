@@ -1,0 +1,25 @@
+{
+  "sample_id": 68111,
+  "video_id": "DewBQdAPw4c",
+  "question": "how to measure the blood pressure using a cuff?",
+  "segment_start": "01:25",
+  "segment_end": "02:37",
+  "steps_list": [
+    {
+      "step_caption": "Place the cuff on the patient's arm.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Find the estimated systolic blood pressure.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Measure the blood pressure by inflating the cuff and listening to the cuff sounds.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:37"
+    }
+  ],
+  "video_length": 156
+}

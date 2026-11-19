@@ -1,0 +1,35 @@
+{
+  "sample_id": 5266,
+  "video_id": "HvaU7W635to",
+  "question": "how to change a bandage for a burn?",
+  "segment_start": "10:45",
+  "segment_end": "13:49",
+  "steps_list": [
+    {
+      "step_caption": "Tear a strip of medical tape and apply it to the top layer of the gauze pads.",
+      "step_caption_start": "10:45",
+      "step_caption_end": "11:15"
+    },
+    {
+      "step_caption": "Place the gauze over the burn wound and secure the tape around your thumb and the back of your hand.",
+      "step_caption_start": "11:15",
+      "step_caption_end": "11:48"
+    },
+    {
+      "step_caption": "Wrap a second strip of tape between your thumb and index finger to further secure the top of the bandage.",
+      "step_caption_start": "11:48",
+      "step_caption_end": "12:34"
+    },
+    {
+      "step_caption": "Apply an extra piece of tape to secure any peeling edges of the bandage.",
+      "step_caption_start": "12:34",
+      "step_caption_end": "13:03"
+    },
+    {
+      "step_caption": "Add a final strip of tape to the bottom edge to tighten and completely secure the bandage.",
+      "step_caption_start": "13:03",
+      "step_caption_end": "13:49"
+    }
+  ],
+  "video_length": 890
+}

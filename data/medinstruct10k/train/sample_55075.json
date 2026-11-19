@@ -1,0 +1,25 @@
+{
+  "sample_id": 55075,
+  "video_id": "GAOCDMbDvRQ",
+  "question": "how to package and label a medical instrument for sterilization?",
+  "segment_start": "07:13",
+  "segment_end": "07:31",
+  "steps_list": [
+    {
+      "step_caption": "Trim the edges of the sterilization pouch.",
+      "step_caption_start": "07:13",
+      "step_caption_end": "07:18"
+    },
+    {
+      "step_caption": "Place a label onto the pouch.",
+      "step_caption_start": "07:18",
+      "step_caption_end": "07:23"
+    },
+    {
+      "step_caption": "Sign your initials on the package.",
+      "step_caption_start": "07:23",
+      "step_caption_end": "07:31"
+    }
+  ],
+  "video_length": 733
+}

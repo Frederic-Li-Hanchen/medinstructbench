@@ -1,0 +1,25 @@
+{
+  "sample_id": 55736,
+  "video_id": "LdjfjJWQQZc",
+  "question": "how to measure cervical flexion and extension using a goniometer?",
+  "segment_start": "00:00",
+  "segment_end": "01:38",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient sitting in a chair with feet flat on the ground and back supported.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Instruct the patient to perform cervical flexion and measure the angle using the goniometer.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Instruct the patient to perform cervical extension and measure the angle using the goniometer.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:38"
+    }
+  ],
+  "video_length": 98
+}

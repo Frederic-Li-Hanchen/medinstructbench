@@ -1,0 +1,25 @@
+{
+  "sample_id": 11345,
+  "video_id": "fJRQJZBzEsE",
+  "question": "how to tape the foot for pain relief?",
+  "segment_start": "02:20",
+  "segment_end": "02:57",
+  "steps_list": [
+    {
+      "step_caption": "Peel off the back sheet of the tape and stick it to your leg.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Apply tension and stick it across your foot.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Rub the tape properly to make it stick to your skin.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:57"
+    }
+  ],
+  "video_length": 177
+}

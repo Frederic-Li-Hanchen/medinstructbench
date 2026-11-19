@@ -1,0 +1,57 @@
+{
+  "sample_id": 2357,
+  "question": "How to inject insulin into the body?",
+  "video_id": "RyGx--K75wM",
+  "segment_start": "05:29",
+  "segment_end": "06:12",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Hold the syringe like a pen in your writing hand with the needle end pointing down.",
+      "step_caption_start": "05:29",
+      "step_caption_end": "05:36"
+    },
+    {
+      "step_caption": "Pinch about two to three inches of clean skin with your other hand.",
+      "step_caption_start": "05:36",
+      "step_caption_end": "05:42"
+    },
+    {
+      "step_caption": "Insert the needle into the pinched skin with a quick motion at a 90-degree angle.",
+      "step_caption_start": "05:42",
+      "step_caption_end": "05:50"
+    },
+    {
+      "step_caption": "Slowly push the plunger until all of the insulin is injected.",
+      "step_caption_start": "05:50",
+      "step_caption_end": "05:54"
+    },
+    {
+      "step_caption": "Stop pinching the skin.",
+      "step_caption_start": "05:54",
+      "step_caption_end": "05:56"
+    },
+    {
+      "step_caption": "Pull the needle out of the skin.",
+      "step_caption_start": "05:56",
+      "step_caption_end": "06:00"
+    },
+    {
+      "step_caption": "Apply pressure to the injection site with a clean alcohol wipe or cotton ball if it bleeds.",
+      "step_caption_start": "06:00",
+      "step_caption_end": "06:05"
+    },
+    {
+      "step_caption": "Cover the injection site with a bandage if necessary.",
+      "step_caption_start": "06:05",
+      "step_caption_end": "06:08"
+    },
+    {
+      "step_caption": "Drop the entire syringe and needle into a sharps container.",
+      "step_caption_start": "06:08",
+      "step_caption_end": "06:12"
+    }
+  ],
+  "video_length": 452
+}

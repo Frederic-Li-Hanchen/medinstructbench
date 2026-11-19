@@ -1,0 +1,25 @@
+{
+  "sample_id": 61745,
+  "video_id": "CRVKArprS9o",
+  "question": "how to identify foreign bodies in the abdomen?",
+  "segment_start": "00:49",
+  "segment_end": "02:19",
+  "steps_list": [
+    {
+      "step_caption": "Analyze the X-ray to locate the foreign bodies and check for free air.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Analyze the CT scan to locate the foreign bodies and check for free fluid.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Determine if the foreign bodies are intra-abdominal based on the CT scan.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "02:19"
+    }
+  ],
+  "video_length": 138
+}

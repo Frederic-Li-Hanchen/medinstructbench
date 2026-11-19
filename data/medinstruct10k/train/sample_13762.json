@@ -1,0 +1,25 @@
+{
+  "sample_id": 13762,
+  "video_id": "anqxy1xfbU4",
+  "question": "how to perform lunges with proper knee alignment?",
+  "segment_start": "00:50",
+  "segment_end": "01:20",
+  "steps_list": [
+    {
+      "step_caption": "Perform a side lunge keeping your knee at a 90-degree angle.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Lunge forward making sure your knee is at a 90-degree angle.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Lunge backward keeping your knee at a 90-degree angle.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:20"
+    }
+  ],
+  "video_length": 128
+}

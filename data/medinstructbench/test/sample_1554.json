@@ -1,0 +1,32 @@
+{
+  "sample_id": 1554,
+  "question": "How do I assess if I have a problem with my ankle position? ",
+  "video_id": "JRI3ruWhvk4",
+  "segment_start": "01:14",
+  "segment_end": "02:28",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Look at the feet while standing to inspect the arch shape.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Hold on to a support such as the wall or windowsill for balance.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Shift all your body weight onto one foot and check whether the arch flattens.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Try to roll the ankle inward and check whether the arch remains.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:28"
+    }
+  ],
+  "video_length": 406
+}

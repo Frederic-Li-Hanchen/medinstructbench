@@ -1,0 +1,25 @@
+{
+  "sample_id": 19765,
+  "video_id": "YfI6bsAbRFE",
+  "question": "how to prepare a denture cleaning solution using water and cleanser tablets",
+  "segment_start": "00:41",
+  "segment_end": "01:10",
+  "steps_list": [
+    {
+      "step_caption": "Fill a cup with water.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Take a cleanser tablet out of the box.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Remove the tablet from its wrapper and drop it into the water.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:10"
+    }
+  ],
+  "video_length": 98
+}

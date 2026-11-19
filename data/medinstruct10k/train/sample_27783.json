@@ -1,0 +1,20 @@
+{
+  "sample_id": 27783,
+  "video_id": "AYfgM374lBY",
+  "question": "how to check if a person is breathing?",
+  "segment_start": "01:15",
+  "segment_end": "01:24",
+  "steps_list": [
+    {
+      "step_caption": "Tap the person and shout to check if they are okay.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Look to see if the patient is breathing normally.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:24"
+    }
+  ],
+  "video_length": 375
+}

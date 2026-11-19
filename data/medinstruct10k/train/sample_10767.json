@@ -1,0 +1,30 @@
+{
+  "sample_id": 10767,
+  "video_id": "du0GYBqdpiA",
+  "question": "how to put on finger ring splints?",
+  "segment_start": "03:09",
+  "segment_end": "04:46",
+  "steps_list": [
+    {
+      "step_caption": "Take the finger ring splint off the display stand.",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "Slide the finger ring splint onto your pinky finger.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "03:55"
+    },
+    {
+      "step_caption": "Bend your finger to test the fit and movement of the splint.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:15"
+    },
+    {
+      "step_caption": "Remove the splint and carefully reapply it over your fingernail.",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:46"
+    }
+  ],
+  "video_length": 285
+}

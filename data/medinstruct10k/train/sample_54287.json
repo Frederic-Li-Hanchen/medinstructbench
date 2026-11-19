@@ -1,0 +1,35 @@
+{
+  "sample_id": 54287,
+  "video_id": "UZNwhN2ZQI4",
+  "question": "how to don sterile gloves",
+  "segment_start": "01:30",
+  "segment_end": "03:07",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient and assist in bending their knees.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Open the sterile kit packaging to establish a sterile field.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Retrieve the sterile gloves and open their inner packaging on the sterile field.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Grasp the inner cuff of the first glove and pull it onto your bare hand.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Slide the fingers of your gloved hand under the cuff of the second glove.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:07"
+    }
+  ],
+  "video_length": 598
+}

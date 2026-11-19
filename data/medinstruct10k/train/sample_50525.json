@@ -1,0 +1,25 @@
+{
+  "sample_id": 50525,
+  "video_id": "c4kmQGsO058",
+  "question": "how to assess the lower extremities for injuries or abnormalities?",
+  "segment_start": "10:16",
+  "segment_end": "10:46",
+  "steps_list": [
+    {
+      "step_caption": "Expose the lower extremities.",
+      "step_caption_start": "10:16",
+      "step_caption_end": "10:31"
+    },
+    {
+      "step_caption": "Assess the skin for lesions and abnormalities.",
+      "step_caption_start": "10:31",
+      "step_caption_end": "10:41"
+    },
+    {
+      "step_caption": "Examine the nail beds for capillary refill.",
+      "step_caption_start": "10:41",
+      "step_caption_end": "10:46"
+    }
+  ],
+  "video_length": 720
+}

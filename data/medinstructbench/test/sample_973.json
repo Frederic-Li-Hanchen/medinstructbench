@@ -1,0 +1,57 @@
+{
+  "sample_id": 973,
+  "question": "How to perform a squat with a chair to strengthen the knee?",
+  "video_id": "baC7EzG8v-w",
+  "segment_start": "09:04",
+  "segment_end": "10:27",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Use a sturdy chair without wheels for the exercise.",
+      "step_caption_start": "09:04",
+      "step_caption_end": "09:27"
+    },
+    {
+      "step_caption": "Slide to the edge of the chair.",
+      "step_caption_start": "09:27",
+      "step_caption_end": "09:29"
+    },
+    {
+      "step_caption": "Stand up from the chair.",
+      "step_caption_start": "09:29",
+      "step_caption_end": "09:32"
+    },
+    {
+      "step_caption": "Position the feet shoulder-width apart with the toes angled out about 10 degrees.",
+      "step_caption_start": "09:32",
+      "step_caption_end": "09:41"
+    },
+    {
+      "step_caption": "Keep the low back in an upright posture.",
+      "step_caption_start": "09:41",
+      "step_caption_end": "09:44"
+    },
+    {
+      "step_caption": "Engage the core.",
+      "step_caption_start": "09:44",
+      "step_caption_end": "09:46"
+    },
+    {
+      "step_caption": "Extend the arms out in front of you.",
+      "step_caption_start": "09:46",
+      "step_caption_end": "09:50"
+    },
+    {
+      "step_caption": "With weight on the heels, slowly lower toward the chair, then drive through the heels to stand back up, repeating for 10 to 15 repetitions.",
+      "step_caption_start": "09:50",
+      "step_caption_end": "10:24"
+    },
+    {
+      "step_caption": "Rest briefly, then perform additional sets.",
+      "step_caption_start": "10:24",
+      "step_caption_end": "10:27"
+    }
+  ],
+  "video_length": 692
+}

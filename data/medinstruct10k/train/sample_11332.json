@@ -1,0 +1,40 @@
+{
+  "sample_id": 11332,
+  "video_id": "wW79gjAWfoM",
+  "question": "how to apply a low dye taping technique for arch support",
+  "segment_start": "00:11",
+  "segment_end": "02:37",
+  "steps_list": [
+    {
+      "step_caption": "Spray foot with tape adherent",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:20"
+    },
+    {
+      "step_caption": "Apply pre-wrap around foot",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Secure an anchor strip with elastic tape over the ball of the foot",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Add an anchor around the heel with white tape",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Rip the tape in half and apply the first X strip",
+      "step_caption_start": "01:36",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Apply the second X strip",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:37"
+    }
+  ],
+  "video_length": 339
+}

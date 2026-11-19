@@ -1,0 +1,22 @@
+{
+  "sample_id": 183,
+  "question": "How to shake out the wrists to fix wrist pain?",
+  "video_id": "OLV03UgOLRE",
+  "segment_start": "06:17",
+  "segment_end": "06:34",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Make a few gentle circles with the wrists.",
+      "step_caption_start": "06:17",
+      "step_caption_end": "06:21"
+    },
+    {
+      "step_caption": "Gently shake out the wrists and hands.",
+      "step_caption_start": "06:21",
+      "step_caption_end": "06:34"
+    }
+  ],
+  "video_length": 432
+}

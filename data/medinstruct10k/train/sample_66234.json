@@ -1,0 +1,35 @@
+{
+  "sample_id": 66234,
+  "video_id": "_PbfNmZOgWE",
+  "question": "how to clean the dentures?",
+  "segment_start": "02:26",
+  "segment_end": "03:19",
+  "steps_list": [
+    {
+      "step_caption": "Wet the toothbrush to brush all the surfaces of the denture.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Brush the palate and the inner part of the teeth.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Brush the chewing surfaces of the denture.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "02:57"
+    },
+    {
+      "step_caption": "Brush the outer surfaces of the denture.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:09"
+    },
+    {
+      "step_caption": "Brush the inside groove of the denture where it hits the roof of the mouth.",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:19"
+    }
+  ],
+  "video_length": 369
+}

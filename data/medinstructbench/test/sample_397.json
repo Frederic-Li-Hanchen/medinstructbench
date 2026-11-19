@@ -1,0 +1,82 @@
+{
+  "sample_id": 397,
+  "question": "How to do an exercise for relieving knee pain?",
+  "video_id": "NkOwuoJCAuQ",
+  "segment_start": "08:31",
+  "segment_end": "13:00",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back and straighten the exercising leg out in front of you.",
+      "step_caption_start": "08:31",
+      "step_caption_end": "08:48"
+    },
+    {
+      "step_caption": "Actively pull your toes up to lock the knee straight.",
+      "step_caption_start": "08:48",
+      "step_caption_end": "09:08"
+    },
+    {
+      "step_caption": "Slowly raise the straight leg to the height of the bent knee and lower it, repeating with control.",
+      "step_caption_start": "09:08",
+      "step_caption_end": "09:51"
+    },
+    {
+      "step_caption": "Turn over onto your side.",
+      "step_caption_start": "09:51",
+      "step_caption_end": "09:55"
+    },
+    {
+      "step_caption": "Prop the top leg up in front of or behind the bottom leg for balance.",
+      "step_caption_start": "09:55",
+      "step_caption_end": "10:07"
+    },
+    {
+      "step_caption": "Pull the toes of the bottom leg up to keep it straight.",
+      "step_caption_start": "10:07",
+      "step_caption_end": "10:13"
+    },
+    {
+      "step_caption": "Lift the straight bottom leg slightly off the ground and lower it with control, repeating.",
+      "step_caption_start": "10:13",
+      "step_caption_end": "10:57"
+    },
+    {
+      "step_caption": "Roll over onto your stomach.",
+      "step_caption_start": "10:57",
+      "step_caption_end": "11:06"
+    },
+    {
+      "step_caption": "Keep the leg straight and pull the toes up.",
+      "step_caption_start": "11:06",
+      "step_caption_end": "11:14"
+    },
+    {
+      "step_caption": "Lift the straight leg slightly off the ground and lower it with control, repeating.",
+      "step_caption_start": "11:14",
+      "step_caption_end": "11:45"
+    },
+    {
+      "step_caption": "Turn onto the other side so the exercising leg is on top.",
+      "step_caption_start": "11:45",
+      "step_caption_end": "11:53"
+    },
+    {
+      "step_caption": "Bend the bottom leg up for comfort, keeping your body in a straight line.",
+      "step_caption_start": "11:53",
+      "step_caption_end": "12:13"
+    },
+    {
+      "step_caption": "Keep the top foot straight and pull the toes up, leading with the heel.",
+      "step_caption_start": "12:13",
+      "step_caption_end": "12:27"
+    },
+    {
+      "step_caption": "Raise the straight top leg slightly behind you and lower it with control, repeating.",
+      "step_caption_start": "12:27",
+      "step_caption_end": "13:00"
+    }
+  ],
+  "video_length": 799
+}

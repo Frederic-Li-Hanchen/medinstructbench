@@ -1,0 +1,25 @@
+{
+  "sample_id": 72158,
+  "video_id": "2oJEE26YpLQ",
+  "question": "how to measure tape for a foot arch support procedure?",
+  "segment_start": "00:50",
+  "segment_end": "01:26",
+  "steps_list": [
+    {
+      "step_caption": "Identify the measurement path from the ball of the foot, around the heel, and back to the ball.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Unroll the tape and measure it against the foot to determine the required length.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Cut the measured tape slightly longer than needed to allow for later adjustments.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:26"
+    }
+  ],
+  "video_length": 416
+}

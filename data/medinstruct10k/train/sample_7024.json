@@ -1,0 +1,20 @@
+{
+  "sample_id": 7024,
+  "video_id": "52PKQSgDQbE",
+  "question": "how to use a nebulizer to inhale asthma medication?",
+  "segment_start": "00:50",
+  "segment_end": "01:26",
+  "steps_list": [
+    {
+      "step_caption": "Hold the nebulizer upright to prevent the medicine from spilling.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Place the mouthpiece in your mouth, breathe in slowly, and hold your breath briefly.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:26"
+    }
+  ],
+  "video_length": 97
+}

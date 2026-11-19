@@ -1,0 +1,27 @@
+{
+  "sample_id": 1927,
+  "question": "How to breathe while lying down to relieve back pain?",
+  "video_id": "9H9IiU0gsMI",
+  "segment_start": "01:35",
+  "segment_end": "02:30",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back to start in a comfortable position.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Take slow, deep belly breaths, inhaling for about five seconds so the stomach expands and exhaling for about five seconds so the abdominals contract.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Close your eyes as you continue breathing and feel the relief.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:30"
+    }
+  ],
+  "video_length": 467
+}

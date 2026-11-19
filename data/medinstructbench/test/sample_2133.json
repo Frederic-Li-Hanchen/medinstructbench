@@ -1,0 +1,22 @@
+{
+  "sample_id": 2133,
+  "question": "How to reduce stress by relaxing your hands' muscles? ",
+  "video_id": "ClqPtWzozXs",
+  "segment_start": "04:36",
+  "segment_end": "04:56",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Bend your elbows to pull your forearms toward your upper arms and tighten your biceps.",
+      "step_caption_start": "04:36",
+      "step_caption_end": "04:50"
+    },
+    {
+      "step_caption": "Slowly release the tension and lower your arms.",
+      "step_caption_start": "04:50",
+      "step_caption_end": "04:56"
+    }
+  ],
+  "video_length": 354
+}

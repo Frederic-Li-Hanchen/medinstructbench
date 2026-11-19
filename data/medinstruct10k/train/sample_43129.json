@@ -1,0 +1,40 @@
+{
+  "sample_id": 43129,
+  "video_id": "r-9OxwOQX9c",
+  "question": "how to walk with crutches?",
+  "segment_start": "05:16",
+  "segment_end": "07:32",
+  "steps_list": [
+    {
+      "step_caption": "Walk with weight bearing as tolerated and partial weight bearing.",
+      "step_caption_start": "05:16",
+      "step_caption_end": "05:34"
+    },
+    {
+      "step_caption": "Walk with toe touch weight bearing.",
+      "step_caption_start": "05:34",
+      "step_caption_end": "05:55"
+    },
+    {
+      "step_caption": "Walk with non-weight bearing.",
+      "step_caption_start": "05:55",
+      "step_caption_end": "06:22"
+    },
+    {
+      "step_caption": "Learn the general rules for using stairs with crutches.",
+      "step_caption_start": "06:22",
+      "step_caption_end": "06:47"
+    },
+    {
+      "step_caption": "Ascend stairs using a railing.",
+      "step_caption_start": "06:47",
+      "step_caption_end": "07:14"
+    },
+    {
+      "step_caption": "Descend stairs using a railing.",
+      "step_caption_start": "07:14",
+      "step_caption_end": "07:32"
+    }
+  ],
+  "video_length": 730
+}

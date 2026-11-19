@@ -1,0 +1,20 @@
+{
+  "sample_id": 21428,
+  "video_id": "8chygF25zu0",
+  "question": "how to treat a skin nodule with a compress?",
+  "segment_start": "01:27",
+  "segment_end": "01:44",
+  "steps_list": [
+    {
+      "step_caption": "Apply compress to skin nodule",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Do not pick at the skin nodule",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 115
+}

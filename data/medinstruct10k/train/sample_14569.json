@@ -1,0 +1,35 @@
+{
+  "sample_id": 14569,
+  "video_id": "w303Mk4adUc",
+  "question": "how to perform a female urinary catheterization procedure",
+  "segment_start": "03:52",
+  "segment_end": "06:18",
+  "steps_list": [
+    {
+      "step_caption": "Clean the labia with cotton swabs",
+      "step_caption_start": "03:52",
+      "step_caption_end": "04:19"
+    },
+    {
+      "step_caption": "Apply lubricant to the tip of the catheter",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:36"
+    },
+    {
+      "step_caption": "Insert the catheter into the urethra",
+      "step_caption_start": "04:36",
+      "step_caption_end": "05:05"
+    },
+    {
+      "step_caption": "Inflate the balloon with sterile water",
+      "step_caption_start": "05:05",
+      "step_caption_end": "05:52"
+    },
+    {
+      "step_caption": "Clean up the sterile field and dispose of materials",
+      "step_caption_start": "05:52",
+      "step_caption_end": "06:18"
+    }
+  ],
+  "video_length": 452
+}

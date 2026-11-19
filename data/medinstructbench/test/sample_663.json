@@ -1,0 +1,27 @@
+{
+  "sample_id": 663,
+  "question": "How to open a glucagon injection case?",
+  "video_id": "a_mXJvtd4A0",
+  "segment_start": "01:02",
+  "segment_end": "01:16",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Break the seal on the glucagon case by twisting it.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Alternatively, break the seal by running your thumb along it.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Open the case.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:16"
+    }
+  ],
+  "video_length": 338
+}

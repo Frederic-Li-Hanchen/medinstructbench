@@ -1,0 +1,27 @@
+{
+  "sample_id": 2467,
+  "question": "How to massage the lats with a lacrosse ball?",
+  "video_id": "E5UCkA4vfto",
+  "segment_start": "02:19",
+  "segment_end": "03:04",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the lacrosse ball beneath your shoulder, next to your armpit.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Lean your side against the wall to apply pressure on the ball.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Hold on tender spots beside the armpit and breathe through the discomfort for at least 60 seconds before switching sides.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "03:04"
+    }
+  ],
+  "video_length": 275
+}

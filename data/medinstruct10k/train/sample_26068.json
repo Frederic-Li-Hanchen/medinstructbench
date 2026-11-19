@@ -1,0 +1,30 @@
+{
+  "sample_id": 26068,
+  "video_id": "FsrW5seiYG8",
+  "question": "how to check for proper crutch height and fit for a patient",
+  "segment_start": "02:19",
+  "segment_end": "02:46",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the crutch height to the correct level for the patient.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Have the patient stand up and place the crutches under their arms.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Position the crutches six inches anterolateral from the toes at a 45-degree angle.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Check the fit under the patient's arm to ensure proper placement for ambulation.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:46"
+    }
+  ],
+  "video_length": 488
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 71618,
+  "video_id": "kVkQcyFCIEU",
+  "question": "how to tuck pants legs in socks?",
+  "segment_start": "01:18",
+  "segment_end": "01:30",
+  "steps_list": [
+    {
+      "step_caption": "Tuck pant legs in your socks.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Tuck your t-shirt into your pants.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:30"
+    }
+  ],
+  "video_length": 250
+}

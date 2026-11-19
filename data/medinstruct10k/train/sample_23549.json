@@ -1,0 +1,25 @@
+{
+  "sample_id": 23549,
+  "video_id": "MJmt8svIlmo",
+  "question": "how to open the palm by stretching the fingers?",
+  "segment_start": "00:31",
+  "segment_end": "00:55",
+  "steps_list": [
+    {
+      "step_caption": "Hold all four fingers between your thumb and index finger to open the palm.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Use your other hand to bring the thumb out to the side.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Slowly and gently bend the fingers back as far as they can go.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:55"
+    }
+  ],
+  "video_length": 102
+}

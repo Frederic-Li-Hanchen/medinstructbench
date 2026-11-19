@@ -1,0 +1,30 @@
+{
+  "sample_id": 16445,
+  "video_id": "FpC4fKPSuX4",
+  "question": "how to treat a burn?",
+  "segment_start": "00:22",
+  "segment_end": "00:51",
+  "steps_list": [
+    {
+      "step_caption": "Apply an antibiotic ointment and monitor for infection",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Call EMS for severe or extensive burns",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Treat for shock and cool only a small area at a time",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Avoid cooling the person too quickly",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:51"
+    }
+  ],
+  "video_length": 109
+}

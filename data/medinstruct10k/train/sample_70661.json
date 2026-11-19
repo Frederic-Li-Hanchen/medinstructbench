@@ -1,0 +1,25 @@
+{
+  "sample_id": 70661,
+  "video_id": "JZqMnEvdNvs",
+  "question": "how to clean instruments with an ultrasonic cleaner?",
+  "segment_start": "01:47",
+  "segment_end": "02:08",
+  "steps_list": [
+    {
+      "step_caption": "Place the instruments into the ultrasonic cleaner.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Put the lid on the cleaner and set the timer.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Remove the instruments from the cleaner and place them on a towel.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:08"
+    }
+  ],
+  "video_length": 179
+}

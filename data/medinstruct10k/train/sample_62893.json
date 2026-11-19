@@ -1,0 +1,40 @@
+{
+  "sample_id": 62893,
+  "video_id": "XhGDu0V-Wl8",
+  "question": "how to perform a prostate examination?",
+  "segment_start": "01:08",
+  "segment_end": "03:52",
+  "steps_list": [
+    {
+      "step_caption": "Discuss the examination and have the patient change into a gown.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Instruct the patient to lean forward on the examination table.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Put on a medical glove and apply lubricant to the index finger.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Lift the patient's gown to expose the rectal area.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Insert the lubricated finger into the rectum to examine the prostate.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Wipe the patient, conclude the exam, and discuss the results.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:52"
+    }
+  ],
+  "video_length": 237
+}

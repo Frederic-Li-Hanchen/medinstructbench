@@ -1,0 +1,22 @@
+{
+  "sample_id": 2117,
+  "question": "How to sleep or lie properly to treat back spasms?",
+  "video_id": "hcfOCep6Rs8",
+  "segment_start": "02:04",
+  "segment_end": "02:22",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Lie down on your side with your head supported on a pillow.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Place a pillow between your knees and relax in the side-lying position.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:22"
+    }
+  ],
+  "video_length": 170
+}

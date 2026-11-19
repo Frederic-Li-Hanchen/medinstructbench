@@ -1,0 +1,25 @@
+{
+  "sample_id": 8032,
+  "video_id": "aO0xyXRPyCE",
+  "question": "how to go up and down stairs with crutches?",
+  "segment_start": "04:45",
+  "segment_end": "05:48",
+  "steps_list": [
+    {
+      "step_caption": "Walk up stairs with both crutches",
+      "step_caption_start": "04:45",
+      "step_caption_end": "05:06"
+    },
+    {
+      "step_caption": "Walk down stairs with both crutches",
+      "step_caption_start": "05:06",
+      "step_caption_end": "05:29"
+    },
+    {
+      "step_caption": "Go up and down stairs on your bum",
+      "step_caption_start": "05:29",
+      "step_caption_end": "05:48"
+    }
+  ],
+  "video_length": 430
+}

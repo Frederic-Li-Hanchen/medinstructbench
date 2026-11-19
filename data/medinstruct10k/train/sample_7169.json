@@ -1,0 +1,25 @@
+{
+  "sample_id": 7169,
+  "video_id": "sqed2nv7azM",
+  "question": "how to use a nebulizer?",
+  "segment_start": "04:33",
+  "segment_end": "06:16",
+  "steps_list": [
+    {
+      "step_caption": "Encourage the child to take deep breaths while using the nebulizer.",
+      "step_caption_start": "04:33",
+      "step_caption_end": "05:09"
+    },
+    {
+      "step_caption": "Finish the treatment when the nebulizer stops producing steam and begins to sputter.",
+      "step_caption_start": "05:09",
+      "step_caption_end": "05:30"
+    },
+    {
+      "step_caption": "Disconnect the tubing, disassemble the nebulizer cup, rinse the parts with hot water, and let them air dry.",
+      "step_caption_start": "05:30",
+      "step_caption_end": "06:16"
+    }
+  ],
+  "video_length": 419
+}

@@ -1,0 +1,37 @@
+{
+  "sample_id": 915,
+  "question": "How to use a heating pad to treat muscle knots?",
+  "video_id": "9PC9Mn0VO00",
+  "segment_start": "03:33",
+  "segment_end": "04:25",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Choose a heating pad as the first treatment for the muscle knot.",
+      "step_caption_start": "03:33",
+      "step_caption_end": "03:40"
+    },
+    {
+      "step_caption": "Heat a rice bag in the microwave until it is hot.",
+      "step_caption_start": "03:40",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Drape the heated rice bag over the muscle knot.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Place an electric heating pad on the upper back over the knot.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "03:58"
+    },
+    {
+      "step_caption": "Wrap a towel around the shoulders to hold the heating pad in place.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:25"
+    }
+  ],
+  "video_length": 922
+}

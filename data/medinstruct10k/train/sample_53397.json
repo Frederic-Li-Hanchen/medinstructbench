@@ -1,0 +1,20 @@
+{
+  "sample_id": 53397,
+  "video_id": "lKEL7rONx5c",
+  "question": "how to perform an initial assessment of a patient's response and airway?",
+  "segment_start": "00:52",
+  "segment_end": "01:16",
+  "steps_list": [
+    {
+      "step_caption": "Check the patient's response by shaking their shoulders and speaking to them.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Check the patient's airway by looking in their mouth and performing a head tilt and chin lift.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:16"
+    }
+  ],
+  "video_length": 166
+}

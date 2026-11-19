@@ -1,0 +1,40 @@
+{
+  "sample_id": 11286,
+  "video_id": "5I_DqhTBD4w",
+  "question": "how to apply tape to treat plantar fasciitis?",
+  "segment_start": "00:00",
+  "segment_end": "02:01",
+  "steps_list": [
+    {
+      "step_caption": "Show the required tape and indicate where it will be applied on the foot.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Wrap a long piece of tape around the back of the heel.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Apply a small piece of tape across the bottom of the heel, pulling tight to gather the tissue.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Apply a second small piece of tape overlapping the first piece by half.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Apply a third small piece of tape overlapping the second piece.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Apply a fourth small piece of tape overlapping the third piece to complete the application.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:01"
+    }
+  ],
+  "video_length": 131
+}

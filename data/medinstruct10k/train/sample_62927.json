@@ -1,0 +1,25 @@
+{
+  "sample_id": 62927,
+  "video_id": "B76oGAFKb28",
+  "question": "how to perform a clinical examination of the knee, including checking for quadriceps bulk and joint effusion?",
+  "segment_start": "02:07",
+  "segment_end": "02:55",
+  "steps_list": [
+    {
+      "step_caption": "Measure and compare the quadriceps bulk 20cm above the tibial tuberosity.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Perform a patella tap to check for a large joint effusion.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Perform a sweep test to check for joint effusion.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:55"
+    }
+  ],
+  "video_length": 326
+}

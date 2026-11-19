@@ -1,0 +1,25 @@
+{
+  "sample_id": 14698,
+  "video_id": "paL7IDBmlGw",
+  "question": "how to clamp a catheter drainage tube for urine specimen collection?",
+  "segment_start": "02:09",
+  "segment_end": "02:33",
+  "steps_list": [
+    {
+      "step_caption": "Identify the needleless port on the catheter drainage tube.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Clamp the drainage tube below the port.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Allow urine to collect in the area above the clamp.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:33"
+    }
+  ],
+  "video_length": 350
+}

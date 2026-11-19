@@ -1,0 +1,20 @@
+{
+  "sample_id": 5041,
+  "video_id": "TrmfrFqzQbA",
+  "question": "how to demonstrate the mechanism of a common inversion ankle sprain?",
+  "segment_start": "00:30",
+  "segment_end": "00:50",
+  "steps_list": [
+    {
+      "step_caption": "Turn the patient's bare foot inward and point to the outside of the ankle.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Lift the patient's other leg and turn the foot with the shoe inward.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:50"
+    }
+  ],
+  "video_length": 320
+}

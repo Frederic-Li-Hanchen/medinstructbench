@@ -1,0 +1,27 @@
+{
+  "sample_id": 87,
+  "question": "How can I do abdominal breathing to reduce stress?",
+  "video_id": "Wemm-i6XHr8",
+  "segment_start": "01:41",
+  "segment_end": "02:18",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Breathing slowly and steadily, place one hand on your chest.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Place your other hand on your abdomen.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Keep your chest still and let your abdomen expand and contract as you breathe deeply.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:18"
+    }
+  ],
+  "video_length": 180
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 64433,
+  "video_id": "v-BfQoaM9cM",
+  "question": "how to apply dynamic tape to the foot?",
+  "segment_start": "00:03",
+  "segment_end": "02:39",
+  "steps_list": [
+    {
+      "step_caption": "Measure the required length of tape on the foot.",
+      "step_caption_start": "00:03",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Fold the measured tape in half and cut it.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Round off the corners of the tape.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Apply adhesive spray to the sole of the foot.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Tear the backing paper along the fold line of the tape.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:39"
+    }
+  ],
+  "video_length": 336
+}

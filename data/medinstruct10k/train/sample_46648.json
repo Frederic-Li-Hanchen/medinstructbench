@@ -1,0 +1,25 @@
+{
+  "sample_id": 46648,
+  "video_id": "4NLOEK1_Bbs",
+  "question": "how to set up a sterile field and prepare for a medical procedure on a patient?",
+  "segment_start": "01:55",
+  "segment_end": "04:14",
+  "steps_list": [
+    {
+      "step_caption": "Open the sterile kit on the bed between the patient's legs.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:57"
+    },
+    {
+      "step_caption": "Unfold the blue chuck.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Open the sterile gloves and put them on.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "04:14"
+    }
+  ],
+  "video_length": 1259
+}

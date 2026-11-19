@@ -1,0 +1,22 @@
+{
+  "sample_id": 823,
+  "question": "How do i stop blood loss during a crisis situation?",
+  "video_id": "z5ziRizHjSA",
+  "segment_start": "00:30",
+  "segment_end": "01:00",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the cloth directly on the bleeding area of the arm or leg.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Press down hard on the wound and hold the pressure until help arrives or the bleeding stops.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "01:00"
+    }
+  ],
+  "video_length": 226
+}

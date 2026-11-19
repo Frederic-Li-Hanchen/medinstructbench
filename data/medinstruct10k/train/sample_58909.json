@@ -1,0 +1,50 @@
+{
+  "sample_id": 58909,
+  "video_id": "82s4rDiziyQ",
+  "question": "how to insert a Foley catheter",
+  "segment_start": "00:44",
+  "segment_end": "05:40",
+  "steps_list": [
+    {
+      "step_caption": "Open the catheter kit to create a sterile field.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Place an underpad beneath the patient.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Put on sterile gloves.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Clean the patient's area with iodine.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Squirt out some lubricant.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "04:06"
+    },
+    {
+      "step_caption": "Attach a syringe to the catheter.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:32"
+    },
+    {
+      "step_caption": "Insert the catheter into the patient.",
+      "step_caption_start": "04:32",
+      "step_caption_end": "04:58"
+    },
+    {
+      "step_caption": "Inflate the balloon and attach the catheter bag to the bed.",
+      "step_caption_start": "04:58",
+      "step_caption_end": "05:40"
+    }
+  ],
+  "video_length": 352
+}

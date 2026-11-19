@@ -1,0 +1,35 @@
+{
+  "sample_id": 65523,
+  "video_id": "87OXda0UQm4",
+  "question": "how to apply tape to the foot for a plantar strapping?",
+  "segment_start": "00:09",
+  "segment_end": "03:36",
+  "steps_list": [
+    {
+      "step_caption": "Position the foot at a 90-degree angle and apply the first anchor wrap starting at the medial calcaneal tubercle without tension.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Begin the second wrap across the top of the foot parallel to the first wrap, drop it back one inch towards the heel, and smooth out any creases.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Apply tension to the tape across the plantar surface at a 45-degree angle, finish at the medial heel, and fold over any redundant tape to prevent irritation.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Apply the third anchor wrap with no tension to match the first wrap, and cut off the remaining tape.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "03:22"
+    },
+    {
+      "step_caption": "Rub household wax over the taping to waterproof it and prevent it from catching on footwear.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:36"
+    }
+  ],
+  "video_length": 237
+}

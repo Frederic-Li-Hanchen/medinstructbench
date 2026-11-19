@@ -1,0 +1,20 @@
+{
+  "sample_id": 6964,
+  "video_id": "Ns7vZnhreYk",
+  "question": "how to use a nebulizer machine?",
+  "segment_start": "00:17",
+  "segment_end": "00:40",
+  "steps_list": [
+    {
+      "step_caption": "Inhale the aerosolized medication through a mouthpiece or mask.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Use a face mask attachment for children under seven years old.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:40"
+    }
+  ],
+  "video_length": 226
+}

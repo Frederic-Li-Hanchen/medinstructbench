@@ -1,0 +1,42 @@
+{
+  "sample_id": 884,
+  "question": "How can I do shoulder squeezes for stress and anxiety relief?",
+  "video_id": "UAA3E5MLqrM",
+  "segment_start": "04:20",
+  "segment_end": "06:52",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Squeeze your shoulder blades together while keeping your shoulders down, hold for 3 to 5 seconds, and then relax.",
+      "step_caption_start": "04:20",
+      "step_caption_end": "04:52"
+    },
+    {
+      "step_caption": "Take a short break, then repeat the shoulder blade squeeze, holding for 3 to 5 seconds.",
+      "step_caption_start": "04:52",
+      "step_caption_end": "05:09"
+    },
+    {
+      "step_caption": "Perform the shoulder blade squeeze without using your hands for guidance, holding for 3 to 5 seconds.",
+      "step_caption_start": "05:09",
+      "step_caption_end": "05:33"
+    },
+    {
+      "step_caption": "Grab the back of the chair and rotate your trunk to one side to stretch the spine.",
+      "step_caption_start": "05:33",
+      "step_caption_end": "06:23"
+    },
+    {
+      "step_caption": "Rotate your trunk to the other side, without holding the chair if needed.",
+      "step_caption_start": "06:23",
+      "step_caption_end": "06:43"
+    },
+    {
+      "step_caption": "Use your hand on your leg to help twist into the trunk rotation.",
+      "step_caption_start": "06:43",
+      "step_caption_end": "06:52"
+    }
+  ],
+  "video_length": 774
+}

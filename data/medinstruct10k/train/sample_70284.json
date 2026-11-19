@@ -1,0 +1,40 @@
+{
+  "sample_id": 70284,
+  "video_id": "Lpnie02m93Q",
+  "question": "how to use a sinus rinse?",
+  "segment_start": "00:00",
+  "segment_end": "01:42",
+  "steps_list": [
+    {
+      "step_caption": "Fill the pot with 8 ounces of warm distilled water.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:12"
+    },
+    {
+      "step_caption": "Add the sinus rinse mixture and shake to dissolve.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Lean over a sink, tilt your head, and pour the solution into one nostril.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Gently blow your nose to clear out any remaining solution.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Repeat the rinsing process for the other nostril.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Discard any remaining solution from the pot.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:42"
+    }
+  ],
+  "video_length": 108
+}

@@ -1,0 +1,37 @@
+{
+  "sample_id": 677,
+  "question": "How to identify the proper set of crutches to use?",
+  "video_id": "nNCOBqxGXqU",
+  "segment_start": "00:57",
+  "segment_end": "03:30",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Obtain a pair of adjustable aluminum crutches if possible.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Inspect the crutch tips to make sure they are soft and not dried or cracked.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Press the tip on the floor at an angle to test that it does not slide.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Choose the correct crutch size (child, medium or tall) by checking the height range marked on the crutch.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Adjust the height of the crutch (axillary pad) first, before adjusting the handgrip.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:30"
+    }
+  ],
+  "video_length": 654
+}

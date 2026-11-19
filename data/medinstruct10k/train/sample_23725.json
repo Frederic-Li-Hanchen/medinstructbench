@@ -1,0 +1,35 @@
+{
+  "sample_id": 23725,
+  "video_id": "J-mLw24K1Iw",
+  "question": "how to use a face roller to treat acne?",
+  "segment_start": "01:41",
+  "segment_end": "02:13",
+  "steps_list": [
+    {
+      "step_caption": "Review the diagram and instructions provided with the face roller.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Place the roller on a small section of your clean face and roll it horizontally.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Change direction and roll the device vertically over the same area.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Change direction again to roll the device diagonally.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Lift the roller off the skin to avoid scratching and roll diagonally in the opposite direction.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:13"
+    }
+  ],
+  "video_length": 362
+}

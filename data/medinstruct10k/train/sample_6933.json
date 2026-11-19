@@ -1,0 +1,20 @@
+{
+  "sample_id": 6933,
+  "video_id": "9K3yL4vW6h0",
+  "question": "how to use a nebulizer?",
+  "segment_start": "00:20",
+  "segment_end": "00:33",
+  "steps_list": [
+    {
+      "step_caption": "Breathe in the medicine using a mask or mouthpiece.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Sit upright while using the nebulizer.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:33"
+    }
+  ],
+  "video_length": 78
+}

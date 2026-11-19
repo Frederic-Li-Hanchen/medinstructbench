@@ -1,0 +1,52 @@
+{
+  "sample_id": 1560,
+  "question": "How to quickly relieve neck pain with a self-massage?",
+  "video_id": "dq4XDpC2jsA",
+  "segment_start": "00:59",
+  "segment_end": "02:21",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit in a chair.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Sit with good upright posture.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Hook two fingers of each hand and place them at the base of the skull.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Massage the suboccipital muscles with pressure in circular motions for about five seconds.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Slightly tuck your chin.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Push your head back into your fingers while continuing the circular massage for about 10 seconds.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Relax.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Repeat the massage process up to three times.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:21"
+    }
+  ],
+  "video_length": 563
+}

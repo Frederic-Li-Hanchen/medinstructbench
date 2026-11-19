@@ -1,0 +1,45 @@
+{
+  "sample_id": 24193,
+  "video_id": "at7BK38ujAE",
+  "question": "how to perform female urinary catheterization?",
+  "segment_start": "07:10",
+  "segment_end": "10:22",
+  "steps_list": [
+    {
+      "step_caption": "Clean the perineum area.",
+      "step_caption_start": "07:10",
+      "step_caption_end": "07:47"
+    },
+    {
+      "step_caption": "Insert the catheter.",
+      "step_caption_start": "07:47",
+      "step_caption_end": "08:39"
+    },
+    {
+      "step_caption": "Inflate the balloon.",
+      "step_caption_start": "08:39",
+      "step_caption_end": "09:04"
+    },
+    {
+      "step_caption": "Hook the catheter bag and clean the patient.",
+      "step_caption_start": "09:04",
+      "step_caption_end": "09:39"
+    },
+    {
+      "step_caption": "Remove your gloves.",
+      "step_caption_start": "09:39",
+      "step_caption_end": "09:55"
+    },
+    {
+      "step_caption": "Secure the catheter.",
+      "step_caption_start": "09:55",
+      "step_caption_end": "10:07"
+    },
+    {
+      "step_caption": "Make the patient comfortable.",
+      "step_caption_start": "10:07",
+      "step_caption_end": "10:22"
+    }
+  ],
+  "video_length": 680
+}

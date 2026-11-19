@@ -1,0 +1,30 @@
+{
+  "sample_id": 4806,
+  "video_id": "X9OJBHsO4O4",
+  "question": "how to perform a nasal irrigation using a squeeze bottle?",
+  "segment_start": "01:32",
+  "segment_end": "03:07",
+  "steps_list": [
+    {
+      "step_caption": "Add essential oil into the squeeze bottle.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Pour distilled water into the bottle.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Close the bottle and shake it.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Squeeze the bottle into one nostril to irrigate.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "03:07"
+    }
+  ],
+  "video_length": 219
+}

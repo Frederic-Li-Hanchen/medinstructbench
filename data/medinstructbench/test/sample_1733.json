@@ -1,0 +1,27 @@
+{
+  "sample_id": 1733,
+  "question": "How to make spears from tissue that can be used to remove the wetness from ears?",
+  "video_id": "joymXXYoOZw",
+  "segment_start": "00:01",
+  "segment_end": "00:30",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Twist the square tissue spirally into a tight rat's tail using the thumb and forefinger of both hands.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:20"
+    },
+    {
+      "step_caption": "Break off the floppy tip of the tissue spear.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Tear off the remaining loose tissue from the other end of the spear.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:30"
+    }
+  ],
+  "video_length": 92
+}

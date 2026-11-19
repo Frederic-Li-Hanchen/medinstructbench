@@ -1,0 +1,22 @@
+{
+  "sample_id": 2034,
+  "question": "How do i stop severe bleeding with direct pressure?",
+  "video_id": "mhBe7Q6mH3U",
+  "segment_start": "00:12",
+  "segment_end": "01:00",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Locate the heavily bleeding wound on the limb so you can compress it with direct pressure.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Press firmly on the wound with both hands, elbows straight and shoulders over your hands, and hold continuous pressure until EMS arrives.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "01:00"
+    }
+  ],
+  "video_length": 258
+}

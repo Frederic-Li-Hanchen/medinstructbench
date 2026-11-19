@@ -1,0 +1,37 @@
+{
+  "sample_id": 1019,
+  "question": "How to do Neer's test for the shoulder impingement?",
+  "video_id": "BudmGMD4CxM",
+  "segment_start": "00:50",
+  "segment_end": "01:36",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stabilize the patient's shoulder with one hand while the patient stays completely relaxed.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Take the patient's arm and internally rotate it.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Forcefully raise the internally rotated arm into full forward flexion and watch for pain.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Internally rotate the arm again.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Raise the arm overhead into full flexion again.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:36"
+    }
+  ],
+  "video_length": 127
+}

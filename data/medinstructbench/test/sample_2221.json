@@ -1,0 +1,27 @@
+{
+  "sample_id": 2221,
+  "question": "How to identify precancerous skin on the arms?",
+  "video_id": "6Mvag5-TrQI",
+  "segment_start": "04:18",
+  "segment_end": "04:31",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Move down the arm and inspect the skin for signs of sun damage.",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Inspect the back of the hand and fingers for sun-damaged, pre-cancerous skin.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:26"
+    },
+    {
+      "step_caption": "Palpate the lesions along the forearm to identify pre-cancerous lesions, distinguishing them from surgical scars.",
+      "step_caption_start": "04:26",
+      "step_caption_end": "04:31"
+    }
+  ],
+  "video_length": 558
+}

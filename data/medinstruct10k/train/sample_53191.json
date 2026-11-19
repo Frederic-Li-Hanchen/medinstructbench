@@ -1,0 +1,25 @@
+{
+  "sample_id": 53191,
+  "video_id": "NHhJOtgMzM0",
+  "question": "how to drain sinuses after a nasal rinse by tilting the head",
+  "segment_start": "03:52",
+  "segment_end": "04:15",
+  "steps_list": [
+    {
+      "step_caption": "Blow the nose gently to clear out any remaining saline solution.",
+      "step_caption_start": "03:52",
+      "step_caption_end": "03:58"
+    },
+    {
+      "step_caption": "Bend forward from the waist and tilt the head up to one side.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:08"
+    },
+    {
+      "step_caption": "Place hands on the thighs, twist the torso, and turn the head to the opposite side to drain the sinuses.",
+      "step_caption_start": "04:08",
+      "step_caption_end": "04:15"
+    }
+  ],
+  "video_length": 315
+}

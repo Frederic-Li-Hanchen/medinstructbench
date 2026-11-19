@@ -1,0 +1,20 @@
+{
+  "sample_id": 28482,
+  "video_id": "nPQHcRxFDJ0",
+  "question": "how to perform a physical examination of the lower back and legs for pain",
+  "segment_start": "04:42",
+  "segment_end": "05:02",
+  "steps_list": [
+    {
+      "step_caption": "Ask the patient if they have any pain in their back and press on their back.",
+      "step_caption_start": "04:42",
+      "step_caption_end": "04:50"
+    },
+    {
+      "step_caption": "Ask the patient to lie back, ask if they have any pain in their legs, and press on their legs.",
+      "step_caption_start": "04:50",
+      "step_caption_end": "05:02"
+    }
+  ],
+  "video_length": 310
+}

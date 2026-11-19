@@ -1,0 +1,27 @@
+{
+  "sample_id": 659,
+  "question": "How to do radial deviation with a weight?",
+  "video_id": "BXAzcjxIHMg",
+  "segment_start": "04:42",
+  "segment_end": "05:02",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Pick up a soup or vegetable can to use as a weight.",
+      "step_caption_start": "04:42",
+      "step_caption_end": "04:46"
+    },
+    {
+      "step_caption": "Hold the can with your thumb positioned up on top.",
+      "step_caption_start": "04:46",
+      "step_caption_end": "04:48"
+    },
+    {
+      "step_caption": "Repeatedly tilt the wrist down and back up while holding the can.",
+      "step_caption_start": "04:48",
+      "step_caption_end": "05:02"
+    }
+  ],
+  "video_length": 437
+}

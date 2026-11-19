@@ -1,0 +1,25 @@
+{
+  "sample_id": 18963,
+  "video_id": "BD6FTkePNVM",
+  "question": "how to evaluate the results of postural alignment therapy?",
+  "segment_start": "07:00",
+  "segment_end": "07:26",
+  "steps_list": [
+    {
+      "step_caption": "Check the balance of the hips.",
+      "step_caption_start": "07:00",
+      "step_caption_end": "07:10"
+    },
+    {
+      "step_caption": "Check the balance of the shoulders.",
+      "step_caption_start": "07:10",
+      "step_caption_end": "07:18"
+    },
+    {
+      "step_caption": "Check the balance of the head and ears.",
+      "step_caption_start": "07:18",
+      "step_caption_end": "07:26"
+    }
+  ],
+  "video_length": 491
+}

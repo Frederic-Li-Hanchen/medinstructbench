@@ -1,0 +1,25 @@
+{
+  "sample_id": 36535,
+  "video_id": "ceLEFaGieG0",
+  "question": "how to warm a liquid solution to body temperature for a health procedure",
+  "segment_start": "03:35",
+  "segment_end": "04:07",
+  "steps_list": [
+    {
+      "step_caption": "Retrieve the cold solution",
+      "step_caption_start": "03:35",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Place the jar in a pan on the stove",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:48"
+    },
+    {
+      "step_caption": "Monitor the temperature using a thermometer until it reaches body temperature",
+      "step_caption_start": "03:48",
+      "step_caption_end": "04:07"
+    }
+  ],
+  "video_length": 278
+}

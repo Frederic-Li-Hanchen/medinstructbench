@@ -1,0 +1,25 @@
+{
+  "sample_id": 13901,
+  "video_id": "jkGRsgXs9mA",
+  "question": "how to flush debris out of the eye using a syringe?",
+  "segment_start": "01:06",
+  "segment_end": "01:41",
+  "steps_list": [
+    {
+      "step_caption": "Squirt water into the eye to dislodge debris.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Squirt water into the eye a second time to wash the debris out.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Check the sink for the debris.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:41"
+    }
+  ],
+  "video_length": 100
+}

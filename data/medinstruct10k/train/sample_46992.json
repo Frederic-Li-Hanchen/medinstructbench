@@ -1,0 +1,25 @@
+{
+  "sample_id": 46992,
+  "video_id": "IjqXyvPC5pI",
+  "question": "how to floss and brush your teeth",
+  "segment_start": "04:42",
+  "segment_end": "05:49",
+  "steps_list": [
+    {
+      "step_caption": "Floss your teeth using a floss pick to remove food particles from between your teeth.",
+      "step_caption_start": "04:42",
+      "step_caption_end": "05:19"
+    },
+    {
+      "step_caption": "Dip your toothbrush, with toothpaste already applied, into the prepared mixture instead of using tap water.",
+      "step_caption_start": "05:19",
+      "step_caption_end": "05:40"
+    },
+    {
+      "step_caption": "Brush your teeth thoroughly using the prepared toothbrush.",
+      "step_caption_start": "05:40",
+      "step_caption_end": "05:49"
+    }
+  ],
+  "video_length": 502
+}

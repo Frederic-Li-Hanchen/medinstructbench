@@ -1,0 +1,20 @@
+{
+  "sample_id": 72457,
+  "video_id": "aIGSb1zxGlA",
+  "question": "how to prepare for shock?",
+  "segment_start": "04:01",
+  "segment_end": "04:07",
+  "steps_list": [
+    {
+      "step_caption": "Listen to the voice prompt indicating that a shock is being prepared.",
+      "step_caption_start": "04:01",
+      "step_caption_end": "04:05"
+    },
+    {
+      "step_caption": "Move away from the patient as instructed by the device.",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:07"
+    }
+  ],
+  "video_length": 391
+}

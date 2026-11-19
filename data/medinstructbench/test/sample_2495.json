@@ -1,0 +1,27 @@
+{
+  "sample_id": 2495,
+  "question": "How to strengthen the rotator cuff with the full can exercise?",
+  "video_id": "-NA8lUy5_Qc",
+  "segment_start": "01:55",
+  "segment_end": "03:51",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand with your arms at your sides, holding a light weight in each hand.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Keeping your arms straight and thumbs pointing up, raise them in the scapular plane, about 30 degrees forward of straight out to the side, to shoulder height.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Pause briefly and lower them.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:51"
+    }
+  ],
+  "video_length": 594
+}

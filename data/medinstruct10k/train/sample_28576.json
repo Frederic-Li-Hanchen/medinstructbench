@@ -1,0 +1,30 @@
+{
+  "sample_id": 28576,
+  "video_id": "nJ5IsNETswA",
+  "question": "how to locate different pulse points on the body",
+  "segment_start": "00:43",
+  "segment_end": "01:05",
+  "steps_list": [
+    {
+      "step_caption": "Locate the radial pulse on the wrist",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Locate the brachial pulse on the arm",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Locate the carotid pulse on the neck",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Locate the femoral pulse on the groin",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:05"
+    }
+  ],
+  "video_length": 155
+}

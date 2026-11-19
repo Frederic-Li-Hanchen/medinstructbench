@@ -1,0 +1,37 @@
+{
+  "sample_id": 3069,
+  "question": "How to detect signs of skin cancer?",
+  "video_id": "hXYd0WRhzN4",
+  "segment_start": "00:00",
+  "segment_end": "01:42",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Check the mole for asymmetry by imagining a line through its middle and seeing whether the two halves match.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Check the mole's border for irregular, scalloped, notched, or trailing edges.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Check the mole for color variegation, such as multiple shades of brown, black, white, red, or blue.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Check whether the mole's diameter is greater than half a centimeter.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Monitor the mole for evolution in size, shape, color, texture, elevation, or new symptoms, and see a doctor if it changes.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:42"
+    }
+  ],
+  "video_length": 113
+}

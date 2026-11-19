@@ -1,0 +1,55 @@
+{
+  "sample_id": 60627,
+  "video_id": "p3yBBNM3l4Y",
+  "question": "how to prepare and administer a nebulization treatment?",
+  "segment_start": "02:05",
+  "segment_end": "07:06",
+  "steps_list": [
+    {
+      "step_caption": "Extract the prescribed medication and inject it into the nebulizer cup.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Draw normal saline and add it to the nebulizer cup.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Discard the used syringe and empty vials in a sharps container.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:47"
+    },
+    {
+      "step_caption": "Assemble the nebulizer by connecting the face mask and oxygen tubing.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "04:19"
+    },
+    {
+      "step_caption": "Identify the patient by checking their name and ID band.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:48"
+    },
+    {
+      "step_caption": "Check the patient's pre-nebulization oxygen saturation level.",
+      "step_caption_start": "04:48",
+      "step_caption_end": "05:38"
+    },
+    {
+      "step_caption": "Explain the procedure and position the patient comfortably.",
+      "step_caption_start": "05:38",
+      "step_caption_end": "06:08"
+    },
+    {
+      "step_caption": "Connect the oxygen tubing to the flow meter and set the oxygen flow rate.",
+      "step_caption_start": "06:08",
+      "step_caption_end": "06:41"
+    },
+    {
+      "step_caption": "Securely fit the nebulizer mask over the patient's nose and mouth.",
+      "step_caption_start": "06:41",
+      "step_caption_end": "07:06"
+    }
+  ],
+  "video_length": 602
+}

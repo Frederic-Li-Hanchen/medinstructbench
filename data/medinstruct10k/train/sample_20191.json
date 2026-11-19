@@ -1,0 +1,25 @@
+{
+  "sample_id": 20191,
+  "video_id": "GbzUSFjfWuA",
+  "question": "how to clean the wound?",
+  "segment_start": "01:07",
+  "segment_end": "01:18",
+  "steps_list": [
+    {
+      "step_caption": "Wash the wound with mild soap and water.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Gently blot the wound dry.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Apply a sterile pad and antibiotic ointment over the wound.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:18"
+    }
+  ],
+  "video_length": 86
+}

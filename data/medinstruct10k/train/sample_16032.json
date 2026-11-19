@@ -1,0 +1,25 @@
+{
+  "sample_id": 16032,
+  "video_id": "XqI3VnCODys",
+  "question": "how to measure the range of motion for a disability rating?",
+  "segment_start": "02:59",
+  "segment_end": "03:31",
+  "steps_list": [
+    {
+      "step_caption": "Monitor the patient for compensatory movements during the cervical range of motion test.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Calculate the degrees of flexion by finding the difference between the movable and stationary inclinometer readings.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Use dual inclinometers rather than a goniometer to ensure accurate measurements for disability ratings.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:31"
+    }
+  ],
+  "video_length": 305
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 63395,
+  "video_id": "J66zizn8Pf0",
+  "question": "how to use a feeding syringe?",
+  "segment_start": "05:51",
+  "segment_end": "06:28",
+  "steps_list": [
+    {
+      "step_caption": "Fill the syringe with formula.",
+      "step_caption_start": "05:51",
+      "step_caption_end": "06:01"
+    },
+    {
+      "step_caption": "Open the feeding tube tip and connect the syringe to push the formula.",
+      "step_caption_start": "06:01",
+      "step_caption_end": "06:09"
+    },
+    {
+      "step_caption": "Refill the syringe with formula and push it through the tube.",
+      "step_caption_start": "06:09",
+      "step_caption_end": "06:16"
+    },
+    {
+      "step_caption": "Flush the tube with water.",
+      "step_caption_start": "06:16",
+      "step_caption_end": "06:20"
+    },
+    {
+      "step_caption": "Disconnect the syringe and close the feeding tube.",
+      "step_caption_start": "06:20",
+      "step_caption_end": "06:28"
+    }
+  ],
+  "video_length": 552
+}

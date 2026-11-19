@@ -1,0 +1,35 @@
+{
+  "sample_id": 67135,
+  "video_id": "2RVFcP7Gf5U",
+  "question": "how to wrap the knee with ice?",
+  "segment_start": "02:04",
+  "segment_end": "04:01",
+  "steps_list": [
+    {
+      "step_caption": "Fill a plastic bag with ice and squeeze out the excess air.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Place the ice bag over the knee, making sure to cover the patellar tendon.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Wrap the ice bag securely onto the knee using an ace bandage.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Slightly unzip the bag to release any remaining air, then zip it back closed.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Tuck the remaining end of the bandage under the wrap to secure it in place.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "04:01"
+    }
+  ],
+  "video_length": 596
+}

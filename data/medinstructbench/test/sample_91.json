@@ -1,0 +1,22 @@
+{
+  "sample_id": 91,
+  "question": "How to use a towel for lower back support while seated?",
+  "video_id": "hyhTY9VyhMA",
+  "segment_start": "03:55",
+  "segment_end": "04:17",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit down on the chair holding a rolled-up towel.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "03:59"
+    },
+    {
+      "step_caption": "Place the towel roll behind your lower back for lumbar support.",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:17"
+    }
+  ],
+  "video_length": 738
+}

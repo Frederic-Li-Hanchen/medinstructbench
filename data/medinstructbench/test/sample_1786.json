@@ -1,0 +1,27 @@
+{
+  "sample_id": 1786,
+  "question": "How to massage the chest to fix a pinched nerve in the shoulder blades?",
+  "video_id": "9kIPPMbuKfA",
+  "segment_start": "00:25",
+  "segment_end": "00:48",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Raise your right arm overhead.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Place your other hand under your raised arm and massage firmly outward.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Massage the top of your shoulder with firm pressure.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:48"
+    }
+  ],
+  "video_length": 215
+}

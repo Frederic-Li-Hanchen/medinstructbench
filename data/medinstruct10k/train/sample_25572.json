@@ -1,0 +1,20 @@
+{
+  "sample_id": 25572,
+  "video_id": "6ivqYAmnUF4",
+  "question": "how to brush your teeth with an electric toothbrush?",
+  "segment_start": "00:08",
+  "segment_end": "01:23",
+  "steps_list": [
+    {
+      "step_caption": "Brush your teeth in a circular motion with a vibrating electric toothbrush.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Hold a spinning electric toothbrush in place and let it do the work.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:23"
+    }
+  ],
+  "video_length": 88
+}

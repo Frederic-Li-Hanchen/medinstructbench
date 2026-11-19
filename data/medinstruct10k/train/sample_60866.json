@@ -1,0 +1,45 @@
+{
+  "sample_id": 60866,
+  "video_id": "2n3ahmJzH_E",
+  "question": "how to treat someone who collapses?",
+  "segment_start": "00:33",
+  "segment_end": "02:22",
+  "steps_list": [
+    {
+      "step_caption": "Check the scene for safety and check if person responds.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Call or send someone to call 9-1-1.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Open the airway and check for breathing.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Prepare to give chest compressions.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Push down fast and deep on the chest.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Continue until the person shows signs of life, an AED is ready, or a trained responder takes over.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Get training by taking an American Red Cross health and safety course.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:22"
+    }
+  ],
+  "video_length": 156
+}

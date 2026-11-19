@@ -1,0 +1,30 @@
+{
+  "sample_id": 5867,
+  "video_id": "NXaUV2VO4dw",
+  "question": "how to switch from the hip straddle position to the piggyback position?",
+  "segment_start": "00:00",
+  "segment_end": "00:44",
+  "steps_list": [
+    {
+      "step_caption": "Move your arm from the child's back to your front.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Move your child from your hips to your back.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Spread out the pouch so the inner edge catches the child's bottom and thighs and the outer edge reaches their underarms.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Tighten the pouch by pulling the tail.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:44"
+    }
+  ],
+  "video_length": 257
+}

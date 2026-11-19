@@ -1,0 +1,25 @@
+{
+  "sample_id": 65380,
+  "video_id": "JqbvQnNw2lc",
+  "question": "how to measure first carpometacarpal flexion with a goniometer?",
+  "segment_start": "00:00",
+  "segment_end": "01:16",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient's arm and hand.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Identify the bony landmarks for stabilization.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Place the goniometer on the appropriate landmarks and measure the range of motion.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "01:16"
+    }
+  ],
+  "video_length": 457
+}

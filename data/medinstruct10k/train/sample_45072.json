@@ -1,0 +1,25 @@
+{
+  "sample_id": 45072,
+  "video_id": "2_bx3Bt9Wu0",
+  "question": "how to identify burn marks on the face?",
+  "segment_start": "03:30",
+  "segment_end": "03:39",
+  "steps_list": [
+    {
+      "step_caption": "Check for swelling or wheezing",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:33"
+    },
+    {
+      "step_caption": "Check for burn marks on facial hair, eyebrows, and nose hair",
+      "step_caption_start": "03:33",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Check inside the mouth",
+      "step_caption_start": "03:37",
+      "step_caption_end": "03:39"
+    }
+  ],
+  "video_length": 434
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 71280,
+  "video_id": "DhHUJYN8fzY",
+  "question": "how to walk on stairs with a crutch?",
+  "segment_start": "02:21",
+  "segment_end": "02:47",
+  "steps_list": [
+    {
+      "step_caption": "Position yourself at the bottom of the stairs, holding the handrail and the crutch.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Step up with your uninjured foot, then bring the crutch up while leaning forward.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Stabilize your balance on the step and retrieve your second crutch to continue walking.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:47"
+    }
+  ],
+  "video_length": 262
+}

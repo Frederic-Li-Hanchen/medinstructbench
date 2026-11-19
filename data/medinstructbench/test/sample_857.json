@@ -1,0 +1,22 @@
+{
+  "sample_id": 857,
+  "question": "How to use the right amount of sunscreen?",
+  "video_id": "syQ59phwKOo",
+  "segment_start": "02:17",
+  "segment_end": "02:34",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Use sunblock by measuring out a shot glass full of SPF 30+ sunscreen.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Apply this full amount of sunscreen 15 minutes before sun exposure, then reapply every two hours and after swimming.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:34"
+    }
+  ],
+  "video_length": 217
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 49206,
+  "video_id": "w688_xQIwbg",
+  "question": "how to perform compressions if someone is unconscious?",
+  "segment_start": "05:54",
+  "segment_end": "06:27",
+  "steps_list": [
+    {
+      "step_caption": "Compress the victim's chest to compress their heart.",
+      "step_caption_start": "05:54",
+      "step_caption_end": "06:15"
+    },
+    {
+      "step_caption": "Perform compressions at a rate of almost twice per second.",
+      "step_caption_start": "06:15",
+      "step_caption_end": "06:21"
+    },
+    {
+      "step_caption": "Observe if the person gasps.",
+      "step_caption_start": "06:21",
+      "step_caption_end": "06:27"
+    }
+  ],
+  "video_length": 641
+}

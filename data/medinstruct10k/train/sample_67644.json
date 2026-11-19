@@ -1,0 +1,40 @@
+{
+  "sample_id": 67644,
+  "video_id": "YDenf-JXhck",
+  "question": "how to use an automated external defibrillator (AED)?",
+  "segment_start": "00:54",
+  "segment_end": "01:41",
+  "steps_list": [
+    {
+      "step_caption": "Pull the red handle to release the pads and peel one off the blue plastic",
+      "step_caption_start": "00:54",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Apply the pad to bare skin as shown in the picture and press firmly",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Peel the other pad off the blue plastic and attach it firmly to bare skin",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Do not touch the patient and allow the AED to evaluate the heart rhythm",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Stand clear of the patient while the AED prepares to shock",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Press the flashing red button to deliver the shock",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:41"
+    }
+  ],
+  "video_length": 293
+}

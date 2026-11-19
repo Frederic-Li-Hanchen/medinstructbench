@@ -1,0 +1,22 @@
+{
+  "sample_id": 1241,
+  "question": "How to do an upright stick elevation exercise that helps in shoulder pain relief and strengthens the rotator cuff?",
+  "video_id": "vO76FlkROnk",
+  "segment_start": "02:36",
+  "segment_end": "02:56",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Holding the stick with both hands, use the non-operative arm to assist raising the operative arm gently overhead, keeping the shoulders level.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Slowly lower the stick back down to the starting position at waist level.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "02:56"
+    }
+  ],
+  "video_length": 484
+}

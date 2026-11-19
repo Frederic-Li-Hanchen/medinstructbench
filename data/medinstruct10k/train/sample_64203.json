@@ -1,0 +1,35 @@
+{
+  "sample_id": 64203,
+  "video_id": "wPhRjS36eXo",
+  "question": "how to clean and dry a brace?",
+  "segment_start": "00:50",
+  "segment_end": "02:41",
+  "steps_list": [
+    {
+      "step_caption": "Remove the brace if permitted by your physician.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Wash the area of your arm and wrist covered by the brace and dry completely.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Thoroughly wash and rinse the brace using a cloth, antibacterial soap, and water.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Dab the brace with a cloth to remove excess water after rinsing.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Carefully dry the interior and exterior of the brace using a hairdryer.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:41"
+    }
+  ],
+  "video_length": 237
+}

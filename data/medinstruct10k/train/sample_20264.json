@@ -1,0 +1,25 @@
+{
+  "sample_id": 20264,
+  "video_id": "lWh-Uo99dhs",
+  "question": "how to position your body for CPR chest compressions?",
+  "segment_start": "01:05",
+  "segment_end": "01:31",
+  "steps_list": [
+    {
+      "step_caption": "Interlock your hands to focus your weight through the heel of your palms.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Lock your elbows to keep your arms straight.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Keep your back straight and position your body directly over the patient.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:31"
+    }
+  ],
+  "video_length": 588
+}

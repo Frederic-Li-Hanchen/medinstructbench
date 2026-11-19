@@ -1,0 +1,52 @@
+{
+  "sample_id": 530,
+  "question": "How should you do forearm stretches to heal the golfer's elbow?",
+  "video_id": "tK1SPKmOZzw",
+  "segment_start": "05:51",
+  "segment_end": "07:35",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Roll the forearm over a massage ball on the table to relieve the forearm muscles.",
+      "step_caption_start": "05:51",
+      "step_caption_end": "05:58"
+    },
+    {
+      "step_caption": "Alternatively, roll the massage ball over the forearm with the other hand.",
+      "step_caption_start": "05:58",
+      "step_caption_end": "06:07"
+    },
+    {
+      "step_caption": "Check forearm supination by placing both hands palm up and comparing whether the wrists are level.",
+      "step_caption_start": "06:07",
+      "step_caption_end": "06:32"
+    },
+    {
+      "step_caption": "Check forearm pronation by turning both hands palm down and comparing whether they are level.",
+      "step_caption_start": "06:32",
+      "step_caption_end": "06:43"
+    },
+    {
+      "step_caption": "Raise the forearm with the elbow bent, grasp the wrist with the other hand, and rotate it to stretch with the palm facing away from you.",
+      "step_caption_start": "06:43",
+      "step_caption_end": "06:51"
+    },
+    {
+      "step_caption": "Keeping the elbow fully bent and tucked into your side, grip the wrist rather than the hand and rotate it to stretch with the palm facing toward you.",
+      "step_caption_start": "06:51",
+      "step_caption_end": "07:07"
+    },
+    {
+      "step_caption": "Switch to the left arm, grasp the wrist, and rotate the palm outward to stretch.",
+      "step_caption_start": "07:07",
+      "step_caption_end": "07:12"
+    },
+    {
+      "step_caption": "Rotate the left palm inward to stretch the forearm in the opposite direction.",
+      "step_caption_start": "07:12",
+      "step_caption_end": "07:35"
+    }
+  ],
+  "video_length": 488
+}

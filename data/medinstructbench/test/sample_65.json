@@ -1,0 +1,52 @@
+{
+  "sample_id": 65,
+  "question": "How to stretch to relieve pain from heel plantar fasciitis?",
+  "video_id": "FtbKGWfQVCk",
+  "segment_start": "01:21",
+  "segment_end": "02:54",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the heel close to the wall with the toes turned outward.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Keep the legs straight, turn your body away and push down through the heel.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Hold the stretch, feeling it through the outer calf down into the heel.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Release the stretch slowly.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "On the other leg, place the heel near the wall with the toes turned inward.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Bring your hips toward the wall, keep the knees straight, turn your body around, and push down.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Hold the stretch with legs straight, pushing down through the heel and breathing relaxed.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Come down out of the stretch.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:54"
+    }
+  ],
+  "video_length": 303
+}

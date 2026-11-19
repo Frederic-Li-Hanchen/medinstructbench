@@ -1,0 +1,30 @@
+{
+  "sample_id": 24023,
+  "video_id": "cuqfKMH62tM",
+  "question": "how to draw up medication into a syringe and prepare for an injection",
+  "segment_start": "02:07",
+  "segment_end": "02:58",
+  "steps_list": [
+    {
+      "step_caption": "Draw up the medication into the syringe.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Check for and remove air bubbles from the syringe.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Wipe the injection site to remove any germs.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Prepare to administer the injection.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "02:58"
+    }
+  ],
+  "video_length": 178
+}

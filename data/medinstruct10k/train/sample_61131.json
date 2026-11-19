@@ -1,0 +1,25 @@
+{
+  "sample_id": 61131,
+  "video_id": "dh-sgPssMRc",
+  "question": "how to properly place a stat lock on a foley catheter?",
+  "segment_start": "01:07",
+  "segment_end": "02:36",
+  "steps_list": [
+    {
+      "step_caption": "Identify the correct orientation of the catheter by inspecting the balloon port.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Orient the StatLock towards the patient and place the catheter into the open device.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Close the StatLock to secure the catheter and verify proper alignment.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:36"
+    }
+  ],
+  "video_length": 250
+}

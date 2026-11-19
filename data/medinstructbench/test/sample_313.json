@@ -1,0 +1,22 @@
+{
+  "sample_id": 313,
+  "question": "How should you do a stretch exercise by leaning to a table that helps in shoulder pain?",
+  "video_id": "FnOq_VZm-nk",
+  "segment_start": "07:12",
+  "segment_end": "08:12",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Hook your hand underneath the heavy table and try to stand up, leaning slightly away to stretch from the base of the skull through the top of the shoulder.",
+      "step_caption_start": "07:12",
+      "step_caption_end": "07:34"
+    },
+    {
+      "step_caption": "Step forward and shift your position to change the angle of the arm, targeting different areas of the shoulder.",
+      "step_caption_start": "07:34",
+      "step_caption_end": "08:12"
+    }
+  ],
+  "video_length": 538
+}

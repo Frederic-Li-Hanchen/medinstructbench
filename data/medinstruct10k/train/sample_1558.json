@@ -1,0 +1,45 @@
+{
+  "sample_id": 1558,
+  "video_id": "foD9k8wbSp4",
+  "question": "how to insert a catheter into the bladder?",
+  "segment_start": "03:01",
+  "segment_end": "04:57",
+  "steps_list": [
+    {
+      "step_caption": "Clean the area and pull back the foreskin.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:09"
+    },
+    {
+      "step_caption": "Get the catheter ready and lubricate a good inch up the catheter.",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:20"
+    },
+    {
+      "step_caption": "Ensure the coude tip is pointed up towards the belly button.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Insert the catheter into the urethra until urine goes to the end.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "04:19"
+    },
+    {
+      "step_caption": "Wait a minute once the urine is flowing.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:27"
+    },
+    {
+      "step_caption": "Pass the catheter in approximately one inch more to ensure the bladder is completely empty.",
+      "step_caption_start": "04:27",
+      "step_caption_end": "04:37"
+    },
+    {
+      "step_caption": "Carefully remove the catheter.",
+      "step_caption_start": "04:37",
+      "step_caption_end": "04:57"
+    }
+  ],
+  "video_length": 300
+}

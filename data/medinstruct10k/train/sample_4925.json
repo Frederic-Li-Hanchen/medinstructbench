@@ -1,0 +1,30 @@
+{
+  "sample_id": 4925,
+  "video_id": "WKNo_VoRLNE",
+  "question": "how to remove a needle from a lancing device",
+  "segment_start": "02:25",
+  "segment_end": "02:57",
+  "steps_list": [
+    {
+      "step_caption": "Locate the exposed needle on the lancing device.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Insert the needle back into the device, twist it, and verify ejection.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Remove the top cover from the lancing device.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Twist the device to reset it and close the top cover.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "02:57"
+    }
+  ],
+  "video_length": 194
+}

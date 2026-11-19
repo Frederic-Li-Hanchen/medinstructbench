@@ -1,0 +1,22 @@
+{
+  "sample_id": 2108,
+  "question": "How to apply an occlusive dressing to the wound? ",
+  "video_id": "AG425XLMWIo",
+  "segment_start": "00:25",
+  "segment_end": "00:38",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Apply the occlusive dressing over the wound while the patient exhales.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Press the dressing down firmly to seal it, keeping at least two inches of margin around the wound.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:38"
+    }
+  ],
+  "video_length": 119
+}

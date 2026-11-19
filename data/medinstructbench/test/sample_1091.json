@@ -1,0 +1,37 @@
+{
+  "sample_id": 1091,
+  "question": "How to treat a stiff neck by bending your neck over your fist?",
+  "video_id": "oM36CrMj7QE",
+  "segment_start": "05:16",
+  "segment_end": "06:04",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Make a fist.",
+      "step_caption_start": "05:16",
+      "step_caption_end": "05:25"
+    },
+    {
+      "step_caption": "Turn the fist so the thumb points down and tuck the thumb in.",
+      "step_caption_start": "05:25",
+      "step_caption_end": "05:30"
+    },
+    {
+      "step_caption": "Place the fist just above the sternum, underneath the chin.",
+      "step_caption_start": "05:30",
+      "step_caption_end": "05:34"
+    },
+    {
+      "step_caption": "Reach the other hand over the top of the head and grasp the back of the head.",
+      "step_caption_start": "05:34",
+      "step_caption_end": "05:39"
+    },
+    {
+      "step_caption": "Gently pull the head forward and down over the fist, using it as a fulcrum to stretch the neck.",
+      "step_caption_start": "05:39",
+      "step_caption_end": "06:04"
+    }
+  ],
+  "video_length": 742
+}

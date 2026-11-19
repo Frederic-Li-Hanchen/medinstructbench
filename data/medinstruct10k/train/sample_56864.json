@@ -1,0 +1,30 @@
+{
+  "sample_id": 56864,
+  "video_id": "0JK3xAsh3Mw",
+  "question": "how to clean your teeth with a plaque scraper?",
+  "segment_start": "01:19",
+  "segment_end": "02:40",
+  "steps_list": [
+    {
+      "step_caption": "Clean the surface of each tooth using one of the pointed ends of the plaque scraper.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Clean the gaps between the teeth.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Clean the inner parts of the teeth.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Start on one side of the mouth and scrape the teeth.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:40"
+    }
+  ],
+  "video_length": 216
+}

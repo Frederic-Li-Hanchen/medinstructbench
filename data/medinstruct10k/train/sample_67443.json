@@ -1,0 +1,25 @@
+{
+  "sample_id": 67443,
+  "video_id": "6jKytQ8OzTg",
+  "question": "how to remove wax from the hearing aid?",
+  "segment_start": "00:19",
+  "segment_end": "01:12",
+  "steps_list": [
+    {
+      "step_caption": "Introduce the cleaning tools.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Brush off the hearing aid.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Identify the holes on the hearing aid.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:12"
+    }
+  ],
+  "video_length": 133
+}

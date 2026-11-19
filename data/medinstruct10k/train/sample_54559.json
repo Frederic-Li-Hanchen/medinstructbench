@@ -1,0 +1,35 @@
+{
+  "sample_id": 54559,
+  "video_id": "f2x_zdty8Uc",
+  "question": "how to clean the g-tube?",
+  "segment_start": "04:22",
+  "segment_end": "05:39",
+  "steps_list": [
+    {
+      "step_caption": "Dip a q-tip into soapy water.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:30"
+    },
+    {
+      "step_caption": "Clean the bottom half of the g-tube by twirling the soapy q-tip.",
+      "step_caption_start": "04:30",
+      "step_caption_end": "05:03"
+    },
+    {
+      "step_caption": "Clean the top half of the g-tube with a new soapy q-tip.",
+      "step_caption_start": "05:03",
+      "step_caption_end": "05:13"
+    },
+    {
+      "step_caption": "Rinse the bottom half of the g-tube with a wet q-tip.",
+      "step_caption_start": "05:13",
+      "step_caption_end": "05:25"
+    },
+    {
+      "step_caption": "Rinse the top half of the g-tube with another wet q-tip.",
+      "step_caption_start": "05:25",
+      "step_caption_end": "05:39"
+    }
+  ],
+  "video_length": 398
+}

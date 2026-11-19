@@ -1,0 +1,40 @@
+{
+  "sample_id": 24336,
+  "video_id": "d-kwJADWkFM",
+  "question": "how to complete urinary catheter insertion and hang the drainage bag?",
+  "segment_start": "11:02",
+  "segment_end": "12:38",
+  "steps_list": [
+    {
+      "step_caption": "Grasp the catheter tubing with your dominant hand.",
+      "step_caption_start": "11:02",
+      "step_caption_end": "11:17"
+    },
+    {
+      "step_caption": "Inflate the bulb by depressing the syringe.",
+      "step_caption_start": "11:17",
+      "step_caption_end": "11:35"
+    },
+    {
+      "step_caption": "Pull back on the catheter tubing until you meet slight resistance.",
+      "step_caption_start": "11:35",
+      "step_caption_end": "11:48"
+    },
+    {
+      "step_caption": "Detach and throw away the syringe.",
+      "step_caption_start": "11:48",
+      "step_caption_end": "12:00"
+    },
+    {
+      "step_caption": "Remove the diamond drape by tearing it.",
+      "step_caption_start": "12:00",
+      "step_caption_end": "12:05"
+    },
+    {
+      "step_caption": "Hang the drainage bag on the side of the bed frame.",
+      "step_caption_start": "12:05",
+      "step_caption_end": "12:38"
+    }
+  ],
+  "video_length": 868
+}

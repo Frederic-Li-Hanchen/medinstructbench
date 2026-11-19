@@ -1,0 +1,25 @@
+{
+  "sample_id": 1600,
+  "video_id": "apoS5TE85Ts",
+  "question": "how to identify a rounded tip catheter?",
+  "segment_start": "02:24",
+  "segment_end": "02:44",
+  "steps_list": [
+    {
+      "step_caption": "Identify a rounded tip catheter by observing its straight tip.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Examine a coude tip catheter for comparison.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Observe the pointed end of the coude tip catheter to differentiate it.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:44"
+    }
+  ],
+  "video_length": 443
+}

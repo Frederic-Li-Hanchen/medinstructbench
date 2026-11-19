@@ -1,0 +1,20 @@
+{
+  "sample_id": 12170,
+  "video_id": "Tqf6QI3ZWwk",
+  "question": "how to perform chest compressions and cut clothing during CPR",
+  "segment_start": "01:01",
+  "segment_end": "01:19",
+  "steps_list": [
+    {
+      "step_caption": "Wait for the person to finish chest compressions.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Cut the clothing off with scissors while the person gives breaths.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:19"
+    }
+  ],
+  "video_length": 223
+}

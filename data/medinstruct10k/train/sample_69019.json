@@ -1,0 +1,40 @@
+{
+  "sample_id": 69019,
+  "video_id": "CO-CTNmpLc8",
+  "question": "how to clean dental instruments using an ultrasonic cleaner",
+  "segment_start": "00:40",
+  "segment_end": "02:06",
+  "steps_list": [
+    {
+      "step_caption": "Remove all disposable items from the tray.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Remove the basket from the ultrasonic cleaner and place it in the sink.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Place the dental mirrors on one side of the basket.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Place the remaining hand instruments on the other side of the basket.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Place the basket back into the ultrasonic cleaner and set the timer.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Place the instrument tray and the scaling tip into the sink.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:06"
+    }
+  ],
+  "video_length": 212
+}

@@ -1,0 +1,77 @@
+{
+  "sample_id": 429,
+  "question": "How to strengthen the neck with isometric exercises?",
+  "video_id": "aHNH4yeXgQg",
+  "segment_start": "11:50",
+  "segment_end": "14:10",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit upright with good, straight posture to begin the isometric neck exercises.",
+      "step_caption_start": "11:50",
+      "step_caption_end": "12:12"
+    },
+    {
+      "step_caption": "Hold a towel by both ends and place it across the forehead.",
+      "step_caption_start": "12:12",
+      "step_caption_end": "12:20"
+    },
+    {
+      "step_caption": "Tuck the chin slightly.",
+      "step_caption_start": "12:20",
+      "step_caption_end": "12:23"
+    },
+    {
+      "step_caption": "Pull back on the towel ends while pushing the head forward into flexion, resisting without moving, and hold for 10 seconds.",
+      "step_caption_start": "12:23",
+      "step_caption_end": "12:52"
+    },
+    {
+      "step_caption": "Place the towel on the back of the head.",
+      "step_caption_start": "12:52",
+      "step_caption_end": "12:59"
+    },
+    {
+      "step_caption": "Tuck the chin slightly to prepare for a neck retraction.",
+      "step_caption_start": "12:59",
+      "step_caption_end": "13:04"
+    },
+    {
+      "step_caption": "Press the head straight backward into the towel in retraction, resisting the movement, and hold for 10 seconds.",
+      "step_caption_start": "13:04",
+      "step_caption_end": "13:27"
+    },
+    {
+      "step_caption": "Place a hand on the side of the head.",
+      "step_caption_start": "13:27",
+      "step_caption_end": "13:29"
+    },
+    {
+      "step_caption": "Try to rotate the head into the hand, resisting the movement, and hold for 10 seconds.",
+      "step_caption_start": "13:29",
+      "step_caption_end": "13:46"
+    },
+    {
+      "step_caption": "Repeat the rotation isometric on the other side.",
+      "step_caption_start": "13:46",
+      "step_caption_end": "13:48"
+    },
+    {
+      "step_caption": "Place a hand on the side of the head.",
+      "step_caption_start": "13:48",
+      "step_caption_end": "13:51"
+    },
+    {
+      "step_caption": "Bend the ear toward the shoulder into the hand, resisting the movement, and hold for 10 seconds.",
+      "step_caption_start": "13:51",
+      "step_caption_end": "13:59"
+    },
+    {
+      "step_caption": "Repeat the side-bending isometric on the other side.",
+      "step_caption_start": "13:59",
+      "step_caption_end": "14:10"
+    }
+  ],
+  "video_length": 861
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 26026,
+  "video_id": "GYVrHCylwOA",
+  "question": "how to check the fit of crutches?",
+  "segment_start": "00:13",
+  "segment_end": "02:13",
+  "steps_list": [
+    {
+      "step_caption": "Stand up straight on your uninjured leg.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Place the crutch tips 2 inches in front and 6 inches laterally from your toes.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Check for a two to three finger width gap between your armpit and the axillary pad.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Adjust the crutch height until the proper armpit gap is achieved.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Verify that your elbow is at a 30-degree angle of flexion.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:13"
+    }
+  ],
+  "video_length": 240
+}

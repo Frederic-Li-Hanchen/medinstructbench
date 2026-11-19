@@ -1,0 +1,35 @@
+{
+  "sample_id": 27775,
+  "video_id": "CM7NitURG-Q",
+  "question": "how to perform cpr?",
+  "segment_start": "00:01",
+  "segment_end": "01:22",
+  "steps_list": [
+    {
+      "step_caption": "Check for danger before approaching the person.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:05"
+    },
+    {
+      "step_caption": "Try to get a response from the person by shaking their shoulders and talking to them.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:14"
+    },
+    {
+      "step_caption": "Open the airway and check if the person is breathing.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions on the person.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Give 2 rescue breaths to the person and repeat another 30 chest compressions.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:22"
+    }
+  ],
+  "video_length": 99
+}

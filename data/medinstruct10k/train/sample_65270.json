@@ -1,0 +1,55 @@
+{
+  "sample_id": 65270,
+  "video_id": "IjagQ3-px-A",
+  "question": "how to apply a tourniquet?",
+  "segment_start": "00:05",
+  "segment_end": "02:48",
+  "steps_list": [
+    {
+      "step_caption": "Place padding around the upper limb to prevent skin damage.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Wrap the tourniquet tightly around the upper limb over the padding.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Fixate the tourniquet with adhesive tape.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Use the plastic stick as a torsion device to stop the bleeding.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Note the time of application on the tourniquet using a marker.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "In case of venous bleeding, apply the tourniquet distal to the wound.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Wrap the tourniquet around the upper limb.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Fixate the tourniquet with adhesive tape and leave it in full view.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Note the time of application using a marker.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:48"
+    }
+  ],
+  "video_length": 292
+}

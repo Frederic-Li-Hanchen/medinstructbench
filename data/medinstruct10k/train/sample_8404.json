@@ -1,0 +1,35 @@
+{
+  "sample_id": 8404,
+  "video_id": "BmVm04nPZZ8",
+  "question": "how to take out your contacts?",
+  "segment_start": "00:00",
+  "segment_end": "00:47",
+  "steps_list": [
+    {
+      "step_caption": "Move your chin down and bring your non-dominant hand to your face.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Pull down your lower eyelid.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Touch the edge of the contact lens.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Slide the contact lens to the white part of your eye.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Pinch the contact lens to remove it.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:47"
+    }
+  ],
+  "video_length": 63
+}

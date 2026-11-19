@@ -1,0 +1,40 @@
+{
+  "sample_id": 64420,
+  "video_id": "TRR6bRzda3s",
+  "question": "how to apply hydrogen peroxide into the wound?",
+  "segment_start": "00:26",
+  "segment_end": "02:59",
+  "steps_list": [
+    {
+      "step_caption": "Remove the tape from the wound.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Pour hydrogen peroxide on a piece of cotton.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Apply the soaked cotton on the wound.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Wait for bubbles to form and then slowly pull out the wound stuck.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Wipe the wound cleanly with a piece of cotton.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Sprinkle antibiotic powder on the wound.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "02:59"
+    }
+  ],
+  "video_length": 224
+}

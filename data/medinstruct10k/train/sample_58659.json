@@ -1,0 +1,25 @@
+{
+  "sample_id": 58659,
+  "video_id": "yB_C27Iedps",
+  "question": "how to alternate tylenol and motrin to treat a fever",
+  "segment_start": "02:30",
+  "segment_end": "03:34",
+  "steps_list": [
+    {
+      "step_caption": "Give the child Tylenol, wait three hours and give Motrin.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Wait three more hours and give Tylenol.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Wait three hours and give Motrin.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:34"
+    }
+  ],
+  "video_length": 216
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 2486,
+  "question": "How to remove the obstruction from the airway of pregnant women?",
+  "video_id": "XOTbjDGZ7wg",
+  "segment_start": "03:56",
+  "segment_end": "04:33",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Form a fist and place it on the sternum, under the breasts, avoiding the abdomen.",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:12"
+    },
+    {
+      "step_caption": "Bring the opposite hand under the breast and grasp the fist on the sternum.",
+      "step_caption_start": "04:12",
+      "step_caption_end": "04:18"
+    },
+    {
+      "step_caption": "Give deep inward chest thrusts until the object comes out and the person breathes normally.",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:33"
+    }
+  ],
+  "video_length": 285
+}

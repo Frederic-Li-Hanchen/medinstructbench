@@ -1,0 +1,30 @@
+{
+  "sample_id": 25452,
+  "video_id": "G_XdWxIXD0M",
+  "question": "how to properly brush your teeth to prevent gum disease?",
+  "segment_start": "01:18",
+  "segment_end": "02:01",
+  "steps_list": [
+    {
+      "step_caption": "Brush the outside of the teeth at a 45-degree angle.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Brush along the biting surface.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Push your tongue out of the way and brush the inside of the teeth.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Move to the next corner and repeat the process on the outside, biting surface, and inside.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:01"
+    }
+  ],
+  "video_length": 123
+}

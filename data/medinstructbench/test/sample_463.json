@@ -1,0 +1,32 @@
+{
+  "sample_id": 463,
+  "question": "How to gain strength on the leg using power step ups after ACL reconstruction surgery?  ",
+  "video_id": "ZWu9MSC6WMw",
+  "segment_start": "02:49",
+  "segment_end": "03:25",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Step up onto the box with one leg and drive the opposite knee up into hip flexion, holding for a one count.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Switch to the other leg and continue the power step ups, alternating sides about every fifth rep.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Perform the power step ups while holding a dumbbell to add resistance, keeping the body centered and balanced.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Begin the single leg deadlift holding the weight.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:25"
+    }
+  ],
+  "video_length": 782
+}

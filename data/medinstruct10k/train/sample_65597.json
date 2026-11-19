@@ -1,0 +1,35 @@
+{
+  "sample_id": 65597,
+  "video_id": "c4kmQGsO058",
+  "question": "how to assess the skin on the body?",
+  "segment_start": "08:49",
+  "segment_end": "12:00",
+  "steps_list": [
+    {
+      "step_caption": "Put on gloves, assess the face, nose, and oral cavity, then discard the gloves and perform hand hygiene.",
+      "step_caption_start": "08:49",
+      "step_caption_end": "09:46"
+    },
+    {
+      "step_caption": "Assess the upper extremities for edema, redness, capillary refill, clubbing, and skin turgor.",
+      "step_caption_start": "09:46",
+      "step_caption_end": "10:17"
+    },
+    {
+      "step_caption": "Expose the lower extremities to assess for edema, lesions, uniform skin color, and capillary refill.",
+      "step_caption_start": "10:17",
+      "step_caption_end": "10:55"
+    },
+    {
+      "step_caption": "Roll the patient onto their side to assess the back and bony prominences for redness or swelling.",
+      "step_caption_start": "10:55",
+      "step_caption_end": "11:33"
+    },
+    {
+      "step_caption": "Secure the bed rails, lower the bed, and prepare to document the assessment findings.",
+      "step_caption_start": "11:33",
+      "step_caption_end": "12:00"
+    }
+  ],
+  "video_length": 720
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 50524,
+  "video_id": "c4kmQGsO058",
+  "question": "how to perform an oral and nasal physical assessment",
+  "segment_start": "09:11",
+  "segment_end": "09:45",
+  "steps_list": [
+    {
+      "step_caption": "Examine the nose for tenderness and mucus",
+      "step_caption_start": "09:11",
+      "step_caption_end": "09:20"
+    },
+    {
+      "step_caption": "Use a penlight to check for uvula, mucus, and swelling",
+      "step_caption_start": "09:20",
+      "step_caption_end": "09:27"
+    },
+    {
+      "step_caption": "Inspect the gums and teeth",
+      "step_caption_start": "09:27",
+      "step_caption_end": "09:37"
+    },
+    {
+      "step_caption": "Discard gloves and sanitize hands",
+      "step_caption_start": "09:37",
+      "step_caption_end": "09:45"
+    }
+  ],
+  "video_length": 720
+}

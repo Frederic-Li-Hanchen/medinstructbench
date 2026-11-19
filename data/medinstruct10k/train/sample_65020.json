@@ -1,0 +1,30 @@
+{
+  "sample_id": 65020,
+  "video_id": "SlhQWhvtaSE",
+  "question": "how to measure cervical spine flexion using a goniometer",
+  "segment_start": "00:04",
+  "segment_end": "01:20",
+  "steps_list": [
+    {
+      "step_caption": "Place the axis of the goniometer over the external auditory meatus.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:08"
+    },
+    {
+      "step_caption": "Align the stationary arm so that it is perpendicular to the ground.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Align the moving arm with the base of the nares.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Ask the patient to sit up straight and drop their chin to their chest.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:20"
+    }
+  ],
+  "video_length": 223
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 2178,
+  "question": "How to roll the bandage over the impaled object?",
+  "video_id": "ySsrP5PSDpY",
+  "segment_start": "01:20",
+  "segment_end": "02:04",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Wrap the roller bandage around the knee over the padding, passing it around the impaled object without covering or moving it.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Tuck the loose end of the bandage into the wrap to secure it.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:04"
+    }
+  ],
+  "video_length": 135
+}

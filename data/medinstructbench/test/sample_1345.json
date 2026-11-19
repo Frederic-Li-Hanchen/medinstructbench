@@ -1,0 +1,37 @@
+{
+  "sample_id": 1345,
+  "question": "How to restore flexion in a painful or tight leg?",
+  "video_id": "U8HsGT8I0ls",
+  "segment_start": "03:58",
+  "segment_end": "05:36",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand at a chair and place the foot of the painful, flexion-limited leg up on the chair seat.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:11"
+    },
+    {
+      "step_caption": "Gently rock the knee back and forth into flexion, avoiding sharp pain.",
+      "step_caption_start": "04:11",
+      "step_caption_end": "04:26"
+    },
+    {
+      "step_caption": "Grasp the lower leg (tibia and fibula) and rotate it toward the other leg, turning the toes in.",
+      "step_caption_start": "04:26",
+      "step_caption_end": "04:50"
+    },
+    {
+      "step_caption": "Bend the knee further while holding the inward rotation, repeating for a set of 6-10.",
+      "step_caption_start": "04:50",
+      "step_caption_end": "05:29"
+    },
+    {
+      "step_caption": "Perform the same rotation and bend on the other leg, turning it clockwise toward the opposite leg.",
+      "step_caption_start": "05:29",
+      "step_caption_end": "05:36"
+    }
+  ],
+  "video_length": 734
+}

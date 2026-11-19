@@ -1,0 +1,20 @@
+{
+  "sample_id": 56505,
+  "video_id": "NzKgV2v3IK8",
+  "question": "how to stand up and sit down using crutches",
+  "segment_start": "00:57",
+  "segment_end": "01:25",
+  "steps_list": [
+    {
+      "step_caption": "Hold the crutches on your affected side, lean forward, and push up to stand.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Transfer both crutches to one hand and reach back for the chair with your other hand.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:25"
+    }
+  ],
+  "video_length": 216
+}

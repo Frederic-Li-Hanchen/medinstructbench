@@ -1,0 +1,25 @@
+{
+  "sample_id": 7023,
+  "video_id": "52PKQSgDQbE",
+  "question": "how to use a nebulizer?",
+  "segment_start": "00:00",
+  "segment_end": "00:47",
+  "steps_list": [
+    {
+      "step_caption": "Turn on the nebulizer machine.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:17"
+    },
+    {
+      "step_caption": "Place the mouthpiece in your mouth, inhale deeply, and hold for two seconds.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Turn the device 90 degrees to stop the aerosol flow when taking a break.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:47"
+    }
+  ],
+  "video_length": 97
+}

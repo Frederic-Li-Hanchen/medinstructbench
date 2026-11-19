@@ -1,0 +1,35 @@
+{
+  "sample_id": 20217,
+  "video_id": "8YsGI2BOsl0",
+  "question": "how to perform cpr on an adult with a tracheostomy?",
+  "segment_start": "00:28",
+  "segment_end": "02:19",
+  "steps_list": [
+    {
+      "step_caption": "Check the person for breathing and signs of life.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Position your hands on the center of the chest and perform 30 compressions.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Attach a resuscitation bag to the tracheostomy tube and give two breaths.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Perform another set of 30 chest compressions.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Administer two more breaths and troubleshoot the tracheostomy tube if the chest does not rise.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:19"
+    }
+  ],
+  "video_length": 146
+}

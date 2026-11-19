@@ -1,0 +1,25 @@
+{
+  "sample_id": 57822,
+  "video_id": "3R8vdyFR-mE",
+  "question": "how to check for jaw protrusion?",
+  "segment_start": "01:02",
+  "segment_end": "02:15",
+  "steps_list": [
+    {
+      "step_caption": "Instruct the client to open their mouth and visually confirm a lack of forward jaw protrusion.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Inspect the temporomandibular joint for an outwardly popping condyle and excessive loose skin.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Physically guide the client's jaw forward during opening to teach proper mandibular protraction.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "02:15"
+    }
+  ],
+  "video_length": 191
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 53306,
+  "video_id": "dWE2jGv8-8E",
+  "question": "how to prepare a stool specimen?",
+  "segment_start": "02:48",
+  "segment_end": "03:34",
+  "steps_list": [
+    {
+      "step_caption": "Check that the identifying information on the label is legible.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Wrap the soiled tongue depressor in a paper towel and place it in a plastic bag.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Empty and clean the bedpan, and return it to its proper place.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Remove gloves without contaminating yourself, place them in the plastic bag, and discard the bag.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Store the stool specimen as instructed if it is not to be taken immediately to the laboratory.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:34"
+    }
+  ],
+  "video_length": 213
+}

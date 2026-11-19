@@ -1,0 +1,52 @@
+{
+  "sample_id": 1523,
+  "question": "How to deal with a heart attack patient?",
+  "video_id": "le5JRilSMvc",
+  "segment_start": "00:17",
+  "segment_end": "02:35",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Approach the person, ask what is wrong, and recognize the signs of a possible heart attack such as chest pain and sweating.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Ask the person about any history of heart attack or heart problems.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Call 911 for an ambulance rather than letting the person drive to the hospital.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Screen the person for aspirin contraindications, allergies, and bleeding problems.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Give the person two to four baby aspirin.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Have the person chew the aspirin and swallow it.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Help the person into a comfortable position.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Loosen any tight or constricting clothing and help the person relax.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:35"
+    }
+  ],
+  "video_length": 480
+}

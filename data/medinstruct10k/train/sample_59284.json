@@ -1,0 +1,30 @@
+{
+  "sample_id": 59284,
+  "video_id": "Mw-dg7A2vws",
+  "question": "how to do o'leary's plaque control record?",
+  "segment_start": "00:00",
+  "segment_end": "01:33",
+  "steps_list": [
+    {
+      "step_caption": "Stain the plaque on the teeth with a disclosing agent.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:09"
+    },
+    {
+      "step_caption": "Divide each tooth into four surfaces.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Assess plaque accumulation on each tooth and record it on the chart.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Calculate the score by dividing the number of surfaces with plaque by the total number of surfaces, then multiply by 100.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "01:33"
+    }
+  ],
+  "video_length": 92
+}

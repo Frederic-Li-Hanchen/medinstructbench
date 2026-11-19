@@ -1,0 +1,37 @@
+{
+  "sample_id": 2607,
+  "question": "How to stretch the leg for pain relief from osteoarthritis?",
+  "video_id": "G2tP1mJHbAg",
+  "segment_start": "02:44",
+  "segment_end": "03:45",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Check whether the arthritic knee fails to straighten out all the way.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Prop the heel up on a chair and stretch the knee toward full extension to restore range of motion.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Check hip mobility by crossing one ankle over the opposite knee and noting how high the knee stays.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:26"
+    },
+    {
+      "step_caption": "Cross the other leg and compare.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Stretch the tight hip by pressing down on the knee, applying pressure on and off.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:45"
+    }
+  ],
+  "video_length": 717
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 60164,
+  "video_id": "QbgsMTUWKKs",
+  "question": "how to apply a tourniquet?",
+  "segment_start": "03:18",
+  "segment_end": "05:36",
+  "steps_list": [
+    {
+      "step_caption": "Place the tourniquet around the injured limb.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "04:08"
+    },
+    {
+      "step_caption": "Pull the strap tight and secure it using the velcro.",
+      "step_caption_start": "04:08",
+      "step_caption_end": "04:19"
+    },
+    {
+      "step_caption": "Twist the windlass rod until tight and lock it in the clip.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:30"
+    },
+    {
+      "step_caption": "Secure the strap over the clip and note the application time.",
+      "step_caption_start": "04:30",
+      "step_caption_end": "05:36"
+    }
+  ],
+  "video_length": 342
+}

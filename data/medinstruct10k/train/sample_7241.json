@@ -1,0 +1,35 @@
+{
+  "sample_id": 7241,
+  "video_id": "QIkYNleLdtU",
+  "question": "how to use a floss to treat gum disease?",
+  "segment_start": "00:50",
+  "segment_end": "01:26",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the floss around the middle finger of one hand.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Wrap the remaining floss around the middle finger of the opposite hand.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Insert the floss down to the gum line and hug each side of the tooth.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Wind the used floss around one finger while unwinding a fresh section from the other.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Use a floss harp as an alternative if you prefer not to use string floss.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:26"
+    }
+  ],
+  "video_length": 234
+}

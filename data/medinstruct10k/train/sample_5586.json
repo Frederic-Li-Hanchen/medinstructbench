@@ -1,0 +1,25 @@
+{
+  "sample_id": 5586,
+  "video_id": "CIo7-s89eQU",
+  "question": "how to check the progress of the coconut oil?",
+  "segment_start": "04:02",
+  "segment_end": "04:35",
+  "steps_list": [
+    {
+      "step_caption": "Cover the pot with a lid.",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:13"
+    },
+    {
+      "step_caption": "Take off the lid.",
+      "step_caption_start": "04:13",
+      "step_caption_end": "04:17"
+    },
+    {
+      "step_caption": "Use a slotted spoon to turn the bundle and check the oil.",
+      "step_caption_start": "04:17",
+      "step_caption_end": "04:35"
+    }
+  ],
+  "video_length": 472
+}

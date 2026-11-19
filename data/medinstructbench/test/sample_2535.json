@@ -1,0 +1,32 @@
+{
+  "sample_id": 2535,
+  "question": "How to get a bit of mobility in legs while seated?",
+  "video_id": "F_oVq75vL1s",
+  "segment_start": "01:04",
+  "segment_end": "01:37",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Do small seated leg kick-outs to get blood flowing.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Do seated leg pull-aparts, pressing the knees outward, with or without a resistance band.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Extend one leg forward and lean the chest forward to stretch the hamstring.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "March in place while seated, lifting the knees alternately.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:37"
+    }
+  ],
+  "video_length": 386
+}

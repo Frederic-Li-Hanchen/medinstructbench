@@ -1,0 +1,25 @@
+{
+  "sample_id": 66807,
+  "video_id": "TEJf2VFo0M0",
+  "question": "how to measure the range of shoulder extension?",
+  "segment_start": "00:00",
+  "segment_end": "00:24",
+  "steps_list": [
+    {
+      "step_caption": "Have the patient lie in a prone position.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Instruct the patient to turn their head away from the shoulder being measured.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:21"
+    },
+    {
+      "step_caption": "Position the patient's arm so their palm faces their body.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:24"
+    }
+  ],
+  "video_length": 50
+}

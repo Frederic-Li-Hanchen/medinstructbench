@@ -1,0 +1,35 @@
+{
+  "sample_id": 56475,
+  "video_id": "NMfUgNRzyRE",
+  "question": "how to clean your teeth using banana peel and coconut oil?",
+  "segment_start": "00:22",
+  "segment_end": "01:09",
+  "steps_list": [
+    {
+      "step_caption": "Peel a banana.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Use the inside of the banana peel and rub for about a good 2 minutes.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Spit it out and rinse with water.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Take some coconut oil.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Rub it on your teeth and keep it applied for 10-15 minutes.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:09"
+    }
+  ],
+  "video_length": 154
+}

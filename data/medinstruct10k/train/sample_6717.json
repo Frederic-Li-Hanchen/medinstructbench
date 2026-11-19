@@ -1,0 +1,25 @@
+{
+  "sample_id": 6717,
+  "video_id": "_TLpkPe6iaA",
+  "question": "how to fold and tape a poultice?",
+  "segment_start": "05:32",
+  "segment_end": "06:07",
+  "steps_list": [
+    {
+      "step_caption": "Remove the top half of the paper towel.",
+      "step_caption_start": "05:32",
+      "step_caption_end": "05:43"
+    },
+    {
+      "step_caption": "Fold the paper towel in half.",
+      "step_caption_start": "05:43",
+      "step_caption_end": "05:53"
+    },
+    {
+      "step_caption": "Tape the edges of the poultice.",
+      "step_caption_start": "05:53",
+      "step_caption_end": "06:07"
+    }
+  ],
+  "video_length": 585
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 64589,
+  "video_id": "Uc_AP1FY-BE",
+  "question": "how to apply a strip of tape to the lower back?",
+  "segment_start": "00:00",
+  "segment_end": "01:10",
+  "steps_list": [
+    {
+      "step_caption": "Sit or stand with arms folded across chest.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:08"
+    },
+    {
+      "step_caption": "Twist and tear backing paper one inch from the end.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Apply the base of the tape near the spine on the lower back with no stretch.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Remove backing paper and apply tape with 50% stretch along the bottom of the abdomen.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Lay the end of the tape down with no stretch.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Repeat the process with a second strip of tape.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:10"
+    }
+  ],
+  "video_length": 182
+}

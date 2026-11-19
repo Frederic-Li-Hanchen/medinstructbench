@@ -1,0 +1,30 @@
+{
+  "sample_id": 54427,
+  "video_id": "NZHoBx3Bhnc",
+  "question": "how to use crutches?",
+  "segment_start": "00:26",
+  "segment_end": "01:28",
+  "steps_list": [
+    {
+      "step_caption": "Check the rubber stoppers on the base of the crutches.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Size the crutches by adjusting the telescopic end.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Position the crutches correctly while standing.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Learn the non-weight bearing gait pattern.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:28"
+    }
+  ],
+  "video_length": 202
+}

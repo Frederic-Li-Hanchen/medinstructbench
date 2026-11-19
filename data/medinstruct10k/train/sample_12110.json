@@ -1,0 +1,20 @@
+{
+  "sample_id": 12110,
+  "video_id": "lpHkpBx2Lcs",
+  "question": "how to deliver shock to the patient?",
+  "segment_start": "03:26",
+  "segment_end": "03:35",
+  "steps_list": [
+    {
+      "step_caption": "Deliver shock to the patient.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Give CPR to the patient.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:35"
+    }
+  ],
+  "video_length": 271
+}

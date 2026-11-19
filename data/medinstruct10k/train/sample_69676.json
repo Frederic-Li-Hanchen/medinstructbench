@@ -1,0 +1,35 @@
+{
+  "sample_id": 69676,
+  "video_id": "uBjcupQw07s",
+  "question": "how to perform a salt flush?",
+  "segment_start": "00:27",
+  "segment_end": "03:15",
+  "steps_list": [
+    {
+      "step_caption": "Pour 32 ounces of clean water into a jar.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Add two teaspoons of organic sea salt to the water.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Stir the salt into the water.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Drink the salt water as fast as you can.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Wait for the salt water to take effect and use the bathroom.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "03:15"
+    }
+  ],
+  "video_length": 241
+}

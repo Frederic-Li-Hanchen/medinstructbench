@@ -1,0 +1,25 @@
+{
+  "sample_id": 63330,
+  "video_id": "xeJV2v6qQCU",
+  "question": "how to remove the wax guard from the hearing aid?",
+  "segment_start": "03:24",
+  "segment_end": "04:26",
+  "steps_list": [
+    {
+      "step_caption": "Extract the old wax guard using the empty end of the replacement tool and insert the new wax guard into the receiver opening.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Insert a wax pick into the earmold opening to gently lift out and clear any accumulated debris.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "04:15"
+    },
+    {
+      "step_caption": "Disconnect the earmold tubing from the hearing aid and blow compressed air through the tube to remove remaining debris.",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:26"
+    }
+  ],
+  "video_length": 295
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 3072,
+  "video_id": "RayiCruyRL4",
+  "question": "how to apply a pressure bandage and manage post-surgical bleeding?",
+  "segment_start": "03:49",
+  "segment_end": "05:16",
+  "steps_list": [
+    {
+      "step_caption": "Support the existing bandage and apply a new pressure bandage for 24 hours.",
+      "step_caption_start": "03:49",
+      "step_caption_end": "04:10"
+    },
+    {
+      "step_caption": "Apply direct and consistent pressure to the wound for 30 minutes without checking.",
+      "step_caption_start": "04:10",
+      "step_caption_end": "04:28"
+    },
+    {
+      "step_caption": "Wrap the surgical area with an ACE bandage to provide additional direct pressure.",
+      "step_caption_start": "04:28",
+      "step_caption_end": "04:46"
+    },
+    {
+      "step_caption": "Seek emergency care only after attempting 30 to 60 minutes of continuous direct pressure.",
+      "step_caption_start": "04:46",
+      "step_caption_end": "05:16"
+    }
+  ],
+  "video_length": 341
+}

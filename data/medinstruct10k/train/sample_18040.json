@@ -1,0 +1,30 @@
+{
+  "sample_id": 18040,
+  "video_id": "D2f7Rt7DCO0",
+  "question": "how to sterilize tools in an autoclave?",
+  "segment_start": "00:02",
+  "segment_end": "00:34",
+  "steps_list": [
+    {
+      "step_caption": "Open the autoclave door and slide out a tray.",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:09"
+    },
+    {
+      "step_caption": "Place tools on the tray without overlapping them.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Slide the tray back into the autoclave.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Open the reservoir on top of the autoclave to check the water level.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:34"
+    }
+  ],
+  "video_length": 171
+}

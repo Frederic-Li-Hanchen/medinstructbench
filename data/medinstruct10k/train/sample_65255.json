@@ -1,0 +1,20 @@
+{
+  "sample_id": 65255,
+  "video_id": "sIFhYjeNXpg",
+  "question": "how to perform a chair-supported lunge?",
+  "segment_start": "00:01",
+  "segment_end": "00:13",
+  "steps_list": [
+    {
+      "step_caption": "Stand facing the backrest of a chair.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:09"
+    },
+    {
+      "step_caption": "Place your hands on the chair and step your right leg back.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:13"
+    }
+  ],
+  "video_length": 62
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 62771,
+  "video_id": "WA44cMcgOiY",
+  "question": "how to do a nasal rinse?",
+  "segment_start": "01:21",
+  "segment_end": "02:27",
+  "steps_list": [
+    {
+      "step_caption": "Tilt your head sideways over the sink.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Tilt the pot to start the flow of water and adjust your head if needed.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Let the water flow until the pot is empty.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Blow out any extra water from the nostrils.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:27"
+    }
+  ],
+  "video_length": 161
+}

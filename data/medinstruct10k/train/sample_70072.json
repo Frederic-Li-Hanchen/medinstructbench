@@ -1,0 +1,30 @@
+{
+  "sample_id": 70072,
+  "video_id": "OEzBQlyRpRI",
+  "question": "how to dislodge a foreign body from an infant?",
+  "segment_start": "00:52",
+  "segment_end": "01:15",
+  "steps_list": [
+    {
+      "step_caption": "Keep the infant's head lower than the rest of the body.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Provide five quick downward chest thrusts in the middle of the chest over the lower half of the breastbone.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Deliver chest thrusts at a rate of about one per second to dislodge the foreign body.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Repeat the sequence of five back blows and five chest thrusts.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:15"
+    }
+  ],
+  "video_length": 79
+}

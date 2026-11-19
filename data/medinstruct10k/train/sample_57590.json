@@ -1,0 +1,35 @@
+{
+  "sample_id": 57590,
+  "video_id": "1ya9Od6T5NM",
+  "question": "how to transfer the crutches from one side to the other?",
+  "segment_start": "00:42",
+  "segment_end": "01:28",
+  "steps_list": [
+    {
+      "step_caption": "Position the crutches on the side of the injured leg, grip the handholds with one hand, and place your other hand on the chair.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Lean forward and push yourself up to a standing position using both arms.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Transfer one crutch to the opposite side of your body once you have established your balance.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Place both crutches securely beneath your armpits, using the chair behind you for balance if necessary.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Back up toward the seating surface until you feel the chair or bed against your unaffected leg.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:28"
+    }
+  ],
+  "video_length": 268
+}

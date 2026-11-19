@@ -1,0 +1,25 @@
+{
+  "sample_id": 28637,
+  "video_id": "B74iB7VMQeU",
+  "question": "how to measure the diastolic pressure?",
+  "segment_start": "02:29",
+  "segment_end": "02:42",
+  "steps_list": [
+    {
+      "step_caption": "Identify the disappearance point of the sound while deflating the cuff.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Estimate the true diastolic pressure based on the disappearance point.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Compare the measured pressure against the standard blood pressure classification table.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:42"
+    }
+  ],
+  "video_length": 396
+}

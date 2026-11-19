@@ -1,0 +1,40 @@
+{
+  "sample_id": 58173,
+  "video_id": "LTWwOZAaumg",
+  "question": "how to store and transport sterile surgical instrument kits?",
+  "segment_start": "00:00",
+  "segment_end": "01:20",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the instrument kits in sterilized blue paper.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:08"
+    },
+    {
+      "step_caption": "Transport the sterile wrapped instrument kits on the cart.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Load the sterile instrument kits onto wire kit trays.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Slide the wire kit trays into a storage cart.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Move the sterile surgical instrument cart to the operating room.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Maximize storage capacity without stacking kits on top of each other.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:20"
+    }
+  ],
+  "video_length": 85
+}

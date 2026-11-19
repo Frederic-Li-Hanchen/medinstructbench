@@ -1,0 +1,37 @@
+{
+  "sample_id": 571,
+  "question": "How to use a foam roller to treat a pinched nerve or neck pain?",
+  "video_id": "i3Pvv1FbD7o",
+  "segment_start": "11:38",
+  "segment_end": "12:52",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie back on the foam roller placed crosswise under the upper back and roll up toward the neck.",
+      "step_caption_start": "11:38",
+      "step_caption_end": "11:44"
+    },
+    {
+      "step_caption": "Perform W arm movements while lying on the roller.",
+      "step_caption_start": "11:44",
+      "step_caption_end": "11:46"
+    },
+    {
+      "step_caption": "Place the hands behind the head and perform chin tucks on the roller, staying pain free.",
+      "step_caption_start": "11:46",
+      "step_caption_end": "11:54"
+    },
+    {
+      "step_caption": "Sit up and turn the foam roller lengthwise to line up with the spine.",
+      "step_caption_start": "11:54",
+      "step_caption_end": "12:00"
+    },
+    {
+      "step_caption": "Lie back along the roller with the arms at the sides and relax for 15\u201330 seconds.",
+      "step_caption_start": "12:00",
+      "step_caption_end": "12:52"
+    }
+  ],
+  "video_length": 798
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 1509,
+  "question": "How should you stretch shoulder muscles to reduce neck pain and stiffness?",
+  "video_id": "MAzt8pKZMyo",
+  "segment_start": "00:31",
+  "segment_end": "01:04",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Tilt your head to bring your ear away from the painful side.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Rotate your head slightly to look away from the painful side, keeping that shoulder relaxed down toward the floor to feel the stretch.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Raise the opposite arm and rest it on top of your head without pulling.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:04"
+    }
+  ],
+  "video_length": 166
+}

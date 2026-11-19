@@ -1,0 +1,22 @@
+{
+  "sample_id": 2550,
+  "question": "How to progress to walking after a stroke by using a stool?",
+  "video_id": "95RhbMsH4CQ",
+  "segment_start": "04:46",
+  "segment_end": "07:25",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lower yourself down onto a low stool and sit with hips and knees flexed and the affected foot flat on the ground to load it in dorsiflexion.",
+      "step_caption_start": "04:46",
+      "step_caption_end": "06:16"
+    },
+    {
+      "step_caption": "While seated on the stool, twist your trunk to start reciprocal motion.",
+      "step_caption_start": "06:16",
+      "step_caption_end": "07:25"
+    }
+  ],
+  "video_length": 815
+}

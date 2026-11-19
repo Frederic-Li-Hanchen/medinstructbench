@@ -1,0 +1,32 @@
+{
+  "sample_id": 1900,
+  "question": "How to use the stretch strap for hamstring stretch?",
+  "video_id": "X7ZIQySz2s0",
+  "segment_start": "03:33",
+  "segment_end": "04:24",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Keep the strap looped around the foot in the same spot.",
+      "step_caption_start": "03:33",
+      "step_caption_end": "03:36"
+    },
+    {
+      "step_caption": "Lie down on your back with the strap around the foot.",
+      "step_caption_start": "03:36",
+      "step_caption_end": "03:42"
+    },
+    {
+      "step_caption": "Keeping the knee straight, pull the leg up with the strap to stretch the hamstring and hold for 30 seconds.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "04:21"
+    },
+    {
+      "step_caption": "Lower the leg back down and rest briefly.",
+      "step_caption_start": "04:21",
+      "step_caption_end": "04:24"
+    }
+  ],
+  "video_length": 725
+}

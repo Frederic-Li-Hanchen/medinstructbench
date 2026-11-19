@@ -1,0 +1,32 @@
+{
+  "sample_id": 579,
+  "question": "How to identify the cause of knee pain?",
+  "video_id": "wA6o0O00nps",
+  "segment_start": "00:29",
+  "segment_end": "02:58",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Locate the knee joint line just below the kneecap with the patient seated to determine whether the lateral knee pain is above or below it.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Check for pain above the joint line on the outer knee along the iliotibial band, indicating iliotibial band friction syndrome.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Palpate the spot just below the lateral knee joint line where the tibialis anterior attaches.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Flex the ankle upward and observe the tibialis anterior muscle contracting below the knee.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:58"
+    }
+  ],
+  "video_length": 242
+}

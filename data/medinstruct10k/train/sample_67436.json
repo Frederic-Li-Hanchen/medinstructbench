@@ -1,0 +1,30 @@
+{
+  "sample_id": 67436,
+  "video_id": "9quXSePL1ww",
+  "question": "how to clean the wax from the hearing aid?",
+  "segment_start": "00:27",
+  "segment_end": "01:29",
+  "steps_list": [
+    {
+      "step_caption": "Place the hearing aid inside the desiccant.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Remove the hearing aid from the desiccant.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Wipe the surface of the hearing aid with a tissue.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Use the provided tool with a brush and a wax loop to clear the wax from the speaker and the vent.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:29"
+    }
+  ],
+  "video_length": 119
+}

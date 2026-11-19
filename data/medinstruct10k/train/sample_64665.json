@@ -1,0 +1,35 @@
+{
+  "sample_id": 64665,
+  "video_id": "m7s0sLV01-8",
+  "question": "how to sterilize medical instruments?",
+  "segment_start": "01:09",
+  "segment_end": "04:23",
+  "steps_list": [
+    {
+      "step_caption": "Scrub the instruments to physically remove debris",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Place the instruments in an ultrasonic cleaner",
+      "step_caption_start": "01:39",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Rinse the instruments and leave them to dry",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Wrap the instruments and place a sterilized tape indicator",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:27"
+    },
+    {
+      "step_caption": "Sterilize the wrapped instruments in an autoclave",
+      "step_caption_start": "03:27",
+      "step_caption_end": "04:23"
+    }
+  ],
+  "video_length": 331
+}

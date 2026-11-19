@@ -1,0 +1,25 @@
+{
+  "sample_id": 21967,
+  "video_id": "JBjEKPOKlVE",
+  "question": "how to remove a needle from an insulin pen and clean the injection site",
+  "segment_start": "02:28",
+  "segment_end": "03:21",
+  "steps_list": [
+    {
+      "step_caption": "Place the outer cap over the needle, unscrew it, and pull the needle off the insulin pen.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Replace the pen cap onto the insulin pen.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Clean the injection site on the arm with a swab.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:21"
+    }
+  ],
+  "video_length": 199
+}

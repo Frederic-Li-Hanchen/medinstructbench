@@ -1,0 +1,30 @@
+{
+  "sample_id": 24332,
+  "video_id": "d-kwJADWkFM",
+  "question": "how to prepare a sterile field for a male patient?",
+  "segment_start": "05:02",
+  "segment_end": "06:28",
+  "steps_list": [
+    {
+      "step_caption": "Move the sterile wrapper by the center out of the sterile field.",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:24"
+    },
+    {
+      "step_caption": "Place the flat sheet shiny side down under the patient's bottom.",
+      "step_caption_start": "05:24",
+      "step_caption_end": "05:58"
+    },
+    {
+      "step_caption": "Pull the catheter kit closer to the patient.",
+      "step_caption_start": "05:58",
+      "step_caption_end": "06:13"
+    },
+    {
+      "step_caption": "Place the diamond drape.",
+      "step_caption_start": "06:13",
+      "step_caption_end": "06:28"
+    }
+  ],
+  "video_length": 868
+}

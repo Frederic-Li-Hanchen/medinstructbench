@@ -1,0 +1,30 @@
+{
+  "sample_id": 66898,
+  "video_id": "WOTmka9l_II",
+  "question": "how to check for elbow hyperextension using a towel roll?",
+  "segment_start": "00:12",
+  "segment_end": "01:28",
+  "steps_list": [
+    {
+      "step_caption": "Roll up a small towel.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Place the rolled towel underneath the patient's distal humerus.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Make sure the towel doesn't cross the distal humerus and put the patient in full supination.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Place a goniometer over the lateral epicondyle of the humerus to check for hyperextension.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:28"
+    }
+  ],
+  "video_length": 101
+}

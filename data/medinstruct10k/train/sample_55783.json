@@ -1,0 +1,30 @@
+{
+  "sample_id": 55783,
+  "video_id": "F49-ESmbCuY",
+  "question": "how to examine a patient's eyes",
+  "segment_start": "01:39",
+  "segment_end": "02:02",
+  "steps_list": [
+    {
+      "step_caption": "Tell the patient you are going to examine their eyes",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Ask the patient to look up and pull down their lower eyelids",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Instruct the patient to look down and pull up their top eyelid",
+      "step_caption_start": "01:52",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Examine the other eye by pulling up the top eyelid",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:02"
+    }
+  ],
+  "video_length": 584
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 568,
+  "question": "How to hang from a bar to treat a pinched nerve or neck pain?",
+  "video_id": "i3Pvv1FbD7o",
+  "segment_start": "07:03",
+  "segment_end": "07:59",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Grip the wall-mounted hanging handles with your back against the wall and bend your knees to hang for 10 to 30 seconds, keeping it pain-free.",
+      "step_caption_start": "07:03",
+      "step_caption_end": "07:32"
+    },
+    {
+      "step_caption": "Attach the hanging handles to the wall anchor by clipping them on, staying within the handles' weight rating.",
+      "step_caption_start": "07:32",
+      "step_caption_end": "07:59"
+    }
+  ],
+  "video_length": 798
+}

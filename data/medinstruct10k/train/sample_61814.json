@@ -1,0 +1,25 @@
+{
+  "sample_id": 61814,
+  "video_id": "evD9cklswwc",
+  "question": "how to prepare equipment and decontaminate hands for wound care?",
+  "segment_start": "04:15",
+  "segment_end": "04:52",
+  "steps_list": [
+    {
+      "step_caption": "Line a clean, dry bucket with a clean plastic bag and fill it.",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:27"
+    },
+    {
+      "step_caption": "Fill the tray in the dressing pack with water or saline.",
+      "step_caption_start": "04:27",
+      "step_caption_end": "04:37"
+    },
+    {
+      "step_caption": "Decontaminate hands with alcohol gel.",
+      "step_caption_start": "04:37",
+      "step_caption_end": "04:52"
+    }
+  ],
+  "video_length": 625
+}

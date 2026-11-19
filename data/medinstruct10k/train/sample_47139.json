@@ -1,0 +1,30 @@
+{
+  "sample_id": 47139,
+  "video_id": "po2iLU4Ur9w",
+  "question": "how to treat a gunshot wound to the chest?",
+  "segment_start": "04:42",
+  "segment_end": "05:17",
+  "steps_list": [
+    {
+      "step_caption": "Cover the wound with plastic",
+      "step_caption_start": "04:42",
+      "step_caption_end": "04:53"
+    },
+    {
+      "step_caption": "Tape the top edge of the plastic",
+      "step_caption_start": "04:53",
+      "step_caption_end": "05:05"
+    },
+    {
+      "step_caption": "Tape the second edge of the plastic",
+      "step_caption_start": "05:05",
+      "step_caption_end": "05:10"
+    },
+    {
+      "step_caption": "Tape the third edge of the plastic",
+      "step_caption_start": "05:10",
+      "step_caption_end": "05:17"
+    }
+  ],
+  "video_length": 649
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 28506,
+  "video_id": "syXHhiS7lOk",
+  "question": "how to calculate respiratory rate",
+  "segment_start": "02:35",
+  "segment_end": "02:59",
+  "steps_list": [
+    {
+      "step_caption": "Count the breaths for 15 seconds",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Multiply the number of breaths by four to find the breaths per minute",
+      "step_caption_start": "02:45",
+      "step_caption_end": "02:59"
+    }
+  ],
+  "video_length": 342
+}

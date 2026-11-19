@@ -1,0 +1,32 @@
+{
+  "sample_id": 1239,
+  "question": "How to do table slides exercise to get relief from rotator cuff pain?",
+  "video_id": "vO76FlkROnk",
+  "segment_start": "01:05",
+  "segment_end": "01:44",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit facing the table and place your arm on the table with your hand on a towel.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Gently slide your hand forward along the table to stretch your shoulder.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Lean forward into the stretch with your arm facing forward and hold for 20 to 30 seconds for elevation.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Sit sideways to the table and slide your hand out to the side on the towel, elbow facing the table, leaning into the stretch for abduction.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 484
+}

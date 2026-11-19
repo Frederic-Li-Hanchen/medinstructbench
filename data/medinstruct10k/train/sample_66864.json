@@ -1,0 +1,35 @@
+{
+  "sample_id": 66864,
+  "video_id": "9uufjZSQhaI",
+  "question": "how to perform squats and mobility exercises?",
+  "segment_start": "03:20",
+  "segment_end": "07:42",
+  "steps_list": [
+    {
+      "step_caption": "Perform the squat warm up.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "04:19"
+    },
+    {
+      "step_caption": "Perform the 90-90 mobility stretch.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "05:10"
+    },
+    {
+      "step_caption": "Perform the 5x5 squats.",
+      "step_caption_start": "05:10",
+      "step_caption_end": "06:10"
+    },
+    {
+      "step_caption": "Perform the handcuffed bow mobility stretch.",
+      "step_caption_start": "06:10",
+      "step_caption_end": "07:12"
+    },
+    {
+      "step_caption": "Perform the split squats.",
+      "step_caption_start": "07:12",
+      "step_caption_end": "07:42"
+    }
+  ],
+  "video_length": 811
+}

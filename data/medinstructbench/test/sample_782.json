@@ -1,0 +1,47 @@
+{
+  "sample_id": 782,
+  "question": "How to rehab a knee injury with exercise?",
+  "video_id": "sJR7oMWQ2i8",
+  "segment_start": "03:58",
+  "segment_end": "06:02",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Perform a glute bridge by pushing up through your heels to lift your bottom off the floor, then slowly lower back down.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:07"
+    },
+    {
+      "step_caption": "Perform a single-leg bridge with one leg extended, squeezing the glute as you roll up and lower back down.",
+      "step_caption_start": "04:07",
+      "step_caption_end": "04:13"
+    },
+    {
+      "step_caption": "Perform a bridge with your feet flat on a Swiss ball and knees hip-width apart, using small controlled lifts for three or four repetitions.",
+      "step_caption_start": "04:13",
+      "step_caption_end": "04:47"
+    },
+    {
+      "step_caption": "Stand on one foot with a slight bend in the knee and hold the position.",
+      "step_caption_start": "04:47",
+      "step_caption_end": "05:17"
+    },
+    {
+      "step_caption": "Close your eyes while holding the single-leg stance.",
+      "step_caption_start": "05:17",
+      "step_caption_end": "05:30"
+    },
+    {
+      "step_caption": "Standing on your right leg, perform controlled rotational movements by moving the other foot around a ball.",
+      "step_caption_start": "05:30",
+      "step_caption_end": "05:51"
+    },
+    {
+      "step_caption": "Balance on one leg while catching a ball and chest-passing it back to a partner.",
+      "step_caption_start": "05:51",
+      "step_caption_end": "06:02"
+    }
+  ],
+  "video_length": 750
+}

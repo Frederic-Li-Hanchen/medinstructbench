@@ -1,0 +1,40 @@
+{
+  "sample_id": 60821,
+  "video_id": "w303Mk4adUc",
+  "question": "how to attach the drainage bag to the bed?",
+  "segment_start": "06:13",
+  "segment_end": "07:31",
+  "steps_list": [
+    {
+      "step_caption": "Remove the sterile gloves.",
+      "step_caption_start": "06:13",
+      "step_caption_end": "06:19"
+    },
+    {
+      "step_caption": "Cover the patient up.",
+      "step_caption_start": "06:19",
+      "step_caption_end": "06:28"
+    },
+    {
+      "step_caption": "Wear clean gloves.",
+      "step_caption_start": "06:28",
+      "step_caption_end": "06:40"
+    },
+    {
+      "step_caption": "Secure the catheter tube to the inner thigh.",
+      "step_caption_start": "06:40",
+      "step_caption_end": "06:59"
+    },
+    {
+      "step_caption": "Hang the drainage bag to a non-movable part of the bed.",
+      "step_caption_start": "06:59",
+      "step_caption_end": "07:16"
+    },
+    {
+      "step_caption": "Document the procedure.",
+      "step_caption_start": "07:16",
+      "step_caption_end": "07:31"
+    }
+  ],
+  "video_length": 452
+}

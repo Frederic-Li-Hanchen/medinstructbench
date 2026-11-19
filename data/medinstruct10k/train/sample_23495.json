@@ -1,0 +1,25 @@
+{
+  "sample_id": 23495,
+  "video_id": "_0MeN0Mj-9Y",
+  "question": "how to treat an open wound?",
+  "segment_start": "00:28",
+  "segment_end": "00:51",
+  "steps_list": [
+    {
+      "step_caption": "Clean and dry the wound",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Cover the wound with a plaster",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Apply pressure around the wound if an object is embedded",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:51"
+    }
+  ],
+  "video_length": 204
+}

@@ -1,0 +1,55 @@
+{
+  "sample_id": 2881,
+  "video_id": "godReb9sS1g",
+  "question": "how to apply a tourniquet?",
+  "segment_start": "00:15",
+  "segment_end": "01:30",
+  "steps_list": [
+    {
+      "step_caption": "Expose the wound to identify the bleeding source.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Apply the tourniquet two to three inches above the bleeding source.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Disconnect the quick-connect buckle and feed the band around the limb.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Reconnect the buckle.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Pull the constricting band as tight as possible around the limb.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Turn the windlass until the bleeding stops.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Secure the windlass in the triangle ring.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Record the time of the tourniquet application.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Leave the tourniquet visible.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:30"
+    }
+  ],
+  "video_length": 89
+}

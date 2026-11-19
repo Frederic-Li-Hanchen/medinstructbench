@@ -1,0 +1,45 @@
+{
+  "sample_id": 63915,
+  "video_id": "EcbgpiKyUbs",
+  "question": "how to perform chest compressions?",
+  "segment_start": "00:20",
+  "segment_end": "02:13",
+  "steps_list": [
+    {
+      "step_caption": "Lay the person on their back on a hard surface and check for responsiveness by shaking, shouting, or rubbing their chest bone.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Command someone to call 911 or make the call yourself.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Place the heel of one hand in the center of the chest and place the heel of the other hand on top.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Lock your elbows to prepare for compressions.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Position your shoulders directly over the center of the chest and press down about two inches.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Lift your hands slightly off the chest after each compression to allow the chest to fully recoil.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Perform continuous chest compressions at a rapid rate of 100 beats per minute.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:13"
+    }
+  ],
+  "video_length": 359
+}

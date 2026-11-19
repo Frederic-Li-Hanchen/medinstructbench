@@ -1,0 +1,30 @@
+{
+  "sample_id": 24184,
+  "video_id": "AXzCfUmp9ys",
+  "question": "how to apply a catheter to the body?",
+  "segment_start": "01:16",
+  "segment_end": "02:10",
+  "steps_list": [
+    {
+      "step_caption": "Apply skin preparation protective wipe.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Unroll external catheter by pulling the tab.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Press catheter down firmly to obtain good adhesive seal.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Roll external catheter to be removed.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:10"
+    }
+  ],
+  "video_length": 165
+}

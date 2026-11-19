@@ -1,0 +1,25 @@
+{
+  "sample_id": 54680,
+  "video_id": "po2iLU4Ur9w",
+  "question": "how to treat a gunshot wound?",
+  "segment_start": "01:58",
+  "segment_end": "03:11",
+  "steps_list": [
+    {
+      "step_caption": "Immobilize the patient's head to prevent movement by placing bags on either side.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Control head wound bleeding using a bulky dressing and applying continuous direct pressure.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Assess the area from the neck to the lower rib cage for potential sucking chest wounds.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:11"
+    }
+  ],
+  "video_length": 649
+}

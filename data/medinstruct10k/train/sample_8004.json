@@ -1,0 +1,35 @@
+{
+  "sample_id": 8004,
+  "video_id": "KtFiMMl6laU",
+  "question": "how to use crutches for stairs, sitting, standing, and doorways?",
+  "segment_start": "04:45",
+  "segment_end": "06:22",
+  "steps_list": [
+    {
+      "step_caption": "Go up stairs while seated by lifting your body with your arms and uninjured leg to move your bottom to the next step.",
+      "step_caption_start": "04:45",
+      "step_caption_end": "05:03"
+    },
+    {
+      "step_caption": "Go down stairs while seated by facing downstairs and using your arm strength and uninjured leg to lower yourself.",
+      "step_caption_start": "05:03",
+      "step_caption_end": "05:12"
+    },
+    {
+      "step_caption": "Stand up from a seated position by holding both crutches on your injured side and pushing up with your free hand and uninjured leg.",
+      "step_caption_start": "05:12",
+      "step_caption_end": "05:42"
+    },
+    {
+      "step_caption": "Sit down by holding both crutches on your injured side, reaching back for the chair with your free hand, and safely lowering yourself.",
+      "step_caption_start": "05:42",
+      "step_caption_end": "06:04"
+    },
+    {
+      "step_caption": "Pass safely through a doorway by opening the door and blocking it with the closest crutch tip to keep it open.",
+      "step_caption_start": "06:04",
+      "step_caption_end": "06:22"
+    }
+  ],
+  "video_length": 407
+}

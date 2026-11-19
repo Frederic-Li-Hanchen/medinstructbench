@@ -1,0 +1,30 @@
+{
+  "sample_id": 10327,
+  "video_id": "e4MVbd8m55U",
+  "question": "how to perform steam inhalation using a bowl and towel?",
+  "segment_start": "01:31",
+  "segment_end": "02:31",
+  "steps_list": [
+    {
+      "step_caption": "Pour boiling water into a bowl.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Drape a towel over your head and the bowl to create a tent.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Inhale the steam from the bowl.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Remove the towel.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:31"
+    }
+  ],
+  "video_length": 244
+}

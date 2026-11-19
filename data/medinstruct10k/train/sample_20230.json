@@ -1,0 +1,25 @@
+{
+  "sample_id": 20230,
+  "video_id": "9bJLK3LK5OA",
+  "question": "how to perform chest compressions?",
+  "segment_start": "03:18",
+  "segment_end": "03:55",
+  "steps_list": [
+    {
+      "step_caption": "Place the heel of one hand on the center of the chest and place your other hand on top.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Position your shoulders above your hands and push straight down to compress the chest.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Continue performing CPR without stopping to recheck once you have started.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "03:55"
+    }
+  ],
+  "video_length": 306
+}

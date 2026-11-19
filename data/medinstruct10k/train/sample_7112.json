@@ -1,0 +1,30 @@
+{
+  "sample_id": 7112,
+  "video_id": "hjdIyyC8T-E",
+  "question": "how to use a nebulizer?",
+  "segment_start": "00:32",
+  "segment_end": "01:09",
+  "steps_list": [
+    {
+      "step_caption": "Check the expiry date of the saline.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Open the nebulizer chamber and deposit the saline and medication.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Assemble the nebulizer and secure the mask on the patient.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Connect the nebulizer to an oxygen outlet and adjust the flow rate.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:09"
+    }
+  ],
+  "video_length": 303
+}

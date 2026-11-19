@@ -1,0 +1,37 @@
+{
+  "sample_id": 324,
+  "question": "How can I do a leg shrug exercise to strengthen the muscles that lifts the shoulder up?",
+  "video_id": "kB7GsWgWZAI",
+  "segment_start": "08:34",
+  "segment_end": "09:55",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie flat on your back on the floor.",
+      "step_caption_start": "08:34",
+      "step_caption_end": "08:41"
+    },
+    {
+      "step_caption": "Straighten the leg on the opposite side and keep the working-side leg bent.",
+      "step_caption_start": "08:41",
+      "step_caption_end": "08:48"
+    },
+    {
+      "step_caption": "Grab just in front of the bent knee with the same-side hand.",
+      "step_caption_start": "08:48",
+      "step_caption_end": "08:55"
+    },
+    {
+      "step_caption": "Shrug the shoulder up toward the ear while holding the knee, and hold for 30 seconds.",
+      "step_caption_start": "08:55",
+      "step_caption_end": "09:16"
+    },
+    {
+      "step_caption": "Press the knee down with the leg muscles while still shrugging the shoulder toward the ear, and hold for 30 seconds.",
+      "step_caption_start": "09:16",
+      "step_caption_end": "09:55"
+    }
+  ],
+  "video_length": 607
+}

@@ -1,0 +1,37 @@
+{
+  "sample_id": 1781,
+  "question": "How to self-massage shoulder trigger points with a tennis ball in a nylon?",
+  "video_id": "HzVO9DU-bog",
+  "segment_start": "02:59",
+  "segment_end": "04:19",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lean against the wall with the tennis ball pressed behind the shoulder.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Place the tennis ball inside a nylon stocking.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:26"
+    },
+    {
+      "step_caption": "Drape the nylon over the shoulder so the ball hangs between the scapula and the spine.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:32"
+    },
+    {
+      "step_caption": "Lean back against the wall to press the ball into the trigger point.",
+      "step_caption_start": "03:32",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Roll the ball up and down over the trigger point by moving against the wall.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "04:19"
+    }
+  ],
+  "video_length": 265
+}

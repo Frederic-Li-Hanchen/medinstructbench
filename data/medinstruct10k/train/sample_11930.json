@@ -1,0 +1,20 @@
+{
+  "sample_id": 11930,
+  "video_id": "WJfNaEYui8Y",
+  "question": "how to correctly apply and hold defibrillator paddles for cardioversion?",
+  "segment_start": "04:55",
+  "segment_end": "05:10",
+  "steps_list": [
+    {
+      "step_caption": "Press and hold the paddles on the chest to allow the machine to read the rhythm before firing.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "05:06"
+    },
+    {
+      "step_caption": "Avoid the mistake of quickly tapping and removing the paddles.",
+      "step_caption_start": "05:06",
+      "step_caption_end": "05:10"
+    }
+  ],
+  "video_length": 407
+}

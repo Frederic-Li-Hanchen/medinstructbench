@@ -1,0 +1,40 @@
+{
+  "sample_id": 55911,
+  "video_id": "62ONh0hzTEI",
+  "question": "how to identify surgical retractors",
+  "segment_start": "13:41",
+  "segment_end": "17:52",
+  "steps_list": [
+    {
+      "step_caption": "Identify an Army Navy retractor",
+      "step_caption_start": "13:41",
+      "step_caption_end": "14:04"
+    },
+    {
+      "step_caption": "Identify an S retractor",
+      "step_caption_start": "14:04",
+      "step_caption_end": "14:44"
+    },
+    {
+      "step_caption": "Identify a Senn retractor",
+      "step_caption_start": "14:44",
+      "step_caption_end": "15:23"
+    },
+    {
+      "step_caption": "Identify Cerebellar and Weitlaner retractors",
+      "step_caption_start": "15:23",
+      "step_caption_end": "16:25"
+    },
+    {
+      "step_caption": "Identify a security clip",
+      "step_caption_start": "16:25",
+      "step_caption_end": "16:46"
+    },
+    {
+      "step_caption": "Identify a towel clip",
+      "step_caption_start": "16:46",
+      "step_caption_end": "17:52"
+    }
+  ],
+  "video_length": 1386
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 54011,
+  "video_id": "R9L6Vlknl20",
+  "question": "how to give a child an insulin injection",
+  "segment_start": "12:45",
+  "segment_end": "14:46",
+  "steps_list": [
+    {
+      "step_caption": "Prime the insulin pen needle to remove air.",
+      "step_caption_start": "12:45",
+      "step_caption_end": "13:04"
+    },
+    {
+      "step_caption": "Set the prescribed dosage of insulin on the pen.",
+      "step_caption_start": "13:04",
+      "step_caption_end": "13:12"
+    },
+    {
+      "step_caption": "Determine the injection site and expose the area.",
+      "step_caption_start": "13:12",
+      "step_caption_end": "13:50"
+    },
+    {
+      "step_caption": "Clean the injection site with an alcohol wipe.",
+      "step_caption_start": "13:50",
+      "step_caption_end": "14:06"
+    },
+    {
+      "step_caption": "Pinch the skin and administer the insulin injection.",
+      "step_caption_start": "14:06",
+      "step_caption_end": "14:27"
+    },
+    {
+      "step_caption": "Remove the needle and wipe the injection site.",
+      "step_caption_start": "14:27",
+      "step_caption_end": "14:46"
+    }
+  ],
+  "video_length": 901
+}

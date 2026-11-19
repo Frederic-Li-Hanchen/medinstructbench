@@ -1,0 +1,25 @@
+{
+  "sample_id": 60724,
+  "video_id": "rj4-e1BC4qU",
+  "question": "how to give chest compressions?",
+  "segment_start": "00:50",
+  "segment_end": "01:48",
+  "steps_list": [
+    {
+      "step_caption": "Place the heel of the hand on the breastbone",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Place the other hand over it and lock the arms",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Push down straight on the victim providing compressions",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:48"
+    }
+  ],
+  "video_length": 190
+}

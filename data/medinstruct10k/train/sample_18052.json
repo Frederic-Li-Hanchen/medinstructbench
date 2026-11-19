@@ -1,0 +1,30 @@
+{
+  "sample_id": 18052,
+  "video_id": "5DTaNWJLVh4",
+  "question": "how to use an automated instrument wash system?",
+  "segment_start": "01:00",
+  "segment_end": "01:42",
+  "steps_list": [
+    {
+      "step_caption": "Place cannulated instruments into ports and non-cannulated instruments freely in trays in the open position",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Push the button on the control panel to begin the fully automated wash sequence",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Allow the wash tank to fill with 120-degree water and enzymatic solution to loosen debris",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Let the instruments soak while solution flows through the interior of the cannulated instruments",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:42"
+    }
+  ],
+  "video_length": 185
+}

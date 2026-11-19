@@ -1,0 +1,27 @@
+{
+  "sample_id": 809,
+  "question": "How one can do a neck rotation exercise that promotes movement in the neck?",
+  "video_id": "ObO3Pjj5IY4",
+  "segment_start": "04:40",
+  "segment_end": "05:30",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Sit with your head squarely over your shoulders and your back straight.",
+      "step_caption_start": "04:40",
+      "step_caption_end": "04:45"
+    },
+    {
+      "step_caption": "Slowly turn your head toward one shoulder until you feel a stretch, and hold it for 30 seconds.",
+      "step_caption_start": "04:45",
+      "step_caption_end": "04:52"
+    },
+    {
+      "step_caption": "Slowly turn your head to the other side and hold the stretch.",
+      "step_caption_start": "04:52",
+      "step_caption_end": "05:30"
+    }
+  ],
+  "video_length": 557
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 46993,
+  "video_id": "IjqXyvPC5pI",
+  "question": "how to brush your teeth when you are low on toothpaste",
+  "segment_start": "05:51",
+  "segment_end": "06:15",
+  "steps_list": [
+    {
+      "step_caption": "Put a little toothpaste on the toothbrush.",
+      "step_caption_start": "05:51",
+      "step_caption_end": "05:57"
+    },
+    {
+      "step_caption": "Dip the toothbrush in water.",
+      "step_caption_start": "05:57",
+      "step_caption_end": "06:01"
+    },
+    {
+      "step_caption": "Brush your teeth thoroughly.",
+      "step_caption_start": "06:01",
+      "step_caption_end": "06:15"
+    }
+  ],
+  "video_length": 502
+}

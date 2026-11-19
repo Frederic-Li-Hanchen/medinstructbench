@@ -1,0 +1,20 @@
+{
+  "sample_id": 11965,
+  "video_id": "emK-4qajeFY",
+  "question": "how to assess the patient's heart rhythm?",
+  "segment_start": "01:09",
+  "segment_end": "01:16",
+  "steps_list": [
+    {
+      "step_caption": "Wait for the automated external defibrillator to automatically assess the patient's heart rhythm.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Stand clear of the patient.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:16"
+    }
+  ],
+  "video_length": 281
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 7087,
+  "video_id": "VbuhUXLrCx8",
+  "question": "how to use a nebulizer?",
+  "segment_start": "02:42",
+  "segment_end": "03:49",
+  "steps_list": [
+    {
+      "step_caption": "Pour the prescribed medication into the nebulizer cup.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Attach the mouthpiece assembly to the nebulizer cup and twist to lock it in place.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:22"
+    },
+    {
+      "step_caption": "Turn on the nebulizer, inhale deeply, hold your breath for five seconds, and gently shake the cup to dislodge any remaining medication.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:49"
+    }
+  ],
+  "video_length": 336
+}

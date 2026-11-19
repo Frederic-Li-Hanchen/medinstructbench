@@ -1,0 +1,25 @@
+{
+  "sample_id": 66518,
+  "video_id": "s5ZPLXdXPBc",
+  "question": "how to use the ipad sp1 aed?",
+  "segment_start": "01:23",
+  "segment_end": "02:08",
+  "steps_list": [
+    {
+      "step_caption": "Pull the edge of the electrode pads through the slot in the bag so the pull tab is visible.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Press the green ON/OFF button to turn on the AED.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Check the green indicator light to ensure proper electrode pad connection, then follow the AED prompts.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:08"
+    }
+  ],
+  "video_length": 515
+}

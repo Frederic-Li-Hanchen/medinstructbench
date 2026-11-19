@@ -1,0 +1,22 @@
+{
+  "sample_id": 1146,
+  "question": "How to do rescue breathing in child?",
+  "video_id": "9BSmQiUZNaE",
+  "segment_start": "01:46",
+  "segment_end": "02:10",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Give one rescue breath with the mask every three seconds, continuing for about two minutes.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Recheck the carotid pulse and breathing after about two minutes of rescue breathing.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:10"
+    }
+  ],
+  "video_length": 145
+}

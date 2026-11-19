@@ -1,0 +1,25 @@
+{
+  "sample_id": 59930,
+  "video_id": "Xptw5wOSLLQ",
+  "question": "how to strap a foot for plantar fasciitis?",
+  "segment_start": "01:45",
+  "segment_end": "02:50",
+  "steps_list": [
+    {
+      "step_caption": "Put a support strip horizontally across the heel pad.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Apply a second strip overlapping the first by 50 percent.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Apply subsequent strips overlapping 50 percent of the prior strip.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:50"
+    }
+  ],
+  "video_length": 170
+}

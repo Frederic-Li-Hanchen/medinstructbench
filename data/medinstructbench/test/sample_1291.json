@@ -1,0 +1,32 @@
+{
+  "sample_id": 1291,
+  "question": "How to prevent silicosis at the workplace?",
+  "video_id": "1FZS8s3KdTA",
+  "segment_start": "01:28",
+  "segment_end": "01:57",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Use engineering controls such as isolation, wetting down, or local exhaust ventilation to mitigate silica dust.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Apply sweeping compound to the dusty floor.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Sweep up the dust, using dust and water controls appropriately.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Wear a properly fitted respirator if dust levels remain too high.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "01:57"
+    }
+  ],
+  "video_length": 134
+}

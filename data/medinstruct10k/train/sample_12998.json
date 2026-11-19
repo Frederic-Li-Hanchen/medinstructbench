@@ -1,0 +1,55 @@
+{
+  "sample_id": 12998,
+  "video_id": "hSv4FOwZ9kQ",
+  "question": "how to insert a new flow care g tube into the stomach?",
+  "segment_start": "01:13",
+  "segment_end": "04:08",
+  "steps_list": [
+    {
+      "step_caption": "Apply skin disinfectant and put on sterile gloves.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Position the patient, check the existing tube size, and place a gauze pad around the stoma.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Deflate the existing balloon, remove the old tube, insert a temporary catheter, and clean the stoma site.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Prepare a new Flocare G-Tube of the same size and check its balloon by inflating and deflating it with sterile water.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Apply a water-soluble lubricant to the new tube tip, remove the temporary catheter, and insert the new G-Tube into the stoma.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:57"
+    },
+    {
+      "step_caption": "Confirm the tube's position by aspirating gastric contents and checking that the pH value is less than 5.5.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:26"
+    },
+    {
+      "step_caption": "Inflate the balloon with the recommended amount of sterile water and pull the tube gently upwards.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Slide the external fixation disc to about 5 mm from the skin and secure the tube at a 90-degree angle.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "03:58"
+    },
+    {
+      "step_caption": "Inject 20 to 40 ml of water through the feeding port to prevent obstruction and record the procedure details.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:08"
+    }
+  ],
+  "video_length": 387
+}

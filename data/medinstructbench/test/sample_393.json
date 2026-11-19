@@ -1,0 +1,37 @@
+{
+  "sample_id": 393,
+  "question": "How can I do a modified version of the yoga pose to relieve a lot of pressure into the lower back?",
+  "video_id": "6IWHZJiTBvw",
+  "segment_start": "03:58",
+  "segment_end": "05:02",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get a sturdy chair without wheels.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:10"
+    },
+    {
+      "step_caption": "Place a pillow over the top of the chair back.",
+      "step_caption_start": "04:10",
+      "step_caption_end": "04:14"
+    },
+    {
+      "step_caption": "Position your hips and pelvis over the pillow on the chair back.",
+      "step_caption_start": "04:14",
+      "step_caption_end": "04:20"
+    },
+    {
+      "step_caption": "Set your feet in a firm, stable stance.",
+      "step_caption_start": "04:20",
+      "step_caption_end": "04:24"
+    },
+    {
+      "step_caption": "Pivot your upper body forward over the chair and reach toward the floor, holding and repeating the stretch until you feel relief.",
+      "step_caption_start": "04:24",
+      "step_caption_end": "05:02"
+    }
+  ],
+  "video_length": 314
+}

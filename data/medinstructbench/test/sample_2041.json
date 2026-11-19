@@ -1,0 +1,37 @@
+{
+  "sample_id": 2041,
+  "question": "How can I do circles up and out for getting strong knees?",
+  "video_id": "MNbwlsqgKLc",
+  "segment_start": "06:46",
+  "segment_end": "08:22",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Holding the table for support, lift one leg and circle it up and around (up and out rather than around and down).",
+      "step_caption_start": "06:46",
+      "step_caption_end": "07:00"
+    },
+    {
+      "step_caption": "Release the support and balance on the standing leg with hands on hips, engaging the abs.",
+      "step_caption_start": "07:00",
+      "step_caption_end": "07:18"
+    },
+    {
+      "step_caption": "While balancing unsupported, resume the up-and-around leg circles.",
+      "step_caption_start": "07:18",
+      "step_caption_end": "07:32"
+    },
+    {
+      "step_caption": "Switch to the other leg, holding the table and shaking out the leg to loosen it before starting.",
+      "step_caption_start": "07:32",
+      "step_caption_end": "07:39"
+    },
+    {
+      "step_caption": "Perform the up-and-around circles with the other leg while balancing on the standing leg, keeping the chest up.",
+      "step_caption_start": "07:39",
+      "step_caption_end": "08:22"
+    }
+  ],
+  "video_length": 1601
+}

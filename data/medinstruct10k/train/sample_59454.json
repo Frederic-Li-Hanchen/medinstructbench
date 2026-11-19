@@ -1,0 +1,20 @@
+{
+  "sample_id": 59454,
+  "video_id": "LeDNl_qBSF4",
+  "question": "how to check the thermometer?",
+  "segment_start": "00:22",
+  "segment_end": "00:35",
+  "steps_list": [
+    {
+      "step_caption": "Look at the thermometer away from the light to see if it needs to be shaken down.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Shake the thermometer down using a flick of the wrist.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:35"
+    }
+  ],
+  "video_length": 96
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 17946,
+  "video_id": "TyraK2yphlw",
+  "question": "how to use a hemostat?",
+  "segment_start": "03:04",
+  "segment_end": "03:23",
+  "steps_list": [
+    {
+      "step_caption": "Hold the hemostat.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:09"
+    },
+    {
+      "step_caption": "Identify the curved tip of the hemostat.",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Clip a small bleeding blood vessel with the hemostat.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:23"
+    }
+  ],
+  "video_length": 530
+}

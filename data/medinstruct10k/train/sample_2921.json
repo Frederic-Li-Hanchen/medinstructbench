@@ -1,0 +1,25 @@
+{
+  "sample_id": 2921,
+  "video_id": "O5F7miluMnY",
+  "question": "how to use a tourniquet?",
+  "segment_start": "01:19",
+  "segment_end": "02:18",
+  "steps_list": [
+    {
+      "step_caption": "Understand the parts of the tourniquet",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Identify the location of the wound",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Place the tourniquet 2 inches above the wound",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:18"
+    }
+  ],
+  "video_length": 364
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 1232,
+  "question": "How to stretch the hamstring leg muscle when you have Osgood Schlatter disease?",
+  "video_id": "pa8Cu6FA7lw",
+  "segment_start": "01:51",
+  "segment_end": "02:15",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Keeping the strap around your foot, lie down on your back to begin the hamstring stretch.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Straighten the strapped leg upward toward the ceiling.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Pull the straight leg toward you with the strap and hold the hamstring stretch for 30 seconds, 3 times.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:15"
+    }
+  ],
+  "video_length": 211
+}

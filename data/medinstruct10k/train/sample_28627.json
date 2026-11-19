@@ -1,0 +1,25 @@
+{
+  "sample_id": 28627,
+  "video_id": "JzNDRVIZLcs",
+  "question": "how to adjust a patient's position on a backboard using the Z-method",
+  "segment_start": "06:37",
+  "segment_end": "07:14",
+  "steps_list": [
+    {
+      "step_caption": "Position hands by grasping the patient's clothing and securing the backboard.",
+      "step_caption_start": "06:37",
+      "step_caption_end": "07:06"
+    },
+    {
+      "step_caption": "Count down to synchronize the team's movement.",
+      "step_caption_start": "07:06",
+      "step_caption_end": "07:09"
+    },
+    {
+      "step_caption": "Slide the patient straight down the backboard.",
+      "step_caption_start": "07:09",
+      "step_caption_end": "07:14"
+    }
+  ],
+  "video_length": 564
+}

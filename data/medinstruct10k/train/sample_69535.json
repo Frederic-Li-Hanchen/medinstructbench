@@ -1,0 +1,30 @@
+{
+  "sample_id": 69535,
+  "video_id": "SCNQIXdnLQQ",
+  "question": "how to get rid of lice in your home?",
+  "segment_start": "00:14",
+  "segment_end": "02:10",
+  "steps_list": [
+    {
+      "step_caption": "Wash and dry items on high heat",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Freeze items in a freezer bag",
+      "step_caption_start": "00:41",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Isolate items in large garbage bags",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Vacuum surfaces in the home",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:10"
+    }
+  ],
+  "video_length": 219
+}

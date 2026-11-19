@@ -1,0 +1,40 @@
+{
+  "sample_id": 9900,
+  "video_id": "KlGAZbTlmDg",
+  "question": "how to make oatmeal baby oil?",
+  "segment_start": "01:34",
+  "segment_end": "04:24",
+  "steps_list": [
+    {
+      "step_caption": "Add oatmeal to the blender.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Add olive oil, baby oil, and lavender oil to the blender.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Blend the mixture.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:20"
+    },
+    {
+      "step_caption": "Add more oats to the blender.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Blend the mixture again.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "Mix the blended mixture in a bowl.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "04:24"
+    }
+  ],
+  "video_length": 537
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 44407,
+  "video_id": "1vpioModrxg",
+  "question": "how to brush teeth with homemade tooth powder?",
+  "segment_start": "13:07",
+  "segment_end": "13:58",
+  "steps_list": [
+    {
+      "step_caption": "Dip a wet toothbrush into the tooth powder.",
+      "step_caption_start": "13:07",
+      "step_caption_end": "13:16"
+    },
+    {
+      "step_caption": "Brush your teeth with the powder.",
+      "step_caption_start": "13:16",
+      "step_caption_end": "13:30"
+    },
+    {
+      "step_caption": "Continue brushing your teeth.",
+      "step_caption_start": "13:30",
+      "step_caption_end": "13:38"
+    },
+    {
+      "step_caption": "Check your teeth after rinsing.",
+      "step_caption_start": "13:38",
+      "step_caption_end": "13:58"
+    }
+  ],
+  "video_length": 856
+}

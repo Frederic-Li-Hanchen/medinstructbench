@@ -1,0 +1,40 @@
+{
+  "sample_id": 51779,
+  "video_id": "9RIHRw2mNFM",
+  "question": "how to wash your hands properly?",
+  "segment_start": "06:55",
+  "segment_end": "07:52",
+  "steps_list": [
+    {
+      "step_caption": "Provide the patient with their call light and water.",
+      "step_caption_start": "06:55",
+      "step_caption_end": "06:59"
+    },
+    {
+      "step_caption": "Open the privacy curtain and move to the sink area.",
+      "step_caption_start": "06:59",
+      "step_caption_end": "07:08"
+    },
+    {
+      "step_caption": "Remove and dispose of your gloves.",
+      "step_caption_start": "07:08",
+      "step_caption_end": "07:23"
+    },
+    {
+      "step_caption": "Turn on the water and wet your hands.",
+      "step_caption_start": "07:23",
+      "step_caption_end": "07:34"
+    },
+    {
+      "step_caption": "Apply soap to your hands.",
+      "step_caption_start": "07:34",
+      "step_caption_end": "07:41"
+    },
+    {
+      "step_caption": "Rub your hands together, interlacing your fingers to wash all surfaces.",
+      "step_caption_start": "07:41",
+      "step_caption_end": "07:52"
+    }
+  ],
+  "video_length": 659
+}

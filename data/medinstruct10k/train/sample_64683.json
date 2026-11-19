@@ -1,0 +1,25 @@
+{
+  "sample_id": 64683,
+  "video_id": "f2x_zdty8Uc",
+  "question": "how to dry a wound with q-tips?",
+  "segment_start": "05:35",
+  "segment_end": "05:57",
+  "steps_list": [
+    {
+      "step_caption": "Take a dry q-tip.",
+      "step_caption_start": "05:35",
+      "step_caption_end": "05:39"
+    },
+    {
+      "step_caption": "Use the q-tip to dry the top part of the wound in a rotating motion.",
+      "step_caption_start": "05:39",
+      "step_caption_end": "05:45"
+    },
+    {
+      "step_caption": "Repeat the step with another q-tip to dry the bottom part of the wound.",
+      "step_caption_start": "05:45",
+      "step_caption_end": "05:57"
+    }
+  ],
+  "video_length": 398
+}

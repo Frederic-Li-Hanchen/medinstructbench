@@ -1,0 +1,30 @@
+{
+  "sample_id": 2988,
+  "video_id": "KwCExykwVGI",
+  "question": "how to apply alginate and hydrogel dressings",
+  "segment_start": "06:55",
+  "segment_end": "07:54",
+  "steps_list": [
+    {
+      "step_caption": "Pack the wound with an alginate dressing and use cotton gauze to fill any remaining empty spaces.",
+      "step_caption_start": "06:55",
+      "step_caption_end": "07:19"
+    },
+    {
+      "step_caption": "Cover the wound with a secondary gauze dressing, tape it to secure, and label the dressing.",
+      "step_caption_start": "07:19",
+      "step_caption_end": "07:27"
+    },
+    {
+      "step_caption": "Prepare the hydrogel and applicators.",
+      "step_caption_start": "07:27",
+      "step_caption_end": "07:39"
+    },
+    {
+      "step_caption": "Gently apply the hydrogel over the surface of the ulcer using a cotton-tipped applicator.",
+      "step_caption_start": "07:39",
+      "step_caption_end": "07:54"
+    }
+  ],
+  "video_length": 508
+}

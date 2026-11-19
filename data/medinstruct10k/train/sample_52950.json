@@ -1,0 +1,30 @@
+{
+  "sample_id": 52950,
+  "video_id": "hDAlxGZge7w",
+  "question": "how to prepare for sleep by performing a nighttime ritual?",
+  "segment_start": "01:40",
+  "segment_end": "02:08",
+  "steps_list": [
+    {
+      "step_caption": "take a hot bath to relax",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "write in a gratitude journal before bed",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "keep your room a no phone zone",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "set an alarm and keep your phone out of your room",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:08"
+    }
+  ],
+  "video_length": 273
+}

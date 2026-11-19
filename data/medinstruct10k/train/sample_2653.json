@@ -1,0 +1,25 @@
+{
+  "sample_id": 2653,
+  "video_id": "ls9qrlMNrE4",
+  "question": "how to put a tourniquet on a leg?",
+  "segment_start": "03:25",
+  "segment_end": "03:43",
+  "steps_list": [
+    {
+      "step_caption": "Note the time the tourniquet was applied on the label.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Extend the strap to form a loop large enough to fit over a leg.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Ensure the strap is properly threaded through the buckle.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:43"
+    }
+  ],
+  "video_length": 222
+}

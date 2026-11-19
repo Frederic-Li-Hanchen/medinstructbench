@@ -1,0 +1,35 @@
+{
+  "sample_id": 27701,
+  "video_id": "-f4zyFhlviU",
+  "question": "how to perform ventilations in an unconscious person?",
+  "segment_start": "03:42",
+  "segment_end": "04:50",
+  "steps_list": [
+    {
+      "step_caption": "Utilize a two-person technique to hold the mask in place, create a tight seal, and open the airway.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Squeeze the bag to deliver two breaths over approximately one second each while watching for chest rise.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "03:57"
+    },
+    {
+      "step_caption": "Deliver 30 chest compressions and readjust your technique if the chest fails to rise during ventilation.",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:08"
+    },
+    {
+      "step_caption": "Insert an oral airway adjunct to help maintain an open and clear airway.",
+      "step_caption_start": "04:08",
+      "step_caption_end": "04:13"
+    },
+    {
+      "step_caption": "Continue CPR at a 30:2 ratio until a defibrillator is attached, and mentally review the DRS ABCD protocol if difficulties persist.",
+      "step_caption_start": "04:13",
+      "step_caption_end": "04:50"
+    }
+  ],
+  "video_length": 300
+}

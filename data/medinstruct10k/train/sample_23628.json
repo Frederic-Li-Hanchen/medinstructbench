@@ -1,0 +1,20 @@
+{
+  "sample_id": 23628,
+  "video_id": "1m_hksZ9uXM",
+  "question": "how to apply an anterior neck splint?",
+  "segment_start": "00:08",
+  "segment_end": "01:14",
+  "steps_list": [
+    {
+      "step_caption": "Place the splint onto the patient's neck and seat the chin into position.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Secure the splint into place using the velcro straps.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:14"
+    }
+  ],
+  "video_length": 75
+}

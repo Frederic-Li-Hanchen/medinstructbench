@@ -1,0 +1,37 @@
+{
+  "sample_id": 1349,
+  "question": "How to strengthen the knee with wall squats and a large yoga ball?",
+  "video_id": "U8HsGT8I0ls",
+  "segment_start": "10:33",
+  "segment_end": "11:59",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Retrieve a large exercise ball.",
+      "step_caption_start": "10:33",
+      "step_caption_end": "10:44"
+    },
+    {
+      "step_caption": "Go to the wall and place the exercise ball between your lower back and the wall.",
+      "step_caption_start": "10:44",
+      "step_caption_end": "10:50"
+    },
+    {
+      "step_caption": "Perform shallow wall squats against the ball, keeping the knee behind the toes.",
+      "step_caption_start": "10:50",
+      "step_caption_end": "11:26"
+    },
+    {
+      "step_caption": "Place a chair beside you to hold on to for support.",
+      "step_caption_start": "11:26",
+      "step_caption_end": "11:38"
+    },
+    {
+      "step_caption": "Resume the shallow wall squats while holding the chair, doing 20 to 30 repetitions with the knees slightly out.",
+      "step_caption_start": "11:38",
+      "step_caption_end": "11:59"
+    }
+  ],
+  "video_length": 734
+}

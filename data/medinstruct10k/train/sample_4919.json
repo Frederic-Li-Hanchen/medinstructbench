@@ -1,0 +1,25 @@
+{
+  "sample_id": 4919,
+  "video_id": "ZISbTH3GGq4",
+  "question": "how to use an autoinjector to administer medication",
+  "segment_start": "01:42",
+  "segment_end": "02:08",
+  "steps_list": [
+    {
+      "step_caption": "Remove the cap.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Press and hold against the injection site.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Push and release button to activate the device.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:08"
+    }
+  ],
+  "video_length": 175
+}

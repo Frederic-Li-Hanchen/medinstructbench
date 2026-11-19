@@ -1,0 +1,20 @@
+{
+  "sample_id": 52545,
+  "video_id": "B-PMMHcDx-Q",
+  "question": "how to do chest compression?",
+  "segment_start": "06:42",
+  "segment_end": "06:55",
+  "steps_list": [
+    {
+      "step_caption": "Place hands on the chest",
+      "step_caption_start": "06:42",
+      "step_caption_end": "06:47"
+    },
+    {
+      "step_caption": "Push hard and fast on the chest",
+      "step_caption_start": "06:47",
+      "step_caption_end": "06:55"
+    }
+  ],
+  "video_length": 882
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 57117,
+  "video_id": "eqs8DSThvIk",
+  "question": "how to use a nebulizer?",
+  "segment_start": "00:00",
+  "segment_end": "02:04",
+  "steps_list": [
+    {
+      "step_caption": "Breathe in and out to use the nebulizer.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Open the medication and pour it into the nebulizer.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Place the cap back on top of the medication.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Turn on the nebulizer and begin the treatment.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "02:04"
+    }
+  ],
+  "video_length": 124
+}

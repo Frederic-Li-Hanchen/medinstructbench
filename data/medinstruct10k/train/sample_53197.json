@@ -1,0 +1,25 @@
+{
+  "sample_id": 53197,
+  "video_id": "r-9OxwOQX9c",
+  "question": "how to walk with crutches?",
+  "segment_start": "05:43",
+  "segment_end": "05:58",
+  "steps_list": [
+    {
+      "step_caption": "Bring the crutches forward, lock your elbows, and stay tall.",
+      "step_caption_start": "05:43",
+      "step_caption_end": "05:47"
+    },
+    {
+      "step_caption": "Step through with your good foot.",
+      "step_caption_start": "05:47",
+      "step_caption_end": "05:49"
+    },
+    {
+      "step_caption": "Repeat the sequence by stepping with the crutches, the sore foot, and then the good foot.",
+      "step_caption_start": "05:49",
+      "step_caption_end": "05:58"
+    }
+  ],
+  "video_length": 730
+}

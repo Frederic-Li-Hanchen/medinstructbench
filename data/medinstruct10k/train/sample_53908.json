@@ -1,0 +1,25 @@
+{
+  "sample_id": 53908,
+  "video_id": "8chygF25zu0",
+  "question": "how to treat a skin nodule with chamomile and lavender oil compress",
+  "segment_start": "00:42",
+  "segment_end": "01:44",
+  "steps_list": [
+    {
+      "step_caption": "Add chamomile and lavender oil into hot water.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Dip cotton pad in water and squeeze out the excess.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Apply the hot compress to the affected area.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 115
+}

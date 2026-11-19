@@ -1,0 +1,20 @@
+{
+  "sample_id": 57325,
+  "video_id": "pem8G1ZoDEQ",
+  "question": "how to identify if you have a sinus headache?",
+  "segment_start": "01:09",
+  "segment_end": "01:58",
+  "steps_list": [
+    {
+      "step_caption": "Look for other symptoms of a sinus infection.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Feel for pressure in the frontal or maxillary sinus areas.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:58"
+    }
+  ],
+  "video_length": 148
+}

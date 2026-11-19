@@ -1,0 +1,25 @@
+{
+  "sample_id": 53503,
+  "video_id": "0aV9NS0ogiM",
+  "question": "how to give chest compressions to a child?",
+  "segment_start": "01:50",
+  "segment_end": "02:54",
+  "steps_list": [
+    {
+      "step_caption": "Lean over the child with your arm straight, press down vertically one-third of the chest depth, and release the pressure.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Give 30 chest compressions at a rate of 100 to 120 beats per minute.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Open the airway, give two rescue breaths, and continue to alternate until help arrives.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:54"
+    }
+  ],
+  "video_length": 262
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 16125,
+  "video_id": "KKXDX_PLAbY",
+  "question": "how to perform the Adam's forward bend test for scoliosis screening",
+  "segment_start": "01:05",
+  "segment_end": "01:17",
+  "steps_list": [
+    {
+      "step_caption": "Have the patient stand facing away from you.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Instruct the patient to put their hands together.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Ask the patient to bend forward and round their back.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:17"
+    }
+  ],
+  "video_length": 173
+}

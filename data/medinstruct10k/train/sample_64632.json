@@ -1,0 +1,30 @@
+{
+  "sample_id": 64632,
+  "video_id": "s6J-EAeks9E",
+  "question": "how to perform ear irrigation to remove earwax using a pressurized spray bottle",
+  "segment_start": "00:27",
+  "segment_end": "02:42",
+  "steps_list": [
+    {
+      "step_caption": "Fill the spray bottle with water and position a basin under the ear.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Insert the tip of the spray bottle into the ear and begin spraying water.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Continue spraying until the earwax is flushed out into the basin.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Use an otoscope to examine the ear canal and confirm the earwax has been removed.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "02:42"
+    }
+  ],
+  "video_length": 174
+}

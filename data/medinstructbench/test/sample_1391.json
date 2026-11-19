@@ -1,0 +1,32 @@
+{
+  "sample_id": 1391,
+  "question": "How to perform anterior drawer technique to diagnose sports-related injuries? ",
+  "video_id": "NpW7rSF1PXs",
+  "segment_start": "07:55",
+  "segment_end": "08:40",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit on the patient's foot to stabilize the flexed knee.",
+      "step_caption_start": "07:55",
+      "step_caption_end": "08:00"
+    },
+    {
+      "step_caption": "Grasp the proximal tibia with both hands and pull it anteriorly to check for increased laxity compared with the uninjured side.",
+      "step_caption_start": "08:00",
+      "step_caption_end": "08:24"
+    },
+    {
+      "step_caption": "Perform the Lachman maneuver by translating the tibia anteriorly relative to the femur.",
+      "step_caption_start": "08:24",
+      "step_caption_end": "08:33"
+    },
+    {
+      "step_caption": "Repeat the Lachman maneuver on the other knee to compare for asymmetry.",
+      "step_caption_start": "08:33",
+      "step_caption_end": "08:40"
+    }
+  ],
+  "video_length": 616
+}

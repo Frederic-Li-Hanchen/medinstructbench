@@ -1,0 +1,47 @@
+{
+  "sample_id": 11,
+  "question": "How to do a hamstring curl to prevent ACL injuries?",
+  "video_id": "xWBSf4BfKRk",
+  "segment_start": "02:32",
+  "segment_end": "03:02",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back with both heels resting on the physio ball to start the double-leg hamstring curl.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Bridge by tightening the glutes and extending at the hips.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Curl the ball in towards the body, then extend back out with controlled deceleration.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:49"
+    },
+    {
+      "step_caption": "For the single-leg hamstring curl, lift one leg off the ball.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Bridge the hips up while keeping one heel on the ball.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Curl the ball in towards the body with one leg, then extend back out with control.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Apply light pressure to the outside of the hip to keep the leg aligned.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:02"
+    }
+  ],
+  "video_length": 243
+}

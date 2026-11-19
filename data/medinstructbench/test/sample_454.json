@@ -1,0 +1,22 @@
+{
+  "sample_id": 454,
+  "question": "How to perform chin retractions to treat cervical radiculopathy or pinched nerves near the neck?",
+  "video_id": "gZUNcfcdHW4",
+  "segment_start": "03:17",
+  "segment_end": "04:10",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Retract the chin straight back while seated.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Tilt the head up and down into extension while keeping the chin retracted, about five times, for two sets.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "04:10"
+    }
+  ],
+  "video_length": 268
+}

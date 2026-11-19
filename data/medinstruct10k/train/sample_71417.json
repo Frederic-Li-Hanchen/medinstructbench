@@ -1,0 +1,30 @@
+{
+  "sample_id": 71417,
+  "video_id": "op_E0cocZ3g",
+  "question": "how to use a nebulizer",
+  "segment_start": "04:20",
+  "segment_end": "06:01",
+  "steps_list": [
+    {
+      "step_caption": "Put the medicine in the nebulizer cup",
+      "step_caption_start": "04:20",
+      "step_caption_end": "04:50"
+    },
+    {
+      "step_caption": "Assemble the nebulizer parts",
+      "step_caption_start": "04:50",
+      "step_caption_end": "05:11"
+    },
+    {
+      "step_caption": "Turn on the nebulizer machine",
+      "step_caption_start": "05:11",
+      "step_caption_end": "05:23"
+    },
+    {
+      "step_caption": "Keep the mouthpiece in your mouth and breathe in until the steam stops",
+      "step_caption_start": "05:23",
+      "step_caption_end": "06:01"
+    }
+  ],
+  "video_length": 663
+}

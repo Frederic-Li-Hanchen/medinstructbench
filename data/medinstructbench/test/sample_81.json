@@ -1,0 +1,22 @@
+{
+  "sample_id": 81,
+  "question": "How to treat cervical disc herniations with chin tucks?",
+  "video_id": "0SLairHEutE",
+  "segment_start": "02:25",
+  "segment_end": "03:08",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit upright in the chair with good posture.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Perform chin tucks by drawing the head straight back without tilting the chin up or down.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "03:08"
+    }
+  ],
+  "video_length": 716
+}

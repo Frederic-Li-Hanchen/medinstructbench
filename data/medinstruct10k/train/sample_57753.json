@@ -1,0 +1,35 @@
+{
+  "sample_id": 57753,
+  "video_id": "Uc-PQ3iAq4I",
+  "question": "how to apply tape to the foot for pain relief?",
+  "segment_start": "00:24",
+  "segment_end": "02:16",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient's feet over the edge of the table and introduce the Leukotape to be used.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Apply the first anchor strip of tape around the edge of the foot, pulling from medial to lateral.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Apply a second cross strip of tape below the first one, continuing to pull from medial to lateral.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Continue applying cross strips until reaching the heel, and add a final anchor strip around the edge to secure the tape.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Have the patient stand up and walk to ensure the tape is comfortable and provides relief.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:16"
+    }
+  ],
+  "video_length": 142
+}

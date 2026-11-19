@@ -1,0 +1,30 @@
+{
+  "sample_id": 25982,
+  "video_id": "nKffM1HqJ08",
+  "question": "how to adjust the height of the crutches?",
+  "segment_start": "00:22",
+  "segment_end": "02:00",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the height of the crutches using the push button at the bottom.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Adjust the handgrip height using the wing nut and bolt at the top of the crutches.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Place the crutches under your arms, leaving a three to four-finger space between your armpit and the top of the crutches.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Check the handle adjustment to ensure there is a mild bend in your elbows.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:00"
+    }
+  ],
+  "video_length": 156
+}

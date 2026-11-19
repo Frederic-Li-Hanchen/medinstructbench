@@ -1,0 +1,67 @@
+{
+  "sample_id": 2253,
+  "question": "How to spot yourself for skin cancer?",
+  "video_id": "9MwSGt-ggQE",
+  "segment_start": "00:09",
+  "segment_end": "01:18",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Examine your face using a bright light.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Inspect your scalp thoroughly using a comb and mirror.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Check your hands carefully.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Examine the front and back of your wrists and forearms.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Standing in front of a full-length mirror, scan all sides of your upper arms from the elbows, including the underarms.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Examine your neck, chest, and torso.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "With your back to the full-length mirror, use a handheld mirror to inspect the back of your neck, shoulders, and upper back.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Using both mirrors, scan your lower back, buttocks, and the backs of both legs.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Sit down on a stool.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Check the front and sides of both legs, ankles, tops of your feet, and toes.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Examine the soles of your feet and heels.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:18"
+    }
+  ],
+  "video_length": 86
+}

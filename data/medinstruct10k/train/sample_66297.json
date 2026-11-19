@@ -1,0 +1,30 @@
+{
+  "sample_id": 66297,
+  "video_id": "IraCzM84Qd8",
+  "question": "how to measure cervical rotation with a goniometer",
+  "segment_start": "03:34",
+  "segment_end": "04:16",
+  "steps_list": [
+    {
+      "step_caption": "Align the fulcrum and stationary arm of the goniometer.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Have the patient rotate their head to the right and record the measurement.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Reposition the stationary arm for the left side measurement.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "03:59"
+    },
+    {
+      "step_caption": "Have the patient rotate their head to the left and record the measurement.",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:16"
+    }
+  ],
+  "video_length": 254
+}

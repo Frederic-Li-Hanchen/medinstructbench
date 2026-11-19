@@ -1,0 +1,25 @@
+{
+  "sample_id": 12007,
+  "video_id": "GDuhatOr3go",
+  "question": "how to synchronize a medical monitor/defibrillator with the QRS rhythm?",
+  "segment_start": "01:30",
+  "segment_end": "01:43",
+  "steps_list": [
+    {
+      "step_caption": "Press the sync button on the defibrillator.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Verify synchronization by locating the white marks above the QRS waves and checking for a flashing sync indicator.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Confirm synchronization with the QRS rhythm before proceeding to charge and shock.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:43"
+    }
+  ],
+  "video_length": 250
+}

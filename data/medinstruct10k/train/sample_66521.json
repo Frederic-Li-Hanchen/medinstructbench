@@ -1,0 +1,30 @@
+{
+  "sample_id": 66521,
+  "video_id": "6IA0xzoc-fo",
+  "question": "how to inject a medication into the abdomen?",
+  "segment_start": "00:33",
+  "segment_end": "01:44",
+  "steps_list": [
+    {
+      "step_caption": "Clean the injection site on your abdomen with an alcohol wipe.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Pinch the skin on the abdomen, insert the needle, and push the plunger to inject the medication.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Withdraw the needle and discard it into a sharps container.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Apply pressure to the injection site with a tissue without rubbing.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 128
+}

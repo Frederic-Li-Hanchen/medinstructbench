@@ -1,0 +1,32 @@
+{
+  "sample_id": 2289,
+  "question": "How to correct your posture with wall angels?",
+  "video_id": "5R54QoUbbow",
+  "segment_start": "08:48",
+  "segment_end": "10:45",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand with your back to the wall and your feet about six inches away from it.",
+      "step_caption_start": "08:48",
+      "step_caption_end": "09:29"
+    },
+    {
+      "step_caption": "Press your hips, shoulder blades, and the back of your head against the wall.",
+      "step_caption_start": "09:29",
+      "step_caption_end": "09:43"
+    },
+    {
+      "step_caption": "Externally rotate your shoulders to bring your knuckles back to the wall.",
+      "step_caption_start": "09:43",
+      "step_caption_end": "10:08"
+    },
+    {
+      "step_caption": "Slide your arms up the wall overhead until your hands touch, then slowly lower them, repeating for 1 to 2 minutes.",
+      "step_caption_start": "10:08",
+      "step_caption_end": "10:45"
+    }
+  ],
+  "video_length": 800
+}

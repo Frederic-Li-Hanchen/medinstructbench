@@ -1,0 +1,32 @@
+{
+  "sample_id": 1833,
+  "question": "How to use ear drops properly?",
+  "video_id": "vm66HB8Be-Y",
+  "segment_start": "00:25",
+  "segment_end": "00:59",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lean the head over so the affected ear points straight up.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Gently pull the ear toward the top and back of the head to straighten the ear canal.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Squeeze the correct number of drops into the ear canal.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Pump the tragal cartilage to push the drops deep into the ear canal.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:59"
+    }
+  ],
+  "video_length": 181
+}

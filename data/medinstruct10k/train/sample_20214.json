@@ -1,0 +1,25 @@
+{
+  "sample_id": 20214,
+  "video_id": "fkZA-C0hj6E",
+  "question": "how to treat an infant who is choking?",
+  "segment_start": "00:19",
+  "segment_end": "01:24",
+  "steps_list": [
+    {
+      "step_caption": "Hold the infant face down, supporting the head and neck, and give up to 5 back slaps",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Turn the infant face up, keeping the head supported, and perform up to 5 chest thrusts",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "If the infant becomes unresponsive, lay them on a flat surface, call 911, and begin CPR",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:24"
+    }
+  ],
+  "video_length": 178
+}

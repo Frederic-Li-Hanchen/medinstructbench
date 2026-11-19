@@ -1,0 +1,22 @@
+{
+  "sample_id": 2237,
+  "question": "How should i stretch my calf muscles to prevent leg pains?",
+  "video_id": "Kd9tltpAz7Q",
+  "segment_start": "01:40",
+  "segment_end": "02:20",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Place the TheraBand around the forefoot while sitting with the leg straight for the calf muscle stretch.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Pull the TheraBand toward yourself, hold for 20\u201330 seconds, then relax, and repeat three times.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:20"
+    }
+  ],
+  "video_length": 238
+}

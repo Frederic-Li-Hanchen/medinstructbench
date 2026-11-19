@@ -1,0 +1,22 @@
+{
+  "sample_id": 642,
+  "question": "How to do chin tucks?",
+  "video_id": "nWNf6Khc9go",
+  "segment_start": "03:41",
+  "segment_end": "04:09",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Roll up a soft towel and place it under your neck while lying on your back.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "03:47"
+    },
+    {
+      "step_caption": "Tuck your chin by pushing it and the neck muscles straight down into the towel, hold for 3-5 seconds, then release.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "04:09"
+    }
+  ],
+  "video_length": 280
+}

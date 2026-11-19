@@ -1,0 +1,27 @@
+{
+  "sample_id": 1233,
+  "question": "How to perform straight leg raises to strengthen the leg with Osgood Schlatter disease?",
+  "video_id": "pa8Cu6FA7lw",
+  "segment_start": "02:15",
+  "segment_end": "02:46",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back with the uninvolved knee bent to prepare for a straight leg raise.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Pull your toes toward you to lock out the knee of the working leg.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Keeping the leg straight, slowly raise it to the height of the bent knee and lower it with control.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:46"
+    }
+  ],
+  "video_length": 211
+}

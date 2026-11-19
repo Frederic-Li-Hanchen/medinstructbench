@@ -1,0 +1,25 @@
+{
+  "sample_id": 14063,
+  "video_id": "mw-qaDnBgxo",
+  "question": "how to pad an injured eye?",
+  "segment_start": "02:22",
+  "segment_end": "04:40",
+  "steps_list": [
+    {
+      "step_caption": "Roll the gauze loosely and fold it in half to make a donut.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "03:47"
+    },
+    {
+      "step_caption": "Place the donut over the injured eye.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Wrap the remaining gauze around the head to cover both eyes.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "04:40"
+    }
+  ],
+  "video_length": 446
+}

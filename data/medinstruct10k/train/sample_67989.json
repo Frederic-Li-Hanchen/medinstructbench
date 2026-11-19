@@ -1,0 +1,30 @@
+{
+  "sample_id": 67989,
+  "video_id": "EEhYREkE_9I",
+  "question": "how to perform ventilations in an unconscious person?",
+  "segment_start": "05:39",
+  "segment_end": "06:56",
+  "steps_list": [
+    {
+      "step_caption": "Have one person hold the mask and the second deliver two breaths.",
+      "step_caption_start": "05:39",
+      "step_caption_end": "05:58"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions if the chest does not rise.",
+      "step_caption_start": "05:58",
+      "step_caption_end": "06:09"
+    },
+    {
+      "step_caption": "Place an airway adjunct to help with the airway.",
+      "step_caption_start": "06:09",
+      "step_caption_end": "06:14"
+    },
+    {
+      "step_caption": "Continue CPR until a defibrillator is attached.",
+      "step_caption_start": "06:14",
+      "step_caption_end": "06:56"
+    }
+  ],
+  "video_length": 475
+}

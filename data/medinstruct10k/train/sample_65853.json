@@ -1,0 +1,25 @@
+{
+  "sample_id": 65853,
+  "video_id": "DXHM_zDjd1A",
+  "question": "how to prepare for the spinal needle aspiration?",
+  "segment_start": "03:27",
+  "segment_end": "04:47",
+  "steps_list": [
+    {
+      "step_caption": "Palpate and mark the L4 spot, wipe the spot clean, and place a drape over.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:54"
+    },
+    {
+      "step_caption": "Inject an anesthetic around the area where the spinal needle will be inserted.",
+      "step_caption_start": "03:54",
+      "step_caption_end": "04:11"
+    },
+    {
+      "step_caption": "Take two pieces of tubing and connect them, then connect a three-way stopcock to the end to attach to the spinal needle.",
+      "step_caption_start": "04:11",
+      "step_caption_end": "04:47"
+    }
+  ],
+  "video_length": 607
+}

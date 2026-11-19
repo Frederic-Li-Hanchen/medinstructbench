@@ -1,0 +1,25 @@
+{
+  "sample_id": 65348,
+  "video_id": "EjfxRt2PKCc",
+  "question": "how to remove an insect from the ear",
+  "segment_start": "00:56",
+  "segment_end": "02:56",
+  "steps_list": [
+    {
+      "step_caption": "Pour a teaspoon of water into your ear.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Keep your head tilted sideways for a few minutes.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Tip your head to the opposite side to let the water out.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:56"
+    }
+  ],
+  "video_length": 175
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 567,
+  "question": "How to lean against a wall to treat a pinched nerve or neck pain?",
+  "video_id": "i3Pvv1FbD7o",
+  "segment_start": "06:02",
+  "segment_end": "07:02",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand with your buttocks, shoulders, and back of the head against the wall, with shoulders back and a slight chin tuck.",
+      "step_caption_start": "06:02",
+      "step_caption_end": "06:13"
+    },
+    {
+      "step_caption": "Perform wall angels by sliding your arms up and down the wall, keeping them against it, for one to two minutes.",
+      "step_caption_start": "06:13",
+      "step_caption_end": "06:52"
+    },
+    {
+      "step_caption": "Grasp the overhead wall straps and lean your back against the wall as a postural exercise.",
+      "step_caption_start": "06:52",
+      "step_caption_end": "07:02"
+    }
+  ],
+  "video_length": 798
+}

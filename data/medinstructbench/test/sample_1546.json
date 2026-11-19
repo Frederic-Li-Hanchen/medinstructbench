@@ -1,0 +1,42 @@
+{
+  "sample_id": 1546,
+  "question": "How to lie on your back in bed when you have a spinal cord injury?",
+  "video_id": "mRiJqtOYegI",
+  "segment_start": "01:03",
+  "segment_end": "01:59",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Position the head of the bed as flat as you can tolerate while lying supine.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Use the minimum number of pillows under your head.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Place pillows under the arms to elevate them off the bed if the arms or hands are swollen.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Keep the legs straight with the knees flat when the head of the bed is elevated.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Place a pillow under the ankles to lift the heels off the bed.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "To elevate the legs, place one pillow lengthwise under each leg, not crosswise under the knees.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "01:59"
+    }
+  ],
+  "video_length": 390
+}

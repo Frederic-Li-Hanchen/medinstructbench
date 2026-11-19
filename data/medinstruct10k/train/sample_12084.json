@@ -1,0 +1,25 @@
+{
+  "sample_id": 12084,
+  "video_id": "7LRP1zbsdO0",
+  "question": "how to place a shock pad on the victim?",
+  "segment_start": "10:35",
+  "segment_end": "10:59",
+  "steps_list": [
+    {
+      "step_caption": "Peel the shock pad from its backing.",
+      "step_caption_start": "10:35",
+      "step_caption_end": "10:42"
+    },
+    {
+      "step_caption": "Inspect the victim's chest for any implanted medical devices.",
+      "step_caption_start": "10:42",
+      "step_caption_end": "10:49"
+    },
+    {
+      "step_caption": "Position the shock pad centered on the breastplate at the nipple line.",
+      "step_caption_start": "10:49",
+      "step_caption_end": "10:59"
+    }
+  ],
+  "video_length": 805
+}

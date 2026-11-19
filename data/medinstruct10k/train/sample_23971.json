@@ -1,0 +1,35 @@
+{
+  "sample_id": 23971,
+  "video_id": "6v_sSbIVlZ0",
+  "question": "how to clean the top of an insulin pen?",
+  "segment_start": "00:32",
+  "segment_end": "01:21",
+  "steps_list": [
+    {
+      "step_caption": "Verify the patient information, insulin type, and expiration date on the pen.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Remove the cap from the insulin pen.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Locate the rubber stopper on the top of the insulin pen.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Scrub the rubber stopper with an alcohol prep pad to clean it.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Remove the paper tab and screw a new needle onto the pen.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:21"
+    }
+  ],
+  "video_length": 275
+}

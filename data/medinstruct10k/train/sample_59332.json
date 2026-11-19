@@ -1,0 +1,30 @@
+{
+  "sample_id": 59332,
+  "video_id": "vlCFhibUi_4",
+  "question": "how to apply tape to the wrist?",
+  "segment_start": "01:05",
+  "segment_end": "02:19",
+  "steps_list": [
+    {
+      "step_caption": "Tear the paper backing in the middle of a piece of tape and peel it back.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Place the tape on the back of the wrist with 80 percent stretch.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Apply the ends of the tape with zero stretch.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Prepare a second piece of tape and apply it to the wrist with 80 percent stretch.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:19"
+    }
+  ],
+  "video_length": 291
+}

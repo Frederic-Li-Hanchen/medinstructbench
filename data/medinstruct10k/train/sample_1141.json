@@ -1,0 +1,40 @@
+{
+  "sample_id": 1141,
+  "video_id": "Mz6Dhqzv6f4",
+  "question": "how to measure manual blood pressure?",
+  "segment_start": "00:16",
+  "segment_end": "02:03",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the blood pressure cuff around the patient's arm.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Locate the patient's pulse.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Put on the stethoscope and place it over the pulse.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Pump the blood pressure cuff up to 180.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Slowly release the valve and listen for the pulse.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "State the blood pressure reading.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "02:03"
+    }
+  ],
+  "video_length": 124
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 71419,
+  "video_id": "rP7kJFG5Uvk",
+  "question": "how to treat a cold?",
+  "segment_start": "00:23",
+  "segment_end": "01:14",
+  "steps_list": [
+    {
+      "step_caption": "Use a decongestant spray or a decongestant tablet.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Use over-the-counter mucus thinner.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Close one nostril and blow gently through the other side.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Eat chicken soup.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Drink a cup of tea or place a warm washcloth on your cheeks.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Call your doctor if your symptoms have not improved after two weeks.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:14"
+    }
+  ],
+  "video_length": 87
+}

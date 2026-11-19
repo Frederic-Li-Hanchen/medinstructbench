@@ -1,0 +1,45 @@
+{
+  "sample_id": 60367,
+  "video_id": "DSrw9abKVj4",
+  "question": "how to use a mat tornike?",
+  "segment_start": "00:21",
+  "segment_end": "03:15",
+  "steps_list": [
+    {
+      "step_caption": "Familiarize yourself with the MAT tourniquet components",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Slide the tourniquet over the arm",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Pull the tail of the strap to tighten the tourniquet",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Lift the winder and turn it to apply pressure",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Bend the tab over and write down the application time",
+      "step_caption_start": "01:31",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Press the release button to remove the tourniquet",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Reset the tourniquet by pushing the release button and pulling the strings",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:15"
+    }
+  ],
+  "video_length": 201
+}

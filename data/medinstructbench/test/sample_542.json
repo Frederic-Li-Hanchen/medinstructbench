@@ -1,0 +1,22 @@
+{
+  "sample_id": 542,
+  "question": "How to perform resisted sidelying hip abductions to strengthen the hip abductor muscles?",
+  "video_id": "zzoRfu1gzC0",
+  "segment_start": "05:04",
+  "segment_end": "05:30",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place a mini resistance band around both knees.",
+      "step_caption_start": "05:04",
+      "step_caption_end": "05:14"
+    },
+    {
+      "step_caption": "Lying on your side, raise the top leg toward the ceiling against the band's resistance, then lower it, for 3 sets of 15-20 reps.",
+      "step_caption_start": "05:14",
+      "step_caption_end": "05:30"
+    }
+  ],
+  "video_length": 464
+}

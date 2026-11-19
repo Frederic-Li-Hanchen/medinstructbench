@@ -1,0 +1,25 @@
+{
+  "sample_id": 16877,
+  "video_id": "Mx9AtQZpKZc",
+  "question": "how to prepare a vinegar and water solution in a reservoir",
+  "segment_start": "01:08",
+  "segment_end": "01:44",
+  "steps_list": [
+    {
+      "step_caption": "Uncap the vinegar bottle.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Pour the vinegar into the reservoir.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Fill a cup with water and pour it into the reservoir to mix with the vinegar.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 232
+}

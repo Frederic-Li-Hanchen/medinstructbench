@@ -1,0 +1,60 @@
+{
+  "sample_id": 8652,
+  "video_id": "OrQ9nr9lQzY",
+  "question": "how to insert and remove the contact lenses?",
+  "segment_start": "01:01",
+  "segment_end": "03:57",
+  "steps_list": [
+    {
+      "step_caption": "Take out the contact lens from its case.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Rinse the contact lens in the solution.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Examine the contact lens.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Make sure the lens is right side out.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Apply the contact lens in your eye.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Check the position of the contact lens.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Wash your hands thoroughly and dry them.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Remove the contact lens from your eye.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Clean the contact lens with the solution.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Place the freshly cleaned lens into the lens case.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "03:57"
+    }
+  ],
+  "video_length": 256
+}

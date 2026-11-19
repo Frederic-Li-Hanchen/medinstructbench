@@ -1,0 +1,25 @@
+{
+  "sample_id": 48439,
+  "video_id": "Sop5PDeZGHk",
+  "question": "how to perform the toy soldier test?",
+  "segment_start": "00:48",
+  "segment_end": "02:52",
+  "steps_list": [
+    {
+      "step_caption": "Stand straight with your feet together.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Cup your tester's fist and have them push straight down your right leg.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Hold an item, get back in position, and have your tester push straight down your leg again.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:52"
+    }
+  ],
+  "video_length": 330
+}

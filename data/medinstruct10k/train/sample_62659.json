@@ -1,0 +1,35 @@
+{
+  "sample_id": 62659,
+  "video_id": "iWC4oz0ONU0",
+  "question": "how to choose the right crutches for you?",
+  "segment_start": "00:00",
+  "segment_end": "01:28",
+  "steps_list": [
+    {
+      "step_caption": "Identify the parts of a standard axillary crutch.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Determine if the crutches are too high for you.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Check if the crutches are too low for you.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Determine if the handgrip of the crutches is too high for you.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Check if the handgrip of the crutches is too low for you.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:28"
+    }
+  ],
+  "video_length": 215
+}

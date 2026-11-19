@@ -1,0 +1,20 @@
+{
+  "sample_id": 70812,
+  "video_id": "Cx98XUFwhVE",
+  "question": "how to treat a burn?",
+  "segment_start": "01:31",
+  "segment_end": "01:50",
+  "steps_list": [
+    {
+      "step_caption": "Cool the burn under running water for as long as possible.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Keep the person warm and look out for signs of shock.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:50"
+    }
+  ],
+  "video_length": 256
+}

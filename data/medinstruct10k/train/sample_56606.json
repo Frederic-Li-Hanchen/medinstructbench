@@ -1,0 +1,25 @@
+{
+  "sample_id": 56606,
+  "video_id": "I9ZckJrqk34",
+  "question": "how to treat a burn with water?",
+  "segment_start": "02:29",
+  "segment_end": "02:53",
+  "steps_list": [
+    {
+      "step_caption": "Submerge the burn in cool water.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Cover the burn with a cool cloth if it cannot be put in water.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Cover the area with a dry sterile dressing.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "02:53"
+    }
+  ],
+  "video_length": 185
+}

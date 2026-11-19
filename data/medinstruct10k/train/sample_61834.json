@@ -1,0 +1,40 @@
+{
+  "sample_id": 61834,
+  "video_id": "4wmhav6useM",
+  "question": "how to make mint oil using sunflower oil?",
+  "segment_start": "01:50",
+  "segment_end": "06:53",
+  "steps_list": [
+    {
+      "step_caption": "Pour sunflower oil into a jar filled with mint.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Put the lid on the jar and shake it.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Place mint in a pan and pour sunflower oil over it.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "04:20"
+    },
+    {
+      "step_caption": "Simmer on low heat for two hours.",
+      "step_caption_start": "04:20",
+      "step_caption_end": "04:54"
+    },
+    {
+      "step_caption": "Strain the mint oil through a sieve.",
+      "step_caption_start": "04:54",
+      "step_caption_end": "05:59"
+    },
+    {
+      "step_caption": "Pour the strained oil into a jar.",
+      "step_caption_start": "05:59",
+      "step_caption_end": "06:53"
+    }
+  ],
+  "video_length": 417
+}

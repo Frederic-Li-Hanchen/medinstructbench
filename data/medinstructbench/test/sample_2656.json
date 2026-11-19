@@ -1,0 +1,32 @@
+{
+  "sample_id": 2656,
+  "question": "How to stretch the upper shoulder to treat cervical herniated discs?",
+  "video_id": "IOKNxhzJ1Tg",
+  "segment_start": "04:47",
+  "segment_end": "06:00",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit on the hand of the side to be stretched to keep that shoulder down in preparation for the upper trapezius stretch.",
+      "step_caption_start": "04:47",
+      "step_caption_end": "05:24"
+    },
+    {
+      "step_caption": "Use the other hand to gently pull the head toward the opposite shoulder, keeping the stretched shoulder down, and hold for 30 seconds.",
+      "step_caption_start": "05:24",
+      "step_caption_end": "05:48"
+    },
+    {
+      "step_caption": "Switch sides by sitting on the other hand to keep the opposite shoulder down.",
+      "step_caption_start": "05:48",
+      "step_caption_end": "05:50"
+    },
+    {
+      "step_caption": "Gently pull the head toward the other shoulder to stretch the opposite upper trapezius, alternating sides for three repetitions each.",
+      "step_caption_start": "05:50",
+      "step_caption_end": "06:00"
+    }
+  ],
+  "video_length": 698
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 54997,
+  "video_id": "TOYd8gRrZkM",
+  "question": "how to use an automated external defibrillator (AED) and manage a patient who regains consciousness?",
+  "segment_start": "05:15",
+  "segment_end": "06:04",
+  "steps_list": [
+    {
+      "step_caption": "Continue performing CPR until the AED begins to analyze again.",
+      "step_caption_start": "05:15",
+      "step_caption_end": "05:39"
+    },
+    {
+      "step_caption": "Place the patient in the recovery position if they regain consciousness.",
+      "step_caption_start": "05:39",
+      "step_caption_end": "06:04"
+    }
+  ],
+  "video_length": 409
+}

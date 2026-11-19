@@ -1,0 +1,70 @@
+{
+  "sample_id": 24367,
+  "video_id": "UZNwhN2ZQI4",
+  "question": "how to perform a female urinary catheterization",
+  "segment_start": "04:19",
+  "segment_end": "09:20",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the catheter kit.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:55"
+    },
+    {
+      "step_caption": "Place the drape under the patient.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "05:29"
+    },
+    {
+      "step_caption": "Place the sterile kit on the bed.",
+      "step_caption_start": "05:29",
+      "step_caption_end": "05:53"
+    },
+    {
+      "step_caption": "Expose the meatus.",
+      "step_caption_start": "05:53",
+      "step_caption_end": "06:12"
+    },
+    {
+      "step_caption": "Clean the perineal area.",
+      "step_caption_start": "06:12",
+      "step_caption_end": "06:49"
+    },
+    {
+      "step_caption": "Insert the catheter into the urethra.",
+      "step_caption_start": "06:49",
+      "step_caption_end": "07:39"
+    },
+    {
+      "step_caption": "Inflate the catheter balloon.",
+      "step_caption_start": "07:39",
+      "step_caption_end": "08:11"
+    },
+    {
+      "step_caption": "Secure the catheter bag.",
+      "step_caption_start": "08:11",
+      "step_caption_end": "08:21"
+    },
+    {
+      "step_caption": "Clean the perineal area.",
+      "step_caption_start": "08:21",
+      "step_caption_end": "08:41"
+    },
+    {
+      "step_caption": "Remove the gloves.",
+      "step_caption_start": "08:41",
+      "step_caption_end": "08:59"
+    },
+    {
+      "step_caption": "Secure the catheter.",
+      "step_caption_start": "08:59",
+      "step_caption_end": "09:09"
+    },
+    {
+      "step_caption": "Make the patient comfortable.",
+      "step_caption_start": "09:09",
+      "step_caption_end": "09:20"
+    }
+  ],
+  "video_length": 598
+}

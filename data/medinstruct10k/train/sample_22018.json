@@ -1,0 +1,35 @@
+{
+  "sample_id": 22018,
+  "video_id": "vsYg7UTPqKM",
+  "question": "how to perform a subcutaneous self-injection in the abdomen",
+  "segment_start": "01:56",
+  "segment_end": "03:19",
+  "steps_list": [
+    {
+      "step_caption": "Lift your shirt and clean the injection area on your abdomen with an alcohol swab.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Remove the cap from the syringe and hold the barrel securely between your thumb and first two fingers.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Pinch a fold of skin to pull it away and place the tip of the needle against the surface.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Insert the needle all the way into the skin and press the plunger to inject the medication.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Remove the syringe by pulling the needle straight out from the skin.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:19"
+    }
+  ],
+  "video_length": 226
+}

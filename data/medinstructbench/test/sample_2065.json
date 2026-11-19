@@ -1,0 +1,37 @@
+{
+  "sample_id": 2065,
+  "question": "How should you do cat cows exercises to relieve lower back pain and stiffness?",
+  "video_id": "p5w55SLbkOw",
+  "segment_start": "07:25",
+  "segment_end": "09:01",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Get on all fours with hands and knees slightly wider than shoulder width and knees at about 90 degrees.",
+      "step_caption_start": "07:25",
+      "step_caption_end": "07:35"
+    },
+    {
+      "step_caption": "Round your back into the cat position by flexing the spine, posteriorly tilting the hips, and squeezing the abdominal and chest muscles.",
+      "step_caption_start": "07:35",
+      "step_caption_end": "07:55"
+    },
+    {
+      "step_caption": "Move into the cow position by anteriorly tilting the hips, dropping the stomach toward the floor, and squeezing the shoulder blades together.",
+      "step_caption_start": "07:55",
+      "step_caption_end": "08:09"
+    },
+    {
+      "step_caption": "Take a deep, long breath in while in the cow position.",
+      "step_caption_start": "08:09",
+      "step_caption_end": "08:14"
+    },
+    {
+      "step_caption": "Alternate between cat and cow for 10 repetitions, 3 to 4 sets, resting about one minute between sets if needed.",
+      "step_caption_start": "08:14",
+      "step_caption_end": "09:01"
+    }
+  ],
+  "video_length": 864
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 3098,
+  "question": "How to massage the knots which are back of the neck?",
+  "video_id": "NLlb2KdLbVc",
+  "segment_start": "15:45",
+  "segment_end": "17:12",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Use the right hand to massage the left side of the back of the neck and under the skull with cross-fiber strokes.",
+      "step_caption_start": "15:45",
+      "step_caption_end": "16:36"
+    },
+    {
+      "step_caption": "Use the left hand to massage the right side of the back of the neck and under the skull, pressing firmly.",
+      "step_caption_start": "16:36",
+      "step_caption_end": "17:12"
+    }
+  ],
+  "video_length": 1062
+}

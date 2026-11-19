@@ -1,0 +1,52 @@
+{
+  "sample_id": 1614,
+  "question": "How to self-massage the neck with a small sports ball to treat muscle knots?",
+  "video_id": "jVnpRX2Rywo",
+  "segment_start": "03:48",
+  "segment_end": "04:42",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Cup the racquetball in your hand.",
+      "step_caption_start": "03:48",
+      "step_caption_end": "04:04"
+    },
+    {
+      "step_caption": "Place the ball over the muscle knot.",
+      "step_caption_start": "04:04",
+      "step_caption_end": "04:07"
+    },
+    {
+      "step_caption": "Sit upright with the neck in a neutral position.",
+      "step_caption_start": "04:07",
+      "step_caption_end": "04:12"
+    },
+    {
+      "step_caption": "Massage the knot with circular motions of the ball for 10 to 15 seconds.",
+      "step_caption_start": "04:12",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Apply sustained pressure with the ball on the knot.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:27"
+    },
+    {
+      "step_caption": "Tuck the chin while keeping pressure on the knot.",
+      "step_caption_start": "04:27",
+      "step_caption_end": "04:37"
+    },
+    {
+      "step_caption": "Relax, then repeat the pressure and chin tuck three to five times.",
+      "step_caption_start": "04:37",
+      "step_caption_end": "04:41"
+    },
+    {
+      "step_caption": "Move the ball to other spots on the neck and repeat.",
+      "step_caption_start": "04:41",
+      "step_caption_end": "04:42"
+    }
+  ],
+  "video_length": 565
+}

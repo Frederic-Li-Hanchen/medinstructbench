@@ -1,0 +1,37 @@
+{
+  "sample_id": 1906,
+  "question": "How to apply a simple breathing mask to the patient?",
+  "video_id": "493GIq064TY",
+  "segment_start": "00:45",
+  "segment_end": "01:47",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Connect the simple mask's oxygen tubing to the wall oxygen flow meter.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Set the oxygen flow meter to 8 to 10 L/min.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Place the simple mask over the patient's nose and mouth.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Pull the elastic strap over the back of the patient's head.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Squeeze the metal nose piece down over the bridge of the nose to fit the mask.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:47"
+    }
+  ],
+  "video_length": 314
+}

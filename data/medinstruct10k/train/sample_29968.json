@@ -1,0 +1,40 @@
+{
+  "sample_id": 29968,
+  "video_id": "DS6tjco5A6E",
+  "question": "how to clean your eyes using warm water and tissues?",
+  "segment_start": "00:34",
+  "segment_end": "01:37",
+  "steps_list": [
+    {
+      "step_caption": "Pour boiled, cooled water into a clean bowl.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Wash your hands carefully.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Test the water temperature to ensure it is comfortably warm.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Take a tissue, fold it, soak it in the warm water, and wring out the excess.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Wipe the eye gently from the nose side outwards and dispose of the tissue.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Repeat the process using a clean tissue every time until the stickiness is cleared.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:37"
+    }
+  ],
+  "video_length": 135
+}

@@ -1,0 +1,37 @@
+{
+  "sample_id": 2574,
+  "question": "How can i relieve shoulder pain with a pendulum shoulder blade roll?",
+  "video_id": "Ggpvl0XagW4",
+  "segment_start": "00:26",
+  "segment_end": "01:47",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Hold the back of a chair with one hand, bend forward at the hips, and let the painful arm hang down relaxed.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Use your body to swing the hanging arm in small circles.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Reverse the direction of the circles.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Rock your body front to back, letting the arm swing along.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Sway side to side, letting the arm swing across the body.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:47"
+    }
+  ],
+  "video_length": 513
+}

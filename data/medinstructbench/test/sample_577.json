@@ -1,0 +1,32 @@
+{
+  "sample_id": 577,
+  "question": "How to self-massage the thighs to relieve soreness?",
+  "video_id": "vI7VkPKoIAE",
+  "segment_start": "00:50",
+  "segment_end": "01:18",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Step your right leg forward to prepare for the thigh self-massage.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Gently stroke down the right thigh with both hands toward the knee.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Squeeze and pull the thigh muscle upward with your hands.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Repeat the thigh massage on the left leg.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:18"
+    }
+  ],
+  "video_length": 91
+}

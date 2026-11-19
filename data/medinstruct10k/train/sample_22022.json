@@ -1,0 +1,35 @@
+{
+  "sample_id": 22022,
+  "video_id": "cphd-ZE5R2k",
+  "question": "how to prepare a mixed dose of insulin from two vials",
+  "segment_start": "01:32",
+  "segment_end": "03:44",
+  "steps_list": [
+    {
+      "step_caption": "Wipe the top of each insulin vial with an alcohol prep.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Pull back air in the syringe and push some of the air into the cloudy insulin vial.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Push the remaining air into the clear insulin vial.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Flip the clear insulin vial upside down and pull back the required dose of clear insulin.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "03:03"
+    },
+    {
+      "step_caption": "Flip the cloudy insulin vial upside down and pull back the required dose of cloudy insulin, checking for air bubbles.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:44"
+    }
+  ],
+  "video_length": 519
+}

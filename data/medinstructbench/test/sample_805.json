@@ -1,0 +1,27 @@
+{
+  "sample_id": 805,
+  "question": "How to drain your sinuses by using sinus pressure?",
+  "video_id": "7u5fObwCkbo",
+  "segment_start": "00:50",
+  "segment_end": "01:05",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Place your thumbs on the inside portions of your nose, alongside the bridge.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Press downward with your thumbs along the sides of the nose.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Sweep your thumbs outward along the cheekbones to help drain the sinuses.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:05"
+    }
+  ],
+  "video_length": 156
+}

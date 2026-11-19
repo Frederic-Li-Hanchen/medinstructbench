@@ -1,0 +1,25 @@
+{
+  "sample_id": 59874,
+  "video_id": "Liv0Lqam2-4",
+  "question": "how to collect urine from an unconscious person?",
+  "segment_start": "00:47",
+  "segment_end": "02:03",
+  "steps_list": [
+    {
+      "step_caption": "Clean the port with an alcohol prep pad.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Uncap the syringe and collect the sample by inserting it into the port.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Transfer the urine into a specimen container.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "02:03"
+    }
+  ],
+  "video_length": 200
+}

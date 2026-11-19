@@ -1,0 +1,30 @@
+{
+  "sample_id": 53622,
+  "video_id": "f1TDcs670hY",
+  "question": "how to prepare and test a Foley catheter for insertion",
+  "segment_start": "04:15",
+  "segment_end": "06:59",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the catheter tray and supplies",
+      "step_caption_start": "04:15",
+      "step_caption_end": "05:08"
+    },
+    {
+      "step_caption": "Test the balloon of the catheter using the provided syringe",
+      "step_caption_start": "05:08",
+      "step_caption_end": "05:44"
+    },
+    {
+      "step_caption": "Lubricate the catheter tip",
+      "step_caption_start": "05:44",
+      "step_caption_end": "06:19"
+    },
+    {
+      "step_caption": "Place a fenestrated drape over the patient's perineal area",
+      "step_caption_start": "06:19",
+      "step_caption_end": "06:59"
+    }
+  ],
+  "video_length": 599
+}

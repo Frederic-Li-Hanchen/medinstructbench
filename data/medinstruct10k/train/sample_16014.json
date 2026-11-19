@@ -1,0 +1,20 @@
+{
+  "sample_id": 16014,
+  "video_id": "svrRIuLu5LA",
+  "question": "how to assess forearm pronation",
+  "segment_start": "00:03",
+  "segment_end": "00:23",
+  "steps_list": [
+    {
+      "step_caption": "Position the elbow at the side and bend it to a 90-degree angle.",
+      "step_caption_start": "00:03",
+      "step_caption_end": "00:10"
+    },
+    {
+      "step_caption": "Bring the forearm forward to assess the patient's pronation.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:23"
+    }
+  ],
+  "video_length": 159
+}

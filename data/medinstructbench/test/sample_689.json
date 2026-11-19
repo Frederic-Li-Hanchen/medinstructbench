@@ -1,0 +1,27 @@
+{
+  "sample_id": 689,
+  "question": "How to attach the cannula part to the nose?",
+  "video_id": "cDPaqM8V4tM",
+  "segment_start": "02:05",
+  "segment_end": "02:36",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Push the green end of the nasal cannula firmly into the end of the 50-foot oxygen tubing.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Insert the curved nasal prongs of the cannula into the nostrils.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Loop the cannula tubing up and over both ears.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:36"
+    }
+  ],
+  "video_length": 189
+}

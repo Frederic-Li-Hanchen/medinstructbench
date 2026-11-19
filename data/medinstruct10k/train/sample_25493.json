@@ -1,0 +1,35 @@
+{
+  "sample_id": 25493,
+  "video_id": "naSTOz93YgA",
+  "question": "how to use a smart brush with a smart guide?",
+  "segment_start": "02:04",
+  "segment_end": "03:58",
+  "steps_list": [
+    {
+      "step_caption": "Set the time on the smart guide using the two buttons on the back.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Place the back cover onto the smart guide.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Turn on the power brush to automatically sync it with the smart guide.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Press the mode button to change the brushing mode on the power brush.",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Identify the LED lights on the power brush handle that indicate quadrant changes.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:58"
+    }
+  ],
+  "video_length": 579
+}

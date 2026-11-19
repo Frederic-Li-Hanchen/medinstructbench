@@ -1,0 +1,45 @@
+{
+  "sample_id": 66585,
+  "video_id": "vGQAh32rU5c",
+  "question": "how to apply a splint to immobilize the injured extremity?",
+  "segment_start": "00:11",
+  "segment_end": "02:59",
+  "steps_list": [
+    {
+      "step_caption": "Provide manual support to the injured extremity.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Apply appropriate dressings to all wounds.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Open the carry case and select an appropriate splint.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Remove the red cap from the valve and equalize air pressure.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Manually distribute the beads evenly throughout the splint.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Slide or place the splint under the injured area.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Cradle the injured extremity with the splint and mold it into place.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:59"
+    }
+  ],
+  "video_length": 586
+}

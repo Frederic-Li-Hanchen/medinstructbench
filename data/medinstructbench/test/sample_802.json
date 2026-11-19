@@ -1,0 +1,32 @@
+{
+  "sample_id": 802,
+  "question": "How can I perform Adductor Isometric hold using a belt to strengthen the groin muscles?",
+  "video_id": "bLoQdbjJims",
+  "segment_start": "09:00",
+  "segment_end": "09:52",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Loop the belt around both knees to provide resistance.",
+      "step_caption_start": "09:00",
+      "step_caption_end": "09:12"
+    },
+    {
+      "step_caption": "Lie down on your back with knees bent and the belt around them.",
+      "step_caption_start": "09:12",
+      "step_caption_end": "09:15"
+    },
+    {
+      "step_caption": "Push both knees outward against the belt, hold for five seconds, then relax, and repeat.",
+      "step_caption_start": "09:15",
+      "step_caption_end": "09:34"
+    },
+    {
+      "step_caption": "Lying on your back with the belt around your knees, push both knees outward against the belt, hold for five seconds, then relax.",
+      "step_caption_start": "09:34",
+      "step_caption_end": "09:52"
+    }
+  ],
+  "video_length": 815
+}

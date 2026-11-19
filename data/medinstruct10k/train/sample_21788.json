@@ -1,0 +1,30 @@
+{
+  "sample_id": 21788,
+  "video_id": "YfNlAZLxLyw",
+  "question": "how to perform a painless intramuscular injection in the thigh?",
+  "segment_start": "02:12",
+  "segment_end": "04:33",
+  "steps_list": [
+    {
+      "step_caption": "Locate the injection site on the outer thigh and press down to spread the tissue.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Position the syringe with the needle bevel facing up.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Spread the tissue taut, insert the needle slowly, and inject the medication.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Withdraw the needle and massage the injection site.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "04:33"
+    }
+  ],
+  "video_length": 278
+}

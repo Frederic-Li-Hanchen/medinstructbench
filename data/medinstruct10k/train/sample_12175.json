@@ -1,0 +1,50 @@
+{
+  "sample_id": 12175,
+  "video_id": "fCF7GtMPN5A",
+  "question": "how to perform CPR?",
+  "segment_start": "02:00",
+  "segment_end": "03:18",
+  "steps_list": [
+    {
+      "step_caption": "Release pressure from the chest and let it rise.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Apply a protective barrier for rescue breaths.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Open the airway and pinch the nose closed.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Take a breath and seal your lips around the mouth.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Blow into the mouth until the chest rises.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Remove your mouth and let the chest fall.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Continue the CPR cycle of compressions and breaths.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:18"
+    }
+  ],
+  "video_length": 332
+}

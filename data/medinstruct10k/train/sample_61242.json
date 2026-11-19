@@ -1,0 +1,25 @@
+{
+  "sample_id": 61242,
+  "video_id": "ODWCaJghiF8",
+  "question": "how to check for metacarpal phalangeal flexion?",
+  "segment_start": "03:08",
+  "segment_end": "03:30",
+  "steps_list": [
+    {
+      "step_caption": "Point out the dorsal midline of the metacarpal.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:20"
+    },
+    {
+      "step_caption": "Point out the dorsum of the mcp joint.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Point out the dorsal midline of the proximal phalanx.",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:30"
+    }
+  ],
+  "video_length": 429
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 2360,
+  "question": "How to get rid of leg and foot swelling?",
+  "video_id": "xPlnDsfaGaM",
+  "segment_start": "02:40",
+  "segment_end": "03:28",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Stack pillows under the legs, especially the calves, until the legs are raised above heart level.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Place a leg-elevation wedge under the legs to raise them above the heart.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:26"
+    },
+    {
+      "step_caption": "Perform ankle pumps while the legs are elevated.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:28"
+    }
+  ],
+  "video_length": 803
+}

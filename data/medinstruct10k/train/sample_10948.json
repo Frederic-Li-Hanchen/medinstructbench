@@ -1,0 +1,30 @@
+{
+  "sample_id": 10948,
+  "video_id": "6PYwAk0FVss",
+  "question": "how to wrap the shoulder with a cold pack?",
+  "segment_start": "00:31",
+  "segment_end": "01:20",
+  "steps_list": [
+    {
+      "step_caption": "Start the compression wrap on the top of the involved shoulder, pass it under the arm, and bring it back to the top.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Pass the wrap across the chest and under the opposite arm.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Bring the wrap across the back to the top of the involved shoulder, pass it under the arm again, and end on top.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Secure the wrap by tucking the end underneath itself in the back and ensure the patient's comfort.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:20"
+    }
+  ],
+  "video_length": 80
+}

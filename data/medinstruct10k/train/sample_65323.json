@@ -1,0 +1,25 @@
+{
+  "sample_id": 65323,
+  "video_id": "mZMbwfnvjiA",
+  "question": "how to perform scaling and root planing to treat periodontal disease?",
+  "segment_start": "01:14",
+  "segment_end": "02:15",
+  "steps_list": [
+    {
+      "step_caption": "Clean and smooth the surfaces of the tooth and root to remove plaque and calculus below the gumline.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Clean the rough root surfaces of the tooth to remove plaque and bacteria.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Smooth the root surfaces of the tooth so the supporting tissue can reattach to the tooth surface.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:15"
+    }
+  ],
+  "video_length": 190
+}

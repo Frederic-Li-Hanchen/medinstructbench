@@ -1,0 +1,35 @@
+{
+  "sample_id": 64172,
+  "video_id": "wGoHiesVm5o",
+  "question": "how to remove a catheter from the body?",
+  "segment_start": "13:27",
+  "segment_end": "15:06",
+  "steps_list": [
+    {
+      "step_caption": "Release the tape from the patient's leg.",
+      "step_caption_start": "13:27",
+      "step_caption_end": "13:46"
+    },
+    {
+      "step_caption": "Take an alcohol prep pad to swab the port vigorously for 15 to 20 seconds.",
+      "step_caption_start": "13:46",
+      "step_caption_end": "14:03"
+    },
+    {
+      "step_caption": "Insert an empty 10cc syringe to extract the water.",
+      "step_caption_start": "14:03",
+      "step_caption_end": "14:34"
+    },
+    {
+      "step_caption": "Pull the catheter gently to take it out.",
+      "step_caption_start": "14:34",
+      "step_caption_end": "14:48"
+    },
+    {
+      "step_caption": "Discard the extracted catheter and note down the time of the next void.",
+      "step_caption_start": "14:48",
+      "step_caption_end": "15:06"
+    }
+  ],
+  "video_length": 905
+}

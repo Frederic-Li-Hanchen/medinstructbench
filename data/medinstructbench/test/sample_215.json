@@ -1,0 +1,22 @@
+{
+  "sample_id": 215,
+  "question": "How to check the thyroid at home? ",
+  "video_id": "DokX2iuGZfk",
+  "segment_start": "00:17",
+  "segment_end": "00:52",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Prepare a glass of water and a hand mirror to perform a thyroid neck check.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Take a sip of water and watch your thyroid move up and down as you swallow.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:52"
+    }
+  ],
+  "video_length": 160
+}

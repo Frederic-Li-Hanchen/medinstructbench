@@ -1,0 +1,37 @@
+{
+  "sample_id": 1257,
+  "question": "How to treat shoulder pain with a Statue of Liberty exercise?",
+  "video_id": "2dK6NM3fIWE",
+  "segment_start": "03:39",
+  "segment_end": "05:53",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get a stick about four to five feet long, such as a Booyah stick or broomstick.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Sit on a chair and hold the stick upright on a firm surface so it cannot slip.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:38"
+    },
+    {
+      "step_caption": "Reach up as high as you can and grip the stick firmly.",
+      "step_caption_start": "04:38",
+      "step_caption_end": "04:45"
+    },
+    {
+      "step_caption": "Lean forward to stretch the raised arm and shoulder.",
+      "step_caption_start": "04:45",
+      "step_caption_end": "05:03"
+    },
+    {
+      "step_caption": "Alternatively, do the stretch standing while stretching your calf muscles at the same time.",
+      "step_caption_start": "05:03",
+      "step_caption_end": "05:53"
+    }
+  ],
+  "video_length": 730
+}

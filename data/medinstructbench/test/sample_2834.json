@@ -1,0 +1,27 @@
+{
+  "sample_id": 2834,
+  "question": "How to fix the foot pain by doing calf raises with a ball?",
+  "video_id": "dqtqS_OVDGw",
+  "segment_start": "00:53",
+  "segment_end": "02:06",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Sit on a bench or chair with your knees bent at approximately 90 degrees.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Place a tennis ball between your feet and pinch it with both heels, slightly everting the feet.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Push the balls of your feet into the ground to raise your heels while squeezing the ball, repeating the calf raise.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "02:06"
+    }
+  ],
+  "video_length": 475
+}

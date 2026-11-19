@@ -1,0 +1,30 @@
+{
+  "sample_id": 63222,
+  "video_id": "NzKgV2v3IK8",
+  "question": "how to sit down in a chair with no armrests while using crutches?",
+  "segment_start": "02:02",
+  "segment_end": "03:06",
+  "steps_list": [
+    {
+      "step_caption": "Approach the side of the chair.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Place both crutches in one hand and grab the chair's back with your other hand.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Keep your injured leg straight out.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Slowly lower yourself down.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "03:06"
+    }
+  ],
+  "video_length": 216
+}

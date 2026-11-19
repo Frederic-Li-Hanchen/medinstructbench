@@ -1,0 +1,45 @@
+{
+  "sample_id": 56947,
+  "video_id": "BzvzCOu_l5c",
+  "question": "how to provide perineal care and reposition a patient?",
+  "segment_start": "04:59",
+  "segment_end": "05:47",
+  "steps_list": [
+    {
+      "step_caption": "Clean the perineal area from front to back, then wash the anal area.",
+      "step_caption_start": "04:59",
+      "step_caption_end": "05:08"
+    },
+    {
+      "step_caption": "Remove the bedpan from under the patient.",
+      "step_caption_start": "05:08",
+      "step_caption_end": "05:14"
+    },
+    {
+      "step_caption": "Take off and dispose of your gloves.",
+      "step_caption_start": "05:14",
+      "step_caption_end": "05:21"
+    },
+    {
+      "step_caption": "Assist the patient back to a comfortable position and adjust their gown.",
+      "step_caption_start": "05:21",
+      "step_caption_end": "05:29"
+    },
+    {
+      "step_caption": "Cover the patient with the blanket.",
+      "step_caption_start": "05:29",
+      "step_caption_end": "05:34"
+    },
+    {
+      "step_caption": "Elevate the head of the bed to a comfortable position for the patient.",
+      "step_caption_start": "05:34",
+      "step_caption_end": "05:37"
+    },
+    {
+      "step_caption": "Lower the bed to the floor level.",
+      "step_caption_start": "05:37",
+      "step_caption_end": "05:47"
+    }
+  ],
+  "video_length": 384
+}

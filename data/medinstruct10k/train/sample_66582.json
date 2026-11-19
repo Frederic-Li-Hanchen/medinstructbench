@@ -1,0 +1,25 @@
+{
+  "sample_id": 66582,
+  "video_id": "fhWoRMGSbwo",
+  "question": "how to use a CPR face shield for rescue breathing?",
+  "segment_start": "01:42",
+  "segment_end": "02:01",
+  "steps_list": [
+    {
+      "step_caption": "Place the face shield over the victim's face with the valve over the mouth.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Maintain an open airway and pinch the victim's nose.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Breathe into the valve and observe for chest rise.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:01"
+    }
+  ],
+  "video_length": 220
+}

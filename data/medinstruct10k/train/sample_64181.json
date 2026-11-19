@@ -1,0 +1,50 @@
+{
+  "sample_id": 64181,
+  "video_id": "ZOHqsoW12js",
+  "question": "how to administer glucagon to a child?",
+  "segment_start": "00:05",
+  "segment_end": "02:32",
+  "steps_list": [
+    {
+      "step_caption": "Remove the cap from the vial.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Remove the protective ring and needle cover from the syringe.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Inject all the solvent into the vial.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Swirl the vial gently to mix the solution.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Draw up the appropriate dose of solution into the syringe.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Push out any air from the syringe.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Pinch the skin and inject the solution.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Release the skin and remove the needle.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:32"
+    }
+  ],
+  "video_length": 174
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 847,
+  "question": "How to use block the finger joint to relieve finger pain?",
+  "video_id": "-UtPZqNQuHU",
+  "segment_start": "06:33",
+  "segment_end": "07:12",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Block the finger joint by placing the thumb just below it, then bend only that joint to loosen it.",
+      "step_caption_start": "06:33",
+      "step_caption_end": "06:51"
+    },
+    {
+      "step_caption": "Block just below the next joint down by holding the bone on both sides, then bend that joint.",
+      "step_caption_start": "06:51",
+      "step_caption_end": "07:12"
+    }
+  ],
+  "video_length": 690
+}

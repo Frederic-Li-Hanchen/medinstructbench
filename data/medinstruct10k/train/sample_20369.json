@@ -1,0 +1,50 @@
+{
+  "sample_id": 20369,
+  "video_id": "FVEe3t73g_s",
+  "question": "how to perform chest compressions on an infant?",
+  "segment_start": "00:16",
+  "segment_end": "02:15",
+  "steps_list": [
+    {
+      "step_caption": "Check the infant's pulse",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Lay the infant on a flat, hard surface",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Find the middle of the chest",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Deliver rescue breaths",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Perform the rescue breath twice",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Repeat the 30 chest compressions",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Continue CPR for 2 minutes before calling 911",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:15"
+    }
+  ],
+  "video_length": 136
+}

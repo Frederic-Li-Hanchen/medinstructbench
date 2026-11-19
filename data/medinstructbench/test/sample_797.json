@@ -1,0 +1,22 @@
+{
+  "sample_id": 797,
+  "question": "How to use an ice pack for tailbone pain?",
+  "video_id": "KMhkqk5xzWE",
+  "segment_start": "04:48",
+  "segment_end": "05:13",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get an ice pack to apply ice to the tailbone for a short period.",
+      "step_caption_start": "04:48",
+      "step_caption_end": "04:55"
+    },
+    {
+      "step_caption": "Place the ice pack on the seat and sit on it with the tailbone over the ice.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "05:13"
+    }
+  ],
+  "video_length": 675
+}

@@ -1,0 +1,87 @@
+{
+  "sample_id": 2125,
+  "question": "How to strengthen your pelvic by exercise?",
+  "video_id": "5DTwZztVnoY",
+  "segment_start": "08:14",
+  "segment_end": "10:14",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back with your feet on the wall and your hips and knees bent to 90 degrees.",
+      "step_caption_start": "08:14",
+      "step_caption_end": "08:22"
+    },
+    {
+      "step_caption": "Spread your arms out to the sides for stability.",
+      "step_caption_start": "08:22",
+      "step_caption_end": "08:26"
+    },
+    {
+      "step_caption": "Raise your tailbone off the floor while keeping your back on the floor.",
+      "step_caption_start": "08:26",
+      "step_caption_end": "08:32"
+    },
+    {
+      "step_caption": "Without moving your feet, pull your left knee towards your left hip.",
+      "step_caption_start": "08:32",
+      "step_caption_end": "08:40"
+    },
+    {
+      "step_caption": "Move your right knee towards the ceiling without moving your feet and hold for 10 seconds, repeating 10 times.",
+      "step_caption_start": "08:40",
+      "step_caption_end": "08:54"
+    },
+    {
+      "step_caption": "For stage 2, raise your tailbone off the floor again while keeping your low back down.",
+      "step_caption_start": "08:54",
+      "step_caption_end": "09:02"
+    },
+    {
+      "step_caption": "Pull your left knee towards your pelvis.",
+      "step_caption_start": "09:02",
+      "step_caption_end": "09:05"
+    },
+    {
+      "step_caption": "Move your right knee towards the ceiling.",
+      "step_caption_start": "09:05",
+      "step_caption_end": "09:07"
+    },
+    {
+      "step_caption": "Push your right knee outwards and your left knee inwards at the same time, holding 10 seconds and repeating 10 times.",
+      "step_caption_start": "09:07",
+      "step_caption_end": "09:36"
+    },
+    {
+      "step_caption": "Place a TheraBand around your knees for added resistance.",
+      "step_caption_start": "09:36",
+      "step_caption_end": "09:44"
+    },
+    {
+      "step_caption": "Lie back down with your feet on the wall and arms spread wide.",
+      "step_caption_start": "09:44",
+      "step_caption_end": "09:50"
+    },
+    {
+      "step_caption": "Raise your tailbone off the floor.",
+      "step_caption_start": "09:50",
+      "step_caption_end": "09:52"
+    },
+    {
+      "step_caption": "Pull your left knee towards your left hip.",
+      "step_caption_start": "09:52",
+      "step_caption_end": "09:54"
+    },
+    {
+      "step_caption": "Move your right knee up towards the ceiling.",
+      "step_caption_start": "09:54",
+      "step_caption_end": "09:56"
+    },
+    {
+      "step_caption": "Push your right knee outwards against the TheraBand resistance.",
+      "step_caption_start": "09:56",
+      "step_caption_end": "10:14"
+    }
+  ],
+  "video_length": 728
+}

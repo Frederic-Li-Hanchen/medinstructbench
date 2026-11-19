@@ -1,0 +1,35 @@
+{
+  "sample_id": 65669,
+  "video_id": "e23nJQzymDM",
+  "question": "how to perform infant CPR?",
+  "segment_start": "00:00",
+  "segment_end": "01:58",
+  "steps_list": [
+    {
+      "step_caption": "Check the infant for responsiveness and call for help.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Check the infant's brachial pulse for 5 to 10 seconds.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Open the airway and give two breaths.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Continue cycles of 30 compressions and 2 breaths.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:58"
+    }
+  ],
+  "video_length": 162
+}

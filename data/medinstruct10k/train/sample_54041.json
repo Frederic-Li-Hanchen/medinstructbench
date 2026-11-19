@@ -1,0 +1,30 @@
+{
+  "sample_id": 54041,
+  "video_id": "4xct1i1dmyc",
+  "question": "how to apply a shock to the chest with a plastic liner?",
+  "segment_start": "00:56",
+  "segment_end": "01:44",
+  "steps_list": [
+    {
+      "step_caption": "Peel the first pad from the plastic liner and place it on the right upper chest.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Peel the second pad and place it on the left lower chest.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Wait for the AED to analyze the rhythm while ensuring no one touches the patient.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Stand clear and wait for the AED to prompt you to push the flashing button to deliver the shock.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 197
+}

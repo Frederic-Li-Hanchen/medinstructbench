@@ -1,0 +1,32 @@
+{
+  "sample_id": 1109,
+  "question": "How to prevent skin cancer?",
+  "video_id": "IphuX0fPwcM",
+  "segment_start": "00:55",
+  "segment_end": "01:17",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Apply a broad-spectrum sunscreen with an SPF of at least 30.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Wear a hat, sunglasses, and protective clothing.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Get an initial skin cancer screening by a dermatologist.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Know the signs of skin cancer, such as a changing mole, a new dark spot, or an irregular lesion.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:17"
+    }
+  ],
+  "video_length": 124
+}

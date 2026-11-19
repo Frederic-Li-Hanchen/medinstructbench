@@ -1,0 +1,35 @@
+{
+  "sample_id": 59359,
+  "video_id": "mPBZmbKnfdg",
+  "question": "how to transfer weight using crutches?",
+  "segment_start": "00:24",
+  "segment_end": "00:39",
+  "steps_list": [
+    {
+      "step_caption": "Place the injured leg on an imaginary line.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Bring the good leg forward through the crutches.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Move the crutches forward to an imaginary line.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Step forward with the injured leg.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Bring the good leg through the crutches and repeat the process.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:39"
+    }
+  ],
+  "video_length": 40
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 51749,
+  "video_id": "hLbbwq9bchw",
+  "question": "how to perform rescue breathing",
+  "segment_start": "09:07",
+  "segment_end": "09:31",
+  "steps_list": [
+    {
+      "step_caption": "Deliver a rescue breath while keeping the airway open.",
+      "step_caption_start": "09:07",
+      "step_caption_end": "09:11"
+    },
+    {
+      "step_caption": "Count the interval to deliver breaths at the correct rate.",
+      "step_caption_start": "09:11",
+      "step_caption_end": "09:15"
+    },
+    {
+      "step_caption": "Deliver the final breath to complete a full 12-breath cycle.",
+      "step_caption_start": "09:15",
+      "step_caption_end": "09:22"
+    },
+    {
+      "step_caption": "Reassess the victim by checking their pulse after one minute.",
+      "step_caption_start": "09:22",
+      "step_caption_end": "09:31"
+    }
+  ],
+  "video_length": 768
+}

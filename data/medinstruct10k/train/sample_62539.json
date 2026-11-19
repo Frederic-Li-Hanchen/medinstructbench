@@ -1,0 +1,30 @@
+{
+  "sample_id": 62539,
+  "video_id": "EEhYREkE_9I",
+  "question": "how to perform chest compressions and ventilations?",
+  "segment_start": "03:47",
+  "segment_end": "05:21",
+  "steps_list": [
+    {
+      "step_caption": "Place the heel of your hand on the center of the chest and align your body weight over it.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "04:01"
+    },
+    {
+      "step_caption": "Press down 5 to 6 centimeters and allow the chest to fully recoil.",
+      "step_caption_start": "04:01",
+      "step_caption_end": "04:12"
+    },
+    {
+      "step_caption": "Perform chest compressions at a steady rate of 100 to 120 beats per minute.",
+      "step_caption_start": "04:12",
+      "step_caption_end": "04:46"
+    },
+    {
+      "step_caption": "Prepare for ventilations and deliver breaths using a pocket mask.",
+      "step_caption_start": "04:46",
+      "step_caption_end": "05:21"
+    }
+  ],
+  "video_length": 475
+}

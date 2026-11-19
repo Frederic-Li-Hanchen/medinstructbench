@@ -1,0 +1,35 @@
+{
+  "sample_id": 53138,
+  "video_id": "mhKVBYN8Fhg",
+  "question": "how to inject dermal filler into the tear trough using a micro-cannula?",
+  "segment_start": "00:00",
+  "segment_end": "03:56",
+  "steps_list": [
+    {
+      "step_caption": "Prime the micro-cannula.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Insert the micro-cannula into the pilot hole.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Thread the cannula up to the tear trough.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Inject the dermal filler using a retrograde technique.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Redirect the cannula to inject additional filler.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:56"
+    }
+  ],
+  "video_length": 248
+}

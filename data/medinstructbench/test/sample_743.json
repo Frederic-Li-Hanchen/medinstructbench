@@ -1,0 +1,57 @@
+{
+  "sample_id": 743,
+  "question": "How to use a towel for pain relief from a neck bulging disc pain?",
+  "video_id": "K8uaclac7PU",
+  "segment_start": "04:09",
+  "segment_end": "05:53",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get an everyday hand-drying towel for the towel traction exercise.",
+      "step_caption_start": "04:09",
+      "step_caption_end": "04:16"
+    },
+    {
+      "step_caption": "Roll up the towel and place it behind the head over the base of the skull.",
+      "step_caption_start": "04:16",
+      "step_caption_end": "04:21"
+    },
+    {
+      "step_caption": "Pull both towel ends forward to build tension.",
+      "step_caption_start": "04:21",
+      "step_caption_end": "04:27"
+    },
+    {
+      "step_caption": "Slightly tuck the chin.",
+      "step_caption_start": "04:27",
+      "step_caption_end": "04:29"
+    },
+    {
+      "step_caption": "Lift both towel ends upward toward the ceiling and hold the stretch for 15 to 30 seconds.",
+      "step_caption_start": "04:29",
+      "step_caption_end": "04:43"
+    },
+    {
+      "step_caption": "Relax, then repeat the upward towel stretch three to five times, going slightly further each time.",
+      "step_caption_start": "04:43",
+      "step_caption_end": "04:59"
+    },
+    {
+      "step_caption": "Cross the arms and grab the opposite towel ends, holding the non-target end stationary as an anchor.",
+      "step_caption_start": "04:59",
+      "step_caption_end": "05:13"
+    },
+    {
+      "step_caption": "Pull the target-side towel end up at a 45-degree angle toward the ceiling and hold for 15 to 30 seconds.",
+      "step_caption_start": "05:13",
+      "step_caption_end": "05:40"
+    },
+    {
+      "step_caption": "Relax, then repeat the side-targeted stretch three to five times.",
+      "step_caption_start": "05:40",
+      "step_caption_end": "05:53"
+    }
+  ],
+  "video_length": 645
+}

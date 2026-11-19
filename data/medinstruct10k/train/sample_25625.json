@@ -1,0 +1,30 @@
+{
+  "sample_id": 25625,
+  "video_id": "EEEZVdI4F6k",
+  "question": "how to use a pointed tip to clean your teeth?",
+  "segment_start": "01:23",
+  "segment_end": "02:30",
+  "steps_list": [
+    {
+      "step_caption": "Clean the outside of the upper teeth by directing the pointed tip along the gum line in an M-motion.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Clean the inside of the upper teeth using the same M-motion.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Clean the outside of the lower teeth using the same motion, starting from the back.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Clean the inside of the lower teeth using the same motion.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:30"
+    }
+  ],
+  "video_length": 149
+}

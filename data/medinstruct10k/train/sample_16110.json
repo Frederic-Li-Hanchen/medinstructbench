@@ -1,0 +1,35 @@
+{
+  "sample_id": 16110,
+  "video_id": "jNqMDhqyIPo",
+  "question": "how to measure wrist extension and flexion?",
+  "segment_start": "00:00",
+  "segment_end": "01:50",
+  "steps_list": [
+    {
+      "step_caption": "Place the axis of the goniometer at the carpal row to establish a starting point for wrist extension and flexion.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Ask the patient to extend their wrist and align the stationary arm of the goniometer along the ulnar side.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Align the movable arm with the fifth metacarpal to measure extension and apply the same technique for flexion.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Place the axis over the top of the hand's carpal row and align the movable arm with the third metacarpal for radial and ulnar deviation.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Move the wrist into radial and ulnar deviation while keeping the goniometer aligned with the metacarpal instead of the moving fingers.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:50"
+    }
+  ],
+  "video_length": 109
+}

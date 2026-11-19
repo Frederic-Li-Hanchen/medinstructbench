@@ -1,0 +1,20 @@
+{
+  "sample_id": 11964,
+  "video_id": "emK-4qajeFY",
+  "question": "how to use a HeartSine samaritan PAD automated external defibrillator?",
+  "segment_start": "00:15",
+  "segment_end": "00:32",
+  "steps_list": [
+    {
+      "step_caption": "Get the defibrillator and remove the patient's clothing.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Press the green on button.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:32"
+    }
+  ],
+  "video_length": 281
+}

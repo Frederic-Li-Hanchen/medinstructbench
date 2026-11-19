@@ -1,0 +1,32 @@
+{
+  "sample_id": 756,
+  "question": "How to do a cervical rotation to get rid of neck pain?",
+  "video_id": "qFQf59FwOpI",
+  "segment_start": "00:06",
+  "segment_end": "00:30",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Turn your head to look over your left shoulder and hold for 10-15 seconds.",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:11"
+    },
+    {
+      "step_caption": "Switch sides and turn your head to look over your right shoulder, repeating 3-5 times.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Turn to the left and apply gentle hand pressure to increase the stretch.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Turn to the right and apply gentle hand pressure with the other hand.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:30"
+    }
+  ],
+  "video_length": 93
+}

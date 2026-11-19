@@ -1,0 +1,22 @@
+{
+  "sample_id": 2072,
+  "question": "How to perform the roos test to determine if you have shoulder pain?",
+  "video_id": "hPlmEFOeK0s",
+  "segment_start": "01:50",
+  "segment_end": "02:44",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Raise both arms to 90 degrees of abduction with the elbows bent to 90 degrees, drawing them slightly back.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Repeatedly open and close the hands while holding the arms up, and watch for recreation of symptoms.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:44"
+    }
+  ],
+  "video_length": 684
+}

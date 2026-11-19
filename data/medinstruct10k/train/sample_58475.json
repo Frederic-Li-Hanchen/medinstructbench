@@ -1,0 +1,20 @@
+{
+  "sample_id": 58475,
+  "video_id": "A1qs-l4um6E",
+  "question": "how to deliver rescue breaths using a face mask during CPR",
+  "segment_start": "00:36",
+  "segment_end": "01:01",
+  "steps_list": [
+    {
+      "step_caption": "Avoid pressing deeply into the soft tissue under the chin",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Press the mask down, lift the jaw, and give two breaths",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:01"
+    }
+  ],
+  "video_length": 65
+}

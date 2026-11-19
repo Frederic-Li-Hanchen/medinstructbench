@@ -1,0 +1,50 @@
+{
+  "sample_id": 65595,
+  "video_id": "TNQxlxjD5Kw",
+  "question": "how to bandage a hand?",
+  "segment_start": "00:17",
+  "segment_end": "02:01",
+  "steps_list": [
+    {
+      "step_caption": "Clean and dress the wound",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Wrap the bandage around the wrist twice",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Turn the hand palm down and bring the bandage diagonally across the back",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Bring the bandage across the fingers",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Bring the bandage diagonally across the palm",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Repeat the figure-8 pattern",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Secure the bandage in place",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Check the victim's circulation",
+      "step_caption_start": "01:41",
+      "step_caption_end": "02:01"
+    }
+  ],
+  "video_length": 124
+}

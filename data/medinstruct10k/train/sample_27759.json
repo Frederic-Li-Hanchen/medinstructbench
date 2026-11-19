@@ -1,0 +1,35 @@
+{
+  "sample_id": 27759,
+  "video_id": "BKpuDLpSgPM",
+  "question": "how to perform chest compressions?",
+  "segment_start": "00:50",
+  "segment_end": "01:46",
+  "steps_list": [
+    {
+      "step_caption": "Place your hands on the lower half of the sternum between the nipples.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Alternatively, slide your fingers along the lower ribs to the base of the sternum to place your hands.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Depress the chest one and a half to two inches with straight arms and shoulders directly over your hands.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Give fifteen chest compressions at a rate of about one hundred compressions per minute.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Give two slow rescue breaths after the fifteen chest compressions.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:46"
+    }
+  ],
+  "video_length": 145
+}

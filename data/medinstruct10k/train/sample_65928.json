@@ -1,0 +1,25 @@
+{
+  "sample_id": 65928,
+  "video_id": "gWu4aCppzZk",
+  "question": "how to apply a gauze dressing and tape to a hand wound?",
+  "segment_start": "03:08",
+  "segment_end": "05:03",
+  "steps_list": [
+    {
+      "step_caption": "Wipe the hand wound clean with gauze.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Apply a gauze dressing over the wound.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Secure the dressing by wrapping tape around the hand.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "05:03"
+    }
+  ],
+  "video_length": 333
+}

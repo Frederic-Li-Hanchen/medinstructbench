@@ -1,0 +1,22 @@
+{
+  "sample_id": 2809,
+  "question": "How to self-diagnose shoulder pain as radiculopathy with the foraminal compression test?",
+  "video_id": "4h3V6F4Rl_k",
+  "segment_start": "00:57",
+  "segment_end": "01:45",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Turn your head toward the affected shoulder side (e.g., to the right) to begin the foraminal compression test.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Tilt your head backwards and check whether this reproduces your shoulder pain.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:45"
+    }
+  ],
+  "video_length": 405
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 52374,
+  "video_id": "AWt-ZcIfo3o",
+  "question": "how to inject insulin into the body?",
+  "segment_start": "05:04",
+  "segment_end": "07:42",
+  "steps_list": [
+    {
+      "step_caption": "Take the cap off the needle.",
+      "step_caption_start": "05:04",
+      "step_caption_end": "05:34"
+    },
+    {
+      "step_caption": "Pull 45 units of air and inject the air into the vial.",
+      "step_caption_start": "05:34",
+      "step_caption_end": "05:50"
+    },
+    {
+      "step_caption": "Hold the vial upside down and carefully draw the insulin into the syringe.",
+      "step_caption_start": "05:50",
+      "step_caption_end": "06:27"
+    },
+    {
+      "step_caption": "Pinch a bit of flesh at the stomach, inject the needle, and push the plunger.",
+      "step_caption_start": "06:27",
+      "step_caption_end": "06:58"
+    },
+    {
+      "step_caption": "Twist the cap onto the pen.",
+      "step_caption_start": "06:58",
+      "step_caption_end": "07:26"
+    },
+    {
+      "step_caption": "Dial up the pen a little to check that it contains the medicine coming out.",
+      "step_caption_start": "07:26",
+      "step_caption_end": "07:42"
+    }
+  ],
+  "video_length": 891
+}

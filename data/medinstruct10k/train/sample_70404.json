@@ -1,0 +1,45 @@
+{
+  "sample_id": 70404,
+  "video_id": "xCAtICwwJ54",
+  "question": "how to prepare a tourniquet?",
+  "segment_start": "00:33",
+  "segment_end": "03:24",
+  "steps_list": [
+    {
+      "step_caption": "Unwrap the plastic from the tourniquet and set the instructions aside.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Remove the rubber bands from the tourniquet.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Unfold the tourniquet.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Loosen the tourniquet strap out all the way.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Extend the strap to leave a small tab and fold the tourniquet back up.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Loop the rubber bands through your gear and secure the folded tourniquet.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Deploy the tourniquet by ripping it from the rubber bands.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "03:24"
+    }
+  ],
+  "video_length": 205
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 66526,
+  "video_id": "Qit70bQJHjw",
+  "question": "how to push a person's chest for CPR?",
+  "segment_start": "00:00",
+  "segment_end": "02:12",
+  "steps_list": [
+    {
+      "step_caption": "Find the center of the chest.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Target the lower half of the breastbone for compressions.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Avoid pushing on the small bone at the bottom of the ribs.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Place the heel of your hand on the chest and push hard and fast.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Use the same chest location when performing CPR on children.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:12"
+    }
+  ],
+  "video_length": 174
+}

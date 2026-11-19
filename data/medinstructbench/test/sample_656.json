@@ -1,0 +1,27 @@
+{
+  "sample_id": 656,
+  "question": "How to do wrist extension with elbow flexion?",
+  "video_id": "BXAzcjxIHMg",
+  "segment_start": "02:56",
+  "segment_end": "03:18",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Bend your elbow and rest your forearm on a table with your wrist just off the edge.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Make a fist with your hand.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Extend your wrist upward, then slowly lower it back down, repeating.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:18"
+    }
+  ],
+  "video_length": 437
+}

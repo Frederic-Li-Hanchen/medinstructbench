@@ -1,0 +1,20 @@
+{
+  "sample_id": 2587,
+  "video_id": "bAHs6z2hUqs",
+  "question": "how to re-check a tourniquet?",
+  "segment_start": "02:12",
+  "segment_end": "02:43",
+  "steps_list": [
+    {
+      "step_caption": "Recheck the tourniquet at regular intervals and whenever the patient is moved.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Ensure the tourniquet remains properly secured and bleeding is under control.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:43"
+    }
+  ],
+  "video_length": 167
+}

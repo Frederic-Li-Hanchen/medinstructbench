@@ -1,0 +1,30 @@
+{
+  "sample_id": 11282,
+  "video_id": "nnzqgRQG42U",
+  "question": "How to apply Low Dye taping for arch support and plantar fasciitis?",
+  "segment_start": "00:07",
+  "segment_end": "01:59",
+  "steps_list": [
+    {
+      "step_caption": "Apply the anchor strap",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:21"
+    },
+    {
+      "step_caption": "Apply two locking straps",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Apply the horizontal strips",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Apply the final anchor strap",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:59"
+    }
+  ],
+  "video_length": 147
+}

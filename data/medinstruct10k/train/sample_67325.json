@@ -1,0 +1,30 @@
+{
+  "sample_id": 67325,
+  "video_id": "e4MVbd8m55U",
+  "question": "how to perform steam inhalation with essential oils",
+  "segment_start": "00:51",
+  "segment_end": "02:58",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the steam bath by adding essential oil to a bowl and pouring in boiling water.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Drape a towel over your head and the bowl to create a steam tent, and inhale.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Wipe your face with a cold cloth soaked in ice water to cool down.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Empty the cooled water from the bowl to repeat the steam inhalation process.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "02:58"
+    }
+  ],
+  "video_length": 244
+}

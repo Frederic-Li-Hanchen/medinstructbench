@@ -1,0 +1,25 @@
+{
+  "sample_id": 69026,
+  "video_id": "vsYg7UTPqKM",
+  "question": "how to inject insulin into the body?",
+  "segment_start": "00:58",
+  "segment_end": "02:04",
+  "steps_list": [
+    {
+      "step_caption": "Identify the three areas on the body where insulin can be injected: the arm, stomach, and outer hip.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Learn the three essential steps to inject insulin: pull the skin, place the needle, and push the plunger.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Lift the shirt up to expose the injection site on the stomach.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:04"
+    }
+  ],
+  "video_length": 226
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 1586,
+  "video_id": "wc4SVuNm_bs",
+  "question": "how to insert and remove a donut pessary",
+  "segment_start": "00:09",
+  "segment_end": "01:39",
+  "steps_list": [
+    {
+      "step_caption": "Review the materials needed for the procedure.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Place the hose clamp over the can holder to simulate the pubic arch.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Apply gel to the donut pessary.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Insert the pessary into the simulated vaginal canal.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Remove the pessary by hooking a finger into its center and pulling it out.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:39"
+    }
+  ],
+  "video_length": 100
+}

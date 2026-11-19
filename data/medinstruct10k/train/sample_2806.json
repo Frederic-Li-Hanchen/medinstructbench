@@ -1,0 +1,25 @@
+{
+  "sample_id": 2806,
+  "video_id": "IjagQ3-px-A",
+  "question": "how to apply a tourniquet?",
+  "segment_start": "03:58",
+  "segment_end": "04:53",
+  "steps_list": [
+    {
+      "step_caption": "Wrap a protective bandage two inches distal to the wound.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:15"
+    },
+    {
+      "step_caption": "Apply the tourniquet over the bandage, pull the strap tightly through the buckle, and secure it.",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:44"
+    },
+    {
+      "step_caption": "Record the time of application on the tourniquet and keep it visible.",
+      "step_caption_start": "04:44",
+      "step_caption_end": "04:53"
+    }
+  ],
+  "video_length": 292
+}

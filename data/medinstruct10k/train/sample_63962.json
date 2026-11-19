@@ -1,0 +1,20 @@
+{
+  "sample_id": 63962,
+  "video_id": "U25kRylCg04",
+  "question": "how to fix a broken leg with a blanket?",
+  "segment_start": "12:19",
+  "segment_end": "12:49",
+  "steps_list": [
+    {
+      "step_caption": "Place a blanket between the legs.",
+      "step_caption_start": "12:19",
+      "step_caption_end": "12:39"
+    },
+    {
+      "step_caption": "Tie the legs together.",
+      "step_caption_start": "12:39",
+      "step_caption_end": "12:49"
+    }
+  ],
+  "video_length": 1069
+}

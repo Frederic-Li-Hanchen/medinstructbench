@@ -1,0 +1,20 @@
+{
+  "sample_id": 12898,
+  "video_id": "gdsN25LJGqE",
+  "question": "how to apply gauze on the wound?",
+  "segment_start": "00:18",
+  "segment_end": "00:52",
+  "steps_list": [
+    {
+      "step_caption": "Place the split gauze around the wound.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Peel off the tape.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:52"
+    }
+  ],
+  "video_length": 122
+}

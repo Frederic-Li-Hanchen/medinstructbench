@@ -1,0 +1,30 @@
+{
+  "sample_id": 58586,
+  "video_id": "yppNkMrKQb4",
+  "question": "how to safely sit down using a walker",
+  "segment_start": "01:18",
+  "segment_end": "01:37",
+  "steps_list": [
+    {
+      "step_caption": "Back yourself up until the backs of your legs touch the chair.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Let go of the walker with one hand and reach back for the armrest.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Take your other hand and reach for the other armrest.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Slowly and carefully lower yourself down into the chair.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:37"
+    }
+  ],
+  "video_length": 115
+}

@@ -1,0 +1,52 @@
+{
+  "sample_id": 683,
+  "question": "How to apply eye ointment directly into the eye?",
+  "video_id": "QeTqTIS1qdQ",
+  "segment_start": "01:41",
+  "segment_end": "03:43",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands and face so they are clean before applying the eye ointment.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Inspect the ointment tube and applicator tip to make sure it is not expired or dirty.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:49"
+    },
+    {
+      "step_caption": "Remove the cap from the ointment tube.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Pull the lower eyelid down with your non-dominant hand.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Hold the ointment applicator in your dominant hand.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Squeeze about a quarter-inch ribbon of ointment into the lower eyelid pocket.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:27"
+    },
+    {
+      "step_caption": "Close the eye and wipe away excess ointment with a tissue.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:38"
+    },
+    {
+      "step_caption": "Recap the ointment tube and store it where you remember.",
+      "step_caption_start": "03:38",
+      "step_caption_end": "03:43"
+    }
+  ],
+  "video_length": 420
+}

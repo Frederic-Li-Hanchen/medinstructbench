@@ -1,0 +1,25 @@
+{
+  "sample_id": 68,
+  "video_id": "91ZjDtw3Ywk",
+  "question": "how to clean the area around the implant?",
+  "segment_start": "00:41",
+  "segment_end": "01:45",
+  "steps_list": [
+    {
+      "step_caption": "Clean the visible parts of the implant with an electric toothbrush.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Floss between the implant and the adjacent tooth using a zigzag motion.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Repeat the flossing motion on the other side of the implant.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:45"
+    }
+  ],
+  "video_length": 153
+}

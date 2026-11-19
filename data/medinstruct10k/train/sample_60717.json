@@ -1,0 +1,25 @@
+{
+  "sample_id": 60717,
+  "video_id": "IFiyZalv2_E",
+  "question": "how to perform a gross pathological examination of brain specimens for atrophy and infarcts?",
+  "segment_start": "09:29",
+  "segment_end": "10:21",
+  "steps_list": [
+    {
+      "step_caption": "Assess the cortex for atrophy.",
+      "step_caption_start": "09:29",
+      "step_caption_end": "09:52"
+    },
+    {
+      "step_caption": "Inspect the white matter for infarcts.",
+      "step_caption_start": "09:52",
+      "step_caption_end": "10:06"
+    },
+    {
+      "step_caption": "Evaluate the ventricular size.",
+      "step_caption_start": "10:06",
+      "step_caption_end": "10:21"
+    }
+  ],
+  "video_length": 976
+}

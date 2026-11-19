@@ -1,0 +1,52 @@
+{
+  "sample_id": 406,
+  "question": "What is the first aid treatment for a broken rib?",
+  "video_id": "EP5So-SyUNw",
+  "segment_start": "00:30",
+  "segment_end": "02:00",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Apply ice or a cold pack to the injured rib area for 10 to 15 minutes.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Remove the cold pack after 10 to 15 minutes.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Make a pad by filling a grocery bag with clothing or soft rags.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Place the padded bag against the injured area of the chest.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Wrap an elastic bandage around the person to hold the pad in place.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Layer several strips of adhesive tape over the injury from the breastbone around the side to the spine.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Place the padded bag over the taped area.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Apply the pressure bandage to hold the bag, or have the person hold it in place.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:00"
+    }
+  ],
+  "video_length": 134
+}

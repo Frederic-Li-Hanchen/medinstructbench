@@ -1,0 +1,25 @@
+{
+  "sample_id": 55869,
+  "video_id": "woCegmBnBk0",
+  "question": "how to treat a cat bite?",
+  "segment_start": "00:36",
+  "segment_end": "01:01",
+  "steps_list": [
+    {
+      "step_caption": "Rinse the soap from the wound and apply antiseptic",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Apply pressure to the wound and keep it elevated",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Cover the wound with antibiotic ointment and gauze",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:01"
+    }
+  ],
+  "video_length": 88
+}

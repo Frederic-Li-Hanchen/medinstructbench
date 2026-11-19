@@ -1,0 +1,35 @@
+{
+  "sample_id": 1215,
+  "video_id": "z41Lql3hw5s",
+  "question": "how to use a therapeutic gel pack for heat and cold therapy?",
+  "segment_start": "00:26",
+  "segment_end": "04:55",
+  "steps_list": [
+    {
+      "step_caption": "Examine the features of the therapeutic gel pack.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Wrap the gel pack around various body parts using the straps.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Prepare the gel pack for heat therapy using the hot water method.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "03:26"
+    },
+    {
+      "step_caption": "Prepare the gel pack for heat therapy using the microwave method.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "04:49"
+    },
+    {
+      "step_caption": "Prepare the gel pack for cold therapy by placing it in the freezer.",
+      "step_caption_start": "04:49",
+      "step_caption_end": "04:55"
+    }
+  ],
+  "video_length": 425
+}

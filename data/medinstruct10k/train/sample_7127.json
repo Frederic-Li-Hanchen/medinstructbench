@@ -1,0 +1,40 @@
+{
+  "sample_id": 7127,
+  "video_id": "FArgvKvvqGU",
+  "question": "how to use a dry powder inhaler?",
+  "segment_start": "09:30",
+  "segment_end": "10:57",
+  "steps_list": [
+    {
+      "step_caption": "Open the cap and mouthpiece of the capsule-based dry powder inhaler.",
+      "step_caption_start": "09:30",
+      "step_caption_end": "09:45"
+    },
+    {
+      "step_caption": "Insert the medication capsule, close the mouthpiece, and press the button to pierce the capsule.",
+      "step_caption_start": "09:45",
+      "step_caption_end": "09:54"
+    },
+    {
+      "step_caption": "Exhale completely, inhale the medication deeply, and hold your breath for 10 seconds.",
+      "step_caption_start": "09:54",
+      "step_caption_end": "10:07"
+    },
+    {
+      "step_caption": "Open the mouthpiece and dispose of the used capsule.",
+      "step_caption_start": "10:07",
+      "step_caption_end": "10:16"
+    },
+    {
+      "step_caption": "Open the cover of the multi-dose dry powder inhaler to load the medication dose.",
+      "step_caption_start": "10:16",
+      "step_caption_end": "10:40"
+    },
+    {
+      "step_caption": "Exhale completely, inhale the medication deeply, and hold your breath for 10 seconds.",
+      "step_caption_start": "10:40",
+      "step_caption_end": "10:57"
+    }
+  ],
+  "video_length": 806
+}

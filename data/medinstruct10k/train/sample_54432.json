@@ -1,0 +1,50 @@
+{
+  "sample_id": 54432,
+  "video_id": "fz2WCNbBDBM",
+  "question": "how to use a nebulizer?",
+  "segment_start": "00:42",
+  "segment_end": "02:17",
+  "steps_list": [
+    {
+      "step_caption": "Pour medicine into the nebulizer cup.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Reattach the nebulizer pieces.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Plug the tubing into the machine.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Plug the tubing into the nebulizer cup.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Place the mouthpiece in the child's mouth.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Turn on the machine.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Breathe in and out normally.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Tap the cup to nebulize remaining medicine.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:17"
+    }
+  ],
+  "video_length": 214
+}

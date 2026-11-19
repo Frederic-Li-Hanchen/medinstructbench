@@ -1,0 +1,30 @@
+{
+  "sample_id": 12227,
+  "video_id": "ijyBOCR8a2E",
+  "question": "how to extract keratin plugs from the nose?",
+  "segment_start": "00:33",
+  "segment_end": "01:12",
+  "steps_list": [
+    {
+      "step_caption": "Extract an exposed keratin plug from the nose using tweezers.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Identify other keratin plugs sticking out of the pores.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Grasp a keratin plug with tweezers and carefully pull it out.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Inspect the extracted keratin plug on the tweezers.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:12"
+    }
+  ],
+  "video_length": 431
+}

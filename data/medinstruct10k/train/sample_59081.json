@@ -1,0 +1,30 @@
+{
+  "sample_id": 59081,
+  "video_id": "y3KkFx-T3PU",
+  "question": "how to remove dry earwax from the ear?",
+  "segment_start": "00:23",
+  "segment_end": "01:38",
+  "steps_list": [
+    {
+      "step_caption": "Scoop out the earwax using a lighted ear curette.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Pull the earwax out and place it on a tissue.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Check the ear canal using an endoscope.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Check the extracted earwax.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:38"
+    }
+  ],
+  "video_length": 104
+}

@@ -1,0 +1,32 @@
+{
+  "sample_id": 2537,
+  "question": "How to keep that fluid in joints moving for pain relief while seated?",
+  "video_id": "F_oVq75vL1s",
+  "segment_start": "01:04",
+  "segment_end": "01:37",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "While seated, kick your leg out in small kicks to promote mobility and blood flow.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Do seated leg pull-aparts by pushing your knees outward, with or without a resistance band.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Extend one leg forward and lean your chest forward to stretch the hamstring.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "March in place while seated, doing 5 to 10 repetitions every half hour.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:37"
+    }
+  ],
+  "video_length": 386
+}

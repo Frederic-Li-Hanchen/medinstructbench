@@ -1,0 +1,25 @@
+{
+  "sample_id": 2989,
+  "video_id": "KwCExykwVGI",
+  "question": "how to clean up and reposition a patient after dressing a pressure ulcer?",
+  "segment_start": "08:10",
+  "segment_end": "08:26",
+  "steps_list": [
+    {
+      "step_caption": "Discard soiled supplies.",
+      "step_caption_start": "08:10",
+      "step_caption_end": "08:13"
+    },
+    {
+      "step_caption": "Remove gloves and perform hand hygiene.",
+      "step_caption_start": "08:13",
+      "step_caption_end": "08:18"
+    },
+    {
+      "step_caption": "Reposition the patient comfortably and ensure the pressure ulcer is protected.",
+      "step_caption_start": "08:18",
+      "step_caption_end": "08:26"
+    }
+  ],
+  "video_length": 508
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 7723,
+  "video_id": "xCWL1dvvesk",
+  "question": "how to prepare for decubitus ulcer irrigation?",
+  "segment_start": "04:19",
+  "segment_end": "04:48",
+  "steps_list": [
+    {
+      "step_caption": "Place a linen saver underneath the wound.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:25"
+    },
+    {
+      "step_caption": "Place a separate basin under the wound to catch the saline.",
+      "step_caption_start": "04:25",
+      "step_caption_end": "04:34"
+    },
+    {
+      "step_caption": "Open up the sterile irrigation tray.",
+      "step_caption_start": "04:34",
+      "step_caption_end": "04:48"
+    }
+  ],
+  "video_length": 513
+}

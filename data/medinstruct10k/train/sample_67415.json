@@ -1,0 +1,35 @@
+{
+  "sample_id": 67415,
+  "video_id": "9otdXmIMplY",
+  "question": "how to properly ice an injured area?",
+  "segment_start": "00:08",
+  "segment_end": "01:27",
+  "steps_list": [
+    {
+      "step_caption": "Avoid placing ice over an area with a nerve",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Place a cushion between the ice and the tissue",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Move the ice around to distribute it evenly",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Limit ice application to a maximum of 20 minutes per area",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Apply ice multiple times a day",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:27"
+    }
+  ],
+  "video_length": 158
+}

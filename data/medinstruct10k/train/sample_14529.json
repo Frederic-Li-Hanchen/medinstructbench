@@ -1,0 +1,25 @@
+{
+  "sample_id": 14529,
+  "video_id": "vZvY_pPfLKQ",
+  "question": "how to give rescue breaths to an infant?",
+  "segment_start": "02:36",
+  "segment_end": "03:07",
+  "steps_list": [
+    {
+      "step_caption": "Tilt the infant's head back and lift the chin to open the airway.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Cover the infant's mouth and nose with your mouth and give two rescue breaths.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Return to the position to give chest compressions.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:07"
+    }
+  ],
+  "video_length": 187
+}

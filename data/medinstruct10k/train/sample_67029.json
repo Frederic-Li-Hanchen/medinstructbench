@@ -1,0 +1,25 @@
+{
+  "sample_id": 67029,
+  "video_id": "wJgXIdqdL4I",
+  "question": "how to hop to using the crutches?",
+  "segment_start": "00:20",
+  "segment_end": "00:39",
+  "steps_list": [
+    {
+      "step_caption": "Make sure the crutches are wider than the body.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Place hands down through the crutches with the non-weight bearing foot off the ground.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Hop to the line of the crutch.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:39"
+    }
+  ],
+  "video_length": 54
+}

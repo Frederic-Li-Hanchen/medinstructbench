@@ -1,0 +1,35 @@
+{
+  "sample_id": 27680,
+  "video_id": "40fZ-1-LC9s",
+  "question": "how to perform chest compressions?",
+  "segment_start": "01:53",
+  "segment_end": "03:29",
+  "steps_list": [
+    {
+      "step_caption": "Place the heel of one hand in the center of the chest, interlock the fingers of your other hand, and position your shoulders directly over your hands.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Perform 30 deep chest compressions, pushing down 5 to 6 centimeters.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Open the airway by tilting the head back and lifting the chin, then pinch the nose and deliver two rescue breaths.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Resume performing another set of 30 chest compressions.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Deliver two more rescue breaths and continue the cycle of compressions and breaths.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:29"
+    }
+  ],
+  "video_length": 280
+}

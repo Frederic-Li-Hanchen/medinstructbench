@@ -1,0 +1,25 @@
+{
+  "sample_id": 59909,
+  "video_id": "eeS2JNLNkzU",
+  "question": "how to administer a glucagon injection for a diabetic emergency",
+  "segment_start": "01:47",
+  "segment_end": "02:13",
+  "steps_list": [
+    {
+      "step_caption": "Inject glucagon immediately.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Call an ambulance.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Give them fast-acting sugar when awake.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:13"
+    }
+  ],
+  "video_length": 156
+}

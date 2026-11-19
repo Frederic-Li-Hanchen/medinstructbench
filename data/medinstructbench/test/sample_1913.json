@@ -1,0 +1,47 @@
+{
+  "sample_id": 1913,
+  "question": "How to perform hip external rotations to stretch and treat the hip?",
+  "video_id": "lZrZGmMsAMw",
+  "segment_start": "04:51",
+  "segment_end": "05:42",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back and place one ankle just above the kneecap of the opposite leg.",
+      "step_caption_start": "04:51",
+      "step_caption_end": "05:01"
+    },
+    {
+      "step_caption": "Let the crossed leg drop outward into a figure-four stretch.",
+      "step_caption_start": "05:01",
+      "step_caption_end": "05:06"
+    },
+    {
+      "step_caption": "Sit in a chair to do the stretch seated.",
+      "step_caption_start": "05:06",
+      "step_caption_end": "05:12"
+    },
+    {
+      "step_caption": "While seated, cross one ankle over the opposite knee.",
+      "step_caption_start": "05:12",
+      "step_caption_end": "05:14"
+    },
+    {
+      "step_caption": "Press the crossed knee down gently to stretch the hip into external rotation.",
+      "step_caption_start": "05:14",
+      "step_caption_end": "05:19"
+    },
+    {
+      "step_caption": "Cross the other leg to compare how far each knee drops.",
+      "step_caption_start": "05:19",
+      "step_caption_end": "05:21"
+    },
+    {
+      "step_caption": "Stretch the tighter side until it matches the other, avoiding any sharp pain.",
+      "step_caption_start": "05:21",
+      "step_caption_end": "05:42"
+    }
+  ],
+  "video_length": 630
+}

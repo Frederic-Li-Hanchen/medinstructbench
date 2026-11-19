@@ -1,0 +1,25 @@
+{
+  "sample_id": 65682,
+  "video_id": "DV_9dbCmeFs",
+  "question": "how to walk using forearm crutches",
+  "segment_start": "03:48",
+  "segment_end": "05:11",
+  "steps_list": [
+    {
+      "step_caption": "Execute a four-point gait by advancing one crutch followed by the opposite foot.",
+      "step_caption_start": "03:48",
+      "step_caption_end": "04:42"
+    },
+    {
+      "step_caption": "Execute a two-point gait by advancing a crutch and the opposite foot simultaneously.",
+      "step_caption_start": "04:42",
+      "step_caption_end": "04:53"
+    },
+    {
+      "step_caption": "Execute a swing-through gait by bearing your weight on the crutches and hopping forward.",
+      "step_caption_start": "04:53",
+      "step_caption_end": "05:11"
+    }
+  ],
+  "video_length": 537
+}

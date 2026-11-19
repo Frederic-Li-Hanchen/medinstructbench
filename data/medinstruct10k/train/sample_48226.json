@@ -1,0 +1,25 @@
+{
+  "sample_id": 48226,
+  "video_id": "f4AIBtKEDYA",
+  "question": "how to close the safety plug on a gastrostomy tube button?",
+  "segment_start": "03:09",
+  "segment_end": "03:29",
+  "steps_list": [
+    {
+      "step_caption": "Show the gastrostomy tube button",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Open the safety plug on the gastrostomy tube button",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Close the safety plug on the gastrostomy tube button",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:29"
+    }
+  ],
+  "video_length": 829
+}

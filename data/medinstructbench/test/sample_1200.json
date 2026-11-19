@@ -1,0 +1,22 @@
+{
+  "sample_id": 1200,
+  "question": "How can I exercise to strengthen my hamstring?",
+  "video_id": "35zoRRUDVYo",
+  "segment_start": "03:33",
+  "segment_end": "04:56",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit on the floor with your knees bent and place a towel under the heel of the exercising leg.",
+      "step_caption_start": "03:33",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "Press through the heel and slide it back toward you along the floor to engage the hamstring, then slowly slide it back out, repeating within a comfortable range.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "04:56"
+    }
+  ],
+  "video_length": 464
+}

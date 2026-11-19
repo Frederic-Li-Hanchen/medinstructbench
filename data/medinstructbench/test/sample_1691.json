@@ -1,0 +1,37 @@
+{
+  "sample_id": 1691,
+  "question": "How to measure the depth of the wound using cotton tipped applicator?",
+  "video_id": "jIG7mhnQknY",
+  "segment_start": "01:20",
+  "segment_end": "01:48",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Take a cotton-tipped applicator to measure the depth at the deepest portion of the wound.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Gently insert the applicator into the deepest portion of the wound.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Place your forefinger and thumb on the applicator at the wound edge.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Withdraw the applicator from the wound while keeping your grip.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Measure from the tip of the swab to where your fingers meet using a measuring device to obtain the depth.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:48"
+    }
+  ],
+  "video_length": 220
+}

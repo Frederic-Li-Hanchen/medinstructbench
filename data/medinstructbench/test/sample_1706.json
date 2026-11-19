@@ -1,0 +1,22 @@
+{
+  "sample_id": 1706,
+  "question": "How to perform isometric neck rotations?",
+  "video_id": "7otHwtg72wM",
+  "segment_start": "01:59",
+  "segment_end": "02:35",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place your left hand on the side of your head and press your head into it as if rotating, letting the hand stop any movement.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Switch to your right hand on the other side of your head and press to rotate the other way, holding 3-5 seconds, 5 times per side.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:35"
+    }
+  ],
+  "video_length": 601
+}

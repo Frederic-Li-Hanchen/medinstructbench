@@ -1,0 +1,60 @@
+{
+  "sample_id": 24250,
+  "video_id": "F-pNugnGzmY",
+  "question": "how to insert an iv line",
+  "segment_start": "03:41",
+  "segment_end": "07:17",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the angiocath and assess the patient",
+      "step_caption_start": "03:41",
+      "step_caption_end": "04:24"
+    },
+    {
+      "step_caption": "Apply the tourniquet",
+      "step_caption_start": "04:24",
+      "step_caption_end": "04:50"
+    },
+    {
+      "step_caption": "Put on non-sterile gloves",
+      "step_caption_start": "04:50",
+      "step_caption_end": "04:58"
+    },
+    {
+      "step_caption": "Cleanse the IV site",
+      "step_caption_start": "04:58",
+      "step_caption_end": "05:15"
+    },
+    {
+      "step_caption": "Insert the needle into the vein and look for blood flashback",
+      "step_caption_start": "05:15",
+      "step_caption_end": "05:46"
+    },
+    {
+      "step_caption": "Separate the angiocath from the needle and apply pressure",
+      "step_caption_start": "05:46",
+      "step_caption_end": "05:52"
+    },
+    {
+      "step_caption": "Release the tourniquet",
+      "step_caption_start": "05:52",
+      "step_caption_end": "05:58"
+    },
+    {
+      "step_caption": "Connect the saline lock and flush the IV",
+      "step_caption_start": "05:58",
+      "step_caption_end": "06:21"
+    },
+    {
+      "step_caption": "Apply a transparent dressing to secure the IV",
+      "step_caption_start": "06:21",
+      "step_caption_end": "06:39"
+    },
+    {
+      "step_caption": "Label the dressing and conclude the procedure",
+      "step_caption_start": "06:39",
+      "step_caption_end": "07:17"
+    }
+  ],
+  "video_length": 463
+}

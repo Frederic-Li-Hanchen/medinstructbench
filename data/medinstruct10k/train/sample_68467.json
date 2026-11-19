@@ -1,0 +1,25 @@
+{
+  "sample_id": 68467,
+  "video_id": "2LccuhdM4qM",
+  "question": "how to prepare for the coronal polish procedure?",
+  "segment_start": "00:04",
+  "segment_end": "00:40",
+  "steps_list": [
+    {
+      "step_caption": "Gather the required armamentarium.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Place the bib and glasses on the patient.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Lay the patient back in a semi-supine position.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:40"
+    }
+  ],
+  "video_length": 293
+}

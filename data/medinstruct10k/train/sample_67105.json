@@ -1,0 +1,50 @@
+{
+  "sample_id": 67105,
+  "video_id": "bAHs6z2hUqs",
+  "question": "how to apply a tourniquet?",
+  "segment_start": "00:28",
+  "segment_end": "02:43",
+  "steps_list": [
+    {
+      "step_caption": "Insert the wounded extremity through the loop of the self-adhering band.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Apply the tourniquet to the upper portion of the extremity.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Pass the free running end of the self-adhering band through the friction adapter buckle.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Pull the securing band tight and fasten the band back onto itself.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Tighten the windlass only until the bleeding stops.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Lock the windlass in place using the windlass clip.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Feed the remaining length of the securing strap through the windlass clip and secure the fastening strap.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Document the time the tourniquet was applied on the windlass strap.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:43"
+    }
+  ],
+  "video_length": 167
+}

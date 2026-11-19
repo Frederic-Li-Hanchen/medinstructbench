@@ -1,0 +1,22 @@
+{
+  "sample_id": 3034,
+  "question": "How to fix neck stiffness with chin tucks?",
+  "video_id": "AtKU8zw2Jxg",
+  "segment_start": "00:25",
+  "segment_end": "01:33",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Perform chin tucks by drawing the chin straight back while keeping it level, holding 3\u20135 seconds, then relaxing, about five times.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Place a finger in front of the chin as a target and tuck the chin back away from it, holding 3\u20135 seconds before relaxing.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:33"
+    }
+  ],
+  "video_length": 595
+}

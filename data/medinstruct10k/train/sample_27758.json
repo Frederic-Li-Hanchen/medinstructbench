@@ -1,0 +1,25 @@
+{
+  "sample_id": 27758,
+  "video_id": "BKpuDLpSgPM",
+  "question": "how to check if a person is breathing?",
+  "segment_start": "00:12",
+  "segment_end": "00:36",
+  "steps_list": [
+    {
+      "step_caption": "Open the airway using the head-tilt/chin-lift method.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Look, listen, and feel for signs of normal breathing for up to 10 seconds.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Pinch the victim's nose and give two slow rescue breaths if breathing is absent.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:36"
+    }
+  ],
+  "video_length": 145
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 60028,
+  "video_id": "TcYBgS_UtCc",
+  "question": "how to perform chest compressions with the dominant hand?",
+  "segment_start": "00:00",
+  "segment_end": "00:26",
+  "steps_list": [
+    {
+      "step_caption": "Place the ball of your dominant hand on the center of the patient's chest.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:07"
+    },
+    {
+      "step_caption": "Take your other hand and interlock it with the dominant hand.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:12"
+    },
+    {
+      "step_caption": "Place the ball of your dominant hand on the center of the patient's chest again.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Interlock your other hand with the dominant hand again.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:26"
+    }
+  ],
+  "video_length": 52
+}

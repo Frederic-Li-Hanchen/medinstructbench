@@ -1,0 +1,35 @@
+{
+  "sample_id": 62990,
+  "video_id": "wCKOkDM3mgI",
+  "question": "how to clean a custom earpiece",
+  "segment_start": "00:17",
+  "segment_end": "01:16",
+  "steps_list": [
+    {
+      "step_caption": "Remove the digital module from the custom earpiece.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Wipe any debris off the digital module using a cleaning cloth.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Clean the earpiece surfaces and cavities with a wax loop.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Wash the earpiece using cleaner or warm soapy water.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Dry the earpiece thoroughly before reinserting the digital module.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:16"
+    }
+  ],
+  "video_length": 78
+}

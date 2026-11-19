@@ -1,0 +1,25 @@
+{
+  "sample_id": 28604,
+  "video_id": "7XuNmrGzdQ8",
+  "question": "how to check for breathing and perform rescue breaths using a bag valve mask?",
+  "segment_start": "00:41",
+  "segment_end": "00:56",
+  "steps_list": [
+    {
+      "step_caption": "Tilt the victim's head and lift their chin.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Look, listen, and feel for breathing, and watch the chest for rising.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Use a bag valve mask to give rescue breaths.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "00:56"
+    }
+  ],
+  "video_length": 147
+}

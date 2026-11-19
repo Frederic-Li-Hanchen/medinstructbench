@@ -1,0 +1,30 @@
+{
+  "sample_id": 15826,
+  "video_id": "jFBD1wZvXIc",
+  "question": "how to measure hip internal and external rotation using a goniometer",
+  "segment_start": "01:01",
+  "segment_end": "02:28",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Measure hip internal rotation.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Have the patient perform external rotation.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Measure hip external rotation.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:28"
+    }
+  ],
+  "video_length": 147
+}

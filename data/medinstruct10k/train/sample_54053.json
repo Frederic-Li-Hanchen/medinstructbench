@@ -1,0 +1,35 @@
+{
+  "sample_id": 54053,
+  "video_id": "yCIhu_MLdJs",
+  "question": "how to make a tourniquet?",
+  "segment_start": "01:48",
+  "segment_end": "06:44",
+  "steps_list": [
+    {
+      "step_caption": "Wrap a belt around your arm and pull tight to stop the bleeding",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Use a sock and a stick to make a makeshift tourniquet",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Use a t-shirt and a stick to create a tourniquet",
+      "step_caption_start": "02:55",
+      "step_caption_end": "04:02"
+    },
+    {
+      "step_caption": "Use duct tape and a stick to fashion a tourniquet",
+      "step_caption_start": "04:02",
+      "step_caption_end": "05:16"
+    },
+    {
+      "step_caption": "Add extra padding over the artery if the bleeding doesn't stop",
+      "step_caption_start": "05:16",
+      "step_caption_end": "06:44"
+    }
+  ],
+  "video_length": 438
+}

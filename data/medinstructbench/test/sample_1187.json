@@ -1,0 +1,57 @@
+{
+  "sample_id": 1187,
+  "question": "How to fix rounded shoulders by performing lift offs with a wall?",
+  "video_id": "Lh6hm2sfAxA",
+  "segment_start": "00:52",
+  "segment_end": "03:11",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand next to a door or wall, spacing your body slightly away from it.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Lean into the door with the elbows bent and forearms flush against it.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Perform a chin retraction by drawing the chin backward with two fingers.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Slide the arms up the door at about 45 degrees, toward the corners, as far as you can reach.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Keeping the elbows locked straight, lift the arms off the door and draw them back; hold 10\u201315 seconds, relax, and repeat 3\u20135 times.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Stand with your back against the door.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Place the feet about hip-width apart.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Place the elbows on the door with the body flush against it from head to hips.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Drive the elbows into the door to lift the body forward off it; hold 15\u201320 seconds, relax, and repeat 3\u20135 times.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "03:11"
+    }
+  ],
+  "video_length": 615
+}

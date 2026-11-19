@@ -1,0 +1,32 @@
+{
+  "sample_id": 1666,
+  "question": "How to get rid of a stiff neck by extending the neck backward with a towel?",
+  "video_id": "jc_YQ3PiDNA",
+  "segment_start": "05:18",
+  "segment_end": "06:42",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the towel behind the base of the neck and pull down firmly on both ends.",
+      "step_caption_start": "05:18",
+      "step_caption_end": "05:41"
+    },
+    {
+      "step_caption": "Extend the head and neck backward against the towel support, moving only as far as is comfortable.",
+      "step_caption_start": "05:41",
+      "step_caption_end": "06:16"
+    },
+    {
+      "step_caption": "Tuck the chin in first to set correct posture before extending the neck.",
+      "step_caption_start": "06:16",
+      "step_caption_end": "06:21"
+    },
+    {
+      "step_caption": "From the chin tuck, extend the head backward over the towel, avoiding jutting the chin forward.",
+      "step_caption_start": "06:21",
+      "step_caption_end": "06:42"
+    }
+  ],
+  "video_length": 671
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 67655,
+  "video_id": "RBl-lMHlDu0",
+  "question": "how to administer a glucagon injection",
+  "segment_start": "05:05",
+  "segment_end": "05:37",
+  "steps_list": [
+    {
+      "step_caption": "Recheck the five rights of the medication",
+      "step_caption_start": "05:05",
+      "step_caption_end": "05:23"
+    },
+    {
+      "step_caption": "Identify the location for the injection",
+      "step_caption_start": "05:23",
+      "step_caption_end": "05:29"
+    },
+    {
+      "step_caption": "Cleanse the injection site with an alcohol wipe",
+      "step_caption_start": "05:29",
+      "step_caption_end": "05:37"
+    }
+  ],
+  "video_length": 439
+}

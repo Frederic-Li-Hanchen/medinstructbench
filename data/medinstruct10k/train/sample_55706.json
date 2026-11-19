@@ -1,0 +1,30 @@
+{
+  "sample_id": 55706,
+  "video_id": "5MNvseNtpBw",
+  "question": "how to perform a posture test for tmj",
+  "segment_start": "00:21",
+  "segment_end": "02:07",
+  "steps_list": [
+    {
+      "step_caption": "Sit up straight and lightly tap teeth.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Raise right shoulder, tap teeth, then repeat with left shoulder.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Rotate right shoulder forward, tap teeth, then repeat with left shoulder.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Hike up right hip, tap teeth, then repeat with left hip.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "02:07"
+    }
+  ],
+  "video_length": 162
+}

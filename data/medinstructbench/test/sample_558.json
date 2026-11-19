@@ -1,0 +1,22 @@
+{
+  "sample_id": 558,
+  "question": "How to sit properly to prevent pain from a pinched nerve?",
+  "video_id": "drP_sp-nPog",
+  "segment_start": "04:10",
+  "segment_end": "04:32",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Avoid sitting in a slumped posture.",
+      "step_caption_start": "04:10",
+      "step_caption_end": "04:16"
+    },
+    {
+      "step_caption": "Place a throw pillow behind your low back for support when sitting in a recliner.",
+      "step_caption_start": "04:16",
+      "step_caption_end": "04:32"
+    }
+  ],
+  "video_length": 849
+}

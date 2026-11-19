@@ -1,0 +1,25 @@
+{
+  "sample_id": 19985,
+  "video_id": "wjiZaCJ6tCA",
+  "question": "how to demonstrate the mechanics of cervical spine compression during neck movements",
+  "segment_start": "02:36",
+  "segment_end": "02:54",
+  "steps_list": [
+    {
+      "step_caption": "Apply downward pressure on the top of the skeleton's head to simulate spinal compression.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Rotate the skeleton's head from side to side while maintaining the downward pressure.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Move the skeleton's head forward and backward while continuing to apply downward pressure.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "02:54"
+    }
+  ],
+  "video_length": 454
+}

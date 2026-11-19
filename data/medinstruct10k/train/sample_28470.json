@@ -1,0 +1,30 @@
+{
+  "sample_id": 28470,
+  "video_id": "5TahRMklod8",
+  "question": "how to inflate the cuff?",
+  "segment_start": "02:31",
+  "segment_end": "03:01",
+  "steps_list": [
+    {
+      "step_caption": "Palpate the brachial artery.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Wrap the blood pressure cuff around the arm.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Palpate the brachial or radial artery while inflating the cuff.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Deflate the cuff.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:01"
+    }
+  ],
+  "video_length": 201
+}

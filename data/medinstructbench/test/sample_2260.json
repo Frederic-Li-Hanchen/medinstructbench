@@ -1,0 +1,22 @@
+{
+  "sample_id": 2260,
+  "question": "How to do warm-up exercises to get rid of Tinnitus naturally?",
+  "video_id": "GsCTBeGrT8k",
+  "segment_start": "00:01",
+  "segment_end": "01:06",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place both palms behind your ears on the sides of your head and massage outward repeatedly, then relax.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Massage the top of your head with both palms, moving up and down repeatedly.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "01:06"
+    }
+  ],
+  "video_length": 330
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 28408,
+  "video_id": "qaZrzoH8Jvk",
+  "question": "how to check your pulse at the wrist",
+  "segment_start": "00:31",
+  "segment_end": "00:55",
+  "steps_list": [
+    {
+      "step_caption": "Find the creases at your wrist",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Place two fingers in the groove next to the bone on the thumb side",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Feel your pulse for 30 seconds",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:55"
+    }
+  ],
+  "video_length": 103
+}

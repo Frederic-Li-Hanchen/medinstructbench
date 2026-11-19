@@ -1,0 +1,25 @@
+{
+  "sample_id": 8059,
+  "video_id": "TkrwSZCYNRs",
+  "question": "how to measure forearm crutches?",
+  "segment_start": "00:26",
+  "segment_end": "01:04",
+  "steps_list": [
+    {
+      "step_caption": "Stand up and place the forearm crutch on the arm.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Ensure the elbow is slightly bent to 15-20 degrees.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Set the handle to the height of the hip bone.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:04"
+    }
+  ],
+  "video_length": 151
+}

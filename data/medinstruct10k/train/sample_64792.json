@@ -1,0 +1,40 @@
+{
+  "sample_id": 64792,
+  "video_id": "ssSNtDr6TZg",
+  "question": "how to insert your contact lenses?",
+  "segment_start": "00:25",
+  "segment_end": "01:09",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands with soap.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Dry your hands with a clean, lint-free towel.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Grab a soft lens daily disposable blister pack and check the label.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Peel back the top of the blister pack.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Make sure the edge is facing up and doesn't curl out.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Insert your lenses by putting the lens on your eye.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:09"
+    }
+  ],
+  "video_length": 115
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 7769,
+  "video_id": "isHIQsqCSic",
+  "question": "how to treat someone who has fainted?",
+  "segment_start": "00:19",
+  "segment_end": "01:44",
+  "steps_list": [
+    {
+      "step_caption": "Move the person to a cool, shaded area and take off any heat-retaining clothing.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Have the person drink cool water or a sports drink to replace lost electrolytes.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Apply a cold compress to the person's forehead and fan their body.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 105
+}

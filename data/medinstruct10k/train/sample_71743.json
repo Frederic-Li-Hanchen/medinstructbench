@@ -1,0 +1,30 @@
+{
+  "sample_id": 71743,
+  "video_id": "ejhe8rsv188",
+  "question": "how to make a poultice with yarrow and a bandana",
+  "segment_start": "00:04",
+  "segment_end": "03:01",
+  "steps_list": [
+    {
+      "step_caption": "Rip off yarrow leaves.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Chew the yarrow.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Cover the wound with the wet yarrow.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Tie a bandana over the yarrow.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "03:01"
+    }
+  ],
+  "video_length": 233
+}

@@ -1,0 +1,52 @@
+{
+  "sample_id": 1562,
+  "question": "How to quickly relieve neck pain with a modified chin and shoulder tuck?",
+  "video_id": "dq4XDpC2jsA",
+  "segment_start": "03:41",
+  "segment_end": "05:06",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit in a good upright posture.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "03:57"
+    },
+    {
+      "step_caption": "Use your fingers to drive the chin back into a neck stretch and hold.",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:06"
+    },
+    {
+      "step_caption": "Wing the elbows back until the shoulder blades pinch together.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:21"
+    },
+    {
+      "step_caption": "Slowly raise the arms overhead until the fingertips touch and hold for a couple of seconds.",
+      "step_caption_start": "04:21",
+      "step_caption_end": "04:30"
+    },
+    {
+      "step_caption": "Lower the arms back down to the winged position.",
+      "step_caption_start": "04:30",
+      "step_caption_end": "04:32"
+    },
+    {
+      "step_caption": "Use your fingers to drive the chin back a little further.",
+      "step_caption_start": "04:32",
+      "step_caption_end": "04:35"
+    },
+    {
+      "step_caption": "Pull the winged arms back a little further to deepen the shoulder blade stretch.",
+      "step_caption_start": "04:35",
+      "step_caption_end": "04:39"
+    },
+    {
+      "step_caption": "Repeat the whole sequence about five times with slow, controlled movements.",
+      "step_caption_start": "04:39",
+      "step_caption_end": "05:06"
+    }
+  ],
+  "video_length": 563
+}

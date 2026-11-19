@@ -1,0 +1,35 @@
+{
+  "sample_id": 67590,
+  "video_id": "4vbwD9yWUs4",
+  "question": "how to apply a tourniquet to yourself",
+  "segment_start": "02:42",
+  "segment_end": "04:26",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the tourniquet",
+      "step_caption_start": "02:42",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Place the tourniquet around your arm and pull it tight",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:42"
+    },
+    {
+      "step_caption": "Turn the windlass rod until the bleeding stops",
+      "step_caption_start": "03:42",
+      "step_caption_end": "04:07"
+    },
+    {
+      "step_caption": "Lock the windlass and strap into the clip",
+      "step_caption_start": "04:07",
+      "step_caption_end": "04:18"
+    },
+    {
+      "step_caption": "Secure the time strap over the clip",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:26"
+    }
+  ],
+  "video_length": 297
+}

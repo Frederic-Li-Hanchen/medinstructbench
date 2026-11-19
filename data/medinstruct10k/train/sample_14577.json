@@ -1,0 +1,40 @@
+{
+  "sample_id": 14577,
+  "video_id": "4e8GhNdSUCs",
+  "question": "how to collect a routine urine specimen",
+  "segment_start": "07:32",
+  "segment_end": "09:29",
+  "steps_list": [
+    {
+      "step_caption": "Cleanse the female genitalia.",
+      "step_caption_start": "07:32",
+      "step_caption_end": "08:08"
+    },
+    {
+      "step_caption": "Cleanse the penis.",
+      "step_caption_start": "08:08",
+      "step_caption_end": "08:40"
+    },
+    {
+      "step_caption": "Provide a specimen collector to the patient.",
+      "step_caption_start": "08:40",
+      "step_caption_end": "08:56"
+    },
+    {
+      "step_caption": "Transfer the urine into the specimen container.",
+      "step_caption_start": "08:56",
+      "step_caption_end": "09:03"
+    },
+    {
+      "step_caption": "Place the lid on the container and attach the proper label.",
+      "step_caption_start": "09:03",
+      "step_caption_end": "09:11"
+    },
+    {
+      "step_caption": "Place the container in a biohazard bag.",
+      "step_caption_start": "09:11",
+      "step_caption_end": "09:29"
+    }
+  ],
+  "video_length": 593
+}

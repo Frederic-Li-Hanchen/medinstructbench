@@ -1,0 +1,30 @@
+{
+  "sample_id": 27707,
+  "video_id": "w4PczDTP7Kk",
+  "question": "how to do rescue breathing in an unconscious person?",
+  "segment_start": "02:02",
+  "segment_end": "02:36",
+  "steps_list": [
+    {
+      "step_caption": "Place a CPR mask over the patient's nose and mouth.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Perform a head-tilt chin-lift, pinch the patient's nose, and seal the mask.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Deliver two rescue breaths while observing for chest rise and fall.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Resume chest compressions, maintaining a ratio of 30 compressions to 2 rescue breaths.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:36"
+    }
+  ],
+  "video_length": 160
+}

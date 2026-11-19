@@ -1,0 +1,35 @@
+{
+  "sample_id": 7984,
+  "video_id": "HgwepDw3svY",
+  "question": "how to stand up with the crutches?",
+  "segment_start": "03:10",
+  "segment_end": "03:45",
+  "steps_list": [
+    {
+      "step_caption": "Keep your injured leg off the ground.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Slide to the front of the chair.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Place both crutches in one hand.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Push off the armrest and stand on your good leg.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:36"
+    },
+    {
+      "step_caption": "Move one crutch to the other arm to start walking.",
+      "step_caption_start": "03:36",
+      "step_caption_end": "03:45"
+    }
+  ],
+  "video_length": 359
+}

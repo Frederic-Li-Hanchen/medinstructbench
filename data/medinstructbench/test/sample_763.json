@@ -1,0 +1,42 @@
+{
+  "sample_id": 763,
+  "question": "How to perform the bird dog exercise to strengthen the lower back?",
+  "video_id": "NB98jKPF19o",
+  "segment_start": "06:08",
+  "segment_end": "07:14",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get on all fours on the table to start the bird dog exercise.",
+      "step_caption_start": "06:08",
+      "step_caption_end": "06:26"
+    },
+    {
+      "step_caption": "Align your arms in a straight line from shoulders to wrists and your hips over your knees.",
+      "step_caption_start": "06:26",
+      "step_caption_end": "06:36"
+    },
+    {
+      "step_caption": "Lift one leg back, straighten it at the knee, and hold for about 15 seconds.",
+      "step_caption_start": "06:36",
+      "step_caption_end": "06:56"
+    },
+    {
+      "step_caption": "Switch sides and lift the other leg straight back.",
+      "step_caption_start": "06:56",
+      "step_caption_end": "07:04"
+    },
+    {
+      "step_caption": "Alternate back to the first leg and lift it straight back.",
+      "step_caption_start": "07:04",
+      "step_caption_end": "07:12"
+    },
+    {
+      "step_caption": "Alternate to the other leg again, continuing for 10 full repetitions.",
+      "step_caption_start": "07:12",
+      "step_caption_end": "07:14"
+    }
+  ],
+  "video_length": 496
+}

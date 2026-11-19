@@ -1,0 +1,25 @@
+{
+  "sample_id": 8170,
+  "video_id": "ncIlkzjFBV0",
+  "question": "how to walk with one crutch and a walking boot",
+  "segment_start": "00:35",
+  "segment_end": "00:59",
+  "steps_list": [
+    {
+      "step_caption": "Stand up with one crutch and your walking boot.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Rock your weight back and forth to get used to the feel of standing.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Begin walking with the single crutch.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "00:59"
+    }
+  ],
+  "video_length": 179
+}

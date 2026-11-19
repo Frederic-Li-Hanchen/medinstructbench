@@ -1,0 +1,22 @@
+{
+  "sample_id": 2249,
+  "question": "How to apply pouch onto the wafer?",
+  "video_id": "nzUN7K6l0jY",
+  "segment_start": "03:28",
+  "segment_end": "03:40",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Apply the clean pouch onto the skin barrier wafer, pressing it into place.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Hold your hand over the appliance for about two minutes to warm and seal the skin barrier.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:40"
+    }
+  ],
+  "video_length": 247
+}

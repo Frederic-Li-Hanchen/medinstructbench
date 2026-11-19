@@ -1,0 +1,25 @@
+{
+  "sample_id": 12623,
+  "video_id": "-OerrzVXysM",
+  "question": "how to use a sterilizer dryer and UV sterilizer?",
+  "segment_start": "00:32",
+  "segment_end": "01:00",
+  "steps_list": [
+    {
+      "step_caption": "Plug the unit into a power outlet.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Place the items for sterilization inside the unit and close the lid.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Press the desired function button.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:00"
+    }
+  ],
+  "video_length": 135
+}

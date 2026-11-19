@@ -1,0 +1,27 @@
+{
+  "sample_id": 1870,
+  "question": "How one can do subocciput massage for headaches?",
+  "video_id": "Fgq6blOP6Xk",
+  "segment_start": "00:18",
+  "segment_end": "01:35",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Run your thumbs or fingers just under the base of the skull to find the slight crevice where the skull meets the cervical spine.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Press the pads of your fingertips into the muscles at the back of the neck just under the skull, working from the side of the neck back to the middle.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Massage for 2 minutes, rest for 1 minute, and repeat for 4 to 6 sets.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:35"
+    }
+  ],
+  "video_length": 399
+}

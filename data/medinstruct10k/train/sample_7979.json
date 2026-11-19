@@ -1,0 +1,35 @@
+{
+  "sample_id": 7979,
+  "video_id": "skPsYkdMh5g",
+  "question": "how to walk with crutches?",
+  "segment_start": "00:17",
+  "segment_end": "01:36",
+  "steps_list": [
+    {
+      "step_caption": "Grip the crutches with your hands in a fist and place your weight on your palms.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Angle the crutches slightly outward from your legs.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Keep the crutches about an inch below your shoulders to prevent armpit friction.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Walk normally by rolling your uninjured foot from heel to toe.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Tie your hair back to keep it from getting tangled in the crutches.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:36"
+    }
+  ],
+  "video_length": 112
+}

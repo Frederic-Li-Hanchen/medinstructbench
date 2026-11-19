@@ -1,0 +1,40 @@
+{
+  "sample_id": 57661,
+  "video_id": "QrfYEFsx7jc",
+  "question": "how to reconstitute and prepare GlucaGen for injection",
+  "segment_start": "01:39",
+  "segment_end": "03:46",
+  "steps_list": [
+    {
+      "step_caption": "pull off the tops of the vials",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "wipe the tops of the vials with an alcohol swab",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "draw 1 ml of air into the syringe",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "inject air into the sterile water vial and draw out the water",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "inject the sterile water into the glucagen vial and shake it to dilute the powder",
+      "step_caption_start": "02:52",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "check for any powder marks and draw up the medication into the syringe",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:46"
+    }
+  ],
+  "video_length": 232
+}

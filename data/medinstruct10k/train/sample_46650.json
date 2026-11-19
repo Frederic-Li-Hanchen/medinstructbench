@@ -1,0 +1,25 @@
+{
+  "sample_id": 46650,
+  "video_id": "4NLOEK1_Bbs",
+  "question": "how to place a sterile fenestrated drape on a patient",
+  "segment_start": "05:30",
+  "segment_end": "05:59",
+  "steps_list": [
+    {
+      "step_caption": "Pick up and unfold the fenestrated drape.",
+      "step_caption_start": "05:30",
+      "step_caption_end": "05:39"
+    },
+    {
+      "step_caption": "Grasp the outside edges of the drape and fold it away from you.",
+      "step_caption_start": "05:39",
+      "step_caption_end": "05:49"
+    },
+    {
+      "step_caption": "Place the drape over the patient.",
+      "step_caption_start": "05:49",
+      "step_caption_end": "05:59"
+    }
+  ],
+  "video_length": 1259
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 1217,
+  "video_id": "qLNgkdHf8z8",
+  "question": "how to ice the lower back for pain relief?",
+  "segment_start": "00:32",
+  "segment_end": "01:30",
+  "steps_list": [
+    {
+      "step_caption": "Lie down on your back or on your side.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Pull your knees towards your chest.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Place the ice behind your back.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Use the ice for 20 minutes on, then 20 minutes off.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:30"
+    }
+  ],
+  "video_length": 244
+}

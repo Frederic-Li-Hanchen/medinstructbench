@@ -1,0 +1,27 @@
+{
+  "sample_id": 2287,
+  "question": "How to correct your posture with a foam roller?",
+  "video_id": "5R54QoUbbow",
+  "segment_start": "06:40",
+  "segment_end": "07:24",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Keep your feet planted where they are for a wide base of support.",
+      "step_caption_start": "06:40",
+      "step_caption_end": "06:48"
+    },
+    {
+      "step_caption": "Lie on the foam roller with your hands at your sides, palms facing up.",
+      "step_caption_start": "06:48",
+      "step_caption_end": "06:52"
+    },
+    {
+      "step_caption": "Slowly sweep your arms from your hips up over your head in a snow angel motion, keeping your knuckles near the floor.",
+      "step_caption_start": "06:52",
+      "step_caption_end": "07:24"
+    }
+  ],
+  "video_length": 800
+}

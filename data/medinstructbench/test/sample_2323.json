@@ -1,0 +1,37 @@
+{
+  "sample_id": 2323,
+  "question": "How to stretch the back while lying down to aid constipation?",
+  "video_id": "Hp-bXOTuQck",
+  "segment_start": "05:43",
+  "segment_end": "06:12",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Lying prone, place your hands underneath your shoulders and breathe in.",
+      "step_caption_start": "05:43",
+      "step_caption_end": "05:46"
+    },
+    {
+      "step_caption": "Breathe out and push your body back onto your knees into a child's pose stretch, with knees apart.",
+      "step_caption_start": "05:46",
+      "step_caption_end": "05:51"
+    },
+    {
+      "step_caption": "Stretch your arms out in front of you.",
+      "step_caption_start": "05:51",
+      "step_caption_end": "05:55"
+    },
+    {
+      "step_caption": "Bring your arms back toward your sides if the outstretched position is not comfortable.",
+      "step_caption_start": "05:55",
+      "step_caption_end": "06:07"
+    },
+    {
+      "step_caption": "Rest your head down comfortably on the table.",
+      "step_caption_start": "06:07",
+      "step_caption_end": "06:12"
+    }
+  ],
+  "video_length": 598
+}

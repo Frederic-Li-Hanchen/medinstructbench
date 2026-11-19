@@ -1,0 +1,25 @@
+{
+  "sample_id": 16118,
+  "video_id": "dbwhZQbLuK0",
+  "question": "how to measure finger joint range of motion using a goniometer?",
+  "segment_start": "00:36",
+  "segment_end": "00:58",
+  "steps_list": [
+    {
+      "step_caption": "Place the goniometer dorsally over the joint",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Instruct the patient to actively flex or extend the digit as far as possible",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Read the range of motion on the goniometer scale in degrees",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:58"
+    }
+  ],
+  "video_length": 250
+}

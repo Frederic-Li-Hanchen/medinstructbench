@@ -1,0 +1,25 @@
+{
+  "sample_id": 69597,
+  "video_id": "9RIHRw2mNFM",
+  "question": "how to wash and dry your hands before taking a pulse oximeter?",
+  "segment_start": "07:51",
+  "segment_end": "09:39",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands thoroughly with soap and water.",
+      "step_caption_start": "07:51",
+      "step_caption_end": "08:37"
+    },
+    {
+      "step_caption": "Dry your hands with paper towels and use a clean paper towel to turn off the faucet.",
+      "step_caption_start": "08:37",
+      "step_caption_end": "09:16"
+    },
+    {
+      "step_caption": "Fill out the recording sheet and hand it to the examiner.",
+      "step_caption_start": "09:16",
+      "step_caption_end": "09:39"
+    }
+  ],
+  "video_length": 659
+}

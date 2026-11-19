@@ -1,0 +1,20 @@
+{
+  "sample_id": 68155,
+  "video_id": "4zzrjioX5v4",
+  "question": "how to perform a finger prick blood glucose test?",
+  "segment_start": "01:09",
+  "segment_end": "01:31",
+  "steps_list": [
+    {
+      "step_caption": "Clean the side of the patient's finger",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Insert the test strip into the blood glucose machine",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:31"
+    }
+  ],
+  "video_length": 593
+}

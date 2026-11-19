@@ -1,0 +1,30 @@
+{
+  "sample_id": 58928,
+  "video_id": "RvevqkWOMfU",
+  "question": "how to remove earwax from the ear?",
+  "segment_start": "04:31",
+  "segment_end": "06:03",
+  "steps_list": [
+    {
+      "step_caption": "Wash the ear canal to remove ear wax.",
+      "step_caption_start": "04:31",
+      "step_caption_end": "04:58"
+    },
+    {
+      "step_caption": "Check the removed ear wax.",
+      "step_caption_start": "04:58",
+      "step_caption_end": "05:10"
+    },
+    {
+      "step_caption": "Look inside the ear with an otoscope.",
+      "step_caption_start": "05:10",
+      "step_caption_end": "05:37"
+    },
+    {
+      "step_caption": "Wash the other ear.",
+      "step_caption_start": "05:37",
+      "step_caption_end": "06:03"
+    }
+  ],
+  "video_length": 488
+}

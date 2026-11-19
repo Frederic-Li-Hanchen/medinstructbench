@@ -1,0 +1,32 @@
+{
+  "sample_id": 2138,
+  "question": "How should you do knee to chest stretch exercise for leg pain relief?",
+  "video_id": "ovhjbpXKdz0",
+  "segment_start": "01:56",
+  "segment_end": "02:48",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back and bring your knees towards your chest.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "While holding the position, flatten and press your lower back against the ground.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Start with your feet on the floor and bring your knees up toward your chest.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Open your legs out slightly and then pull your knees towards your chest.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:48"
+    }
+  ],
+  "video_length": 746
+}

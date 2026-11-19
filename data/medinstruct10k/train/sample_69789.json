@@ -1,0 +1,30 @@
+{
+  "sample_id": 69789,
+  "video_id": "5SBRX6jq3GI",
+  "question": "how to choose a stethoscope?",
+  "segment_start": "00:08",
+  "segment_end": "02:13",
+  "steps_list": [
+    {
+      "step_caption": "Choose a single head stethoscope.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Examine the diaphragm of your stethoscope.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Ensure the earpieces point slightly forward to fit into your ear canals.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Locate the pulse point with your fingers.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:13"
+    }
+  ],
+  "video_length": 163
+}

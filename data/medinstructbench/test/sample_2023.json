@@ -1,0 +1,22 @@
+{
+  "sample_id": 2023,
+  "question": "How to test if you may have spondylolysis?",
+  "video_id": "7TjXTMkQewE",
+  "segment_start": "05:20",
+  "segment_end": "05:59",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand on one leg and bend backward toward that same side to check whether it provokes low back pain.",
+      "step_caption_start": "05:20",
+      "step_caption_end": "05:36"
+    },
+    {
+      "step_caption": "Repeat the test standing on the opposite leg and bending backward toward that side.",
+      "step_caption_start": "05:36",
+      "step_caption_end": "05:59"
+    }
+  ],
+  "video_length": 682
+}

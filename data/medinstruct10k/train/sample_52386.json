@@ -1,0 +1,30 @@
+{
+  "sample_id": 52386,
+  "video_id": "hue_HkIpxKU",
+  "question": "how to prime an insulin pen",
+  "segment_start": "06:24",
+  "segment_end": "07:13",
+  "steps_list": [
+    {
+      "step_caption": "Dial the insulin pen to two units.",
+      "step_caption_start": "06:24",
+      "step_caption_end": "06:29"
+    },
+    {
+      "step_caption": "Turn the insulin pen so the needle is facing upward.",
+      "step_caption_start": "06:29",
+      "step_caption_end": "06:35"
+    },
+    {
+      "step_caption": "Tap the insulin window to help air bubbles move to the top.",
+      "step_caption_start": "06:35",
+      "step_caption_end": "06:41"
+    },
+    {
+      "step_caption": "Push the injection button all the way in until insulin comes out of the needle tip, repeating up to three times if necessary.",
+      "step_caption_start": "06:41",
+      "step_caption_end": "07:13"
+    }
+  ],
+  "video_length": 752
+}

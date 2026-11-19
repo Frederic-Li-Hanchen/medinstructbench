@@ -1,0 +1,30 @@
+{
+  "sample_id": 56721,
+  "video_id": "Vvy0NCLtynM",
+  "question": "how to perform the jaw thrust maneuver to treat a neck injury?",
+  "segment_start": "01:32",
+  "segment_end": "02:08",
+  "steps_list": [
+    {
+      "step_caption": "Avoid the head-tilt/chin-lift maneuver if a neck injury is suspected.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Perform the jaw-thrust maneuver by lifting both sides of the lower jaw with your index and middle fingers.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Deliver two rescue breaths for one second each while observing the chest rise.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Resume chest compressions to continue the resuscitation cycle.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:08"
+    }
+  ],
+  "video_length": 140
+}

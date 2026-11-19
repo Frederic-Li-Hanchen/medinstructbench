@@ -1,0 +1,20 @@
+{
+  "sample_id": 21823,
+  "video_id": "3B4J0aWJnPk",
+  "question": "how to use an insulin pen?",
+  "segment_start": "02:18",
+  "segment_end": "02:39",
+  "steps_list": [
+    {
+      "step_caption": "Hold the pen firmly and press the plunger to get the drops.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Dial up the required dose of insulin.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:39"
+    }
+  ],
+  "video_length": 266
+}

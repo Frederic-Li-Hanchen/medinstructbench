@@ -1,0 +1,25 @@
+{
+  "sample_id": 46656,
+  "video_id": "4NLOEK1_Bbs",
+  "question": "how to prepare for a sterile specimen collection",
+  "segment_start": "12:44",
+  "segment_end": "13:29",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands and verify the patient's identity.",
+      "step_caption_start": "12:44",
+      "step_caption_end": "12:49"
+    },
+    {
+      "step_caption": "Explain the procedure to the patient and check for allergies.",
+      "step_caption_start": "12:49",
+      "step_caption_end": "13:03"
+    },
+    {
+      "step_caption": "Put on gloves and gather the necessary equipment.",
+      "step_caption_start": "13:03",
+      "step_caption_end": "13:29"
+    }
+  ],
+  "video_length": 1259
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 53033,
+  "video_id": "gRnHosfhhv8",
+  "question": "how to perform a curettage to remove wax from the ear?",
+  "segment_start": "10:06",
+  "segment_end": "13:49",
+  "steps_list": [
+    {
+      "step_caption": "Examine the ear canal with an otoscope",
+      "step_caption_start": "10:06",
+      "step_caption_end": "10:29"
+    },
+    {
+      "step_caption": "Wash the ear using a water pick",
+      "step_caption_start": "10:29",
+      "step_caption_end": "11:06"
+    },
+    {
+      "step_caption": "Examine the ear canal after the second wash",
+      "step_caption_start": "11:06",
+      "step_caption_end": "11:23"
+    },
+    {
+      "step_caption": "Use a curette to remove the ear wax",
+      "step_caption_start": "11:23",
+      "step_caption_end": "12:31"
+    },
+    {
+      "step_caption": "Examine the ear canal to verify the results",
+      "step_caption_start": "12:31",
+      "step_caption_end": "13:49"
+    }
+  ],
+  "video_length": 855
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 7989,
+  "video_id": "rWTidi4C2JA",
+  "question": "how to move the leg with the crutches?",
+  "segment_start": "00:29",
+  "segment_end": "01:48",
+  "steps_list": [
+    {
+      "step_caption": "Move the bad leg and the crutch forward simultaneously.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Move the crutch forward, then the bad leg, and then the good leg.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Walk with a natural rhythm if you have good coordination.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Avoid putting weight on your armpit and instead put pressure on your hands.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:48"
+    }
+  ],
+  "video_length": 114
+}

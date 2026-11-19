@@ -1,0 +1,45 @@
+{
+  "sample_id": 61017,
+  "video_id": "bfk56ZSRGY4",
+  "question": "how to measure the internal and external rotation of the arm?",
+  "segment_start": "00:00",
+  "segment_end": "02:04",
+  "steps_list": [
+    {
+      "step_caption": "Flex the person's elbow to 90 degrees and have them demonstrate internal and external rotation.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Place the center of the goniometer under the olecranon process of the elbow.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Instruct the person to internally rotate their arm and move the movable arm of the goniometer to measure the angle.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Instruct the person to externally rotate their arm and move the movable arm of the goniometer to measure the angle.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "As an alternative method, abduct the person's shoulder to 90 degrees with the elbow flexed to 90 degrees, and align the goniometer under the olecranon process.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Internally rotate the arm by moving the forearm downwards to demonstrate the measurement.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Externally rotate the arm by moving the forearm upwards, which is an alternative used if body tissue restricts movement in the first position.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "02:04"
+    }
+  ],
+  "video_length": 123
+}

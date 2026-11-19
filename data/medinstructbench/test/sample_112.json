@@ -1,0 +1,27 @@
+{
+  "sample_id": 112,
+  "question": "How to apply a pad on the anterior-posterior part of the body?",
+  "video_id": "21s9tRvo_x4",
+  "segment_start": "08:21",
+  "segment_end": "09:07",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Place the anterior pad on the left chest just left of the sternum at ribs three to five, at the nipple line.",
+      "step_caption_start": "08:21",
+      "step_caption_end": "08:42"
+    },
+    {
+      "step_caption": "Turn the patient around to expose the back.",
+      "step_caption_start": "08:42",
+      "step_caption_end": "08:45"
+    },
+    {
+      "step_caption": "Place the posterior pad just below the tip of the left scapula.",
+      "step_caption_start": "08:45",
+      "step_caption_end": "09:07"
+    }
+  ],
+  "video_length": 1046
+}

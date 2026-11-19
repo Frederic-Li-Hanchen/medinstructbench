@@ -1,0 +1,30 @@
+{
+  "sample_id": 25978,
+  "video_id": "DNHBzo5q01k",
+  "question": "how to walk with crutches?",
+  "segment_start": "00:23",
+  "segment_end": "02:24",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the crutches to the proper height and handgrip position.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Hop on your good foot while keeping the injured leg off the ground for a non-weight bearing walk.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Perform a partial weight-bearing walk by stepping with the injured leg and then the good foot.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Place a single crutch on the side opposite the injury and step forward with the crutch and injured leg together.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:24"
+    }
+  ],
+  "video_length": 187
+}

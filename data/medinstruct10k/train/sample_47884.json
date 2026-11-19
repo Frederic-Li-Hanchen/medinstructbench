@@ -1,0 +1,30 @@
+{
+  "sample_id": 47884,
+  "video_id": "-5Cxr7Omjhs",
+  "question": "how to measure wrist range of motion using a goniometer?",
+  "segment_start": "12:28",
+  "segment_end": "12:54",
+  "steps_list": [
+    {
+      "step_caption": "Align the arm",
+      "step_caption_start": "12:28",
+      "step_caption_end": "12:33"
+    },
+    {
+      "step_caption": "Place the stationary arm perpendicular to the floor",
+      "step_caption_start": "12:33",
+      "step_caption_end": "12:37"
+    },
+    {
+      "step_caption": "Touch the protractor on the ulnar wrist",
+      "step_caption_start": "12:37",
+      "step_caption_end": "12:41"
+    },
+    {
+      "step_caption": "Move the movable arm on the dorsal aspect of the wrist",
+      "step_caption_start": "12:41",
+      "step_caption_end": "12:54"
+    }
+  ],
+  "video_length": 822
+}

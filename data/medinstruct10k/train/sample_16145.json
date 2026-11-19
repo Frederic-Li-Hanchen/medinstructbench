@@ -1,0 +1,25 @@
+{
+  "sample_id": 16145,
+  "video_id": "tPH8GtW-BVw",
+  "question": "how to measure wrist extension using a goniometer?",
+  "segment_start": "04:42",
+  "segment_end": "06:48",
+  "steps_list": [
+    {
+      "step_caption": "Position patient for measuring wrist extension",
+      "step_caption_start": "04:42",
+      "step_caption_end": "05:28"
+    },
+    {
+      "step_caption": "Explain instructions to patient for wrist extension",
+      "step_caption_start": "05:28",
+      "step_caption_end": "06:24"
+    },
+    {
+      "step_caption": "Perform measurement of wrist extension using a goniometer",
+      "step_caption_start": "06:24",
+      "step_caption_end": "06:48"
+    }
+  ],
+  "video_length": 581
+}

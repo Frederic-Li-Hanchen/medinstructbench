@@ -1,0 +1,35 @@
+{
+  "sample_id": 53595,
+  "video_id": "_fCqEIn7ccA",
+  "question": "how to prepare and prime an insulin pen for injection",
+  "segment_start": "00:45",
+  "segment_end": "02:19",
+  "steps_list": [
+    {
+      "step_caption": "Mix the insulin by rolling the pen between your palms or gently tipping it back and forth.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Wipe the rubber membrane on the end of the pen with an alcohol wipe.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Remove the protective tab from a pen needle, push it onto the pen, and turn it clockwise to tighten.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Perform a safety check by dialing two units, removing the needle caps, and pushing the injector button until insulin comes out.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Dial the dose indicator to your prescribed dose.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:19"
+    }
+  ],
+  "video_length": 233
+}

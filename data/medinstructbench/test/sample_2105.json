@@ -1,0 +1,32 @@
+{
+  "sample_id": 2105,
+  "question": "How to do trigger point release exercise with a cane to get rid of muscle knots and pain in your lower back?",
+  "video_id": "-PuVD8OQ2_A",
+  "segment_start": "15:08",
+  "segment_end": "15:43",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Turn the Theracane around so the hook can reach the lower back.",
+      "step_caption_start": "15:08",
+      "step_caption_end": "15:15"
+    },
+    {
+      "step_caption": "Grab both handles of the Theracane.",
+      "step_caption_start": "15:15",
+      "step_caption_end": "15:19"
+    },
+    {
+      "step_caption": "Position the hook to find the trigger point in the lower back.",
+      "step_caption_start": "15:19",
+      "step_caption_end": "15:24"
+    },
+    {
+      "step_caption": "Hold pressure on the trigger point until the muscle knot releases.",
+      "step_caption_start": "15:24",
+      "step_caption_end": "15:43"
+    }
+  ],
+  "video_length": 1062
+}

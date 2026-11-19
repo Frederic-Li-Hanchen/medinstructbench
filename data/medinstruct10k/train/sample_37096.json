@@ -1,0 +1,30 @@
+{
+  "sample_id": 37096,
+  "video_id": "GPNnIsIpcJQ",
+  "question": "how to treat tooth decay with home remedies?",
+  "segment_start": "00:20",
+  "segment_end": "01:00",
+  "steps_list": [
+    {
+      "step_caption": "Take half a teaspoon of salt.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Add lemon juice to make a paste.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Take a little mustard oil.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Add half a teaspoon of turmeric to make a paste.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:00"
+    }
+  ],
+  "video_length": 75
+}

@@ -1,0 +1,60 @@
+{
+  "sample_id": 60485,
+  "video_id": "4NLOEK1_Bbs",
+  "question": "how to take a sample from a patient?",
+  "segment_start": "12:44",
+  "segment_end": "19:26",
+  "steps_list": [
+    {
+      "step_caption": "Put on gloves, kink the catheter tube, and prepare the work area",
+      "step_caption_start": "12:44",
+      "step_caption_end": "14:05"
+    },
+    {
+      "step_caption": "Scrub the sampling port with an alcohol pad",
+      "step_caption_start": "14:05",
+      "step_caption_end": "14:35"
+    },
+    {
+      "step_caption": "Attach a syringe to the port and draw the urine sample",
+      "step_caption_start": "14:35",
+      "step_caption_end": "15:02"
+    },
+    {
+      "step_caption": "Open the specimen container and place an underpad beneath the port",
+      "step_caption_start": "15:02",
+      "step_caption_end": "15:24"
+    },
+    {
+      "step_caption": "Transfer the urine sample into the container and secure the lid",
+      "step_caption_start": "15:24",
+      "step_caption_end": "15:44"
+    },
+    {
+      "step_caption": "Clean the port again and remove the underpad",
+      "step_caption_start": "15:44",
+      "step_caption_end": "15:58"
+    },
+    {
+      "step_caption": "Unkink the catheter tube and prepare to label the specimen",
+      "step_caption_start": "15:58",
+      "step_caption_end": "16:31"
+    },
+    {
+      "step_caption": "Prepare the patient and gather supplies for catheter removal",
+      "step_caption_start": "16:31",
+      "step_caption_end": "17:51"
+    },
+    {
+      "step_caption": "Attach a syringe to the balloon port to deflate the catheter balloon",
+      "step_caption_start": "17:51",
+      "step_caption_end": "18:21"
+    },
+    {
+      "step_caption": "Gently remove the catheter, wrap it, and dispose of the materials",
+      "step_caption_start": "18:21",
+      "step_caption_end": "19:26"
+    }
+  ],
+  "video_length": 1259
+}

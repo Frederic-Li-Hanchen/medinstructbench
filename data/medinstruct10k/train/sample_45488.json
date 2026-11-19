@@ -1,0 +1,25 @@
+{
+  "sample_id": 45488,
+  "video_id": "RbKdATHa0hc",
+  "question": "how to check the condition of the eardrum?",
+  "segment_start": "04:52",
+  "segment_end": "05:56",
+  "steps_list": [
+    {
+      "step_caption": "Clean the earwax from the ear.",
+      "step_caption_start": "04:52",
+      "step_caption_end": "05:13"
+    },
+    {
+      "step_caption": "Wash the ear with a water irrigator.",
+      "step_caption_start": "05:13",
+      "step_caption_end": "05:31"
+    },
+    {
+      "step_caption": "Insert a camera into the ear to look for the eardrum.",
+      "step_caption_start": "05:31",
+      "step_caption_end": "05:56"
+    }
+  ],
+  "video_length": 632
+}

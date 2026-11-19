@@ -1,0 +1,45 @@
+{
+  "sample_id": 2986,
+  "video_id": "KwCExykwVGI",
+  "question": "how to care for an ulcer?",
+  "segment_start": "03:38",
+  "segment_end": "05:15",
+  "steps_list": [
+    {
+      "step_caption": "Measure the depth of the ulcer using a swab.",
+      "step_caption_start": "03:38",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Remove your gloves and put on clean gloves.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "04:00"
+    },
+    {
+      "step_caption": "Clean the ulcer with normal saline using a syringe.",
+      "step_caption_start": "04:00",
+      "step_caption_end": "04:41"
+    },
+    {
+      "step_caption": "Gently pat the ulcer area dry with a piece of gauze.",
+      "step_caption_start": "04:41",
+      "step_caption_end": "04:52"
+    },
+    {
+      "step_caption": "Wash the skin surrounding the ulcer.",
+      "step_caption_start": "04:52",
+      "step_caption_end": "05:02"
+    },
+    {
+      "step_caption": "Dry the skin surrounding the ulcer by patting lightly.",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:07"
+    },
+    {
+      "step_caption": "Remove and dispose of your gloves.",
+      "step_caption_start": "05:07",
+      "step_caption_end": "05:15"
+    }
+  ],
+  "video_length": 508
+}

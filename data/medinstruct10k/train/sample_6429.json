@@ -1,0 +1,30 @@
+{
+  "sample_id": 6429,
+  "video_id": "8DqPbFRfz4o",
+  "question": "how to make a lemon cuff?",
+  "segment_start": "00:30",
+  "segment_end": "01:11",
+  "steps_list": [
+    {
+      "step_caption": "Soak a cloth in hot water.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Pour squeezed lemon juice into the bowl.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Mix the lemon juice into the water and stir the cloth.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Apply the soaked cloth to your chest or back.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:11"
+    }
+  ],
+  "video_length": 72
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 3354,
+  "video_id": "gnyiwPXSxkI",
+  "question": "how to position a stroke patient in bed?",
+  "segment_start": "01:19",
+  "segment_end": "01:36",
+  "steps_list": [
+    {
+      "step_caption": "Keep the patient lying flat on the bed and place a pillow by the weak leg to hold it in place.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Roll the patient on the strong side.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:36"
+    }
+  ],
+  "video_length": 258
+}

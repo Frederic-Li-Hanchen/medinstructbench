@@ -1,0 +1,30 @@
+{
+  "sample_id": 10755,
+  "video_id": "qhgEGGCG4b0",
+  "question": "how to wrap the finger with protective tape for pain relief?",
+  "segment_start": "02:26",
+  "segment_end": "03:06",
+  "steps_list": [
+    {
+      "step_caption": "Cut the protective tape to the required size.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Peel the tape off the paper.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Wrap the finger with the protective tape.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Cover the tip of the finger with the remaining tape.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:06"
+    }
+  ],
+  "video_length": 217
+}

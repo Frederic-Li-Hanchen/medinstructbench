@@ -1,0 +1,25 @@
+{
+  "sample_id": 2972,
+  "video_id": "V1badwGS4p0",
+  "question": "how to remove a surgical dressing from a leg wound",
+  "segment_start": "00:00",
+  "segment_end": "00:30",
+  "steps_list": [
+    {
+      "step_caption": "Remove the outer bandage",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:13"
+    },
+    {
+      "step_caption": "Take off the middle bandage",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Peel off the final dressing",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:30"
+    }
+  ],
+  "video_length": 246
+}

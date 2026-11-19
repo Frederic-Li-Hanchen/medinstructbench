@@ -1,0 +1,30 @@
+{
+  "sample_id": 56774,
+  "video_id": "HM6KLTXukXU",
+  "question": "how to measure knee extension using a bolster?",
+  "segment_start": "05:24",
+  "segment_end": "07:21",
+  "steps_list": [
+    {
+      "step_caption": "Prop the legs up using a bolster under the ankles",
+      "step_caption_start": "05:24",
+      "step_caption_end": "05:33"
+    },
+    {
+      "step_caption": "Find the landmarks and align the goniometer",
+      "step_caption_start": "05:33",
+      "step_caption_end": "05:42"
+    },
+    {
+      "step_caption": "Ask the patient to push their knee down and measure active extension",
+      "step_caption_start": "05:42",
+      "step_caption_end": "06:27"
+    },
+    {
+      "step_caption": "Apply pressure to the knee to measure passive extension",
+      "step_caption_start": "06:27",
+      "step_caption_end": "07:21"
+    }
+  ],
+  "video_length": 449
+}

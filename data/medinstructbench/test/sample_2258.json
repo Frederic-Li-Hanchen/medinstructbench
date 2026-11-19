@@ -1,0 +1,27 @@
+{
+  "sample_id": 2258,
+  "question": "How to stabilize the muscle to heal TMJ pain?",
+  "video_id": "QwhD5UTUW60",
+  "segment_start": "02:19",
+  "segment_end": "03:23",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place your thumbs under your chin and push the jaw down against the thumbs without letting it open, holding the isometric contraction for six seconds, six times.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Place your hand on the side of your jaw and push the jaw sideways against it without letting it move, holding for six seconds.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "03:16"
+    },
+    {
+      "step_caption": "Repeat the sideways isometric jaw push against your hand on the other side, holding for six seconds.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:23"
+    }
+  ],
+  "video_length": 364
+}

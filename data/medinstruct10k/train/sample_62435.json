@@ -1,0 +1,35 @@
+{
+  "sample_id": 62435,
+  "video_id": "5b_Xi-iXpHU",
+  "question": "how to take a sample from a blunt cannula accessport?",
+  "segment_start": "00:12",
+  "segment_end": "01:02",
+  "steps_list": [
+    {
+      "step_caption": "Gather the necessary supplies, including a blunt cannula syringe and an alcohol prep pad.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Kink the tubing right next to the access port to allow fluid to pool.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Clean the surface of the access port using the alcohol prep pad.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Remove the cap from the blunt cannula and puncture the siliconized disk of the access port.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Pull back the syringe plunger to withdraw the sample, then remove the cannula.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:02"
+    }
+  ],
+  "video_length": 61
+}

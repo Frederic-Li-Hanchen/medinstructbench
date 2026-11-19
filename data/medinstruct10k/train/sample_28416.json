@@ -1,0 +1,30 @@
+{
+  "sample_id": 28416,
+  "video_id": "Ww2uUXztuRA",
+  "question": "how to take a tympanic temperature and a radial pulse",
+  "segment_start": "00:39",
+  "segment_end": "01:06",
+  "steps_list": [
+    {
+      "step_caption": "Press the scan button and wait for the audible signal.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Remove the thermometer from the auditory meatus.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Discard the plastic probe cover into a bin.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Explain the procedure to the patient and assess the radial pulse using two fingers.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:06"
+    }
+  ],
+  "video_length": 177
+}

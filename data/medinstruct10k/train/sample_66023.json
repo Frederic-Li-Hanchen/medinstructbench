@@ -1,0 +1,65 @@
+{
+  "sample_id": 66023,
+  "video_id": "kjMjOACvwhU",
+  "question": "how to use a nebulizer?",
+  "segment_start": "01:00",
+  "segment_end": "03:44",
+  "steps_list": [
+    {
+      "step_caption": "Add medicine to the nebulizer cup",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Reattach the nebulizer pieces",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Attach the mask to the nebulizer cup",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Connect the tubing to the machine and nebulizer cup",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Place the mask on the child's face",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Attach the nebulizer to the mask",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Turn on the machine and check for mist",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Have the child breathe normally until the medicine is gone",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Turn off the machine when the treatment is finished",
+      "step_caption_start": "02:47",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Wipe the child's face and brush their teeth if needed",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Take apart and clean the nebulizer",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:44"
+    }
+  ],
+  "video_length": 280
+}

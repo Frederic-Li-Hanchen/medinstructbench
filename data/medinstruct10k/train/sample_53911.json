@@ -1,0 +1,30 @@
+{
+  "sample_id": 53911,
+  "video_id": "PPdFlHoWuy0",
+  "question": "how to attach the arm sling to the body?",
+  "segment_start": "03:39",
+  "segment_end": "04:31",
+  "steps_list": [
+    {
+      "step_caption": "Thread the sling strap through the D-ring.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:53"
+    },
+    {
+      "step_caption": "Fold the strap back and secure it with the Velcro.",
+      "step_caption_start": "03:53",
+      "step_caption_end": "04:06"
+    },
+    {
+      "step_caption": "Feed your arm through the two plastic rings of the sling.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Slide the rings up your arm and hold them against your body.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:31"
+    }
+  ],
+  "video_length": 394
+}

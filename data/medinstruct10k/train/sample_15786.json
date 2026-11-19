@@ -1,0 +1,35 @@
+{
+  "sample_id": 15786,
+  "video_id": "dvlmgMmwr6E",
+  "question": "how to measure thoracic and lumbar rotation using goniometer?",
+  "segment_start": "00:07",
+  "segment_end": "01:01",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient seated on a stool.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Screen for difficulty with active range of motion by asking the patient to turn to the side.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Determine the end feel by applying overpressure while stabilizing the pelvis.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Align the goniometer axis with the center of the head, the stationary arm parallel to the anterior superior iliac spines, and the moving arm with the acromion processes.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Read and record the goniometer measurement.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:01"
+    }
+  ],
+  "video_length": 62
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 63324,
+  "video_id": "c7Q1s7ppSwc",
+  "question": "how to check someone's chest for signs of life?",
+  "segment_start": "00:29",
+  "segment_end": "00:45",
+  "steps_list": [
+    {
+      "step_caption": "Watch the chest for any normal movement to check for signs of life.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Begin CPR if there is no breathing or signs of life.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:45"
+    }
+  ],
+  "video_length": 120
+}

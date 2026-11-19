@@ -1,0 +1,25 @@
+{
+  "sample_id": 51793,
+  "video_id": "Nk5azpof60Q",
+  "question": "how to properly wash your hands and wrists with soap and water?",
+  "segment_start": "02:18",
+  "segment_end": "02:26",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands with soap",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Wash between your fingers",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Wash around your wrists",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:26"
+    }
+  ],
+  "video_length": 1516
+}

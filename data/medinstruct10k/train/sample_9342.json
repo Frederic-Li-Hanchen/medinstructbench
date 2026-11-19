@@ -1,0 +1,30 @@
+{
+  "sample_id": 9342,
+  "video_id": "2RVFcP7Gf5U",
+  "question": "how to wrap the ice bag around the knee?",
+  "segment_start": "03:16",
+  "segment_end": "04:01",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the bandage around the ice bag.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Wrap the bandage securely around your knee.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:35"
+    },
+    {
+      "step_caption": "Open the bag slightly to let extra air out and zip it back.",
+      "step_caption_start": "03:35",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Tuck the end of the bandage in to secure it.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "04:01"
+    }
+  ],
+  "video_length": 596
+}

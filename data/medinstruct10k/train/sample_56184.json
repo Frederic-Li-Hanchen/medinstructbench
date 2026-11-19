@@ -1,0 +1,45 @@
+{
+  "sample_id": 56184,
+  "video_id": "1IUPmZGq5LE",
+  "question": "how to apply a cuff to the patient?",
+  "segment_start": "00:46",
+  "segment_end": "01:48",
+  "steps_list": [
+    {
+      "step_caption": "Tie the ribbons to secure the tourniquet cuff onto the patient's limb.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Inspect the tourniquet cuff for any rips or holes before applying it.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Check the tubing connected to the system to ensure it is not kinked or occluded.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Smooth out the cuff during application to prevent wrinkles or tunneling.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Wrap the limb with soft, wrinkle-free padding between the cuff and the skin.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Check the cuff to ensure it is properly inflated, undamaged, and free of wrinkles.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Remove and reapply the cuff completely if its location or position needs adjustment.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:48"
+    }
+  ],
+  "video_length": 108
+}

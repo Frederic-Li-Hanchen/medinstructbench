@@ -1,0 +1,40 @@
+{
+  "sample_id": 2705,
+  "video_id": "kC5GWSVcQ08",
+  "question": "how to tie a tourniquet?",
+  "segment_start": "02:19",
+  "segment_end": "04:44",
+  "steps_list": [
+    {
+      "step_caption": "Select a strong, hard object to use as a windlass.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Determine the correct placement for the tourniquet above the wound.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Wrap a piece of cloth around the limb and tie an overhand knot.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:16"
+    },
+    {
+      "step_caption": "Place the windlass over the knot and secure it with a second knot.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Twist the windlass to tighten the tourniquet until the bleeding stops.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:55"
+    },
+    {
+      "step_caption": "Tie the remaining cloth around the windlass to secure it in place.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:44"
+    }
+  ],
+  "video_length": 313
+}

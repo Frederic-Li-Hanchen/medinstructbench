@@ -1,0 +1,30 @@
+{
+  "sample_id": 12893,
+  "video_id": "jQeYb5ZVq8E",
+  "question": "how to disconnect a feeding tube extension set and close the G-tube button",
+  "segment_start": "06:01",
+  "segment_end": "06:29",
+  "steps_list": [
+    {
+      "step_caption": "Hold the G-tube port and disconnect the extension set",
+      "step_caption_start": "06:01",
+      "step_caption_end": "06:07"
+    },
+    {
+      "step_caption": "Close the cap on the G-tube button",
+      "step_caption_start": "06:07",
+      "step_caption_end": "06:12"
+    },
+    {
+      "step_caption": "Pull the patient's shirt down to cover the G-tube",
+      "step_caption_start": "06:12",
+      "step_caption_end": "06:15"
+    },
+    {
+      "step_caption": "Pick up and comfort the patient",
+      "step_caption_start": "06:15",
+      "step_caption_end": "06:29"
+    }
+  ],
+  "video_length": 389
+}

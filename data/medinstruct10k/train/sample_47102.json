@@ -1,0 +1,45 @@
+{
+  "sample_id": 47102,
+  "video_id": "h6HjPPEvuhQ",
+  "question": "how to apply a wound tourniquet?",
+  "segment_start": "03:57",
+  "segment_end": "05:25",
+  "steps_list": [
+    {
+      "step_caption": "Apply the tourniquet around the arm using the velcro strap.",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:02"
+    },
+    {
+      "step_caption": "Turn the windlass until the bleeding is controlled.",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:11"
+    },
+    {
+      "step_caption": "Tuck the extra velcro strap into the carrier and mark the time.",
+      "step_caption_start": "04:11",
+      "step_caption_end": "04:27"
+    },
+    {
+      "step_caption": "Route the strap through the buckle for a lower extremity application.",
+      "step_caption_start": "04:27",
+      "step_caption_end": "04:40"
+    },
+    {
+      "step_caption": "Pull the strap through both buckles and cinch it tightly around the leg.",
+      "step_caption_start": "04:40",
+      "step_caption_end": "04:49"
+    },
+    {
+      "step_caption": "Turn the windlass until bleeding stops, secure it, and mark the time.",
+      "step_caption_start": "04:49",
+      "step_caption_end": "05:05"
+    },
+    {
+      "step_caption": "Consider using a hemostatic agent like a Celox roll for wounds in areas where a tourniquet is ineffective.",
+      "step_caption_start": "05:05",
+      "step_caption_end": "05:25"
+    }
+  ],
+  "video_length": 623
+}

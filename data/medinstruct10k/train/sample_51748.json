@@ -1,0 +1,20 @@
+{
+  "sample_id": 51748,
+  "video_id": "hLbbwq9bchw",
+  "question": "how to perform mouth-to-mouth resuscitation?",
+  "segment_start": "08:32",
+  "segment_end": "08:52",
+  "steps_list": [
+    {
+      "step_caption": "Check for a pulse and breathing.",
+      "step_caption_start": "08:32",
+      "step_caption_end": "08:48"
+    },
+    {
+      "step_caption": "Tilt the head back and lift the chin to open the airway.",
+      "step_caption_start": "08:48",
+      "step_caption_end": "08:52"
+    }
+  ],
+  "video_length": 768
+}

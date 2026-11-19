@@ -1,0 +1,35 @@
+{
+  "sample_id": 24366,
+  "video_id": "UZNwhN2ZQI4",
+  "question": "how to test a foley catheter balloon",
+  "segment_start": "03:16",
+  "segment_end": "04:19",
+  "steps_list": [
+    {
+      "step_caption": "Remove fenestrated drape and drop it on the bed.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Check foley bag and leave it on the tray.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:43"
+    },
+    {
+      "step_caption": "Remove catheter from plastic cover.",
+      "step_caption_start": "03:43",
+      "step_caption_end": "03:57"
+    },
+    {
+      "step_caption": "Inflate the balloon and check for leak.",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:10"
+    },
+    {
+      "step_caption": "Pull water back into the syringe and place it back into the tray.",
+      "step_caption_start": "04:10",
+      "step_caption_end": "04:19"
+    }
+  ],
+  "video_length": 598
+}

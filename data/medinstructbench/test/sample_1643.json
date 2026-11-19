@@ -1,0 +1,32 @@
+{
+  "sample_id": 1643,
+  "question": "How to use a foam roller for relaxing quadriceps muscle?",
+  "video_id": "ck2pMQqwUBU",
+  "segment_start": "01:29",
+  "segment_end": "03:22",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Kneel on the mat and position the foam roller under your right thigh, supporting yourself on your hands.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Lower onto your forearms with the left knee bent to the side and slowly roll the right thigh over the foam roller, balancing your body weight between both knees.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Keep the right thigh relaxed with toes resting on the floor and roll slowly around tight areas, breathing steadily and using your elbows to shift weight while avoiding very sore spots near the IT band.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Switch sides and position the foam roller under your left quadriceps.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:22"
+    }
+  ],
+  "video_length": 859
+}

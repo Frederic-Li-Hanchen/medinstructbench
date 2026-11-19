@@ -1,0 +1,25 @@
+{
+  "sample_id": 56323,
+  "video_id": "x6beq7kGZIw",
+  "question": "how to use a portable far infrared heating pad?",
+  "segment_start": "11:20",
+  "segment_end": "12:10",
+  "steps_list": [
+    {
+      "step_caption": "Place the heating pad behind your back",
+      "step_caption_start": "11:20",
+      "step_caption_end": "11:43"
+    },
+    {
+      "step_caption": "Strap the heating pad in place",
+      "step_caption_start": "11:43",
+      "step_caption_end": "11:50"
+    },
+    {
+      "step_caption": "Move around with the heating pad",
+      "step_caption_start": "11:50",
+      "step_caption_end": "12:10"
+    }
+  ],
+  "video_length": 832
+}

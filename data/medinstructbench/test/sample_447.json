@@ -1,0 +1,27 @@
+{
+  "sample_id": 447,
+  "question": "How to treat a winging scapula by using a doorway?",
+  "video_id": "bEN6fscM1Fw",
+  "segment_start": "04:52",
+  "segment_end": "05:20",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Stand in a doorway and place your arms on both sides of the door frame.",
+      "step_caption_start": "04:52",
+      "step_caption_end": "05:00"
+    },
+    {
+      "step_caption": "Lean forward into the doorway to stretch the chest.",
+      "step_caption_start": "05:00",
+      "step_caption_end": "05:03"
+    },
+    {
+      "step_caption": "Repeat the doorway stretch with the arms at high, middle, and low levels.",
+      "step_caption_start": "05:03",
+      "step_caption_end": "05:20"
+    }
+  ],
+  "video_length": 664
+}

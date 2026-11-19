@@ -1,0 +1,25 @@
+{
+  "sample_id": 16103,
+  "video_id": "FlNXMZ_cUGM",
+  "question": "how to measure lumbar spine range of motion",
+  "segment_start": "00:00",
+  "segment_end": "00:26",
+  "steps_list": [
+    {
+      "step_caption": "Identify the L1 to L5 lumbar spine segment.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:11"
+    },
+    {
+      "step_caption": "Locate the T12 and sacrum landmarks as stationary reference points.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Determine the difference in movement between the two reference points.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:26"
+    }
+  ],
+  "video_length": 228
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 63665,
+  "video_id": "99sUJ9iU2SE",
+  "question": "how to don personal protective equipment (PPE) before cleaning medical instruments",
+  "segment_start": "02:59",
+  "segment_end": "03:43",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the cleaning materials including the solution, timer, and basins.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:22"
+    },
+    {
+      "step_caption": "Put on a protective gown and tie it at the back.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Put on a face shield.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:33"
+    },
+    {
+      "step_caption": "Put on gloves, ensuring they cover the cuffs of the gown to prevent exposed skin.",
+      "step_caption_start": "03:33",
+      "step_caption_end": "03:43"
+    }
+  ],
+  "video_length": 614
+}

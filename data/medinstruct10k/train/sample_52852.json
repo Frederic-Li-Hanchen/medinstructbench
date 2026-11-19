@@ -1,0 +1,25 @@
+{
+  "sample_id": 52852,
+  "video_id": "P5h6g5x9iW8",
+  "question": "how to prepare for an insulin injection?",
+  "segment_start": "06:31",
+  "segment_end": "08:11",
+  "steps_list": [
+    {
+      "step_caption": "Understand how to measure the dosage on the syringe.",
+      "step_caption_start": "06:31",
+      "step_caption_end": "06:55"
+    },
+    {
+      "step_caption": "Inject air into the insulin vial.",
+      "step_caption_start": "06:55",
+      "step_caption_end": "07:22"
+    },
+    {
+      "step_caption": "Draw the required insulin dose from the vial.",
+      "step_caption_start": "07:22",
+      "step_caption_end": "08:11"
+    }
+  ],
+  "video_length": 538
+}

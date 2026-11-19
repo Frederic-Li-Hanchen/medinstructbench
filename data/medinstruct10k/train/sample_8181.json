@@ -1,0 +1,20 @@
+{
+  "sample_id": 8181,
+  "video_id": "1ya9Od6T5NM",
+  "question": "how to move your crutches forward before you step with your uninjured?",
+  "segment_start": "04:17",
+  "segment_end": "04:28",
+  "steps_list": [
+    {
+      "step_caption": "Stand tall and move your crutches forward.",
+      "step_caption_start": "04:17",
+      "step_caption_end": "04:21"
+    },
+    {
+      "step_caption": "Step forward with your uninjured side.",
+      "step_caption_start": "04:21",
+      "step_caption_end": "04:28"
+    }
+  ],
+  "video_length": 268
+}

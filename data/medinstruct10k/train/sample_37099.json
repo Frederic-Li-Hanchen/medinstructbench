@@ -1,0 +1,25 @@
+{
+  "sample_id": 37099,
+  "video_id": "f7F1_by7JkQ",
+  "question": "how to position a child for toothbrushing?",
+  "segment_start": "07:50",
+  "segment_end": "08:09",
+  "steps_list": [
+    {
+      "step_caption": "Lay a baby down on a bed or change table.",
+      "step_caption_start": "07:50",
+      "step_caption_end": "07:55"
+    },
+    {
+      "step_caption": "Sit on the floor with your legs in a V and place the child between them.",
+      "step_caption_start": "07:55",
+      "step_caption_end": "08:03"
+    },
+    {
+      "step_caption": "Sit behind the child and have them lean their head back against you.",
+      "step_caption_start": "08:03",
+      "step_caption_end": "08:09"
+    }
+  ],
+  "video_length": 906
+}

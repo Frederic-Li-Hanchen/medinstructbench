@@ -1,0 +1,35 @@
+{
+  "sample_id": 21814,
+  "video_id": "V6jFEq1T-wQ",
+  "question": "how to use an insulin pen for self-injection?",
+  "segment_start": "01:11",
+  "segment_end": "02:26",
+  "steps_list": [
+    {
+      "step_caption": "Dial the insulin dose on the pen.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Pinch a fold of skin on the abdomen.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Insert the needle into the pinched skin.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Push the button to inject the insulin and hold the pen in place.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Remove the needle, replace the caps, and unscrew the needle from the pen.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:26"
+    }
+  ],
+  "video_length": 152
+}

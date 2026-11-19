@@ -1,0 +1,50 @@
+{
+  "sample_id": 56378,
+  "video_id": "pvU5uluAhkE",
+  "question": "how to clean your hands after removing jewelry?",
+  "segment_start": "00:00",
+  "segment_end": "00:31",
+  "steps_list": [
+    {
+      "step_caption": "Remove all jewelry.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:03"
+    },
+    {
+      "step_caption": "Apply soap.",
+      "step_caption_start": "00:03",
+      "step_caption_end": "00:05"
+    },
+    {
+      "step_caption": "Scrub fingertips.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:09"
+    },
+    {
+      "step_caption": "Scrub the back of your hands and in between your fingers.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:13"
+    },
+    {
+      "step_caption": "Scrub each thumb.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Scrub around your wrists.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Rinse your hands thoroughly under water.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Pat your hands dry with paper towel.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:31"
+    }
+  ],
+  "video_length": 201
+}

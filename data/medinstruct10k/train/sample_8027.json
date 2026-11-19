@@ -1,0 +1,50 @@
+{
+  "sample_id": 8027,
+  "video_id": "_NkUe2CKnQk",
+  "question": "how to sit in a car with crutches?",
+  "segment_start": "01:01",
+  "segment_end": "03:06",
+  "steps_list": [
+    {
+      "step_caption": "Walk backwards towards the car until you feel the car against your legs.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Transfer both crutches to one side to hold the door open.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Reach back to grab the car seat and sit down.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Lift your uninjured leg into the car.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Move back on the car seat, pull the crutches inside, and bring your injured leg into the car.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Open the car door, swing out your injured leg, and use your crutches to stabilize.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Scoot forward on the seat, place your uninjured leg on the ground, and push yourself up.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Place the crutches under your arms, step away, and close the car door.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "03:06"
+    }
+  ],
+  "video_length": 211
+}

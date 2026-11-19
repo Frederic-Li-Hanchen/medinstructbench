@@ -1,0 +1,30 @@
+{
+  "sample_id": 24290,
+  "video_id": "jXJJRAmhc_c",
+  "question": "how to perform hand hygiene and don gloves before a medical procedure",
+  "segment_start": "00:19",
+  "segment_end": "01:05",
+  "steps_list": [
+    {
+      "step_caption": "Provide privacy for the patient.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Perform hand hygiene.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Put on clean gloves.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Adjust the patient's legs.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:05"
+    }
+  ],
+  "video_length": 327
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 1449,
+  "video_id": "nv2BUxZMWAI",
+  "question": "how to treat a wasp sting?",
+  "segment_start": "00:35",
+  "segment_end": "01:47",
+  "steps_list": [
+    {
+      "step_caption": "Avoid applying ineffective topical remedies to the sting.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Rub water or grass over the sting to remove alarm pheromones.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Apply a cold compress to the sting to slow the spread of venom.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Take an antihistamine to prevent swelling and allergic reactions.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:47"
+    }
+  ],
+  "video_length": 175
+}

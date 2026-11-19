@@ -1,0 +1,30 @@
+{
+  "sample_id": 72490,
+  "video_id": "dVhLOD3BJSw",
+  "question": "how to tie a tourniquet around a wound?",
+  "segment_start": "00:00",
+  "segment_end": "02:29",
+  "steps_list": [
+    {
+      "step_caption": "Wrap a piece of tie above the wound and tie a knot.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Place a stick over the knot and tie another knot.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Twist the stick to tighten the tie until the bleeding is controlled.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Tie the ends to secure the stick.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:29"
+    }
+  ],
+  "video_length": 148
+}

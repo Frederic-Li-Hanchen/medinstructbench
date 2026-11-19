@@ -1,0 +1,40 @@
+{
+  "sample_id": 59431,
+  "video_id": "6lL6-nQHuBs",
+  "question": "how to make a two-ply bandage using duct tape?",
+  "segment_start": "00:19",
+  "segment_end": "02:42",
+  "steps_list": [
+    {
+      "step_caption": "Gather duct tape, scissors, paper towel, and triple antibiotic ointment.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Cut a strip of duct tape, a small square of paper towel, and a larger square of paper towel.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Place the small square of paper towel in the middle of the duct tape and cover it with the larger square.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Fold over one edge of the duct tape to create a removal tab.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Apply the bandage to the skin and use the tab to remove it.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Apply triple antibiotic ointment to the bandage pad before use if desired.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:42"
+    }
+  ],
+  "video_length": 288
+}

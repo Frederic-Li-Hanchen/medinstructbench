@@ -1,0 +1,30 @@
+{
+  "sample_id": 8603,
+  "video_id": "1kjVdpUlRAY",
+  "question": "how to remove a contact lens from the eye with an onion?",
+  "segment_start": "01:16",
+  "segment_end": "02:32",
+  "steps_list": [
+    {
+      "step_caption": "Cut a fresh onion in half.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Hold the cut onion over one eye while keeping it wide open.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Hold the onion over the other eye for about 45 seconds.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Allow your eyes to water until the stuck contact lens flushes out.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:32"
+    }
+  ],
+  "video_length": 167
+}

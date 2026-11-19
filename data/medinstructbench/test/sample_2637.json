@@ -1,0 +1,32 @@
+{
+  "sample_id": 2637,
+  "question": "How can I do various types of chin tuck exercise for relieving neck pain and headache?",
+  "video_id": "4UTd2Ev8eYg",
+  "segment_start": "08:22",
+  "segment_end": "09:15",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place two tennis balls inside a sock to make a suboccipital release tool.",
+      "step_caption_start": "08:22",
+      "step_caption_end": "08:34"
+    },
+    {
+      "step_caption": "Lie on your back and position the tennis balls under the suboccipital area at the base of the skull.",
+      "step_caption_start": "08:34",
+      "step_caption_end": "08:38"
+    },
+    {
+      "step_caption": "Gently roll your head on the tennis balls to massage the suboccipital muscles.",
+      "step_caption_start": "08:38",
+      "step_caption_end": "08:47"
+    },
+    {
+      "step_caption": "Perform chin tucks while lying on the tennis balls.",
+      "step_caption_start": "08:47",
+      "step_caption_end": "09:15"
+    }
+  ],
+  "video_length": 675
+}

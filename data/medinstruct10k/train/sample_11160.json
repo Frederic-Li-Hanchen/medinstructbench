@@ -1,0 +1,25 @@
+{
+  "sample_id": 11160,
+  "video_id": "6ar7VBFiJ6c",
+  "question": "how to apply low dye taping to the foot",
+  "segment_start": "00:07",
+  "segment_end": "00:41",
+  "steps_list": [
+    {
+      "step_caption": "Apply an anchor strip of tape across the foot from the outside to the inside.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Apply the first strip of tape underneath the foot, starting from the outside to the inside.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Apply a second strip of tape underneath, overlapping the first strip by half a tape width.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:41"
+    }
+  ],
+  "video_length": 94
+}

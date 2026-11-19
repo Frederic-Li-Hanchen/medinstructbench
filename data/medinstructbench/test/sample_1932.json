@@ -1,0 +1,32 @@
+{
+  "sample_id": 1932,
+  "question": "How to strengthen the rotator cuff with isometric external rotation of the shoulder?",
+  "video_id": "6u8QpNmQy_g",
+  "segment_start": "03:46",
+  "segment_end": "04:34",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit with your elbow at your side and the arm bent to about 90 degrees.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "04:15"
+    },
+    {
+      "step_caption": "Rotate the forearm outward, away from the body, to learn the direction of motion.",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:19"
+    },
+    {
+      "step_caption": "Place the other hand against the outside of the wrist to block the motion.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Push outward into the blocking hand without moving the arm, then relax, and repeat.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:34"
+    }
+  ],
+  "video_length": 690
+}

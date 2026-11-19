@@ -1,0 +1,45 @@
+{
+  "sample_id": 21957,
+  "video_id": "CQVg8Tv5yQ0",
+  "question": "how to draw insulin from a vial into a syringe",
+  "segment_start": "01:08",
+  "segment_end": "02:09",
+  "steps_list": [
+    {
+      "step_caption": "Clean the rubber top of the insulin vial.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Take the caps off the syringe.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Pull the plunger down to the desired dose to draw air into the syringe.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Insert the needle into the vial and push the plunger down.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Turn the vial upside down and pull the plunger down two extra units past your dose.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Push the extra units of insulin back into the vial.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Remove the needle from the vial and double-check the dose.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:09"
+    }
+  ],
+  "video_length": 206
+}

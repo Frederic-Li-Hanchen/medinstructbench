@@ -1,0 +1,30 @@
+{
+  "sample_id": 1214,
+  "video_id": "oFCXcEbOe5E",
+  "question": "how to apply a moist heat pack to the lower back?",
+  "segment_start": "01:54",
+  "segment_end": "03:07",
+  "steps_list": [
+    {
+      "step_caption": "Test the sensation and circulation on the skin.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Place the moist heat pack on the lower back.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Set a timer for 15 to 20 minutes.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Check the skin after 5 minutes to ensure it is not too red.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "03:07"
+    }
+  ],
+  "video_length": 186
+}

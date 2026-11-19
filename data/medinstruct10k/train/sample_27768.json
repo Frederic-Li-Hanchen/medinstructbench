@@ -1,0 +1,25 @@
+{
+  "sample_id": 27768,
+  "video_id": "mCvD6Bw3yG4",
+  "question": "how to treat an unconscious person?",
+  "segment_start": "00:08",
+  "segment_end": "01:01",
+  "steps_list": [
+    {
+      "step_caption": "Determine that there is a need for help.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Direct someone to call 911.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Open up an airway.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:01"
+    }
+  ],
+  "video_length": 222
+}

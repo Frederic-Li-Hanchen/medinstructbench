@@ -1,0 +1,25 @@
+{
+  "sample_id": 15963,
+  "video_id": "JqbvQnNw2lc",
+  "question": "how to measure first carpometacarpal extension with a goniometer?",
+  "segment_start": "00:48",
+  "segment_end": "01:57",
+  "steps_list": [
+    {
+      "step_caption": "Identify the goniometer alignment for first carpometacarpal extension.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Position the patient for testing.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Stabilize the wrist and align the goniometer arms.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:57"
+    }
+  ],
+  "video_length": 457
+}

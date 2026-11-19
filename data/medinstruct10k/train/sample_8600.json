@@ -1,0 +1,30 @@
+{
+  "sample_id": 8600,
+  "video_id": "tUpifkT8-7A",
+  "question": "how to put the contact lens in the eye?",
+  "segment_start": "07:00",
+  "segment_end": "07:25",
+  "steps_list": [
+    {
+      "step_caption": "Hold the upper eyelid with the opposite hand.",
+      "step_caption_start": "07:00",
+      "step_caption_end": "07:11"
+    },
+    {
+      "step_caption": "Pull the lower eyelid down with the ring finger.",
+      "step_caption_start": "07:11",
+      "step_caption_end": "07:13"
+    },
+    {
+      "step_caption": "Put the contact lens in the eye and wiggle it.",
+      "step_caption_start": "07:13",
+      "step_caption_end": "07:22"
+    },
+    {
+      "step_caption": "Take the finger away and blink the eye.",
+      "step_caption_start": "07:22",
+      "step_caption_end": "07:25"
+    }
+  ],
+  "video_length": 841
+}

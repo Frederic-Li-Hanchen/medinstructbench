@@ -1,0 +1,42 @@
+{
+  "sample_id": 496,
+  "question": "How to test for knee arthritis by testing loss of knee flection?",
+  "video_id": "bdsc241YuFc",
+  "segment_start": "09:06",
+  "segment_end": "09:55",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "While seated, pull one knee into full flexion to check for loss of knee flexion.",
+      "step_caption_start": "09:06",
+      "step_caption_end": "09:18"
+    },
+    {
+      "step_caption": "Flex the other knee and compare it with the first side.",
+      "step_caption_start": "09:18",
+      "step_caption_end": "09:26"
+    },
+    {
+      "step_caption": "Lie supine on the table to perform the knee flexion test.",
+      "step_caption_start": "09:26",
+      "step_caption_end": "09:29"
+    },
+    {
+      "step_caption": "Pull one knee toward the chest into full flexion to check its range.",
+      "step_caption_start": "09:29",
+      "step_caption_end": "09:33"
+    },
+    {
+      "step_caption": "Pull the other knee toward the chest and compare the tightness.",
+      "step_caption_start": "09:33",
+      "step_caption_end": "09:39"
+    },
+    {
+      "step_caption": "Repeat the knee flexion and compare the heel-to-buttock distance between sides.",
+      "step_caption_start": "09:39",
+      "step_caption_end": "09:55"
+    }
+  ],
+  "video_length": 672
+}

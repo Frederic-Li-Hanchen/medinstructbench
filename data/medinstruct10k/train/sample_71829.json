@@ -1,0 +1,25 @@
+{
+  "sample_id": 71829,
+  "video_id": "bCWrRMIDJNU",
+  "question": "how to perform gastric lavage?",
+  "segment_start": "01:41",
+  "segment_end": "02:11",
+  "steps_list": [
+    {
+      "step_caption": "Select an orogastric tube",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Prepare lavaging fluid",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Obtain activated charcoal",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:11"
+    }
+  ],
+  "video_length": 326
+}

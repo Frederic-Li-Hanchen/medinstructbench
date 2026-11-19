@@ -1,0 +1,22 @@
+{
+  "sample_id": 1746,
+  "question": "How to determine eye dominance using a distant object if you cannot close your eyes?",
+  "video_id": "Sf7TL6S8RNk",
+  "segment_start": "02:13",
+  "segment_end": "02:37",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Form a triangle with your hands and center a distant object within it.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Slowly bring your arms back toward your face with both eyes open, keeping the object in the triangle until it reaches your dominant eye.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:37"
+    }
+  ],
+  "video_length": 293
+}

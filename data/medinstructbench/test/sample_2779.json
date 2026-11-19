@@ -1,0 +1,27 @@
+{
+  "sample_id": 2779,
+  "question": "How to relieve calf strain with foam roller massage?",
+  "video_id": "VYXSyQmTAXQ",
+  "segment_start": "02:22",
+  "segment_end": "03:00",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit on the table and place the calf on the foam roller.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Palpate the calf muscle to find the ropey, tender spot.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Roll the calf back and forth over the foam roller to massage out the knot.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "03:00"
+    }
+  ],
+  "video_length": 568
+}

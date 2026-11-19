@@ -1,0 +1,25 @@
+{
+  "sample_id": 71830,
+  "video_id": "bCWrRMIDJNU",
+  "question": "how to prepare for gastric lavage using an orogastric tube?",
+  "segment_start": "02:35",
+  "segment_end": "02:58",
+  "steps_list": [
+    {
+      "step_caption": "Secure the airway.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Place an ET tube stabilizer to keep the mouth open.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Measure out the length of the OG tube needed to reach the stomach.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "02:58"
+    }
+  ],
+  "video_length": 326
+}

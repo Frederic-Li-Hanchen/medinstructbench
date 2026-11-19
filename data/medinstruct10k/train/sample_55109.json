@@ -1,0 +1,30 @@
+{
+  "sample_id": 55109,
+  "video_id": "ohEJGfwpuSg",
+  "question": "how to get the contacts out of the eye?",
+  "segment_start": "00:35",
+  "segment_end": "01:32",
+  "steps_list": [
+    {
+      "step_caption": "Wipe your hands with a tissue to make them dry.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Pull your top and bottom lashes, look up, and pull your lens down.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Look up, drag the lens down, and pinch it out.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Pull your top and bottom lashes to look to the side.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:32"
+    }
+  ],
+  "video_length": 134
+}

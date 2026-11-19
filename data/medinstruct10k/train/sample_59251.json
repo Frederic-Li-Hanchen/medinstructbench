@@ -1,0 +1,30 @@
+{
+  "sample_id": 59251,
+  "video_id": "WO65L6H2JHs",
+  "question": "how to perform cpr on an adult?",
+  "segment_start": "01:19",
+  "segment_end": "02:12",
+  "steps_list": [
+    {
+      "step_caption": "Tilt the head back, pinch the nose, open the mouth, and deliver one rescue breath.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Deliver a second rescue breath and observe the chest to ensure it rises and falls.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Check for a pulse on the victim's neck for 10 seconds.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Resume the CPR cycle if no pulse is felt and continue until medical help arrives.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:12"
+    }
+  ],
+  "video_length": 132
+}

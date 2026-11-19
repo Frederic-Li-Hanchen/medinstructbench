@@ -1,0 +1,35 @@
+{
+  "sample_id": 7026,
+  "video_id": "iTVfV1oOVAA",
+  "question": "how to use a nebulizer?",
+  "segment_start": "00:18",
+  "segment_end": "01:35",
+  "steps_list": [
+    {
+      "step_caption": "Open the nebulizer cup.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Squirt the medication into the cup.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Close the lid of the nebulizer cup.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Turn the compressor on.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Place the mouthpiece in your mouth and breathe evenly.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:35"
+    }
+  ],
+  "video_length": 143
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 66373,
+  "video_id": "M9XPvr2HlO4",
+  "question": "how to apply contact lenses to the eye?",
+  "segment_start": "05:10",
+  "segment_end": "08:23",
+  "steps_list": [
+    {
+      "step_caption": "take the contact lens and place it on the tip of the index finger",
+      "step_caption_start": "05:10",
+      "step_caption_end": "06:00"
+    },
+    {
+      "step_caption": "apply the contact lens on the eye",
+      "step_caption_start": "06:00",
+      "step_caption_end": "06:15"
+    },
+    {
+      "step_caption": "take the next contact lens",
+      "step_caption_start": "06:15",
+      "step_caption_end": "06:53"
+    },
+    {
+      "step_caption": "apply the contact lens on the eye",
+      "step_caption_start": "06:53",
+      "step_caption_end": "07:03"
+    },
+    {
+      "step_caption": "take the contact lens out from the eye",
+      "step_caption_start": "07:03",
+      "step_caption_end": "08:23"
+    }
+  ],
+  "video_length": 749
+}

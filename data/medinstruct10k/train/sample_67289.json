@@ -1,0 +1,35 @@
+{
+  "sample_id": 67289,
+  "video_id": "BzvzCOu_l5c",
+  "question": "how to remove a bedpan and provide perineal care",
+  "segment_start": "04:10",
+  "segment_end": "05:10",
+  "steps_list": [
+    {
+      "step_caption": "Put on gloves.",
+      "step_caption_start": "04:10",
+      "step_caption_end": "04:23"
+    },
+    {
+      "step_caption": "Pull the covers down.",
+      "step_caption_start": "04:23",
+      "step_caption_end": "04:32"
+    },
+    {
+      "step_caption": "Have the patient roll over while maintaining a firm hold on the bedpan.",
+      "step_caption_start": "04:32",
+      "step_caption_end": "04:56"
+    },
+    {
+      "step_caption": "Wipe the perineal area from front to back, then wash the anal area.",
+      "step_caption_start": "04:56",
+      "step_caption_end": "05:06"
+    },
+    {
+      "step_caption": "Remove the bedpan.",
+      "step_caption_start": "05:06",
+      "step_caption_end": "05:10"
+    }
+  ],
+  "video_length": 384
+}

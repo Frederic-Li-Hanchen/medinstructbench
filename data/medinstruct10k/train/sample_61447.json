@@ -1,0 +1,45 @@
+{
+  "sample_id": 61447,
+  "video_id": "4EupLsZ5UO8",
+  "question": "how to use the Delphi emt?",
+  "segment_start": "00:07",
+  "segment_end": "02:14",
+  "steps_list": [
+    {
+      "step_caption": "Pass the looped tourniquet over the injured limb and position it proximal to the wound.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Unthread the tourniquet from the clamp if access over the end of the injured limb is impossible.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Wrap the tourniquet around the limb and thread the loose end through the clamp.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Pull the loose end of the tourniquet away from the limb until it becomes snug, then pull at an angle towards the D-shaped portion of the clamp.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Squeeze the clamp closed.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Pump the hand bulb only until bleeding stops.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Deflate the bladder using the valve, open the clamp, and remove the tourniquet.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:14"
+    }
+  ],
+  "video_length": 142
+}

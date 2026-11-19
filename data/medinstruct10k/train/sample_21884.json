@@ -1,0 +1,30 @@
+{
+  "sample_id": 21884,
+  "video_id": "QkPNiWqLZHM",
+  "question": "how to mix an insulin suspension before injection",
+  "segment_start": "00:06",
+  "segment_end": "00:44",
+  "steps_list": [
+    {
+      "step_caption": "Take the insulin vial out of its packaging.",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Roll and flip the vial between your hands.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Gently rotate the vial to mix the suspension evenly.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Inspect the vial to ensure even distribution and prepare the syringe.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:44"
+    }
+  ],
+  "video_length": 169
+}

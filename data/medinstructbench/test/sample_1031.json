@@ -1,0 +1,32 @@
+{
+  "sample_id": 1031,
+  "question": "How to put an occlusive bandage on the chest?",
+  "video_id": "vBWWleBSW6A",
+  "segment_start": "03:31",
+  "segment_end": "03:51",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Take a piece of foil to use as the occlusive bandage.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Open the shirt to expose the chest wound.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:43"
+    },
+    {
+      "step_caption": "Lay the foil over the chest wound.",
+      "step_caption_start": "03:43",
+      "step_caption_end": "03:47"
+    },
+    {
+      "step_caption": "Tape the foil down over the wound.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "03:51"
+    }
+  ],
+  "video_length": 357
+}

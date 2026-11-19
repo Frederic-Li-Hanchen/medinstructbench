@@ -1,0 +1,30 @@
+{
+  "sample_id": 67841,
+  "video_id": "7MzE2SA-wmE",
+  "question": "how to treat athlete's foot with apple cider vinegar?",
+  "segment_start": "01:00",
+  "segment_end": "04:11",
+  "steps_list": [
+    {
+      "step_caption": "Fill your sink with warm water.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Pour half a bottle of hydrogen peroxide into the warm water.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Pour a third of a bottle of apple cider vinegar into the water.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Soak your feet in the mixture.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "04:11"
+    }
+  ],
+  "video_length": 250
+}

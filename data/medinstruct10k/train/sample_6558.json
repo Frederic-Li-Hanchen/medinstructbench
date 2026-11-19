@@ -1,0 +1,25 @@
+{
+  "sample_id": 6558,
+  "video_id": "ejhe8rsv188",
+  "question": "how to cover a wound with a bandana?",
+  "segment_start": "01:09",
+  "segment_end": "02:31",
+  "steps_list": [
+    {
+      "step_caption": "Chew the leaves and apply the wet leaves on the wound.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Lay the bandana over the wound.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Wrap the bandana around the wound and make an overhand to tie it.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:31"
+    }
+  ],
+  "video_length": 233
+}

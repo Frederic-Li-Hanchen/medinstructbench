@@ -1,0 +1,32 @@
+{
+  "sample_id": 178,
+  "question": "How to improve the rotational core stability strength by doing a side plank with a powerband?",
+  "video_id": "wUhzFUmNtlw",
+  "segment_start": "05:13",
+  "segment_end": "05:56",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Wrap the resistance band around your elbow and hold it in your hands to shorten it.",
+      "step_caption_start": "05:13",
+      "step_caption_end": "05:29"
+    },
+    {
+      "step_caption": "Get into a side plank position supported on your elbow.",
+      "step_caption_start": "05:29",
+      "step_caption_end": "05:34"
+    },
+    {
+      "step_caption": "Slowly raise your top arm against the band's resistance and lower it slowly, doing 3 sets of 10-15 repetitions.",
+      "step_caption_start": "05:34",
+      "step_caption_end": "05:46"
+    },
+    {
+      "step_caption": "Repeat the exercise on the other side.",
+      "step_caption_start": "05:46",
+      "step_caption_end": "05:56"
+    }
+  ],
+  "video_length": 388
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 46334,
+  "video_id": "gRnHosfhhv8",
+  "question": "how to remove earwax from an ear canal using a lighted curette",
+  "segment_start": "01:44",
+  "segment_end": "02:44",
+  "steps_list": [
+    {
+      "step_caption": "Insert the curette into the ear canal and scrape the earwax.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Pull out the earwax from the ear canal.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Check the ear after cleaning.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:44"
+    }
+  ],
+  "video_length": 855
+}

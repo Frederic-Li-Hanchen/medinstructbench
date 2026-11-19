@@ -1,0 +1,30 @@
+{
+  "sample_id": 11123,
+  "video_id": "IslunR_gW6E",
+  "question": "how to apply lodi tape on the foot?",
+  "segment_start": "01:33",
+  "segment_end": "02:34",
+  "steps_list": [
+    {
+      "step_caption": "Sit with your legs straight and foot flexed upwards.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Apply a length of tape from the outside of the foot around the heel to the inside to act as an anchor.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Apply shorter pieces of tape across the bottom of the foot, overlapping each piece.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Apply another length of tape around the foot to secure the edges.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:34"
+    }
+  ],
+  "video_length": 159
+}

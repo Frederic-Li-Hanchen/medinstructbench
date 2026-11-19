@@ -1,0 +1,30 @@
+{
+  "sample_id": 42265,
+  "video_id": "HzcrIGBGUyY",
+  "question": "how to apply dental disclosing solution to a patient's teeth?",
+  "segment_start": "02:34",
+  "segment_end": "03:58",
+  "steps_list": [
+    {
+      "step_caption": "Dip a cotton swab into the disclosing solution.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Retract the patient's lip and cheek using a dental mirror.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:20"
+    },
+    {
+      "step_caption": "Apply the disclosing solution to all surfaces of the patient's teeth.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:40"
+    },
+    {
+      "step_caption": "Apply additional disclosing solution to ensure all surfaces are completely covered.",
+      "step_caption_start": "03:40",
+      "step_caption_end": "03:58"
+    }
+  ],
+  "video_length": 681
+}

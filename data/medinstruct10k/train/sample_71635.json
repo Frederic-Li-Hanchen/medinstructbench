@@ -1,0 +1,30 @@
+{
+  "sample_id": 71635,
+  "video_id": "MyNo_oCA7Ms",
+  "question": "how to clean a mouth guard using a toothbrush and toothpaste",
+  "segment_start": "00:29",
+  "segment_end": "01:19",
+  "steps_list": [
+    {
+      "step_caption": "Remove the mouth guard.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Apply toothpaste to a toothbrush.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Brush the mouth guard.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Rinse the mouth guard with water.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:19"
+    }
+  ],
+  "video_length": 92
+}

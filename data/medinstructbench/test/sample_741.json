@@ -1,0 +1,37 @@
+{
+  "sample_id": 741,
+  "question": "How to pull up the neck to get pain relief from a neck bulging disc pain?",
+  "video_id": "K8uaclac7PU",
+  "segment_start": "01:03",
+  "segment_end": "02:52",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the meaty heel of each palm on the back of the skull at its base, near the two bony bumps by the ears.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Cup the back of the head with both hands and bend the elbows up.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Sit with upright posture and tuck the chin slightly.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Pull the head upward toward the ceiling with both hands to traction the neck and hold for 10 to 30 seconds.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Rest briefly, then repeat the traction, pulling a little further each time.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:52"
+    }
+  ],
+  "video_length": 645
+}

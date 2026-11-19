@@ -1,0 +1,42 @@
+{
+  "sample_id": 2425,
+  "question": "How to self-massage and turn the neck to treat neck muscle spasms?",
+  "video_id": "ZFxeWUdq4ug",
+  "segment_start": "03:17",
+  "segment_end": "04:02",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Locate the muscle spasm in the middle of the neck with your fingers.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Apply pressure and massage the spasm for about five seconds until it starts to release.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:27"
+    },
+    {
+      "step_caption": "Turn the head to look over the opposite shoulder as far as you can.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Keep pressure on the spasm and massage for about another 10 seconds with the head turned.",
+      "step_caption_start": "03:37",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "Bring the chin down toward the opposite shoulder while keeping the head turned.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "03:52"
+    },
+    {
+      "step_caption": "Massage the spasm in this position for 15 to 30 seconds until the muscle releases.",
+      "step_caption_start": "03:52",
+      "step_caption_end": "04:02"
+    }
+  ],
+  "video_length": 344
+}

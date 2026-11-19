@@ -1,0 +1,35 @@
+{
+  "sample_id": 27646,
+  "video_id": "Zh44OeEMay0",
+  "question": "how to do rescue breathing in an unconscious person?",
+  "segment_start": "00:27",
+  "segment_end": "01:09",
+  "steps_list": [
+    {
+      "step_caption": "Check the carotid pulse for 5 to 10 seconds.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Open the airway using the head-tilt, chin-lift maneuver.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Deliver two initial rescue breaths, ensuring each lasts one second.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Reposition the head and readminister breaths if the chest does not rise.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Continue rescue breathing by providing one breath every 5 to 6 seconds.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:09"
+    }
+  ],
+  "video_length": 71
+}

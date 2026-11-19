@@ -1,0 +1,25 @@
+{
+  "sample_id": 13727,
+  "video_id": "bZ5OpIh5aoo",
+  "question": "how to perform dumbbell lunges",
+  "segment_start": "01:49",
+  "segment_end": "01:58",
+  "steps_list": [
+    {
+      "step_caption": "Hold a dumbbell in each hand and step forward with one leg to perform a lunge.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Push back up to the starting position.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Repeat the lunge with the opposite leg.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "01:58"
+    }
+  ],
+  "video_length": 273
+}

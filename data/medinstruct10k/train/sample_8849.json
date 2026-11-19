@@ -1,0 +1,25 @@
+{
+  "sample_id": 8849,
+  "video_id": "RUiwhLYp8h0",
+  "question": "how to give enema to the patient?",
+  "segment_start": "00:00",
+  "segment_end": "00:27",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient in the Sims position.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:11"
+    },
+    {
+      "step_caption": "Slide the clamp to close the enema tube.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Remove the lid from the enema tip.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:27"
+    }
+  ],
+  "video_length": 82
+}

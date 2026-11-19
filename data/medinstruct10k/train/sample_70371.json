@@ -1,0 +1,30 @@
+{
+  "sample_id": 70371,
+  "video_id": "yJE9bkjSoS8",
+  "question": "how to use forearm crutches?",
+  "segment_start": "00:00",
+  "segment_end": "01:22",
+  "steps_list": [
+    {
+      "step_caption": "Insert your forearms through the cuffs, hold the handles, and ensure your elbows have a 30-degree bend.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:20"
+    },
+    {
+      "step_caption": "Walk by moving the crutches and your injured leg forward together, then stepping through with your uninjured leg.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Ascend stairs by stepping up with your uninjured leg first, followed by your injured leg and the crutches.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Descend stairs by lowering your injured leg and the crutches first, followed by your uninjured leg.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:22"
+    }
+  ],
+  "video_length": 82
+}

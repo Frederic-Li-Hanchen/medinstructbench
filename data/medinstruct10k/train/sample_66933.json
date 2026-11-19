@@ -1,0 +1,25 @@
+{
+  "sample_id": 66933,
+  "video_id": "hue_HkIpxKU",
+  "question": "how to mix cloudy insulin before using it?",
+  "segment_start": "04:38",
+  "segment_end": "05:14",
+  "steps_list": [
+    {
+      "step_caption": "Roll the pen horizontally between palms.",
+      "step_caption_start": "04:38",
+      "step_caption_end": "04:56"
+    },
+    {
+      "step_caption": "Turn the pen up and down.",
+      "step_caption_start": "04:56",
+      "step_caption_end": "05:02"
+    },
+    {
+      "step_caption": "Check the insulin window to ensure it is evenly mixed.",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:14"
+    }
+  ],
+  "video_length": 752
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 7739,
+  "video_id": "xk9OaXUDjo8",
+  "question": "how to wrap a bandage around the arm to stop bleeding?",
+  "segment_start": "01:14",
+  "segment_end": "02:46",
+  "steps_list": [
+    {
+      "step_caption": "Place the dressing on the wound and wrap the bandage around the edges.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Wrap the bandage in a criss-cross diagonal pattern to apply pressure.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Bring the ends to opposite sides and tie them to secure the bandage.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Elevate the injured arm above the heart to reduce blood loss.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:46"
+    }
+  ],
+  "video_length": 169
+}

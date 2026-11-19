@@ -1,0 +1,47 @@
+{
+  "sample_id": 30,
+  "question": "How to externally rotate the hip for pain relief from arthritis?",
+  "video_id": "6GzDzV1wBOs",
+  "segment_start": "06:56",
+  "segment_end": "08:32",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lying on your back with knees bent, cross one ankle over the top of the opposite knee.",
+      "step_caption_start": "06:56",
+      "step_caption_end": "07:09"
+    },
+    {
+      "step_caption": "Let the crossed knee drop outward to externally rotate the hip.",
+      "step_caption_start": "07:09",
+      "step_caption_end": "07:25"
+    },
+    {
+      "step_caption": "Gently push the knee outward and release, alternating pressure on and off for repetitions.",
+      "step_caption_start": "07:25",
+      "step_caption_end": "07:53"
+    },
+    {
+      "step_caption": "Sit in a chair and cross one ankle over the opposite knee to do the stretch seated.",
+      "step_caption_start": "07:53",
+      "step_caption_end": "08:05"
+    },
+    {
+      "step_caption": "Push down on the crossed knee to stretch the hip into external rotation.",
+      "step_caption_start": "08:05",
+      "step_caption_end": "08:18"
+    },
+    {
+      "step_caption": "If the hip is too tight, rest the ankle lower on the opposite shin instead of on the knee.",
+      "step_caption_start": "08:18",
+      "step_caption_end": "08:21"
+    },
+    {
+      "step_caption": "Press the knee down from this lower position to stretch the hip.",
+      "step_caption_start": "08:21",
+      "step_caption_end": "08:32"
+    }
+  ],
+  "video_length": 727
+}

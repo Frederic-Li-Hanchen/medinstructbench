@@ -1,0 +1,32 @@
+{
+  "sample_id": 68,
+  "question": "How to perform a hand massage to reduce hand swelling?",
+  "video_id": "N7xgClqYevU",
+  "segment_start": "01:40",
+  "segment_end": "03:58",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Elevate the fingers of the swollen hand before starting the light-touch retrograde massage.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Using a gentle pincer grasp, lightly stroke down the sides of the first finger from the fingertip toward the hand, about 10 strokes.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Repeat the light pincer strokes down the next finger, about 10 strokes per finger.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Alternatively, interlace the fingers of both hands and glide them down lightly to move the swelling toward the hand.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:58"
+    }
+  ],
+  "video_length": 259
+}

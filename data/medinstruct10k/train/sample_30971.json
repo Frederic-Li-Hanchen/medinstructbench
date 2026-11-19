@@ -1,0 +1,30 @@
+{
+  "sample_id": 30971,
+  "video_id": "RZvbX54dbAI",
+  "question": "how to set up the canner?",
+  "segment_start": "02:45",
+  "segment_end": "03:46",
+  "steps_list": [
+    {
+      "step_caption": "Place the steamer basket at the bottom.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Put the metal plate on the steamer basket.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Place the bag down with the plastic side.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Put the instrument inside the bag.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:46"
+    }
+  ],
+  "video_length": 897
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 5280,
+  "video_id": "6lL6-nQHuBs",
+  "question": "how to make and apply a makeshift bandage using duct tape?",
+  "segment_start": "01:18",
+  "segment_end": "02:42",
+  "steps_list": [
+    {
+      "step_caption": "Place a small piece of tissue paper in the middle of a piece of duct tape",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Place a larger piece of tissue paper on top of the smaller one",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Fold one of the edges of the duct tape to make a tab",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Stick the bandage on the wound",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Remove the bandage by grabbing the tab and pulling",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Apply triple antibiotic ointment if necessary",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:42"
+    }
+  ],
+  "video_length": 288
+}

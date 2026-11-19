@@ -1,0 +1,22 @@
+{
+  "sample_id": 3020,
+  "question": "How to put gauze inside the wound?",
+  "video_id": "wkF8OwsyNNQ",
+  "segment_start": "00:57",
+  "segment_end": "01:12",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Unroll the hemostatic gauze.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Pack the gauze deep into the wound until no more can be packed.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:12"
+    }
+  ],
+  "video_length": 117
+}

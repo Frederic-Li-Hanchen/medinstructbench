@@ -1,0 +1,30 @@
+{
+  "sample_id": 6925,
+  "video_id": "Nfuc1lPY5cA",
+  "question": "how to assemble a nebulizer",
+  "segment_start": "12:44",
+  "segment_end": "14:38",
+  "steps_list": [
+    {
+      "step_caption": "Examine the face mask.",
+      "step_caption_start": "12:44",
+      "step_caption_end": "12:52"
+    },
+    {
+      "step_caption": "Disassemble and reassemble the dosing cup.",
+      "step_caption_start": "12:52",
+      "step_caption_end": "13:38"
+    },
+    {
+      "step_caption": "Review the mouthpiece and connecting tubing.",
+      "step_caption_start": "13:38",
+      "step_caption_end": "14:26"
+    },
+    {
+      "step_caption": "Untie the power cord.",
+      "step_caption_start": "14:26",
+      "step_caption_end": "14:38"
+    }
+  ],
+  "video_length": 1481
+}

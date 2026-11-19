@@ -1,0 +1,30 @@
+{
+  "sample_id": 44378,
+  "video_id": "NGLpvdfNTuo",
+  "question": "how to take activated charcoal?",
+  "segment_start": "00:59",
+  "segment_end": "02:13",
+  "steps_list": [
+    {
+      "step_caption": "Take charcoal tablets",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Take encapsulated charcoal",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Scoop loose charcoal powder",
+      "step_caption_start": "01:38",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Mix the charcoal powder into water or juice",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:13"
+    }
+  ],
+  "video_length": 183
+}

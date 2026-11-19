@@ -1,0 +1,25 @@
+{
+  "sample_id": 13285,
+  "video_id": "0S44mKbgdxg",
+  "question": "how to clean the Herbst appliance?",
+  "segment_start": "00:44",
+  "segment_end": "01:03",
+  "steps_list": [
+    {
+      "step_caption": "Rinse the Herbst appliance under water.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Put the appliance in a container and fill it with water.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Add baking soda to the water.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:03"
+    }
+  ],
+  "video_length": 112
+}

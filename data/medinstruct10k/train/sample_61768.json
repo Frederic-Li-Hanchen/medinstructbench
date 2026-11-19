@@ -1,0 +1,25 @@
+{
+  "sample_id": 61768,
+  "video_id": "K1vGuNHrjo4",
+  "question": "how to use a nasal spray atomizer?",
+  "segment_start": "00:31",
+  "segment_end": "02:02",
+  "steps_list": [
+    {
+      "step_caption": "Attach the mucosal atomizer device to a syringe.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Insert the atomizer into one nostril, obstruct the other nostril, and inhale while injecting the medication.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Limit the medication volume to a maximum of 1 mL per nostril to prevent it from overflowing into the throat.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "02:02"
+    }
+  ],
+  "video_length": 122
+}

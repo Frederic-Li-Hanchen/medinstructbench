@@ -1,0 +1,30 @@
+{
+  "sample_id": 6913,
+  "video_id": "SliQWGrBPkE",
+  "question": "how to connect a nebulizer to a CPAP mask circuit?",
+  "segment_start": "00:21",
+  "segment_end": "01:21",
+  "steps_list": [
+    {
+      "step_caption": "Assemble the nebulizer bulb, T-piece, and oxygen tubing.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Disconnect the CPAP face piece below the PEEP valve and connect the nebulizer assembly.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Turn on the oxygen and maintain the nebulizer in an upright position to ensure proper medication delivery.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Position the CPAP tubing over the oxygen tank to keep the nebulizer upright.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:21"
+    }
+  ],
+  "video_length": 248
+}

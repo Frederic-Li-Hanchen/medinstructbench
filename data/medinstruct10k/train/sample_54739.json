@@ -1,0 +1,25 @@
+{
+  "sample_id": 54739,
+  "video_id": "GdmKCaCZ3Ak",
+  "question": "how to use a defibrillator?",
+  "segment_start": "01:40",
+  "segment_end": "02:19",
+  "steps_list": [
+    {
+      "step_caption": "Allow the defibrillator to analyze the heart rhythm without touching the patient.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Press the shock button if advised by the defibrillator, ensuring no one is touching the patient.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Begin CPR immediately after the shock is delivered, following the defibrillator's prompts.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:19"
+    }
+  ],
+  "video_length": 156
+}

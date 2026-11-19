@@ -1,0 +1,47 @@
+{
+  "sample_id": 32,
+  "question": "How to perform head-tilt chin-lift maneuver?",
+  "video_id": "HIwIusfXhkM",
+  "segment_start": "01:44",
+  "segment_end": "02:09",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Maintain the head-tilt chin-lift, look in the mouth, and remove any objects.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "If the patient begins breathing, roll them onto the left side into the recovery position.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Extend the patient's near arm up alongside the head.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Bring the far arm across the chest and place the back of the hand against the near cheek.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Bend the patient's far knee up.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Roll the patient toward you onto their side by pulling on the bent knee.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Tilt the head back to keep the airway open.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:09"
+    }
+  ],
+  "video_length": 216
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 24150,
+  "video_id": "t9chmk8iFno",
+  "question": "how to remove the sterile blue cover from a catheter?",
+  "segment_start": "04:37",
+  "segment_end": "04:59",
+  "steps_list": [
+    {
+      "step_caption": "Pull off the blue cover",
+      "step_caption_start": "04:37",
+      "step_caption_end": "04:52"
+    },
+    {
+      "step_caption": "Throw away the blue cover",
+      "step_caption_start": "04:52",
+      "step_caption_end": "04:59"
+    }
+  ],
+  "video_length": 462
+}

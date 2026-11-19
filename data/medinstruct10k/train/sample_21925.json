@@ -1,0 +1,35 @@
+{
+  "sample_id": 21925,
+  "video_id": "9uSSBu-5eSY",
+  "question": "how to inject air into the insulin bottle?",
+  "segment_start": "02:45",
+  "segment_end": "03:59",
+  "steps_list": [
+    {
+      "step_caption": "Twist and remove the white cap from the plunger, then pull the orange cap off the needle.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Pull the plunger to draw air into the syringe barrel until it matches your prescribed dose.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:33"
+    },
+    {
+      "step_caption": "Hold the syringe and the insulin bottle, and position the needle directly above the center of the bottle's rubber top.",
+      "step_caption_start": "03:33",
+      "step_caption_end": "03:49"
+    },
+    {
+      "step_caption": "Gently push the needle straight through the rubber top until the entire needle is inside the bottle.",
+      "step_caption_start": "03:49",
+      "step_caption_end": "03:55"
+    },
+    {
+      "step_caption": "Slowly push down on the plunger to inject the air into the insulin bottle.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "03:59"
+    }
+  ],
+  "video_length": 438
+}

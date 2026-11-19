@@ -1,0 +1,20 @@
+{
+  "sample_id": 27794,
+  "video_id": "CB86Cj3FYus",
+  "question": "how to perform rescue breaths during CPR",
+  "segment_start": "04:38",
+  "segment_end": "05:02",
+  "steps_list": [
+    {
+      "step_caption": "Pinch the victim's nose and tilt their head back, then deliver one rescue breath, watching for the chest to rise.",
+      "step_caption_start": "04:38",
+      "step_caption_end": "04:55"
+    },
+    {
+      "step_caption": "Allow the air to escape, then provide a second rescue breath, ensuring the chest rises again.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "05:02"
+    }
+  ],
+  "video_length": 401
+}

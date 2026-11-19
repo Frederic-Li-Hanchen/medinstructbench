@@ -1,0 +1,25 @@
+{
+  "sample_id": 24331,
+  "video_id": "d-kwJADWkFM",
+  "question": "how to put on gloves?",
+  "segment_start": "03:52",
+  "segment_end": "04:53",
+  "steps_list": [
+    {
+      "step_caption": "Open the wrapper without touching the inside.",
+      "step_caption_start": "03:52",
+      "step_caption_end": "04:00"
+    },
+    {
+      "step_caption": "Don your dominant hand first by grabbing the inside part of the cuff.",
+      "step_caption_start": "04:00",
+      "step_caption_end": "04:19"
+    },
+    {
+      "step_caption": "Put the second glove on by slipping your fingers underneath the cuff.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:53"
+    }
+  ],
+  "video_length": 868
+}

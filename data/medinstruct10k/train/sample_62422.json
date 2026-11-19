@@ -1,0 +1,25 @@
+{
+  "sample_id": 62422,
+  "video_id": "7n3EwnlDauk",
+  "question": "how to get a response from someone who is unresponsive?",
+  "segment_start": "00:13",
+  "segment_end": "00:46",
+  "steps_list": [
+    {
+      "step_caption": "Provide verbal stimuli",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:21"
+    },
+    {
+      "step_caption": "Provide painful stimuli",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Open the airway",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:46"
+    }
+  ],
+  "video_length": 92
+}

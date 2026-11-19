@@ -1,0 +1,25 @@
+{
+  "sample_id": 28455,
+  "video_id": "XyiFcMSLKBM",
+  "question": "how to take the patient's temperature?",
+  "segment_start": "00:43",
+  "segment_end": "01:05",
+  "steps_list": [
+    {
+      "step_caption": "State the intention to take the patient's temperature orally.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Place the thermometer in the patient's mouth and take the temperature.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Move on to taking the patient's pulse.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:05"
+    }
+  ],
+  "video_length": 270
+}

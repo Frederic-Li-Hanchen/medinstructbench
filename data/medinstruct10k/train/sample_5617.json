@@ -1,0 +1,25 @@
+{
+  "sample_id": 5617,
+  "video_id": "gh1PTNnaykU",
+  "question": "how to apply a bandage to a fingertip",
+  "segment_start": "01:13",
+  "segment_end": "01:37",
+  "steps_list": [
+    {
+      "step_caption": "Prepare a bandage with slits cut into both adhesive ends",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Peel off the backing paper from the adhesive surfaces",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Place the bandage pad over the injured fingertip",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:37"
+    }
+  ],
+  "video_length": 190
+}

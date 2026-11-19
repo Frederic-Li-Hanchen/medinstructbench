@@ -1,0 +1,35 @@
+{
+  "sample_id": 68613,
+  "video_id": "HEqDZsWKJWQ",
+  "question": "how to set up a pacemaker test on a Fluke Impulse 7000DP analyzer?",
+  "segment_start": "03:35",
+  "segment_end": "05:10",
+  "steps_list": [
+    {
+      "step_caption": "Press the back button to exit the current mode and select the pacer function.",
+      "step_caption_start": "03:35",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Choose the appropriate pacer brand from the analyzer's menu options.",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:19"
+    },
+    {
+      "step_caption": "Relocate the connection cables from the defibrillator inputs to the pacer input jacks.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:50"
+    },
+    {
+      "step_caption": "Update the input jacks setting on the screen to confirm the pacer posts connection.",
+      "step_caption_start": "04:50",
+      "step_caption_end": "05:06"
+    },
+    {
+      "step_caption": "Press the done button to finalize the setup and begin measuring the pulse.",
+      "step_caption_start": "05:06",
+      "step_caption_end": "05:10"
+    }
+  ],
+  "video_length": 427
+}

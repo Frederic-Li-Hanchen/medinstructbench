@@ -1,0 +1,27 @@
+{
+  "sample_id": 693,
+  "question": "How to re-position the assembly with impression material against the user's head?",
+  "video_id": "mbM-G6OJdwg",
+  "segment_start": "01:25",
+  "segment_end": "01:44",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Reposition the assembly with impression material back against the user's head.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Gently push the assembly forward while pressing the ear into the impression material.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Ensure the assembly can close, then hold it in place for about 5 minutes to let the inner impression set.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 185
+}

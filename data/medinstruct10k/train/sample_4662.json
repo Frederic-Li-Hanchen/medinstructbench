@@ -1,0 +1,25 @@
+{
+  "sample_id": 4662,
+  "video_id": "x5pxNDSWDPc",
+  "question": "how to prepare a saline solution for a neti pot nasal rinse",
+  "segment_start": "01:48",
+  "segment_end": "02:23",
+  "steps_list": [
+    {
+      "step_caption": "Pour the contents of the saline packet into a cup of water.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Heat the solution in the microwave for 20 seconds.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Remove the lid from the neti pot.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:23"
+    }
+  ],
+  "video_length": 346
+}

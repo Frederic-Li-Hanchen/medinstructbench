@@ -1,0 +1,30 @@
+{
+  "sample_id": 2563,
+  "video_id": "6_Ygyex9Pws",
+  "question": "how to apply a one-handed tourniquet?",
+  "segment_start": "03:46",
+  "segment_end": "05:01",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the tourniquet and slide it onto your arm.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "04:16"
+    },
+    {
+      "step_caption": "Position the tourniquet above the wound and cinch the strap tightly.",
+      "step_caption_start": "04:16",
+      "step_caption_end": "04:32"
+    },
+    {
+      "step_caption": "Turn the windlass until bleeding stops and secure it in the clip.",
+      "step_caption_start": "04:32",
+      "step_caption_end": "04:44"
+    },
+    {
+      "step_caption": "Secure the excess strap and the time stamp tab.",
+      "step_caption_start": "04:44",
+      "step_caption_end": "05:01"
+    }
+  ],
+  "video_length": 415
+}

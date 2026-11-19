@@ -1,0 +1,22 @@
+{
+  "sample_id": 1153,
+  "question": "How should you do a shoulder external rotation exercise with a swiss ball?",
+  "video_id": "rG0tAy3WUmM",
+  "segment_start": "02:28",
+  "segment_end": "03:38",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie prone over the Swiss ball with the ball under your hips, between belly button and chest, and hands on the floor.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Raise both arms overhead into a Y with thumbs up, squeezing the shoulder blades together, then lower and relax, repeating with gaze down.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "03:38"
+    }
+  ],
+  "video_length": 497
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 2552,
+  "question": "How to progress to walking after a stroke by using a wedge?",
+  "video_id": "95RhbMsH4CQ",
+  "segment_start": "08:27",
+  "segment_end": "09:26",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place a small wedge under the outside of the involved foot to prevent inversion.",
+      "step_caption_start": "08:27",
+      "step_caption_end": "09:01"
+    },
+    {
+      "step_caption": "Lean forward with both feet on the ground to load weight onto the legs while keeping the knees and hips flexed.",
+      "step_caption_start": "09:01",
+      "step_caption_end": "09:26"
+    }
+  ],
+  "video_length": 815
+}

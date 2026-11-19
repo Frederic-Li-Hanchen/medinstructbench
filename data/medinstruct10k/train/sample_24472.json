@@ -1,0 +1,30 @@
+{
+  "sample_id": 24472,
+  "video_id": "wqDwMGkBGQs",
+  "question": "how to label and bag a specimen cup",
+  "segment_start": "12:04",
+  "segment_end": "12:56",
+  "steps_list": [
+    {
+      "step_caption": "Write the patient's information on the label.",
+      "step_caption_start": "12:04",
+      "step_caption_end": "12:14"
+    },
+    {
+      "step_caption": "Attach the label to the specimen cup.",
+      "step_caption_start": "12:14",
+      "step_caption_end": "12:31"
+    },
+    {
+      "step_caption": "Place the cup into the lab bag and seal it.",
+      "step_caption_start": "12:31",
+      "step_caption_end": "12:50"
+    },
+    {
+      "step_caption": "Remove gloves and discard them.",
+      "step_caption_start": "12:50",
+      "step_caption_end": "12:56"
+    }
+  ],
+  "video_length": 861
+}

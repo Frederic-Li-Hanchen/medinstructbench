@@ -1,0 +1,30 @@
+{
+  "sample_id": 67754,
+  "video_id": "O68dZPASlPA",
+  "question": "how to apply KT tape for fat pad tightness?",
+  "segment_start": "00:28",
+  "segment_end": "01:43",
+  "steps_list": [
+    {
+      "step_caption": "Place the ankle in dorsiflexion.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Tear a full strip of tape, twist and tear the backing paper down the middle, and peel it back.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Place the tape under the heel with an 80% stretch, angle it behind the ankle bones, and apply the ends with zero stretch.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Repeat the same application on the opposite side of the foot and rub to create friction.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:43"
+    }
+  ],
+  "video_length": 228
+}

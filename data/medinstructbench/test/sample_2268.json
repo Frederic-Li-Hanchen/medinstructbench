@@ -1,0 +1,32 @@
+{
+  "sample_id": 2268,
+  "question": "How should you do cervical retraction exercise to reduce tension and pain in the neck?",
+  "video_id": "cTH6Q22a-Wo",
+  "segment_start": "02:45",
+  "segment_end": "03:16",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand side-on and keep your eyes level on the horizon.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Tuck your chin in, hold for about two seconds, then release, and repeat 8\u201310 times.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Keep your shoulders down.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Tuck your chin in to create a double chin, hold for 8\u201310 seconds, then relax.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:16"
+    }
+  ],
+  "video_length": 372
+}

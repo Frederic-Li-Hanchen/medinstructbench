@@ -1,0 +1,30 @@
+{
+  "sample_id": 71420,
+  "video_id": "9JwZyUzv84g",
+  "question": "how to use an electric toothbrush?",
+  "segment_start": "00:56",
+  "segment_end": "02:29",
+  "steps_list": [
+    {
+      "step_caption": "Apply a pea-sized amount of toothpaste, angle the oscillating brush at 45 degrees towards the gumline, and hold it on each tooth for a few seconds.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Clean every tooth by brushing the outside, biting, and inside surfaces.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "For a sonic toothbrush, apply toothpaste, angle the brush at 45 degrees towards the gumline, and use small strokes.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Guide the brush around all tooth surfaces without scrubbing, and finish by brushing the roof of the mouth and the tongue.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:29"
+    }
+  ],
+  "video_length": 165
+}

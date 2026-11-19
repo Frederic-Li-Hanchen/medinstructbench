@@ -1,0 +1,72 @@
+{
+  "sample_id": 3091,
+  "question": "How to stretch your neck to get rid of neck pain? ",
+  "video_id": "NLlb2KdLbVc",
+  "segment_start": "01:16",
+  "segment_end": "02:43",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Curl your shoulders forward.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Cross your arms, press the palms together, and curl forward to stretch the base of the neck and thoracic spine.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Raise your arms into a goalpost position and squeeze your shoulder blades together, pulling the shoulders down.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Curl forward again with arms crossed and palms pressed together, breathing into the stretch.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Return to the goalpost position and pinch the shoulder blades together.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Curl forward again, pressing the palms together to stretch the thoracic spine.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Move back into the goalpost position and pinch the shoulder blades together.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Curl forward with arms crossed and palms together, breathing through the stretch.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Return to the goalpost position and squeeze the shoulder blades.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Curl forward again with crossed arms and palms pressed together.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Raise the arms into goalpost and pinch the shoulder blades together.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Curl forward once more with arms crossed and palms together.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:43"
+    }
+  ],
+  "video_length": 1062
+}

@@ -1,0 +1,42 @@
+{
+  "sample_id": 2645,
+  "question": "How to do diaphragmatic breathing by standing up that helps in relaxing your body?",
+  "video_id": "kgTL5G1ibIo",
+  "segment_start": "02:21",
+  "segment_end": "03:22",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Plant your feet firmly on the floor so gravity helps hold you upright.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Sit up nice and tall.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Place one hand on your chest.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Place your other hand on your stomach.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Take three deep breaths and notice which hand is moving.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Inhale deeply through your nose into your belly so it expands, then deflate your belly and exhale through your mouth.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:22"
+    }
+  ],
+  "video_length": 226
+}

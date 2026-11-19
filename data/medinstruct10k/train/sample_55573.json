@@ -1,0 +1,30 @@
+{
+  "sample_id": 55573,
+  "video_id": "9K3yL4vW6h0",
+  "question": "how to use a nebulizer?",
+  "segment_start": "00:20",
+  "segment_end": "00:55",
+  "steps_list": [
+    {
+      "step_caption": "Breathe through the mouthpiece or mask.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Sit the child upright during the treatment.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Keep the mask on the child for the entire treatment until the nebulizer starts to sputter.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Turn off the nebulizer when the chamber is empty.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:55"
+    }
+  ],
+  "video_length": 78
+}

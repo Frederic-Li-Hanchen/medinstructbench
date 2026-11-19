@@ -1,0 +1,32 @@
+{
+  "sample_id": 1364,
+  "question": "How should you do wall angles exercise for shoulder impingement at home?",
+  "video_id": "dvcEKpJB4EA",
+  "segment_start": "07:41",
+  "segment_end": "08:40",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Stand with your back against the wall in the same starting setup as the previous exercise.",
+      "step_caption_start": "07:41",
+      "step_caption_end": "07:43"
+    },
+    {
+      "step_caption": "Pinch the shoulder blades back until the hands touch the wall.",
+      "step_caption_start": "07:43",
+      "step_caption_end": "07:47"
+    },
+    {
+      "step_caption": "Keeping your hands in contact with the wall, slide them up overhead as high as pain allows, then lower them back to the starting position.",
+      "step_caption_start": "07:47",
+      "step_caption_end": "07:59"
+    },
+    {
+      "step_caption": "Repeat the wall slide pain-free, pinching back and sliding up and down, for 3 sets of 10 to 15 repetitions.",
+      "step_caption_start": "07:59",
+      "step_caption_end": "08:40"
+    }
+  ],
+  "video_length": 535
+}

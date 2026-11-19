@@ -1,0 +1,25 @@
+{
+  "sample_id": 2651,
+  "video_id": "ls9qrlMNrE4",
+  "question": "how to secure the clamp on a tourniquet",
+  "segment_start": "01:04",
+  "segment_end": "01:32",
+  "steps_list": [
+    {
+      "step_caption": "Observe the clamp on the tourniquet",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Tighten down the screw on the clamp",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Verify the clamp cannot be pressed to release itself",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:32"
+    }
+  ],
+  "video_length": 222
+}

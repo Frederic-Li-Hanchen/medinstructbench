@@ -1,0 +1,27 @@
+{
+  "sample_id": 649,
+  "question": "How to stretch the calf?",
+  "video_id": "ew4mOJtZN40",
+  "segment_start": "02:00",
+  "segment_end": "02:55",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Choose a non-stretchy strap, belt, or dog leash with a loop for the stretch.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Loop the strap around the ball of your foot.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Relax your foot and pull it toward you with the strap, holding the calf stretch for 30 seconds, then relax and repeat.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:55"
+    }
+  ],
+  "video_length": 546
+}

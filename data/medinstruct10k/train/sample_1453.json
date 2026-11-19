@@ -1,0 +1,20 @@
+{
+  "sample_id": 1453,
+  "video_id": "BXz29BKPfME",
+  "question": "how to treat a bee sting?",
+  "segment_start": "00:43",
+  "segment_end": "01:50",
+  "steps_list": [
+    {
+      "step_caption": "Remove the stinger using tweezers and apply over-the-counter remedies like ice or antihistamines",
+      "step_caption_start": "00:43",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Seek emergency medical care and use an EpiPen if experiencing a severe allergic reaction",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:50"
+    }
+  ],
+  "video_length": 121
+}

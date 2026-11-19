@@ -1,0 +1,100 @@
+{
+  "sample_id": 3103,
+  "video_id": "XOefpxm38bc",
+  "question": "how to examine a person's abdomen?",
+  "segment_start": "00:18",
+  "segment_end": "06:22",
+  "steps_list": [
+    {
+      "step_caption": "Explain the examination, gain consent, and prepare the patient.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Perform a general visual inspection of the patient from the end of the bed.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Inspect the patient's hands for signs such as nail clubbing and flapping tremor.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Inspect the patient's arms and axillae.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Inspect the patient's face, including the eyes and mouth.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Palpate the patient's neck to check for lymphadenopathy.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Inspect the patient's chest for skin changes and gynaecomastia.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Position the patient supine and perform a visual inspection of the abdomen.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Perform light palpation across the abdomen to check for tenderness.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Perform deep palpation across the abdomen to assess for masses.",
+      "step_caption_start": "03:37",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Palpate the abdomen to assess the liver edge.",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:14"
+    },
+    {
+      "step_caption": "Palpate the abdomen to assess the spleen.",
+      "step_caption_start": "04:14",
+      "step_caption_end": "04:32"
+    },
+    {
+      "step_caption": "Ballot the patient's kidneys.",
+      "step_caption_start": "04:32",
+      "step_caption_end": "04:39"
+    },
+    {
+      "step_caption": "Palpate the patient's abdominal aorta.",
+      "step_caption_start": "04:39",
+      "step_caption_end": "04:45"
+    },
+    {
+      "step_caption": "Percuss the abdomen to estimate the borders of the liver, spleen, and bladder.",
+      "step_caption_start": "04:45",
+      "step_caption_end": "05:18"
+    },
+    {
+      "step_caption": "Perform the shifting dullness test to check for free fluid in the abdomen.",
+      "step_caption_start": "05:18",
+      "step_caption_end": "05:40"
+    },
+    {
+      "step_caption": "Auscultate the abdomen to listen for bowel sounds and bruits.",
+      "step_caption_start": "05:40",
+      "step_caption_end": "06:09"
+    },
+    {
+      "step_caption": "Conclude the examination, thank the patient, and wash your hands.",
+      "step_caption_start": "06:09",
+      "step_caption_end": "06:22"
+    }
+  ],
+  "video_length": 416
+}

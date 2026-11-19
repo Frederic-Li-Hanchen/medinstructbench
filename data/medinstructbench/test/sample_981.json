@@ -1,0 +1,32 @@
+{
+  "sample_id": 981,
+  "question": "How can I do bird dog exercise?",
+  "video_id": "GFus5TyIlCM",
+  "segment_start": "05:14",
+  "segment_end": "05:35",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "From hands and knees, extend the right arm forward while kicking the left leg straight back, hold for a couple of seconds, and return to the start position.",
+      "step_caption_start": "05:14",
+      "step_caption_end": "05:25"
+    },
+    {
+      "step_caption": "Extend the left arm forward while kicking the right leg back, hold for a couple of seconds, and return to the start position.",
+      "step_caption_start": "05:25",
+      "step_caption_end": "05:31"
+    },
+    {
+      "step_caption": "Extend the right arm and left leg again.",
+      "step_caption_start": "05:31",
+      "step_caption_end": "05:33"
+    },
+    {
+      "step_caption": "Extend the left arm and right leg, then keep alternating sides.",
+      "step_caption_start": "05:33",
+      "step_caption_end": "05:35"
+    }
+  ],
+  "video_length": 581
+}

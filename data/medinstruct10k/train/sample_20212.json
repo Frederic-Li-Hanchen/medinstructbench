@@ -1,0 +1,40 @@
+{
+  "sample_id": 20212,
+  "video_id": "L5K4RfsVNKs",
+  "question": "how to perform CPR on a child with a tracheostomy tube",
+  "segment_start": "00:30",
+  "segment_end": "02:23",
+  "steps_list": [
+    {
+      "step_caption": "Check the child for breathing and signs of life.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Position your hands on the center of the child's chest.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Attach a resuscitation bag to the tracheostomy tube and give 2 breaths.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Perform another set of 30 chest compressions.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Give 2 more breaths and review troubleshooting steps if the chest does not rise.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:23"
+    }
+  ],
+  "video_length": 150
+}

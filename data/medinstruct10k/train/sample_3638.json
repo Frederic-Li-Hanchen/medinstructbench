@@ -1,0 +1,40 @@
+{
+  "sample_id": 3638,
+  "video_id": "Kd-GhvP_Qyo",
+  "question": "how to insert the contact lens into the eye?",
+  "segment_start": "00:15",
+  "segment_end": "01:38",
+  "steps_list": [
+    {
+      "step_caption": "Place the contact lens in your palm and apply a few drops of cleaning solution.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Rub both sides of the contact lens with your finger to clean it.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Rinse the contact lens thoroughly with saline solution.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Place the contact lens on your fingertip and add a drop of conditioning solution.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Hold the patient's upper and lower eyelids open while they look up and down.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Insert the contact lens directly onto the eye and release the eyelids.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:38"
+    }
+  ],
+  "video_length": 111
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 17960,
+  "video_id": "M55lZBZi_08",
+  "question": "how to reprocess surgical instruments after use",
+  "segment_start": "00:13",
+  "segment_end": "01:20",
+  "steps_list": [
+    {
+      "step_caption": "Transfer the closed container with surgical instruments to the processing area and remove its lid.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Open the mobile injector unit and place the main instrument basket onto the rack.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Load the separate baskets for instrument shafts and small objects into the mobile unit.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Dismantle the instruments and connect them to Luer lock adapters or irrigation sheaths.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:20"
+    }
+  ],
+  "video_length": 575
+}

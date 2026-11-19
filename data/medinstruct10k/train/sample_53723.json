@@ -1,0 +1,45 @@
+{
+  "sample_id": 53723,
+  "video_id": "ujVE4R5vXtA",
+  "question": "how to sterilize an instrument?",
+  "segment_start": "00:28",
+  "segment_end": "02:33",
+  "steps_list": [
+    {
+      "step_caption": "Put on gloves",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Scrub the instrument",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Rinse the instrument under running water",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Spray lubricant into the hinged area of the instrument",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Leave the instrument to dry and take off gloves",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Wash and dry your hands",
+      "step_caption_start": "01:26",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Put on new gloves and place the instrument into cold chemical sterilization",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:33"
+    }
+  ],
+  "video_length": 256
+}

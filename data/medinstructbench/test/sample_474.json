@@ -1,0 +1,27 @@
+{
+  "sample_id": 474,
+  "question": "How to perform chopping exercise after ACL reconstruction surgery?",
+  "video_id": "ZWu9MSC6WMw",
+  "segment_start": "11:20",
+  "segment_end": "11:42",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Stand with your back against the wall holding a medicine ball or similar object.",
+      "step_caption_start": "11:20",
+      "step_caption_end": "11:24"
+    },
+    {
+      "step_caption": "Press the ball overhead to touch the wall.",
+      "step_caption_start": "11:24",
+      "step_caption_end": "11:27"
+    },
+    {
+      "step_caption": "Bend down with your core tightened to touch the ball between your legs, then alternate back overhead, keeping your core engaged throughout.",
+      "step_caption_start": "11:27",
+      "step_caption_end": "11:42"
+    }
+  ],
+  "video_length": 782
+}

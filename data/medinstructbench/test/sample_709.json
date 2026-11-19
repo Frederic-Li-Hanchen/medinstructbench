@@ -1,0 +1,32 @@
+{
+  "sample_id": 709,
+  "question": "How to give mouth-to-mouth breathing in an unconscious person?",
+  "video_id": "CcxEh0gYYeU",
+  "segment_start": "02:36",
+  "segment_end": "02:42",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Perform chest compressions on the center of the chest.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Tilt the head back, lift the chin, and pinch the nose.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Give rescue breaths.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Place one defibrillator electrode on the chest.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:42"
+    }
+  ],
+  "video_length": 182
+}

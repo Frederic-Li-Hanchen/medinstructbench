@@ -1,0 +1,22 @@
+{
+  "sample_id": 242,
+  "question": "How to overcome the lunging issues for Turkish get up?",
+  "video_id": "MKfwTY8zAe8",
+  "segment_start": "13:34",
+  "segment_end": "14:00",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Perform reverse lunges while holding the kettlebell pressed overhead, keeping it stacked directly over the shoulder throughout.",
+      "step_caption_start": "13:34",
+      "step_caption_end": "13:58"
+    },
+    {
+      "step_caption": "Drop into a half-kneeling position and place one hand on the floor beside the kettlebell.",
+      "step_caption_start": "13:58",
+      "step_caption_end": "14:00"
+    }
+  ],
+  "video_length": 887
+}

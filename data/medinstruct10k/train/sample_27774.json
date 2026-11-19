@@ -1,0 +1,35 @@
+{
+  "sample_id": 27774,
+  "video_id": "MWOGI2mXuG4",
+  "question": "how to perform chest compressions?",
+  "segment_start": "02:47",
+  "segment_end": "03:52",
+  "steps_list": [
+    {
+      "step_caption": "Allow for full recoil before doing the next compression.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Stand directly over the patient with your elbows locked to use your upper body weight.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Seal a rescue mask over the patient's face and deliver two rescue breaths.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Return hands to the proper position to continue with 30 more chest compressions.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "03:52"
+    }
+  ],
+  "video_length": 246
+}

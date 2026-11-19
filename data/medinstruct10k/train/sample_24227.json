@@ -1,0 +1,35 @@
+{
+  "sample_id": 24227,
+  "video_id": "OsOiTf2A36E",
+  "question": "how to identify anatomical landmarks for female catheterization",
+  "segment_start": "02:49",
+  "segment_end": "03:17",
+  "steps_list": [
+    {
+      "step_caption": "Identify the two labia.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Identify the urethra.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Locate the vaginal opening.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Locate the anus.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Prepare the catheterization kit.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:17"
+    }
+  ],
+  "video_length": 915
+}

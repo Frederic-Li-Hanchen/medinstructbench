@@ -1,0 +1,27 @@
+{
+  "sample_id": 1767,
+  "question": "How should you get rid of shoulder pain by doing a partial hang exercise? ",
+  "video_id": "JjmLrEIXYTA",
+  "segment_start": "02:45",
+  "segment_end": "04:08",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Grasp an overhead bar with both hands, palms facing away from you.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Bend your knees to shift some of your body weight from your legs to your arms and hold the partial hang for about 10 seconds, gradually putting more weight on your arms over time.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:48"
+    },
+    {
+      "step_caption": "Stand up and rest for one minute between hangs, repeating the partial hangs for 10 to 15 minutes in total.",
+      "step_caption_start": "03:48",
+      "step_caption_end": "04:08"
+    }
+  ],
+  "video_length": 384
+}

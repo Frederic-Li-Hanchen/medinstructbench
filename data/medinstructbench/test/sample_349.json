@@ -1,0 +1,52 @@
+{
+  "sample_id": 349,
+  "question": "How to test if you have a frozen shoulder by checking the active range of the shoulder?",
+  "video_id": "-avkWbnDOYI",
+  "segment_start": "05:06",
+  "segment_end": "08:02",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Actively raise the affected arm forward into shoulder flexion and note where it stops.",
+      "step_caption_start": "05:06",
+      "step_caption_end": "05:49"
+    },
+    {
+      "step_caption": "Actively lift the arm out to the side into shoulder abduction and note any limitation.",
+      "step_caption_start": "05:49",
+      "step_caption_end": "05:59"
+    },
+    {
+      "step_caption": "Bend the elbow of the affected arm to a right angle with the upper arm at your side.",
+      "step_caption_start": "05:59",
+      "step_caption_end": "06:02"
+    },
+    {
+      "step_caption": "Actively rotate the forearm outward into external rotation and note how limited the movement is.",
+      "step_caption_start": "06:02",
+      "step_caption_end": "06:24"
+    },
+    {
+      "step_caption": "Take a stick such as a yardstick or broomstick to let the good arm assist the affected arm.",
+      "step_caption_start": "06:24",
+      "step_caption_end": "06:36"
+    },
+    {
+      "step_caption": "Use the stick to push the affected arm up into flexion again and check whether it goes further.",
+      "step_caption_start": "06:36",
+      "step_caption_end": "07:08"
+    },
+    {
+      "step_caption": "Use the stick to push the affected arm into abduction and compare with the active range.",
+      "step_caption_start": "07:08",
+      "step_caption_end": "07:41"
+    },
+    {
+      "step_caption": "Use the stick with the elbow bent to push the arm into external rotation and compare with the active range.",
+      "step_caption_start": "07:41",
+      "step_caption_end": "08:02"
+    }
+  ],
+  "video_length": 564
+}

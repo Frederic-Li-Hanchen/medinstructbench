@@ -1,0 +1,40 @@
+{
+  "sample_id": 8088,
+  "video_id": "I5JYp5leswM",
+  "question": "how to use crutches for walking and climbing stairs",
+  "segment_start": "00:00",
+  "segment_end": "03:26",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the crutches properly",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Assist the patient as a helper",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Walk using the step-to technique",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Walk using alternating feet",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Go up the stairs",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Go down the stairs",
+      "step_caption_start": "02:40",
+      "step_caption_end": "03:26"
+    }
+  ],
+  "video_length": 208
+}

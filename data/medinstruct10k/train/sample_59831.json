@@ -1,0 +1,30 @@
+{
+  "sample_id": 59831,
+  "video_id": "vDLrxILRwfA",
+  "question": "how to apply dermabond on a wound?",
+  "segment_start": "03:44",
+  "segment_end": "05:08",
+  "steps_list": [
+    {
+      "step_caption": "Clean the wound and stop the bleeding.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "04:20"
+    },
+    {
+      "step_caption": "Squeeze the skin to approximate the edges.",
+      "step_caption_start": "04:20",
+      "step_caption_end": "04:32"
+    },
+    {
+      "step_caption": "Crush the middle of the dermabond vial to release the glue.",
+      "step_caption_start": "04:32",
+      "step_caption_end": "04:44"
+    },
+    {
+      "step_caption": "Apply a layer of dermabond over the wound and let it dry.",
+      "step_caption_start": "04:44",
+      "step_caption_end": "05:08"
+    }
+  ],
+  "video_length": 358
+}

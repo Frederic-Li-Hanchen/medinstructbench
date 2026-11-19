@@ -1,0 +1,57 @@
+{
+  "sample_id": 425,
+  "question": "How to stretch the upper back and neck while lying down?",
+  "video_id": "aHNH4yeXgQg",
+  "segment_start": "04:53",
+  "segment_end": "06:59",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back in bed or on the floor.",
+      "step_caption_start": "04:53",
+      "step_caption_end": "05:08"
+    },
+    {
+      "step_caption": "Bend your elbows and lower them toward the floor or bed as far as you can.",
+      "step_caption_start": "05:08",
+      "step_caption_end": "05:20"
+    },
+    {
+      "step_caption": "Perform a chin tuck by drawing your chin down toward your chest.",
+      "step_caption_start": "05:20",
+      "step_caption_end": "05:33"
+    },
+    {
+      "step_caption": "Lower your elbows slightly into a W position while holding the chin tuck for about 10 seconds, then relax and repeat.",
+      "step_caption_start": "05:33",
+      "step_caption_end": "05:56"
+    },
+    {
+      "step_caption": "While holding the chin tuck, turn your head to the left and hold for about 10 seconds, repeating three to five times.",
+      "step_caption_start": "05:56",
+      "step_caption_end": "06:12"
+    },
+    {
+      "step_caption": "Switch to the other side and repeat the stretch to keep both sides balanced.",
+      "step_caption_start": "06:12",
+      "step_caption_end": "06:24"
+    },
+    {
+      "step_caption": "Turn your head toward the side that pops or clicks until you reach that point and note where it occurs.",
+      "step_caption_start": "06:24",
+      "step_caption_end": "06:29"
+    },
+    {
+      "step_caption": "Tuck your chin down as far as you can.",
+      "step_caption_start": "06:29",
+      "step_caption_end": "06:33"
+    },
+    {
+      "step_caption": "Turn your head to just before the pop or click, tuck your chin further, then rotate a little further, repeating until you feel a release.",
+      "step_caption_start": "06:33",
+      "step_caption_end": "06:59"
+    }
+  ],
+  "video_length": 861
+}

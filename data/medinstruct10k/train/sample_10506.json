@@ -1,0 +1,25 @@
+{
+  "sample_id": 10506,
+  "video_id": "SqR0_VX9QsI",
+  "question": "how to attach the male external to the head?",
+  "segment_start": "01:05",
+  "segment_end": "01:23",
+  "steps_list": [
+    {
+      "step_caption": "Place the male external on the head.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Pull the tab to unroll the male external onto the body.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Make a fist around the male external to secure it in place.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:23"
+    }
+  ],
+  "video_length": 104
+}

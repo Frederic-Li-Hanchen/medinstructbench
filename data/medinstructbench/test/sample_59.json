@@ -1,0 +1,27 @@
+{
+  "sample_id": 59,
+  "question": "How to clean your ear using a smart swab?",
+  "video_id": "OP7qcFripvs",
+  "segment_start": "04:46",
+  "segment_end": "05:12",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Insert the smart swab tip into the outer ear and twist it to collect wax.",
+      "step_caption_start": "04:46",
+      "step_caption_end": "04:47"
+    },
+    {
+      "step_caption": "Discard the used disposable tip into the trash.",
+      "step_caption_start": "04:47",
+      "step_caption_end": "04:49"
+    },
+    {
+      "step_caption": "Attach a new tip, keeping in mind that wet wax will not come out and that the twisting motion can push hard wax deeper into the ear canal.",
+      "step_caption_start": "04:49",
+      "step_caption_end": "05:12"
+    }
+  ],
+  "video_length": 433
+}

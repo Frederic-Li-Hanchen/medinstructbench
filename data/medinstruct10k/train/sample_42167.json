@@ -1,0 +1,25 @@
+{
+  "sample_id": 42167,
+  "video_id": "JAW13BcsiIM",
+  "question": "how to make a vegetable drink to treat hormone imbalance?",
+  "segment_start": "00:34",
+  "segment_end": "01:11",
+  "steps_list": [
+    {
+      "step_caption": "Set up a blender pitcher.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Pour water into the blender.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Select vegetables to add to the blender.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:11"
+    }
+  ],
+  "video_length": 388
+}

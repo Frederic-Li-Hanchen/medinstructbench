@@ -1,0 +1,47 @@
+{
+  "sample_id": 948,
+  "question": "How can I do arm circles to get rid of neck pain?",
+  "video_id": "31O1RiYYWsk",
+  "segment_start": "03:02",
+  "segment_end": "03:42",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place your right hand on your head and gently move your neck around.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Gently pull your right ear toward your right shoulder with your hand.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Raise the other arm and extend the wrist back.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Push the palm out to the side.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Pull the shoulder down.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Make backward circles with the outstretched arm while keeping the chest up.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Reverse and make arm circles in the forward direction.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:42"
+    }
+  ],
+  "video_length": 655
+}

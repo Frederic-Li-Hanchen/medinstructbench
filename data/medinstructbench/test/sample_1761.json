@@ -1,0 +1,37 @@
+{
+  "sample_id": 1761,
+  "question": "How one can do a dumbbell squat exercise?",
+  "video_id": "Q5OrS80j_uU",
+  "segment_start": "05:45",
+  "segment_end": "06:44",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Hold the dumbbells at shoulder height and get ready to drop into squats.",
+      "step_caption_start": "05:45",
+      "step_caption_end": "05:48"
+    },
+    {
+      "step_caption": "Perform dumbbell squats for 40 seconds, keeping the weights at shoulder height with elbows in front, sitting the hips back with weight on the heels, then standing back up.",
+      "step_caption_start": "05:48",
+      "step_caption_end": "06:26"
+    },
+    {
+      "step_caption": "Put the dumbbells down on the floor.",
+      "step_caption_start": "06:26",
+      "step_caption_end": "06:29"
+    },
+    {
+      "step_caption": "Keep moving with side steps during the 20-second rest.",
+      "step_caption_start": "06:29",
+      "step_caption_end": "06:41"
+    },
+    {
+      "step_caption": "Pick the dumbbells back up for the next exercise.",
+      "step_caption_start": "06:41",
+      "step_caption_end": "06:44"
+    }
+  ],
+  "video_length": 1643
+}

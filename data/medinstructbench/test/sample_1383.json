@@ -1,0 +1,27 @@
+{
+  "sample_id": 1383,
+  "question": "How to ice the leg for pain relief when you have Osgood Schlatter's disease?",
+  "video_id": "AcTLP5Fsz7A",
+  "segment_start": "08:04",
+  "segment_end": "08:48",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Perform ice massage directly over the painful tibial tubercle for about four to five minutes.",
+      "step_caption_start": "08:04",
+      "step_caption_end": "08:34"
+    },
+    {
+      "step_caption": "Fill a Dixie cup three quarters of the way with water and freeze it.",
+      "step_caption_start": "08:34",
+      "step_caption_end": "08:39"
+    },
+    {
+      "step_caption": "Tear the top off the frozen cup to expose the ice.",
+      "step_caption_start": "08:39",
+      "step_caption_end": "08:48"
+    }
+  ],
+  "video_length": 608
+}

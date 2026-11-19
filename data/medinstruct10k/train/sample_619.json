@@ -1,0 +1,35 @@
+{
+  "sample_id": 619,
+  "video_id": "i-prMigMM2k",
+  "question": "how to perform the pterygoid technique to treat jaw pain?",
+  "segment_start": "04:57",
+  "segment_end": "06:31",
+  "steps_list": [
+    {
+      "step_caption": "Instruct the patient to bend her knees, slightly lift her feet off the table, and contract her abdominals to prepare for the technique.",
+      "step_caption_start": "04:57",
+      "step_caption_end": "05:26"
+    },
+    {
+      "step_caption": "Instruct the patient to open her mouth and deviate her lower jaw, then insert your index finger to apply pressure to the muscle while she exhales.",
+      "step_caption_start": "05:26",
+      "step_caption_end": "05:41"
+    },
+    {
+      "step_caption": "Remove your finger to allow the patient to swallow and rest.",
+      "step_caption_start": "05:41",
+      "step_caption_end": "05:47"
+    },
+    {
+      "step_caption": "Reinsert your finger and reapply pressure while instructing the patient to take another deep breath in and slowly breathe out.",
+      "step_caption_start": "05:47",
+      "step_caption_end": "06:02"
+    },
+    {
+      "step_caption": "Use an anatomical skull model to demonstrate the specific location of the medial pterygoid muscle being targeted.",
+      "step_caption_start": "06:02",
+      "step_caption_end": "06:31"
+    }
+  ],
+  "video_length": 407
+}

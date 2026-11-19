@@ -1,0 +1,30 @@
+{
+  "sample_id": 63910,
+  "video_id": "YKsUhdGU7nA",
+  "question": "how to apply a core latex-free tourniquet?",
+  "segment_start": "00:04",
+  "segment_end": "00:46",
+  "steps_list": [
+    {
+      "step_caption": "Identify the site.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:17"
+    },
+    {
+      "step_caption": "Place the tourniquet against the patient's skin and pull up.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Cross the tourniquet over and tuck the edge underneath.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Release the tourniquet by pulling the tail out.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:46"
+    }
+  ],
+  "video_length": 50
+}

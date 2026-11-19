@@ -1,0 +1,22 @@
+{
+  "sample_id": 1284,
+  "question": "How to perform sit-to-stands to reduce knee, calf, and ankle pain?",
+  "video_id": "MUX7JTTIFtY",
+  "segment_start": "10:13",
+  "segment_end": "10:33",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Stand in front of a chair.",
+      "step_caption_start": "10:13",
+      "step_caption_end": "10:18"
+    },
+    {
+      "step_caption": "Perform repeated sit-to-stands from the chair, about five to ten times.",
+      "step_caption_start": "10:18",
+      "step_caption_end": "10:33"
+    }
+  ],
+  "video_length": 807
+}

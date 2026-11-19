@@ -1,0 +1,30 @@
+{
+  "sample_id": 54361,
+  "video_id": "DLEZ9z63FNg",
+  "question": "how to perform cpr on a newborn?",
+  "segment_start": "00:13",
+  "segment_end": "01:31",
+  "steps_list": [
+    {
+      "step_caption": "Check the victim to see if the victim is conscious",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Check if the newborn is breathing",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Give two breaths to the newborn",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Give thirty compressions to the newborn",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:31"
+    }
+  ],
+  "video_length": 110
+}

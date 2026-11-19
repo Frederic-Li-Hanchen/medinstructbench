@@ -1,0 +1,35 @@
+{
+  "sample_id": 54397,
+  "video_id": "yzFa-A5oZ6g",
+  "question": "how to perform goniometry of the hand",
+  "segment_start": "00:22",
+  "segment_end": "04:09",
+  "steps_list": [
+    {
+      "step_caption": "Measure the patient's active range of motion for metacarpophalangeal joint flexion.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Assess the active range of motion for metacarpophalangeal joint extension.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Determine the active range of motion for proximal interphalangeal joint flexion.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:49"
+    },
+    {
+      "step_caption": "Measure the active range of motion for proximal interphalangeal joint extension.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "03:35"
+    },
+    {
+      "step_caption": "Perform goniometry for distal interphalangeal joint flexion.",
+      "step_caption_start": "03:35",
+      "step_caption_end": "04:09"
+    }
+  ],
+  "video_length": 318
+}

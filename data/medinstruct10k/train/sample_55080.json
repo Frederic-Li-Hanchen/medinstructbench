@@ -1,0 +1,25 @@
+{
+  "sample_id": 55080,
+  "video_id": "IhbO4worWKA",
+  "question": "how to make aloe vera ointment?",
+  "segment_start": "02:30",
+  "segment_end": "02:52",
+  "steps_list": [
+    {
+      "step_caption": "Combine aloe vera and essential oils.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Place the combined ingredients into a glass or plastic jar.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Add raw honey to thicken the mixture into an ointment.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:52"
+    }
+  ],
+  "video_length": 235
+}

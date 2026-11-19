@@ -1,0 +1,25 @@
+{
+  "sample_id": 55847,
+  "video_id": "s5ZPLXdXPBc",
+  "question": "how to unpack the ipad sp1 aed?",
+  "segment_start": "00:20",
+  "segment_end": "00:54",
+  "steps_list": [
+    {
+      "step_caption": "Verify that the electrode pad lead is pre-connected to the front of the AED.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Check that the electrode pads are securely placed in the storage compartment on the back of the AED.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Insert the battery pack into the side of the AED and push firmly until it clicks into place.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:54"
+    }
+  ],
+  "video_length": 515
+}

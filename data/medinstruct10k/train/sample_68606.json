@@ -1,0 +1,50 @@
+{
+  "sample_id": 68606,
+  "video_id": "U8Jc1WFn84U",
+  "question": "how to perform chest compressions in an unconscious person?",
+  "segment_start": "02:37",
+  "segment_end": "04:17",
+  "steps_list": [
+    {
+      "step_caption": "Provide two rescue breaths.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Check if the chest rises or falls.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Check the carotid pulse.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Move the patient to a firm surface.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Place the palm of the hand on the chest and lock the elbows.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Compress the chest and let the chest wall recoil completely.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:32"
+    },
+    {
+      "step_caption": "Compress the chest 100 times per minute.",
+      "step_caption_start": "03:32",
+      "step_caption_end": "03:47"
+    },
+    {
+      "step_caption": "Provide 30 compressions and 2 breaths and reassess the patient.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "04:17"
+    }
+  ],
+  "video_length": 414
+}

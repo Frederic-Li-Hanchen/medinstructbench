@@ -1,0 +1,30 @@
+{
+  "sample_id": 22539,
+  "video_id": "QYl3rT0LgJc",
+  "question": "how to remove your contact lenses using a cotton bud?",
+  "segment_start": "03:40",
+  "segment_end": "04:56",
+  "steps_list": [
+    {
+      "step_caption": "Bend a cotton bud in half.",
+      "step_caption_start": "03:40",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Get your contact case and put contact solution in it.",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:23"
+    },
+    {
+      "step_caption": "Take the bent cotton bud and pinch the contact lens.",
+      "step_caption_start": "04:23",
+      "step_caption_end": "04:37"
+    },
+    {
+      "step_caption": "Put the contact in the contact case.",
+      "step_caption_start": "04:37",
+      "step_caption_end": "04:56"
+    }
+  ],
+  "video_length": 385
+}

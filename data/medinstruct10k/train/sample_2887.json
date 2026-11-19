@@ -1,0 +1,25 @@
+{
+  "sample_id": 2887,
+  "video_id": "U4r_1cuUDkE",
+  "question": "how to use a tourniquet?",
+  "segment_start": "00:53",
+  "segment_end": "02:44",
+  "steps_list": [
+    {
+      "step_caption": "Feed the strap through the buckle to tighten the tourniquet.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Turn the windlass and secure it into the triangle ring.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Compare the locking mechanisms of the wide and standard tourniquet versions side-by-side.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:44"
+    }
+  ],
+  "video_length": 296
+}

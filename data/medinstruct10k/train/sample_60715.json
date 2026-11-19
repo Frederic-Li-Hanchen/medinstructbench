@@ -1,0 +1,50 @@
+{
+  "sample_id": 60715,
+  "video_id": "yMr46ARRSmI",
+  "question": "how to check for a response in an unconscious person?",
+  "segment_start": "00:10",
+  "segment_end": "02:07",
+  "steps_list": [
+    {
+      "step_caption": "Ensure you and the casualty are safe",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:14"
+    },
+    {
+      "step_caption": "Check for a response",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "If there is no response, check for breathing",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Look, listen, and feel for breathing for 10 seconds",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "If there is no breathing, or it's irregular, call 999",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Start CPR, with chest compressions",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Call for help early and have someone take over CPR",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "When the ambulance arrives, do not stop CPR until told to do so",
+      "step_caption_start": "01:44",
+      "step_caption_end": "02:07"
+    }
+  ],
+  "video_length": 128
+}

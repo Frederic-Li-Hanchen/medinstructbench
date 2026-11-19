@@ -1,0 +1,25 @@
+{
+  "sample_id": 8622,
+  "video_id": "3aGg_PMGwws",
+  "question": "how to get your contacts out of the eye?",
+  "segment_start": "01:11",
+  "segment_end": "02:58",
+  "steps_list": [
+    {
+      "step_caption": "Open your eye using your fingers and wait until it stops blinking.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Place your finger on the contact lens, slide it to the outer corner of your eye, and pinch to remove it.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Repeat the process for the other eye by sliding the contact lens to the outer corner and pinching it out.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:58"
+    }
+  ],
+  "video_length": 189
+}

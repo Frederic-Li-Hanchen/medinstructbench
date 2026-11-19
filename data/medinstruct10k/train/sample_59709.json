@@ -1,0 +1,25 @@
+{
+  "sample_id": 59709,
+  "video_id": "UXN81dMeiHA",
+  "question": "how to treat an abdominal injury?",
+  "segment_start": "00:36",
+  "segment_end": "01:08",
+  "steps_list": [
+    {
+      "step_caption": "Assess the victim and alert emergency medical services (EMS).",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Cover protruding organs with a thick dressing.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Moisten the dressing with clean water.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:08"
+    }
+  ],
+  "video_length": 85
+}

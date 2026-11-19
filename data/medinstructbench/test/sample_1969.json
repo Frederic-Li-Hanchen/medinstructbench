@@ -1,0 +1,42 @@
+{
+  "sample_id": 1969,
+  "question": "How to reduce pain prior to an injection?",
+  "video_id": "5vq6rPKpUnc",
+  "segment_start": "02:36",
+  "segment_end": "03:31",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Apply an ice pack to the injection site to reduce pain.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Gently tap the selected injection site immediately before injecting to stimulate the nerve endings.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Consider using a local anaesthetic such as lignocaine, but do not mix it with Bicillin.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Encourage the patient to relax the muscle before the injection.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Clean the injection site with an alcohol swab.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:27"
+    },
+    {
+      "step_caption": "Allow the alcohol from the swab to dry before inserting the needle to prevent stinging.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:31"
+    }
+  ],
+  "video_length": 536
+}

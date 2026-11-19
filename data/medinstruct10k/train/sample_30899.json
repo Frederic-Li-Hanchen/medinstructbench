@@ -1,0 +1,20 @@
+{
+  "sample_id": 30899,
+  "video_id": "62ONh0hzTEI",
+  "question": "how to use a morcellator",
+  "segment_start": "07:46",
+  "segment_end": "08:35",
+  "steps_list": [
+    {
+      "step_caption": "Insert a grasping tool through a 12mm trocar to grab the tissue",
+      "step_caption_start": "07:46",
+      "step_caption_end": "08:12"
+    },
+    {
+      "step_caption": "Use the morcellator through another port to cut the tissue while pulling it tight",
+      "step_caption_start": "08:12",
+      "step_caption_end": "08:35"
+    }
+  ],
+  "video_length": 1386
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 66188,
+  "video_id": "7Wq5Mup29JQ",
+  "question": "how to check for a carotid pulse?",
+  "segment_start": "01:27",
+  "segment_end": "02:12",
+  "steps_list": [
+    {
+      "step_caption": "Locate the windpipe with your fingers.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Slide your fingers into the valley between the windpipe and the neck muscle.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Check for the carotid pulse for five to ten seconds.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Administer rescue breaths if a pulse is present but the patient is not breathing.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:12"
+    }
+  ],
+  "video_length": 141
+}

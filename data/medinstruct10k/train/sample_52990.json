@@ -1,0 +1,30 @@
+{
+  "sample_id": 52990,
+  "video_id": "xM7guJ2t778",
+  "question": "how to apply kinesiology tape for lower back support?",
+  "segment_start": "00:22",
+  "segment_end": "01:50",
+  "steps_list": [
+    {
+      "step_caption": "Position the individual leaning forward with a rounded back.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Apply a vertical tape strip parallel to one side of the spine.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Apply a second vertical tape strip parallel to the other side of the spine.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Apply a horizontal tape strip across the lower back.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:50"
+    }
+  ],
+  "video_length": 111
+}

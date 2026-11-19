@@ -1,0 +1,22 @@
+{
+  "sample_id": 697,
+  "question": "How to treat foot pain by performing a splaying foot massage? ",
+  "video_id": "49oCwK4N-5I",
+  "segment_start": "02:07",
+  "segment_end": "03:07",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Place both thumbs in the middle of the sole and pull them apart.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Splay the sole using the palms or the fat pads of the thumbs instead.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "03:07"
+    }
+  ],
+  "video_length": 466
+}

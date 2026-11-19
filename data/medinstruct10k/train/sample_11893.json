@@ -1,0 +1,20 @@
+{
+  "sample_id": 11893,
+  "video_id": "GdmKCaCZ3Ak",
+  "question": "how to use a defibrillator?",
+  "segment_start": "02:12",
+  "segment_end": "02:25",
+  "steps_list": [
+    {
+      "step_caption": "Continue performing CPR until you see signs of life or the defibrillator prompts you to stop.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Stop CPR when instructed to allow the defibrillator to analyze the heart rhythm.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:25"
+    }
+  ],
+  "video_length": 156
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 54632,
+  "video_id": "yOBQcLBxTe4",
+  "question": "how to use a nasal wash bottle?",
+  "segment_start": "00:08",
+  "segment_end": "01:13",
+  "steps_list": [
+    {
+      "step_caption": "Open the salt packet.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Empty the salt into the bottle.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Fill the bottle with lukewarm water.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Shake the bottle.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Make a complete seal with the back of your throat.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Put the bottle into your nose, lean over, and squeeze.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:13"
+    }
+  ],
+  "video_length": 104
+}

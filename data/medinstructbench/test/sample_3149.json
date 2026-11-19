@@ -1,0 +1,27 @@
+{
+  "sample_id": 3149,
+  "question": "How can I do a piriformis stretch to treat sciatic nerve pain due to the generative disc?",
+  "video_id": "bgY7uWPOlRA",
+  "segment_start": "08:23",
+  "segment_end": "08:59",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Roll over from lying on your back onto your hands and knees in a crawl position.",
+      "step_caption_start": "08:23",
+      "step_caption_end": "08:29"
+    },
+    {
+      "step_caption": "From the kneeling position, reach your hands far out in front of you on the table to move into child's pose.",
+      "step_caption_start": "08:29",
+      "step_caption_end": "08:40"
+    },
+    {
+      "step_caption": "Tuck your chin to your chest to round the spine, and hold the child's pose for 20 seconds, three times.",
+      "step_caption_start": "08:40",
+      "step_caption_end": "08:59"
+    }
+  ],
+  "video_length": 841
+}

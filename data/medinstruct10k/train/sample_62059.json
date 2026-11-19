@@ -1,0 +1,25 @@
+{
+  "sample_id": 62059,
+  "video_id": "dbwhZQbLuK0",
+  "question": "how to perform forearm goniometry?",
+  "segment_start": "03:28",
+  "segment_end": "03:51",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient's arm with the ulnar border of their forearm supported on a table.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Hold the goniometer on one side of the forearm with both arms pointing vertically.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Ask the patient to rotate the forearm away from the goniometer.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "03:51"
+    }
+  ],
+  "video_length": 250
+}

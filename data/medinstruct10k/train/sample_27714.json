@@ -1,0 +1,25 @@
+{
+  "sample_id": 27714,
+  "video_id": "r3xyC-vqMBE",
+  "question": "how to deliver a shock and begin chest compressions during CPR",
+  "segment_start": "02:20",
+  "segment_end": "02:28",
+  "steps_list": [
+    {
+      "step_caption": "Ensure everyone is clear of the patient before delivering a shock.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Press the shock button on the defibrillator.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Begin chest compressions immediately after the shock is delivered.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:28"
+    }
+  ],
+  "video_length": 151
+}

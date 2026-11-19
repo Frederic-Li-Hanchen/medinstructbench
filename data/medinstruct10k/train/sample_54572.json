@@ -1,0 +1,25 @@
+{
+  "sample_id": 54572,
+  "video_id": "kgl_8V2Kw4Y",
+  "question": "how to measure thumb flexion and extension?",
+  "segment_start": "00:25",
+  "segment_end": "01:51",
+  "steps_list": [
+    {
+      "step_caption": "Align the goniometer",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Ask the patient to flex their thumb to measure flexion",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Ask the patient to extend their thumb to measure extension",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:51"
+    }
+  ],
+  "video_length": 111
+}

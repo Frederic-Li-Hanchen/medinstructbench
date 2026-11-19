@@ -1,0 +1,57 @@
+{
+  "sample_id": 2033,
+  "question": "How to treat an injury with a foreign objects in a wound?",
+  "video_id": "VoCQBhBNTLU",
+  "segment_start": "00:47",
+  "segment_end": "03:27",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Open the wound dressing that will be wrapped around the arm, leaving the short end hanging down.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Drape the dressing pad over the wound to form a tent over the embedded object.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Have the casualty hold the dressing in place over the wound.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Place a rolled wound dressing on one side of the foreign object as packing.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Place a second rolled dressing on the other side of the foreign object.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Wrap the bandage firmly around the arm over the packing to apply pressure.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Tie off the first bandage.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Wrap a second bandage around the arm to finish securing the dressings.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Tie off the second bandage at the end.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:27"
+    }
+  ],
+  "video_length": 256
+}

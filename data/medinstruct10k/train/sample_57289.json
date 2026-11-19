@@ -1,0 +1,30 @@
+{
+  "sample_id": 57289,
+  "video_id": "cbbz5Tkw4uE",
+  "question": "how to apply hatler wave tape to treat plantar fasciitis?",
+  "segment_start": "00:06",
+  "segment_end": "02:43",
+  "steps_list": [
+    {
+      "step_caption": "Cut a piece of tape, measure it, and round its edges.",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Apply the first strip to the foot.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Cut another piece of tape and round its edges.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Apply the second piece of tape to the foot.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:43"
+    }
+  ],
+  "video_length": 166
+}

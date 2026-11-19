@@ -1,0 +1,27 @@
+{
+  "sample_id": 2160,
+  "question": "How to attach gauze to the oxygen tank?",
+  "video_id": "LRmR_j0RF7A",
+  "segment_start": "01:18",
+  "segment_end": "01:33",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Slide the regulator over the top of the oxygen tank valve.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Line up the regulator's three pins with the holes on the tank valve.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Twist the T-handle until the regulator is locked tightly onto the tank.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:33"
+    }
+  ],
+  "video_length": 205
+}

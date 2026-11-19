@@ -1,0 +1,30 @@
+{
+  "sample_id": 15911,
+  "video_id": "Dvl9-BuDXCQ",
+  "question": "how to measure pronation and supination?",
+  "segment_start": "00:00",
+  "segment_end": "00:22",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient's elbow at 90 degrees.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:09"
+    },
+    {
+      "step_caption": "Open the goniometer.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Align one arm of the goniometer perpendicular to the floor.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Position the axis of the goniometer on the wrist.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:22"
+    }
+  ],
+  "video_length": 157
+}

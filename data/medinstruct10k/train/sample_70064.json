@@ -1,0 +1,30 @@
+{
+  "sample_id": 70064,
+  "video_id": "Q2kkyHknDuw",
+  "question": "how to get rid of bags under the eyes?",
+  "segment_start": "00:00",
+  "segment_end": "02:36",
+  "steps_list": [
+    {
+      "step_caption": "Obtain two metal spoons.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Place the metal spoons in the freezer.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Wait five minutes and retrieve the icy spoons.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Press the cold spoons against your under-eye bags.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "02:36"
+    }
+  ],
+  "video_length": 172
+}

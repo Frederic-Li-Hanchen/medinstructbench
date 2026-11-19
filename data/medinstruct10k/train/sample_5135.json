@@ -1,0 +1,30 @@
+{
+  "sample_id": 5135,
+  "video_id": "pwRCn_lkxeQ",
+  "question": "how to cool the blister?",
+  "segment_start": "00:21",
+  "segment_end": "00:46",
+  "steps_list": [
+    {
+      "step_caption": "Apply a wet towel gently to the blister to cool the skin down without pressing hard.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Pour water on top of the wet towel to keep it soaked.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Remove the wet towel once the skin has cooled down.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Gently blot the area dry with a clean towel or gauze without popping the blisters.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:46"
+    }
+  ],
+  "video_length": 100
+}

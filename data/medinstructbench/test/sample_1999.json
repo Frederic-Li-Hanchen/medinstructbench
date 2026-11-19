@@ -1,0 +1,27 @@
+{
+  "sample_id": 1999,
+  "question": "How to strengthen the bones with pullups?",
+  "video_id": "xvlHyEsSx0A",
+  "segment_start": "00:08",
+  "segment_end": "00:17",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Perform pull-ups on a bar to load and strengthen the bones.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:11"
+    },
+    {
+      "step_caption": "Perform assisted one-arm pull-ups, gripping the working wrist with the other hand, to increase the force on the bones.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:14"
+    },
+    {
+      "step_caption": "Lift a heavy dumbbell overhead to place a greater load on the bones.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:17"
+    }
+  ],
+  "video_length": 59
+}

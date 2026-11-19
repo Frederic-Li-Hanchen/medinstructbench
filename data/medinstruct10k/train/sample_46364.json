@@ -1,0 +1,25 @@
+{
+  "sample_id": 46364,
+  "video_id": "0G1AdKI1uHw",
+  "question": "how to treat head lice",
+  "segment_start": "10:15",
+  "segment_end": "10:32",
+  "steps_list": [
+    {
+      "step_caption": "Apply oil to the hair",
+      "step_caption_start": "10:15",
+      "step_caption_end": "10:21"
+    },
+    {
+      "step_caption": "Wrap the hair with saran wrap",
+      "step_caption_start": "10:21",
+      "step_caption_end": "10:27"
+    },
+    {
+      "step_caption": "Use vinegar to treat head lice",
+      "step_caption_start": "10:27",
+      "step_caption_end": "10:32"
+    }
+  ],
+  "video_length": 981
+}

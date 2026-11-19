@@ -1,0 +1,25 @@
+{
+  "sample_id": 28575,
+  "video_id": "JpGuSxDQ8js",
+  "question": "how to position and apply a blood pressure cuff?",
+  "segment_start": "06:33",
+  "segment_end": "07:03",
+  "steps_list": [
+    {
+      "step_caption": "Locate the arrows on the blood pressure cuff.",
+      "step_caption_start": "06:33",
+      "step_caption_end": "06:41"
+    },
+    {
+      "step_caption": "Place the cuff 1 to 2 inches above the brachial artery.",
+      "step_caption_start": "06:41",
+      "step_caption_end": "06:48"
+    },
+    {
+      "step_caption": "Wrap the cuff snugly around the arm.",
+      "step_caption_start": "06:48",
+      "step_caption_end": "07:03"
+    }
+  ],
+  "video_length": 534
+}

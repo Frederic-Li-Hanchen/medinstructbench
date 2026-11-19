@@ -1,0 +1,32 @@
+{
+  "sample_id": 916,
+  "question": "How to stretch the neck and shoulder to treat muscle knots?",
+  "video_id": "9PC9Mn0VO00",
+  "segment_start": "04:27",
+  "segment_end": "05:49",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Tilt one ear toward the same-side shoulder to begin stretching the upper trapezius and levator scapulae muscles.",
+      "step_caption_start": "04:27",
+      "step_caption_end": "04:50"
+    },
+    {
+      "step_caption": "Place the same-side hand over the head and apply gentle overpressure to stretch the upper trapezius.",
+      "step_caption_start": "04:50",
+      "step_caption_end": "05:14"
+    },
+    {
+      "step_caption": "Angle the head down toward the armpit to position for the levator scapulae stretch.",
+      "step_caption_start": "05:14",
+      "step_caption_end": "05:23"
+    },
+    {
+      "step_caption": "Apply gentle overpressure with the hand to stretch the levator scapulae from the skull base to the shoulder blade.",
+      "step_caption_start": "05:23",
+      "step_caption_end": "05:49"
+    }
+  ],
+  "video_length": 922
+}

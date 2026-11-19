@@ -1,0 +1,30 @@
+{
+  "sample_id": 15778,
+  "video_id": "XfWBKEETjdo",
+  "question": "how to loosen a stiff goniometer by tapping its rivet",
+  "segment_start": "04:41",
+  "segment_end": "05:04",
+  "steps_list": [
+    {
+      "step_caption": "Identify the rivet and place the goniometer on a hard surface",
+      "step_caption_start": "04:41",
+      "step_caption_end": "04:45"
+    },
+    {
+      "step_caption": "Tap the rivet lightly with a hammer",
+      "step_caption_start": "04:45",
+      "step_caption_end": "04:49"
+    },
+    {
+      "step_caption": "Lift the goniometer and test the mobility of its arms",
+      "step_caption_start": "04:49",
+      "step_caption_end": "04:53"
+    },
+    {
+      "step_caption": "Evaluate the stiffness to ensure the goniometer moves easily",
+      "step_caption_start": "04:53",
+      "step_caption_end": "05:04"
+    }
+  ],
+  "video_length": 325
+}

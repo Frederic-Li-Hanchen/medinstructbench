@@ -1,0 +1,25 @@
+{
+  "sample_id": 12836,
+  "video_id": "E-KReV1eTIo",
+  "question": "how to treat a high fever with onions?",
+  "segment_start": "00:21",
+  "segment_end": "01:09",
+  "steps_list": [
+    {
+      "step_caption": "Explain the process and prepare a slice of onion and a sock.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Place the slice of onion on the bottom of the foot.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Pull the sock over the foot to secure the onion.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:09"
+    }
+  ],
+  "video_length": 326
+}

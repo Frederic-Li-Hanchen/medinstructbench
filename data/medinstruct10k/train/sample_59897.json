@@ -1,0 +1,30 @@
+{
+  "sample_id": 59897,
+  "video_id": "NLfzvAJgyJ4",
+  "question": "how to apply kinesio tape to the foot for pain relief?",
+  "segment_start": "01:00",
+  "segment_end": "03:01",
+  "steps_list": [
+    {
+      "step_caption": "Place the first strip of tape gently on top of your foot and wrap it around the arch.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Rub the tape for about a minute so it can stick better.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Grab the second piece of tape and wrap it in the opposite direction.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Massage the second tape for about a minute.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "03:01"
+    }
+  ],
+  "video_length": 186
+}

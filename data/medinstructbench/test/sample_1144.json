@@ -1,0 +1,42 @@
+{
+  "sample_id": 1144,
+  "question": "How can I do shoulder blade lift off exercise to fix the upper back?",
+  "video_id": "50z5I2yGnkU",
+  "segment_start": "08:00",
+  "segment_end": "09:14",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand next to a door or wall with your feet together and spaced away from it so your straight body leans back against it.",
+      "step_caption_start": "08:00",
+      "step_caption_end": "08:21"
+    },
+    {
+      "step_caption": "Position your body so your hips through the back of your head are flush against the door.",
+      "step_caption_start": "08:21",
+      "step_caption_end": "08:27"
+    },
+    {
+      "step_caption": "Perform a slight chin tuck.",
+      "step_caption_start": "08:27",
+      "step_caption_end": "08:31"
+    },
+    {
+      "step_caption": "Bend your elbows to 90 degrees and place them at your sides against the door.",
+      "step_caption_start": "08:31",
+      "step_caption_end": "08:35"
+    },
+    {
+      "step_caption": "Press your elbows into the door until you feel initial tension in your upper back.",
+      "step_caption_start": "08:35",
+      "step_caption_end": "08:40"
+    },
+    {
+      "step_caption": "Press your elbows into the door to lift your whole body forward off it, hold about five seconds, relax, and repeat 10 to 15 times.",
+      "step_caption_start": "08:40",
+      "step_caption_end": "09:14"
+    }
+  ],
+  "video_length": 795
+}

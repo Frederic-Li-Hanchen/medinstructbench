@@ -1,0 +1,25 @@
+{
+  "sample_id": 2965,
+  "video_id": "sCVDZlkrLjI",
+  "question": "how to put dry on a wound?",
+  "segment_start": "05:58",
+  "segment_end": "06:51",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the dry strip.",
+      "step_caption_start": "05:58",
+      "step_caption_end": "06:04"
+    },
+    {
+      "step_caption": "Pack the strip into the wound using a swab.",
+      "step_caption_start": "06:04",
+      "step_caption_end": "06:28"
+    },
+    {
+      "step_caption": "Leave the remaining strip outside the wound.",
+      "step_caption_start": "06:28",
+      "step_caption_end": "06:51"
+    }
+  ],
+  "video_length": 421
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 2977,
+  "video_id": "nTJx4e7wB_w",
+  "question": "how to dress and bandage a wound",
+  "segment_start": "01:58",
+  "segment_end": "03:19",
+  "steps_list": [
+    {
+      "step_caption": "Take out a sterile gauze sponge.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Apply antibiotic ointment to the gauze.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Place the gauze over the wound.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Wrap the wound with a bandage.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "03:19"
+    }
+  ],
+  "video_length": 322
+}

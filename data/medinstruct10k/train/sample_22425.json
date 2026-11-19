@@ -1,0 +1,25 @@
+{
+  "sample_id": 22425,
+  "video_id": "H-yQ-cfSnig",
+  "question": "how to use a UV water purifier pen to disinfect water?",
+  "segment_start": "08:32",
+  "segment_end": "08:58",
+  "steps_list": [
+    {
+      "step_caption": "Push the button to turn on the UV pen",
+      "step_caption_start": "08:32",
+      "step_caption_end": "08:34"
+    },
+    {
+      "step_caption": "Place the UV pen in the water",
+      "step_caption_start": "08:34",
+      "step_caption_end": "08:47"
+    },
+    {
+      "step_caption": "Stir the water using the UV pen",
+      "step_caption_start": "08:47",
+      "step_caption_end": "08:58"
+    }
+  ],
+  "video_length": 777
+}

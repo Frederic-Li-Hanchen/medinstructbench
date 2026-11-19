@@ -1,0 +1,55 @@
+{
+  "sample_id": 24252,
+  "video_id": "xq1MxiEpfUE",
+  "question": "how to insert an indwelling urinary catheter",
+  "segment_start": "00:21",
+  "segment_end": "04:25",
+  "steps_list": [
+    {
+      "step_caption": "Put on clean gloves and position the patient's legs.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Open the catheter kit and place a sterile drape under the patient.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Remove the clean gloves, perform hand hygiene, and don sterile gloves.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Prepare the sterile kit components, including the syringe, lubricant, and swabs.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Clean the patient's meatus with the provided swabs.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Insert the lubricated catheter into the patient's urethra.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Inflate the catheter balloon using the connected water syringe.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:55"
+    },
+    {
+      "step_caption": "Secure the catheter tubing to the patient's leg.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:08"
+    },
+    {
+      "step_caption": "Hang the drainage bag securely on the side of the bed.",
+      "step_caption_start": "04:08",
+      "step_caption_end": "04:25"
+    }
+  ],
+  "video_length": 263
+}

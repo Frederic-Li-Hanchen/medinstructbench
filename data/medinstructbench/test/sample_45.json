@@ -1,0 +1,57 @@
+{
+  "sample_id": 45,
+  "question": "How to use a towel to correct your posture and treat neck pain from a pinched nerve?",
+  "video_id": "u7Gy9Q_Yhck",
+  "segment_start": "10:36",
+  "segment_end": "12:56",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get a rolled-up towel to use as neck support.",
+      "step_caption_start": "10:36",
+      "step_caption_end": "10:52"
+    },
+    {
+      "step_caption": "Sit in a chair.",
+      "step_caption_start": "10:52",
+      "step_caption_end": "11:00"
+    },
+    {
+      "step_caption": "Take a towel roll and place it behind your lower neck, holding both ends in front.",
+      "step_caption_start": "11:00",
+      "step_caption_end": "11:04"
+    },
+    {
+      "step_caption": "Sit with good posture and gently tilt your head back over the towel roll, repeating 5 to 10 times.",
+      "step_caption_start": "11:04",
+      "step_caption_end": "11:41"
+    },
+    {
+      "step_caption": "Alternatively, place your fingers low on the back of your neck instead of the towel and tilt your head back.",
+      "step_caption_start": "11:41",
+      "step_caption_end": "12:00"
+    },
+    {
+      "step_caption": "Unroll the towel so you can use its edge (selvage).",
+      "step_caption_start": "12:00",
+      "step_caption_end": "12:11"
+    },
+    {
+      "step_caption": "Place the towel edge low on the neck at the painful level and adjust it.",
+      "step_caption_start": "12:11",
+      "step_caption_end": "12:24"
+    },
+    {
+      "step_caption": "Roll your head back while pulling the towel edge up toward the eyes for traction.",
+      "step_caption_start": "12:24",
+      "step_caption_end": "12:40"
+    },
+    {
+      "step_caption": "Hold the towel with only your non-painful arm and repeat the extension.",
+      "step_caption_start": "12:40",
+      "step_caption_end": "12:56"
+    }
+  ],
+  "video_length": 874
+}

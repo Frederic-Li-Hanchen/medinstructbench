@@ -1,0 +1,30 @@
+{
+  "sample_id": 26679,
+  "video_id": "OTyHnhVL0cc",
+  "question": "how to clean the nebulizer?",
+  "segment_start": "03:15",
+  "segment_end": "03:44",
+  "steps_list": [
+    {
+      "step_caption": "Wash the nebulizer mask carefully under running tap water.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Clean the medicine chamber and other accessories under warm tap water.",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:33"
+    },
+    {
+      "step_caption": "Replace the connecting tube if impurities appear inside it.",
+      "step_caption_start": "03:33",
+      "step_caption_end": "03:36"
+    },
+    {
+      "step_caption": "Do not wash the main device under tap water; wipe it with a moist cloth instead.",
+      "step_caption_start": "03:36",
+      "step_caption_end": "03:44"
+    }
+  ],
+  "video_length": 286
+}

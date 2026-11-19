@@ -1,0 +1,20 @@
+{
+  "sample_id": 12057,
+  "video_id": "YDenf-JXhck",
+  "question": "how to pull the chest red handle?",
+  "segment_start": "00:40",
+  "segment_end": "00:49",
+  "steps_list": [
+    {
+      "step_caption": "Remove all clothing from the patient's chest.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Pull the red handle to release the pads.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:49"
+    }
+  ],
+  "video_length": 293
+}

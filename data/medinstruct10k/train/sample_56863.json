@@ -1,0 +1,30 @@
+{
+  "sample_id": 56863,
+  "video_id": "CCtxNI3AoEk",
+  "question": "how to treat cracked heels with saran wrap?",
+  "segment_start": "00:39",
+  "segment_end": "01:42",
+  "steps_list": [
+    {
+      "step_caption": "Apply the ointment on the cracks.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Wrap the heel with a saran wrap.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Put on socks.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Pumice off dead skin the next morning.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:42"
+    }
+  ],
+  "video_length": 118
+}

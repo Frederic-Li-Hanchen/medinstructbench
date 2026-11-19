@@ -1,0 +1,40 @@
+{
+  "sample_id": 25959,
+  "video_id": "wl_aSwpGKSU",
+  "question": "how to check the fit of the crutches?",
+  "segment_start": "01:09",
+  "segment_end": "02:53",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the crutches to match the patient's height.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Assist the patient into a standing position using a gait belt.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Place the crutch tip 6 inches forward and 6 inches outward from the foot.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Position the crutch under the patient's armpit and have them grasp the hand grip.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Check for 2 to 3 inches of space between the top of the crutch and the armpit.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Verify that the patient's elbow is bent at a 25 to 30-degree angle.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:53"
+    }
+  ],
+  "video_length": 410
+}

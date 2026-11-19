@@ -1,0 +1,35 @@
+{
+  "sample_id": 52666,
+  "video_id": "FhgQ0Rc1chI",
+  "question": "how to apply a bandage on a cut?",
+  "segment_start": "00:24",
+  "segment_end": "03:28",
+  "steps_list": [
+    {
+      "step_caption": "Clean the cut with an antiseptic spray and a cotton pad.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Take the bandage out of the wrapper.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Identify the top side of the bandage.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Pull off the tab.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Apply the bandage over the cut.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:28"
+    }
+  ],
+  "video_length": 257
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 1621,
+  "question": "How to find a dermatologist in your area?",
+  "video_id": "xGKV8CuPgjU",
+  "segment_start": "01:41",
+  "segment_end": "01:48",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Visit the American Academy of Dermatology website at aad.org.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Type your ZIP code into the Find a Dermatologist box.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Click the radius dropdown to choose a search distance.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:48"
+    }
+  ],
+  "video_length": 126
+}

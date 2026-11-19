@@ -1,0 +1,32 @@
+{
+  "sample_id": 842,
+  "question": "How to perform stretch the thumb to increase range of motion?",
+  "video_id": "-UtPZqNQuHU",
+  "segment_start": "02:26",
+  "segment_end": "03:06",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Touch the tip of the thumb across the palm to the base of the little finger.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Touch the thumb to the base of the index finger instead.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Spread the fingers apart in a split-finger (Spock) position as a bonus stretch.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "03:03"
+    },
+    {
+      "step_caption": "Use the other hand to gently stretch the thumb.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:06"
+    }
+  ],
+  "video_length": 690
+}

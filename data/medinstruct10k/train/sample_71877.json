@@ -1,0 +1,30 @@
+{
+  "sample_id": 71877,
+  "video_id": "9uSSBu-5eSY",
+  "question": "how to draw air into a syringe for an insulin dose?",
+  "segment_start": "02:45",
+  "segment_end": "03:35",
+  "steps_list": [
+    {
+      "step_caption": "Twist and remove the white cap from the plunger.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Pull the orange cap straight off the needle.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Pull the plunger to draw air into the syringe barrel up to your dose mark.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:32"
+    },
+    {
+      "step_caption": "Hold the syringe like a pencil.",
+      "step_caption_start": "03:32",
+      "step_caption_end": "03:35"
+    }
+  ],
+  "video_length": 438
+}

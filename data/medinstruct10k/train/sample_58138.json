@@ -1,0 +1,35 @@
+{
+  "sample_id": 58138,
+  "video_id": "L77rERL64zc",
+  "question": "how to clean and dress a wound",
+  "segment_start": "00:43",
+  "segment_end": "01:42",
+  "steps_list": [
+    {
+      "step_caption": "Remove dirt and debris from the wound using tweezers cleaned with alcohol.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Apply an antibiotic ointment to the cleaned wound.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Cover the wound with a bandage.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Apply additional gauze and hold with firm pressure if bleeding soaks through the bandage.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Change the bandage daily and consult a doctor about a tetanus booster.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:42"
+    }
+  ],
+  "video_length": 117
+}

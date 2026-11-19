@@ -1,0 +1,25 @@
+{
+  "sample_id": 70488,
+  "video_id": "wTUcQABGtos",
+  "question": "how to put rice in a sock to prevent hypothermia?",
+  "segment_start": "00:51",
+  "segment_end": "04:17",
+  "steps_list": [
+    {
+      "step_caption": "Put one sock inside the other.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Pour rice inside the sock.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "03:22"
+    },
+    {
+      "step_caption": "Tie the end of the sock.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "04:17"
+    }
+  ],
+  "video_length": 402
+}

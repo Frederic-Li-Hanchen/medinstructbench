@@ -1,0 +1,35 @@
+{
+  "sample_id": 70418,
+  "video_id": "Kih6922gd5c",
+  "question": "how to prepare and charge a defibrillator during cardiac arrest resuscitation?",
+  "segment_start": "05:12",
+  "segment_end": "05:33",
+  "steps_list": [
+    {
+      "step_caption": "Announce the need for shocking and instruct to start chest compressions.",
+      "step_caption_start": "05:12",
+      "step_caption_end": "05:15"
+    },
+    {
+      "step_caption": "Select the required energy level on the defibrillator.",
+      "step_caption_start": "05:15",
+      "step_caption_end": "05:18"
+    },
+    {
+      "step_caption": "Initiate charging and apply conductive jelly to the defibrillator paddles.",
+      "step_caption_start": "05:18",
+      "step_caption_end": "05:21"
+    },
+    {
+      "step_caption": "Ensure clear surroundings by instructing 'hands away' and removing free-flowing oxygen.",
+      "step_caption_start": "05:21",
+      "step_caption_end": "05:27"
+    },
+    {
+      "step_caption": "Announce 'shocking', ensure clear contact, and apply the paddles to the patient.",
+      "step_caption_start": "05:27",
+      "step_caption_end": "05:33"
+    }
+  ],
+  "video_length": 356
+}

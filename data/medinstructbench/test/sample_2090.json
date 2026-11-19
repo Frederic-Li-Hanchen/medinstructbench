@@ -1,0 +1,22 @@
+{
+  "sample_id": 2090,
+  "question": "How to use a water flosser on your teeth to avoid gum disease?",
+  "video_id": "wzpqSfUZUmk",
+  "segment_start": "02:50",
+  "segment_end": "03:00",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Fill the water flosser reservoir with water.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Set the water flosser pressure, starting low and gradually building up to the highest setting.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:00"
+    }
+  ],
+  "video_length": 364
+}

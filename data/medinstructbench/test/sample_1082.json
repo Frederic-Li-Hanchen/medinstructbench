@@ -1,0 +1,27 @@
+{
+  "sample_id": 1082,
+  "question": "How to stretch the leg before bed to prevent muscle spasms or cramps?",
+  "video_id": "U_Hph1UeACs",
+  "segment_start": "02:07",
+  "segment_end": "02:25",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Take a towel to use for the calf stretch.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Loop the towel around the forefoot.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Pull the towel toward you to gently stretch the calf.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:25"
+    }
+  ],
+  "video_length": 343
+}

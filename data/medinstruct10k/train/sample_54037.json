@@ -1,0 +1,25 @@
+{
+  "sample_id": 54037,
+  "video_id": "WZ6IqmUKaQU",
+  "question": "how to treat general fever at home?",
+  "segment_start": "00:02",
+  "segment_end": "01:47",
+  "steps_list": [
+    {
+      "step_caption": "Make a mixture of carrot juice, beetroot juice, and cucumber juice and drink it 3 times a day.",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Boil ginger, cinnamon, black peppers, and holy basil leaves in water, sieve it, and drink it hot once a day.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Mix lemon juice and ginger powder and take it once or twice a day.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:47"
+    }
+  ],
+  "video_length": 107
+}

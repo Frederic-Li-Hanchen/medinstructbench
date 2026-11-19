@@ -1,0 +1,30 @@
+{
+  "sample_id": 5817,
+  "video_id": "5nWQqb9thqo",
+  "question": "how to sleep with a sling?",
+  "segment_start": "00:32",
+  "segment_end": "02:12",
+  "steps_list": [
+    {
+      "step_caption": "Prop yourself up with pillows if sleeping on your back.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Tuck a pillow under your surgical arm.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Lay down on your non-surgical side.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Position pillows in front and behind you to prevent rolling.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:12"
+    }
+  ],
+  "video_length": 526
+}

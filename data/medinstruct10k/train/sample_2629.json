@@ -1,0 +1,25 @@
+{
+  "sample_id": 2629,
+  "video_id": "-wr9uwj2-i0",
+  "question": "how to use a swati tourniquet?",
+  "segment_start": "02:41",
+  "segment_end": "03:50",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the tourniquet around the limb.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Tuck the end of the tourniquet into the band to secure it.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:20"
+    },
+    {
+      "step_caption": "Place a second tourniquet over the first if bleeding continues.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:50"
+    }
+  ],
+  "video_length": 494
+}

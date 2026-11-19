@@ -1,0 +1,25 @@
+{
+  "sample_id": 13864,
+  "video_id": "UpPXIB0hZNA",
+  "question": "how to treat a black eye with a piece of raw mango?",
+  "segment_start": "01:19",
+  "segment_end": "02:20",
+  "steps_list": [
+    {
+      "step_caption": "Get a piece of raw mango.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Rub it on the skin of the black eye.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Massage it in using fingers.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:20"
+    }
+  ],
+  "video_length": 256
+}

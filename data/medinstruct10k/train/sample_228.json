@@ -1,0 +1,30 @@
+{
+  "sample_id": 228,
+  "video_id": "b6G88qVl3m8",
+  "question": "how to interpret the calibration markings on a physician scale?",
+  "segment_start": "03:12",
+  "segment_end": "05:19",
+  "steps_list": [
+    {
+      "step_caption": "Read the fractional numbers on the top bar",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:36"
+    },
+    {
+      "step_caption": "Practice interpreting markings on the top bar",
+      "step_caption_start": "03:36",
+      "step_caption_end": "03:57"
+    },
+    {
+      "step_caption": "Calculate the total weight by adding the bottom bar and top bar values",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:27"
+    },
+    {
+      "step_caption": "Practice calculating total weight",
+      "step_caption_start": "04:27",
+      "step_caption_end": "05:19"
+    }
+  ],
+  "video_length": 338
+}

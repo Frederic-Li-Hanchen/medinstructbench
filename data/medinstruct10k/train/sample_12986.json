@@ -1,0 +1,35 @@
+{
+  "sample_id": 12986,
+  "video_id": "xd-mVrfwyac",
+  "question": "how to insert the introducer cannula into the jejunal port?",
+  "segment_start": "05:55",
+  "segment_end": "06:37",
+  "steps_list": [
+    {
+      "step_caption": "Check for leaks and visually inspect the balloon to verify symmetry.",
+      "step_caption_start": "05:55",
+      "step_caption_end": "05:59"
+    },
+    {
+      "step_caption": "Insert the introducer cannula into the jejunal port.",
+      "step_caption_start": "05:59",
+      "step_caption_end": "06:16"
+    },
+    {
+      "step_caption": "Reinsert the syringe and remove all the water from the balloon.",
+      "step_caption_start": "06:16",
+      "step_caption_end": "06:21"
+    },
+    {
+      "step_caption": "Flush water through both the jejunal and gastric ports to verify patency.",
+      "step_caption_start": "06:21",
+      "step_caption_end": "06:30"
+    },
+    {
+      "step_caption": "Advance the tube over the guidewire.",
+      "step_caption_start": "06:30",
+      "step_caption_end": "06:37"
+    }
+  ],
+  "video_length": 457
+}

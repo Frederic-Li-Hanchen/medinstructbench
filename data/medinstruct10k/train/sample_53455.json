@@ -1,0 +1,30 @@
+{
+  "sample_id": 53455,
+  "video_id": "45kvj5E7sA4",
+  "question": "how to put on dailies total one contact lenses?",
+  "segment_start": "00:56",
+  "segment_end": "01:26",
+  "steps_list": [
+    {
+      "step_caption": "Pull the upper eyelid upward with the middle finger.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Pull the lower eyelid downward with the opposite hand's middle finger.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Slide the contact lens onto the center of the eye.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Let go of the eyelid, blink, and open your eyes.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:26"
+    }
+  ],
+  "video_length": 89
+}

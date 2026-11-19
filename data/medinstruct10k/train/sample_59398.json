@@ -1,0 +1,45 @@
+{
+  "sample_id": 59398,
+  "video_id": "3hZuPxzQXww",
+  "question": "how to measure the range of motion of lumbar rotation with inclinometers?",
+  "segment_start": "05:18",
+  "segment_end": "09:44",
+  "steps_list": [
+    {
+      "step_caption": "Find the first anatomical landmark, S1.",
+      "step_caption_start": "05:18",
+      "step_caption_end": "06:18"
+    },
+    {
+      "step_caption": "Find the second anatomical landmark, T12.",
+      "step_caption_start": "06:18",
+      "step_caption_end": "06:49"
+    },
+    {
+      "step_caption": "Place inclinometers at T12 and S1.",
+      "step_caption_start": "06:49",
+      "step_caption_end": "07:12"
+    },
+    {
+      "step_caption": "Have the patient bend over.",
+      "step_caption_start": "07:12",
+      "step_caption_end": "07:36"
+    },
+    {
+      "step_caption": "Zero out the inclinometers.",
+      "step_caption_start": "07:36",
+      "step_caption_end": "08:07"
+    },
+    {
+      "step_caption": "Have the patient rotate their shoulders to one side and record measurements.",
+      "step_caption_start": "08:07",
+      "step_caption_end": "09:03"
+    },
+    {
+      "step_caption": "Have the patient return to the starting position, re-zero the inclinometers, rotate to the other side, and record measurements.",
+      "step_caption_start": "09:03",
+      "step_caption_end": "09:44"
+    }
+  ],
+  "video_length": 619
+}

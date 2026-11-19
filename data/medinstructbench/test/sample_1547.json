@@ -1,0 +1,37 @@
+{
+  "sample_id": 1547,
+  "question": "How to lie on your side in bed when you have a spinal cord injury?",
+  "video_id": "mRiJqtOYegI",
+  "segment_start": "02:00",
+  "segment_end": "02:42",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Keep the bed as flat as possible when lying on your side.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Place only one pillow under the head to keep the head and neck aligned with the shoulders.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Lie in the center of the bed, away from the edge.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Place one pillow between the knees, with the hips and knees bent about 30 degrees.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Place one pillow under the top arm to support the shoulder.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:42"
+    }
+  ],
+  "video_length": 390
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 71307,
+  "video_id": "gq0Fs7MBcYU",
+  "question": "how to handle surgical forceps and scissors?",
+  "segment_start": "03:42",
+  "segment_end": "04:20",
+  "steps_list": [
+    {
+      "step_caption": "Stabilize the forceps using your thumb and index fingers.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "03:52"
+    },
+    {
+      "step_caption": "Hold the scissors with the ring finger and thumb through the holes, and the middle finger behind for support.",
+      "step_caption_start": "03:52",
+      "step_caption_end": "04:06"
+    },
+    {
+      "step_caption": "Point your index finger close to the fulcrum of the scissors to direct them.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:12"
+    },
+    {
+      "step_caption": "Stabilize your hand when cutting and open the scissor blades only enough to capture the suture.",
+      "step_caption_start": "04:12",
+      "step_caption_end": "04:20"
+    }
+  ],
+  "video_length": 405
+}

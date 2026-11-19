@@ -1,0 +1,22 @@
+{
+  "sample_id": 138,
+  "question": "How to perform a pelvic bridge to prevent knee osteoarthritis?",
+  "video_id": "P9AstEWm3vo",
+  "segment_start": "03:42",
+  "segment_end": "04:04",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back on the floor with your knees bent and your hands at your sides.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "03:48"
+    },
+    {
+      "step_caption": "Press through your feet and hands to lift your pelvis off the floor, hold for 10 counts, then lower and repeat.",
+      "step_caption_start": "03:48",
+      "step_caption_end": "04:04"
+    }
+  ],
+  "video_length": 627
+}

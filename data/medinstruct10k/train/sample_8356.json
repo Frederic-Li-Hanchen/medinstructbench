@@ -1,0 +1,30 @@
+{
+  "sample_id": 8356,
+  "video_id": "X2nei1wBY5M",
+  "question": "how to put contact lenses in saline overnight?",
+  "segment_start": "00:43",
+  "segment_end": "01:44",
+  "steps_list": [
+    {
+      "step_caption": "Place the contact lens into the basket and close it.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Fill the case with the solution up to the line.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Place the basket into the case and let it soak overnight.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Take the lens out of the basket in the morning.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 137
+}

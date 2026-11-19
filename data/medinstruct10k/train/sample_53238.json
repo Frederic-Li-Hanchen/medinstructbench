@@ -1,0 +1,25 @@
+{
+  "sample_id": 53238,
+  "video_id": "2S0iYl_oEWs",
+  "question": "how to use a platform attachment on a walker",
+  "segment_start": "00:07",
+  "segment_end": "01:22",
+  "steps_list": [
+    {
+      "step_caption": "Rest your arm on the platform.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Secure your arm using the strap.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Position the platform on either the inside or outside of the walker's handle.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "01:22"
+    }
+  ],
+  "video_length": 81
+}

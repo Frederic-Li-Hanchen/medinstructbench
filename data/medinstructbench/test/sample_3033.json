@@ -1,0 +1,37 @@
+{
+  "sample_id": 3033,
+  "question": "How to perform a sinus rinse?",
+  "video_id": "E92qqAftUak",
+  "segment_start": "00:42",
+  "segment_end": "01:04",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Keep your mouth open and breathe normally without holding your breath.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Place the bottle cap snugly against one nostril.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Squeeze the bottle gently until the solution drains from the opposite nostril, using about a quarter to a half of the bottle.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Blow your nose.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Repeat the rinse on the other nostril.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:04"
+    }
+  ],
+  "video_length": 77
+}

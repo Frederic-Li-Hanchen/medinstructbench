@@ -1,0 +1,30 @@
+{
+  "sample_id": 53932,
+  "video_id": "wHV3ATus7ak",
+  "question": "how to remove the bandage from the leg?",
+  "segment_start": "00:10",
+  "segment_end": "01:45",
+  "steps_list": [
+    {
+      "step_caption": "Massage the bandage smoothly with both hands.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Locate the end of the bandage.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Carefully and slowly peel off the bandage.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Remove the bandage completely.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:45"
+    }
+  ],
+  "video_length": 134
+}

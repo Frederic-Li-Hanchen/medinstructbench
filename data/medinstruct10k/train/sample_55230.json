@@ -1,0 +1,35 @@
+{
+  "sample_id": 55230,
+  "video_id": "U_bDwFyVJW8",
+  "question": "how to apply pads on bare skin to evaluate heart rhythm?",
+  "segment_start": "02:13",
+  "segment_end": "02:46",
+  "steps_list": [
+    {
+      "step_caption": "Peel off blue plastic from the pads",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Apply the pad on bare skin exactly as shown in the picture",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Peel off the other pad off the blue plastic",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Apply the pad on the bare skin",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Do not touch the patient while evaluating heart rhythm",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:46"
+    }
+  ],
+  "video_length": 240
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 54928,
+  "video_id": "X3L6qLdtUfA",
+  "question": "how to use a defibrillator?",
+  "segment_start": "01:21",
+  "segment_end": "04:22",
+  "steps_list": [
+    {
+      "step_caption": "Push the analyze button and wait for the defibrillator to advise a shock.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Ensure everyone is clear of the patient before delivering the shock.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Push the shock button and begin performing CPR.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Push the analyze button again and follow the subsequent prompts.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "03:12"
+    },
+    {
+      "step_caption": "Stop patient motion if the defibrillator detects interference during analysis.",
+      "step_caption_start": "03:12",
+      "step_caption_end": "04:22"
+    }
+  ],
+  "video_length": 348
+}

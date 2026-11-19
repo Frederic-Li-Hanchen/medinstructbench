@@ -1,0 +1,35 @@
+{
+  "sample_id": 55237,
+  "video_id": "IfrP8_5AsII",
+  "question": "how to use a neti pot to treat a blocked nose?",
+  "segment_start": "06:20",
+  "segment_end": "07:30",
+  "steps_list": [
+    {
+      "step_caption": "Pour the saline solution into the neti pot.",
+      "step_caption_start": "06:20",
+      "step_caption_end": "06:26"
+    },
+    {
+      "step_caption": "Insert the spout into one nostril, tilt your head, and let the solution flow out the other nostril.",
+      "step_caption_start": "06:26",
+      "step_caption_end": "07:06"
+    },
+    {
+      "step_caption": "Blow your nose to clear out any remaining solution and mucus.",
+      "step_caption_start": "07:06",
+      "step_caption_end": "07:12"
+    },
+    {
+      "step_caption": "Wash your face and hands to clean up.",
+      "step_caption_start": "07:12",
+      "step_caption_end": "07:20"
+    },
+    {
+      "step_caption": "Refill the neti pot to repeat the process on the other side.",
+      "step_caption_start": "07:20",
+      "step_caption_end": "07:30"
+    }
+  ],
+  "video_length": 575
+}

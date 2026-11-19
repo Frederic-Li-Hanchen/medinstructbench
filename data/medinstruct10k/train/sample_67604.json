@@ -1,0 +1,30 @@
+{
+  "sample_id": 67604,
+  "video_id": "d-kwJADWkFM",
+  "question": "how to put on gloves?",
+  "segment_start": "03:21",
+  "segment_end": "04:53",
+  "steps_list": [
+    {
+      "step_caption": "Take out the sterile gloves and place them on a flat surface.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Open the wrapper without touching the inside.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "04:07"
+    },
+    {
+      "step_caption": "Grab the glove by the cuff to put it on the dominant hand.",
+      "step_caption_start": "04:07",
+      "step_caption_end": "04:20"
+    },
+    {
+      "step_caption": "Slip the fingers of the gloved hand underneath the cuff of the second glove to put it on.",
+      "step_caption_start": "04:20",
+      "step_caption_end": "04:53"
+    }
+  ],
+  "video_length": 868
+}

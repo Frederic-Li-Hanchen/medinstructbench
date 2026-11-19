@@ -1,0 +1,40 @@
+{
+  "sample_id": 55547,
+  "video_id": "_pZumbBhIEw",
+  "question": "how to perform chest compressions?",
+  "segment_start": "03:06",
+  "segment_end": "04:58",
+  "steps_list": [
+    {
+      "step_caption": "Seal the mouthpiece and perform two full ventilations.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Place the base of your strongest hand on the chest where the ribs connect.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Keep your arms straight, lock your fingers, and lock your elbows to compress straight down.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "04:01"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions while observing the patient's face for signs of life.",
+      "step_caption_start": "04:01",
+      "step_caption_end": "04:28"
+    },
+    {
+      "step_caption": "Reinsert the mouthpiece and give two more ventilations.",
+      "step_caption_start": "04:28",
+      "step_caption_end": "04:37"
+    },
+    {
+      "step_caption": "Perform another set of 30 chest compressions.",
+      "step_caption_start": "04:37",
+      "step_caption_end": "04:58"
+    }
+  ],
+  "video_length": 346
+}

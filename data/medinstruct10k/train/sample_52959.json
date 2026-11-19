@@ -1,0 +1,40 @@
+{
+  "sample_id": 52959,
+  "video_id": "evD9cklswwc",
+  "question": "how to clean a wound?",
+  "segment_start": "04:40",
+  "segment_end": "06:23",
+  "steps_list": [
+    {
+      "step_caption": "Sanitize hands.",
+      "step_caption_start": "04:40",
+      "step_caption_end": "04:52"
+    },
+    {
+      "step_caption": "Put on a pair of gloves.",
+      "step_caption_start": "04:52",
+      "step_caption_end": "04:59"
+    },
+    {
+      "step_caption": "Place a towel underneath the wound.",
+      "step_caption_start": "04:59",
+      "step_caption_end": "05:24"
+    },
+    {
+      "step_caption": "Remove the old dressing.",
+      "step_caption_start": "05:24",
+      "step_caption_end": "05:38"
+    },
+    {
+      "step_caption": "Cleanse the wound.",
+      "step_caption_start": "05:38",
+      "step_caption_end": "06:18"
+    },
+    {
+      "step_caption": "Remove used gloves.",
+      "step_caption_start": "06:18",
+      "step_caption_end": "06:23"
+    }
+  ],
+  "video_length": 625
+}

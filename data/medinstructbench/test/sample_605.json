@@ -1,0 +1,22 @@
+{
+  "sample_id": 605,
+  "question": "How to do adduction to relieve pain?",
+  "video_id": "VWMxjFuYHPc",
+  "segment_start": "04:46",
+  "segment_end": "05:37",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back with knees bent and place a ball or pillow between your knees, keeping them about hip-width apart.",
+      "step_caption_start": "04:46",
+      "step_caption_end": "05:03"
+    },
+    {
+      "step_caption": "Squeeze your knees into the ball, hold for three to five seconds, then relax, repeating about ten times.",
+      "step_caption_start": "05:03",
+      "step_caption_end": "05:37"
+    }
+  ],
+  "video_length": 806
+}

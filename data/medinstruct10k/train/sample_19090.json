@@ -1,0 +1,25 @@
+{
+  "sample_id": 19090,
+  "video_id": "OFkI1hKxtNg",
+  "question": "how to identify shin splints?",
+  "segment_start": "00:56",
+  "segment_end": "01:21",
+  "steps_list": [
+    {
+      "step_caption": "Identify pain on the inner side of the shin.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Identify pain on the outer side of the shin.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Check the medial part of the shin for a stress fracture.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:21"
+    }
+  ],
+  "video_length": 239
+}

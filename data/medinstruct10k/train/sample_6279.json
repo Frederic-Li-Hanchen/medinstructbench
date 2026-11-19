@@ -1,0 +1,30 @@
+{
+  "sample_id": 6279,
+  "video_id": "zVmoBO1Wb-Y",
+  "question": "how to perform an otoscopic ear examination?",
+  "segment_start": "05:40",
+  "segment_end": "06:21",
+  "steps_list": [
+    {
+      "step_caption": "Insert the otoscope into the ear canal.",
+      "step_caption_start": "05:40",
+      "step_caption_end": "05:51"
+    },
+    {
+      "step_caption": "Examine the ear canal and the eardrum.",
+      "step_caption_start": "05:51",
+      "step_caption_end": "06:09"
+    },
+    {
+      "step_caption": "Take the otoscope out of the ear.",
+      "step_caption_start": "06:09",
+      "step_caption_end": "06:19"
+    },
+    {
+      "step_caption": "Examine the other ear.",
+      "step_caption_start": "06:19",
+      "step_caption_end": "06:21"
+    }
+  ],
+  "video_length": 601
+}

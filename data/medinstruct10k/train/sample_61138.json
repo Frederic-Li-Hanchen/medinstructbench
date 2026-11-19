@@ -1,0 +1,25 @@
+{
+  "sample_id": 61138,
+  "video_id": "6ar7VBFiJ6c",
+  "question": "how to tape a foot for support",
+  "segment_start": "01:03",
+  "segment_end": "01:35",
+  "steps_list": [
+    {
+      "step_caption": "Apply a strip of tape from the bottom of the foot to the top.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Apply another strip of tape over the top of the foot to lock it off.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Smooth over the tape to ensure it is secure.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:35"
+    }
+  ],
+  "video_length": 94
+}

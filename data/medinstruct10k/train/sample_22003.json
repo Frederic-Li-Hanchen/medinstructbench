@@ -1,0 +1,20 @@
+{
+  "sample_id": 22003,
+  "video_id": "DScu2otxtPQ",
+  "question": "how to prepare for an autoinjector pen injection?",
+  "segment_start": "01:46",
+  "segment_end": "02:16",
+  "steps_list": [
+    {
+      "step_caption": "Clean the injection site with an alcohol swab.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Remove the cap from the autoinjector pen.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:16"
+    }
+  ],
+  "video_length": 288
+}

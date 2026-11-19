@@ -1,0 +1,40 @@
+{
+  "sample_id": 15964,
+  "video_id": "JqbvQnNw2lc",
+  "question": "how to measure range of motion for thumb carpometacarpal abduction and metacarpophalangeal flexion?",
+  "segment_start": "02:05",
+  "segment_end": "04:06",
+  "steps_list": [
+    {
+      "step_caption": "Note the end feel and expected range of motion for the initial thumb measurement.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Position the patient's forearm, wrist, and thumb joints in neutral for carpometacarpal abduction.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:49"
+    },
+    {
+      "step_caption": "Identify the carpals and second metacarpal as the bony landmarks for stabilization.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Align the goniometer with the appropriate bony landmarks and note the expected range of motion.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Position the patient with the forearm in supination and joints in neutral for metacarpophalangeal flexion.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:57"
+    },
+    {
+      "step_caption": "Identify the first metacarpal as the stabilization landmark to prevent unwanted motion.",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:06"
+    }
+  ],
+  "video_length": 457
+}

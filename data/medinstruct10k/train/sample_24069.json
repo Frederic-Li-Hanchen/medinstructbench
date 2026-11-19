@@ -1,0 +1,45 @@
+{
+  "sample_id": 24069,
+  "video_id": "vdYJKLbz6Gs",
+  "question": "how to inject glucagon into the body?",
+  "segment_start": "00:23",
+  "segment_end": "02:03",
+  "steps_list": [
+    {
+      "step_caption": "Remove the caps from the glucagon vial and the syringe.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Inject the liquid from the syringe into the vial of powder.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Shake the vial until the powder is completely dissolved.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Pull the mixed liquid back into the syringe.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Flick the syringe to remove air bubbles and push the air back into the vial.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Pinch the skin and insert the needle into the injection site.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Push the plunger to inject the glucagon, count to three, and remove the needle.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:03"
+    }
+  ],
+  "video_length": 122
+}

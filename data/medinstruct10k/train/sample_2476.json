@@ -1,0 +1,35 @@
+{
+  "sample_id": 2476,
+  "video_id": "dFjV6WAaoGA",
+  "question": "how to pull a loose tooth using a string and a door handle",
+  "segment_start": "01:09",
+  "segment_end": "01:56",
+  "steps_list": [
+    {
+      "step_caption": "Tie a string to the base of the loose tooth.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Tie the other end of the string to the door handle.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Stand back against the door so the string is tight.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Place your foot up against the door.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Push the door open with your foot to pull the tooth.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:56"
+    }
+  ],
+  "video_length": 172
+}

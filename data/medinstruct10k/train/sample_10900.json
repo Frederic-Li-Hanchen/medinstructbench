@@ -1,0 +1,35 @@
+{
+  "sample_id": 10900,
+  "video_id": "8zAGnuMUwfc",
+  "question": "how to make a flexible homemade ice pack",
+  "segment_start": "01:01",
+  "segment_end": "01:51",
+  "steps_list": [
+    {
+      "step_caption": "Place small toys into a plastic ziplock bag filled with the mixture.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Remove the air from the bag and seal it tightly.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Put the sealed bag into a second plastic bag.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Seal the second bag and freeze it overnight.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Take the frozen ice pack out of the freezer and use it.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:51"
+    }
+  ],
+  "video_length": 110
+}

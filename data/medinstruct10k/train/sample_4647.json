@@ -1,0 +1,30 @@
+{
+  "sample_id": 4647,
+  "video_id": "crb-7DBbHFY",
+  "question": "how to do a sinus rinse?",
+  "segment_start": "00:12",
+  "segment_end": "01:27",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the sinus rinse solution.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Rinse your nasal passage.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Clear remaining solution from your nose and throat.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Discard the remaining solution and wash the bottle.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:27"
+    }
+  ],
+  "video_length": 185
+}

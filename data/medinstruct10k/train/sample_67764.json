@@ -1,0 +1,25 @@
+{
+  "sample_id": 67764,
+  "video_id": "drPSHhKLdms",
+  "question": "how to put your retainers in your mouth?",
+  "segment_start": "00:07",
+  "segment_end": "01:14",
+  "steps_list": [
+    {
+      "step_caption": "Put the bottom half of the retainer in.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:21"
+    },
+    {
+      "step_caption": "Hold the metal part of the top retainer.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Insert the top half of the retainer into the mouth.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "01:14"
+    }
+  ],
+  "video_length": 73
+}

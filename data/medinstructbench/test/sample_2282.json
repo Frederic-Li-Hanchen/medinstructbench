@@ -1,0 +1,22 @@
+{
+  "sample_id": 2282,
+  "question": "How to tie bandages across bullet wounds?",
+  "video_id": "_6VFqX5i4M8",
+  "segment_start": "03:27",
+  "segment_end": "03:46",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Wrap the bandage around the leg to cover the bullet wound, remembering to dress both entrance and exit wounds.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "Tie the bandage knot directly on top of the wound.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "03:46"
+    }
+  ],
+  "video_length": 403
+}

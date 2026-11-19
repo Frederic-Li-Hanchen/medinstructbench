@@ -1,0 +1,20 @@
+{
+  "sample_id": 24393,
+  "video_id": "jfSRoP5m5Wg",
+  "question": "how to prepare a sterile field for a medical procedure?",
+  "segment_start": "03:07",
+  "segment_end": "03:32",
+  "steps_list": [
+    {
+      "step_caption": "Unfold the sterile drape to establish a sterile field.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:27"
+    },
+    {
+      "step_caption": "Peel open sterile packaging and drop the supplies onto the sterile field.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:32"
+    }
+  ],
+  "video_length": 626
+}

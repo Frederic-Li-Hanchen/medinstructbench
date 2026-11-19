@@ -1,0 +1,30 @@
+{
+  "sample_id": 53471,
+  "video_id": "WWmaWRW34nQ",
+  "question": "how to stand up and sit down using crutches?",
+  "segment_start": "01:52",
+  "segment_end": "04:06",
+  "steps_list": [
+    {
+      "step_caption": "Stand up from a chair with an armrest",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Stand up from a chair without armrests",
+      "step_caption_start": "02:24",
+      "step_caption_end": "03:09"
+    },
+    {
+      "step_caption": "Sit down on a chair",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Use an alternative method to stand up from a chair with armrests",
+      "step_caption_start": "03:24",
+      "step_caption_end": "04:06"
+    }
+  ],
+  "video_length": 276
+}

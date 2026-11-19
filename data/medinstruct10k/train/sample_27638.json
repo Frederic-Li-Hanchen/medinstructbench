@@ -1,0 +1,40 @@
+{
+  "sample_id": 27638,
+  "video_id": "CuUXdQI5LLs",
+  "question": "how to apply the shock to the patient?",
+  "segment_start": "06:29",
+  "segment_end": "08:20",
+  "steps_list": [
+    {
+      "step_caption": "Tear open the package, take out the pads, and peel off the first pad.",
+      "step_caption_start": "06:29",
+      "step_caption_end": "06:48"
+    },
+    {
+      "step_caption": "Place the first pad on the upper right side of the patient's chest.",
+      "step_caption_start": "06:48",
+      "step_caption_end": "07:08"
+    },
+    {
+      "step_caption": "Peel off the second pad and place it on the lower left side of the patient's chest.",
+      "step_caption_start": "07:08",
+      "step_caption_end": "07:21"
+    },
+    {
+      "step_caption": "Stand clear of the patient while the machine analyzes the heart rhythm.",
+      "step_caption_start": "07:21",
+      "step_caption_end": "07:36"
+    },
+    {
+      "step_caption": "Ensure everyone is clear and press the flashing shock button to deliver the shock.",
+      "step_caption_start": "07:36",
+      "step_caption_end": "07:50"
+    },
+    {
+      "step_caption": "Resume CPR immediately by starting with chest compressions.",
+      "step_caption_start": "07:50",
+      "step_caption_end": "08:20"
+    }
+  ],
+  "video_length": 540
+}

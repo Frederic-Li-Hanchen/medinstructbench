@@ -1,0 +1,52 @@
+{
+  "sample_id": 961,
+  "question": "How to use crutches on stairs with non-weight bearing status? ",
+  "video_id": "X7kWp2zq12w",
+  "segment_start": "01:54",
+  "segment_end": "03:08",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Bring yourself close to the step, keeping all weight off the injured leg.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Take your weight through your arms on the crutches and bend the injured leg so the toes clear the step.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Shift your body weight forward, bend your good leg, and bring it up onto the next step.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Bring the crutches up onto the step and regain your balance before the next step, avoiding big hopping movements.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "When going down, hold the injured leg out in front or bend it so it clears the step.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Position yourself close to the edge of the step.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Take the weight through your good leg and place the crutches down on the step below.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Shift your weight onto the crutches and bring the good leg down onto the step below.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:08"
+    }
+  ],
+  "video_length": 278
+}

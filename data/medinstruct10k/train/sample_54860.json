@@ -1,0 +1,30 @@
+{
+  "sample_id": 54860,
+  "video_id": "GxNWCB90BVQ",
+  "question": "how to prepare insulin for injection using a syringe and vial",
+  "segment_start": "01:38",
+  "segment_end": "02:37",
+  "steps_list": [
+    {
+      "step_caption": "Roll your insulin if necessary.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Measure air into the syringe.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Equalize the pressure in the vial.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Prepare your dose.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:37"
+    }
+  ],
+  "video_length": 292
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 55963,
+  "video_id": "GpkKNMM7Uuk",
+  "question": "how to perform a jaw physical therapy routine including heating, manual stretching, and measurement",
+  "segment_start": "00:24",
+  "segment_end": "02:41",
+  "steps_list": [
+    {
+      "step_caption": "Heat the jaw joint and muscles with a warm washcloth or a heat pack.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Place your fingers on your lower teeth and push down to manually stretch your jaw.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Use a TheraBite ruler to measure your jaw opening.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Cool down the jaw joint by applying an ice pack or frozen peas.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:41"
+    }
+  ],
+  "video_length": 178
+}

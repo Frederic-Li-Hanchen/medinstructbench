@@ -1,0 +1,30 @@
+{
+  "sample_id": 7446,
+  "video_id": "S0U-7cb-ZJY",
+  "question": "how to fabricate an acrylic dental retainer",
+  "segment_start": "03:46",
+  "segment_end": "04:28",
+  "steps_list": [
+    {
+      "step_caption": "Apply clear acrylic monomer to the polymer powder on one side of the dental cast.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "03:53"
+    },
+    {
+      "step_caption": "Apply red acrylic monomer to the polymer powder on the opposite side of the dental cast.",
+      "step_caption_start": "03:53",
+      "step_caption_end": "04:03"
+    },
+    {
+      "step_caption": "Add a final layer of clear acrylic monomer to build the appliance to its proper thickness.",
+      "step_caption_start": "04:03",
+      "step_caption_end": "04:16"
+    },
+    {
+      "step_caption": "Cure the appliance in a pressure pot to complete the fabrication of the acrylic dental retainer.",
+      "step_caption_start": "04:16",
+      "step_caption_end": "04:28"
+    }
+  ],
+  "video_length": 300
+}

@@ -1,0 +1,32 @@
+{
+  "sample_id": 1978,
+  "question": "How can I do wide grips with a pulldowns to train scapular retractors?",
+  "video_id": "7YF9ospCYlk",
+  "segment_start": "04:51",
+  "segment_end": "05:18",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Take a wide grip on the lat pulldown bar.",
+      "step_caption_start": "04:51",
+      "step_caption_end": "04:57"
+    },
+    {
+      "step_caption": "Pull the bar down while squeezing the shoulder blades together, stopping about a fist length from the chest.",
+      "step_caption_start": "04:57",
+      "step_caption_end": "05:11"
+    },
+    {
+      "step_caption": "Rest briefly.",
+      "step_caption_start": "05:11",
+      "step_caption_end": "05:12"
+    },
+    {
+      "step_caption": "Repeat the wide-grip pulldown with scapular retraction, using the rhomboids and rear deltoids.",
+      "step_caption_start": "05:12",
+      "step_caption_end": "05:18"
+    }
+  ],
+  "video_length": 385
+}

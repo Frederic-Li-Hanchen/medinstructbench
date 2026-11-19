@@ -1,0 +1,40 @@
+{
+  "sample_id": 23510,
+  "video_id": "I9ZckJrqk34",
+  "question": "how to treat a burn?",
+  "segment_start": "01:45",
+  "segment_end": "02:53",
+  "steps_list": [
+    {
+      "step_caption": "Cool the burn with water until the pain stops.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Apply an antibiotic ointment suggested by a pharmacist.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Cover the burn with a dry, non-stick sterile dressing.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Immerse the burned area in cool water until the pain stops.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Cover the burn with a cool, moist sterile dressing or clean cloth if it cannot be put in water.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Cover the area with dry, non-stick sterile dressings to keep out air and prevent infection.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "02:53"
+    }
+  ],
+  "video_length": 185
+}

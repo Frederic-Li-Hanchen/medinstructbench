@@ -1,0 +1,20 @@
+{
+  "sample_id": 14545,
+  "video_id": "YSmr8KRNyUU",
+  "question": "how to perform infant chest compressions and rescue breaths during CPR",
+  "segment_start": "02:02",
+  "segment_end": "02:33",
+  "steps_list": [
+    {
+      "step_caption": "Use two fingers to push down on the infant's chest to perform chest compressions.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Open the infant's airway, place a pocket mask over their mouth and nose, and give rescue breaths.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:33"
+    }
+  ],
+  "video_length": 154
+}

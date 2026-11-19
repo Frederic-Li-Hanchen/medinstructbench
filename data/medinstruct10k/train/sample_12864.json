@@ -1,0 +1,30 @@
+{
+  "sample_id": 12864,
+  "video_id": "URvrHHBfkKk",
+  "question": "how to prime and attach extension tubing to a gastrostomy button?",
+  "segment_start": "00:20",
+  "segment_end": "01:02",
+  "steps_list": [
+    {
+      "step_caption": "Open the small port on the extension tubing.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Insert a water-filled syringe into the port, unclamp the tubing, and push water in until the tubing is completely filled.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Clamp the extension tubing, remove the syringe, and close the small port.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Open the port on the gastrostomy button and attach the primed extension tubing.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:02"
+    }
+  ],
+  "video_length": 61
+}

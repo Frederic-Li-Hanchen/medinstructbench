@@ -1,0 +1,20 @@
+{
+  "sample_id": 7320,
+  "video_id": "HePddRHyg90",
+  "question": "how to remove plaque from the mouth?",
+  "segment_start": "02:48",
+  "segment_end": "03:27",
+  "steps_list": [
+    {
+      "step_caption": "Brush your teeth again to remove the remaining plaque.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Check your teeth and tongue to ensure all the plaque has been removed.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:27"
+    }
+  ],
+  "video_length": 258
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 61265,
+  "video_id": "-OerrzVXysM",
+  "question": "how to use a sterilizer dryer and sterilizer?",
+  "segment_start": "00:32",
+  "segment_end": "01:26",
+  "steps_list": [
+    {
+      "step_caption": "Plug the unit.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Place all the items for sterilization inside the unit and close the lid.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Press the desired function.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Lift the cover to shut off automatically.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:26"
+    }
+  ],
+  "video_length": 135
+}

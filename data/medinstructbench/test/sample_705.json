@@ -1,0 +1,77 @@
+{
+  "sample_id": 705,
+  "question": "How to care for a healing wound?",
+  "video_id": "l8FkHMdzqh8",
+  "segment_start": "00:23",
+  "segment_end": "01:09",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Take off the old bandage.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Squeeze antibiotic cream onto a clean cotton ball.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Apply the antibiotic cream to the wound.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Cover the wound with a fresh bandage.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Once a scab forms, wash the wound gently with mild soap and water.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Pat the wound dry with a towel without rubbing it.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Keep a bandage on the wound during the day.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Leave the wound open to the air while the child is resting.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Trim the edges of adhesive strips as they separate from the skin.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Soak adhesive strips still in place after seven days in water.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Peel off the softened adhesive strips with tweezers.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Do not let the child pick at a glued wound.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Do not apply creams or ointments until the glue falls off.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:09"
+    }
+  ],
+  "video_length": 71
+}

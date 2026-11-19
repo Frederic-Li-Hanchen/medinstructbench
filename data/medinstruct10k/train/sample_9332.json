@@ -1,0 +1,30 @@
+{
+  "sample_id": 9332,
+  "video_id": "t5ug2F9vcOQ",
+  "question": "how to use an infrared heat lamp for pain relief",
+  "segment_start": "02:44",
+  "segment_end": "03:29",
+  "steps_list": [
+    {
+      "step_caption": "Turn on the infrared heat lamp",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Point the infrared beam at the treatment area",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Support the treatment area comfortably on a pillow",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Maintain a distance of 30 to 40 centimeters from the lamp",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:29"
+    }
+  ],
+  "video_length": 294
+}

@@ -1,0 +1,45 @@
+{
+  "sample_id": 61050,
+  "video_id": "4G5DG8XV_SE",
+  "question": "how to collect sputum from a patient?",
+  "segment_start": "04:57",
+  "segment_end": "08:48",
+  "steps_list": [
+    {
+      "step_caption": "Instruct the patient on how to use the specimen container and put on gloves.",
+      "step_caption_start": "04:57",
+      "step_caption_end": "05:38"
+    },
+    {
+      "step_caption": "Explain the deep breathing and coughing procedure to the patient.",
+      "step_caption_start": "05:38",
+      "step_caption_end": "07:01"
+    },
+    {
+      "step_caption": "Instruct the patient to take two deep breaths in through the nose and out through the mouth.",
+      "step_caption_start": "07:01",
+      "step_caption_end": "07:22"
+    },
+    {
+      "step_caption": "Instruct the patient to take a third deep breath and perform a deep belly cough into the container.",
+      "step_caption_start": "07:22",
+      "step_caption_end": "07:46"
+    },
+    {
+      "step_caption": "Secure the lid onto the specimen container.",
+      "step_caption_start": "07:46",
+      "step_caption_end": "08:04"
+    },
+    {
+      "step_caption": "Label the specimen container with the patient's information.",
+      "step_caption_start": "08:04",
+      "step_caption_end": "08:17"
+    },
+    {
+      "step_caption": "Place the specimen container into a biohazard bag for transport.",
+      "step_caption_start": "08:17",
+      "step_caption_end": "08:48"
+    }
+  ],
+  "video_length": 735
+}

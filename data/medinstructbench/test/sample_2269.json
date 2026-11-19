@@ -1,0 +1,27 @@
+{
+  "sample_id": 2269,
+  "question": "How should you do a deep neck flexors exercise to reduce tension and pain in the neck?",
+  "video_id": "cTH6Q22a-Wo",
+  "segment_start": "03:33",
+  "segment_end": "04:01",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back and tuck your chin in, using two fingers on your chin.",
+      "step_caption_start": "03:33",
+      "step_caption_end": "03:40"
+    },
+    {
+      "step_caption": "Keeping your chin tucked, raise your head about two inches off the bench.",
+      "step_caption_start": "03:40",
+      "step_caption_end": "03:48"
+    },
+    {
+      "step_caption": "Lower your head back to the bench, and repeat for 10 repetitions with 10-second holds.",
+      "step_caption_start": "03:48",
+      "step_caption_end": "04:01"
+    }
+  ],
+  "video_length": 372
+}

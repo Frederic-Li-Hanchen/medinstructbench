@@ -1,0 +1,35 @@
+{
+  "sample_id": 8953,
+  "video_id": "NZBvWzWNMFQ",
+  "question": "how to make a coffee enema?",
+  "segment_start": "01:25",
+  "segment_end": "04:11",
+  "steps_list": [
+    {
+      "step_caption": "Add ground coffee to the boiling water",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Boil the coffee for five minutes and allow it to cool",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Pour the coffee into a measuring cup",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Pour the coffee solution into the hot water bottle",
+      "step_caption_start": "02:46",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Take the hot water bottle to the bathroom and set it up for use",
+      "step_caption_start": "03:17",
+      "step_caption_end": "04:11"
+    }
+  ],
+  "video_length": 406
+}

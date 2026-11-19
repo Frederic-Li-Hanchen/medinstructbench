@@ -1,0 +1,32 @@
+{
+  "sample_id": 1480,
+  "question": "How should you do exercises with weighted for shoulder impingement?",
+  "video_id": "hbFm9z_bvhM",
+  "segment_start": "06:00",
+  "segment_end": "07:05",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Pick up a dumbbell in each hand and stand upright.",
+      "step_caption_start": "06:00",
+      "step_caption_end": "06:04"
+    },
+    {
+      "step_caption": "Raise the dumbbells sideways with palms facing down until they touch above your head, then lower them, for 30 to 45 repetitions.",
+      "step_caption_start": "06:04",
+      "step_caption_end": "06:33"
+    },
+    {
+      "step_caption": "Raise the dumbbells forward in front of you with palms facing down until they are above your head, for 30 to 45 repetitions.",
+      "step_caption_start": "06:33",
+      "step_caption_end": "06:48"
+    },
+    {
+      "step_caption": "With palms facing down, move the dumbbells backwards and then forwards, for 30 to 45 repetitions.",
+      "step_caption_start": "06:48",
+      "step_caption_end": "07:05"
+    }
+  ],
+  "video_length": 569
+}

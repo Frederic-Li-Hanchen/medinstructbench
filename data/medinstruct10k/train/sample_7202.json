@@ -1,0 +1,25 @@
+{
+  "sample_id": 7202,
+  "video_id": "Vxt9XusTq-Y",
+  "question": "how to know when to turn off a nebulizer?",
+  "segment_start": "00:00",
+  "segment_end": "00:45",
+  "steps_list": [
+    {
+      "step_caption": "Check if the nebulizer is dry and sputtering.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Remove the nebulizer from the mouth.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Check the nebulizer for leaks.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:45"
+    }
+  ],
+  "video_length": 76
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 69196,
+  "video_id": "twHqPzSDEsk",
+  "question": "how to perform CPR and rescue breaths on an adult?",
+  "segment_start": "02:18",
+  "segment_end": "03:27",
+  "steps_list": [
+    {
+      "step_caption": "Perform chest compressions.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Give two rescue breaths.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Give two rescue breaths.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Check for breathing and a pulse.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Resume CPR or provide rescue breaths depending on the victim's condition.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:27"
+    }
+  ],
+  "video_length": 206
+}

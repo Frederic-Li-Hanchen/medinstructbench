@@ -1,0 +1,22 @@
+{
+  "sample_id": 692,
+  "question": "How to put the impression material \ninto the inner tray of the ear splintz assembly?",
+  "video_id": "mbM-G6OJdwg",
+  "segment_start": "01:07",
+  "segment_end": "01:21",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Press the impression material into the inner tray of the ear splint assembly.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Press the material down around the edges until it reaches about half the height of the inner tray side walls.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:21"
+    }
+  ],
+  "video_length": 185
+}

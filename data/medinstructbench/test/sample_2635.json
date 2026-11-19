@@ -1,0 +1,27 @@
+{
+  "sample_id": 2635,
+  "question": "How can I do cervical flexion/fist under the chin exercise with overpressure?",
+  "video_id": "4UTd2Ev8eYg",
+  "segment_start": "06:42",
+  "segment_end": "07:09",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Make a fist and turn it upside down with the thumb pointing toward the floor.",
+      "step_caption_start": "06:42",
+      "step_caption_end": "06:46"
+    },
+    {
+      "step_caption": "Place the fist under your chin, resting it on the top of the sternum.",
+      "step_caption_start": "06:46",
+      "step_caption_end": "06:47"
+    },
+    {
+      "step_caption": "Place the other hand on the back of the head and gently pull the head forward into flexion over the fist.",
+      "step_caption_start": "06:47",
+      "step_caption_end": "07:09"
+    }
+  ],
+  "video_length": 675
+}

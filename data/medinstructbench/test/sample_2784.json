@@ -1,0 +1,32 @@
+{
+  "sample_id": 2784,
+  "question": "How to treat a herniated disc with a stretch while lying down?",
+  "video_id": "kyEF16tBBxo",
+  "segment_start": "02:29",
+  "segment_end": "03:10",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lying on your back with knees bent, bring one leg up and cross the foot over the opposite knee into a figure-4 position.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Grab underneath the supporting thigh and pull it up toward your chest, holding the stretch for about 30 seconds.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Switch sides by crossing the other foot over the opposite knee into a figure-4 position.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Grab underneath the thigh and pull it toward your chest, holding for about 30 seconds.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:10"
+    }
+  ],
+  "video_length": 207
+}

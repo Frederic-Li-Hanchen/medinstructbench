@@ -1,0 +1,20 @@
+{
+  "sample_id": 4960,
+  "video_id": "eB3eK6vf7CI",
+  "question": "how to apply a band-aid on a cut?",
+  "segment_start": "00:40",
+  "segment_end": "01:22",
+  "steps_list": [
+    {
+      "step_caption": "Peel the wrapper off the band-aid.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Apply the band-aid on the cut.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:22"
+    }
+  ],
+  "video_length": 249
+}

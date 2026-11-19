@@ -1,0 +1,20 @@
+{
+  "sample_id": 61295,
+  "video_id": "yWO4nTRokPQ",
+  "question": "how to apply patches on the chest?",
+  "segment_start": "00:57",
+  "segment_end": "01:45",
+  "steps_list": [
+    {
+      "step_caption": "Peel the first patch from the patient pad and apply it on the upper right part of the chest, pressing it firmly",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Apply the second patch to the left of the nipple, below the armpit, and press it firmly",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:45"
+    }
+  ],
+  "video_length": 108
+}

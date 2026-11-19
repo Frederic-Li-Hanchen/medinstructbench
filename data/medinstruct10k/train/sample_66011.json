@@ -1,0 +1,35 @@
+{
+  "sample_id": 66011,
+  "video_id": "l4JnvbH1M_k",
+  "question": "how to make a handyman band-aid?",
+  "segment_start": "00:05",
+  "segment_end": "04:09",
+  "steps_list": [
+    {
+      "step_caption": "Get a cotton patch and fold it in half",
+      "step_caption_start": "00:05",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Wrap the folded cotton patch around the wounded finger",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Secure the cotton patch with electrical tape and seal the end",
+      "step_caption_start": "01:22",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Repeat the process for another cut",
+      "step_caption_start": "02:34",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Avoid using paper products as they can irritate the wound",
+      "step_caption_start": "03:37",
+      "step_caption_end": "04:09"
+    }
+  ],
+  "video_length": 251
+}

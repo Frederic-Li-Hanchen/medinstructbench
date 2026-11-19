@@ -1,0 +1,42 @@
+{
+  "sample_id": 2146,
+  "question": "How should you do hamstring stretches for leg pain relief?",
+  "video_id": "ovhjbpXKdz0",
+  "segment_start": "09:57",
+  "segment_end": "11:38",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand up and place your heel on a chair, bench or box with the leg straight.",
+      "step_caption_start": "09:57",
+      "step_caption_end": "10:06"
+    },
+    {
+      "step_caption": "Slump your body over the outside of the straight leg with both arms on that side to stretch the outer hamstring.",
+      "step_caption_start": "10:06",
+      "step_caption_end": "10:25"
+    },
+    {
+      "step_caption": "Slump your body over the straight leg while facing your foot, with one arm on each side, to stretch the middle hamstring.",
+      "step_caption_start": "10:25",
+      "step_caption_end": "10:53"
+    },
+    {
+      "step_caption": "Place both arms on the inside of your thigh and slump your body over the straight leg to stretch the inner hamstring.",
+      "step_caption_start": "10:53",
+      "step_caption_end": "11:03"
+    },
+    {
+      "step_caption": "Hold each position for 30 seconds or 10 deep breaths, repeating 4 to 5 times on both sides.",
+      "step_caption_start": "11:03",
+      "step_caption_end": "11:16"
+    },
+    {
+      "step_caption": "Point your foot toward your face (dorsiflex the ankle) to intensify the hamstring stretch.",
+      "step_caption_start": "11:16",
+      "step_caption_end": "11:38"
+    }
+  ],
+  "video_length": 746
+}

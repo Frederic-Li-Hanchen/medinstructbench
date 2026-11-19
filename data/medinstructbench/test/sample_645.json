@@ -1,0 +1,22 @@
+{
+  "sample_id": 645,
+  "question": "How to strengthen the hamstring muscles with a towel or sliders in case of an injured hamstring?",
+  "video_id": "wr7x8468te8",
+  "segment_start": "04:45",
+  "segment_end": "05:52",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get a small towel, kitchen towel or sliders to place under your heel.",
+      "step_caption_start": "04:45",
+      "step_caption_end": "04:58"
+    },
+    {
+      "step_caption": "In a seated position, slowly slide the heel forward through a comfortable range and pull it back with control, repeating for 3 sets of 8-12 repetitions.",
+      "step_caption_start": "04:58",
+      "step_caption_end": "05:52"
+    }
+  ],
+  "video_length": 773
+}

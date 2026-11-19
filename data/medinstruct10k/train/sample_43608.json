@@ -1,0 +1,35 @@
+{
+  "sample_id": 43608,
+  "video_id": "XeBhvbm5yrI",
+  "question": "how to measure a patient's height using a height rod",
+  "segment_start": "01:23",
+  "segment_end": "01:58",
+  "steps_list": [
+    {
+      "step_caption": "Have the patient step onto the scale platform.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Raise the height rod above the patient's head.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Lower the headpiece onto the patient's head.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Ensure the headpiece is completely flat on the patient's head to avoid an inaccurate result.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Locate the reading area on the height rod to interpret the measurement.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "01:58"
+    }
+  ],
+  "video_length": 665
+}

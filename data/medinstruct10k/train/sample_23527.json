@@ -1,0 +1,20 @@
+{
+  "sample_id": 23527,
+  "video_id": "V0Wg1-oCSSs",
+  "question": "how to position a patient with an eye burn for irrigation?",
+  "segment_start": "04:28",
+  "segment_end": "05:00",
+  "steps_list": [
+    {
+      "step_caption": "Inspect the patient's nostrils and mouth for black soot to identify and monitor for smoke inhalation.",
+      "step_caption_start": "04:28",
+      "step_caption_end": "04:45"
+    },
+    {
+      "step_caption": "Position the patient's head with the affected eye facing downward to prevent cross-contamination during irrigation.",
+      "step_caption_start": "04:45",
+      "step_caption_end": "05:00"
+    }
+  ],
+  "video_length": 372
+}

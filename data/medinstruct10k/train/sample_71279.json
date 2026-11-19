@@ -1,0 +1,20 @@
+{
+  "sample_id": 71279,
+  "video_id": "DhHUJYN8fzY",
+  "question": "how to go up stairs with crutches?",
+  "segment_start": "02:02",
+  "segment_end": "02:25",
+  "steps_list": [
+    {
+      "step_caption": "Bend your good knee to give a good motion.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Lift yourself up.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:25"
+    }
+  ],
+  "video_length": 262
+}

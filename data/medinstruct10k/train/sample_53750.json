@@ -1,0 +1,20 @@
+{
+  "sample_id": 53750,
+  "video_id": "GxNWCB90BVQ",
+  "question": "how to inject yourself with insulin using a syringe and vial?",
+  "segment_start": "02:31",
+  "segment_end": "03:41",
+  "steps_list": [
+    {
+      "step_caption": "Prepare your dose by drawing insulin into the syringe and removing air bubbles.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Inject the insulin into the appropriate site by pinching the skin and pushing the plunger.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:41"
+    }
+  ],
+  "video_length": 292
+}

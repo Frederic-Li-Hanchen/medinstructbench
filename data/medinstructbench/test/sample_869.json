@@ -1,0 +1,22 @@
+{
+  "sample_id": 869,
+  "question": "How to do shoulder flexion exercises that help to get rid of shoulder pain?",
+  "video_id": "DmyeOteYnys",
+  "segment_start": "01:39",
+  "segment_end": "04:19",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Raise both arms straight forward with thumbs up to shoulder height (90 degrees) and lower them slowly, keeping the shoulders down.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "02:49"
+    },
+    {
+      "step_caption": "Perform scaption by raising both arms with thumbs up at about a 45-degree angle to shoulder height and lowering them slowly without hiking the shoulders.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "04:19"
+    }
+  ],
+  "video_length": 1225
+}

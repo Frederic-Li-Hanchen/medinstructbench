@@ -1,0 +1,52 @@
+{
+  "sample_id": 1265,
+  "question": "How do I do glute bridges exercises? ",
+  "video_id": "Xu6OUXMgKQQ",
+  "segment_start": "06:05",
+  "segment_end": "07:53",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit on the mat with your feet placed shoulder-width apart, flat on the floor.",
+      "step_caption_start": "06:05",
+      "step_caption_end": "06:13"
+    },
+    {
+      "step_caption": "Lie down on your back, using your arms as a lever to lower yourself.",
+      "step_caption_start": "06:13",
+      "step_caption_end": "06:20"
+    },
+    {
+      "step_caption": "Relax your neck and keep it on the floor.",
+      "step_caption_start": "06:20",
+      "step_caption_end": "06:28"
+    },
+    {
+      "step_caption": "Bring your feet close to your hips.",
+      "step_caption_start": "06:28",
+      "step_caption_end": "06:32"
+    },
+    {
+      "step_caption": "Place your hands flat on the floor beside you.",
+      "step_caption_start": "06:32",
+      "step_caption_end": "06:34"
+    },
+    {
+      "step_caption": "Push through your hips to lift them, isolating the glutes and hamstrings.",
+      "step_caption_start": "06:34",
+      "step_caption_end": "06:47"
+    },
+    {
+      "step_caption": "Perform slow, controlled reps, squeezing the glutes and holding for a second at the top while pushing the knees outward.",
+      "step_caption_start": "06:47",
+      "step_caption_end": "07:29"
+    },
+    {
+      "step_caption": "Progress the exercise by holding a weighted ball on your hips while performing the bridge.",
+      "step_caption_start": "07:29",
+      "step_caption_end": "07:53"
+    }
+  ],
+  "video_length": 893
+}

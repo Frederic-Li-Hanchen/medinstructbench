@@ -1,0 +1,30 @@
+{
+  "sample_id": 27713,
+  "video_id": "r3xyC-vqMBE",
+  "question": "how to check if an unconscious person has a pulse?",
+  "segment_start": "00:02",
+  "segment_end": "00:33",
+  "steps_list": [
+    {
+      "step_caption": "Check for responsiveness by tapping the victim and scanning for chest movement.",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:10"
+    },
+    {
+      "step_caption": "Activate the emergency response system and get an AED.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:14"
+    },
+    {
+      "step_caption": "Check the carotid pulse for no more than 10 seconds.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Initiate CPR by starting chest compressions if no pulse is felt.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:33"
+    }
+  ],
+  "video_length": 151
+}

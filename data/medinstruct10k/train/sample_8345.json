@@ -1,0 +1,40 @@
+{
+  "sample_id": 8345,
+  "video_id": "TWeZljr7ZSo",
+  "question": "how to properly place contact lenses in the eye?",
+  "segment_start": "00:32",
+  "segment_end": "01:41",
+  "steps_list": [
+    {
+      "step_caption": "Wash and thoroughly dry your hands with a lint-free towel.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Carefully remove the contact lens from its packaging using your fingertips.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Inspect the lens to ensure it is clean, undamaged, and not inside out.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Hold your upper and lower eyelids open and gently place the lens on the center of your eye.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Close your eye slowly and move it around or gently massage the lid to remove any air bubbles.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Rinse the empty lens case thoroughly with contact lens solution.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:41"
+    }
+  ],
+  "video_length": 168
+}

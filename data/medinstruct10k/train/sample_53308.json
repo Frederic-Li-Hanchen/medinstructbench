@@ -1,0 +1,30 @@
+{
+  "sample_id": 53308,
+  "video_id": "kKP2Gug5kjU",
+  "question": "how to perform y-strips to treat shin splints",
+  "segment_start": "03:14",
+  "segment_end": "04:52",
+  "steps_list": [
+    {
+      "step_caption": "Lay down the first tail of the y-strip with no tension.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:36"
+    },
+    {
+      "step_caption": "Dorsiflex the ankle and lay down the second tail with no tension.",
+      "step_caption_start": "03:36",
+      "step_caption_end": "04:05"
+    },
+    {
+      "step_caption": "Return the patient's ankle to neutral position.",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Turn the patient over into a long sitting position.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:52"
+    }
+  ],
+  "video_length": 431
+}

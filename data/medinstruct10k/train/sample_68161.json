@@ -1,0 +1,35 @@
+{
+  "sample_id": 68161,
+  "video_id": "cpHls1r4_0U",
+  "question": "how to clean a prosthetic eye with hydrogen peroxide",
+  "segment_start": "04:04",
+  "segment_end": "05:17",
+  "steps_list": [
+    {
+      "step_caption": "Get a glass",
+      "step_caption_start": "04:04",
+      "step_caption_end": "04:30"
+    },
+    {
+      "step_caption": "Get hydrogen peroxide",
+      "step_caption_start": "04:30",
+      "step_caption_end": "04:36"
+    },
+    {
+      "step_caption": "Pour hydrogen peroxide in the glass",
+      "step_caption_start": "04:36",
+      "step_caption_end": "04:59"
+    },
+    {
+      "step_caption": "Get some Q-tips",
+      "step_caption_start": "04:59",
+      "step_caption_end": "05:08"
+    },
+    {
+      "step_caption": "Get a suction cup to take the eye out",
+      "step_caption_start": "05:08",
+      "step_caption_end": "05:17"
+    }
+  ],
+  "video_length": 901
+}

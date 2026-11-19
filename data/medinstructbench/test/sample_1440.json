@@ -1,0 +1,27 @@
+{
+  "sample_id": 1440,
+  "question": "How can I do 90 degrees in the arm exercise for scapular stabilization?",
+  "video_id": "ldUwIBccnuw",
+  "segment_start": "05:46",
+  "segment_end": "06:52",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Stand with elbows bent at 90 degrees at your sides and palms facing up.",
+      "step_caption_start": "05:46",
+      "step_caption_end": "05:49"
+    },
+    {
+      "step_caption": "Externally rotate the arms outward while pinching the shoulder blades together, then bring the hands back to center, repeating.",
+      "step_caption_start": "05:49",
+      "step_caption_end": "06:30"
+    },
+    {
+      "step_caption": "Hold the arms rotated out and pulse at the end range with elbows tight to the sides, pinching and depressing the scapulae.",
+      "step_caption_start": "06:30",
+      "step_caption_end": "06:52"
+    }
+  ],
+  "video_length": 1063
+}

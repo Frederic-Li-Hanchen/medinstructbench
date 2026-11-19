@@ -1,0 +1,25 @@
+{
+  "sample_id": 8727,
+  "video_id": "6KlxgGftHqY",
+  "question": "how to disinfect a contact lens holder?",
+  "segment_start": "02:05",
+  "segment_end": "02:31",
+  "steps_list": [
+    {
+      "step_caption": "Place the contact lens inside the holder.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Fill the contact lens holder with solution.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Store the contact lens holder upside down, open, and dry.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:31"
+    }
+  ],
+  "video_length": 163
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 8018,
+  "video_id": "OMGwCnZVO5g",
+  "question": "how to stand up from a seated position using crutches?",
+  "segment_start": "00:16",
+  "segment_end": "01:31",
+  "steps_list": [
+    {
+      "step_caption": "Hold the crutches by the hand grips while seated.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Push yourself up using the crutches and keep your injured leg bent.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Place your hands on the crutch grips to bear your weight.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Stand up on your uninjured leg while keeping your injured leg off the ground.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Position the crutch pads securely under your armpits.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Move the crutches forward and hop on your uninjured leg to walk.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:31"
+    }
+  ],
+  "video_length": 271
+}

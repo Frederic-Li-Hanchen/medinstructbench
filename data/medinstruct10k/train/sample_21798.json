@@ -1,0 +1,50 @@
+{
+  "sample_id": 21798,
+  "video_id": "4s5KO1n97GU",
+  "question": "how to prepare an insulin syringe?",
+  "segment_start": "01:09",
+  "segment_end": "02:23",
+  "steps_list": [
+    {
+      "step_caption": "Wipe the insulin vial and remove the orange cap from the insulin syringe.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Pull back the syringe plunger to the correct number of insulin units.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Push the needle through the rubber stopper of the insulin vial.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Push the plunger down to force air into the vial.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Turn the vial and syringe upside down.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Pull the plunger down slightly beyond the required dose to draw insulin into the syringe.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Check the syringe for air bubbles, push the plunger up to remove them, and pull it back down to the correct dose.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Remove the needle from the vial.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:23"
+    }
+  ],
+  "video_length": 157
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 1609,
+  "question": "How to improve the range of movement in the ankle?",
+  "video_id": "Sm1p5jBp2cQ",
+  "segment_start": "06:34",
+  "segment_end": "07:10",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Place the right foot flat on the step.",
+      "step_caption_start": "06:34",
+      "step_caption_end": "06:36"
+    },
+    {
+      "step_caption": "Lunge the right knee forward over the second toe, keeping the heel down, then bring it back and repeat.",
+      "step_caption_start": "06:36",
+      "step_caption_end": "07:10"
+    }
+  ],
+  "video_length": 540
+}

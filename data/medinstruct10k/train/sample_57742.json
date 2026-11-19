@@ -1,0 +1,30 @@
+{
+  "sample_id": 57742,
+  "video_id": "AXNRHC_jhw4",
+  "question": "how to walk with a crutches?",
+  "segment_start": "00:19",
+  "segment_end": "00:53",
+  "steps_list": [
+    {
+      "step_caption": "Place your weight on your hands, not under your shoulders.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Push the top of the crutch into your rib cage.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Keep your arm stiff with a slight bend in the elbow while walking.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Keep your injured foot up and behind you.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:53"
+    }
+  ],
+  "video_length": 88
+}

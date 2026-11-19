@@ -1,0 +1,30 @@
+{
+  "sample_id": 72423,
+  "video_id": "boV08vSJm54",
+  "question": "how to perform a series of deep cleanings to treat tartar buildup?",
+  "segment_start": "01:23",
+  "segment_end": "02:00",
+  "steps_list": [
+    {
+      "step_caption": "Identify areas on the teeth that need more attention.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Perform a series of thorough deep cleanings.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Perform scaling and root planing in scheduled visits.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Remove the hardened tartar attached to the tooth and root surface.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:00"
+    }
+  ],
+  "video_length": 183
+}

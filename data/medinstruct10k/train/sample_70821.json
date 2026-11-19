@@ -1,0 +1,35 @@
+{
+  "sample_id": 70821,
+  "video_id": "xESFzgNvxDU",
+  "question": "how to perform nasal irrigation with a squeeze bottle",
+  "segment_start": "00:07",
+  "segment_end": "03:29",
+  "steps_list": [
+    {
+      "step_caption": "Open the premixed saline packet and empty its contents into the squeeze bottle.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Fill the squeeze bottle to the designated volume with warm distilled water.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Place a finger over the top of the bottle cap and shake gently to dissolve the mixture.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Lean over the sink, place the bottle tip snugly against your nostril, and gently squeeze the bottle while keeping your mouth open to irrigate the nasal passage.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Blow your nose gently without pinching the nostrils to clear out any residual saline solution.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "03:29"
+    }
+  ],
+  "video_length": 222
+}

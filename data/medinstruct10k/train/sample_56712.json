@@ -1,0 +1,30 @@
+{
+  "sample_id": 56712,
+  "video_id": "D5uywZB79HY",
+  "question": "how to measure shoulder internal rotation using a gunny meter?",
+  "segment_start": "02:49",
+  "segment_end": "03:35",
+  "steps_list": [
+    {
+      "step_caption": "Measure shoulder horizontal adduction by moving the client's arm in front of the body.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Position the seated subject with the humerus adducted, elbow flexed to 90 degrees, and forearm in mid-position.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Place the goniometer axis on the olecranon process with both the stationary and movable bars parallel to the forearm.",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:32"
+    },
+    {
+      "step_caption": "Swing the forearm toward the body to measure shoulder internal rotation.",
+      "step_caption_start": "03:32",
+      "step_caption_end": "03:35"
+    }
+  ],
+  "video_length": 463
+}

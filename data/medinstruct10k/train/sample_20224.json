@@ -1,0 +1,25 @@
+{
+  "sample_id": 20224,
+  "video_id": "cZxui-KQQZc",
+  "question": "how to identify if an infant is alive?",
+  "segment_start": "04:43",
+  "segment_end": "05:13",
+  "steps_list": [
+    {
+      "step_caption": "Look for signs of life such as moving, coughing, breathing, or moaning.",
+      "step_caption_start": "04:43",
+      "step_caption_end": "04:56"
+    },
+    {
+      "step_caption": "Do not confuse vomiting with a sign of life.",
+      "step_caption_start": "04:56",
+      "step_caption_end": "05:01"
+    },
+    {
+      "step_caption": "Keep a careful eye on the infant and wait for rescue personnel to arrive.",
+      "step_caption_start": "05:01",
+      "step_caption_end": "05:13"
+    }
+  ],
+  "video_length": 333
+}

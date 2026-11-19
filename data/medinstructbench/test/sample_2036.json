@@ -1,0 +1,32 @@
+{
+  "sample_id": 2036,
+  "question": "How do i stop severe bleeding without a tourniquet?",
+  "video_id": "mhBe7Q6mH3U",
+  "segment_start": "03:12",
+  "segment_end": "04:10",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Put on gloves to prepare to pack the wound.",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:22"
+    },
+    {
+      "step_caption": "Pack the wound tightly with gauze until it is filled.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Place the remaining gauze on top of the packed wound.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "03:49"
+    },
+    {
+      "step_caption": "Apply firm direct pressure over the wound with straight elbows, pushing from the shoulders.",
+      "step_caption_start": "03:49",
+      "step_caption_end": "04:10"
+    }
+  ],
+  "video_length": 258
+}

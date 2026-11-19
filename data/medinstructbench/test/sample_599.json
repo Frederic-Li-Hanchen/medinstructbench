@@ -1,0 +1,32 @@
+{
+  "sample_id": 599,
+  "question": "How to control the movement of a straight leg raise for pain relief?",
+  "video_id": "VWMxjFuYHPc",
+  "segment_start": "05:39",
+  "segment_end": "06:43",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back with your head supported and both knees bent to set up for a straight leg raise.",
+      "step_caption_start": "05:39",
+      "step_caption_end": "05:48"
+    },
+    {
+      "step_caption": "Straighten one leg out along the mat, keeping the other knee bent.",
+      "step_caption_start": "05:48",
+      "step_caption_end": "05:53"
+    },
+    {
+      "step_caption": "Pull your toes up toward you on the straight leg to lock out the knee and activate the leg muscles.",
+      "step_caption_start": "05:53",
+      "step_caption_end": "05:59"
+    },
+    {
+      "step_caption": "Slowly raise the straight leg to about the height of the opposite bent knee, then lower it back down with control, repeating 10 times for two to three sets a couple of times a day.",
+      "step_caption_start": "05:59",
+      "step_caption_end": "06:43"
+    }
+  ],
+  "video_length": 806
+}

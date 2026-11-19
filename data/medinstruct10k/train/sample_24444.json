@@ -1,0 +1,30 @@
+{
+  "sample_id": 24444,
+  "video_id": "8JdtbrVqg4g",
+  "question": "how to dry your hands using a paper towel?",
+  "segment_start": "12:42",
+  "segment_end": "13:11",
+  "steps_list": [
+    {
+      "step_caption": "Leave the water running after rinsing to prevent recontaminating your hands.",
+      "step_caption_start": "12:42",
+      "step_caption_end": "12:46"
+    },
+    {
+      "step_caption": "Dispense a single-use paper towel, dry your hands, and discard the towel.",
+      "step_caption_start": "12:46",
+      "step_caption_end": "12:58"
+    },
+    {
+      "step_caption": "Dispense and use additional paper towels as necessary until your hands are completely dry.",
+      "step_caption_start": "12:58",
+      "step_caption_end": "13:08"
+    },
+    {
+      "step_caption": "Dispense a clean paper towel to use as a protective barrier when turning off the faucet.",
+      "step_caption_start": "13:08",
+      "step_caption_end": "13:11"
+    }
+  ],
+  "video_length": 810
+}

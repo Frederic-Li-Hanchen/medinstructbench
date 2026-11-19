@@ -1,0 +1,25 @@
+{
+  "sample_id": 15919,
+  "video_id": "lS3fSiVcmTA",
+  "question": "how to measure the cervical range of motion using a tape measure?",
+  "segment_start": "00:59",
+  "segment_end": "01:34",
+  "steps_list": [
+    {
+      "step_caption": "Measure the cervical extension in degrees using a goniometer.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Position the cervical spine at the end of passive range with the mouth closed and place the tape measure at the sternal notch.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Measure the distance from the sternal notch to the tip of the chin to determine the cervical range of motion.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:34"
+    }
+  ],
+  "video_length": 97
+}

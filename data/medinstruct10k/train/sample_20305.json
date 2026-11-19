@@ -1,0 +1,35 @@
+{
+  "sample_id": 20305,
+  "video_id": "OyR3Lev2tZ8",
+  "question": "how to perform adult CPR",
+  "segment_start": "00:22",
+  "segment_end": "02:07",
+  "steps_list": [
+    {
+      "step_caption": "Check the victim for responsiveness",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Open the airway and check for breathing",
+      "step_caption_start": "00:29",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Deliver two rescue breaths to the victim",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Expose the chest and position hands for compressions",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Perform chest compressions",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:07"
+    }
+  ],
+  "video_length": 145
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 64689,
+  "video_id": "ia-QSS2p_34",
+  "question": "how to remove earwax using an earwax removal kit and bulb syringe?",
+  "segment_start": "01:49",
+  "segment_end": "03:25",
+  "steps_list": [
+    {
+      "step_caption": "Place 5-10 drops in the ear without the tip entering the ear canal.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Keep the head tilted to the side for several minutes and then dump it out.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Suck in warm water with the syringe bulb.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Squeeze the bulb firmly in the ear to flush it out.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:25"
+    }
+  ],
+  "video_length": 360
+}

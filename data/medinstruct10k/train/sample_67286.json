@@ -1,0 +1,85 @@
+{
+  "sample_id": 67286,
+  "video_id": "nPQHcRxFDJ0",
+  "question": "how to perform a respiratory system examination?",
+  "segment_start": "00:10",
+  "segment_end": "05:02",
+  "steps_list": [
+    {
+      "step_caption": "Observe the patient's chest and ask them to take a deep breath and cough.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Examine the patient's hands for clubbing and a flapping tremor.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Check the patient's pulse and calculate the respiratory rate.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Inspect the patient's face, focusing on the eyes and mouth.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Examine the patient's neck for raised jugular venous pressure and the position of the trachea.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Assess chest expansion by placing your hands on the patient's lower chest.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Percuss the patient's chest.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Listen to the patient's chest with a stethoscope.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Test vocal resonance by asking the patient to say '99'.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Examine the patient's neck for enlarged lymph nodes.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:40"
+    },
+    {
+      "step_caption": "Assess chest expansion posteriorly.",
+      "step_caption_start": "03:40",
+      "step_caption_end": "03:49"
+    },
+    {
+      "step_caption": "Percuss the patient's back.",
+      "step_caption_start": "03:49",
+      "step_caption_end": "04:00"
+    },
+    {
+      "step_caption": "Listen to the patient's back with a stethoscope.",
+      "step_caption_start": "04:00",
+      "step_caption_end": "04:30"
+    },
+    {
+      "step_caption": "Test vocal resonance on the back and check for sacral edema.",
+      "step_caption_start": "04:30",
+      "step_caption_end": "04:51"
+    },
+    {
+      "step_caption": "Examine the patient's lower legs for peripheral edema.",
+      "step_caption_start": "04:51",
+      "step_caption_end": "05:02"
+    }
+  ],
+  "video_length": 310
+}

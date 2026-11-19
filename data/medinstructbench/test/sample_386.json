@@ -1,0 +1,137 @@
+{
+  "sample_id": 386,
+  "question": "How to perform left sided epley maneuver to treat dizziness?",
+  "video_id": "KB6WXIV7_1s",
+  "segment_start": "00:17",
+  "segment_end": "04:30",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Have the patient stand up to demonstrate the head positions, using a firm surface and a pillow for the maneuver.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Demonstrate a 45-degree head rotation, halfway between facing forward and turning fully to the side.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Demonstrate tilting the head back about 20 to 30 degrees.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Have the patient sit upright on the table in front of the pillow.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Turn the patient's head 45 degrees to the left.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Lie the patient back quickly so the pillow sits between the shoulder blades.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Tilt the head back 20 to 30 degrees while keeping it turned 45 degrees left, and hold for 20 seconds or until symptoms stop.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Turn the head 45 degrees to the right and hold for 20 seconds or until symptoms stop.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Roll the patient onto the right shoulder.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Turn the head to look completely down toward the floor and hold for 20 seconds or until symptoms abate.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Bring the legs off the edge of the table.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Push up with the arm to sit up while keeping the head turned to the right.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Slowly bring the head back to the center.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Keep the head upright for the rest of the day.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Seat the patient on the table without a pillow, positioned so the head can hang off the edge.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:16"
+    },
+    {
+      "step_caption": "Turn the patient's head 45 degrees to the left.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:26"
+    },
+    {
+      "step_caption": "Lie the patient back with the head off the edge of the table.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Tilt the head back 20 to 30 degrees while keeping it turned 45 degrees left, and hold for 20 seconds or until symptoms stop.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Turn the head to the right and hold until symptoms stop.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Roll the patient onto the right shoulder.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "03:58"
+    },
+    {
+      "step_caption": "Turn the head to look down toward the floor and hold for 20 seconds or until symptoms abate.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:07"
+    },
+    {
+      "step_caption": "Bring the legs off the edge of the table.",
+      "step_caption_start": "04:07",
+      "step_caption_end": "04:10"
+    },
+    {
+      "step_caption": "Push up to sitting while keeping the head turned to the right.",
+      "step_caption_start": "04:10",
+      "step_caption_end": "04:14"
+    },
+    {
+      "step_caption": "Slowly turn the head back to the center.",
+      "step_caption_start": "04:14",
+      "step_caption_end": "04:18"
+    },
+    {
+      "step_caption": "Keep the head upright, chin up, for the rest of the day.",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:30"
+    }
+  ],
+  "video_length": 379
+}

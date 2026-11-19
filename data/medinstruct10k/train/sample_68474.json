@@ -1,0 +1,35 @@
+{
+  "sample_id": 68474,
+  "video_id": "ae1uuF5WtQI",
+  "question": "how to administer a gravity feeding through a gastrostomy tube?",
+  "segment_start": "01:15",
+  "segment_end": "05:07",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the feeding syringe and remove air from the extension tubing.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Connect the extension tubing to the child's gastrostomy button.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Dip the pacifier in formula and give it to the child to associate taste.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Pour the formula into the syringe and unclamp the tubing.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Adjust the height of the syringe to control the feeding flow rate.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "05:07"
+    }
+  ],
+  "video_length": 1478
+}

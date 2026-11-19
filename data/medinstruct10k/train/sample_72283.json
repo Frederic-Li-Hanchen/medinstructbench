@@ -1,0 +1,30 @@
+{
+  "sample_id": 72283,
+  "video_id": "Q9ecZm1VIOo",
+  "question": "how to perform chest compressions?",
+  "segment_start": "01:05",
+  "segment_end": "02:14",
+  "steps_list": [
+    {
+      "step_caption": "Position your hands on the center of the chest.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Compress the chest two inches downward thirty times.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Tilt the head back, pinch the nose, and give two rescue breaths.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Continue with thirty compressions until help arrives.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:14"
+    }
+  ],
+  "video_length": 134
+}

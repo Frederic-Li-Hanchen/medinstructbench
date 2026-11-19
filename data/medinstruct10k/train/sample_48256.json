@@ -1,0 +1,30 @@
+{
+  "sample_id": 48256,
+  "video_id": "A5TLBEzulcE",
+  "question": "how to feed through the MIC-KEY button?",
+  "segment_start": "06:32",
+  "segment_end": "07:15",
+  "steps_list": [
+    {
+      "step_caption": "Open the flap on the G-tube",
+      "step_caption_start": "06:32",
+      "step_caption_end": "06:39"
+    },
+    {
+      "step_caption": "Line up the black markings, push the tubing in, and turn clockwise to lock",
+      "step_caption_start": "06:39",
+      "step_caption_end": "06:52"
+    },
+    {
+      "step_caption": "Turn the tubing counter-clockwise, align the markings, pull out, and close the flap",
+      "step_caption_start": "06:52",
+      "step_caption_end": "07:03"
+    },
+    {
+      "step_caption": "Identify the continuous feeding tube for a Bard non-balloon device",
+      "step_caption_start": "07:03",
+      "step_caption_end": "07:15"
+    }
+  ],
+  "video_length": 834
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 67100,
+  "video_id": "lHz5OaPyqS0",
+  "question": "how to inflate the balloon and secure a urinary catheter to the leg?",
+  "segment_start": "02:31",
+  "segment_end": "03:46",
+  "steps_list": [
+    {
+      "step_caption": "Inflate the catheter balloon.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Gently pull the catheter outward until it stops.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Secure the catheter to the patient's leg.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:46"
+    }
+  ],
+  "video_length": 259
+}

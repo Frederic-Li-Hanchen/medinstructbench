@@ -1,0 +1,27 @@
+{
+  "sample_id": 1631,
+  "question": "How to fix a high shoulder with a bed?",
+  "video_id": "fWrVRQwcxXg",
+  "segment_start": "05:44",
+  "segment_end": "06:55",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your stomach at the edge of a bed with your arms hanging off from the elbows down.",
+      "step_caption_start": "05:44",
+      "step_caption_end": "06:00"
+    },
+    {
+      "step_caption": "Lift both arms up as high as you can, hold 10 to 15 seconds, relax, and repeat three times.",
+      "step_caption_start": "06:00",
+      "step_caption_end": "06:23"
+    },
+    {
+      "step_caption": "Lift the arms again while depressing the shoulder blade on the high side, hold up to 30 seconds, relax, and repeat five times.",
+      "step_caption_start": "06:23",
+      "step_caption_end": "06:55"
+    }
+  ],
+  "video_length": 490
+}

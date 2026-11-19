@@ -1,0 +1,25 @@
+{
+  "sample_id": 70324,
+  "video_id": "tAJLrle7VG8",
+  "question": "how to make your own ice packs?",
+  "segment_start": "02:29",
+  "segment_end": "02:58",
+  "steps_list": [
+    {
+      "step_caption": "Place the smaller bag into the larger bag.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Seal the larger bag securely.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Lay the bag flat and place it in the freezer.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:58"
+    }
+  ],
+  "video_length": 177
+}

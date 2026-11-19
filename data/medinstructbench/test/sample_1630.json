@@ -1,0 +1,32 @@
+{
+  "sample_id": 1630,
+  "question": "How to fix a high shoulder with a scapular push up?",
+  "video_id": "fWrVRQwcxXg",
+  "segment_start": "04:34",
+  "segment_end": "05:44",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit on the floor with your legs straight to begin the scapular push-up.",
+      "step_caption_start": "04:34",
+      "step_caption_end": "04:56"
+    },
+    {
+      "step_caption": "Place a rolled-up bath towel on the floor beside the hip on the high-shoulder side.",
+      "step_caption_start": "04:56",
+      "step_caption_end": "05:01"
+    },
+    {
+      "step_caption": "Place the high-side hand on the towel and the other hand flat on the floor.",
+      "step_caption_start": "05:01",
+      "step_caption_end": "05:08"
+    },
+    {
+      "step_caption": "Press your upper body weight down through your palms into the towel, hold for 30 seconds, relax, and repeat up to five times.",
+      "step_caption_start": "05:08",
+      "step_caption_end": "05:44"
+    }
+  ],
+  "video_length": 490
+}

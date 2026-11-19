@@ -1,0 +1,30 @@
+{
+  "sample_id": 51721,
+  "video_id": "Ma-RT0W3KBo",
+  "question": "how to use a neti pot for nasal irrigation?",
+  "segment_start": "04:35",
+  "segment_end": "05:41",
+  "steps_list": [
+    {
+      "step_caption": "Tilt your head sideways and tip the neti pot to pour water into your nostril.",
+      "step_caption_start": "04:35",
+      "step_caption_end": "04:55"
+    },
+    {
+      "step_caption": "Let the water flow out of your other nostril.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "05:12"
+    },
+    {
+      "step_caption": "Block one nostril and blow out to clear the unblocked nostril.",
+      "step_caption_start": "05:12",
+      "step_caption_end": "05:26"
+    },
+    {
+      "step_caption": "Repeat the process to clear the other nostril.",
+      "step_caption_start": "05:26",
+      "step_caption_end": "05:41"
+    }
+  ],
+  "video_length": 703
+}

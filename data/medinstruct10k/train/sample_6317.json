@@ -1,0 +1,35 @@
+{
+  "sample_id": 6317,
+  "video_id": "_EWjMN6Lih8",
+  "question": "how to remove wax from the ear?",
+  "segment_start": "00:37",
+  "segment_end": "01:45",
+  "steps_list": [
+    {
+      "step_caption": "Examine the ear canal to locate the ear wax.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Use a metal loop tool to remove the large piece of ear wax.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Inspect the ear canal to check for remaining wax.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Use the metal loop tool to extract the smaller, remaining piece of ear wax.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Perform a final inspection of the cleared ear canal.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:45"
+    }
+  ],
+  "video_length": 109
+}

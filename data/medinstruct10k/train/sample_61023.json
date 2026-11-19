@@ -1,0 +1,35 @@
+{
+  "sample_id": 61023,
+  "video_id": "CNJwiHrle9M",
+  "question": "how to reinstall or adjust the cuff of a forearm crutch?",
+  "segment_start": "01:31",
+  "segment_end": "03:32",
+  "steps_list": [
+    {
+      "step_caption": "Clean the cuff post with an abrasive sponge and rinse it under water.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Dry the cuff post thoroughly using a rag.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Align the cuff hole and insert the pin manually.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Tighten the screw with an Allen wrench while allowing the cuff to drop slightly.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Remove the leather pad insert from the cuff to increase space if needed.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "03:32"
+    }
+  ],
+  "video_length": 233
+}

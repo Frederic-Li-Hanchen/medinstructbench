@@ -1,0 +1,45 @@
+{
+  "sample_id": 71566,
+  "video_id": "B9Sx9LO59N4",
+  "question": "how to use a bluetooth electronic stethoscope with Zargis Cardioscan software",
+  "segment_start": "00:02",
+  "segment_end": "03:32",
+  "steps_list": [
+    {
+      "step_caption": "Start a recording by clicking the new button and enter the patient's data.",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Place the stethoscope into your ears prior to clicking ok on the setup screen.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Press the M button on the stethoscope to start the recording.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Continue to follow the voice prompts and press the M button to record at the remaining sites.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Click the analyze button on the top right of the software screen to start the analysis.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Listen to the recording by clicking on the play icon within the corresponding circle.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Choose to play the recordings back through the stethoscope, PC speakers, or headphones.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:32"
+    }
+  ],
+  "video_length": 324
+}

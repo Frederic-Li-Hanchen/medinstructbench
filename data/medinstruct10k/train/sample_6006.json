@@ -1,0 +1,45 @@
+{
+  "sample_id": 6006,
+  "video_id": "j9vpZZHO9AQ",
+  "question": "how to screen for and treat head lice",
+  "segment_start": "00:14",
+  "segment_end": "02:16",
+  "steps_list": [
+    {
+      "step_caption": "Put on a magnifying visor",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Check for lice at hot spots around the ear",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Check for lice at the nape of the neck",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Mix enzyme with conditioner",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Apply the mixture on the scalp",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Put a shower cap on",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Remove the shower cap and detangle the hair",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:16"
+    }
+  ],
+  "video_length": 260
+}

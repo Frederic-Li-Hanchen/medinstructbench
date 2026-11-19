@@ -1,0 +1,35 @@
+{
+  "sample_id": 68377,
+  "video_id": "n15R2T7k76M",
+  "question": "how to use an elbow cold compression cuff?",
+  "segment_start": "00:11",
+  "segment_end": "01:46",
+  "steps_list": [
+    {
+      "step_caption": "Place the blue gel in the freezer overnight",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Place the cuff on your elbow and use the velcro straps to hold it in place",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Use the air pump to fill the cuff with air",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Turn the valve at the top and remove the pump",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Turn the valve to let the air out of the cuff",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:46"
+    }
+  ],
+  "video_length": 112
+}

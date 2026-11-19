@@ -1,0 +1,47 @@
+{
+  "sample_id": 2488,
+  "question": "How to properly treat a foot sprain?",
+  "video_id": "Bra_QJFChsY",
+  "segment_start": "00:07",
+  "segment_end": "01:37",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Have the patient lie down.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Elevate their foot to at least chest height.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Apply a cold pack or ice to the injured foot to reduce pain and swelling.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Wrap the ice pack in a cloth so it does not touch the skin directly.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Remove the ice after 10 to 15 minutes.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Wrap the foot with a pressure bandage for support.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "After 48 hours, apply heat to the area to promote healing.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:37"
+    }
+  ],
+  "video_length": 101
+}

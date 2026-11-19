@@ -1,0 +1,25 @@
+{
+  "sample_id": 69972,
+  "video_id": "xYX0LT6d72g",
+  "question": "how to treat an open chest wound?",
+  "segment_start": "00:11",
+  "segment_end": "01:32",
+  "steps_list": [
+    {
+      "step_caption": "Assess the chest to determine if the patient has a closed or open puncture wound.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Retrieve a first aid kit and locate the Vaseline gauze to treat an open wound.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Place the Vaseline gauze over the wound and secure it with tape on three sides to allow air to escape.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:32"
+    }
+  ],
+  "video_length": 148
+}

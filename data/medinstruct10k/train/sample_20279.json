@@ -1,0 +1,25 @@
+{
+  "sample_id": 20279,
+  "video_id": "HHfqcB2-67E",
+  "question": "how to perform cpr on an adult?",
+  "segment_start": "00:09",
+  "segment_end": "01:18",
+  "steps_list": [
+    {
+      "step_caption": "Ensure the area is safe, assess the victim's responsiveness by shouting and gently pinching their ear, and call for help if they are unresponsive.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Open the victim's airway by placing one hand on their forehead to tilt the head back while lifting the chin with the fingertips of your other hand.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Place your ear near the victim's mouth to look, listen, and feel for normal breathing for up to ten seconds.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:18"
+    }
+  ],
+  "video_length": 207
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 44396,
+  "video_id": "4qWLO4CJQQI",
+  "question": "how to perform a contrast foot bath for hydrotherapy?",
+  "segment_start": "07:28",
+  "segment_end": "08:50",
+  "steps_list": [
+    {
+      "step_caption": "Soak the foot in hot water.",
+      "step_caption_start": "07:28",
+      "step_caption_end": "07:41"
+    },
+    {
+      "step_caption": "Transfer the foot to cool water.",
+      "step_caption_start": "07:41",
+      "step_caption_end": "08:09"
+    },
+    {
+      "step_caption": "Add ice to the cool water.",
+      "step_caption_start": "08:09",
+      "step_caption_end": "08:50"
+    }
+  ],
+  "video_length": 1709
+}

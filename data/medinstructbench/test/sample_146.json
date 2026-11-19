@@ -1,0 +1,27 @@
+{
+  "sample_id": 146,
+  "question": "How to move the hip joint to prevent osteoarthritis?",
+  "video_id": "P9AstEWm3vo",
+  "segment_start": "09:10",
+  "segment_end": "09:44",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Standing with one hand on a chair for support, swing one leg out to the side and back for hip abduction and adduction.",
+      "step_caption_start": "09:10",
+      "step_caption_end": "09:23"
+    },
+    {
+      "step_caption": "Standing side-on to the chair with one hand on it, swing one leg forward and backward like a pendulum.",
+      "step_caption_start": "09:23",
+      "step_caption_end": "09:31"
+    },
+    {
+      "step_caption": "Turn around and swing the other leg forward and backward for 10 repetitions, adding weights to progress.",
+      "step_caption_start": "09:31",
+      "step_caption_end": "09:44"
+    }
+  ],
+  "video_length": 627
+}

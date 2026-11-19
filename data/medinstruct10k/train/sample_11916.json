@@ -1,0 +1,25 @@
+{
+  "sample_id": 11916,
+  "video_id": "uwKYx0mFLhk",
+  "question": "how to perform cpr using a flashing blue button?",
+  "segment_start": "01:50",
+  "segment_end": "02:15",
+  "steps_list": [
+    {
+      "step_caption": "Press the flashing blue button.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Place one hand on the center of the chest and the other on top.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Push down firmly on the chest and keep time with the beat.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:15"
+    }
+  ],
+  "video_length": 197
+}

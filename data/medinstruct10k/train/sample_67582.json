@@ -1,0 +1,30 @@
+{
+  "sample_id": 67582,
+  "video_id": "42ULjmcc-E4",
+  "question": "how to apply a tourniquet?",
+  "segment_start": "01:18",
+  "segment_end": "02:59",
+  "steps_list": [
+    {
+      "step_caption": "Lock the tourniquet in place",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Velcro the rest of the strap",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Tighten the windlass rod",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Place the tourniquet on the leg depending on the location of the wound",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:59"
+    }
+  ],
+  "video_length": 439
+}

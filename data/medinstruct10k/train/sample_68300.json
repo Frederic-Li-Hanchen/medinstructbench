@@ -1,0 +1,35 @@
+{
+  "sample_id": 68300,
+  "video_id": "wfpQuYeyG78",
+  "question": "how to perform a basic life support (bls) on an adult victim?",
+  "segment_start": "00:09",
+  "segment_end": "00:56",
+  "steps_list": [
+    {
+      "step_caption": "Establish unresponsiveness and check for breathing.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Call a code and activate EMS.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Check for a carotid pulse for no more than ten seconds.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Begin chest compressions at a ratio of 30 to 2.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Get the AED or defibrillator on the patient.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:56"
+    }
+  ],
+  "video_length": 306
+}

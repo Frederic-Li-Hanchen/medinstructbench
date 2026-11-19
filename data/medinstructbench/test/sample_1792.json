@@ -1,0 +1,27 @@
+{
+  "sample_id": 1792,
+  "question": "How to do malasana squat for tailbone pain relief?",
+  "video_id": "GNRc339BAuI",
+  "segment_start": "05:47",
+  "segment_end": "06:31",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Get into a deep malasana squat position, letting gravity push weight through the pelvic floor.",
+      "step_caption_start": "05:47",
+      "step_caption_end": "06:12"
+    },
+    {
+      "step_caption": "Breathe deeply in the squat, letting the belly expand on the inhale and softening into the stretch on the exhale for 30 to 60 seconds.",
+      "step_caption_start": "06:12",
+      "step_caption_end": "06:29"
+    },
+    {
+      "step_caption": "Come out of the squat.",
+      "step_caption_start": "06:29",
+      "step_caption_end": "06:31"
+    }
+  ],
+  "video_length": 485
+}

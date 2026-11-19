@@ -1,0 +1,30 @@
+{
+  "sample_id": 62012,
+  "video_id": "xWeUx-Lbl7E",
+  "question": "how to properly use an electric toothbrush?",
+  "segment_start": "00:17",
+  "segment_end": "02:23",
+  "steps_list": [
+    {
+      "step_caption": "Apply a small amount of toothpaste to the electric toothbrush.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Hold the brush to the gum line and clean the outer surfaces of the teeth.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Brush the inner surfaces of the teeth.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Discard the disposable parts and disinfect the toothbrush handle.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:23"
+    }
+  ],
+  "video_length": 144
+}

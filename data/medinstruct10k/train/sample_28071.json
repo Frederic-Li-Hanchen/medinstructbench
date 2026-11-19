@@ -1,0 +1,40 @@
+{
+  "sample_id": 28071,
+  "video_id": "gS_wsMAtDhE",
+  "question": "how to change the filter on an otacon product?",
+  "segment_start": "05:21",
+  "segment_end": "06:08",
+  "steps_list": [
+    {
+      "step_caption": "Identify the empty hook side of the tool and push it directly into the existing filter.",
+      "step_caption_start": "05:21",
+      "step_caption_end": "05:35"
+    },
+    {
+      "step_caption": "Pull the tool to remove the old filter from the device.",
+      "step_caption_start": "05:35",
+      "step_caption_end": "05:39"
+    },
+    {
+      "step_caption": "Turn the tool around and push the new filter into the hole.",
+      "step_caption_start": "05:39",
+      "step_caption_end": "05:45"
+    },
+    {
+      "step_caption": "Remove the tool to leave the new filter in place.",
+      "step_caption_start": "05:45",
+      "step_caption_end": "05:53"
+    },
+    {
+      "step_caption": "Examine the dome and clean it using a wire loop or toothpick if needed.",
+      "step_caption_start": "05:53",
+      "step_caption_end": "06:02"
+    },
+    {
+      "step_caption": "Slide the dome back onto the tip of the hearing aid.",
+      "step_caption_start": "06:02",
+      "step_caption_end": "06:08"
+    }
+  ],
+  "video_length": 367
+}

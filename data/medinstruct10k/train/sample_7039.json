@@ -1,0 +1,20 @@
+{
+  "sample_id": 7039,
+  "video_id": "x81-oh8L7-0",
+  "question": "how to clean and maintain the nebulizer?",
+  "segment_start": "03:02",
+  "segment_end": "03:37",
+  "steps_list": [
+    {
+      "step_caption": "Turn off the nebulizer, disconnect the plug from the outlet, and allow the device to cool down for 30 minutes.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Ensure the device is unplugged, then use a clean, damp cloth to wipe the outside of the nebulizer.",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:37"
+    }
+  ],
+  "video_length": 254
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 55970,
+  "video_id": "u-bRY2TMMZ8",
+  "question": "how to apply kinesiology tape for a gastrocnemius strain",
+  "segment_start": "00:13",
+  "segment_end": "02:12",
+  "steps_list": [
+    {
+      "step_caption": "Identify the area of pain on the calf.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Apply a vertical tape strip with a 10% stretch over the pain area.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Apply a horizontal decompression strip with a 75-100% stretch directly over the pain.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Rub the applied tape to activate the adhesive.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:12"
+    }
+  ],
+  "video_length": 151
+}

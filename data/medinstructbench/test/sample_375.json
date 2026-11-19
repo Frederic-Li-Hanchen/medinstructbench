@@ -1,0 +1,27 @@
+{
+  "sample_id": 375,
+  "question": "How to massage a neck to treat a headache?",
+  "video_id": "5KML9y1ZIAk",
+  "segment_start": "02:03",
+  "segment_end": "03:04",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit upright and place both hands behind the head with the fingertips at the base of the skull.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Press two fingers into the muscles at the base of the skull and pull them across to break up the tension.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Massage the same area at the base of the skull with small circular motions.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "03:04"
+    }
+  ],
+  "video_length": 268
+}

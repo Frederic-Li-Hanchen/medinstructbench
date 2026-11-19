@@ -1,0 +1,40 @@
+{
+  "sample_id": 66435,
+  "video_id": "qnkb3vH4NGY",
+  "question": "how to prepare the supplies in a sterile catheterization kit",
+  "segment_start": "02:24",
+  "segment_end": "03:50",
+  "steps_list": [
+    {
+      "step_caption": "Discard the fenestrated drape",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Pour the iodine over the cotton balls",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Squirt the lubricant into the plastic container",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:03"
+    },
+    {
+      "step_caption": "Separate the upper and lower trays",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:12"
+    },
+    {
+      "step_caption": "Remove the blue protective covering from the catheter",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:36"
+    },
+    {
+      "step_caption": "Place the catheter in the lubricant or coil it back in the box",
+      "step_caption_start": "03:36",
+      "step_caption_end": "03:50"
+    }
+  ],
+  "video_length": 473
+}

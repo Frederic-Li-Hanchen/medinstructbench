@@ -1,0 +1,27 @@
+{
+  "sample_id": 1406,
+  "question": "How to apply direct pressure on the wound using a bandage?",
+  "video_id": "krMnVJ_5ymM",
+  "segment_start": "01:07",
+  "segment_end": "01:49",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Apply direct pressure to the wound by pressing a pad onto it.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Wrap a bandage, or a T-shirt if no bandage is available, firmly around the wound, adding layers until blood stops showing through.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Tuck in and secure the end of the bandage, leaving it loose enough to slip a finger underneath.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:49"
+    }
+  ],
+  "video_length": 249
+}

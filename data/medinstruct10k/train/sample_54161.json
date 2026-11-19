@@ -1,0 +1,25 @@
+{
+  "sample_id": 54161,
+  "video_id": "fZWH7Qp_10Q",
+  "question": "how to communicate with the patient in the emergency room?",
+  "segment_start": "03:42",
+  "segment_end": "04:17",
+  "steps_list": [
+    {
+      "step_caption": "Ask the patient to lay down.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Ask the patient if they have any questions.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "03:53"
+    },
+    {
+      "step_caption": "Tell the patient what you are doing.",
+      "step_caption_start": "03:53",
+      "step_caption_end": "04:17"
+    }
+  ],
+  "video_length": 285
+}

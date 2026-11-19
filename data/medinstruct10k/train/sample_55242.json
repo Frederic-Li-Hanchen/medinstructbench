@@ -1,0 +1,35 @@
+{
+  "sample_id": 55242,
+  "video_id": "fS9zySHnRsI",
+  "question": "how to clean an orthosis?",
+  "segment_start": "00:14",
+  "segment_end": "01:21",
+  "steps_list": [
+    {
+      "step_caption": "Wash the inside of the orthosis with a wet soapy cloth.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Rinse the inside of the orthosis with a wet cloth.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Dry the inside and exterior of the orthosis with a dry cloth.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Remove any pads and wash the straps.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Let the orthosis air dry completely.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:21"
+    }
+  ],
+  "video_length": 100
+}

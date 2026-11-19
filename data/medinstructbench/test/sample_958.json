@@ -1,0 +1,37 @@
+{
+  "sample_id": 958,
+  "question": "How to empty the bulb fluid?",
+  "video_id": "khhgqXuZk2g",
+  "segment_start": "10:24",
+  "segment_end": "10:51",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Plan to empty the drain bulbs at least twice a day, after stripping the drain.",
+      "step_caption_start": "10:24",
+      "step_caption_end": "10:28"
+    },
+    {
+      "step_caption": "Empty the fluid from each bulb into its own separate measuring cup.",
+      "step_caption_start": "10:28",
+      "step_caption_end": "10:37"
+    },
+    {
+      "step_caption": "Unplug the stopper from the emptying port at the top of the bulb.",
+      "step_caption_start": "10:37",
+      "step_caption_end": "10:44"
+    },
+    {
+      "step_caption": "Tip the bulb upside down over the measuring cup.",
+      "step_caption_start": "10:44",
+      "step_caption_end": "10:47"
+    },
+    {
+      "step_caption": "Gently squeeze all of the fluid from the bulb into the measuring cup.",
+      "step_caption_start": "10:47",
+      "step_caption_end": "10:51"
+    }
+  ],
+  "video_length": 1011
+}

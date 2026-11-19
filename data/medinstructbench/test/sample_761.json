@@ -1,0 +1,47 @@
+{
+  "sample_id": 761,
+  "question": "How to safely stretch the lower back for pain relief?",
+  "video_id": "NB98jKPF19o",
+  "segment_start": "03:15",
+  "segment_end": "05:00",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie flat on your back on the bed.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "Straighten both legs out on the bed.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Bend one knee and place that leg up over the other.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "03:49"
+    },
+    {
+      "step_caption": "Grab the outside of the bent knee with the opposite hand and rotate it across your body as far as is comfortable.",
+      "step_caption_start": "03:49",
+      "step_caption_end": "04:30"
+    },
+    {
+      "step_caption": "Raise the other arm straight up toward the ceiling.",
+      "step_caption_start": "04:30",
+      "step_caption_end": "04:35"
+    },
+    {
+      "step_caption": "Rotate your upper body and head in the opposite direction, holding 10 to 15 seconds and repeating 3 to 5 times.",
+      "step_caption_start": "04:35",
+      "step_caption_end": "04:52"
+    },
+    {
+      "step_caption": "Repeat the stretch on the other side.",
+      "step_caption_start": "04:52",
+      "step_caption_end": "05:00"
+    }
+  ],
+  "video_length": 496
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 24429,
+  "video_id": "YACtesAiLlU",
+  "question": "how to document the results of a urinary catheterization procedure",
+  "segment_start": "08:07",
+  "segment_end": "08:30",
+  "steps_list": [
+    {
+      "step_caption": "State the situation that necessitated the procedure",
+      "step_caption_start": "08:07",
+      "step_caption_end": "08:10"
+    },
+    {
+      "step_caption": "Describe the action taken during the procedure",
+      "step_caption_start": "08:10",
+      "step_caption_end": "08:21"
+    },
+    {
+      "step_caption": "Note the patient's response to the procedure",
+      "step_caption_start": "08:21",
+      "step_caption_end": "08:30"
+    }
+  ],
+  "video_length": 533
+}

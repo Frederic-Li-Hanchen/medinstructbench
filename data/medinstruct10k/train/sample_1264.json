@@ -1,0 +1,25 @@
+{
+  "sample_id": 1264,
+  "video_id": "bi2Tdkvile8",
+  "question": "how to improve knee extension and apply a compression stocking after knee surgery?",
+  "segment_start": "01:12",
+  "segment_end": "02:10",
+  "steps_list": [
+    {
+      "step_caption": "Assess the patient's knee extension by applying gentle downward pressure.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Place a rolled towel under the ankle to allow gravity to assist with passive knee extension.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Apply a tubular compression bandage to the lower leg.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:10"
+    }
+  ],
+  "video_length": 219
+}

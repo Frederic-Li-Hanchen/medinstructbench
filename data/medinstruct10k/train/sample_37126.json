@@ -1,0 +1,25 @@
+{
+  "sample_id": 37126,
+  "video_id": "dgGTr8to_rk",
+  "question": "how to prevent tooth decay at home?",
+  "segment_start": "00:07",
+  "segment_end": "01:16",
+  "steps_list": [
+    {
+      "step_caption": "Visit the dentist for regular checkups and professional fluoride treatments to prevent high caries.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Drink and sip on water constantly throughout the day.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Brush with extra-strength fluoride toothpaste, chew xylitol gum, and use a Biotene mouth rinse for xerostomia.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:16"
+    }
+  ],
+  "video_length": 83
+}

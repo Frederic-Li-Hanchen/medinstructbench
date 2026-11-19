@@ -1,0 +1,35 @@
+{
+  "sample_id": 26067,
+  "video_id": "FsrW5seiYG8",
+  "question": "how to adjust the height of the crutches?",
+  "segment_start": "00:41",
+  "segment_end": "02:13",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the height of the crutches by pressing the pins and sliding the legs.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Assist the patient to stand up using the crutches.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Position the base of the crutches six inches away from the feet at a 45-degree angle.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Check for a two-to-three finger gap between the crutch pad and the patient's armpit.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Take the crutches and assist the patient to sit back down.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:13"
+    }
+  ],
+  "video_length": 488
+}

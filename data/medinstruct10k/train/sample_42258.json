@@ -1,0 +1,40 @@
+{
+  "sample_id": 42258,
+  "video_id": "W2t0KuMOosE",
+  "question": "how to properly brush your teeth?",
+  "segment_start": "11:24",
+  "segment_end": "13:05",
+  "steps_list": [
+    {
+      "step_caption": "Brush the outside surface of the upper right teeth.",
+      "step_caption_start": "11:24",
+      "step_caption_end": "11:50"
+    },
+    {
+      "step_caption": "Move to the upper left side of the mouth.",
+      "step_caption_start": "11:50",
+      "step_caption_end": "12:05"
+    },
+    {
+      "step_caption": "Clean behind the last tooth by rotating the brush handle.",
+      "step_caption_start": "12:05",
+      "step_caption_end": "12:17"
+    },
+    {
+      "step_caption": "Clean the inside surfaces of the teeth.",
+      "step_caption_start": "12:17",
+      "step_caption_end": "12:30"
+    },
+    {
+      "step_caption": "Hold the brush vertically at the curve of the mouth.",
+      "step_caption_start": "12:30",
+      "step_caption_end": "12:41"
+    },
+    {
+      "step_caption": "Move to the lower right teeth.",
+      "step_caption_start": "12:41",
+      "step_caption_end": "13:05"
+    }
+  ],
+  "video_length": 1118
+}

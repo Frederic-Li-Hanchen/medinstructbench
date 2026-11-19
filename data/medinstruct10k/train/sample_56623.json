@@ -1,0 +1,30 @@
+{
+  "sample_id": 56623,
+  "video_id": "OaSovqEimyA",
+  "question": "how to perform rescue breathing in an unconscious person?",
+  "segment_start": "03:25",
+  "segment_end": "04:24",
+  "steps_list": [
+    {
+      "step_caption": "Perform thirty chest compressions.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Cover the nose and mouth with a mask and perform a head tilt-chin lift.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Deliver two rescue breaths.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "04:01"
+    },
+    {
+      "step_caption": "Resume chest compressions and continue the cycle of thirty compressions and two breaths until help or an AED arrives.",
+      "step_caption_start": "04:01",
+      "step_caption_end": "04:24"
+    }
+  ],
+  "video_length": 390
+}

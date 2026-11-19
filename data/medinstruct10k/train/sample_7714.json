@@ -1,0 +1,20 @@
+{
+  "sample_id": 7714,
+  "video_id": "MPfY5WOZNzQ",
+  "question": "how to wrap a wounded finger with gauze",
+  "segment_start": "01:38",
+  "segment_end": "01:51",
+  "steps_list": [
+    {
+      "step_caption": "Place the wounded finger on the gauze.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Wrap the gauze around the finger.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:51"
+    }
+  ],
+  "video_length": 246
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 7663,
+  "video_id": "gWu4aCppzZk",
+  "question": "how to dress and wrap a wound on the palm of the hand?",
+  "segment_start": "03:08",
+  "segment_end": "04:54",
+  "steps_list": [
+    {
+      "step_caption": "Apply a gauze pad to the wound.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Tape the gauze pad in place, applying a bit of pressure.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Wrap tape completely around the hand to keep the dressing from peeling off.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "04:14"
+    },
+    {
+      "step_caption": "Apply a loose wrap of tape around the wrist.",
+      "step_caption_start": "04:14",
+      "step_caption_end": "04:29"
+    },
+    {
+      "step_caption": "Add another wrap of tape for security and check the fit.",
+      "step_caption_start": "04:29",
+      "step_caption_end": "04:54"
+    }
+  ],
+  "video_length": 333
+}

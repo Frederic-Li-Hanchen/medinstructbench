@@ -1,0 +1,27 @@
+{
+  "sample_id": 527,
+  "question": "How should you do cross-fiber friction massage with fingers to heal the golfer's elbow?",
+  "video_id": "tK1SPKmOZzw",
+  "segment_start": "01:58",
+  "segment_end": "02:55",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place your fingers side by side or one on top of the other to perform cross-fiber friction massage.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Find the tender spot just off the bone over the tendon, then move slightly away from it toward the muscle belly.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Dig in fairly deep and massage across the muscle fibers.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:55"
+    }
+  ],
+  "video_length": 488
+}

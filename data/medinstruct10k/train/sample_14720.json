@@ -1,0 +1,40 @@
+{
+  "sample_id": 14720,
+  "video_id": "55ZqPBPWtiQ",
+  "question": "how to take a urine sample?",
+  "segment_start": "01:04",
+  "segment_end": "02:48",
+  "steps_list": [
+    {
+      "step_caption": "Open the specimen container.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Clean the little port with an alcohol wipe.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Insert the syringe and pull out the urine.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Unclamp the bag and put it back in the leg strap.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Inject the urine into the cup.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Discard the syringe and recap the container.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:48"
+    }
+  ],
+  "video_length": 179
+}

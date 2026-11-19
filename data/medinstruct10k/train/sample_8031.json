@@ -1,0 +1,25 @@
+{
+  "sample_id": 8031,
+  "video_id": "aO0xyXRPyCE",
+  "question": "how to use the stairs with a railing?",
+  "segment_start": "03:20",
+  "segment_end": "04:27",
+  "steps_list": [
+    {
+      "step_caption": "Hold the railing with one hand and your crutch with the other, having a helper carry the second crutch.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Ascend the stairs by stepping up with your uninjured leg first, then bringing up the crutch and injured leg.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "04:07"
+    },
+    {
+      "step_caption": "Descend the stairs by lowering the crutch and your injured leg to the next step, followed by your uninjured leg.",
+      "step_caption_start": "04:07",
+      "step_caption_end": "04:27"
+    }
+  ],
+  "video_length": 430
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 6961,
+  "video_id": "9NvwPdsbH6g",
+  "question": "how to use a nebulizer?",
+  "segment_start": "00:16",
+  "segment_end": "01:15",
+  "steps_list": [
+    {
+      "step_caption": "Inspect the clear nebulizer tubing and the various attachment pieces.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Open the nebulizer cup to identify where the liquid medication is poured, then seal it.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Identify the corrugated tubing.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Select a face mask or a mouthpiece based on the patient's age.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:15"
+    }
+  ],
+  "video_length": 76
+}

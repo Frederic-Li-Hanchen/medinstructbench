@@ -1,0 +1,25 @@
+{
+  "sample_id": 55222,
+  "video_id": "5hxGkl_o-dQ",
+  "question": "how to do rescue breathing in infant?",
+  "segment_start": "00:14",
+  "segment_end": "01:06",
+  "steps_list": [
+    {
+      "step_caption": "Check for normal breathing and a brachial pulse",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Deliver rescue breaths at one breath every 3 seconds for 2 minutes",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Reassess for a pulse after 2 minutes of rescue breathing",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:06"
+    }
+  ],
+  "video_length": 70
+}

@@ -1,0 +1,32 @@
+{
+  "sample_id": 972,
+  "question": "How to perform a toe tap to strengthen the knee?",
+  "video_id": "baC7EzG8v-w",
+  "segment_start": "07:12",
+  "segment_end": "09:04",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place a hardcover book or sturdy block under the foot of the knee being strengthened and stand on it.",
+      "step_caption_start": "07:12",
+      "step_caption_end": "07:36"
+    },
+    {
+      "step_caption": "Extend the other leg straight in front of you and slowly bend the standing knee until the heel taps the floor, repeating for 10 reps.",
+      "step_caption_start": "07:36",
+      "step_caption_end": "08:18"
+    },
+    {
+      "step_caption": "Extend the other leg behind you and slowly bend the standing knee to tap the toe down, repeating for 10 reps.",
+      "step_caption_start": "08:18",
+      "step_caption_end": "08:42"
+    },
+    {
+      "step_caption": "Alternate between tapping the leg forward and tapping it behind.",
+      "step_caption_start": "08:42",
+      "step_caption_end": "09:04"
+    }
+  ],
+  "video_length": 692
+}

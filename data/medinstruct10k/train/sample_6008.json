@@ -1,0 +1,30 @@
+{
+  "sample_id": 6008,
+  "video_id": "JwUpwxY4Icw",
+  "question": "how to treat head lice with tea tree oil?",
+  "segment_start": "02:11",
+  "segment_end": "02:34",
+  "steps_list": [
+    {
+      "step_caption": "Comb the hair with a lice comb.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Apply a few drops of tea tree oil to the affected head and allow it to work overnight.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Comb out the nits and dead insects.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Wash your hands and hair thoroughly.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:34"
+    }
+  ],
+  "video_length": 240
+}

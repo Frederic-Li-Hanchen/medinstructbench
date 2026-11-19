@@ -1,0 +1,27 @@
+{
+  "sample_id": 1085,
+  "question": "How to treat muscle spasms or cramps immediately?",
+  "video_id": "U_Hph1UeACs",
+  "segment_start": "03:57",
+  "segment_end": "04:21",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get off the edge of the bed as soon as a cramp starts.",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:05"
+    },
+    {
+      "step_caption": "Stand and put weight on the cramping foot to stretch the muscle.",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:15"
+    },
+    {
+      "step_caption": "Bend the knee forward over the planted foot to stretch the calf muscle further.",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:21"
+    }
+  ],
+  "video_length": 343
+}

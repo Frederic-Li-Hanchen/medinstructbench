@@ -1,0 +1,27 @@
+{
+  "sample_id": 1845,
+  "question": "How to reduce a TMJ dislocation?",
+  "video_id": "_9Vy1QsZ7k0",
+  "segment_start": "01:41",
+  "segment_end": "02:17",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Have the patient bite down on a syringe placed between the molars on the affected side.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Have the patient rock the syringe back and forth to relocate the jaw downward and posteriorly.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Alternatively, have the patient bite down on the syringe with both sides and roll it.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:17"
+    }
+  ],
+  "video_length": 142
+}

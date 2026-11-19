@@ -1,0 +1,20 @@
+{
+  "sample_id": 11929,
+  "video_id": "WJfNaEYui8Y",
+  "question": "how to shock someone?",
+  "segment_start": "04:01",
+  "segment_end": "04:12",
+  "steps_list": [
+    {
+      "step_caption": "Place the defibrillator paddles firmly on the patient's chest.",
+      "step_caption_start": "04:01",
+      "step_caption_end": "04:07"
+    },
+    {
+      "step_caption": "Ensure that all personnel are clear of the patient before delivering the shock.",
+      "step_caption_start": "04:07",
+      "step_caption_end": "04:12"
+    }
+  ],
+  "video_length": 407
+}

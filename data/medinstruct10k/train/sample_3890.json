@@ -1,0 +1,30 @@
+{
+  "sample_id": 3890,
+  "video_id": "6boVy5aF4kg",
+  "question": "How to relieve gas and burp an infant using a circular rotation technique",
+  "segment_start": "00:17",
+  "segment_end": "01:06",
+  "steps_list": [
+    {
+      "step_caption": "Sit the infant upright on your thigh.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Support the infant's head by gently holding their jaw and the back of their skull.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Rotate the infant's upper body in gentle circles.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Bounce your leg gently to move the infant back and forth.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:06"
+    }
+  ],
+  "video_length": 78
+}

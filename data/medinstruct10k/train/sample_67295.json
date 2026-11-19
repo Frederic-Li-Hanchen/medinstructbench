@@ -1,0 +1,25 @@
+{
+  "sample_id": 67295,
+  "video_id": "z3O3PCUWCk0",
+  "question": "how to use a pinch meter?",
+  "segment_start": "01:35",
+  "segment_end": "02:22",
+  "steps_list": [
+    {
+      "step_caption": "Check the dial on the pinch gauge.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Push the button on the gauge to test your pinch.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Reset the peak hold needle on the gauge.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:22"
+    }
+  ],
+  "video_length": 156
+}

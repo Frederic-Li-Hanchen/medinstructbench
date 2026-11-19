@@ -1,0 +1,47 @@
+{
+  "sample_id": 1444,
+  "question": "How can I do a superman  exercise on the floor to strengthen the shoulder?",
+  "video_id": "ldUwIBccnuw",
+  "segment_start": "13:15",
+  "segment_end": "14:44",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Lie face down on the mat with your feet on the ground and toes pointed.",
+      "step_caption_start": "13:15",
+      "step_caption_end": "13:22"
+    },
+    {
+      "step_caption": "Lift your upper body up off the mat.",
+      "step_caption_start": "13:22",
+      "step_caption_end": "13:23"
+    },
+    {
+      "step_caption": "Bring your arms back so your hands hover off the mat right by your sides.",
+      "step_caption_start": "13:23",
+      "step_caption_end": "13:27"
+    },
+    {
+      "step_caption": "Extend your arms straight out in front like Superman, then bring them back, repeating while breathing in as you rise.",
+      "step_caption_start": "13:27",
+      "step_caption_end": "13:39"
+    },
+    {
+      "step_caption": "Lower your body to the floor between repetitions, then come up and extend your arms.",
+      "step_caption_start": "13:39",
+      "step_caption_end": "13:53"
+    },
+    {
+      "step_caption": "Stay hovering and squeeze your shoulder blades as you pull your elbows to your sides, then reach forward again.",
+      "step_caption_start": "13:53",
+      "step_caption_end": "14:38"
+    },
+    {
+      "step_caption": "Rest on the floor and move your body around to release mid-back tension.",
+      "step_caption_start": "14:38",
+      "step_caption_end": "14:44"
+    }
+  ],
+  "video_length": 1063
+}

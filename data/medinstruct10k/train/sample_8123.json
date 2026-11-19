@@ -1,0 +1,25 @@
+{
+  "sample_id": 8123,
+  "video_id": "Snr6OhhoqL4",
+  "question": "how to use crutches on stairs?",
+  "segment_start": "01:33",
+  "segment_end": "02:01",
+  "steps_list": [
+    {
+      "step_caption": "Walk towards the stairs using your crutches.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Ascend the stairs by leading with your good foot and keeping your injured foot raised behind you.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Descend the stairs by holding your injured foot in front and hopping down to the next step with your good foot.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:01"
+    }
+  ],
+  "video_length": 122
+}

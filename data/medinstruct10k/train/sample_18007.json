@@ -1,0 +1,20 @@
+{
+  "sample_id": 18007,
+  "video_id": "a6EnCVhl4BE",
+  "question": "how to determine the timing for opening an autoclave door based on humidity and pack dryness?",
+  "segment_start": "00:48",
+  "segment_end": "01:05",
+  "steps_list": [
+    {
+      "step_caption": "Consider the impact of ambient humidity on the drying time before opening the sterilizer door.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Wait until the packs inside the sterilizer are totally dry to avoid any chance of moisture.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:05"
+    }
+  ],
+  "video_length": 173
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 5775,
+  "video_id": "u1N9huUMQhA",
+  "question": "how to put on a shoulder sling?",
+  "segment_start": "00:09",
+  "segment_end": "01:10",
+  "steps_list": [
+    {
+      "step_caption": "Insert your arm into the sling.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Wrap the strap around your shoulder and clip it in the front.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Secure the front strap underneath your thumb.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Position the bump against your body and attach it to the sling.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Bring the waist strap around to the front and clip it.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:10"
+    }
+  ],
+  "video_length": 114
+}

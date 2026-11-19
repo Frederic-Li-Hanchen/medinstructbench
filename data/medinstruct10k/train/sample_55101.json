@@ -1,0 +1,30 @@
+{
+  "sample_id": 55101,
+  "video_id": "OEwSHkwwFno",
+  "question": "how to label and package a urine specimen for laboratory transport",
+  "segment_start": "07:12",
+  "segment_end": "08:43",
+  "steps_list": [
+    {
+      "step_caption": "Retain the remaining urine sample for laboratory transport.",
+      "step_caption_start": "07:12",
+      "step_caption_end": "07:50"
+    },
+    {
+      "step_caption": "Label the transport tube with the patient's information.",
+      "step_caption_start": "07:50",
+      "step_caption_end": "08:17"
+    },
+    {
+      "step_caption": "Verify that the transport tube label matches the urine sample container label.",
+      "step_caption_start": "08:17",
+      "step_caption_end": "08:29"
+    },
+    {
+      "step_caption": "Place the labeled sample into a laboratory transport bag.",
+      "step_caption_start": "08:29",
+      "step_caption_end": "08:43"
+    }
+  ],
+  "video_length": 630
+}

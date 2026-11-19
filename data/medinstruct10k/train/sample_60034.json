@@ -1,0 +1,35 @@
+{
+  "sample_id": 60034,
+  "video_id": "U25kRylCg04",
+  "question": "how to use a cravat to stop bleeding?",
+  "segment_start": "03:44",
+  "segment_end": "05:59",
+  "steps_list": [
+    {
+      "step_caption": "Apply a thick, folded triangular bandage directly onto the wound to serve as an absorbent compress.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "04:32"
+    },
+    {
+      "step_caption": "Place the center of a second triangular bandage, folded into a cravat, directly over the compress.",
+      "step_caption_start": "04:32",
+      "step_caption_end": "04:48"
+    },
+    {
+      "step_caption": "Wrap the cravat firmly around the injured area, crisscrossing it to apply continuous pressure.",
+      "step_caption_start": "04:48",
+      "step_caption_end": "05:09"
+    },
+    {
+      "step_caption": "Secure the bandage by tying the remaining ends into a square knot.",
+      "step_caption_start": "05:09",
+      "step_caption_end": "05:20"
+    },
+    {
+      "step_caption": "Verify the bandage is not too tight by checking for a distal pulse and ensuring proper circulation.",
+      "step_caption_start": "05:20",
+      "step_caption_end": "05:59"
+    }
+  ],
+  "video_length": 1069
+}

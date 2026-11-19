@@ -1,0 +1,25 @@
+{
+  "sample_id": 61611,
+  "video_id": "r1ILLcl0FoI",
+  "question": "how to insert a prosthetic eye?",
+  "segment_start": "02:25",
+  "segment_end": "03:02",
+  "steps_list": [
+    {
+      "step_caption": "Look down.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Pull the upper eyelid up and insert the prosthetic eye.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Pull the bottom eyelid down to secure the prosthetic eye.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "03:02"
+    }
+  ],
+  "video_length": 197
+}

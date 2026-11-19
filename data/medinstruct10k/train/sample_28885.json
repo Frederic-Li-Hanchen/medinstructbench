@@ -1,0 +1,30 @@
+{
+  "sample_id": 28885,
+  "video_id": "diLOI6T7p4c",
+  "question": "how to identify ear wax using a video otoscope",
+  "segment_start": "00:53",
+  "segment_end": "01:22",
+  "steps_list": [
+    {
+      "step_caption": "Observe the ear wax on the monitor screen.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Locate the ear wax on the screen.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Try to look past the ear wax to see if there is redness.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Examine the wax chunk to be flushed out.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:22"
+    }
+  ],
+  "video_length": 358
+}

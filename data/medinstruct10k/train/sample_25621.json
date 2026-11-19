@@ -1,0 +1,25 @@
+{
+  "sample_id": 25621,
+  "video_id": "j3Enje2vrNI",
+  "question": "how to use the philips sonicare diamondclean electric toothbrush?",
+  "segment_start": "00:21",
+  "segment_end": "00:54",
+  "steps_list": [
+    {
+      "step_caption": "Apply toothpaste to the brush head.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Turn on the toothbrush and select a brushing mode.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Brush your teeth gently.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:54"
+    }
+  ],
+  "video_length": 88
+}

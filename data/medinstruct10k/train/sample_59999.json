@@ -1,0 +1,25 @@
+{
+  "sample_id": 59999,
+  "video_id": "I7pWlsiXeVk",
+  "question": "how to get rid of itchy skin?",
+  "segment_start": "01:03",
+  "segment_end": "01:40",
+  "steps_list": [
+    {
+      "step_caption": "Take a glass of water.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Mix half a teaspoon of baking soda in the glass of water.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Crush a handful of neem leaves to make a paste.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:40"
+    }
+  ],
+  "video_length": 173
+}

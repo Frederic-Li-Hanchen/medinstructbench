@@ -1,0 +1,35 @@
+{
+  "sample_id": 64027,
+  "video_id": "4k_cLu9jk8M",
+  "question": "how to use an electric toothbrush to clean your teeth?",
+  "segment_start": "01:43",
+  "segment_end": "03:06",
+  "steps_list": [
+    {
+      "step_caption": "Hold the toothbrush at a 45-degree angle and slowly brush the cheek side of your teeth.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Turn the toothbrush towards your tongue and brush along the tongue side of your teeth.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Switch to the next quadrant of your mouth when the toothbrush pauses every thirty seconds.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Check the external indicator display to view and select your desired cleaning mode.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Watch the pressure sensor on the indicator to ensure you are not brushing too hard.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "03:06"
+    }
+  ],
+  "video_length": 184
+}

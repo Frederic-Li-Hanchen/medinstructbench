@@ -1,0 +1,32 @@
+{
+  "sample_id": 1448,
+  "question": "How to get stiff neck pain relief by performing neck turns?",
+  "video_id": "SGkVwzMvQME",
+  "segment_start": "02:37",
+  "segment_end": "03:02",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Turn your head toward one side, keeping your chin level and moving within comfortable limits.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Gently tense your neck muscles and hold for five seconds.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Return your head to the center.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Turn your head to the opposite side, repeating about five times on each side.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:02"
+    }
+  ],
+  "video_length": 405
+}

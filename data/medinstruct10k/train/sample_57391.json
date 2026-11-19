@@ -1,0 +1,35 @@
+{
+  "sample_id": 57391,
+  "video_id": "hG4BaVbZMco",
+  "question": "how to apply tape to the levator scapulae and upper trapezi",
+  "segment_start": "00:00",
+  "segment_end": "02:19",
+  "steps_list": [
+    {
+      "step_caption": "Identify the anatomical landmarks and prepare the tape strips.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Ask the patient to stretch the levator scapulae by rotating their head and bringing their chin down.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Apply the first Y-strip of tape from the medial border of the scapula up the neck with little to no stretch.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Apply the second tape strip from the supraclavicular fossa across the trapezius with a 75-100% stretch.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Rub the applied tape to heat-activate the adhesive.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:19"
+    }
+  ],
+  "video_length": 140
+}

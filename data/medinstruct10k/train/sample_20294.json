@@ -1,0 +1,35 @@
+{
+  "sample_id": 20294,
+  "video_id": "5thld7HQbKs",
+  "question": "how to check if a baby is responding?",
+  "segment_start": "00:11",
+  "segment_end": "00:37",
+  "steps_list": [
+    {
+      "step_caption": "Observe the baby for signs of unresponsiveness, such as turning pale or blue.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:14"
+    },
+    {
+      "step_caption": "Tap the bottom of the baby's feet to try and get a response.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Pick the baby up and lay them on a firm, hard surface.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Lean close to the baby's face to check for breathing.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Check the brachial pulse under the baby's arm to see if they are responsive.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:37"
+    }
+  ],
+  "video_length": 94
+}

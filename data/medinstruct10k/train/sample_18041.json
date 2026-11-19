@@ -1,0 +1,30 @@
+{
+  "sample_id": 18041,
+  "video_id": "D2f7Rt7DCO0",
+  "question": "how to operate and vent an autoclave for tool sterilization?",
+  "segment_start": "01:45",
+  "segment_end": "02:51",
+  "steps_list": [
+    {
+      "step_caption": "Set the autoclave timer to fifteen minutes.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Reset the timer to three minutes when the buzzer sounds.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Stand to the right side of the unit once the buzzer sounds again.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Release the pressure with the fill vent lever and allow the tools to cool.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:51"
+    }
+  ],
+  "video_length": 171
+}

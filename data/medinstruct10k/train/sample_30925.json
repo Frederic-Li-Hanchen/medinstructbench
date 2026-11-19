@@ -1,0 +1,35 @@
+{
+  "sample_id": 30925,
+  "video_id": "QQuyzOlG3Bk",
+  "question": "how to perform vibration testing on the fingers using a tuning fork?",
+  "segment_start": "17:44",
+  "segment_end": "19:28",
+  "steps_list": [
+    {
+      "step_caption": "Strike the tuning fork and place it on the patient's sternum to confirm they can feel the vibration.",
+      "step_caption_start": "17:44",
+      "step_caption_end": "18:24"
+    },
+    {
+      "step_caption": "Strike the tuning fork again and apply it to the patient's finger.",
+      "step_caption_start": "18:24",
+      "step_caption_end": "18:31"
+    },
+    {
+      "step_caption": "Support the patient's hand and the tuning fork with one hand.",
+      "step_caption_start": "18:31",
+      "step_caption_end": "18:40"
+    },
+    {
+      "step_caption": "Instruct the patient to close their eyes and signal when the vibration stops, then stop it manually.",
+      "step_caption_start": "18:40",
+      "step_caption_end": "18:57"
+    },
+    {
+      "step_caption": "Demonstrate alternative ways to hold the tuning fork and explain the rationale for manually stopping the vibration.",
+      "step_caption_start": "18:57",
+      "step_caption_end": "19:28"
+    }
+  ],
+  "video_length": 1626
+}

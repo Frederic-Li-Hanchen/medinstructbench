@@ -1,0 +1,25 @@
+{
+  "sample_id": 24329,
+  "video_id": "d-kwJADWkFM",
+  "question": "how to check if a foley catheter kit is new?",
+  "segment_start": "01:46",
+  "segment_end": "02:08",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Check if the Foley catheter kit is new and unopened.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Open the catheter kit.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:08"
+    }
+  ],
+  "video_length": 868
+}

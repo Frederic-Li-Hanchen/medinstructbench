@@ -1,0 +1,30 @@
+{
+  "sample_id": 24373,
+  "video_id": "P58QkN4nzkE",
+  "question": "how to perform hand hygiene and don medical gloves?",
+  "segment_start": "00:27",
+  "segment_end": "01:23",
+  "steps_list": [
+    {
+      "step_caption": "Cover the patient's chest with a blanket and proceed to the sink.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Wash your hands thoroughly.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Dry your hands using a paper towel.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Don medical gloves.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:23"
+    }
+  ],
+  "video_length": 619
+}

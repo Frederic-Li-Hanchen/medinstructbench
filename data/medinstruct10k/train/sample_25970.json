@@ -1,0 +1,40 @@
+{
+  "sample_id": 25970,
+  "video_id": "EDXAkr5haA0",
+  "question": "how to change a high crutch?",
+  "segment_start": "01:38",
+  "segment_end": "02:22",
+  "steps_list": [
+    {
+      "step_caption": "Twist the wing nut and remove it from the crutch.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Take out the bolt from the crutch.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Move the handle to adjust the height.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Put the bolt back into the appropriate hole.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Reattach the wing nut until it is firm and tight.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Test the crutch to ensure it is properly fitted.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:22"
+    }
+  ],
+  "video_length": 142
+}

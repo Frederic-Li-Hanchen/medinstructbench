@@ -1,0 +1,25 @@
+{
+  "sample_id": 11851,
+  "video_id": "0N8sY8I7Uwo",
+  "question": "how to do synchronized cardioversion after defibrillation?",
+  "segment_start": "04:44",
+  "segment_end": "04:54",
+  "steps_list": [
+    {
+      "step_caption": "Press the 'sync' button to turn on the synchronized cardioversion.",
+      "step_caption_start": "04:44",
+      "step_caption_end": "04:49"
+    },
+    {
+      "step_caption": "Use the up and down arrows to adjust the energy level.",
+      "step_caption_start": "04:49",
+      "step_caption_end": "04:52"
+    },
+    {
+      "step_caption": "Press the 'charge' button to charge the defibrillator.",
+      "step_caption_start": "04:52",
+      "step_caption_end": "04:54"
+    }
+  ],
+  "video_length": 483
+}

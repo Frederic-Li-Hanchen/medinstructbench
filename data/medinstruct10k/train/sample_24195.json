@@ -1,0 +1,40 @@
+{
+  "sample_id": 24195,
+  "video_id": "nAFQDMBnDs4",
+  "question": "how to prepare a Foley catheter for insertion",
+  "segment_start": "02:48",
+  "segment_end": "05:10",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Open the Foley catheter kit.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Put on sterile gloves.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:43"
+    },
+    {
+      "step_caption": "Remove the Foley catheter from its plastic sleeve, attach the syringe, and test the balloon.",
+      "step_caption_start": "03:43",
+      "step_caption_end": "04:15"
+    },
+    {
+      "step_caption": "Place the sterile drapes under and over the patient.",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:42"
+    },
+    {
+      "step_caption": "Apply lubrication and position the kit box between the patient's legs.",
+      "step_caption_start": "04:42",
+      "step_caption_end": "05:10"
+    }
+  ],
+  "video_length": 570
+}

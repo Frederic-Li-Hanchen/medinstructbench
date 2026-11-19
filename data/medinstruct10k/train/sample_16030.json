@@ -1,0 +1,25 @@
+{
+  "sample_id": 16030,
+  "video_id": "XqI3VnCODys",
+  "question": "how to locate the C7 vertebra during cervical flexion while seated?",
+  "segment_start": "00:16",
+  "segment_end": "01:02",
+  "steps_list": [
+    {
+      "step_caption": "Ask the patient to sit facing away from the examiner.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Position the patient properly on the examination table.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Instruct the patient to flex their neck to locate the C7 vertebra.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:02"
+    }
+  ],
+  "video_length": 305
+}

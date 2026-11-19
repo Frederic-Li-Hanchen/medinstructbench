@@ -1,0 +1,22 @@
+{
+  "sample_id": 2204,
+  "question": "How to properly fit shoes to prevent blisters?",
+  "video_id": "HCfS1qQVSb4",
+  "segment_start": "02:53",
+  "segment_end": "03:41",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Fit your shoes while standing, at the end of the day when your feet are already swollen.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:16"
+    },
+    {
+      "step_caption": "Measure the length and width of your foot at home using the fitting guide.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:41"
+    }
+  ],
+  "video_length": 588
+}

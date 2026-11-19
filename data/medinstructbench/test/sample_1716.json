@@ -1,0 +1,22 @@
+{
+  "sample_id": 1716,
+  "question": "How should you do shoulder external rotation exercise with a band?",
+  "video_id": "E_FQEVq3mgQ",
+  "segment_start": "02:38",
+  "segment_end": "02:50",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Sit tall on a chair holding the band with elbows bent at your sides and hands pointing up.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Rotate both forearms outward against the band, squeezing the shoulder blades together, then return slowly and repeat.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:50"
+    }
+  ],
+  "video_length": 420
+}

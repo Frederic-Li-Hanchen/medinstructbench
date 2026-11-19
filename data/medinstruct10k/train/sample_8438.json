@@ -1,0 +1,25 @@
+{
+  "sample_id": 8438,
+  "video_id": "yvgbxMydcPA",
+  "question": "how to insert the contact lens?",
+  "segment_start": "01:34",
+  "segment_end": "02:51",
+  "steps_list": [
+    {
+      "step_caption": "Insert the contact lens using method 1 by looking up slightly, pulling the lower lid down, gently placing the lens underneath the colored part of the eye, and slowly blinking.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Insert the contact lens using method 2 by holding the upper eyelashes, pulling the lower lid down, placing the lens on the white of the eye while looking towards the nose, and closing the eye.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Remove and clean the contact lens if there is slight eye irritation, and consult an eye care practitioner if the irritation continues after cleaning.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:51"
+    }
+  ],
+  "video_length": 484
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 44194,
+  "video_id": "tUsZ-_Cssdc",
+  "question": "how to apply and finish a forearm plaster splint",
+  "segment_start": "07:08",
+  "segment_end": "08:15",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the plaster splint",
+      "step_caption_start": "07:08",
+      "step_caption_end": "07:27"
+    },
+    {
+      "step_caption": "Shape the plaster",
+      "step_caption_start": "07:27",
+      "step_caption_end": "07:44"
+    },
+    {
+      "step_caption": "Fold the padding back",
+      "step_caption_start": "07:44",
+      "step_caption_end": "08:01"
+    },
+    {
+      "step_caption": "Fold the padding over the edge of the plaster",
+      "step_caption_start": "08:01",
+      "step_caption_end": "08:15"
+    }
+  ],
+  "video_length": 655
+}

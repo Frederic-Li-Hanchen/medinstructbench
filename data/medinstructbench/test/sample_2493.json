@@ -1,0 +1,37 @@
+{
+  "sample_id": 2493,
+  "question": "How to fix a stiff neck by rotating the neck with a towel?",
+  "video_id": "loKq72a-QCs",
+  "segment_start": "08:48",
+  "segment_end": "10:17",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the towel behind the neck just under the ears, holding its edges at an angle.",
+      "step_caption_start": "08:48",
+      "step_caption_end": "09:02"
+    },
+    {
+      "step_caption": "Drop the end of the towel down on the left side.",
+      "step_caption_start": "09:02",
+      "step_caption_end": "09:06"
+    },
+    {
+      "step_caption": "Grab the towel end on the right side and pull it down.",
+      "step_caption_start": "09:06",
+      "step_caption_end": "09:09"
+    },
+    {
+      "step_caption": "Pull the lower towel end outward rather than across the throat.",
+      "step_caption_start": "09:09",
+      "step_caption_end": "09:16"
+    },
+    {
+      "step_caption": "Pull the towel around while rotating the head to the left, keeping the opposite shoulder still.",
+      "step_caption_start": "09:16",
+      "step_caption_end": "10:17"
+    }
+  ],
+  "video_length": 722
+}

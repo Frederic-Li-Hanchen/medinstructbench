@@ -1,0 +1,27 @@
+{
+  "sample_id": 2491,
+  "question": "How to fix a stiff neck by side bending the neck?",
+  "video_id": "loKq72a-QCs",
+  "segment_start": "04:11",
+  "segment_end": "04:45",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Sit upright with good posture.",
+      "step_caption_start": "04:11",
+      "step_caption_end": "04:18"
+    },
+    {
+      "step_caption": "Bend your neck sideways, tilting the ear toward the right shoulder.",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:26"
+    },
+    {
+      "step_caption": "Side bend the neck toward the left, and work on the stiffer direction when you have pain.",
+      "step_caption_start": "04:26",
+      "step_caption_end": "04:45"
+    }
+  ],
+  "video_length": 722
+}

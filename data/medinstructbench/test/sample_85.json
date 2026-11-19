@@ -1,0 +1,37 @@
+{
+  "sample_id": 85,
+  "question": "How to treat cervical disc herniations while lying on your stomach?",
+  "video_id": "0SLairHEutE",
+  "segment_start": "09:23",
+  "segment_end": "10:11",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit up from a lying position on the table.",
+      "step_caption_start": "09:23",
+      "step_caption_end": "09:24"
+    },
+    {
+      "step_caption": "Remove the towel from under your back and get ready to move into the prone position.",
+      "step_caption_start": "09:24",
+      "step_caption_end": "09:31"
+    },
+    {
+      "step_caption": "Lie prone on the table and prop yourself up on your elbows in the watching-TV position.",
+      "step_caption_start": "09:31",
+      "step_caption_end": "09:39"
+    },
+    {
+      "step_caption": "Extend the neck by tilting the head back while propped on your elbows.",
+      "step_caption_start": "09:39",
+      "step_caption_end": "09:42"
+    },
+    {
+      "step_caption": "Place your thumbs under your chin and push the head back into extension.",
+      "step_caption_start": "09:42",
+      "step_caption_end": "10:11"
+    }
+  ],
+  "video_length": 716
+}

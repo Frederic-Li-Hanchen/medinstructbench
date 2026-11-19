@@ -1,0 +1,30 @@
+{
+  "sample_id": 7325,
+  "video_id": "5mcFvMWGB6A",
+  "question": "how to use disclosing tablets to identify and remove dental plaque",
+  "segment_start": "00:59",
+  "segment_end": "01:31",
+  "steps_list": [
+    {
+      "step_caption": "Brush and floss your teeth.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Chew a disclosing tablet, swish it around your mouth, and rinse with water.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Check your teeth with a dental mirror for red signs.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Brush and floss the missed areas.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:31"
+    }
+  ],
+  "video_length": 92
+}

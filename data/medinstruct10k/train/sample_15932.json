@@ -1,0 +1,25 @@
+{
+  "sample_id": 15932,
+  "video_id": "WOTmka9l_II",
+  "question": "how to check for elbow flexion?",
+  "segment_start": "00:12",
+  "segment_end": "00:31",
+  "steps_list": [
+    {
+      "step_caption": "Have the patient lie in a supine position on the bed.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Take a small towel and roll it up.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Place the rolled towel underneath the patient's distal humerus.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:31"
+    }
+  ],
+  "video_length": 101
+}

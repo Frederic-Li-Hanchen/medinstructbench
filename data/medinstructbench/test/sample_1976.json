@@ -1,0 +1,22 @@
+{
+  "sample_id": 1976,
+  "question": "How can I do wide grips to train scapular retractors?",
+  "video_id": "7YF9ospCYlk",
+  "segment_start": "01:23",
+  "segment_end": "02:25",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Grip the bar wider than shoulder width.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Perform seated wide-grip cable rows, retracting the shoulder blades and stopping where the scapulae stop.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "02:25"
+    }
+  ],
+  "video_length": 385
+}

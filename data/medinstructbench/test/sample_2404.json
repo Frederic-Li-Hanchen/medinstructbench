@@ -1,0 +1,22 @@
+{
+  "sample_id": 2404,
+  "question": "How to use burn-free burn gel?",
+  "video_id": "-2u9hOvt1GY",
+  "segment_start": "01:45",
+  "segment_end": "02:17",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Wrap the burn gel dressing on the arm with gauze.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Seek medical attention from a doctor right away.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:17"
+    }
+  ],
+  "video_length": 220
+}

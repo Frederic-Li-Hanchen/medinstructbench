@@ -1,0 +1,30 @@
+{
+  "sample_id": 62017,
+  "video_id": "evD9cklswwc",
+  "question": "how to clean up after dressing a wound?",
+  "segment_start": "07:06",
+  "segment_end": "10:14",
+  "steps_list": [
+    {
+      "step_caption": "Apply the wound dressing",
+      "step_caption_start": "07:06",
+      "step_caption_end": "08:12"
+    },
+    {
+      "step_caption": "Dispose of the equipment",
+      "step_caption_start": "08:12",
+      "step_caption_end": "08:56"
+    },
+    {
+      "step_caption": "Clean down the working surface",
+      "step_caption_start": "08:56",
+      "step_caption_end": "09:35"
+    },
+    {
+      "step_caption": "Wash your hands",
+      "step_caption_start": "09:35",
+      "step_caption_end": "10:14"
+    }
+  ],
+  "video_length": 625
+}

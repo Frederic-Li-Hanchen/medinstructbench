@@ -1,0 +1,20 @@
+{
+  "sample_id": 14520,
+  "video_id": "XGRzcpMSGKU",
+  "question": "how to perform CPR on an adult",
+  "segment_start": "00:32",
+  "segment_end": "00:41",
+  "steps_list": [
+    {
+      "step_caption": "Look for breathing for 5 to 10 seconds.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Prepare to perform CPR.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:41"
+    }
+  ],
+  "video_length": 148
+}

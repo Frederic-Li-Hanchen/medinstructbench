@@ -1,0 +1,30 @@
+{
+  "sample_id": 57006,
+  "video_id": "biry3EakGMg",
+  "question": "how to sync the watch with the fitbit?",
+  "segment_start": "01:08",
+  "segment_end": "02:07",
+  "steps_list": [
+    {
+      "step_caption": "Navigate back to the main menu.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Turn on bluetooth.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Wait for it to sync up with fitbit.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Check the time on fitbit.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:07"
+    }
+  ],
+  "video_length": 139
+}

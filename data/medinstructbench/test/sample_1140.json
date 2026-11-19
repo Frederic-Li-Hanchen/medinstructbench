@@ -1,0 +1,52 @@
+{
+  "sample_id": 1140,
+  "question": "How can I do bed back builder exercise to correct my whole back posture?",
+  "video_id": "50z5I2yGnkU",
+  "segment_start": "00:51",
+  "segment_end": "03:07",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie prone on the bed and slide forward until your shoulders and head are off the edge.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Retract the neck by pressing two fingers on the chin, and hold it throughout the exercise.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Place overlapped hands on the lower back and lift the elbows toward the ceiling, holding for about 5 seconds.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Straighten the arms at about 45 degrees from the sides and lift the fists toward the ceiling, holding for 5 seconds.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Extend the arms 90 degrees out to the sides with thumbs up and lift them toward the ceiling, holding for 5 seconds.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Reach the arms forward at about 45 degrees and lift them toward the ceiling, holding for 5 seconds.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Place the hands behind the head, raise the elbows, and lift the head and chest off the bed, holding for 5 seconds.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Perform the arm positions in reverse order back to the start, slowly, for three to five complete cycles.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "03:07"
+    }
+  ],
+  "video_length": 795
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 16098,
+  "video_id": "D5uywZB79HY",
+  "question": "how to measure shoulder internal rotation using a goniometer?",
+  "segment_start": "02:58",
+  "segment_end": "03:57",
+  "steps_list": [
+    {
+      "step_caption": "Position the seated subject with the humerus adducted against the trunk, elbow at 90 degrees, and forearm in mid-position.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:22"
+    },
+    {
+      "step_caption": "Place the axis of the goniometer on the olecranon process with both bars parallel to the forearm.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:32"
+    },
+    {
+      "step_caption": "Swing the forearm toward the body horizontally while maintaining humerus adduction to measure the internal rotation.",
+      "step_caption_start": "03:32",
+      "step_caption_end": "03:47"
+    },
+    {
+      "step_caption": "Set up the alternate measuring position by having the subject seated with the humerus abducted to 90 degrees.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "03:57"
+    }
+  ],
+  "video_length": 463
+}

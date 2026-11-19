@@ -1,0 +1,30 @@
+{
+  "sample_id": 4754,
+  "video_id": "kX8HyjZsq_o",
+  "question": "how to use a nasal rinse?",
+  "segment_start": "01:07",
+  "segment_end": "02:21",
+  "steps_list": [
+    {
+      "step_caption": "Bend forward over the sink and place the tip of the neti pot against your nasal passage, allowing the solution to gently flow into one nostril and out the opposite one.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Gently blow your nose, sniff in any leftover solution, and blow again while tilting your head to the opposite side to improve drainage.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Repeat the rinsing and blowing process for your other nasal passage.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Empty any remaining solution from the neti pot.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:21"
+    }
+  ],
+  "video_length": 165
+}

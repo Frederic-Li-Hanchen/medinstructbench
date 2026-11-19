@@ -1,0 +1,35 @@
+{
+  "sample_id": 14573,
+  "video_id": "QWeHy7W669A",
+  "question": "how to do a urine sample collection?",
+  "segment_start": "02:31",
+  "segment_end": "03:31",
+  "steps_list": [
+    {
+      "step_caption": "Aspirate urine from the catheter port using a syringe.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:49"
+    },
+    {
+      "step_caption": "Empty the collected urine from the syringe into a sterile specimen container.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Secure the container lid and activate the syringe safety mechanism.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Unclamp the catheter drainage tubing.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Re-cover the patient and dispose of the syringe in a sharps container.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:31"
+    }
+  ],
+  "video_length": 303
+}

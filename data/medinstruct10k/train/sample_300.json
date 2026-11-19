@@ -1,0 +1,25 @@
+{
+  "sample_id": 300,
+  "video_id": "NdGQiU8QRug",
+  "question": "how to use a Detecto eye-level physician scale?",
+  "segment_start": "01:42",
+  "segment_end": "02:32",
+  "steps_list": [
+    {
+      "step_caption": "Slide the larger poise on the bottom to the approximate target weight, then slide the smaller poise on the top until the weigh beam balances.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Extend the height rod on the front of the column up and the spoon out to the top of the patient's head, and then read the measurement.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Use the rear wheels to easily tilt and transport the scale.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:32"
+    }
+  ],
+  "video_length": 185
+}

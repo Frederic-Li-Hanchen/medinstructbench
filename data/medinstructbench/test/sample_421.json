@@ -1,0 +1,37 @@
+{
+  "sample_id": 421,
+  "question": "How to use towel to improve knee stretch for arthritic knee pain?",
+  "video_id": "nSZkzh4BaxU",
+  "segment_start": "02:10",
+  "segment_end": "02:52",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Roll up a small hand towel.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Bend the knee back into the flexed position.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Place the rolled towel behind the knee.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Pull the lower leg back toward you over the rolled towel.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Turn the foot inward and hold the stretch for 10 seconds, then relax and repeat, stopping if it causes discomfort.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:52"
+    }
+  ],
+  "video_length": 265
+}

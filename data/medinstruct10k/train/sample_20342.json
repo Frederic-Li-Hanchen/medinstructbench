@@ -1,0 +1,20 @@
+{
+  "sample_id": 20342,
+  "video_id": "Vb09dCzktPI",
+  "question": "how to check for a carotid pulse",
+  "segment_start": "06:22",
+  "segment_end": "06:50",
+  "steps_list": [
+    {
+      "step_caption": "Place your index and middle fingers on the side of the neck to locate the carotid artery.",
+      "step_caption_start": "06:22",
+      "step_caption_end": "06:40"
+    },
+    {
+      "step_caption": "Feel for the pulse for no more than ten seconds.",
+      "step_caption_start": "06:40",
+      "step_caption_end": "06:50"
+    }
+  ],
+  "video_length": 1032
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 68632,
+  "video_id": "1FPlptjGiSk",
+  "question": "how to apply stretch tape to the shoulder for pain relief?",
+  "segment_start": "00:57",
+  "segment_end": "04:03",
+  "steps_list": [
+    {
+      "step_caption": "Apply a full strip of tape with a 25% stretch to the back of the shoulder.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Cut a strip of tape in half, round the corners, and apply one half horizontally with an 80% stretch over the point of pain.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Apply the second half strip of tape vertically with an 80% stretch over the first half strip and rub to activate the adhesive.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "04:03"
+    }
+  ],
+  "video_length": 273
+}

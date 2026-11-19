@@ -1,0 +1,30 @@
+{
+  "sample_id": 24284,
+  "video_id": "OXYnFacqtXQ",
+  "question": "how to attach the catheter to the skin?",
+  "segment_start": "02:31",
+  "segment_end": "03:49",
+  "steps_list": [
+    {
+      "step_caption": "Open the catheter package without touching the inside.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Pinch the skin and insert the catheter at an angle.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Place the needle in the sharps container while holding the catheter.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Apply the clear dressing to secure the catheter.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:49"
+    }
+  ],
+  "video_length": 292
+}

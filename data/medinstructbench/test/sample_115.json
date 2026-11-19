@@ -1,0 +1,62 @@
+{
+  "sample_id": 115,
+  "question": "How do you apply a pressure bandage to stop bleeding?",
+  "video_id": "1vnjCOq4rGQ",
+  "segment_start": "00:10",
+  "segment_end": "02:27",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Take body substance isolation precautions by ensuring you have gloves on.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:16"
+    },
+    {
+      "step_caption": "Cover the wound with 4x4 gauze pads and apply direct pinpoint pressure over the bleeding.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Begin the pressure dressing by placing additional gauze and a roller bandage over the pads.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Apply an anchor wrap to keep the bandage from slipping.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Wrap the roller gauze distal to proximal and back while keeping direct pressure over the dressing.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Bring the bandage around and cross it over the wound site to apply direct pressure, repeating the passes.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Finish wrapping, covering the site with plenty of roller gauze and keeping the distal side loose.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Secure the bandage end by taping, tying or tucking it.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Check the distal radial pulse.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Check capillary refill in the fingers.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:27"
+    }
+  ],
+  "video_length": 156
+}

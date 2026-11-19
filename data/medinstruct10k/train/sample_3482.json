@@ -1,0 +1,25 @@
+{
+  "sample_id": 3482,
+  "video_id": "5LXEnCX7nvk",
+  "question": "how to use cayenne pepper to stop bleeding from a wound",
+  "segment_start": "00:41",
+  "segment_end": "01:02",
+  "steps_list": [
+    {
+      "step_caption": "Obtain a bottle of cayenne pepper.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Open the lid of the cayenne pepper bottle.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Pour the cayenne pepper directly onto the bleeding wound.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:02"
+    }
+  ],
+  "video_length": 133
+}

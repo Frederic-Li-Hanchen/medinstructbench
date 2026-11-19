@@ -1,0 +1,30 @@
+{
+  "sample_id": 70323,
+  "video_id": "tAJLrle7VG8",
+  "question": "how to make an ice pack using rubbing alcohol and water?",
+  "segment_start": "00:50",
+  "segment_end": "02:34",
+  "steps_list": [
+    {
+      "step_caption": "Add rubbing alcohol to a bag of ice",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Fill the bag with water",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Label the bag",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Check the flexibility of the ice pack",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:34"
+    }
+  ],
+  "video_length": 177
+}

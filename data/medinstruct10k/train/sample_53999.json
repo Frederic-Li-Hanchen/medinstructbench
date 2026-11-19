@@ -1,0 +1,40 @@
+{
+  "sample_id": 53999,
+  "video_id": "xhs85-eAh4w",
+  "question": "how to apply a tourniquet?",
+  "segment_start": "02:49",
+  "segment_end": "06:03",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the tourniquet tightly around the limb to stop blood flow",
+      "step_caption_start": "02:49",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Secure the tourniquet by tucking the tail under the final wrap",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "Ensure the tourniquet is applied as flat as possible",
+      "step_caption_start": "03:41",
+      "step_caption_end": "04:17"
+    },
+    {
+      "step_caption": "Identify the bleeding source and place the tourniquet between the wound and the body",
+      "step_caption_start": "04:17",
+      "step_caption_end": "04:57"
+    },
+    {
+      "step_caption": "Pack the wound with gauze and apply the tourniquet as a pressure dressing",
+      "step_caption_start": "04:57",
+      "step_caption_end": "05:27"
+    },
+    {
+      "step_caption": "Complete the tourniquet application band and wrap it around the patient's wrist",
+      "step_caption_start": "05:27",
+      "step_caption_end": "06:03"
+    }
+  ],
+  "video_length": 372
+}

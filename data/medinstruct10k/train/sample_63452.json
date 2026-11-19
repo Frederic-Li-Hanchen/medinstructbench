@@ -1,0 +1,35 @@
+{
+  "sample_id": 63452,
+  "video_id": "hjZ6fm_gqSI",
+  "question": "how to identify and connect MIC-KEY gastrostomy feeding tube components?",
+  "segment_start": "01:14",
+  "segment_end": "05:02",
+  "steps_list": [
+    {
+      "step_caption": "Identify the MIC-KEY button",
+      "step_caption_start": "01:14",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Identify the parts of the MIC-KEY button",
+      "step_caption_start": "02:27",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Identify the continuous feeding extension set and bolus feeding extension set",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Vent the stomach using the bolus extension set",
+      "step_caption_start": "03:44",
+      "step_caption_end": "04:16"
+    },
+    {
+      "step_caption": "Connect the continuous feeding extension set to the MIC-KEY button",
+      "step_caption_start": "04:16",
+      "step_caption_end": "05:02"
+    }
+  ],
+  "video_length": 895
+}

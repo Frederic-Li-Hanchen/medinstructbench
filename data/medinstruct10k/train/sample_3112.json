@@ -1,0 +1,20 @@
+{
+  "sample_id": 3112,
+  "video_id": "HnqiB0I1NwQ",
+  "question": "how to perform a digital rectal examination",
+  "segment_start": "02:50",
+  "segment_end": "03:09",
+  "steps_list": [
+    {
+      "step_caption": "Check the health of the sphincter.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Perform a 360 degree sweep of the area.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:09"
+    }
+  ],
+  "video_length": 254
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 24447,
+  "video_id": "zUG_cQY8rdw",
+  "question": "how to check the inflation of a foley catheter balloon",
+  "segment_start": "03:51",
+  "segment_end": "04:48",
+  "steps_list": [
+    {
+      "step_caption": "Move the sterile field kit to a convenient location",
+      "step_caption_start": "03:51",
+      "step_caption_end": "04:06"
+    },
+    {
+      "step_caption": "Take the top off the tray and set it aside",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:15"
+    },
+    {
+      "step_caption": "Take the catheter out of the tray",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:23"
+    },
+    {
+      "step_caption": "Attach the syringe to the inflation port on the catheter",
+      "step_caption_start": "04:23",
+      "step_caption_end": "04:34"
+    },
+    {
+      "step_caption": "Push the syringe to inflate the balloon and check for leaks",
+      "step_caption_start": "04:34",
+      "step_caption_end": "04:48"
+    }
+  ],
+  "video_length": 790
+}

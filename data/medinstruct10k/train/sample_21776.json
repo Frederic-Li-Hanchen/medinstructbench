@@ -1,0 +1,35 @@
+{
+  "sample_id": 21776,
+  "video_id": "ftQ6Objq14E",
+  "question": "how to prepare yourself before using an insulin pen?",
+  "segment_start": "00:05",
+  "segment_end": "00:33",
+  "steps_list": [
+    {
+      "step_caption": "Gather your supplies.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:12"
+    },
+    {
+      "step_caption": "Wash your hands.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:20"
+    },
+    {
+      "step_caption": "Remove the cap of the insulin pen.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Wipe the tip of the insulin pen with an alcohol swab.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Open up the needle.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:33"
+    }
+  ],
+  "video_length": 121
+}

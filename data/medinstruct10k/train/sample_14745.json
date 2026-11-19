@@ -1,0 +1,40 @@
+{
+  "sample_id": 14745,
+  "video_id": "gGMJyas-8_M",
+  "question": "how to process and package a stool specimen for laboratory testing?",
+  "segment_start": "00:28",
+  "segment_end": "01:05",
+  "steps_list": [
+    {
+      "step_caption": "Ask the patient to close the specimen container tightly and place it at the specified place.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Wear gloves.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Check the stool for color, blood, or for any other abnormality.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Place the specimen inside the biohazard bag and zip-lock or seal it.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Place the test request form inside the side pocket of the biohazard bag.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Remove gloves and wash your hands.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:05"
+    }
+  ],
+  "video_length": 66
+}

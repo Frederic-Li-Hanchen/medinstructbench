@@ -1,0 +1,40 @@
+{
+  "sample_id": 14669,
+  "video_id": "LRGSDAwcvVU",
+  "question": "how to collect urine from a catheter?",
+  "segment_start": "01:51",
+  "segment_end": "03:03",
+  "steps_list": [
+    {
+      "step_caption": "Label the specimen container with the date, time, and patient's information.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Put on a pair of clean gloves.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Pull back the patient's blanket to expose the catheter tubing.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Check if there is any urine in the tubing of the catheter.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Clamp the catheter tubing if there is no urine present.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Prepare an alcohol swab.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:03"
+    }
+  ],
+  "video_length": 374
+}

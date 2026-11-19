@@ -1,0 +1,25 @@
+{
+  "sample_id": 48255,
+  "video_id": "A5TLBEzulcE",
+  "question": "how to clean the g-tube?",
+  "segment_start": "03:25",
+  "segment_end": "04:07",
+  "steps_list": [
+    {
+      "step_caption": "Clean underneath the G-tube with a cotton swab.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Rinse the area using a cotton swab dipped in plain water.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:42"
+    },
+    {
+      "step_caption": "Dry the area with a dry cotton swab.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "04:07"
+    }
+  ],
+  "video_length": 834
+}

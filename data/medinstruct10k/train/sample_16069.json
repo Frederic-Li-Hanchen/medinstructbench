@@ -1,0 +1,25 @@
+{
+  "sample_id": 16069,
+  "video_id": "ODWCaJghiF8",
+  "question": "how to measure finger joint range of motion using a goniometer",
+  "segment_start": "05:01",
+  "segment_end": "05:30",
+  "steps_list": [
+    {
+      "step_caption": "Ask the patient to cup their hand and explain the movement.",
+      "step_caption_start": "05:01",
+      "step_caption_end": "05:16"
+    },
+    {
+      "step_caption": "Align the goniometer on the finger.",
+      "step_caption_start": "05:16",
+      "step_caption_end": "05:27"
+    },
+    {
+      "step_caption": "Measure the angle as the patient bends their finger.",
+      "step_caption_start": "05:27",
+      "step_caption_end": "05:30"
+    }
+  ],
+  "video_length": 429
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 46422,
+  "video_id": "RyAcLZtQVuc",
+  "question": "how to make a DIY rice heating pad",
+  "segment_start": "08:47",
+  "segment_end": "11:40",
+  "steps_list": [
+    {
+      "step_caption": "Fill a cloth bag halfway with rice.",
+      "step_caption_start": "08:47",
+      "step_caption_end": "09:14"
+    },
+    {
+      "step_caption": "Sew the top of the bag closed.",
+      "step_caption_start": "09:14",
+      "step_caption_end": "10:00"
+    },
+    {
+      "step_caption": "Sew two edges of a liner fabric.",
+      "step_caption_start": "10:00",
+      "step_caption_end": "10:35"
+    },
+    {
+      "step_caption": "Place the rice bag into the liner.",
+      "step_caption_start": "10:35",
+      "step_caption_end": "11:05"
+    },
+    {
+      "step_caption": "Fold the top edges of the liner inward and sew closed.",
+      "step_caption_start": "11:05",
+      "step_caption_end": "11:40"
+    }
+  ],
+  "video_length": 986
+}

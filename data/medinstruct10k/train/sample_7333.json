@@ -1,0 +1,25 @@
+{
+  "sample_id": 7333,
+  "video_id": "ShDQtpQL7JA",
+  "question": "how to examine the mouth after using a disclosing tablet",
+  "segment_start": "01:28",
+  "segment_end": "01:52",
+  "steps_list": [
+    {
+      "step_caption": "Inspect the lips to ensure they are not discolored.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Ask the patient to stick out their tongue to check for discoloration.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Retract the lips to expose the teeth and examine them for discoloration.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:52"
+    }
+  ],
+  "video_length": 162
+}

@@ -1,0 +1,37 @@
+{
+  "sample_id": 940,
+  "question": "How to detect melanoma?",
+  "video_id": "fDwigwLwd5A",
+  "segment_start": "02:13",
+  "segment_end": "04:00",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Check whether one half of the skin lesion is unlike the other (asymmetry).",
+      "step_caption_start": "02:13",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Check the lesion for an irregular border.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:27"
+    },
+    {
+      "step_caption": "Check the lesion for a mixture or change of colours.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:36"
+    },
+    {
+      "step_caption": "Check whether the lesion diameter is larger than 6 mm.",
+      "step_caption_start": "03:36",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Watch for changes in the shape, colour or size of a pigmented spot and have changing lesions checked.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "04:00"
+    }
+  ],
+  "video_length": 325
+}

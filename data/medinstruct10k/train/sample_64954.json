@@ -1,0 +1,35 @@
+{
+  "sample_id": 64954,
+  "video_id": "22w48BiVKHo",
+  "question": "how to tie a string around a tooth?",
+  "segment_start": "02:05",
+  "segment_end": "05:34",
+  "steps_list": [
+    {
+      "step_caption": "Place a string around the loose tooth.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "03:22"
+    },
+    {
+      "step_caption": "Use a gauze to dry up the tooth.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Tie the string around the tooth.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "04:21"
+    },
+    {
+      "step_caption": "Dry the tooth again.",
+      "step_caption_start": "04:21",
+      "step_caption_end": "04:42"
+    },
+    {
+      "step_caption": "Pull the string to remove the tooth.",
+      "step_caption_start": "04:42",
+      "step_caption_end": "05:34"
+    }
+  ],
+  "video_length": 340
+}

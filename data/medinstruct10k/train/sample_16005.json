@@ -1,0 +1,30 @@
+{
+  "sample_id": 16005,
+  "video_id": "rkluTQeC9o0",
+  "question": "how to measure the thumb metacarpal joint motion using a goniometer?",
+  "segment_start": "06:33",
+  "segment_end": "06:58",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient's forearm and hand flat on a firm surface.",
+      "step_caption_start": "06:33",
+      "step_caption_end": "06:43"
+    },
+    {
+      "step_caption": "Place the axis of the goniometer over the CMC joint at the base of the thumb metacarpal.",
+      "step_caption_start": "06:43",
+      "step_caption_end": "06:49"
+    },
+    {
+      "step_caption": "Align the stationary bar parallel to the radius.",
+      "step_caption_start": "06:49",
+      "step_caption_end": "06:52"
+    },
+    {
+      "step_caption": "Align the movable bar parallel to the thumb metacarpal.",
+      "step_caption_start": "06:52",
+      "step_caption_end": "06:58"
+    }
+  ],
+  "video_length": 506
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 3159,
+  "question": "How to check if you have tennis elbow or lateral epicondylitis using a chair?",
+  "video_id": "Mtd0U13cfx0",
+  "segment_start": "01:08",
+  "segment_end": "01:25",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Get a light chair that is not too heavy.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Grasp the top of the chair using your first three fingers.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Lift the chair with your elbow and wrist straight and check whether it reproduces your elbow pain.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:25"
+    }
+  ],
+  "video_length": 91
+}

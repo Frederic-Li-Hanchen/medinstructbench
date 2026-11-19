@@ -1,0 +1,30 @@
+{
+  "sample_id": 2792,
+  "video_id": "4aov64HrR5I",
+  "question": "how to apply an inflation cuff on the leg?",
+  "segment_start": "03:28",
+  "segment_end": "04:38",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the inflatable cuff securely around the leg and connect its tubing to the pressure device.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "04:08"
+    },
+    {
+      "step_caption": "Exsanguinate the leg by tightly wrapping an Esmarch bandage from the foot up to the cuff.",
+      "step_caption_start": "04:08",
+      "step_caption_end": "04:24"
+    },
+    {
+      "step_caption": "Inflate the inflation cuff using the pressure device.",
+      "step_caption_start": "04:24",
+      "step_caption_end": "04:30"
+    },
+    {
+      "step_caption": "Remove the Esmarch bandage from the leg.",
+      "step_caption_start": "04:30",
+      "step_caption_end": "04:38"
+    }
+  ],
+  "video_length": 576
+}

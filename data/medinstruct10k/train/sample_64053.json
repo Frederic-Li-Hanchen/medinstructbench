@@ -1,0 +1,20 @@
+{
+  "sample_id": 64053,
+  "video_id": "BZaW65udvHM",
+  "question": "how to treat an ankle or knee injury?",
+  "segment_start": "00:43",
+  "segment_end": "01:18",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the ankle or knee with an ace bandage",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Elevate the ankle or knee with a pillow",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:18"
+    }
+  ],
+  "video_length": 79
+}

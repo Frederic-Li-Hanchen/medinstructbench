@@ -1,0 +1,25 @@
+{
+  "sample_id": 58845,
+  "video_id": "kjMjOACvwhU",
+  "question": "how to use a nebulizer?",
+  "segment_start": "00:38",
+  "segment_end": "01:00",
+  "steps_list": [
+    {
+      "step_caption": "Plug the compressor machine into an electrical outlet.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Twist off the top of the nebulizer cup counter-clockwise.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Pour the recommended amount of medicine into the nebulizer cup.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:00"
+    }
+  ],
+  "video_length": 280
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 24388,
+  "video_id": "dcTvagIYcuA",
+  "question": "how to connect the pleural vac to the chest tube?",
+  "segment_start": "13:25",
+  "segment_end": "14:41",
+  "steps_list": [
+    {
+      "step_caption": "Connect the PleurX catheter to a traditional vacutainer.",
+      "step_caption_start": "13:25",
+      "step_caption_end": "13:34"
+    },
+    {
+      "step_caption": "Obtain the Pleur-evac system and examine its connecting tubing.",
+      "step_caption_start": "13:34",
+      "step_caption_end": "13:51"
+    },
+    {
+      "step_caption": "Insert the Christmas tree adapter into the end of the PleurX catheter.",
+      "step_caption_start": "13:51",
+      "step_caption_end": "14:06"
+    },
+    {
+      "step_caption": "Cut off the blue connector from the Pleur-evac tubing using a scalpel.",
+      "step_caption_start": "14:06",
+      "step_caption_end": "14:17"
+    },
+    {
+      "step_caption": "Push the modified Pleur-evac tubing tightly onto the Christmas tree adapter.",
+      "step_caption_start": "14:17",
+      "step_caption_end": "14:41"
+    }
+  ],
+  "video_length": 889
+}

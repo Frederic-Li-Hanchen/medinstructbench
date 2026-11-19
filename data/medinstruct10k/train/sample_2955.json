@@ -1,0 +1,25 @@
+{
+  "sample_id": 2955,
+  "video_id": "zHbRW42-PB0",
+  "question": "how to apply a tourniquet to an arm?",
+  "segment_start": "03:24",
+  "segment_end": "03:57",
+  "steps_list": [
+    {
+      "step_caption": "Put the tourniquet on the arm.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Pull the tourniquet strap tight.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Twist the rod to tighten the tourniquet further.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:57"
+    }
+  ],
+  "video_length": 331
+}

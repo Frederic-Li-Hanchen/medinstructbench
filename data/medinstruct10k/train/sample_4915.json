@@ -1,0 +1,25 @@
+{
+  "sample_id": 4915,
+  "video_id": "C8ttJYelD78",
+  "question": "how to manually administer a partial dose of sumatriptan from an injection cartridge using a cotton swab?",
+  "segment_start": "01:11",
+  "segment_end": "02:02",
+  "steps_list": [
+    {
+      "step_caption": "Peel the wrapper around the cartridge off.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Take the cartridge from the container.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Push in to your arm and give yourself half a dose using a cotton swab.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "02:02"
+    }
+  ],
+  "video_length": 204
+}

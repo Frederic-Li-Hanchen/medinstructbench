@@ -1,0 +1,25 @@
+{
+  "sample_id": 28857,
+  "video_id": "VRALDs2g4Oo",
+  "question": "how to remove a bug from an ear canal?",
+  "segment_start": "00:03",
+  "segment_end": "00:22",
+  "steps_list": [
+    {
+      "step_caption": "Examine the ear canal to locate the bug.",
+      "step_caption_start": "00:03",
+      "step_caption_end": "00:12"
+    },
+    {
+      "step_caption": "Use forceps to extract the bug or bug parts from the ear canal.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:16"
+    },
+    {
+      "step_caption": "Re-examine the ear to check for any remaining parts.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:22"
+    }
+  ],
+  "video_length": 172
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 2961,
+  "video_id": "FT1ZsyRxdck",
+  "question": "how to use a tourniquet?",
+  "segment_start": "03:33",
+  "segment_end": "05:05",
+  "steps_list": [
+    {
+      "step_caption": "Wrap a cloth or material around the injured limb",
+      "step_caption_start": "03:33",
+      "step_caption_end": "03:52"
+    },
+    {
+      "step_caption": "Place a rigid object over the wrap and tie a knot",
+      "step_caption_start": "03:52",
+      "step_caption_end": "03:59"
+    },
+    {
+      "step_caption": "Twist the rigid object to stop the bleeding",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:06"
+    },
+    {
+      "step_caption": "Secure the object with another knot and monitor the patient",
+      "step_caption_start": "04:06",
+      "step_caption_end": "05:05"
+    }
+  ],
+  "video_length": 469
+}

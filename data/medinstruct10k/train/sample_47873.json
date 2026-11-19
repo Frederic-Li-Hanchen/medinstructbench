@@ -1,0 +1,30 @@
+{
+  "sample_id": 47873,
+  "video_id": "3hZuPxzQXww",
+  "question": "how to measure the rotation of the lumbar spine?",
+  "segment_start": "08:57",
+  "segment_end": "10:09",
+  "steps_list": [
+    {
+      "step_caption": "instruct the patient to move to the starting position",
+      "step_caption_start": "08:57",
+      "step_caption_end": "09:07"
+    },
+    {
+      "step_caption": "reset the inclinometers to zero degrees",
+      "step_caption_start": "09:07",
+      "step_caption_end": "09:23"
+    },
+    {
+      "step_caption": "ask the patient to rotate her trunk to the other side",
+      "step_caption_start": "09:23",
+      "step_caption_end": "09:51"
+    },
+    {
+      "step_caption": "calculate the difference to find the rotation in the opposite direction",
+      "step_caption_start": "09:51",
+      "step_caption_end": "10:09"
+    }
+  ],
+  "video_length": 619
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 63232,
+  "video_id": "IVBZVQGD9GE",
+  "question": "how to check if the nebulizer is working properly?",
+  "segment_start": "05:05",
+  "segment_end": "06:37",
+  "steps_list": [
+    {
+      "step_caption": "Connect the main unit to an appropriate power source.",
+      "step_caption_start": "05:05",
+      "step_caption_end": "05:26"
+    },
+    {
+      "step_caption": "Turn on the power switch and verify that it glows green.",
+      "step_caption_start": "05:26",
+      "step_caption_end": "05:33"
+    },
+    {
+      "step_caption": "Check if the motor is running and air is exiting the air tube connector.",
+      "step_caption_start": "05:33",
+      "step_caption_end": "05:45"
+    },
+    {
+      "step_caption": "Attach the air tube and inspect it for any kinks or leaks.",
+      "step_caption_start": "05:45",
+      "step_caption_end": "05:55"
+    },
+    {
+      "step_caption": "Open the nebulization chamber to ensure the nozzle and nozzle cap are in good condition and unclogged.",
+      "step_caption_start": "05:55",
+      "step_caption_end": "06:15"
+    },
+    {
+      "step_caption": "Replace the nebulizer kit if clogging occurs and avoid blocking the air openings during operation.",
+      "step_caption_start": "06:15",
+      "step_caption_end": "06:37"
+    }
+  ],
+  "video_length": 400
+}

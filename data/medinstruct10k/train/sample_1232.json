@@ -1,0 +1,25 @@
+{
+  "sample_id": 1232,
+  "video_id": "ZL3m5ExD4Ww",
+  "question": "how to use a moist warm towel for neck and back pain relief",
+  "segment_start": "00:32",
+  "segment_end": "01:03",
+  "steps_list": [
+    {
+      "step_caption": "Moisten a hand towel with water.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Heat the towel in the microwave and let it cool.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Place the heated towel on the painful area.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:03"
+    }
+  ],
+  "video_length": 65
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 5984,
+  "video_id": "va8izPSz0S4",
+  "question": "how to identify lice eggs?",
+  "segment_start": "00:35",
+  "segment_end": "00:51",
+  "steps_list": [
+    {
+      "step_caption": "Remove the nit from the hair.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Tape it on a white piece of paper and examine it.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Check for a brownish color and a tear-drop shape.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:51"
+    }
+  ],
+  "video_length": 169
+}

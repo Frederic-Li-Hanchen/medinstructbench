@@ -1,0 +1,25 @@
+{
+  "sample_id": 11989,
+  "video_id": "0478QJoK4jA",
+  "question": "how to apply the shock to the patient?",
+  "segment_start": "01:46",
+  "segment_end": "01:56",
+  "steps_list": [
+    {
+      "step_caption": "Do not touch the patient while the AED is analyzing.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Stand clear of the patient when the AED advises a shock.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Press the flashing orange button to deliver the shock.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "01:56"
+    }
+  ],
+  "video_length": 144
+}

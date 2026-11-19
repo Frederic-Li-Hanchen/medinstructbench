@@ -1,0 +1,25 @@
+{
+  "sample_id": 27815,
+  "video_id": "cY5N8cks0Vw",
+  "question": "how to perform two rescuer cpr?",
+  "segment_start": "00:44",
+  "segment_end": "02:26",
+  "steps_list": [
+    {
+      "step_caption": "Start one-rescuer CPR while the second rescuer activates EMS.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Have the second rescuer take over compressions using the two-thumb or two-finger technique.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Change the compression-to-ventilation ratio to 15:2 when performing two-rescuer CPR.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:26"
+    }
+  ],
+  "video_length": 371
+}

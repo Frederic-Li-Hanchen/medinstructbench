@@ -1,0 +1,25 @@
+{
+  "sample_id": 60040,
+  "video_id": "Vxt9XusTq-Y",
+  "question": "how to use a nebulizer?",
+  "segment_start": "00:17",
+  "segment_end": "01:15",
+  "steps_list": [
+    {
+      "step_caption": "Examine the nebulizer cup for any dripping or leaks.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Verify that all nebulizer parts are tightly fastened together.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Monitor the child to ensure they remain alert and supervised.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "01:15"
+    }
+  ],
+  "video_length": 76
+}

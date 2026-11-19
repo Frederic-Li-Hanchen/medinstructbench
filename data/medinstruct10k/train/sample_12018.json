@@ -1,0 +1,20 @@
+{
+  "sample_id": 12018,
+  "video_id": "rOfZ_IUpvns",
+  "question": "how to use a defibrillator?",
+  "segment_start": "01:16",
+  "segment_end": "01:27",
+  "steps_list": [
+    {
+      "step_caption": "Clear the patient.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Discharge the paddles.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:27"
+    }
+  ],
+  "video_length": 99
+}

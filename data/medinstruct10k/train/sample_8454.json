@@ -1,0 +1,25 @@
+{
+  "sample_id": 8454,
+  "video_id": "Ri_Grm1n5eU",
+  "question": "how to tell if your contact lens is inside out or right way around?",
+  "segment_start": "00:08",
+  "segment_end": "01:10",
+  "steps_list": [
+    {
+      "step_caption": "Look at the edge of the lens to see if it's cup-shaped.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Flip the lens to see the inside out shape.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Hold the lens up to a light background to see if the edge flares out.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "01:10"
+    }
+  ],
+  "video_length": 79
+}

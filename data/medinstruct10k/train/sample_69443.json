@@ -1,0 +1,30 @@
+{
+  "sample_id": 69443,
+  "video_id": "ZJlhZkmJqwA",
+  "question": "how to remove a contact lens?",
+  "segment_start": "02:03",
+  "segment_end": "02:25",
+  "steps_list": [
+    {
+      "step_caption": "Look up.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Pull your lower eyelid down.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Slide the contact lens down and pinch it to remove it.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Dispose of the lens if disposable.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:25"
+    }
+  ],
+  "video_length": 254
+}

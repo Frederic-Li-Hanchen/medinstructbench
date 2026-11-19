@@ -1,0 +1,25 @@
+{
+  "sample_id": 3700,
+  "video_id": "PCs2blyDYjo",
+  "question": "how to move a contact lens to the side to clear an irritant?",
+  "segment_start": "00:27",
+  "segment_end": "00:56",
+  "steps_list": [
+    {
+      "step_caption": "Move the contact lens to the corner of the eye and look away.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Remove the contact lens and rinse it if the irritant remains.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Slide the contact lens to the corner of the eye, look away, and move it back.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "00:56"
+    }
+  ],
+  "video_length": 58
+}

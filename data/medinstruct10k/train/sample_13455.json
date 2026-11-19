@@ -1,0 +1,25 @@
+{
+  "sample_id": 13455,
+  "video_id": "KWZYO8frZ9g",
+  "question": "how to remove dental retainers",
+  "segment_start": "01:00",
+  "segment_end": "01:24",
+  "steps_list": [
+    {
+      "step_caption": "Use a piece of tissue to take out the top retainer.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Use a piece of tissue to take out the bottom retainer.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Fold the tissue over the retainers.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:24"
+    }
+  ],
+  "video_length": 690
+}

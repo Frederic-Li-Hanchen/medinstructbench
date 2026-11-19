@@ -1,0 +1,25 @@
+{
+  "sample_id": 17141,
+  "video_id": "hTzint_Yndg",
+  "question": "how to perform a recovery ride on a bicycle",
+  "segment_start": "03:10",
+  "segment_end": "03:27",
+  "steps_list": [
+    {
+      "step_caption": "Ride a flat route in a low gear.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Pedal easily with minimal pressure.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:20"
+    },
+    {
+      "step_caption": "Maintain a heart rate in zone 1.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:27"
+    }
+  ],
+  "video_length": 247
+}

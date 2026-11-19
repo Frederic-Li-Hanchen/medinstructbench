@@ -1,0 +1,25 @@
+{
+  "sample_id": 3157,
+  "video_id": "v8LtkK2KLtI",
+  "question": "how to store a seizure action plan and check the medication device",
+  "segment_start": "00:32",
+  "segment_end": "00:51",
+  "steps_list": [
+    {
+      "step_caption": "Review the seizure emergency plan.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Store the seizure emergency plan in an accessible location.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Confirm that the medication device is locked into place and displays the \"READY\" band.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:51"
+    }
+  ],
+  "video_length": 359
+}

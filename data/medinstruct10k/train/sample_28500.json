@@ -1,0 +1,20 @@
+{
+  "sample_id": 28500,
+  "video_id": "vllaT2_LDdk",
+  "question": "how to measure respiration rate",
+  "segment_start": "00:41",
+  "segment_end": "00:55",
+  "steps_list": [
+    {
+      "step_caption": "Place the patient's arm across the chest.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Count the respirations for 30 seconds.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:55"
+    }
+  ],
+  "video_length": 267
+}

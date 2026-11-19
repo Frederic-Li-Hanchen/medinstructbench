@@ -1,0 +1,27 @@
+{
+  "sample_id": 1625,
+  "question": "How to tie bandage across casualities anke?",
+  "video_id": "sJajuiCYF5s",
+  "segment_start": "02:13",
+  "segment_end": "02:35",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Slide the bandage under the natural hollow of the casualty's ankle without lifting the leg.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Secure the bandage around the ankle with a lark's foot.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Tie the bandage ends to the loop at the end of the walking pole.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:35"
+    }
+  ],
+  "video_length": 331
+}

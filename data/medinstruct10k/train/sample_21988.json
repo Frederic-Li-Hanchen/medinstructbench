@@ -1,0 +1,25 @@
+{
+  "sample_id": 21988,
+  "video_id": "yuu9PJ3sJAA",
+  "question": "How to prepare a syringe and vial for an insulin injection?",
+  "segment_start": "02:51",
+  "segment_end": "03:29",
+  "steps_list": [
+    {
+      "step_caption": "Check the dosage mark on the syringe and safely recap the needle.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Pull the plunger back to draw air into the syringe up to the prescribed dosage.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Clean the top of the insulin vial using an alcohol swab.",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:29"
+    }
+  ],
+  "video_length": 498
+}

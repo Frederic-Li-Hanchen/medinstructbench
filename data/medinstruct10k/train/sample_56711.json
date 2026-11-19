@@ -1,0 +1,30 @@
+{
+  "sample_id": 56711,
+  "video_id": "4wbvBVcZ8TU",
+  "question": "how to set up the crutches?",
+  "segment_start": "00:00",
+  "segment_end": "00:56",
+  "steps_list": [
+    {
+      "step_caption": "Pick up the crutches and place them under the arms.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:20"
+    },
+    {
+      "step_caption": "Position the base of the crutches six inches away from the sides of your feet.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Check for a two-finger gap between the crutch pad and the armpit on one side.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Check for a two-finger gap between the crutch pad and the armpit on the opposite side.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:56"
+    }
+  ],
+  "video_length": 208
+}

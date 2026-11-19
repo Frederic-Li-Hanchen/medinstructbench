@@ -1,0 +1,27 @@
+{
+  "sample_id": 2565,
+  "question": "How to bend over properly to avoid herniated discs and sciatica?",
+  "video_id": "BMBwiha6wOQ",
+  "segment_start": "10:16",
+  "segment_end": "10:43",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "When bending over, brace one hand on a nearby surface to support your upper body and take stress off your back.",
+      "step_caption_start": "10:16",
+      "step_caption_end": "10:28"
+    },
+    {
+      "step_caption": "Rest your elbows on your knees while bending to take stress off your back.",
+      "step_caption_start": "10:28",
+      "step_caption_end": "10:34"
+    },
+    {
+      "step_caption": "If you are flexible and strong enough, kneel down on your knees instead of bending at the waist.",
+      "step_caption_start": "10:34",
+      "step_caption_end": "10:43"
+    }
+  ],
+  "video_length": 702
+}

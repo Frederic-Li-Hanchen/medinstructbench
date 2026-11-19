@@ -1,0 +1,22 @@
+{
+  "sample_id": 459,
+  "question": "How to perform back pedals  exercise to recover from ACL reconstruction surgery?  ",
+  "video_id": "ZWu9MSC6WMw",
+  "segment_start": "01:53",
+  "segment_end": "02:08",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Back pedal by running backward across the field as a warm-up.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Follow the warm-up with light stretching of the quads, hamstrings, and calf muscles.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:08"
+    }
+  ],
+  "video_length": 782
+}

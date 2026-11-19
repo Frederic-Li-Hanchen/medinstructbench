@@ -1,0 +1,25 @@
+{
+  "sample_id": 8724,
+  "video_id": "YUz1HHkVvhk",
+  "question": "how to remove and clean contact lenses",
+  "segment_start": "05:52",
+  "segment_end": "07:18",
+  "steps_list": [
+    {
+      "step_caption": "Remove the contact lens from the eye",
+      "step_caption_start": "05:52",
+      "step_caption_end": "06:34"
+    },
+    {
+      "step_caption": "Clean the contact lens with solution",
+      "step_caption_start": "06:34",
+      "step_caption_end": "06:48"
+    },
+    {
+      "step_caption": "Store the contact lens in a container",
+      "step_caption_start": "06:48",
+      "step_caption_end": "07:18"
+    }
+  ],
+  "video_length": 441
+}

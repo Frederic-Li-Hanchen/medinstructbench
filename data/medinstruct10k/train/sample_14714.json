@@ -1,0 +1,25 @@
+{
+  "sample_id": 14714,
+  "video_id": "Liv0Lqam2-4",
+  "question": "how to collect urine using a sterile cup?",
+  "segment_start": "02:24",
+  "segment_end": "03:21",
+  "steps_list": [
+    {
+      "step_caption": "Open the sterile cup and place the lid face down",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Urinate a small amount into the toilet before collecting the urine mid-stream",
+      "step_caption_start": "02:39",
+      "step_caption_end": "03:09"
+    },
+    {
+      "step_caption": "Place the lid back on the cup and send it to the lab",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:21"
+    }
+  ],
+  "video_length": 200
+}

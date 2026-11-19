@@ -1,0 +1,25 @@
+{
+  "sample_id": 53979,
+  "video_id": "svrRIuLu5LA",
+  "question": "how to measure forearm supination range of motion with a goniometer?",
+  "segment_start": "02:14",
+  "segment_end": "02:40",
+  "steps_list": [
+    {
+      "step_caption": "Stabilize the arm on the anterior surface of the wrist.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Position the stationary arm.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Position the moving arm on the volar aspect of the wrist.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:40"
+    }
+  ],
+  "video_length": 159
+}

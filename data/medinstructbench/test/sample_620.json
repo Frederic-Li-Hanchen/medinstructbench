@@ -1,0 +1,52 @@
+{
+  "sample_id": 620,
+  "question": "How do i control severe bleeding with a tourniquet?",
+  "video_id": "BVij7f6Brgo",
+  "segment_start": "03:22",
+  "segment_end": "05:23",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Unfold the CAT tourniquet's Velcro band.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:47"
+    },
+    {
+      "step_caption": "Slide the tourniquet loop onto the limb above the wound and above the knee or elbow.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "04:11"
+    },
+    {
+      "step_caption": "Pull the Velcro strap snug around the limb.",
+      "step_caption_start": "04:11",
+      "step_caption_end": "04:29"
+    },
+    {
+      "step_caption": "Twist the windlass rod until it cannot be tightened any further.",
+      "step_caption_start": "04:29",
+      "step_caption_end": "04:40"
+    },
+    {
+      "step_caption": "Lock the rod in the C-clip.",
+      "step_caption_start": "04:40",
+      "step_caption_end": "04:48"
+    },
+    {
+      "step_caption": "Route the remaining strap over the rod and secure it.",
+      "step_caption_start": "04:48",
+      "step_caption_end": "04:55"
+    },
+    {
+      "step_caption": "Fasten the additional Velcro strap over the C-clip.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "05:02"
+    },
+    {
+      "step_caption": "Leave the tourniquet in place without loosening it until EMS takes over.",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:23"
+    }
+  ],
+  "video_length": 408
+}

@@ -1,0 +1,42 @@
+{
+  "sample_id": 127,
+  "question": "How do i stop sever bleeding from a leg with a Combat Application Tourniquet?",
+  "video_id": "LxwjHzTpXV4",
+  "segment_start": "02:17",
+  "segment_end": "02:49",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Position the tourniquet around the leg as close to the wound as possible, on the side closest to the heart.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Pull the tourniquet strap as tight as possible.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Wrap the remaining strap around the leg and secure it.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Rotate the windlass until the bleeding stops.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Lock the windlass into the plastic clip.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Strap the windlass down with the securing strap.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:49"
+    }
+  ],
+  "video_length": 209
+}

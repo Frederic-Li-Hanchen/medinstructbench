@@ -1,0 +1,20 @@
+{
+  "sample_id": 12112,
+  "video_id": "8TPgS9fNMhk",
+  "question": "how to test the pads on a crash cart?",
+  "segment_start": "00:13",
+  "segment_end": "00:27",
+  "steps_list": [
+    {
+      "step_caption": "Unplug the pads.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Plug the pads into the test plug.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:27"
+    }
+  ],
+  "video_length": 121
+}

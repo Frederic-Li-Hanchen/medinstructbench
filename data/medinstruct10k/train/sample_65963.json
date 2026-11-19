@@ -1,0 +1,35 @@
+{
+  "sample_id": 65963,
+  "video_id": "DE45ks9miIw",
+  "question": "how to perform abdominal thrusts (Heimlich maneuver) on a choking victim?",
+  "segment_start": "00:22",
+  "segment_end": "00:44",
+  "steps_list": [
+    {
+      "step_caption": "Ask the victim if they are choking and explain that you can help.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Place one foot between the victim's feet and locate their belly button.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Make a fist with your thumb tucked in and place it just above the victim's belly button.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Wrap your other hand around your fist.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Perform inward and upward thrusts into the abdomen until the obstruction is cleared.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:44"
+    }
+  ],
+  "video_length": 103
+}

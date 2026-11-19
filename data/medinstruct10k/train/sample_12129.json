@@ -1,0 +1,30 @@
+{
+  "sample_id": 12129,
+  "video_id": "O7Mk_xvUEsc",
+  "question": "how to access an AED and identify components of its prep kit",
+  "segment_start": "00:02",
+  "segment_end": "00:32",
+  "steps_list": [
+    {
+      "step_caption": "Locate the nearest AED cabinet.",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:11"
+    },
+    {
+      "step_caption": "Open the AED cabinet door.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Remove the AED from the cabinet and carry it to the victim.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Identify the contents of the AED prep and response kit.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:32"
+    }
+  ],
+  "video_length": 199
+}

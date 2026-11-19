@@ -1,0 +1,35 @@
+{
+  "sample_id": 16112,
+  "video_id": "Tz6yCrcT2ek",
+  "question": "how to read the goniometer?",
+  "segment_start": "01:33",
+  "segment_end": "02:21",
+  "steps_list": [
+    {
+      "step_caption": "Place the goniometer perpendicular to the floor.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Ask the patient to pull their elbow back and align the goniometer with their humerus.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Read the measurement on the goniometer.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Set up the goniometer for abduction.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Place the goniometer in the coronal plane on the patient's back.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:21"
+    }
+  ],
+  "video_length": 170
+}

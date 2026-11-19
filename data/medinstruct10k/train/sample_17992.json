@@ -1,0 +1,35 @@
+{
+  "sample_id": 17992,
+  "video_id": "ujVE4R5vXtA",
+  "question": "how to clean a hinged instrument?",
+  "segment_start": "00:28",
+  "segment_end": "01:18",
+  "steps_list": [
+    {
+      "step_caption": "Put on personal protective equipment (PPE).",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Scrub the open hinged instrument with a brush.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Rinse the instrument under running water.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Apply spray lubricant to the hinged area of the instrument.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Leave the instrument to dry.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:18"
+    }
+  ],
+  "video_length": 256
+}

@@ -1,0 +1,42 @@
+{
+  "sample_id": 2267,
+  "question": "How should you stretch deep neck muscles to reduce neck pain?",
+  "video_id": "cTH6Q22a-Wo",
+  "segment_start": "01:56",
+  "segment_end": "02:35",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Tuck the chin to create a double chin, using two fingers on the chin to assist.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Interlock your fingers behind the back of your skull.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Pull the head forward with your hands to feel the stretch in the deep neck muscles.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Create the double chin again.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Lower the head to bring the chin toward the chest.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Pull the head forward and hold the stretch for 10 seconds, doing 10 repetitions for three sets.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:35"
+    }
+  ],
+  "video_length": 372
+}

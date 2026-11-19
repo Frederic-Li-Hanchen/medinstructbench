@@ -1,0 +1,20 @@
+{
+  "sample_id": 58253,
+  "video_id": "RIWuif7uhZA",
+  "question": "how to take a child's temperature?",
+  "segment_start": "02:03",
+  "segment_end": "02:48",
+  "steps_list": [
+    {
+      "step_caption": "Take a child's temperature from the armpit if the child is less than three years old.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Take a child's temperature orally if the child is older than four years.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:48"
+    }
+  ],
+  "video_length": 449
+}

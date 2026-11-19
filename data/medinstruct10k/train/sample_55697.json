@@ -1,0 +1,30 @@
+{
+  "sample_id": 55697,
+  "video_id": "NzKgV2v3IK8",
+  "question": "how to stand up from a chair using crutches",
+  "segment_start": "03:03",
+  "segment_end": "03:37",
+  "steps_list": [
+    {
+      "step_caption": "Rotate to the side of the chair and grab both crutches with one hand.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Pull your non-injured foot back underneath you, move to the edge of the chair, and lean forward.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Push straight down on the chair and the crutches to stand up.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:22"
+    },
+    {
+      "step_caption": "Place the crutches in position under your arms and begin walking.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:37"
+    }
+  ],
+  "video_length": 216
+}

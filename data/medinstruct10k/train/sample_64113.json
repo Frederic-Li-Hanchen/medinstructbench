@@ -1,0 +1,25 @@
+{
+  "sample_id": 64113,
+  "video_id": "cFj9QXn7z8o",
+  "question": "how to collect urine sample from the toilet?",
+  "segment_start": "00:28",
+  "segment_end": "01:02",
+  "steps_list": [
+    {
+      "step_caption": "Instruct patient to collect the urine sample in the labelled sterilised collection container.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Let the patient collect the sample in the toilet, tightly close the lid of the container and place it in the stipulated place.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Attach the lab requisition form to the collected urine sample for sending to the laboratory.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:02"
+    }
+  ],
+  "video_length": 61
+}

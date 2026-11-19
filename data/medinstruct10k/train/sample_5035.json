@@ -1,0 +1,30 @@
+{
+  "sample_id": 5035,
+  "video_id": "XB0Ve3LxKc8",
+  "question": "how to apply a triangular bandage sling for an arm injury",
+  "segment_start": "01:00",
+  "segment_end": "01:49",
+  "steps_list": [
+    {
+      "step_caption": "Slide the bandage between the injured arm and the chest",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Bring the top edge over the injured shoulder and around the neck",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Tie the ends of the bandage together on the uninjured side of the neck",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Secure the point of the bandage at the elbow",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:49"
+    }
+  ],
+  "video_length": 351
+}

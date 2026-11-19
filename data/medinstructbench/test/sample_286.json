@@ -1,0 +1,72 @@
+{
+  "sample_id": 286,
+  "question": "How to check yourself for skin cancer?",
+  "video_id": "TKyiWt4MH7o",
+  "segment_start": "00:21",
+  "segment_end": "02:23",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Gather a full-length mirror, a handheld mirror, good lighting, and optionally a camera and a blow-dryer.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Familiarize yourself with the ABCDs of moles: asymmetry, border, color, and diameter.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Check your entire body immediately after bathing.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Examine your hands, including palms and fingernails.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Use the full-length mirror to inspect your arms, elbows, and underarms.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Take pictures of moles or birthmarks for future reference.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Check your face, neck, head, and scalp using the full-length and handheld mirrors.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Check your chest, back, and beneath your breasts.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Turn your back to the full-length mirror and use the handheld mirror to inspect the backs of your legs and buttocks.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Use the hand mirror to inspect your genital region.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Sit down to inspect your legs and feet closely.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "See a doctor if any mark fits the ABCD rule, is new or changed, or is a sore that won't heal.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:23"
+    }
+  ],
+  "video_length": 156
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 340,
+  "question": "How should you do hamstring heel digs exercise for knee stability?",
+  "video_id": "N088fFpNoUM",
+  "segment_start": "04:40",
+  "segment_end": "05:17",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back on the mat to begin hamstring heel digs.",
+      "step_caption_start": "04:40",
+      "step_caption_end": "04:44"
+    },
+    {
+      "step_caption": "Bend your knees and dig your heels into the floor.",
+      "step_caption_start": "04:44",
+      "step_caption_end": "04:47"
+    },
+    {
+      "step_caption": "Slightly pull your heels toward your buttocks and hold the isometric hamstring contraction for 20-30 seconds.",
+      "step_caption_start": "04:47",
+      "step_caption_end": "05:17"
+    }
+  ],
+  "video_length": 588
+}

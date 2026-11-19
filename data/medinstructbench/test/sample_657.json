@@ -1,0 +1,22 @@
+{
+  "sample_id": 657,
+  "question": "How to do wrist extension with a weight?",
+  "video_id": "BXAzcjxIHMg",
+  "segment_start": "03:31",
+  "segment_end": "03:56",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Hold a weight such as a soup or vegetable can in your hand, with your forearm resting on a table.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:36"
+    },
+    {
+      "step_caption": "With your palm facing down and your wrist over the table edge, lower the can and then lift it as far as comfortable, repeating the movement.",
+      "step_caption_start": "03:36",
+      "step_caption_end": "03:56"
+    }
+  ],
+  "video_length": 437
+}

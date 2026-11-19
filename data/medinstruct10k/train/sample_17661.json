@@ -1,0 +1,25 @@
+{
+  "sample_id": 17661,
+  "video_id": "MnlbnmyPm1k",
+  "question": "how to properly apply an ear plug?",
+  "segment_start": "00:10",
+  "segment_end": "00:37",
+  "steps_list": [
+    {
+      "step_caption": "Roll the ear plug into a ball.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Place the ear plug over the outer ear canal.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Do not insert the ear plug into the ear canal, just cover the outer ear.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:37"
+    }
+  ],
+  "video_length": 49
+}

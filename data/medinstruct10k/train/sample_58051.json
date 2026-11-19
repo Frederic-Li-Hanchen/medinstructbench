@@ -1,0 +1,35 @@
+{
+  "sample_id": 58051,
+  "video_id": "bOBNsMCgK04",
+  "question": "how to perform cpr on an unconscious person?",
+  "segment_start": "00:06",
+  "segment_end": "02:37",
+  "steps_list": [
+    {
+      "step_caption": "Check for danger and response",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Open the airway and check for breathing",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Perform chest compressions",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Give rescue breaths and continue compressions",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Prepare and use an automated external defibrillator (AED)",
+      "step_caption_start": "01:42",
+      "step_caption_end": "02:37"
+    }
+  ],
+  "video_length": 192
+}

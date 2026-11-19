@@ -1,0 +1,37 @@
+{
+  "sample_id": 937,
+  "question": "How to apply turmeric gel to prevent receding gums and sensitive teeth?",
+  "video_id": "-q7H-HYq_Is",
+  "segment_start": "03:41",
+  "segment_end": "04:00",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place half a teaspoon of turmeric powder in a small bowl.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Add an equal quantity of water to the turmeric powder.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Mix the turmeric and water with your fingers into a thick paste.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "03:49"
+    },
+    {
+      "step_caption": "Gently apply the paste to your gums and teeth with your fingers in a circular motion.",
+      "step_caption_start": "03:49",
+      "step_caption_end": "03:58"
+    },
+    {
+      "step_caption": "Leave the paste on for one minute, then rinse.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:00"
+    }
+  ],
+  "video_length": 287
+}

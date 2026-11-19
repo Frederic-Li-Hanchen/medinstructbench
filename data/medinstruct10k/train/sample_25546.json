@@ -1,0 +1,25 @@
+{
+  "sample_id": 25546,
+  "video_id": "EXUa9krKm2A",
+  "question": "how to use a toothbrush with a point to clean the inside of the mouth?",
+  "segment_start": "01:24",
+  "segment_end": "02:22",
+  "steps_list": [
+    {
+      "step_caption": "Angle the brush towards the gums and apply pressure against the teeth.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Guide the pointed brush head in between the teeth.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Brush the inside surfaces of the teeth.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:22"
+    }
+  ],
+  "video_length": 154
+}

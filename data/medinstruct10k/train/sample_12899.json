@@ -1,0 +1,25 @@
+{
+  "sample_id": 12899,
+  "video_id": "gdsN25LJGqE",
+  "question": "how to secure a gastrostomy tube button dressing with tape?",
+  "segment_start": "00:46",
+  "segment_end": "01:21",
+  "steps_list": [
+    {
+      "step_caption": "Peel the tape.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Place tape across the dressing below the button.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Place tape across the dressing above the button.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:21"
+    }
+  ],
+  "video_length": 122
+}

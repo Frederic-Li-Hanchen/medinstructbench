@@ -1,0 +1,35 @@
+{
+  "sample_id": 55354,
+  "video_id": "xKNBfIxRlCs",
+  "question": "how to perform a hand and wrist examination?",
+  "segment_start": "02:31",
+  "segment_end": "05:36",
+  "steps_list": [
+    {
+      "step_caption": "Palpate the hand and wrist",
+      "step_caption_start": "02:31",
+      "step_caption_end": "03:48"
+    },
+    {
+      "step_caption": "Examine the movement of the hand and wrist",
+      "step_caption_start": "03:48",
+      "step_caption_end": "04:53"
+    },
+    {
+      "step_caption": "Check the hand and wrist function",
+      "step_caption_start": "04:53",
+      "step_caption_end": "05:17"
+    },
+    {
+      "step_caption": "Perform special tests",
+      "step_caption_start": "05:17",
+      "step_caption_end": "05:24"
+    },
+    {
+      "step_caption": "Thank the patient",
+      "step_caption_start": "05:24",
+      "step_caption_end": "05:36"
+    }
+  ],
+  "video_length": 369
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 701,
+  "question": "How can i relieve sore back with. pelvic tilt?",
+  "video_id": "TmNq_5anc7A",
+  "segment_start": "00:29",
+  "segment_end": "01:39",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lying on your back with knees bent, tilt your pelvis back using your core muscles to flatten your lower back against the surface, pressing your belly button down.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Hold the tilt for three to five seconds, then relax, and repeat about five to ten times.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:39"
+    }
+  ],
+  "video_length": 448
+}

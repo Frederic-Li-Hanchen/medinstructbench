@@ -1,0 +1,30 @@
+{
+  "sample_id": 12078,
+  "video_id": "7LRP1zbsdO0",
+  "question": "how to use an automated external defibrillator?",
+  "segment_start": "02:24",
+  "segment_end": "02:47",
+  "steps_list": [
+    {
+      "step_caption": "Perform chest compressions to keep the blood circulating.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Request a crew member to get the AED kit.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Give breaths after 30 compressions.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Loosen or cut away clothing to reveal a bare chest.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:47"
+    }
+  ],
+  "video_length": 805
+}

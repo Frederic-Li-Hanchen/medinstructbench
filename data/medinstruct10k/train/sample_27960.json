@@ -1,0 +1,40 @@
+{
+  "sample_id": 27960,
+  "video_id": "zCzNuWarHzQ",
+  "question": "how to clean a receiver in the canal hearing aid?",
+  "segment_start": "00:00",
+  "segment_end": "02:08",
+  "steps_list": [
+    {
+      "step_caption": "Wipe the dome with a tissue.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Remove the dome to expose the white wax filter.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Use the filter tool to remove the old wax filter and insert a new one.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Push the dome firmly back onto the hearing aid.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Insert a new battery and listen to verify the hearing aid is working.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Discard the used filter tool and save the battery sticker for tracking.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:08"
+    }
+  ],
+  "video_length": 134
+}

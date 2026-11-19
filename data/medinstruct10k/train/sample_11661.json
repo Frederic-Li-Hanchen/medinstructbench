@@ -1,0 +1,35 @@
+{
+  "sample_id": 11661,
+  "video_id": "CL3V-gjsAmA",
+  "question": "how to make a custom fit ear plug?",
+  "segment_start": "00:00",
+  "segment_end": "00:52",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:09"
+    },
+    {
+      "step_caption": "Knead the earplug until it's soft.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Roll the earplug into a ball.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Press the earplug into your ear.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Remove the earplug.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:52"
+    }
+  ],
+  "video_length": 52
+}

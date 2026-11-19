@@ -1,0 +1,25 @@
+{
+  "sample_id": 8380,
+  "video_id": "h9GqGRyJ9gA",
+  "question": "how to put in contacts?",
+  "segment_start": "02:38",
+  "segment_end": "03:46",
+  "steps_list": [
+    {
+      "step_caption": "Pinch the contact lens between your fingers.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Pull your lower eyelid down with your finger.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:09"
+    },
+    {
+      "step_caption": "Place the contact lens onto your eye and blink to settle it.",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:46"
+    }
+  ],
+  "video_length": 279
+}

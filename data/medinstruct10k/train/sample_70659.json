@@ -1,0 +1,25 @@
+{
+  "sample_id": 70659,
+  "video_id": "EpoX0mFgYGY",
+  "question": "how to provide first aid for a skin burn",
+  "segment_start": "00:28",
+  "segment_end": "01:31",
+  "steps_list": [
+    {
+      "step_caption": "Cool the area with cold water or rub ice into the burn area",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Apply an antibiotic cream on the superficial layer of the skin",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Consult a dermatologist for a deeper wound",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:31"
+    }
+  ],
+  "video_length": 84
+}

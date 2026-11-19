@@ -1,0 +1,25 @@
+{
+  "sample_id": 21799,
+  "video_id": "0J9OM757qlo",
+  "question": "how to use an insulin pen?",
+  "segment_start": "00:29",
+  "segment_end": "01:10",
+  "steps_list": [
+    {
+      "step_caption": "Attach the needle by screwing it onto the pen and remove the protective cap.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Prime the pen by pressing the ACT button twice, holding it upright, and pressing the plus button until insulin drops appear.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Set the required dosage by pressing the plus or minus buttons.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:10"
+    }
+  ],
+  "video_length": 133
+}

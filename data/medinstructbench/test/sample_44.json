@@ -1,0 +1,37 @@
+{
+  "sample_id": 44,
+  "question": "How to use isometric holds to correct your posture and treat neck pain from a pinched nerve?",
+  "video_id": "u7Gy9Q_Yhck",
+  "segment_start": "09:28",
+  "segment_end": "10:36",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit in good upright posture.",
+      "step_caption_start": "09:28",
+      "step_caption_end": "09:40"
+    },
+    {
+      "step_caption": "Place your tongue behind your front teeth.",
+      "step_caption_start": "09:40",
+      "step_caption_end": "09:45"
+    },
+    {
+      "step_caption": "Tighten the muscles in the front of the neck.",
+      "step_caption_start": "09:45",
+      "step_caption_end": "09:51"
+    },
+    {
+      "step_caption": "Place both fists side by side under your chin.",
+      "step_caption_start": "09:51",
+      "step_caption_end": "09:56"
+    },
+    {
+      "step_caption": "Push your chin down against your fists isometrically for a 10-second hold, repeating 10 times.",
+      "step_caption_start": "09:56",
+      "step_caption_end": "10:36"
+    }
+  ],
+  "video_length": 874
+}

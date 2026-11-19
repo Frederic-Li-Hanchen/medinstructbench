@@ -1,0 +1,52 @@
+{
+  "sample_id": 2061,
+  "question": "How to do passive external rotation exercises to heal the shoulder injury?",
+  "video_id": "EjJ5nX_jM-w",
+  "segment_start": "02:40",
+  "segment_end": "03:47",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Start lying down with the arm across the stomach, palm down.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Rest the elbow on the folded towels.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Relax the arm without using the shoulder or arm muscles.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Have the helper gently rotate the forearm away from the body, keeping the elbow at the side and stopping before increased pain.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Breathe normally throughout the exercise without holding your breath.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Have the helper place one hand under the elbow and grasp the wrist.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:20"
+    },
+    {
+      "step_caption": "Have the helper move the forearm away from the body until a stretch is felt.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Have the helper gently push on the elbow to guide the hand toward the head.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:47"
+    }
+  ],
+  "video_length": 297
+}

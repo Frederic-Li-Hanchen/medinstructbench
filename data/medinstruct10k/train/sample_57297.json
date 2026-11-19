@@ -1,0 +1,30 @@
+{
+  "sample_id": 57297,
+  "video_id": "XYoQGHORPPs",
+  "question": "how to treat a bee sting?",
+  "segment_start": "03:03",
+  "segment_end": "03:24",
+  "steps_list": [
+    {
+      "step_caption": "Take ibuprofen or acetaminophen to relieve the pain.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Apply a bee sting swab.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Take an antihistamine for itchiness.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Use an ice pack to control swelling.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:24"
+    }
+  ],
+  "video_length": 262
+}

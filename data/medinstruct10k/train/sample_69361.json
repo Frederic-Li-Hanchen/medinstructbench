@@ -1,0 +1,25 @@
+{
+  "sample_id": 69361,
+  "video_id": "aO0xyXRPyCE",
+  "question": "how to go up stairs with crutches?",
+  "segment_start": "04:45",
+  "segment_end": "05:10",
+  "steps_list": [
+    {
+      "step_caption": "Stand close to the bottom stair.",
+      "step_caption_start": "04:45",
+      "step_caption_end": "04:50"
+    },
+    {
+      "step_caption": "Push on the crutch handles and step onto the first stair with your uninjured leg.",
+      "step_caption_start": "04:50",
+      "step_caption_end": "04:55"
+    },
+    {
+      "step_caption": "Bring your crutches and injured leg up to the same step.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "05:10"
+    }
+  ],
+  "video_length": 430
+}

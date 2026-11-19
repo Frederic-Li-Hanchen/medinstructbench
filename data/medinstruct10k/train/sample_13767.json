@@ -1,0 +1,25 @@
+{
+  "sample_id": 13767,
+  "video_id": "X23_BY34TKo",
+  "question": "how to perform a standard lunge",
+  "segment_start": "00:53",
+  "segment_end": "01:21",
+  "steps_list": [
+    {
+      "step_caption": "Step forward into a lunge position.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Return to the starting position by pushing off the back leg.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Ensure your front knee forms a 90-degree angle at the bottom of the lunge.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:21"
+    }
+  ],
+  "video_length": 190
+}

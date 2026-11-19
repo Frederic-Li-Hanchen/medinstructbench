@@ -1,0 +1,20 @@
+{
+  "sample_id": 57433,
+  "video_id": "wl_aSwpGKSU",
+  "question": "how to perform a three-point gait with crutches",
+  "segment_start": "05:52",
+  "segment_end": "06:18",
+  "steps_list": [
+    {
+      "step_caption": "Bring both crutches and the injured leg forward at the same time.",
+      "step_caption_start": "05:52",
+      "step_caption_end": "06:16"
+    },
+    {
+      "step_caption": "Swing the uninjured leg through.",
+      "step_caption_start": "06:16",
+      "step_caption_end": "06:18"
+    }
+  ],
+  "video_length": 410
+}

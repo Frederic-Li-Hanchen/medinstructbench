@@ -1,0 +1,30 @@
+{
+  "sample_id": 52530,
+  "video_id": "jtFJSvrW7Z0",
+  "question": "how to perform bag-valve-mask (BVM) ventilation",
+  "segment_start": "07:22",
+  "segment_end": "08:36",
+  "steps_list": [
+    {
+      "step_caption": "Connect the bag-valve-mask device to oxygen and check for leaks.",
+      "step_caption_start": "07:22",
+      "step_caption_end": "07:35"
+    },
+    {
+      "step_caption": "Attach the mask to the bag-valve-mask device.",
+      "step_caption_start": "07:35",
+      "step_caption_end": "07:46"
+    },
+    {
+      "step_caption": "Use a two-handed 'C and M' grip to secure the mask and perform a jaw thrust.",
+      "step_caption_start": "07:46",
+      "step_caption_end": "08:18"
+    },
+    {
+      "step_caption": "Consider using airway adjuncts and avoid overventilating the patient.",
+      "step_caption_start": "08:18",
+      "step_caption_end": "08:36"
+    }
+  ],
+  "video_length": 1228
+}

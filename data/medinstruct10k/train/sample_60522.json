@@ -1,0 +1,30 @@
+{
+  "sample_id": 60522,
+  "video_id": "IjagQ3-px-A",
+  "question": "how to apply a tourniquet?",
+  "segment_start": "04:23",
+  "segment_end": "04:53",
+  "steps_list": [
+    {
+      "step_caption": "Place the tourniquet on the arm.",
+      "step_caption_start": "04:23",
+      "step_caption_end": "04:30"
+    },
+    {
+      "step_caption": "Twist the rod.",
+      "step_caption_start": "04:30",
+      "step_caption_end": "04:42"
+    },
+    {
+      "step_caption": "Secure the rod inside the clip.",
+      "step_caption_start": "04:42",
+      "step_caption_end": "04:47"
+    },
+    {
+      "step_caption": "Write down the time the tourniquet was applied.",
+      "step_caption_start": "04:47",
+      "step_caption_end": "04:53"
+    }
+  ],
+  "video_length": 292
+}

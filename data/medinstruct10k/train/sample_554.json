@@ -1,0 +1,20 @@
+{
+  "sample_id": 554,
+  "video_id": "hiU0JOGDf_Q",
+  "question": "how to test the strength of the muscle using a diagnostic system?",
+  "segment_start": "01:00",
+  "segment_end": "01:18",
+  "steps_list": [
+    {
+      "step_caption": "Test the arm strength of the patient.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Instruct the patient to bite.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:18"
+    }
+  ],
+  "video_length": 124
+}

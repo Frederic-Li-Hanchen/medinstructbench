@@ -1,0 +1,35 @@
+{
+  "sample_id": 56484,
+  "video_id": "wGoHiesVm5o",
+  "question": "how to prepare for a Foley catheter insertion?",
+  "segment_start": "02:41",
+  "segment_end": "03:33",
+  "steps_list": [
+    {
+      "step_caption": "Give the patient privacy.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Separate the patient's legs, making sure they are still in a supine position.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Place a chucks pad underneath the patient to provide a protective barrier against the soap and water.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Wash the patient's groin area with soap and water, discard the gloves, and sanitize your hands.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Place the Foley kit on the bed between the patient's legs.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:33"
+    }
+  ],
+  "video_length": 905
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 43609,
+  "video_id": "XeBhvbm5yrI",
+  "question": "how to read the calibration markings on a medical height measurement rod?",
+  "segment_start": "02:30",
+  "segment_end": "05:20",
+  "steps_list": [
+    {
+      "step_caption": "Interpret markings on the lower height measurement rod",
+      "step_caption_start": "02:30",
+      "step_caption_end": "03:40"
+    },
+    {
+      "step_caption": "Note how the upper rod measurements differ from the lower rod",
+      "step_caption_start": "03:40",
+      "step_caption_end": "04:55"
+    },
+    {
+      "step_caption": "Take measurements from the upper rod using the indicator line",
+      "step_caption_start": "04:55",
+      "step_caption_end": "05:20"
+    }
+  ],
+  "video_length": 665
+}

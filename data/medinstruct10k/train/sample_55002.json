@@ -1,0 +1,25 @@
+{
+  "sample_id": 55002,
+  "video_id": "-5Cxr7Omjhs",
+  "question": "how to use a goniometer to measure thumb alignment and range of motion",
+  "segment_start": "07:02",
+  "segment_end": "07:33",
+  "steps_list": [
+    {
+      "step_caption": "Place the goniometer on the patient's hand.",
+      "step_caption_start": "07:02",
+      "step_caption_end": "07:08"
+    },
+    {
+      "step_caption": "Ask the patient to relax their hand.",
+      "step_caption_start": "07:08",
+      "step_caption_end": "07:17"
+    },
+    {
+      "step_caption": "Note the natural resting angle of the thumb.",
+      "step_caption_start": "07:17",
+      "step_caption_end": "07:33"
+    }
+  ],
+  "video_length": 822
+}

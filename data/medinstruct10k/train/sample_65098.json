@@ -1,0 +1,25 @@
+{
+  "sample_id": 65098,
+  "video_id": "hue_HkIpxKU",
+  "question": "how to remove the needle from the skin?",
+  "segment_start": "08:43",
+  "segment_end": "09:15",
+  "steps_list": [
+    {
+      "step_caption": "Remove the needle from the skin.",
+      "step_caption_start": "08:43",
+      "step_caption_end": "08:47"
+    },
+    {
+      "step_caption": "Press down gently on the injection site with an alcohol swab or gauze if bleeding occurs, without rubbing.",
+      "step_caption_start": "08:47",
+      "step_caption_end": "08:58"
+    },
+    {
+      "step_caption": "Dispose of the needle properly after the injection.",
+      "step_caption_start": "08:58",
+      "step_caption_end": "09:15"
+    }
+  ],
+  "video_length": 752
+}

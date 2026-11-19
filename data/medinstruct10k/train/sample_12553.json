@@ -1,0 +1,30 @@
+{
+  "sample_id": 12553,
+  "video_id": "9Er3tTOIpDs",
+  "question": "how to use a steripen to purify water?",
+  "segment_start": "00:29",
+  "segment_end": "01:02",
+  "steps_list": [
+    {
+      "step_caption": "Dip the SteriPen into a wide-mouth bottle of water.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Fill a 2-liter bottle of water halfway.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Secure the SteriPen into the top of the bottle.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Push the button on the SteriPen.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:02"
+    }
+  ],
+  "video_length": 264
+}

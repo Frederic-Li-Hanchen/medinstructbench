@@ -1,0 +1,32 @@
+{
+  "sample_id": 730,
+  "question": "How to identify the warning signs of a stroke?",
+  "video_id": "POlmGdHD0Us",
+  "segment_start": "00:25",
+  "segment_end": "00:50",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Check the person's face to see whether one side droops.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Check whether one of the person's arms drifts downward.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Check whether the person's speech is slurred or strange.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Call 911 immediately if you observe any of these signs.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:50"
+    }
+  ],
+  "video_length": 88
+}

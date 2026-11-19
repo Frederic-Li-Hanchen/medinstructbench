@@ -1,0 +1,20 @@
+{
+  "sample_id": 11800,
+  "video_id": "pckAUFifflI",
+  "question": "how to turn on a heartsine samaritan pad aed?",
+  "segment_start": "00:31",
+  "segment_end": "00:48",
+  "steps_list": [
+    {
+      "step_caption": "Unzip the bag to take out the AED.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Push the green button on the AED to turn it on.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:48"
+    }
+  ],
+  "video_length": 148
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 65583,
+  "video_id": "OaSovqEimyA",
+  "question": "how to perform cpr on an unconscious person?",
+  "segment_start": "03:15",
+  "segment_end": "03:33",
+  "steps_list": [
+    {
+      "step_caption": "Lean over the patient and lock your elbows.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Intertwine your fingers and place your palm on the chest.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Begin chest compressions.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:33"
+    }
+  ],
+  "video_length": 390
+}

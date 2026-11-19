@@ -1,0 +1,25 @@
+{
+  "sample_id": 56417,
+  "video_id": "GFntMbBntS0",
+  "question": "how to clean your ear with peroxide and toilet paper?",
+  "segment_start": "01:31",
+  "segment_end": "03:18",
+  "steps_list": [
+    {
+      "step_caption": "Wait for peroxide to break up ear wax",
+      "step_caption_start": "01:31",
+      "step_caption_end": "02:49"
+    },
+    {
+      "step_caption": "Wipe off foam with toilet paper",
+      "step_caption_start": "02:49",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Turn ear over to drain peroxide",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:18"
+    }
+  ],
+  "video_length": 197
+}

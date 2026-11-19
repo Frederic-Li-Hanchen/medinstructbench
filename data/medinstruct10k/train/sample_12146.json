@@ -1,0 +1,25 @@
+{
+  "sample_id": 12146,
+  "video_id": "L4J1YCR9pAc",
+  "question": "how to administer shock to an unconscious person?",
+  "segment_start": "07:42",
+  "segment_end": "08:00",
+  "steps_list": [
+    {
+      "step_caption": "Wait for the automated external defibrillator to prompt everyone to stand clear.",
+      "step_caption_start": "07:42",
+      "step_caption_end": "07:50"
+    },
+    {
+      "step_caption": "Ensure that no one is touching the patient.",
+      "step_caption_start": "07:50",
+      "step_caption_end": "07:55"
+    },
+    {
+      "step_caption": "Allow the automated external defibrillator to deliver the shock.",
+      "step_caption_start": "07:55",
+      "step_caption_end": "08:00"
+    }
+  ],
+  "video_length": 818
+}

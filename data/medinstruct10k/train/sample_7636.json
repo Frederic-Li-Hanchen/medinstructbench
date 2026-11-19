@@ -1,0 +1,25 @@
+{
+  "sample_id": 7636,
+  "video_id": "EYd7OnCt7ug",
+  "question": "how to mark the puncture point?",
+  "segment_start": "00:25",
+  "segment_end": "00:38",
+  "steps_list": [
+    {
+      "step_caption": "Find the puncture point.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Mark the puncture point using a straw.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Wash the area around the puncture point.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:38"
+    }
+  ],
+  "video_length": 276
+}

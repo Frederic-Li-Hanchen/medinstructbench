@@ -1,0 +1,30 @@
+{
+  "sample_id": 16012,
+  "video_id": "1T4C0VnrFIM",
+  "question": "how to measure active hip flexion?",
+  "segment_start": "00:41",
+  "segment_end": "02:38",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient for measuring active hip flexion.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Align the goniometer with anatomical landmarks.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Ask the patient to actively flex their hip while monitoring for compensations.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Measure passive range of motion for hip flexion in the supine position.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:38"
+    }
+  ],
+  "video_length": 340
+}

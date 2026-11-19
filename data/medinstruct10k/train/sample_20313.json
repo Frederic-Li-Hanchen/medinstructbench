@@ -1,0 +1,30 @@
+{
+  "sample_id": 20313,
+  "video_id": "e23nJQzymDM",
+  "question": "how to perform infant CPR",
+  "segment_start": "00:54",
+  "segment_end": "01:27",
+  "steps_list": [
+    {
+      "step_caption": "Perform chest compressions on the infant.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Open the infant's airway using a head tilt-chin lift and deliver two breaths.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Resume chest compressions to minimize interruptions.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Continue the CPR cycle of 30 compressions to 2 ventilations.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:27"
+    }
+  ],
+  "video_length": 162
+}

@@ -1,0 +1,42 @@
+{
+  "sample_id": 2448,
+  "question": "How to practice improving memory after suffering a stroke?",
+  "video_id": "BW1EPIaNeZM",
+  "segment_start": "00:13",
+  "segment_end": "02:52",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Instruct the patient to find matching pairs of cards by color and number, ignoring the suit.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Have the patient flip two cards at a time, remembering card positions, to find matching color-and-number pairs.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Increase the difficulty by scattering more face-down cards randomly across the table instead of in rows.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Have the patient flip two cards at a time in the scattered layout, remembering positions to find matching pairs and stacking matched pairs to the side.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Reposition the cards and remind the patient to only flip them without moving them.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Have the patient resume flipping cards in place to find matching pairs from memory.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:52"
+    }
+  ],
+  "video_length": 184
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 1322,
+  "video_id": "XJlPDizOG50",
+  "question": "how to use a cuff and wrap for cold therapy",
+  "segment_start": "00:16",
+  "segment_end": "01:01",
+  "steps_list": [
+    {
+      "step_caption": "Release the velcro straps and double them back onto the wrap.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Center the cuff and wrap on the area to be treated.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Secure the top strap as tightly as possible and repeat for each additional strap.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Connect the wrap to the cold therapy device using the supply hose.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:01"
+    }
+  ],
+  "video_length": 69
+}

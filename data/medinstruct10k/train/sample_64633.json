@@ -1,0 +1,30 @@
+{
+  "sample_id": 64633,
+  "video_id": "b7_AWrlPzBI",
+  "question": "how to treat a bruise with a cold pack?",
+  "segment_start": "00:33",
+  "segment_end": "01:39",
+  "steps_list": [
+    {
+      "step_caption": "Wrap a cold pack in a towel or cloth.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Apply the cold pack to the injury.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Remove the cold pack and let the skin warm.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Re-apply the cold pack to the injury.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:39"
+    }
+  ],
+  "video_length": 130
+}

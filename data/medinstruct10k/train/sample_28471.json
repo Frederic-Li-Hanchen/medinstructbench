@@ -1,0 +1,20 @@
+{
+  "sample_id": 28471,
+  "video_id": "F50et8JuQfs",
+  "question": "how to determine if a person is conscious?",
+  "segment_start": "01:02",
+  "segment_end": "01:47",
+  "steps_list": [
+    {
+      "step_caption": "Assess the person's response to verbal stimuli, and if unresponsive, apply painful stimuli by rubbing their breastbone with your knuckles.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Apply painful stimuli by rolling the person's nail bed with a pen or pencil, and classify them as unconscious if they do not respond to any stimuli.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:47"
+    }
+  ],
+  "video_length": 123
+}

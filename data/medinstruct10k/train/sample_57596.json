@@ -1,0 +1,20 @@
+{
+  "sample_id": 57596,
+  "video_id": "edymO-HlRo4",
+  "question": "how to go up and down stairs with crutches?",
+  "segment_start": "01:34",
+  "segment_end": "02:19",
+  "steps_list": [
+    {
+      "step_caption": "Go up stairs with crutches by leading with the uninjured leg.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Go down stairs with crutches by leading with the injured leg and crutches simultaneously.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:19"
+    }
+  ],
+  "video_length": 143
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 1438,
+  "question": "How can I do exercise for scapular stabilization?",
+  "video_id": "ldUwIBccnuw",
+  "segment_start": "02:01",
+  "segment_end": "02:54",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Take a breath in and depress the scapulae down toward the glutes, repeating the small movement.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Supinate the hands with palms facing forward.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Continue pulling the scapulae down into your back pockets with the hands supinated.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:54"
+    }
+  ],
+  "video_length": 1063
+}

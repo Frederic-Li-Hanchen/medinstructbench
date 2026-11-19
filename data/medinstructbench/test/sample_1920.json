@@ -1,0 +1,42 @@
+{
+  "sample_id": 1920,
+  "question": "How to identify the signs of a stroke?",
+  "video_id": "aNct84-0WZk",
+  "segment_start": "00:00",
+  "segment_end": "00:30",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Check the person's face for drooping.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:09"
+    },
+    {
+      "step_caption": "Check for sudden numbness in the arms, legs or face.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:14"
+    },
+    {
+      "step_caption": "Look for unusual or sudden general confusion.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Look for dizziness or sudden trouble with coordination and walking.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Check for sudden vision problems in one or both eyes.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Ask about a sudden and severe headache.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:30"
+    }
+  ],
+  "video_length": 44
+}

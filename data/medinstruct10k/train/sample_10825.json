@@ -1,0 +1,20 @@
+{
+  "sample_id": 10825,
+  "video_id": "4hAlEeu_wi4",
+  "question": "how to apply a flexible ice pack to the arm and elbow",
+  "segment_start": "01:07",
+  "segment_end": "01:32",
+  "steps_list": [
+    {
+      "step_caption": "Apply the flexible ice pack over your arm.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Wrap the ice pack around your elbow.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:32"
+    }
+  ],
+  "video_length": 161
+}

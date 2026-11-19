@@ -1,0 +1,30 @@
+{
+  "sample_id": 53562,
+  "video_id": "OERgFPAgT8g",
+  "question": "how to guide the dental floss between the teeth?",
+  "segment_start": "01:03",
+  "segment_end": "02:12",
+  "steps_list": [
+    {
+      "step_caption": "Position thumb and index finger to guide the floss in the upper jaw.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Guide the floss between teeth with a sawing motion and clean the surfaces by moving up and down.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Allow the floss to reach the space between the gums and tooth surface, then remove it.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Continue flossing toward the back teeth, letting the guiding thumb enter the oral cavity.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:12"
+    }
+  ],
+  "video_length": 256
+}

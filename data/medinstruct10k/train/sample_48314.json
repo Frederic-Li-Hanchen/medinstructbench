@@ -1,0 +1,25 @@
+{
+  "sample_id": 48314,
+  "video_id": "hjZ6fm_gqSI",
+  "question": "how to identify the components of a gastrostomy tube (G-tube) feeding set?",
+  "segment_start": "02:43",
+  "segment_end": "03:20",
+  "steps_list": [
+    {
+      "step_caption": "Identify the port for the extension tubing",
+      "step_caption_start": "02:43",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Identify the balloon port",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Identify the extension tubing",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:20"
+    }
+  ],
+  "video_length": 895
+}

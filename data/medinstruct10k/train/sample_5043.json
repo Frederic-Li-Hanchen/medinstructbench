@@ -1,0 +1,20 @@
+{
+  "sample_id": 5043,
+  "video_id": "TrmfrFqzQbA",
+  "question": "how to wrap a foot with an elastic bandage to treat swelling",
+  "segment_start": "01:27",
+  "segment_end": "02:26",
+  "steps_list": [
+    {
+      "step_caption": "Position the bandage roll facing the opposite foot.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Wrap the bandage around the foot twice to create an anchor, keeping the wrap tighter near the toes.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:26"
+    }
+  ],
+  "video_length": 320
+}

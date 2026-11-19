@@ -1,0 +1,35 @@
+{
+  "sample_id": 24387,
+  "video_id": "dcTvagIYcuA",
+  "question": "how to connect the catheter to the traditional pleure x bottle?",
+  "segment_start": "11:55",
+  "segment_end": "12:57",
+  "steps_list": [
+    {
+      "step_caption": "Remove the safety tab from the bottle.",
+      "step_caption_start": "11:55",
+      "step_caption_end": "12:10"
+    },
+    {
+      "step_caption": "Connect the catheter to the line of the bottle.",
+      "step_caption_start": "12:10",
+      "step_caption_end": "12:20"
+    },
+    {
+      "step_caption": "Make sure the catheter is closed.",
+      "step_caption_start": "12:20",
+      "step_caption_end": "12:34"
+    },
+    {
+      "step_caption": "Prime down the bottle by pressing the top of it.",
+      "step_caption_start": "12:34",
+      "step_caption_end": "12:50"
+    },
+    {
+      "step_caption": "Open the lock of the catheter to let the fluid out.",
+      "step_caption_start": "12:50",
+      "step_caption_end": "12:57"
+    }
+  ],
+  "video_length": 889
+}

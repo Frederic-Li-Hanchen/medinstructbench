@@ -1,0 +1,22 @@
+{
+  "sample_id": 1452,
+  "question": "How to provide chest compression to an unconscious adult?",
+  "video_id": "V-zGPdaun6E",
+  "segment_start": "02:22",
+  "segment_end": "02:56",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Perform 30 chest compressions 2 to 2.4 inches deep at 100 to 120 per minute, pressing directly over the AED pads and cable without removing them.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Pick up the pocket mask to prepare for rescue breaths.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "02:56"
+    }
+  ],
+  "video_length": 246
+}

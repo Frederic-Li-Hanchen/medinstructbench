@@ -1,0 +1,35 @@
+{
+  "sample_id": 46463,
+  "video_id": "d-UxYNxhJuM",
+  "question": "how to loosen and remove a tourniquet while monitoring for re-bleeding",
+  "segment_start": "19:06",
+  "segment_end": "19:48",
+  "steps_list": [
+    {
+      "step_caption": "Loosen the tourniquet gradually",
+      "step_caption_start": "19:06",
+      "step_caption_end": "19:12"
+    },
+    {
+      "step_caption": "Retighten the tourniquet if bleeding reoccurs",
+      "step_caption_start": "19:12",
+      "step_caption_end": "19:19"
+    },
+    {
+      "step_caption": "Leave the tourniquet loosely in place if bleeding stops",
+      "step_caption_start": "19:19",
+      "step_caption_end": "19:31"
+    },
+    {
+      "step_caption": "Tighten back the tourniquet if bleeding resumes",
+      "step_caption_start": "19:31",
+      "step_caption_end": "19:39"
+    },
+    {
+      "step_caption": "Review the tourniquet removal technique",
+      "step_caption_start": "19:39",
+      "step_caption_end": "19:48"
+    }
+  ],
+  "video_length": 1687
+}

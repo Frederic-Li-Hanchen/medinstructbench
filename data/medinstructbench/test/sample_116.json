@@ -1,0 +1,27 @@
+{
+  "sample_id": 116,
+  "question": "How to heal rotator cuff tears?",
+  "video_id": "Qaez8OKf-eE",
+  "segment_start": "01:44",
+  "segment_end": "01:54",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Pull the elastic band outward with both hands while keeping a rolled towel under the armpit.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Pull the door-anchored elastic band inward across the body to strengthen the rotator cuff in internal rotation.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Pull the door-anchored elastic band outward, away from the body, to strengthen the rotator cuff in external rotation.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "01:54"
+    }
+  ],
+  "video_length": 311
+}

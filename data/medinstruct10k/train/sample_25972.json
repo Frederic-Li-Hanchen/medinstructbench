@@ -1,0 +1,20 @@
+{
+  "sample_id": 25972,
+  "video_id": "_D7khergri4",
+  "question": "how to disassemble SideStix forearm crutches?",
+  "segment_start": "00:17",
+  "segment_end": "00:50",
+  "steps_list": [
+    {
+      "step_caption": "Undo the clamp and slide out the lower tube.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Remove the grip and the cuff.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:50"
+    }
+  ],
+  "video_length": 400
+}

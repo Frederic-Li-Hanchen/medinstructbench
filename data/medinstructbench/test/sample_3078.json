@@ -1,0 +1,32 @@
+{
+  "sample_id": 3078,
+  "question": "How to stretch with a doorway to treat shoulder bursitis?",
+  "video_id": "m9ml29HVKH4",
+  "segment_start": "04:05",
+  "segment_end": "04:31",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand in a doorway.",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:12"
+    },
+    {
+      "step_caption": "Place your hands on both sides of the doorframe.",
+      "step_caption_start": "04:12",
+      "step_caption_end": "04:14"
+    },
+    {
+      "step_caption": "Lean forward through the doorway to stretch the chest and shoulders.",
+      "step_caption_start": "04:14",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Vary the arm height on the doorframe, starting low.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:31"
+    }
+  ],
+  "video_length": 731
+}

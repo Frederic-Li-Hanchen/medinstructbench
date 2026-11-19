@@ -1,0 +1,25 @@
+{
+  "sample_id": 65369,
+  "video_id": "u2zkFejxZMQ",
+  "question": "how to remove the bandage from the wound?",
+  "segment_start": "01:00",
+  "segment_end": "01:29",
+  "steps_list": [
+    {
+      "step_caption": "Pray for inner strength to prepare for the pain.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Grasp the edge of the adhesive bandage and rip it off as rapidly as possible.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Cry loudly to cope with the discomfort.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:29"
+    }
+  ],
+  "video_length": 93
+}

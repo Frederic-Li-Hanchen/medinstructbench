@@ -1,0 +1,30 @@
+{
+  "sample_id": 19074,
+  "video_id": "2rSqDmhUjOQ",
+  "question": "how to assess patellar mobility and tracking?",
+  "segment_start": "04:23",
+  "segment_end": "05:13",
+  "steps_list": [
+    {
+      "step_caption": "Support the patient's leg and instruct them to completely relax the knee.",
+      "step_caption_start": "04:23",
+      "step_caption_end": "04:43"
+    },
+    {
+      "step_caption": "Manually glide the patella side-to-side to assess its mobility within the trochlear groove.",
+      "step_caption_start": "04:43",
+      "step_caption_end": "04:53"
+    },
+    {
+      "step_caption": "Identify the typical lateral tracking deviation and manually demonstrate the corrective medial pull.",
+      "step_caption_start": "04:53",
+      "step_caption_end": "05:01"
+    },
+    {
+      "step_caption": "Draw a directional arrow on the knee to indicate the desired medial pull for taping.",
+      "step_caption_start": "05:01",
+      "step_caption_end": "05:13"
+    }
+  ],
+  "video_length": 466
+}

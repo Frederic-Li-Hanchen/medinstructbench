@@ -1,0 +1,30 @@
+{
+  "sample_id": 66091,
+  "video_id": "qnkb3vH4NGY",
+  "question": "how to clean a catheter using a towel and washcloth?",
+  "segment_start": "06:36",
+  "segment_end": "07:11",
+  "steps_list": [
+    {
+      "step_caption": "Place a towel beneath the patient's legs.",
+      "step_caption_start": "06:36",
+      "step_caption_end": "06:45"
+    },
+    {
+      "step_caption": "Clean the catheter using the washcloth.",
+      "step_caption_start": "06:45",
+      "step_caption_end": "07:02"
+    },
+    {
+      "step_caption": "Roll up the towel and put it away.",
+      "step_caption_start": "07:02",
+      "step_caption_end": "07:05"
+    },
+    {
+      "step_caption": "Take off your gloves.",
+      "step_caption_start": "07:05",
+      "step_caption_end": "07:11"
+    }
+  ],
+  "video_length": 473
+}

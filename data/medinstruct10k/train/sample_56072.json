@@ -1,0 +1,25 @@
+{
+  "sample_id": 56072,
+  "video_id": "bLdxUw_WdL0",
+  "question": "how to connect the cord to the device?",
+  "segment_start": "01:07",
+  "segment_end": "02:22",
+  "steps_list": [
+    {
+      "step_caption": "Turn on the VascuTherm device.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Connect the device tubing to the therapy wrap.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Start the pre-programmed cold and compression therapy cycle.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "02:22"
+    }
+  ],
+  "video_length": 190
+}

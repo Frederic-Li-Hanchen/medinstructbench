@@ -1,0 +1,25 @@
+{
+  "sample_id": 27629,
+  "video_id": "twHqPzSDEsk",
+  "question": "how to check for breathing, give rescue breaths, and check for a pulse during CPR?",
+  "segment_start": "00:38",
+  "segment_end": "01:08",
+  "steps_list": [
+    {
+      "step_caption": "Check the victim for breathing.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Give the victim two rescue breaths.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Check the victim for a pulse.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:08"
+    }
+  ],
+  "video_length": 206
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 13822,
+  "video_id": "88kfBz4dEBc",
+  "question": "how to identify the muscles used when walking",
+  "segment_start": "01:04",
+  "segment_end": "01:26",
+  "steps_list": [
+    {
+      "step_caption": "Identify the quadriceps muscles that bend and straighten your legs.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Identify the lower body muscles that bring your back leg forward.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Identify the upper body muscles, including your arms and spine, that keep your body upright.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:26"
+    }
+  ],
+  "video_length": 114
+}

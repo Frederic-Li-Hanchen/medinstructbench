@@ -1,0 +1,35 @@
+{
+  "sample_id": 56995,
+  "video_id": "kqgYmduvsYM",
+  "question": "how to do a plaque index test?",
+  "segment_start": "00:00",
+  "segment_end": "00:37",
+  "steps_list": [
+    {
+      "step_caption": "Introduce the plaque index assessment to the patient.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:07"
+    },
+    {
+      "step_caption": "Show the disclosing agent and instruct the patient on how to apply it.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:14"
+    },
+    {
+      "step_caption": "Explain how the disclosing agent highlights plaque to identify areas for improved brushing.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Hand the disclosing agent to the patient.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Answer the patient's question by defining plaque.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:37"
+    }
+  ],
+  "video_length": 87
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 45063,
+  "video_id": "v2mY1h0BdTw",
+  "question": "how to treat someone with burns on their hands?",
+  "segment_start": "07:07",
+  "segment_end": "07:42",
+  "steps_list": [
+    {
+      "step_caption": "Avoid wrapping the fingers together.",
+      "step_caption_start": "07:07",
+      "step_caption_end": "07:22"
+    },
+    {
+      "step_caption": "Keep the hand open and acquire a freezer or burn bag.",
+      "step_caption_start": "07:22",
+      "step_caption_end": "07:35"
+    },
+    {
+      "step_caption": "Place a large bag over the hand while keeping the fingers apart.",
+      "step_caption_start": "07:35",
+      "step_caption_end": "07:42"
+    }
+  ],
+  "video_length": 646
+}

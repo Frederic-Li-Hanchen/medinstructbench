@@ -1,0 +1,32 @@
+{
+  "sample_id": 2006,
+  "question": "How to perform ankle pumps while seated to prevent varicose veins and spider veins?",
+  "video_id": "BldrK5mp9UI",
+  "segment_start": "01:01",
+  "segment_end": "01:43",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit upright in a chair and extend one leg straight out in front of you.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Pump the ankle by pointing the foot down and pulling it back up repeatedly.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Extend the leg again and pump the ankle, or stand up to do the pumps if preferred.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Lower the leg and repeat the ankle pumps 10 to 15 times, several times throughout the day.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:43"
+    }
+  ],
+  "video_length": 501
+}

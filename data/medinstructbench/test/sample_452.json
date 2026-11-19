@@ -1,0 +1,22 @@
+{
+  "sample_id": 452,
+  "question": "How to perform trap stretches to treat cervical radiculopathy or pinched nerves near the neck?",
+  "video_id": "gZUNcfcdHW4",
+  "segment_start": "01:23",
+  "segment_end": "02:19",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Anchor the right hand down at your side, gripping the bottom of the chair to keep the shoulder down.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Place the opposite hand on your head, pull it away to stretch the trapezius, and hold for 30 seconds, repeating 3 times.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:19"
+    }
+  ],
+  "video_length": 268
+}

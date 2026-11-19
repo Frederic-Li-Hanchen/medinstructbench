@@ -1,0 +1,30 @@
+{
+  "sample_id": 60959,
+  "video_id": "saCLMec3O5E",
+  "question": "how to use a stethoscope?",
+  "segment_start": "00:08",
+  "segment_end": "01:57",
+  "steps_list": [
+    {
+      "step_caption": "Make sure the earpieces are slightly angled forward.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Stretch the stethoscope out if it is too tight.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Twist the bell of the stethoscope for low and normal sounds.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Press the bell firmly against the skin to listen to the patient.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:57"
+    }
+  ],
+  "video_length": 134
+}

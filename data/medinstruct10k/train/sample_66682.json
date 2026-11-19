@@ -1,0 +1,35 @@
+{
+  "sample_id": 66682,
+  "video_id": "HOqTS-ifvpQ",
+  "question": "how to inject insulin into the body?",
+  "segment_start": "03:10",
+  "segment_end": "04:19",
+  "steps_list": [
+    {
+      "step_caption": "Get the dose ready and select an area for injection.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Pinch the skin up and put the needle straight into the skin.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Let go of the pinch and push the button to dispense the insulin.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:42"
+    },
+    {
+      "step_caption": "Keep the needle inserted for six seconds.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Pull the needle straight out.",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:19"
+    }
+  ],
+  "video_length": 390
+}

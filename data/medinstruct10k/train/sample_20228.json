@@ -1,0 +1,25 @@
+{
+  "sample_id": 20228,
+  "video_id": "9bJLK3LK5OA",
+  "question": "how to assess the victim's airway?",
+  "segment_start": "01:31",
+  "segment_end": "02:38",
+  "steps_list": [
+    {
+      "step_caption": "Open the victim's airway.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Check the victim for breathing.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Administer rescue breaths if the victim is not breathing.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:38"
+    }
+  ],
+  "video_length": 306
+}

@@ -1,0 +1,47 @@
+{
+  "sample_id": 840,
+  "question": "How to stop bleeding with a tourniquet?",
+  "video_id": "5IMA4PLHUsk",
+  "segment_start": "01:15",
+  "segment_end": "02:50",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Prepare the SOF-T tourniquet by opening and refolding it.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Place the tourniquet at least four inches above the wound and above the joint, never on it.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Pull the strap tight around the limb.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Turn the windlass until blood flow is cut off.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Hook the windlass into the retaining ring to lock it in place.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Check for a distal pulse and confirm that none is present.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Squeeze the nail bed to check that capillary refill is absent.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:50"
+    }
+  ],
+  "video_length": 286
+}

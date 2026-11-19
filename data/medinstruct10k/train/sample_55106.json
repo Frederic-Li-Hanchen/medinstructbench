@@ -1,0 +1,45 @@
+{
+  "sample_id": 55106,
+  "video_id": "4G5DG8XV_SE",
+  "question": "how to put the bed down and align the patient?",
+  "segment_start": "10:31",
+  "segment_end": "11:39",
+  "steps_list": [
+    {
+      "step_caption": "Remove and dispose of gloves to prevent contamination.",
+      "step_caption_start": "10:31",
+      "step_caption_end": "10:39"
+    },
+    {
+      "step_caption": "Lower the bed to the lowest position to ensure patient safety.",
+      "step_caption_start": "10:39",
+      "step_caption_end": "10:46"
+    },
+    {
+      "step_caption": "Adjust the head of the bed to a comfortable position for the patient.",
+      "step_caption_start": "10:46",
+      "step_caption_end": "10:58"
+    },
+    {
+      "step_caption": "Ensure the top side rails are up and verify the patient is in proper body alignment.",
+      "step_caption_start": "10:58",
+      "step_caption_end": "11:08"
+    },
+    {
+      "step_caption": "Place the call light within the patient's reach.",
+      "step_caption_start": "11:08",
+      "step_caption_end": "11:17"
+    },
+    {
+      "step_caption": "Lower the overbed table to the patient's level and ensure necessary items are accessible.",
+      "step_caption_start": "11:17",
+      "step_caption_end": "11:29"
+    },
+    {
+      "step_caption": "Perform hand hygiene and verbalize reporting any abnormalities to the nurse.",
+      "step_caption_start": "11:29",
+      "step_caption_end": "11:39"
+    }
+  ],
+  "video_length": 735
+}

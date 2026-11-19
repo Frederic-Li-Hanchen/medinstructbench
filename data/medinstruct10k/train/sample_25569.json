@@ -1,0 +1,20 @@
+{
+  "sample_id": 25569,
+  "video_id": "4k_cLu9jk8M",
+  "question": "how to properly brush your teeth?",
+  "segment_start": "01:43",
+  "segment_end": "02:22",
+  "steps_list": [
+    {
+      "step_caption": "Brush the cheek side of your teeth holding the toothbrush at a 45-degree angle.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Turn the toothbrush towards your tongue and brush along the tongue line.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:22"
+    }
+  ],
+  "video_length": 184
+}

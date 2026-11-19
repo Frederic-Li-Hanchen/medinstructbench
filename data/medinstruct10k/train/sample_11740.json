@@ -1,0 +1,35 @@
+{
+  "sample_id": 11740,
+  "video_id": "dkv2BrgLKa4",
+  "question": "how to apply AED pads to a patient's chest?",
+  "segment_start": "00:56",
+  "segment_end": "01:18",
+  "steps_list": [
+    {
+      "step_caption": "Peel one white pad from the grey case.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Place pad exactly as shown.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Press firmly to bare skin.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Peel the second pad.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Place pad exactly as shown.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:18"
+    }
+  ],
+  "video_length": 259
+}

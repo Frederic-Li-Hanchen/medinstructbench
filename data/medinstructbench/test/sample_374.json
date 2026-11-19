@@ -1,0 +1,27 @@
+{
+  "sample_id": 374,
+  "question": "How to do chin tucks exercise to treat a headache?",
+  "video_id": "5KML9y1ZIAk",
+  "segment_start": "01:00",
+  "segment_end": "01:39",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Perform a chin tuck by drawing the chin straight in and back toward the throat, without dropping the head down.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Optionally add gentle overpressure by pushing the chin back with your fingers during the tuck.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Alternatively, place the web of your hand against the chin and push back to deepen the stretch.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:39"
+    }
+  ],
+  "video_length": 268
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 51168,
+  "video_id": "hCi733zHvr8",
+  "question": "how to treat a sore leg with toilet paper?",
+  "segment_start": "04:20",
+  "segment_end": "05:22",
+  "steps_list": [
+    {
+      "step_caption": "Wrap your sore leg in toilet paper.",
+      "step_caption_start": "04:20",
+      "step_caption_end": "04:33"
+    },
+    {
+      "step_caption": "Take more toilet paper.",
+      "step_caption_start": "04:33",
+      "step_caption_end": "04:43"
+    },
+    {
+      "step_caption": "Pat down the toilet paper on your leg.",
+      "step_caption_start": "04:43",
+      "step_caption_end": "05:22"
+    }
+  ],
+  "video_length": 730
+}

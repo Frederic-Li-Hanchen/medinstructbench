@@ -1,0 +1,35 @@
+{
+  "sample_id": 56180,
+  "video_id": "Xa6kta6O-Bk",
+  "question": "how to perform cpr on a child?",
+  "segment_start": "00:07",
+  "segment_end": "02:15",
+  "steps_list": [
+    {
+      "step_caption": "Check the area for safety, then see if the child responds by asking questions and gently shaking their shoulders.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Open the airway by gently tilting the head back, then look, listen, and feel for normal breathing for 10 seconds.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "If the child is not breathing, send for emergency help immediately and give 5 initial rescue breaths.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Place the heel of one hand in the center of the chest and perform 30 chest compressions.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Give 2 further rescue breaths, then continue the cycle of 30 chest compressions followed by 2 rescue breaths until help arrives.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "02:15"
+    }
+  ],
+  "video_length": 154
+}

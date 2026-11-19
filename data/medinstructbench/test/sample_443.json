@@ -1,0 +1,42 @@
+{
+  "sample_id": 443,
+  "question": "How to prepare a saline solution for sinus rinsing?",
+  "video_id": "SXUyqna4QZA",
+  "segment_start": "04:07",
+  "segment_end": "04:52",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Make the saline solution with one-half teaspoon of non-iodized salt and one-quarter teaspoon of baking soda in eight ounces of distilled water.",
+      "step_caption_start": "04:07",
+      "step_caption_end": "04:29"
+    },
+    {
+      "step_caption": "Wash your hands thoroughly with soap and water.",
+      "step_caption_start": "04:29",
+      "step_caption_end": "04:34"
+    },
+    {
+      "step_caption": "Rinse and dry your hands on a clean towel.",
+      "step_caption_start": "04:34",
+      "step_caption_end": "04:37"
+    },
+    {
+      "step_caption": "Fill the sinus rinse bottle with warm distilled water.",
+      "step_caption_start": "04:37",
+      "step_caption_end": "04:46"
+    },
+    {
+      "step_caption": "Add the saline powder to the bottle.",
+      "step_caption_start": "04:46",
+      "step_caption_end": "04:50"
+    },
+    {
+      "step_caption": "Screw the nozzle onto the bottle.",
+      "step_caption_start": "04:50",
+      "step_caption_end": "04:52"
+    }
+  ],
+  "video_length": 465
+}

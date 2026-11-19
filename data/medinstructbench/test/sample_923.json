@@ -1,0 +1,42 @@
+{
+  "sample_id": 923,
+  "question": "How to strengthen the butt muscles with a hip bump?",
+  "video_id": "kbe_DqMJfzg",
+  "segment_start": "05:19",
+  "segment_end": "07:04",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Perform the glute medius hip bump: let your pelvis drop to one side, then contract the glute medius to pull it back up and over.",
+      "step_caption_start": "05:19",
+      "step_caption_end": "06:17"
+    },
+    {
+      "step_caption": "Attach a resistance band to a fixed anchor point.",
+      "step_caption_start": "06:17",
+      "step_caption_end": "06:19"
+    },
+    {
+      "step_caption": "Get inside the band by pulling the loop over your head and shoulders.",
+      "step_caption_start": "06:19",
+      "step_caption_end": "06:21"
+    },
+    {
+      "step_caption": "Position the band around your hips.",
+      "step_caption_start": "06:21",
+      "step_caption_end": "06:25"
+    },
+    {
+      "step_caption": "Stand on the working (left) leg with that hip facing the band's anchor point.",
+      "step_caption_start": "06:25",
+      "step_caption_end": "06:37"
+    },
+    {
+      "step_caption": "Perform banded hip bumps: let your hips drop, then squeeze them straight over to the side, hold a second and lower, repeating.",
+      "step_caption_start": "06:37",
+      "step_caption_end": "07:04"
+    }
+  ],
+  "video_length": 518
+}

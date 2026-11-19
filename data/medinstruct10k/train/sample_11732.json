@@ -1,0 +1,20 @@
+{
+  "sample_id": 11732,
+  "video_id": "2FbfRfpI9xg",
+  "question": "how to remove earplugs from the ear?",
+  "segment_start": "00:07",
+  "segment_end": "00:39",
+  "steps_list": [
+    {
+      "step_caption": "Press at the base of the ear to remove the earplug.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Repeat the procedure with the other ear.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:39"
+    }
+  ],
+  "video_length": 44
+}

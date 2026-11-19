@@ -1,0 +1,30 @@
+{
+  "sample_id": 55674,
+  "video_id": "GCBTqFG2_LA",
+  "question": "how to apply cold compresses to the wound?",
+  "segment_start": "00:09",
+  "segment_end": "02:21",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the cold compress by snapping the pack to activate it.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Apply the cold compress to the affected area.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Alternatively, prepare an ice bag and apply it to the affected area.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Regularly check the patient's skin integrity, pulse, and sensation near the compress.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "02:21"
+    }
+  ],
+  "video_length": 335
+}

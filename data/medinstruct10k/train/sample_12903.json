@@ -1,0 +1,30 @@
+{
+  "sample_id": 12903,
+  "video_id": "f2x_zdty8Uc",
+  "question": "how to wash and dry a well-heeled g-tube site?",
+  "segment_start": "02:28",
+  "segment_end": "03:43",
+  "steps_list": [
+    {
+      "step_caption": "Apply soap to one side of a damp washcloth.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Wash around the G-tube site.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Rinse the soap off the site.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:26"
+    },
+    {
+      "step_caption": "Dry the site with the dry part of the washcloth.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:43"
+    }
+  ],
+  "video_length": 398
+}

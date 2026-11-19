@@ -1,0 +1,22 @@
+{
+  "sample_id": 843,
+  "question": "How to perform tabletop to claw poses to increase range of motion in the fingers?",
+  "video_id": "-UtPZqNQuHU",
+  "segment_start": "03:07",
+  "segment_end": "03:41",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Form the tabletop position by bending the fingers at the knuckles while keeping the fingers straight.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Move from the tabletop position into the claw position, alternating between the two.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:41"
+    }
+  ],
+  "video_length": 690
+}

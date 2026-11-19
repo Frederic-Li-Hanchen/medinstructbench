@@ -1,0 +1,35 @@
+{
+  "sample_id": 11155,
+  "video_id": "Rd7U1nvPlqw",
+  "question": "how to apply a bandage to the injured person's foot?",
+  "segment_start": "00:22",
+  "segment_end": "01:17",
+  "steps_list": [
+    {
+      "step_caption": "Start wrapping the bandage around the foot.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Keep wrapping the bandage around the foot.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Wrap the entire area up to the ankle.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Secure the bandage to the foot.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Check if the toes have feeling and can wiggle.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:17"
+    }
+  ],
+  "video_length": 90
+}

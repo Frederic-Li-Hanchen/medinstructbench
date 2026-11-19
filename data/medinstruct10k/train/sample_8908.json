@@ -1,0 +1,30 @@
+{
+  "sample_id": 8908,
+  "video_id": "OUT-tvoTlxM",
+  "question": "how to prepare equipment for a balloon catheter irrigation procedure?",
+  "segment_start": "00:19",
+  "segment_end": "00:46",
+  "steps_list": [
+    {
+      "step_caption": "prepare a 30cc balloon catheter",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "prepare a syringe",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "prepare lubricant",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "prepare a feeding bag",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:46"
+    }
+  ],
+  "video_length": 391
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 61080,
+  "video_id": "IVBZVQGD9GE",
+  "question": "how to use a nebulizer?",
+  "segment_start": "02:27",
+  "segment_end": "03:57",
+  "steps_list": [
+    {
+      "step_caption": "Keep the nebulizer on a flat surface and take out the kit.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Connect the tubing to the nebulizer and medication chamber.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Put the prescribed medicine in the chamber.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Turn on the unit and inhale the medicine via mask.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:35"
+    },
+    {
+      "step_caption": "Clean and wash the nebulization kit after every use.",
+      "step_caption_start": "03:35",
+      "step_caption_end": "03:57"
+    }
+  ],
+  "video_length": 400
+}

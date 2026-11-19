@@ -1,0 +1,40 @@
+{
+  "sample_id": 47131,
+  "video_id": "sfmA8nRc08s",
+  "question": "how to apply a SWAT-T tourniquet",
+  "segment_start": "06:25",
+  "segment_end": "07:47",
+  "steps_list": [
+    {
+      "step_caption": "Unroll the SWAT-T tourniquet.",
+      "step_caption_start": "06:25",
+      "step_caption_end": "06:38"
+    },
+    {
+      "step_caption": "Read the instructions on the wrap.",
+      "step_caption_start": "06:38",
+      "step_caption_end": "06:54"
+    },
+    {
+      "step_caption": "Place the tourniquet between the injury and the heart.",
+      "step_caption_start": "06:54",
+      "step_caption_end": "07:06"
+    },
+    {
+      "step_caption": "Wrap the tourniquet tightly around the limb.",
+      "step_caption_start": "07:06",
+      "step_caption_end": "07:23"
+    },
+    {
+      "step_caption": "Tuck the end of the wrap under itself.",
+      "step_caption_start": "07:23",
+      "step_caption_end": "07:38"
+    },
+    {
+      "step_caption": "Check for an arterial pulse.",
+      "step_caption_start": "07:38",
+      "step_caption_end": "07:47"
+    }
+  ],
+  "video_length": 1043
+}

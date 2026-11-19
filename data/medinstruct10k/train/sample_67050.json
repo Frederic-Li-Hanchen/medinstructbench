@@ -1,0 +1,40 @@
+{
+  "sample_id": 67050,
+  "video_id": "sCReh8GCUjc",
+  "question": "how to tape the knee?",
+  "segment_start": "00:34",
+  "segment_end": "01:33",
+  "steps_list": [
+    {
+      "step_caption": "Mark the site of pain on the knee.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Tear the paper backing off the anchor of an I-strip.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Apply the anchor above the pain site without tension.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Lay the remaining tape around the knee without tension and secure the end anchor.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Mark a second pain site below the first strip of tape.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Cut a second tape strip in half to create two smaller strips.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:33"
+    }
+  ],
+  "video_length": 154
+}

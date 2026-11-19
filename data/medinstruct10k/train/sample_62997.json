@@ -1,0 +1,30 @@
+{
+  "sample_id": 62997,
+  "video_id": "cSErLKCISWg",
+  "question": "how to test your breathing using a stopwatch?",
+  "segment_start": "00:42",
+  "segment_end": "01:37",
+  "steps_list": [
+    {
+      "step_caption": "Obtain a stopwatch, a kitchen timer, or a watch with a second hand.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Sit comfortably, establish a normal breathing rate, take a gentle breath in and out, and pinch your nose.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Start the stopwatch and hold your breath for as long as it is comfortable.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Release your nose when you need to breathe, stop the stopwatch, and check the measured time.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:37"
+    }
+  ],
+  "video_length": 242
+}

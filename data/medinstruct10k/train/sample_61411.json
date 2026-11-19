@@ -1,0 +1,30 @@
+{
+  "sample_id": 61411,
+  "video_id": "w7vXPQRgAJs",
+  "question": "how to treat an allergic reaction to a band-aid?",
+  "segment_start": "01:38",
+  "segment_end": "03:21",
+  "steps_list": [
+    {
+      "step_caption": "Pour cold milk into a bowl over ice to create a cold compress.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Dip a cotton pad into the cold milk and dab it onto the irritated skin.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Use hydrocortisone creams, antihistamine creams, or oral antihistamines to treat severe irritation.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Place gauze over the wound and wrap it with glueless tape as an alternative to adhesive band-aids.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "03:21"
+    }
+  ],
+  "video_length": 204
+}

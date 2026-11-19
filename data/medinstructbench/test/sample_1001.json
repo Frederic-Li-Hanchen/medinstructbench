@@ -1,0 +1,32 @@
+{
+  "sample_id": 1001,
+  "question": "How to recognize if someone has a stroke?",
+  "video_id": "Dg-eZRGscsw",
+  "segment_start": "03:40",
+  "segment_end": "04:57",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Ask the patient to smile and check whether one corner of the mouth droops lower than the other.",
+      "step_caption_start": "03:40",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Raise both of the patient's arms in front of them and check whether one arm drifts down.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "04:10"
+    },
+    {
+      "step_caption": "Have the patient repeat a sentence and listen for slurred speech.",
+      "step_caption_start": "04:10",
+      "step_caption_end": "04:32"
+    },
+    {
+      "step_caption": "Note the time the symptoms began and report it to emergency medical services.",
+      "step_caption_start": "04:32",
+      "step_caption_end": "04:57"
+    }
+  ],
+  "video_length": 326
+}

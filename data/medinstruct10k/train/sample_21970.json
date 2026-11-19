@@ -1,0 +1,25 @@
+{
+  "sample_id": 21970,
+  "video_id": "9GBRx6XhjGs",
+  "question": "how to give yourself an insulin injection?",
+  "segment_start": "00:02",
+  "segment_end": "00:35",
+  "steps_list": [
+    {
+      "step_caption": "Hold the insulin pen and set the appropriate dose.",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:16"
+    },
+    {
+      "step_caption": "Remove the cap from the insulin pen.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Pinch a fold of skin on your abdomen and inject the insulin.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:35"
+    }
+  ],
+  "video_length": 59
+}

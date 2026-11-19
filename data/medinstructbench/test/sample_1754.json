@@ -1,0 +1,27 @@
+{
+  "sample_id": 1754,
+  "question": "How to strengthen the neck muscles by performing cervical flexion?",
+  "video_id": "8NSOwYfrZIo",
+  "segment_start": "05:11",
+  "segment_end": "06:19",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back on a bed with your head positioned beyond the edge.",
+      "step_caption_start": "05:11",
+      "step_caption_end": "05:25"
+    },
+    {
+      "step_caption": "Keeping your face flat toward the ceiling without extending your neck, lower your head and then lift it straight up toward the ceiling.",
+      "step_caption_start": "05:25",
+      "step_caption_end": "06:06"
+    },
+    {
+      "step_caption": "Repeat the head lifts with your face parallel to the ceiling, without extending back or flexing way down.",
+      "step_caption_start": "06:06",
+      "step_caption_end": "06:19"
+    }
+  ],
+  "video_length": 840
+}

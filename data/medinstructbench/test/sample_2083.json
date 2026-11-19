@@ -1,0 +1,52 @@
+{
+  "sample_id": 2083,
+  "question": "How can I do exercises to fix the tight levator scapulae?",
+  "video_id": "wVw1QBIyYv8",
+  "segment_start": "02:26",
+  "segment_end": "03:32",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Bend the elbow of one arm and raise it.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Place the opposite hand underneath the raised elbow.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Lift the elbow up toward the ceiling as far as you can.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Reach the hand of the bent arm down between the shoulder blades.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Turn the head toward the opposite shoulder.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Look down toward the opposite armpit and hold the stretch for 20 to 30 seconds.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:20"
+    },
+    {
+      "step_caption": "Place the free hand on the back of the head.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:22"
+    },
+    {
+      "step_caption": "Gently pull the head down toward the armpit to intensify the stretch and hold for 20 to 30 seconds.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:32"
+    }
+  ],
+  "video_length": 677
+}

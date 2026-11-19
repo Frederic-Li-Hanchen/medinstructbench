@@ -1,0 +1,30 @@
+{
+  "sample_id": 63252,
+  "video_id": "pwyOCAt5FNc",
+  "question": "how to give chest compressions and rescue breaths?",
+  "segment_start": "01:24",
+  "segment_end": "01:54",
+  "steps_list": [
+    {
+      "step_caption": "Push the shock button on the AED.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Position hands on the chest for compressions.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Perform chest compressions.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Give rescue breaths.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "01:54"
+    }
+  ],
+  "video_length": 118
+}

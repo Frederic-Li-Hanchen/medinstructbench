@@ -1,0 +1,30 @@
+{
+  "sample_id": 27652,
+  "video_id": "C2VPINb9MEg",
+  "question": "how to perform team CPR and use an AED",
+  "segment_start": "05:34",
+  "segment_end": "06:20",
+  "steps_list": [
+    {
+      "step_caption": "Provide continuous compressions while the AED is being set up.",
+      "step_caption_start": "05:34",
+      "step_caption_end": "05:52"
+    },
+    {
+      "step_caption": "Clear the patient while the AED analyzes the heart rhythm.",
+      "step_caption_start": "05:52",
+      "step_caption_end": "06:00"
+    },
+    {
+      "step_caption": "Ensure everyone remains clear of the patient while the AED charges.",
+      "step_caption_start": "06:00",
+      "step_caption_end": "06:11"
+    },
+    {
+      "step_caption": "Deliver the shock and immediately switch compressors to resume CPR.",
+      "step_caption_start": "06:11",
+      "step_caption_end": "06:20"
+    }
+  ],
+  "video_length": 450
+}

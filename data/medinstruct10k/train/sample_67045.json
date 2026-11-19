@@ -1,0 +1,25 @@
+{
+  "sample_id": 67045,
+  "video_id": "Uwt5jubIVlo",
+  "question": "how to perform an ABC assessment for rescue breathing?",
+  "segment_start": "00:18",
+  "segment_end": "02:00",
+  "steps_list": [
+    {
+      "step_caption": "Perform a chin lift and head tilt to open the victim's airway.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Look, listen, and feel for breathing by placing your ear and cheek near the victim's face.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Check for a pulse on the carotid artery and determine if rescue breaths or CPR are needed.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "02:00"
+    }
+  ],
+  "video_length": 122
+}

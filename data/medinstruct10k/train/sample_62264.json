@@ -1,0 +1,35 @@
+{
+  "sample_id": 62264,
+  "video_id": "sJOX6fWcwso",
+  "question": "how to use a hands free crutch",
+  "segment_start": "00:05",
+  "segment_end": "01:27",
+  "steps_list": [
+    {
+      "step_caption": "Put on the parachute harness to act as a seat.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Connect the crutch mast to the harness.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Lean onto the mast to walk.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Navigate stairs safely with one hand free.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Disconnect the mast to enter a vehicle.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:27"
+    }
+  ],
+  "video_length": 89
+}

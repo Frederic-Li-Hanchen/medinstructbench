@@ -1,0 +1,42 @@
+{
+  "sample_id": 305,
+  "question": "How to stretch someone else's hip with a band for hip pain relief?",
+  "video_id": "tgG7q4jDJik",
+  "segment_start": "07:29",
+  "segment_end": "09:49",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Have the patient lie supine on a treatment table of appropriate height.",
+      "step_caption_start": "07:29",
+      "step_caption_end": "07:45"
+    },
+    {
+      "step_caption": "Have the patient bend the hip and bring the knee up.",
+      "step_caption_start": "07:45",
+      "step_caption_end": "07:56"
+    },
+    {
+      "step_caption": "Loop a towel around your waist and around the patient's thigh.",
+      "step_caption_start": "07:56",
+      "step_caption_end": "08:08"
+    },
+    {
+      "step_caption": "Position the towel high around the patient's femur near the hip.",
+      "step_caption_start": "08:08",
+      "step_caption_end": "08:14"
+    },
+    {
+      "step_caption": "Hold the patient's knee and bring the hip to 90 degrees of flexion with the patient relaxed.",
+      "step_caption_start": "08:14",
+      "step_caption_end": "08:21"
+    },
+    {
+      "step_caption": "Push outward with your waist while stabilizing the knee to apply lateral hip traction, and hold it as long as it feels good.",
+      "step_caption_start": "08:21",
+      "step_caption_end": "09:49"
+    }
+  ],
+  "video_length": 638
+}

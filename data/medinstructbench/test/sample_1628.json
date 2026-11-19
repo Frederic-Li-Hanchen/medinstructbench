@@ -1,0 +1,27 @@
+{
+  "sample_id": 1628,
+  "question": "How to stretch a high shoulder with an upper trapezius stretch?",
+  "video_id": "fWrVRQwcxXg",
+  "segment_start": "02:14",
+  "segment_end": "03:24",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Reach the arm on the high-shoulder side behind you across the lower back as far as it will go.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Place the opposite hand on top of your head.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "02:49"
+    },
+    {
+      "step_caption": "Pull the ear toward the opposite shoulder and hold the upper trapezius stretch for 15 seconds, repeating up to five times.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "03:24"
+    }
+  ],
+  "video_length": 490
+}

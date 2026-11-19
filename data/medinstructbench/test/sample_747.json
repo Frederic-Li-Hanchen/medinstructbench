@@ -1,0 +1,62 @@
+{
+  "sample_id": 747,
+  "question": "How to use a band while standing near a door for pain relief from a neck bulging disc pain?",
+  "video_id": "K8uaclac7PU",
+  "segment_start": "09:08",
+  "segment_end": "10:34",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Take the pull-up band and grab its two ends.",
+      "step_caption_start": "09:08",
+      "step_caption_end": "09:15"
+    },
+    {
+      "step_caption": "Place a towel in the middle of the band for comfort.",
+      "step_caption_start": "09:15",
+      "step_caption_end": "09:18"
+    },
+    {
+      "step_caption": "Position the band at the base of the skull.",
+      "step_caption_start": "09:18",
+      "step_caption_end": "09:23"
+    },
+    {
+      "step_caption": "Go up to a door frame and place the two ends of the band against it.",
+      "step_caption_start": "09:23",
+      "step_caption_end": "09:31"
+    },
+    {
+      "step_caption": "Step backward into a scissored stance.",
+      "step_caption_start": "09:31",
+      "step_caption_end": "09:43"
+    },
+    {
+      "step_caption": "Tuck the chin slightly.",
+      "step_caption_start": "09:43",
+      "step_caption_end": "09:46"
+    },
+    {
+      "step_caption": "Slide the hands up the door frame to build neck traction and hold about 15 seconds.",
+      "step_caption_start": "09:46",
+      "step_caption_end": "10:06"
+    },
+    {
+      "step_caption": "Lower your body weight for more traction and hold 15 to 30 seconds with slow breathing.",
+      "step_caption_start": "10:06",
+      "step_caption_end": "10:21"
+    },
+    {
+      "step_caption": "Relax and release the traction.",
+      "step_caption_start": "10:21",
+      "step_caption_end": "10:24"
+    },
+    {
+      "step_caption": "Repeat the traction up to five times, going a little further each time.",
+      "step_caption_start": "10:24",
+      "step_caption_end": "10:34"
+    }
+  ],
+  "video_length": 645
+}

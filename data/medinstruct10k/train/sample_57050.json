@@ -1,0 +1,35 @@
+{
+  "sample_id": 57050,
+  "video_id": "fxw3c3jFWVI",
+  "question": "how to collect urine from a patient?",
+  "segment_start": "00:27",
+  "segment_end": "02:06",
+  "steps_list": [
+    {
+      "step_caption": "Prepare necessary equipment.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Clean the sample port with an alcohol wipe.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Draw urine from the port using a needle and syringe.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Transfer the urine into a sterile specimen cup and dispose of the syringe.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Seal and label the specimen cup for the lab.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:06"
+    }
+  ],
+  "video_length": 132
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 24218,
+  "video_id": "qnkb3vH4NGY",
+  "question": "how to perform female urinary catheterization",
+  "segment_start": "04:47",
+  "segment_end": "06:00",
+  "steps_list": [
+    {
+      "step_caption": "Cleanse the area using cotton balls.",
+      "step_caption_start": "04:47",
+      "step_caption_end": "05:20"
+    },
+    {
+      "step_caption": "Insert the lubricated catheter into the urethra until urine is seen.",
+      "step_caption_start": "05:20",
+      "step_caption_end": "05:31"
+    },
+    {
+      "step_caption": "Stabilize the catheter with your hand.",
+      "step_caption_start": "05:31",
+      "step_caption_end": "05:37"
+    },
+    {
+      "step_caption": "Inflate the balloon with the syringe and then disconnect it.",
+      "step_caption_start": "05:37",
+      "step_caption_end": "05:53"
+    },
+    {
+      "step_caption": "Gently tug back on the catheter to ensure it is in place.",
+      "step_caption_start": "05:53",
+      "step_caption_end": "06:00"
+    }
+  ],
+  "video_length": 473
+}

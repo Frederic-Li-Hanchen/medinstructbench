@@ -1,0 +1,45 @@
+{
+  "sample_id": 60077,
+  "video_id": "_jIHEYYERdQ",
+  "question": "how to insert the contact lenses into the eye?",
+  "segment_start": "00:53",
+  "segment_end": "06:22",
+  "steps_list": [
+    {
+      "step_caption": "Place the contact lens onto the tip of the index finger.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Insert the contact lens into one eye.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Prepare the second contact lens for insertion.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Insert the second contact lens into the other eye.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Get tips on how to decrease eye sensitivity.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "04:38"
+    },
+    {
+      "step_caption": "Remove the first contact lens from the eye.",
+      "step_caption_start": "04:38",
+      "step_caption_end": "05:23"
+    },
+    {
+      "step_caption": "Remove the second contact lens and review final tips.",
+      "step_caption_start": "05:23",
+      "step_caption_end": "06:22"
+    }
+  ],
+  "video_length": 504
+}

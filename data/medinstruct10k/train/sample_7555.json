@@ -1,0 +1,20 @@
+{
+  "sample_id": 7555,
+  "video_id": "V7XUqWlqpdU",
+  "question": "how to apply antiseptic gel to a finger wound?",
+  "segment_start": "08:47",
+  "segment_end": "09:17",
+  "steps_list": [
+    {
+      "step_caption": "Wipe your finger.",
+      "step_caption_start": "08:47",
+      "step_caption_end": "09:02"
+    },
+    {
+      "step_caption": "Apply antiseptic to your finger.",
+      "step_caption_start": "09:02",
+      "step_caption_end": "09:17"
+    }
+  ],
+  "video_length": 569
+}

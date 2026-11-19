@@ -1,0 +1,25 @@
+{
+  "sample_id": 2971,
+  "video_id": "tNf-ZBl-LdE",
+  "question": "how to wash the wound?",
+  "segment_start": "00:53",
+  "segment_end": "01:11",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands first",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Prepare a clean, wet, and soapy washcloth",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Gently wash around the wound",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:11"
+    }
+  ],
+  "video_length": 197
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 55738,
+  "video_id": "Nk5azpof60Q",
+  "question": "how to feed a resident in bed",
+  "segment_start": "12:42",
+  "segment_end": "13:49",
+  "steps_list": [
+    {
+      "step_caption": "Place a clothing protector on the resident",
+      "step_caption_start": "12:42",
+      "step_caption_end": "12:55"
+    },
+    {
+      "step_caption": "Sit the resident upright to prevent choking",
+      "step_caption_start": "12:55",
+      "step_caption_end": "13:04"
+    },
+    {
+      "step_caption": "Pour water into a cup",
+      "step_caption_start": "13:04",
+      "step_caption_end": "13:21"
+    },
+    {
+      "step_caption": "Offer the resident a sip of water",
+      "step_caption_start": "13:21",
+      "step_caption_end": "13:28"
+    },
+    {
+      "step_caption": "Wipe the resident's mouth",
+      "step_caption_start": "13:28",
+      "step_caption_end": "13:36"
+    },
+    {
+      "step_caption": "Open the applesauce",
+      "step_caption_start": "13:36",
+      "step_caption_end": "13:49"
+    }
+  ],
+  "video_length": 1516
+}

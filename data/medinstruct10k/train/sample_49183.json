@@ -1,0 +1,30 @@
+{
+  "sample_id": 49183,
+  "video_id": "qwnvjQCpU1k",
+  "question": "how to perform back-pressure arm-lift resuscitation",
+  "segment_start": "08:47",
+  "segment_end": "08:58",
+  "steps_list": [
+    {
+      "step_caption": "Pull the person's arms backward.",
+      "step_caption_start": "08:47",
+      "step_caption_end": "08:50"
+    },
+    {
+      "step_caption": "Press the person's back.",
+      "step_caption_start": "08:50",
+      "step_caption_end": "08:54"
+    },
+    {
+      "step_caption": "Pull the person's arms backward.",
+      "step_caption_start": "08:54",
+      "step_caption_end": "08:57"
+    },
+    {
+      "step_caption": "Press the person's back.",
+      "step_caption_start": "08:57",
+      "step_caption_end": "08:58"
+    }
+  ],
+  "video_length": 1298
+}

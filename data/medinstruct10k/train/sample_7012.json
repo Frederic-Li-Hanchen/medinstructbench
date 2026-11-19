@@ -1,0 +1,40 @@
+{
+  "sample_id": 7012,
+  "video_id": "JZAqAMKaMyI",
+  "question": "how to use a nebulizer?",
+  "segment_start": "04:16",
+  "segment_end": "05:15",
+  "steps_list": [
+    {
+      "step_caption": "Connect the tubing to the air outlet of the compressor.",
+      "step_caption_start": "04:16",
+      "step_caption_end": "04:26"
+    },
+    {
+      "step_caption": "Pour the prescribed medication into the nebulizer cup.",
+      "step_caption_start": "04:26",
+      "step_caption_end": "04:33"
+    },
+    {
+      "step_caption": "Attach the other end of the tubing to the nebulizer cup.",
+      "step_caption_start": "04:33",
+      "step_caption_end": "04:43"
+    },
+    {
+      "step_caption": "Turn on the power switch.",
+      "step_caption_start": "04:43",
+      "step_caption_end": "04:48"
+    },
+    {
+      "step_caption": "Place the mouthpiece in your mouth and take slow, deep breaths.",
+      "step_caption_start": "04:48",
+      "step_caption_end": "05:00"
+    },
+    {
+      "step_caption": "If using a mask, place it over your nose and mouth and breathe slowly.",
+      "step_caption_start": "05:00",
+      "step_caption_end": "05:15"
+    }
+  ],
+  "video_length": 403
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 63536,
+  "video_id": "fCF7GtMPN5A",
+  "question": "how to perform chest compressions?",
+  "segment_start": "01:17",
+  "segment_end": "02:10",
+  "steps_list": [
+    {
+      "step_caption": "Put your mobile phone on loud speaker to communicate with emergency services without delaying CPR.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Kneel at the side of the casualty level with their chest.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Place the heel of one hand in the centre of the chest, towards the bottom of the breastbone.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Place the heel of your other hand on top of the first hand, interlock your fingers, and raise them away from the ribs.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Lean over the casualty with your arms straight and press down on the breastbone to a depth of 5-6cm.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Release all pressure from your hands while maintaining contact with the chest, allowing it to rise fully.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:10"
+    }
+  ],
+  "video_length": 332
+}

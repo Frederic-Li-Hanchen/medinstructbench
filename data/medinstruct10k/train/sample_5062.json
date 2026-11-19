@@ -1,0 +1,25 @@
+{
+  "sample_id": 5062,
+  "video_id": "ydeKunqP8aU",
+  "question": "how to clean a scraped knee?",
+  "segment_start": "00:36",
+  "segment_end": "01:03",
+  "steps_list": [
+    {
+      "step_caption": "Retrieve an antiseptic wipe from a first aid kit.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Remove the antiseptic wipe from its packaging.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Clean the scraped knee with the antiseptic wipe.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:03"
+    }
+  ],
+  "video_length": 283
+}

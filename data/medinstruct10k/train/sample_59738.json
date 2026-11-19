@@ -1,0 +1,25 @@
+{
+  "sample_id": 59738,
+  "video_id": "HE4m2gzH8J8",
+  "question": "how to remove wax from the hearing aid?",
+  "segment_start": "01:44",
+  "segment_end": "03:03",
+  "steps_list": [
+    {
+      "step_caption": "Use a wire loop cleaning tool to get the wax out of the receiver tubing.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Use a new wax guard to replace the old one which has been plugged with wax.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Check the hearing aid for feedback to make sure it is working.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "03:03"
+    }
+  ],
+  "video_length": 206
+}

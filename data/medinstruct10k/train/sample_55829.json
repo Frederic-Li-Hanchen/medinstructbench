@@ -1,0 +1,35 @@
+{
+  "sample_id": 55829,
+  "video_id": "dLeC5cNTyJo",
+  "question": "how to use a water flosser",
+  "segment_start": "01:27",
+  "segment_end": "03:23",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the water pressure.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Hold the button on the handle.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Aim the flosser into your mouth.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Choose from the different flosser heads.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Change the flosser head.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:23"
+    }
+  ],
+  "video_length": 408
+}

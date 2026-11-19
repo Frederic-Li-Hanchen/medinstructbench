@@ -1,0 +1,177 @@
+{
+  "sample_id": 357,
+  "question": "How to suction a child's tracheostomy?",
+  "video_id": "udxHIUUzrRk",
+  "segment_start": "00:21",
+  "segment_end": "05:19",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Gather the required supplies, including PPE, a sterile suction catheter, a self-inflating bag, saline, a pulse oximeter, a suction source, a stethoscope and a trach to-go bag, and perform hand hygiene before patient contact.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Ensure procedure supplies and emergency resuscitation equipment are functioning and at the bedside.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Verify the suction unit is on and the pressure is within the recommended range.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Set suction pressure to 80-100 mmHg for infants or 100-120 mmHg for children.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Check the negative pressure by occluding the end of the suction tubing.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Select a suction catheter of appropriate type and size with measurement markings.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Verify the premeasured catheter insertion length before inserting the catheter.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Record the insertion length in the child's record and display it at the bedside.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Perform hand hygiene.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Don gloves.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Open the sterile suction catheter package on a clean surface, maintaining sterility.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Set up a flush solution by filling the container with sterile water or saline.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Coil the suction catheter around the dominant hand.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:09"
+    },
+    {
+      "step_caption": "Connect the suction tubing to the suction catheter with the non-dominant hand.",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Pre-oxygenate the child with 100% oxygen for 30-60 seconds.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Disconnect the child from the ventilator circuit with the non-dominant hand.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:38"
+    },
+    {
+      "step_caption": "Insert the suction catheter into the tracheostomy tube to the premeasured length.",
+      "step_caption_start": "03:38",
+      "step_caption_end": "03:43"
+    },
+    {
+      "step_caption": "Withdraw the catheter with a twirling motion while applying suction for under 10 seconds.",
+      "step_caption_start": "03:43",
+      "step_caption_end": "04:01"
+    },
+    {
+      "step_caption": "Coil the suction catheter around the dominant hand.",
+      "step_caption_start": "04:01",
+      "step_caption_end": "04:04"
+    },
+    {
+      "step_caption": "Reconnect the child to the ventilator circuit with the non-dominant hand.",
+      "step_caption_start": "04:04",
+      "step_caption_end": "04:08"
+    },
+    {
+      "step_caption": "Hyperoxygenate the child for 30 seconds after suctioning.",
+      "step_caption_start": "04:08",
+      "step_caption_end": "04:14"
+    },
+    {
+      "step_caption": "Assess the need for more suctioning and repeat catheter passes as needed.",
+      "step_caption_start": "04:14",
+      "step_caption_end": "04:19"
+    },
+    {
+      "step_caption": "Flush the catheter with sterile water or saline.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:26"
+    },
+    {
+      "step_caption": "Allow the child sufficient recovery time between catheter passes.",
+      "step_caption_start": "04:26",
+      "step_caption_end": "04:32"
+    },
+    {
+      "step_caption": "Assess tracheostomy tube patency if secretions do not clear after repeated passes.",
+      "step_caption_start": "04:32",
+      "step_caption_end": "04:43"
+    },
+    {
+      "step_caption": "Pull the glove off inside out around the coiled catheter.",
+      "step_caption_start": "04:43",
+      "step_caption_end": "04:51"
+    },
+    {
+      "step_caption": "Remove the other glove and discard it in a waste container.",
+      "step_caption_start": "04:51",
+      "step_caption_end": "04:55"
+    },
+    {
+      "step_caption": "Flush the connecting tubing with sterile water or saline.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "04:59"
+    },
+    {
+      "step_caption": "Secure the suction device at the bedside in clear view.",
+      "step_caption_start": "04:59",
+      "step_caption_end": "05:06"
+    },
+    {
+      "step_caption": "Assess the child's cardiopulmonary status and breath sounds.",
+      "step_caption_start": "05:06",
+      "step_caption_end": "05:13"
+    },
+    {
+      "step_caption": "Discard the used supplies.",
+      "step_caption_start": "05:13",
+      "step_caption_end": "05:15"
+    },
+    {
+      "step_caption": "Remove personal protective equipment.",
+      "step_caption_start": "05:15",
+      "step_caption_end": "05:17"
+    },
+    {
+      "step_caption": "Perform hand hygiene.",
+      "step_caption_start": "05:17",
+      "step_caption_end": "05:19"
+    }
+  ],
+  "video_length": 335
+}

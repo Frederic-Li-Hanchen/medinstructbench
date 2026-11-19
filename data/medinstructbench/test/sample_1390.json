@@ -1,0 +1,22 @@
+{
+  "sample_id": 1390,
+  "question": "How to perform a varus stress test to diagnose sports-related injuries? ",
+  "video_id": "NpW7rSF1PXs",
+  "segment_start": "07:41",
+  "segment_end": "07:46",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Position the patient's slightly flexed leg and support it against your body.",
+      "step_caption_start": "07:41",
+      "step_caption_end": "07:43"
+    },
+    {
+      "step_caption": "Stabilize the thigh and apply a varus stress to the knee to test the lateral collateral ligament.",
+      "step_caption_start": "07:43",
+      "step_caption_end": "07:46"
+    }
+  ],
+  "video_length": 616
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 23991,
+  "video_id": "YheJhyQ168Y",
+  "question": "how to use an epi pen?",
+  "segment_start": "05:42",
+  "segment_end": "06:12",
+  "steps_list": [
+    {
+      "step_caption": "Hold the epi pen with a nice fist.",
+      "step_caption_start": "05:42",
+      "step_caption_end": "05:57"
+    },
+    {
+      "step_caption": "Take the cap off.",
+      "step_caption_start": "05:57",
+      "step_caption_end": "05:58"
+    },
+    {
+      "step_caption": "Inject it and hold it in place for ten seconds.",
+      "step_caption_start": "05:58",
+      "step_caption_end": "06:02"
+    },
+    {
+      "step_caption": "Pull it out.",
+      "step_caption_start": "06:02",
+      "step_caption_end": "06:12"
+    }
+  ],
+  "video_length": 502
+}

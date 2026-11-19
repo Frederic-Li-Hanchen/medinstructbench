@@ -1,0 +1,35 @@
+{
+  "sample_id": 58538,
+  "video_id": "f9OreW1n0qU",
+  "question": "how to measure vital signs",
+  "segment_start": "01:02",
+  "segment_end": "03:16",
+  "steps_list": [
+    {
+      "step_caption": "Take temperature.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Take pulse.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Observe respirations.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Take blood pressure.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Take oxygen saturation.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:16"
+    }
+  ],
+  "video_length": 200
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 59343,
+  "video_id": "VsEbcdwNPf8",
+  "question": "how to make a poultice for a boil?",
+  "segment_start": "00:00",
+  "segment_end": "02:38",
+  "steps_list": [
+    {
+      "step_caption": "Gather ingredients and pour milk into a spoon.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Break off a piece of bread.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Place the bread in the spoon and add more milk to soak it.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Heat the spoon on a hot burner until the milk boils.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Transfer the heated poultice onto a bandage to apply to the boil.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:38"
+    }
+  ],
+  "video_length": 158
+}

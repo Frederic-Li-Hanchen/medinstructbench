@@ -1,0 +1,35 @@
+{
+  "sample_id": 2641,
+  "video_id": "jjlkZKAXlQ8",
+  "question": "how to apply a tourniquet?",
+  "segment_start": "00:52",
+  "segment_end": "02:05",
+  "steps_list": [
+    {
+      "step_caption": "Thread the strap through the first buckle",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Place the tourniquet around the arm",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Pull the strap tight",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Turn the windlass rod until the bleeding stops and lock it in place",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Secure the remaining strap and time strap",
+      "step_caption_start": "01:44",
+      "step_caption_end": "02:05"
+    }
+  ],
+  "video_length": 296
+}

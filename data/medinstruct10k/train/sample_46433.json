@@ -1,0 +1,25 @@
+{
+  "sample_id": 46433,
+  "video_id": "wqTQleYPnfg",
+  "question": "how to use a fleece cover for a heating pad",
+  "segment_start": "17:54",
+  "segment_end": "18:28",
+  "steps_list": [
+    {
+      "step_caption": "Grab the heating pad.",
+      "step_caption_start": "17:54",
+      "step_caption_end": "18:09"
+    },
+    {
+      "step_caption": "Smooth the heating pad.",
+      "step_caption_start": "18:09",
+      "step_caption_end": "18:17"
+    },
+    {
+      "step_caption": "Put the heating pad into the cover.",
+      "step_caption_start": "18:17",
+      "step_caption_end": "18:28"
+    }
+  ],
+  "video_length": 1128
+}

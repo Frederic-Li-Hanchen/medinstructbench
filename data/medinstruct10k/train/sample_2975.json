@@ -1,0 +1,25 @@
+{
+  "sample_id": 2975,
+  "video_id": "nTJx4e7wB_w",
+  "question": "how to clean a wound?",
+  "segment_start": "00:57",
+  "segment_end": "01:26",
+  "steps_list": [
+    {
+      "step_caption": "Wipe the blood off the wound to inspect the injury.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Tear open the alcohol prep pad wrapper.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Take the alcohol prep pad out of the wrapper.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:26"
+    }
+  ],
+  "video_length": 322
+}

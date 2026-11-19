@@ -1,0 +1,47 @@
+{
+  "sample_id": 1558,
+  "question": "How to turn on the TENS unit to operate it?",
+  "video_id": "EB3d57MXtG8",
+  "segment_start": "06:11",
+  "segment_end": "09:23",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Open the front door of the TENS unit by flipping it down to expose the controls.",
+      "step_caption_start": "06:11",
+      "step_caption_end": "06:21"
+    },
+    {
+      "step_caption": "Press the on/off button to power on the unit.",
+      "step_caption_start": "06:21",
+      "step_caption_end": "06:35"
+    },
+    {
+      "step_caption": "Press the mode button to select a burst or modulation mode.",
+      "step_caption_start": "06:35",
+      "step_caption_end": "07:39"
+    },
+    {
+      "step_caption": "Press the timer button to set the treatment time to 30 minutes.",
+      "step_caption_start": "07:39",
+      "step_caption_end": "08:09"
+    },
+    {
+      "step_caption": "Close the front door of the unit.",
+      "step_caption_start": "08:09",
+      "step_caption_end": "08:11"
+    },
+    {
+      "step_caption": "Turn the right intensity dial on top of the unit to start stimulation.",
+      "step_caption_start": "08:11",
+      "step_caption_end": "08:48"
+    },
+    {
+      "step_caption": "Turn up the intensity until the tingling is strong but comfortable, without muscle twitching.",
+      "step_caption_start": "08:48",
+      "step_caption_end": "09:23"
+    }
+  ],
+  "video_length": 764
+}

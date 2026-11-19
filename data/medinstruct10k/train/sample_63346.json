@@ -1,0 +1,20 @@
+{
+  "sample_id": 63346,
+  "video_id": "Zkm6zmY8X8g",
+  "question": "how to demonstrate the use of crutches?",
+  "segment_start": "00:22",
+  "segment_end": "00:31",
+  "steps_list": [
+    {
+      "step_caption": "Get underarm crutches for demonstrations.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Demonstrate walking.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:31"
+    }
+  ],
+  "video_length": 100
+}

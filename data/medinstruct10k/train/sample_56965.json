@@ -1,0 +1,40 @@
+{
+  "sample_id": 56965,
+  "video_id": "784-9G9cdNQ",
+  "question": "how to measure cervical rotation range of motion?",
+  "segment_start": "03:58",
+  "segment_end": "05:58",
+  "steps_list": [
+    {
+      "step_caption": "Perform a passive and active clearing test for cervical rotation to ensure the patient experiences no pain.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:41"
+    },
+    {
+      "step_caption": "Position the goniometer with the stationary arm parallel to the acromion processes and the movable arm aligned with the nose.",
+      "step_caption_start": "04:41",
+      "step_caption_end": "05:01"
+    },
+    {
+      "step_caption": "Stabilize the opposite shoulder, instruct the patient to actively rotate their head to the right, and record the measurement.",
+      "step_caption_start": "05:01",
+      "step_caption_end": "05:15"
+    },
+    {
+      "step_caption": "Perform the active and passive clearing test for cervical rotation to the left.",
+      "step_caption_start": "05:15",
+      "step_caption_end": "05:31"
+    },
+    {
+      "step_caption": "Reposition the goniometer using the same landmarks to prepare for measuring the left side.",
+      "step_caption_start": "05:31",
+      "step_caption_end": "05:42"
+    },
+    {
+      "step_caption": "Stabilize the opposite shoulder, instruct the patient to actively rotate their head to the left, and record the measurement.",
+      "step_caption_start": "05:42",
+      "step_caption_end": "05:58"
+    }
+  ],
+  "video_length": 366
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 8375,
+  "video_id": "FimcF3myU0g",
+  "question": "how to insert remove and care for soft contact lenses?",
+  "segment_start": "00:00",
+  "segment_end": "00:37",
+  "steps_list": [
+    {
+      "step_caption": "Wash and dry your hands.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:14"
+    },
+    {
+      "step_caption": "Remove the lens from its case and clean it.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Examine the lens to make sure it is not inside out.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:37"
+    }
+  ],
+  "video_length": 107
+}

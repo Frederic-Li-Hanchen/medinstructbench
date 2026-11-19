@@ -1,0 +1,25 @@
+{
+  "sample_id": 2895,
+  "video_id": "-6QJTTsp0_o",
+  "question": "how to read the stretch indicators on a SWAT-T tourniquet",
+  "segment_start": "02:25",
+  "segment_end": "03:01",
+  "steps_list": [
+    {
+      "step_caption": "Locate the stretch instructions printed on the SWAT-T tourniquet.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Identify the markings indicating 'stretch, wrap, tuck' and note the shapes that change form.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Pull the tourniquet to stretch the shapes, confirming proper tension when ovals become circles and diamonds become squares.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:01"
+    }
+  ],
+  "video_length": 418
+}

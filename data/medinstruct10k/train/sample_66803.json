@@ -1,0 +1,40 @@
+{
+  "sample_id": 66803,
+  "video_id": "bYRYS6YglnQ",
+  "question": "how to perform the head-tilt chin-lift maneuver and give rescue breaths during CPR?",
+  "segment_start": "00:34",
+  "segment_end": "01:16",
+  "steps_list": [
+    {
+      "step_caption": "Place one hand on the forehead and fingers on the bony part of the chin.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Gently tilt the head back while lifting the chin.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Hold the airway open and pinch the nose shut.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Take a deep breath and tightly seal your mouth over theirs.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Blow into the mouth for one second, ensuring the chest rises.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Give a second breath, or reposition the airway if the chest fails to rise.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:16"
+    }
+  ],
+  "video_length": 120
+}

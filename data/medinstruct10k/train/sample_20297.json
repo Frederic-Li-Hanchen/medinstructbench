@@ -1,0 +1,30 @@
+{
+  "sample_id": 20297,
+  "video_id": "kGFbbYUScQ4",
+  "question": "how to treat a choking infant?",
+  "segment_start": "00:43",
+  "segment_end": "01:13",
+  "steps_list": [
+    {
+      "step_caption": "Hold the infant securely to prevent dropping them",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Support the infant's jaw and head with your hand",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Turn the infant face-down and straddle them over your forearm",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Deliver forceful downward blows to the infant's back",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:13"
+    }
+  ],
+  "video_length": 168
+}

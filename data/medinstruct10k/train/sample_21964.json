@@ -1,0 +1,30 @@
+{
+  "sample_id": 21964,
+  "video_id": "xyD0ykxm_9U",
+  "question": "how to inject insulin into the body?",
+  "segment_start": "03:10",
+  "segment_end": "03:54",
+  "steps_list": [
+    {
+      "step_caption": "Slowly push the plunger to inject the insulin.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Remove the needle from the skin.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Dispose of the needle in a biohazard box without recapping it.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Apply pressure to the injection site with a gauze if bleeding occurs.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:54"
+    }
+  ],
+  "video_length": 233
+}

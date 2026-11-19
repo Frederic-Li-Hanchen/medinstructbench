@@ -1,0 +1,30 @@
+{
+  "sample_id": 14572,
+  "video_id": "QWeHy7W669A",
+  "question": "how to collect a urine specimen from an indwelling catheter",
+  "segment_start": "01:13",
+  "segment_end": "02:07",
+  "steps_list": [
+    {
+      "step_caption": "Introduce yourself, explain the procedure, perform hand hygiene, and identify the patient.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Put on gloves.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Expose the patient carefully.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Clamp the catheter tubing just below the port.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:07"
+    }
+  ],
+  "video_length": 303
+}

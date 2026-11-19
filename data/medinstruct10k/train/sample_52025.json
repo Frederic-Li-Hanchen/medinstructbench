@@ -1,0 +1,35 @@
+{
+  "sample_id": 52025,
+  "video_id": "L5PPi7hBgWQ",
+  "question": "how to take manual blood pressure",
+  "segment_start": "07:44",
+  "segment_end": "09:59",
+  "steps_list": [
+    {
+      "step_caption": "Put on the blood pressure cuff",
+      "step_caption_start": "07:44",
+      "step_caption_end": "08:57"
+    },
+    {
+      "step_caption": "Place the stethoscope diaphragm under the cuff",
+      "step_caption_start": "08:57",
+      "step_caption_end": "09:07"
+    },
+    {
+      "step_caption": "Tighten the valve on the pump bulb",
+      "step_caption_start": "09:07",
+      "step_caption_end": "09:23"
+    },
+    {
+      "step_caption": "Inflate the cuff by squeezing the pump bulb",
+      "step_caption_start": "09:23",
+      "step_caption_end": "09:44"
+    },
+    {
+      "step_caption": "Slowly deflate the cuff and listen for the systolic reading",
+      "step_caption_start": "09:44",
+      "step_caption_end": "09:59"
+    }
+  ],
+  "video_length": 796
+}

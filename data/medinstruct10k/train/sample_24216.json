@@ -1,0 +1,30 @@
+{
+  "sample_id": 24216,
+  "video_id": "qnkb3vH4NGY",
+  "question": "how to test the inflation of a balloon?",
+  "segment_start": "03:58",
+  "segment_end": "04:23",
+  "steps_list": [
+    {
+      "step_caption": "Attach the syringe to the catheter port.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:02"
+    },
+    {
+      "step_caption": "Push the syringe plunger to inflate the balloon.",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:09"
+    },
+    {
+      "step_caption": "Release the plunger to allow the balloon to passively deflate.",
+      "step_caption_start": "04:09",
+      "step_caption_end": "04:15"
+    },
+    {
+      "step_caption": "Leave the syringe connected and set the catheter aside.",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:23"
+    }
+  ],
+  "video_length": 473
+}

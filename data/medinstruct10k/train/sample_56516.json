@@ -1,0 +1,30 @@
+{
+  "sample_id": 56516,
+  "video_id": "gA7GpvB10UY",
+  "question": "how to put in contact lenses",
+  "segment_start": "00:00",
+  "segment_end": "03:07",
+  "steps_list": [
+    {
+      "step_caption": "Wash and dry your hands.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Put the right contact lens into your eye.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Put the left contact lens into your eye.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Empty the old solution from the contact case and fill it with new solution.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "03:07"
+    }
+  ],
+  "video_length": 188
+}

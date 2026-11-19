@@ -1,0 +1,37 @@
+{
+  "sample_id": 423,
+  "question": "How to drain a blood blister?",
+  "video_id": "oR7SqDe4NoY",
+  "segment_start": "00:26",
+  "segment_end": "02:32",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Take a paper clip and unbend it to straighten one end.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Clean the paper clip with soap and water and alcohol.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Heat the tip of the paper clip in a flame until it turns red.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Press the hot paper clip tip onto the nail to bore a small hole and release the trapped blood.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Bandage the finger and keep it clean and dry like a cut.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:32"
+    }
+  ],
+  "video_length": 158
+}

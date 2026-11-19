@@ -1,0 +1,25 @@
+{
+  "sample_id": 1295,
+  "video_id": "CQyUQHwkqlU",
+  "question": "how to position the leg for full knee extension and cold pack application?",
+  "segment_start": "03:17",
+  "segment_end": "04:13",
+  "steps_list": [
+    {
+      "step_caption": "Remove the pillow from beneath the knee and place it under the lower leg.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:47"
+    },
+    {
+      "step_caption": "Position the pillow so the heel hangs free to prevent pressure sores.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "04:10"
+    },
+    {
+      "step_caption": "Apply a cold pack over the extended knee.",
+      "step_caption_start": "04:10",
+      "step_caption_end": "04:13"
+    }
+  ],
+  "video_length": 466
+}

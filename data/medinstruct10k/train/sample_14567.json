@@ -1,0 +1,30 @@
+{
+  "sample_id": 14567,
+  "video_id": "9L7eMYz4FGw",
+  "question": "how to collect a urine sample from a catheter drainage bag",
+  "segment_start": "00:22",
+  "segment_end": "01:38",
+  "steps_list": [
+    {
+      "step_caption": "Remove the catheter and introducer tip from the bag and discard them in the trash.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Pour a portion of the urine from the bag into a specimen collection cup.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Empty the remaining urine from the bag into the toilet.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Wrap the empty bag inside your gloves as you remove them and discard everything in the trash.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:38"
+    }
+  ],
+  "video_length": 98
+}

@@ -1,0 +1,45 @@
+{
+  "sample_id": 24601,
+  "video_id": "B4nwA0Tem6Y",
+  "question": "how to treat a wound using items in your first aid kit?",
+  "segment_start": "00:06",
+  "segment_end": "01:57",
+  "steps_list": [
+    {
+      "step_caption": "Assess the wound to determine if emergency care is needed.",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Clean the wound with an antiseptic towelette.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Apply triple antibiotic cream to the wound.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Place a sterile gauze pad over the wound.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Wrap the wound with gauze and cut the excess.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Secure the wrap with first aid tape.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Apply a cold pack to reduce inflammation and review the first aid manual.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:57"
+    }
+  ],
+  "video_length": 159
+}

@@ -1,0 +1,50 @@
+{
+  "sample_id": 25501,
+  "video_id": "QN9KP_lLK7I",
+  "question": "how to use an electric toothbrush?",
+  "segment_start": "00:13",
+  "segment_end": "04:42",
+  "steps_list": [
+    {
+      "step_caption": "Pick an Oral B toothbrush.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Brush the outside of your bottom teeth.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Brush the biting surface of your bottom teeth.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Brush the inside of your bottom teeth.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Brush the outside of your top teeth.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Brush the biting surface of your top teeth.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Brush the inside of your top teeth.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "04:34"
+    },
+    {
+      "step_caption": "Brush your tongue and spit the paste out.",
+      "step_caption_start": "04:34",
+      "step_caption_end": "04:42"
+    }
+  ],
+  "video_length": 295
+}

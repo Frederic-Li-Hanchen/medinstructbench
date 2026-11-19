@@ -1,0 +1,57 @@
+{
+  "sample_id": 1801,
+  "question": "How to use a racquet ball to self-massage the lower back for pain relief?",
+  "video_id": "VhLEmrt1tjA",
+  "segment_start": "01:02",
+  "segment_end": "02:55",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie flat on your back on the floor next to a door.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Bend your knees to 90 degrees and press your heels firmly against the door.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Place the racquetball under the tight lower-back muscle beside the spine and rest your body weight on it.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Rest your arms out to the sides.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Roll your body weight back and forth over the ball for 10 to 15 seconds to massage the muscle.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Lower both feet from the door to the floor.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Position the ball over the stubborn knot.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Pull the knee on the same side up toward your chest.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Rotate toward that side to add pressure, hold 10 to 15 seconds, relax, and repeat up to five times.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:55"
+    }
+  ],
+  "video_length": 724
+}

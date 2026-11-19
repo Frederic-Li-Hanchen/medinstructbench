@@ -1,0 +1,25 @@
+{
+  "sample_id": 24507,
+  "video_id": "AbBGfuYPnis",
+  "question": "how to remove adhesive from the skin?",
+  "segment_start": "00:09",
+  "segment_end": "01:05",
+  "steps_list": [
+    {
+      "step_caption": "Take the band-aid off.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:17"
+    },
+    {
+      "step_caption": "Apply oil to the adhesive.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Rub the adhesive with a washcloth.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "01:05"
+    }
+  ],
+  "video_length": 67
+}

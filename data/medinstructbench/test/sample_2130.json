@@ -1,0 +1,22 @@
+{
+  "sample_id": 2130,
+  "question": "How to reduce stress by relaxing your thigh muscles? ",
+  "video_id": "ClqPtWzozXs",
+  "segment_start": "02:21",
+  "segment_end": "02:45",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Point your toes upward toward the ceiling to tense the thigh muscles and hold the tension for a few moments.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Release the tension in the thighs by lowering your legs.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:45"
+    }
+  ],
+  "video_length": 354
+}

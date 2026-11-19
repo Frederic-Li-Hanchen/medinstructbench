@@ -1,0 +1,55 @@
+{
+  "sample_id": 22012,
+  "video_id": "bBZXkNbpOGQ",
+  "question": "how to prepare an insulin syringe?",
+  "segment_start": "01:21",
+  "segment_end": "03:31",
+  "steps_list": [
+    {
+      "step_caption": "Select an injection site on your body, rotating spots and leaving space from the last injection.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Wash your hands with soap and water, and dry them.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Gently roll the insulin bottle between your hands if it needs to be mixed, avoiding shaking.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Check the insulin bottle to ensure it is the correct type, unexpired, and free of clumps.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Remove the cap from the insulin bottle and clean the rubber stopper with an alcohol wipe.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Remove the new syringe from its package.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Remove the needle cap and the plunger cap from the syringe, ensuring you do not touch the needle.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Pull back the plunger to draw in an amount of air equal to your insulin dose.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Hold the insulin bottle securely on a flat surface.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:31"
+    }
+  ],
+  "video_length": 349
+}

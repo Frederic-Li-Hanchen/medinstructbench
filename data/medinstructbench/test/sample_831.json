@@ -1,0 +1,22 @@
+{
+  "sample_id": 831,
+  "question": "How to use a rubber band to treat trigger finger?",
+  "video_id": "V0FfMzemLnU",
+  "segment_start": "04:25",
+  "segment_end": "05:01",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place a rubber band (or a doubled-up rubber band) around all the fingers of the affected hand.",
+      "step_caption_start": "04:25",
+      "step_caption_end": "04:40"
+    },
+    {
+      "step_caption": "Spread and straighten the fingers against the rubber band's resistance.",
+      "step_caption_start": "04:40",
+      "step_caption_end": "05:01"
+    }
+  ],
+  "video_length": 393
+}

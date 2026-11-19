@@ -1,0 +1,27 @@
+{
+  "sample_id": 1922,
+  "question": "How to self massage using rolling pin?",
+  "video_id": "VjjuPSPVWIQ",
+  "segment_start": "03:55",
+  "segment_end": "04:27",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Roll the rolling pin up and down over the front of the thigh to massage the quadriceps.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:11"
+    },
+    {
+      "step_caption": "Roll the rolling pin along the back of the thigh to massage the hamstrings.",
+      "step_caption_start": "04:11",
+      "step_caption_end": "04:19"
+    },
+    {
+      "step_caption": "Lean forward and roll the rolling pin over the lower leg to massage the calf.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:27"
+    }
+  ],
+  "video_length": 484
+}

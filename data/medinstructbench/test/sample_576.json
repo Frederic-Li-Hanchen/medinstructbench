@@ -1,0 +1,27 @@
+{
+  "sample_id": 576,
+  "question": "How to stretch to relieve sore thighs?",
+  "video_id": "vI7VkPKoIAE",
+  "segment_start": "00:21",
+  "segment_end": "00:50",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Stand and grab hold of your right foot behind you to begin a quadriceps stretch.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Gently pull the right foot toward your buttocks while balancing on the left leg, and hold for 10 to 15 deep breaths.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Switch sides and repeat the stretch with the left leg.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:50"
+    }
+  ],
+  "video_length": 91
+}

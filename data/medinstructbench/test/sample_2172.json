@@ -1,0 +1,32 @@
+{
+  "sample_id": 2172,
+  "question": "How can one strengthen their hand fingers with exercise?",
+  "video_id": "MKqbN_pnz8c",
+  "segment_start": "04:06",
+  "segment_end": "04:46",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Take a piece of soft pipe tubing or a squashy ball for the strengthening exercise.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:20"
+    },
+    {
+      "step_caption": "Hold the tubing in your fingers.",
+      "step_caption_start": "04:20",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Squeeze the tubing gently with just under half your full effort and hold for 10 seconds.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:33"
+    },
+    {
+      "step_caption": "Relax your grip after 10 seconds, then repeat until the muscles feel tired.",
+      "step_caption_start": "04:33",
+      "step_caption_end": "04:46"
+    }
+  ],
+  "video_length": 450
+}

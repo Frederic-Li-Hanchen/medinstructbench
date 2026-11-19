@@ -1,0 +1,30 @@
+{
+  "sample_id": 56044,
+  "video_id": "kXI4AFEeHA8",
+  "question": "how to know if you have periodontal disease?",
+  "segment_start": "01:35",
+  "segment_end": "02:55",
+  "steps_list": [
+    {
+      "step_caption": "Have a periodontal examination",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Measure the depth of the pockets in your gums",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Use an x ray to find bone loss and tartar",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Talk with your dentist about treatment options",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:55"
+    }
+  ],
+  "video_length": 176
+}

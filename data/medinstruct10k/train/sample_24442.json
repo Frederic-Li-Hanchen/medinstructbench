@@ -1,0 +1,30 @@
+{
+  "sample_id": 24442,
+  "video_id": "8JdtbrVqg4g",
+  "question": "how to perform perineal care for a female patient",
+  "segment_start": "06:41",
+  "segment_end": "07:55",
+  "steps_list": [
+    {
+      "step_caption": "Wash the perineal area from front to back.",
+      "step_caption_start": "06:41",
+      "step_caption_end": "06:58"
+    },
+    {
+      "step_caption": "Prepare a clean washcloth and rinse the perineal area from front to back.",
+      "step_caption_start": "06:58",
+      "step_caption_end": "07:22"
+    },
+    {
+      "step_caption": "Pat the perineal area dry with a towel.",
+      "step_caption_start": "07:22",
+      "step_caption_end": "07:35"
+    },
+    {
+      "step_caption": "Cover the patient and assist them in turning onto their side.",
+      "step_caption_start": "07:35",
+      "step_caption_end": "07:55"
+    }
+  ],
+  "video_length": 810
+}

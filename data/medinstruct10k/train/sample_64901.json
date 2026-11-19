@@ -1,0 +1,50 @@
+{
+  "sample_id": 64901,
+  "video_id": "7LRP1zbsdO0",
+  "question": "how to perform chest compressions and use an aed?",
+  "segment_start": "02:17",
+  "segment_end": "04:35",
+  "steps_list": [
+    {
+      "step_caption": "Perform chest compressions.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Cut clothes to reveal a bare chest.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Wipe the chest to remove water or perspiration.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Shave the chest using a disposable razor if necessary.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Wipe any water near or around the victim.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Open the AED lid to automatically activate it.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:48"
+    },
+    {
+      "step_caption": "Tear open the package containing the AED pad.",
+      "step_caption_start": "03:48",
+      "step_caption_end": "04:00"
+    },
+    {
+      "step_caption": "Peel away one pad from the package.",
+      "step_caption_start": "04:00",
+      "step_caption_end": "04:35"
+    }
+  ],
+  "video_length": 805
+}

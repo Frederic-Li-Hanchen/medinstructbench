@@ -1,0 +1,40 @@
+{
+  "sample_id": 63625,
+  "video_id": "xCWL1dvvesk",
+  "question": "how to irrigate a wound and clean the peri-wound area?",
+  "segment_start": "06:22",
+  "segment_end": "08:34",
+  "steps_list": [
+    {
+      "step_caption": "Don a protective gown to protect your uniform from contamination.",
+      "step_caption_start": "06:22",
+      "step_caption_end": "06:43"
+    },
+    {
+      "step_caption": "Put on a pair of clean gloves.",
+      "step_caption_start": "06:43",
+      "step_caption_end": "06:51"
+    },
+    {
+      "step_caption": "Draw up the sterile saline solution into a syringe.",
+      "step_caption_start": "06:51",
+      "step_caption_end": "07:01"
+    },
+    {
+      "step_caption": "Irrigate the wound from the least contaminated to the most contaminated area, catching the run-off in a basin.",
+      "step_caption_start": "07:01",
+      "step_caption_end": "07:49"
+    },
+    {
+      "step_caption": "Use clean gauze to wipe and dry the peri-wound area, working from the top down.",
+      "step_caption_start": "07:49",
+      "step_caption_end": "08:22"
+    },
+    {
+      "step_caption": "Clear away the used supplies to prepare the workspace for setting up a sterile field.",
+      "step_caption_start": "08:22",
+      "step_caption_end": "08:34"
+    }
+  ],
+  "video_length": 513
+}

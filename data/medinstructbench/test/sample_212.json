@@ -1,0 +1,37 @@
+{
+  "sample_id": 212,
+  "question": "How to sterilize the nasal bottle and nozzle",
+  "video_id": "GW2PiOFhFtY",
+  "segment_start": "02:48",
+  "segment_end": "03:14",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Open the microwave and place the clean, dry rinse bottle inside.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Place the nozzle in the microwave beside the bottle and close the door.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Set the microwave power dial to high.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Set the timer for 1\u20132 minutes to heat and disinfect the bottle and nozzle.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Replace the rinse bottle every two to three months.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:14"
+    }
+  ],
+  "video_length": 275
+}

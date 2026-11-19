@@ -1,0 +1,30 @@
+{
+  "sample_id": 11743,
+  "video_id": "dkv2BrgLKa4",
+  "question": "how to perform CPR and use an AED",
+  "segment_start": "02:06",
+  "segment_end": "02:40",
+  "steps_list": [
+    {
+      "step_caption": "Press the flashing blue button on the AED.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Place the heel of one hand in the center of the chest and the other hand on top.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Push the chest down firmly two inches and keep time with the beat.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Pinch the nose, tilt the head, and give two full breaths.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:40"
+    }
+  ],
+  "video_length": 259
+}

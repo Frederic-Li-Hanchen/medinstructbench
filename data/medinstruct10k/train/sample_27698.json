@@ -1,0 +1,40 @@
+{
+  "sample_id": 27698,
+  "video_id": "9Jw8gpbrdgM",
+  "question": "how to perform cpr on an adult",
+  "segment_start": "01:04",
+  "segment_end": "03:12",
+  "steps_list": [
+    {
+      "step_caption": "Open the person's airway and listen to breathing.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Hold the nose and give two slow full breaths.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Check the pulse.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Raise the head, hold the nose and give two breaths.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Do this cycle 5 times and check the pulse again.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:12"
+    }
+  ],
+  "video_length": 230
+}

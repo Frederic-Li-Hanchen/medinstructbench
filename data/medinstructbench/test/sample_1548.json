@@ -1,0 +1,37 @@
+{
+  "sample_id": 1548,
+  "question": "How to lie 3/4 supine in bed when you have a spinal cord injury?",
+  "video_id": "mRiJqtOYegI",
+  "segment_start": "02:42",
+  "segment_end": "03:16",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lower the head of the bed as flat as tolerated and lie in the center of the bed.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:57"
+    },
+    {
+      "step_caption": "Roll part of the way onto one side.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Place pillows behind the back and hips to support the three-quarter supine position.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Place a separate pillow under the top arm to keep the body level.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Place a small pillow between the knees.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:16"
+    }
+  ],
+  "video_length": 390
+}

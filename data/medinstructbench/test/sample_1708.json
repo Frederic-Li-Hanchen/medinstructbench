@@ -1,0 +1,27 @@
+{
+  "sample_id": 1708,
+  "question": "How to perform chin tucks?",
+  "video_id": "7otHwtg72wM",
+  "segment_start": "03:30",
+  "segment_end": "04:55",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Tuck your chin straight back, moving your head backward rather than dropping it down.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:59"
+    },
+    {
+      "step_caption": "Place a finger on your chin as a target and keep it there.",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:10"
+    },
+    {
+      "step_caption": "Tuck your head straight back away from your finger, keeping your chin neutral, hold for three to five seconds, and repeat 5 to 10 times.",
+      "step_caption_start": "04:10",
+      "step_caption_end": "04:55"
+    }
+  ],
+  "video_length": 601
+}

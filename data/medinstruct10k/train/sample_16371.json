@@ -1,0 +1,40 @@
+{
+  "sample_id": 16371,
+  "video_id": "hPm2IZQBccY",
+  "question": "how to treat a burn with cold water and aloe vera gel?",
+  "segment_start": "00:15",
+  "segment_end": "03:52",
+  "steps_list": [
+    {
+      "step_caption": "Run the burn under cold water",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Rub aloe vera gel onto the burn",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Let the gel sit on the burn for one hour",
+      "step_caption_start": "01:44",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Rinse the aloe vera off of the burn",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Apply more aloe vera gel to the burn",
+      "step_caption_start": "02:47",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Apply a bandage over the burn",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:52"
+    }
+  ],
+  "video_length": 339
+}

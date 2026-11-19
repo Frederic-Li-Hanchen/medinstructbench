@@ -1,0 +1,30 @@
+{
+  "sample_id": 25992,
+  "video_id": "DzfMRr7Wpys",
+  "question": "how to test stability when using crutches with an exoskeleton",
+  "segment_start": "01:18",
+  "segment_end": "02:59",
+  "steps_list": [
+    {
+      "step_caption": "Find the balance point",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Practice the saving reaction to a backward fall",
+      "step_caption_start": "01:32",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Relax the shoulders and check your balance",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Test your stability by lifting one crutch at a time",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:59"
+    }
+  ],
+  "video_length": 395
+}

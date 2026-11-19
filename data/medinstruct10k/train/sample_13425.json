@@ -1,0 +1,35 @@
+{
+  "sample_id": 13425,
+  "video_id": "sYHpiwcJ25M",
+  "question": "how to clean retainers at home?",
+  "segment_start": "00:00",
+  "segment_end": "01:52",
+  "steps_list": [
+    {
+      "step_caption": "Scrub clear retainers with hand soap and a toothbrush under cold water.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Rinse the clear retainer thoroughly under running cold water.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Scrub traditional retainers with toothpaste using a separate toothbrush.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Rinse the traditional retainer under cold water while continuing to scrub.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Pat the retainer dry with a paper towel before storing it.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:52"
+    }
+  ],
+  "video_length": 118
+}

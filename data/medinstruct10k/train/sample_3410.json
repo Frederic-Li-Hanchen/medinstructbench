@@ -1,0 +1,35 @@
+{
+  "sample_id": 3410,
+  "video_id": "cRyny3LFuEU",
+  "question": "how to transfer a person from a wheelchair to a toilet using a raised toilet",
+  "segment_start": "00:00",
+  "segment_end": "03:35",
+  "steps_list": [
+    {
+      "step_caption": "Lock the wheelchair brakes on both sides.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Remove the leg rests from the wheelchair.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Position yourself on the patient's weak side and help them shift forward to the edge of the seat.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Ensure the patient's legs are tucked, support their hips, and assist them into a standing position.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Help the patient turn towards their strong side and instruct them to step back until they feel the raised toilet seat.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "03:35"
+    }
+  ],
+  "video_length": 160
+}

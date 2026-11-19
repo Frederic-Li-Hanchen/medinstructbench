@@ -1,0 +1,25 @@
+{
+  "sample_id": 57733,
+  "video_id": "H-GtK6Vj-bo",
+  "question": "how to check if your eardrum has been damaged?",
+  "segment_start": "00:53",
+  "segment_end": "03:22",
+  "steps_list": [
+    {
+      "step_caption": "Extract the foreign object from the ear canal using forceps.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Inspect the ear canal and eardrum using an otoscope to identify any injuries.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Examine the removed device with the patient and provide preventive advice.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "03:22"
+    }
+  ],
+  "video_length": 293
+}

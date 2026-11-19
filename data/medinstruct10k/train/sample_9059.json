@@ -1,0 +1,25 @@
+{
+  "sample_id": 9059,
+  "video_id": "mky3gR8hNFo",
+  "question": "how to make a coffee enema using a filter?",
+  "segment_start": "03:30",
+  "segment_end": "04:01",
+  "steps_list": [
+    {
+      "step_caption": "Pour the coffee mixture through a fine mesh strainer into a measuring cup.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:38"
+    },
+    {
+      "step_caption": "Remove the filter and place it in the sink.",
+      "step_caption_start": "03:38",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Fill the rest of the measuring cup with room temperature or cold spring water.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "04:01"
+    }
+  ],
+  "video_length": 256
+}

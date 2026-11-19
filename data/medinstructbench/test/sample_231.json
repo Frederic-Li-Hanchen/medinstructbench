@@ -1,0 +1,47 @@
+{
+  "sample_id": 231,
+  "question": "How to close the wound using regular medical tape?",
+  "video_id": "CZFeveh5vUQ",
+  "segment_start": "01:02",
+  "segment_end": "01:53",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Break the benzoin ampule and soak the cotton applicator swab with it.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Apply benzoin to one side of the wound, avoiding getting it inside the wound.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Take the medical tape or butterfly bandage.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Peel back the adhesive backing of the bandage.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Apply one end of the tape to the benzoin-coated skin on one side of the wound.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Peel the remaining adhesive backing from the free end of the bandage.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Pull the tape across the wound and stretch it to the other side to close the wound.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:53"
+    }
+  ],
+  "video_length": 132
+}

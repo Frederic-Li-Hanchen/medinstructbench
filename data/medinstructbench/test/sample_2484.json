@@ -1,0 +1,37 @@
+{
+  "sample_id": 2484,
+  "question": "How to help someone in case of choking?",
+  "video_id": "XOTbjDGZ7wg",
+  "segment_start": "01:19",
+  "segment_end": "02:13",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand behind the choking person and wrap your arms around their waist with elbows out.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Locate the person's belly button as a landmark.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Make a fist with the thumb tucked in and place it just above the belly button, below the xiphoid process.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Grasp the fist with your other hand, keeping your elbows out and off the ribs.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Give inward and upward abdominal thrusts until the object comes out or the person becomes unresponsive.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:13"
+    }
+  ],
+  "video_length": 285
+}

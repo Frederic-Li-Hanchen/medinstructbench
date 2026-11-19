@@ -1,0 +1,25 @@
+{
+  "sample_id": 15995,
+  "video_id": "q3OoX0gvu_0",
+  "question": "how to use the over-the-top method with a goniometer to measure MCP joint flexion?",
+  "segment_start": "01:19",
+  "segment_end": "01:39",
+  "steps_list": [
+    {
+      "step_caption": "Have the patient make a fist.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Position the goniometer over the top of the small finger's MCP joint.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Position the goniometer off to the side when measuring the index or middle finger's MCP joint.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:39"
+    }
+  ],
+  "video_length": 477
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 51744,
+  "video_id": "hLbbwq9bchw",
+  "question": "how to check for airway obstruction?",
+  "segment_start": "04:06",
+  "segment_end": "04:24",
+  "steps_list": [
+    {
+      "step_caption": "Check the airway for any obstruction.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:15"
+    },
+    {
+      "step_caption": "Ensure a proper seal over the mouth to provide ventilation.",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:24"
+    }
+  ],
+  "video_length": 768
+}

@@ -1,0 +1,70 @@
+{
+  "sample_id": 27755,
+  "video_id": "U8Jc1WFn84U",
+  "question": "how to perform chest compressions?",
+  "segment_start": "01:39",
+  "segment_end": "04:07",
+  "steps_list": [
+    {
+      "step_caption": "Check the responsiveness of the patient and call for help.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Open the airway and check for breathing.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Provide two rescue breaths.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Check for a carotid pulse for five to ten seconds.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Ensure the patient is on a firm surface to begin chest compressions.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Place the palm of your hand in the center of the chest.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Interlock your fingers, lock your elbows, and press down.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:22"
+    },
+    {
+      "step_caption": "Compress the chest by one-third of its thickness and let it recoil.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:32"
+    },
+    {
+      "step_caption": "Maintain a compression rate of 100 times per minute.",
+      "step_caption_start": "03:32",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Ensure your chest compressions are hard and fast.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:47"
+    },
+    {
+      "step_caption": "Give 30 chest compressions followed by two breaths.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "03:53"
+    },
+    {
+      "step_caption": "Continue compressions without pausing for more than 10 seconds.",
+      "step_caption_start": "03:53",
+      "step_caption_end": "04:07"
+    }
+  ],
+  "video_length": 414
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 54922,
+  "video_id": "d-qBCIBuHUE",
+  "question": "how to apply pads to the chest?",
+  "segment_start": "01:42",
+  "segment_end": "02:31",
+  "steps_list": [
+    {
+      "step_caption": "Place the first pad on the upper right side of the bare chest.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Place the second pad on the lower left side of the bare chest.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Turn on the AED, connect the wire lead from the pads, and allow the machine to analyze the patient.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:31"
+    }
+  ],
+  "video_length": 255
+}

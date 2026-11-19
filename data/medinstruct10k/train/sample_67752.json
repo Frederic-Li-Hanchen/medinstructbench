@@ -1,0 +1,30 @@
+{
+  "sample_id": 67752,
+  "video_id": "pNhFvX9EKZ0",
+  "question": "how to make sterile saline for wound care?",
+  "segment_start": "01:53",
+  "segment_end": "02:34",
+  "steps_list": [
+    {
+      "step_caption": "Gather the necessary ingredients such as a heat source, a pot with a lid, water, and non-iodized salt.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Boil the water with the salt for 15 minutes and let it cool with the lid on.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Pour the solution into a sterile canning jar and put on a lid.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Ensure the water you use to clean a wound is as sterile as possible.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:34"
+    }
+  ],
+  "video_length": 206
+}

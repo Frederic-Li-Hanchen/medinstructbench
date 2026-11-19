@@ -1,0 +1,37 @@
+{
+  "sample_id": 1973,
+  "question": "How to get rid of neck pain from sleeping wrong with neck extensions and a towel?",
+  "video_id": "qIsnadUGthg",
+  "segment_start": "03:15",
+  "segment_end": "03:48",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Pull a towel tight across the back of the neck, holding one end in each hand.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:26"
+    },
+    {
+      "step_caption": "Slowly tilt the head back into extension to your comfort level and hold for 5 to 10 seconds.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:35"
+    },
+    {
+      "step_caption": "Return the head upright and tuck the chin down toward the chest.",
+      "step_caption_start": "03:35",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Keep alternating between head extension and chin tuck until the neck motion improves.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Move the towel up or down the neck to adjust the stretch to your comfort level.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "03:48"
+    }
+  ],
+  "video_length": 241
+}

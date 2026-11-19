@@ -1,0 +1,40 @@
+{
+  "sample_id": 28061,
+  "video_id": "rv5pCZpubXI",
+  "question": "how to clean the hearing aid?",
+  "segment_start": "00:18",
+  "segment_end": "01:31",
+  "steps_list": [
+    {
+      "step_caption": "Take the dome off the hearing aid.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Wipe off the receiver and the body of the hearing aid with a cloth.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Clean the dome using the cleaning brush.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Remove the old wax guard using the wax guard tool.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Flip the tool and insert the new wax guard into the receiver.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Put the dome back on top of the receiver.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:31"
+    }
+  ],
+  "video_length": 117
+}

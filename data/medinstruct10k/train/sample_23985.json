@@ -1,0 +1,35 @@
+{
+  "sample_id": 23985,
+  "video_id": "hjBptNXcyPk",
+  "question": "how to provide initial first aid and assessment for a suspected leg injury",
+  "segment_start": "00:57",
+  "segment_end": "01:24",
+  "steps_list": [
+    {
+      "step_caption": "Provide the injured person with water to drink.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Ask the person if they are experiencing any pain and locate the source.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Gently examine the suspected injured area, in this case, the ankle.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Inform the person that emergency medical services have been called.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Assist the person in sitting up if they feel capable and comfortable doing so.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:24"
+    }
+  ],
+  "video_length": 136
+}

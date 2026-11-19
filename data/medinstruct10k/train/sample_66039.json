@@ -1,0 +1,25 @@
+{
+  "sample_id": 66039,
+  "video_id": "4G5DG8XV_SE",
+  "question": "how to prepare a patient to cough up a sputum specimen?",
+  "segment_start": "03:52",
+  "segment_end": "05:02",
+  "steps_list": [
+    {
+      "step_caption": "Place a drape across the patient's chest to protect their gown from getting soiled.",
+      "step_caption_start": "03:52",
+      "step_caption_end": "04:09"
+    },
+    {
+      "step_caption": "Provide water and instruct the patient to rinse their mouth and gargle to remove oral flora.",
+      "step_caption_start": "04:09",
+      "step_caption_end": "04:23"
+    },
+    {
+      "step_caption": "Place a pillow across the patient's abdomen to splint any incisions and provide counter-tension.",
+      "step_caption_start": "04:23",
+      "step_caption_end": "05:02"
+    }
+  ],
+  "video_length": 735
+}

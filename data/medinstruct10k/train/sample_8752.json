@@ -1,0 +1,20 @@
+{
+  "sample_id": 8752,
+  "video_id": "sabAU4_Obic",
+  "question": "how to wash hands before handling contact lenses",
+  "segment_start": "01:04",
+  "segment_end": "01:20",
+  "steps_list": [
+    {
+      "step_caption": "Wash hands using non-lotion soap.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Dry hands thoroughly with a clean towel.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:20"
+    }
+  ],
+  "video_length": 730
+}

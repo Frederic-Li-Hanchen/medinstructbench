@@ -1,0 +1,35 @@
+{
+  "sample_id": 55019,
+  "video_id": "ZCrjSwQZmOo",
+  "question": "how to use a disclosing tablet?",
+  "segment_start": "00:39",
+  "segment_end": "01:27",
+  "steps_list": [
+    {
+      "step_caption": "Brush and floss teeth as usual.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Chew the disclosing tablet for 30 seconds, swishing the mixture around the mouth.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Spit out the mixture and rinse mouth with water.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Look in the mirror to identify areas stained pink.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Thoroughly brush the stained areas and take note of frequently missed spots.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:27"
+    }
+  ],
+  "video_length": 103
+}

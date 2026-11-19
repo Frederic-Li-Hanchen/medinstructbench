@@ -1,0 +1,25 @@
+{
+  "sample_id": 27708,
+  "video_id": "EEhYREkE_9I",
+  "question": "how to open an airway and check for signs of life",
+  "segment_start": "02:07",
+  "segment_end": "02:25",
+  "steps_list": [
+    {
+      "step_caption": "Shout for help.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Open the airway.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Look for signs of life.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:25"
+    }
+  ],
+  "video_length": 475
+}

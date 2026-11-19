@@ -1,0 +1,22 @@
+{
+  "sample_id": 323,
+  "question": "How can I do shrugging or lifting the shoulder exercise to strengthen the lower trapezius muscle",
+  "video_id": "kB7GsWgWZAI",
+  "segment_start": "07:43",
+  "segment_end": "08:25",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand upright with good posture, holding a weight in one hand with the arm straight at your side.",
+      "step_caption_start": "07:43",
+      "step_caption_end": "07:48"
+    },
+    {
+      "step_caption": "Shrug the shoulder up toward the ear as high as possible while holding the weight, hold up to 30 seconds, then relax and repeat up to five times.",
+      "step_caption_start": "07:48",
+      "step_caption_end": "08:25"
+    }
+  ],
+  "video_length": 607
+}

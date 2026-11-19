@@ -1,0 +1,30 @@
+{
+  "sample_id": 16127,
+  "video_id": "KMUHxsLiUBw",
+  "question": "how to measure the dorsiflexion, plantarflexion, inversion, and eversion of the ankle?",
+  "segment_start": "00:13",
+  "segment_end": "02:52",
+  "steps_list": [
+    {
+      "step_caption": "Discuss normal values and measure dorsiflexion by placing the fulcrum over the lateral malleolus, the stationary arm on the fibular head, and the moving arm parallel to the fifth metatarsal.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Instruct the patient to point their toes downward to measure plantarflexion while maintaining the previous goniometer alignment.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Measure inversion by moving to the front of the patient, placing the fulcrum between the malleoli, the stationary arm on the tibial crest, and the moving arm on the second metatarsal.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Instruct the patient to move their foot outward to measure eversion while keeping the goniometer in the same position.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:52"
+    }
+  ],
+  "video_length": 171
+}

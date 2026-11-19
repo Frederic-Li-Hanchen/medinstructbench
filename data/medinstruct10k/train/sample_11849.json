@@ -1,0 +1,20 @@
+{
+  "sample_id": 11849,
+  "video_id": "0N8sY8I7Uwo",
+  "question": "how to use the event menu on a medical monitor to document medication administration during a code?",
+  "segment_start": "03:08",
+  "segment_end": "03:20",
+  "steps_list": [
+    {
+      "step_caption": "Press the Event button on the medical monitor.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Select the administered medication from the event menu.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:20"
+    }
+  ],
+  "video_length": 483
+}

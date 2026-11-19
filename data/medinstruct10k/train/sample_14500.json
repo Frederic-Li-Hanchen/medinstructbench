@@ -1,0 +1,20 @@
+{
+  "sample_id": 14500,
+  "video_id": "1afvsiZrK0g",
+  "question": "how to do mouth-to-mouth resuscitation?",
+  "segment_start": "00:42",
+  "segment_end": "01:33",
+  "steps_list": [
+    {
+      "step_caption": "Check the airway for obstacles, position the person on their back, tilt their head, pinch their nose, and administer a two-second rescue breath.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Repeat the rescue breath every five seconds and listen for the person's exhalation after each breath.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:33"
+    }
+  ],
+  "video_length": 177
+}

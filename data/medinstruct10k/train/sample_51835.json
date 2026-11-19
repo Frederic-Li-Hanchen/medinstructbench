@@ -1,0 +1,25 @@
+{
+  "sample_id": 51835,
+  "video_id": "IFiyZalv2_E",
+  "question": "how to identify frontal atrophy and ventricular enlargement in gross brain specimens",
+  "segment_start": "09:45",
+  "segment_end": "10:21",
+  "steps_list": [
+    {
+      "step_caption": "Assess the degree of frontal atrophy.",
+      "step_caption_start": "09:45",
+      "step_caption_end": "09:51"
+    },
+    {
+      "step_caption": "Follow the white matter to check for lesions or infarcts.",
+      "step_caption_start": "09:51",
+      "step_caption_end": "10:05"
+    },
+    {
+      "step_caption": "Examine and judge the size of the ventricles.",
+      "step_caption_start": "10:05",
+      "step_caption_end": "10:21"
+    }
+  ],
+  "video_length": 976
+}

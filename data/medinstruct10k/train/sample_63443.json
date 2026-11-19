@@ -1,0 +1,30 @@
+{
+  "sample_id": 63443,
+  "video_id": "tYqzUYIJgAo",
+  "question": "how to clean and store contact lenses?",
+  "segment_start": "04:38",
+  "segment_end": "05:08",
+  "steps_list": [
+    {
+      "step_caption": "Remove the contact lens from your eye.",
+      "step_caption_start": "04:38",
+      "step_caption_end": "04:47"
+    },
+    {
+      "step_caption": "Place the lens in the palm of your hand and apply cleaning solution.",
+      "step_caption_start": "04:47",
+      "step_caption_end": "04:51"
+    },
+    {
+      "step_caption": "Rub and rinse the lens with your index finger.",
+      "step_caption_start": "04:51",
+      "step_caption_end": "04:59"
+    },
+    {
+      "step_caption": "Place the cleaned lens in a case and fill it with fresh solution.",
+      "step_caption_start": "04:59",
+      "step_caption_end": "05:08"
+    }
+  ],
+  "video_length": 365
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 71418,
+  "video_id": "op_E0cocZ3g",
+  "question": "how to clean an inhaler?",
+  "segment_start": "07:50",
+  "segment_end": "09:04",
+  "steps_list": [
+    {
+      "step_caption": "Open up an alcohol pad.",
+      "step_caption_start": "07:50",
+      "step_caption_end": "08:07"
+    },
+    {
+      "step_caption": "Use the pad to clean the mouthpiece of the inhaler.",
+      "step_caption_start": "08:07",
+      "step_caption_end": "08:20"
+    },
+    {
+      "step_caption": "Clean the cap of the inhaler using the alcohol pad.",
+      "step_caption_start": "08:20",
+      "step_caption_end": "08:31"
+    },
+    {
+      "step_caption": "Let the pieces air dry and then reattach the cap to the inhaler.",
+      "step_caption_start": "08:31",
+      "step_caption_end": "08:38"
+    },
+    {
+      "step_caption": "Rinse your mouth out with water.",
+      "step_caption_start": "08:38",
+      "step_caption_end": "09:04"
+    }
+  ],
+  "video_length": 663
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 12019,
+  "video_id": "zbXoSRov2Yc",
+  "question": "how to use an automated external defibrillator?",
+  "segment_start": "00:25",
+  "segment_end": "00:34",
+  "steps_list": [
+    {
+      "step_caption": "Turn on the automated external defibrillator.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Put the pads on the person's chest.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:34"
+    }
+  ],
+  "video_length": 129
+}

@@ -1,0 +1,52 @@
+{
+  "sample_id": 438,
+  "question": "How can I do scalene stretch to relieve neck pain?",
+  "video_id": "Zh6b6UA8y6k",
+  "segment_start": "07:45",
+  "segment_end": "08:31",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place your right hand behind your back.",
+      "step_caption_start": "07:45",
+      "step_caption_end": "07:49"
+    },
+    {
+      "step_caption": "Place your left hand on top of your head.",
+      "step_caption_start": "07:49",
+      "step_caption_end": "07:51"
+    },
+    {
+      "step_caption": "Pull your head toward the left shoulder to stretch the right side of the neck.",
+      "step_caption_start": "07:51",
+      "step_caption_end": "07:56"
+    },
+    {
+      "step_caption": "Tilt your head to look up slightly and hold the stretch.",
+      "step_caption_start": "07:56",
+      "step_caption_end": "08:09"
+    },
+    {
+      "step_caption": "Switch sides and place your left hand behind your back.",
+      "step_caption_start": "08:09",
+      "step_caption_end": "08:13"
+    },
+    {
+      "step_caption": "Place your right hand on top of your head.",
+      "step_caption_start": "08:13",
+      "step_caption_end": "08:14"
+    },
+    {
+      "step_caption": "Pull your head toward the right shoulder, bringing the ear down to stretch the left side of the neck.",
+      "step_caption_start": "08:14",
+      "step_caption_end": "08:19"
+    },
+    {
+      "step_caption": "Look up slightly and hold the stretch for a moment.",
+      "step_caption_start": "08:19",
+      "step_caption_end": "08:31"
+    }
+  ],
+  "video_length": 691
+}

@@ -1,0 +1,32 @@
+{
+  "sample_id": 2494,
+  "question": "How to fix a stiff neck by side bending the neck after chin tucks?",
+  "video_id": "loKq72a-QCs",
+  "segment_start": "10:31",
+  "segment_end": "11:36",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Drape a towel around the back of the neck to prepare for side bending.",
+      "step_caption_start": "10:31",
+      "step_caption_end": "10:48"
+    },
+    {
+      "step_caption": "Perform a gentle chin tuck, drawing the head straight back, before side bending.",
+      "step_caption_start": "10:48",
+      "step_caption_end": "11:05"
+    },
+    {
+      "step_caption": "Side bend the neck, bringing the ear toward the shoulder while keeping the head in line without rotating.",
+      "step_caption_start": "11:05",
+      "step_caption_end": "11:25"
+    },
+    {
+      "step_caption": "Place the fingertips on the side of the head and apply gentle overpressure to stretch.",
+      "step_caption_start": "11:25",
+      "step_caption_end": "11:36"
+    }
+  ],
+  "video_length": 722
+}

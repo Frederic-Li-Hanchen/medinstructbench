@@ -1,0 +1,32 @@
+{
+  "sample_id": 1785,
+  "question": "How to get rid of neck pain by extending the neck backward in a chair?",
+  "video_id": "S8W0J8zbg00",
+  "segment_start": "03:22",
+  "segment_end": "04:14",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit with your upper back placed against the back of the chair.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Place your hands at the back of your head.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Press your upper back into the chair and lean back into it.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "03:54"
+    },
+    {
+      "step_caption": "Wing your elbows back as far as comfortable to stretch the upper back and lower neck, hold up to 15 seconds, relax, and repeat three to five times.",
+      "step_caption_start": "03:54",
+      "step_caption_end": "04:14"
+    }
+  ],
+  "video_length": 268
+}

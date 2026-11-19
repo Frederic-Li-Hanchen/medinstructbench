@@ -1,0 +1,35 @@
+{
+  "sample_id": 58113,
+  "video_id": "dcTvagIYcuA",
+  "question": "how to administer lidocaine to the patient prior to the procedure?",
+  "segment_start": "05:32",
+  "segment_end": "07:38",
+  "steps_list": [
+    {
+      "step_caption": "Administer lidocaine to the patient by creating a wheal and flare around the marked area.",
+      "step_caption_start": "05:32",
+      "step_caption_end": "06:27"
+    },
+    {
+      "step_caption": "Inject the tunneling track using a longer needle.",
+      "step_caption_start": "06:27",
+      "step_caption_end": "06:57"
+    },
+    {
+      "step_caption": "Start from the secondary mark and inject towards the initial entry point.",
+      "step_caption_start": "06:57",
+      "step_caption_end": "07:09"
+    },
+    {
+      "step_caption": "Create a secondary wheal and flare at the second mark.",
+      "step_caption_start": "07:09",
+      "step_caption_end": "07:22"
+    },
+    {
+      "step_caption": "Allow time for the lidocaine to take effect, then use a finder needle to palpate between the rib spaces.",
+      "step_caption_start": "07:22",
+      "step_caption_end": "07:38"
+    }
+  ],
+  "video_length": 889
+}

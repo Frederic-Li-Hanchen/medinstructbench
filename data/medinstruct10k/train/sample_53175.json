@@ -1,0 +1,25 @@
+{
+  "sample_id": 53175,
+  "video_id": "P5h6g5x9iW8",
+  "question": "how to identify the parts of an insulin syringe",
+  "segment_start": "02:52",
+  "segment_end": "03:40",
+  "steps_list": [
+    {
+      "step_caption": "Locate the barrel of the syringe",
+      "step_caption_start": "02:52",
+      "step_caption_end": "03:09"
+    },
+    {
+      "step_caption": "Locate the plunger",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:12"
+    },
+    {
+      "step_caption": "Locate the needle",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:40"
+    }
+  ],
+  "video_length": 538
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 22008,
+  "video_id": "HOqTS-ifvpQ",
+  "question": "how to inject insulin into the body?",
+  "segment_start": "00:17",
+  "segment_end": "02:19",
+  "steps_list": [
+    {
+      "step_caption": "Inject insulin into the abdomen, two fingers away from the belly button.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Inject insulin into the outer area of the arm, avoiding the front.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Inject insulin into the outside part of the thigh, avoiding the inner part.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Inject insulin into the buttock area.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Rest your arm on a chair and roll it forward to pinch the skin for self-injection.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:19"
+    }
+  ],
+  "video_length": 390
+}

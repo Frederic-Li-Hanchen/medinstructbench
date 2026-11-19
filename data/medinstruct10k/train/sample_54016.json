@@ -1,0 +1,40 @@
+{
+  "sample_id": 54016,
+  "video_id": "QQt1a-NqEPc",
+  "question": "how to administer liquids via a gastrostomy tube?",
+  "segment_start": "00:14",
+  "segment_end": "01:24",
+  "steps_list": [
+    {
+      "step_caption": "Position the student with their head elevated at least thirty degrees and encourage them to assist in the procedure.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Check the student's records for the required medication administration authorization and consent forms.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Verify the five rights of medication administration: right student, right time, right medication, right dose, and right route.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Inspect the medication container to ensure the contents have not expired.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Explain the administration procedure to the student at their level of understanding.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Wash your hands thoroughly at a sink.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:24"
+    }
+  ],
+  "video_length": 244
+}

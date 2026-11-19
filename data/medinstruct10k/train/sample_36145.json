@@ -1,0 +1,30 @@
+{
+  "sample_id": 36145,
+  "video_id": "erbxC_GHjYQ",
+  "question": "how to detect if you have tmj syndrome?",
+  "segment_start": "11:52",
+  "segment_end": "13:00",
+  "steps_list": [
+    {
+      "step_caption": "Check if your jaw moves in synchronous",
+      "step_caption_start": "11:52",
+      "step_caption_end": "12:02"
+    },
+    {
+      "step_caption": "Place your finger in your ear to check for popping or crunching",
+      "step_caption_start": "12:02",
+      "step_caption_end": "12:10"
+    },
+    {
+      "step_caption": "Palpate around the joint to see whether there's dysfunction",
+      "step_caption_start": "12:10",
+      "step_caption_end": "12:26"
+    },
+    {
+      "step_caption": "Check if you have pain on either side of your jaw",
+      "step_caption_start": "12:26",
+      "step_caption_end": "13:00"
+    }
+  ],
+  "video_length": 1753
+}

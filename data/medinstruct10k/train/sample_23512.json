@@ -1,0 +1,35 @@
+{
+  "sample_id": 23512,
+  "video_id": "epM1jb2-vbM",
+  "question": "how to stay safe around hot objects",
+  "segment_start": "00:11",
+  "segment_end": "00:56",
+  "steps_list": [
+    {
+      "step_caption": "Stop before touching hot objects",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:20"
+    },
+    {
+      "step_caption": "Ask a parent and listen to what they say",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Stop before touching the stove",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Ask a parent and listen to their instructions",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Stop before touching the bath water",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:56"
+    }
+  ],
+  "video_length": 124
+}

@@ -1,0 +1,37 @@
+{
+  "sample_id": 1970,
+  "question": "How to reduce pain after an injection?",
+  "video_id": "5vq6rPKpUnc",
+  "segment_start": "03:43",
+  "segment_end": "04:49",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Encourage gentle muscle movement after the injection to help absorb the Bicillin.",
+      "step_caption_start": "03:43",
+      "step_caption_end": "03:57"
+    },
+    {
+      "step_caption": "Apply slight pressure and gently massage the injection site with a flat hand.",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:02"
+    },
+    {
+      "step_caption": "Have the patient walk, cycle or do other leg exercises.",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:09"
+    },
+    {
+      "step_caption": "Apply a cold pack (or heat pack) to the injection site.",
+      "step_caption_start": "04:09",
+      "step_caption_end": "04:15"
+    },
+    {
+      "step_caption": "Suggest the patient take pain relief such as paracetamol or ibuprofen at home.",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:49"
+    }
+  ],
+  "video_length": 536
+}

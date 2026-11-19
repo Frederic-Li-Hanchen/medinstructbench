@@ -1,0 +1,27 @@
+{
+  "sample_id": 1592,
+  "question": "How far should you elevate the legs to care for shock?",
+  "video_id": "myq7NBgsMD0",
+  "segment_start": "01:35",
+  "segment_end": "01:55",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Explain to the patient what is going on.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Elevate the patient's legs 6-12 inches on an available object such as a stool, chair, or box.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Cover the patient with a blanket.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "01:55"
+    }
+  ],
+  "video_length": 175
+}

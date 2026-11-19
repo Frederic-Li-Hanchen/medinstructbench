@@ -1,0 +1,42 @@
+{
+  "sample_id": 2775,
+  "question": "How to fix a crick in your neck by bending toward the crick?",
+  "video_id": "1Nr6wPFz09A",
+  "segment_start": "01:55",
+  "segment_end": "02:54",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Apply ice to the painful neck area if you find it helpful.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Apply heat to the painful neck area if you find it helpful.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Take ibuprofen (Advil) for the pain.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Side bend your neck toward the painful side.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Rotate your head toward the painful side.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Prop your arm up on a pillow to slacken the neck muscles.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "02:54"
+    }
+  ],
+  "video_length": 226
+}

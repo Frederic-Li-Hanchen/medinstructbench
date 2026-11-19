@@ -1,0 +1,35 @@
+{
+  "sample_id": 60493,
+  "video_id": "toStEtTx5zo",
+  "question": "how to perform cpr on an infant?",
+  "segment_start": "03:43",
+  "segment_end": "04:56",
+  "steps_list": [
+    {
+      "step_caption": "Place a face mask over the infant's mouth and nose.",
+      "step_caption_start": "03:43",
+      "step_caption_end": "03:58"
+    },
+    {
+      "step_caption": "Give two puffs into the infant's mouth and nose.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:06"
+    },
+    {
+      "step_caption": "Position two fingers on the infant's chest just below the nipple line.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:24"
+    },
+    {
+      "step_caption": "Perform 30 rapid chest compressions.",
+      "step_caption_start": "04:24",
+      "step_caption_end": "04:29"
+    },
+    {
+      "step_caption": "Give two more breaths and continue the CPR cycle.",
+      "step_caption_start": "04:29",
+      "step_caption_end": "04:56"
+    }
+  ],
+  "video_length": 297
+}

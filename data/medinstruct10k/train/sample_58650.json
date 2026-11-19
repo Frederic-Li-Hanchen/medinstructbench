@@ -1,0 +1,20 @@
+{
+  "sample_id": 58650,
+  "video_id": "r-9OxwOQX9c",
+  "question": "How to walk with crutches for partial weight bearing?",
+  "segment_start": "04:50",
+  "segment_end": "05:24",
+  "steps_list": [
+    {
+      "step_caption": "Place both crutches forward",
+      "step_caption_start": "04:50",
+      "step_caption_end": "05:21"
+    },
+    {
+      "step_caption": "Step the affected leg forward",
+      "step_caption_start": "05:21",
+      "step_caption_end": "05:24"
+    }
+  ],
+  "video_length": 730
+}

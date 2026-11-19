@@ -1,0 +1,27 @@
+{
+  "sample_id": 1709,
+  "question": "How to perform an upper trap stretch?",
+  "video_id": "7otHwtg72wM",
+  "segment_start": "05:16",
+  "segment_end": "06:33",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit on the hand of the side to be stretched to keep that shoulder down.",
+      "step_caption_start": "05:16",
+      "step_caption_end": "05:41"
+    },
+    {
+      "step_caption": "Reach the other hand up and over the head and gently pull the head straight to the side, keeping it neutral, and hold for 30 seconds.",
+      "step_caption_start": "05:41",
+      "step_caption_end": "06:13"
+    },
+    {
+      "step_caption": "Repeat the upper trap stretch on the other side, holding 30 seconds three times per side.",
+      "step_caption_start": "06:13",
+      "step_caption_end": "06:33"
+    }
+  ],
+  "video_length": 601
+}

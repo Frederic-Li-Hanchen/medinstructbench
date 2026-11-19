@@ -1,0 +1,25 @@
+{
+  "sample_id": 66834,
+  "video_id": "WWmaWRW34nQ",
+  "question": "how to put two crutches together?",
+  "segment_start": "01:20",
+  "segment_end": "01:56",
+  "steps_list": [
+    {
+      "step_caption": "Put the crutches together",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Grab the crutches with one hand",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Catch the armrest of the chair with the other hand",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:56"
+    }
+  ],
+  "video_length": 276
+}

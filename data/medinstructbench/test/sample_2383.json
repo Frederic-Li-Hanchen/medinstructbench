@@ -1,0 +1,32 @@
+{
+  "sample_id": 2383,
+  "question": "How to treat a winged scapula with a rhomboid stretch?",
+  "video_id": "0x67u3QLQnQ",
+  "segment_start": "01:37",
+  "segment_end": "02:32",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit on the floor in a long sit position with legs straight out in front.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Reach your hands out in front of you and clasp them together.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Punch forward, tuck your chin, and round your upper back to stretch the rhomboids, holding for 30 seconds.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Release the stretch and take a short break.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:32"
+    }
+  ],
+  "video_length": 835
+}

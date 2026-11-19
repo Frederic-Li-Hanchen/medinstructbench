@@ -1,0 +1,70 @@
+{
+  "sample_id": 54094,
+  "video_id": "hSv4FOwZ9kQ",
+  "question": "how to insert a g tube into the stomach?",
+  "segment_start": "00:42",
+  "segment_end": "05:30",
+  "steps_list": [
+    {
+      "step_caption": "Gather equipment and position the patient for the procedure.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Check the existing tube size and place a gauze pad around the stoma.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Deflate the balloon of the old tube and carefully remove it.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Insert a temporary catheter and clean the stoma site.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Prepare the new G-tube and verify the balloon's integrity by inflating and deflating it.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Lubricate the tip of the new G-tube.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:49"
+    },
+    {
+      "step_caption": "Remove the temporary catheter and insert the new G-tube into the stoma.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Aspirate gastric contents and check the pH level to confirm proper tube placement.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:26"
+    },
+    {
+      "step_caption": "Inflate the balloon of the new tube and gently pull it upwards.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Adjust the external fixation disc and place gauze to secure the tube.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "03:58"
+    },
+    {
+      "step_caption": "Flush the new tube with water and document the procedure.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:15"
+    },
+    {
+      "step_caption": "Perform regular maintenance, including checking tube position and routine flushing.",
+      "step_caption_start": "04:15",
+      "step_caption_end": "05:30"
+    }
+  ],
+  "video_length": 387
+}

@@ -1,0 +1,60 @@
+{
+  "sample_id": 54581,
+  "video_id": "HqnD5Zm0vUg",
+  "question": "how to collect a urine sample?",
+  "segment_start": "00:09",
+  "segment_end": "03:43",
+  "steps_list": [
+    {
+      "step_caption": "Swab the port on the catheter in a circular motion.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Unpack a syringe with a needle and uncap it.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Insert the needle into the port and pull back slowly on the syringe.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Remove the syringe from the port.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Open the specimen cup and empty the urine from the syringe into it.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Secure the needle safety and cap the specimen cup.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Dispose of the needle in a sharps container.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Explain the removal procedure to the patient and place tissues below the catheter.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Attach a syringe to the balloon port and drain all the fluid.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Remove the catheter while the patient takes a deep breath and dispose of the bag.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:43"
+    }
+  ],
+  "video_length": 226
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 69800,
+  "video_id": "01zs8673HyY",
+  "question": "how to cool the body while running a fever?",
+  "segment_start": "00:48",
+  "segment_end": "01:42",
+  "steps_list": [
+    {
+      "step_caption": "Avoid cooling off too quickly.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Place cool washcloths on the wrists, under the arm, on the forehead, and over the groin.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Put a pair of cool damp socks on your feet with a dry pair over the top.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Keep the house at a moderate temperature.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Wear light clothing.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:42"
+    }
+  ],
+  "video_length": 122
+}

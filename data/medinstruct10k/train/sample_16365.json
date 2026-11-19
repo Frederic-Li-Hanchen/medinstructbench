@@ -1,0 +1,40 @@
+{
+  "sample_id": 16365,
+  "video_id": "-T6UXTqUxVg",
+  "question": "how to treat a burn with honey and toothache medicine?",
+  "segment_start": "00:40",
+  "segment_end": "03:02",
+  "steps_list": [
+    {
+      "step_caption": "Put some honey into a plastic bag.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Pour toothache medicine into the bag with the honey.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Mush the bag to mix the honey and toothache medicine together.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Poke a small hole in the bag with a knife.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Squeeze the mixture out of the bag onto the burn.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Cover the mixture on the burn with a piece of cellophane.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "03:02"
+    }
+  ],
+  "video_length": 180
+}

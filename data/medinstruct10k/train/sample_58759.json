@@ -1,0 +1,30 @@
+{
+  "sample_id": 58759,
+  "video_id": "I9Fjq4MjOkM",
+  "question": "how to apply a bandage on the forehead?",
+  "segment_start": "01:22",
+  "segment_end": "02:26",
+  "steps_list": [
+    {
+      "step_caption": "Gather the materials required.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Take a long piece of cloth.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Place the cloth on the forehead, wrap it around, and tie it up.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Protect the area using a plastic bag.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:26"
+    }
+  ],
+  "video_length": 497
+}

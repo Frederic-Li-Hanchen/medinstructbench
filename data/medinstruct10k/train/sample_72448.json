@@ -1,0 +1,30 @@
+{
+  "sample_id": 72448,
+  "video_id": "CjotehYttpE",
+  "question": "how to measure hip adduction range of motion with a goniometer",
+  "segment_start": "02:52",
+  "segment_end": "03:18",
+  "steps_list": [
+    {
+      "step_caption": "Align the stationary arm with the contralateral ASIS.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Instruct the patient to bring the left leg inward toward the other leg.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Align the moving arm with the anterior midline of the patella.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Read the measurement on the goniometer.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:18"
+    }
+  ],
+  "video_length": 197
+}

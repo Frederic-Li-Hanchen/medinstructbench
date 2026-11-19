@@ -1,0 +1,27 @@
+{
+  "sample_id": 2636,
+  "question": "How can I do a massage technique for neck pain and headache?",
+  "video_id": "4UTd2Ev8eYg",
+  "segment_start": "07:19",
+  "segment_end": "08:17",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Massage in small circles with the fingertips where the neck meets the base of the skull.",
+      "step_caption_start": "07:19",
+      "step_caption_end": "07:49"
+    },
+    {
+      "step_caption": "Place the fingertips together at the base of the skull and pull them apart to spread the tissue.",
+      "step_caption_start": "07:49",
+      "step_caption_end": "07:57"
+    },
+    {
+      "step_caption": "Repeat the pull-apart massage lower down on the back of the neck.",
+      "step_caption_start": "07:57",
+      "step_caption_end": "08:17"
+    }
+  ],
+  "video_length": 675
+}

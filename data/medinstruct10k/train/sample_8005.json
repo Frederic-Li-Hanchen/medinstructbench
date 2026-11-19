@@ -1,0 +1,20 @@
+{
+  "sample_id": 8005,
+  "video_id": "ETf6p3_ADrM",
+  "question": "how to go up and down stairs with crutches?",
+  "segment_start": "00:01",
+  "segment_end": "02:02",
+  "steps_list": [
+    {
+      "step_caption": "Ascend the stairs by holding both crutches together, gripping the banister, and hopping up one step at a time.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Descend the stairs by holding both crutches together, placing them on the lower step, and hopping down.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "02:02"
+    }
+  ],
+  "video_length": 123
+}

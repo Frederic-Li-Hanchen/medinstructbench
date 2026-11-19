@@ -1,0 +1,30 @@
+{
+  "sample_id": 3111,
+  "video_id": "HnqiB0I1NwQ",
+  "question": "how to perform a digital rectal examination using a medical simulator",
+  "segment_start": "01:42",
+  "segment_end": "02:46",
+  "steps_list": [
+    {
+      "step_caption": "Put on an examination glove and explain the importance of using lubrication to ensure patient comfort.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Monitor the patient's face for any signs of pain or discomfort during the procedure.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Insert the index finger into the rectum with the palm facing downwards.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Assess the anal sphincter tone using the internal view of the medical simulator.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:46"
+    }
+  ],
+  "video_length": 254
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 13008,
+  "video_id": "WR-0LLvFTsA",
+  "question": "how to change a MIC-KEY gastrostomy tube?",
+  "segment_start": "01:32",
+  "segment_end": "05:22",
+  "steps_list": [
+    {
+      "step_caption": "Remove the old gastrostomy tube.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Clean the stoma site.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Lubricate the new tube and insert it.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "03:40"
+    },
+    {
+      "step_caption": "Inflate the balloon with water.",
+      "step_caption_start": "03:40",
+      "step_caption_end": "04:14"
+    },
+    {
+      "step_caption": "Test tube placement by checking for stomach content.",
+      "step_caption_start": "04:14",
+      "step_caption_end": "05:22"
+    }
+  ],
+  "video_length": 339
+}

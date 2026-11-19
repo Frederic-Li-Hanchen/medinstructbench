@@ -1,0 +1,30 @@
+{
+  "sample_id": 27637,
+  "video_id": "CuUXdQI5LLs",
+  "question": "how to perform compressions with an automated external defibrillator?",
+  "segment_start": "05:09",
+  "segment_end": "06:24",
+  "steps_list": [
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "05:09",
+      "step_caption_end": "05:16"
+    },
+    {
+      "step_caption": "Provide two rescue breaths.",
+      "step_caption_start": "05:16",
+      "step_caption_end": "05:28"
+    },
+    {
+      "step_caption": "Continue cycles of 30 compressions and 2 breaths.",
+      "step_caption_start": "05:28",
+      "step_caption_end": "05:51"
+    },
+    {
+      "step_caption": "Unpack the AED and turn it on while another person continues compressions.",
+      "step_caption_start": "05:51",
+      "step_caption_end": "06:24"
+    }
+  ],
+  "video_length": 540
+}

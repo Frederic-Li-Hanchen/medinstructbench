@@ -1,0 +1,25 @@
+{
+  "sample_id": 57570,
+  "video_id": "elGPkPwXYLs",
+  "question": "how to walk with crutches?",
+  "segment_start": "03:32",
+  "segment_end": "05:51",
+  "steps_list": [
+    {
+      "step_caption": "Walk with one crutch.",
+      "step_caption_start": "03:32",
+      "step_caption_end": "03:57"
+    },
+    {
+      "step_caption": "Walk normally without crutches.",
+      "step_caption_start": "03:57",
+      "step_caption_end": "05:02"
+    },
+    {
+      "step_caption": "Walk with both crutches while being completely non weight bearing.",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:51"
+    }
+  ],
+  "video_length": 354
+}

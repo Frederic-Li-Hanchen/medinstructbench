@@ -1,0 +1,25 @@
+{
+  "sample_id": 16033,
+  "video_id": "XqI3VnCODys",
+  "question": "how to align inclinometers to measure cervical extension?",
+  "segment_start": "03:29",
+  "segment_end": "03:55",
+  "steps_list": [
+    {
+      "step_caption": "Place the inclinometers in alignment on the head and over T1.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Zero out the inclinometers.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "03:47"
+    },
+    {
+      "step_caption": "Stagger the inclinometers slightly.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "03:55"
+    }
+  ],
+  "video_length": 305
+}

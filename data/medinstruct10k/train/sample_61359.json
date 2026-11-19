@@ -1,0 +1,25 @@
+{
+  "sample_id": 61359,
+  "video_id": "ej7joAEBiKM",
+  "question": "how to treat a serious burn?",
+  "segment_start": "01:19",
+  "segment_end": "02:26",
+  "steps_list": [
+    {
+      "step_caption": "Call for an ambulance if the burn is serious.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Remove any jewelry or clothing near the burn.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Cover the burn with kitchen cling film or a clean plastic bag.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "02:26"
+    }
+  ],
+  "video_length": 148
+}

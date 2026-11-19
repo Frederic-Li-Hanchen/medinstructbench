@@ -1,0 +1,30 @@
+{
+  "sample_id": 20004,
+  "video_id": "p7OAD4zIBos",
+  "question": "how to apply KT tape to treat achilles tendonitis?",
+  "segment_start": "00:34",
+  "segment_end": "03:38",
+  "steps_list": [
+    {
+      "step_caption": "Place the ankle in a full available dorsiflexion position.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Apply a full piece of tape from the arch up the Achilles tendon with fifty percent stretch.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Cut a strip in half, round the corners, and apply the middle over the point of pain with eighty percent stretch.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Apply the second half strip over another point of pain with eighty percent stretch, laying the ends down with zero stretch.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "03:38"
+    }
+  ],
+  "video_length": 241
+}

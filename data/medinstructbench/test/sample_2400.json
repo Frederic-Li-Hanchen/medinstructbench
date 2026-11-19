@@ -1,0 +1,27 @@
+{
+  "sample_id": 2400,
+  "question": "How to walk with a cane for pain relief from bone-on-bone arthritis?",
+  "video_id": "atsK-VOq7Qo",
+  "segment_start": "01:23",
+  "segment_end": "02:28",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Use a gait aid such as a cane or walker during an arthritis flare-up to take weight off the knee.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Hold the cane in the hand opposite the painful knee and advance it together with that leg.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Alternatively, hold the cane on the same side as the painful knee and lean on it while walking.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:28"
+    }
+  ],
+  "video_length": 432
+}

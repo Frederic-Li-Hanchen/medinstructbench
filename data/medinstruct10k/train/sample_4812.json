@@ -1,0 +1,25 @@
+{
+  "sample_id": 4812,
+  "video_id": "vu9Cren9mAA",
+  "question": "how to remove a clog from the sinuses?",
+  "segment_start": "04:15",
+  "segment_end": "05:02",
+  "steps_list": [
+    {
+      "step_caption": "Pour a solution from a neti pot into one nostril.",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:30"
+    },
+    {
+      "step_caption": "Pour the solution into the other nostril.",
+      "step_caption_start": "04:30",
+      "step_caption_end": "04:47"
+    },
+    {
+      "step_caption": "Exhale forcefully out of your nose to remove mucus.",
+      "step_caption_start": "04:47",
+      "step_caption_end": "05:02"
+    }
+  ],
+  "video_length": 357
+}

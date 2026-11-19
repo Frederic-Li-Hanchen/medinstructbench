@@ -1,0 +1,30 @@
+{
+  "sample_id": 64850,
+  "video_id": "GAOCDMbDvRQ",
+  "question": "how to prepare a genesis pan for sterilization?",
+  "segment_start": "04:30",
+  "segment_end": "05:28",
+  "steps_list": [
+    {
+      "step_caption": "Find the required instruments.",
+      "step_caption_start": "04:30",
+      "step_caption_end": "04:53"
+    },
+    {
+      "step_caption": "Place the instruments in the pan.",
+      "step_caption_start": "04:53",
+      "step_caption_end": "05:01"
+    },
+    {
+      "step_caption": "Insert the chemical indicator.",
+      "step_caption_start": "05:01",
+      "step_caption_end": "05:18"
+    },
+    {
+      "step_caption": "Retrieve the genesis pan.",
+      "step_caption_start": "05:18",
+      "step_caption_end": "05:28"
+    }
+  ],
+  "video_length": 733
+}

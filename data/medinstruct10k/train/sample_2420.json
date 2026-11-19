@@ -1,0 +1,25 @@
+{
+  "sample_id": 2420,
+  "video_id": "VqSHeoB9gZk",
+  "question": "how to remove a loose tooth with pliers",
+  "segment_start": "01:02",
+  "segment_end": "01:50",
+  "steps_list": [
+    {
+      "step_caption": "Wrap tape backwards around the tips of the pliers.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Use the pliers to pull out the loose tooth.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Examine the extracted tooth.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:50"
+    }
+  ],
+  "video_length": 350
+}

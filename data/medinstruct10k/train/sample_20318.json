@@ -1,0 +1,25 @@
+{
+  "sample_id": 20318,
+  "video_id": "msRft-g-k_s",
+  "question": "how to place a patient in the recovery position after an AED analysis?",
+  "segment_start": "02:57",
+  "segment_end": "03:28",
+  "steps_list": [
+    {
+      "step_caption": "Listen to the AED analysis.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:03"
+    },
+    {
+      "step_caption": "Check for breathing if no shock is advised.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Roll the patient into the recovery position.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:28"
+    }
+  ],
+  "video_length": 263
+}

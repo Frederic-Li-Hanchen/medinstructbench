@@ -1,0 +1,35 @@
+{
+  "sample_id": 21870,
+  "video_id": "SjrIit0fYgo",
+  "question": "how to perform a subcutaneous injection using an orange as a practice model",
+  "segment_start": "03:35",
+  "segment_end": "04:49",
+  "steps_list": [
+    {
+      "step_caption": "Clean and inspect the injection site using an alcohol swab.",
+      "step_caption_start": "03:35",
+      "step_caption_end": "03:55"
+    },
+    {
+      "step_caption": "Pinch the skin to separate the fatty tissue from the muscle.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:14"
+    },
+    {
+      "step_caption": "Inject the needle into the skin at a 90-degree or 45-degree angle.",
+      "step_caption_start": "04:14",
+      "step_caption_end": "04:32"
+    },
+    {
+      "step_caption": "Push the plunger slowly to inject all of the medication.",
+      "step_caption_start": "04:32",
+      "step_caption_end": "04:40"
+    },
+    {
+      "step_caption": "Withdraw the needle and dispose of it in a puncture-resistant container.",
+      "step_caption_start": "04:40",
+      "step_caption_end": "04:49"
+    }
+  ],
+  "video_length": 293
+}

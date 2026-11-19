@@ -1,0 +1,35 @@
+{
+  "sample_id": 24335,
+  "video_id": "d-kwJADWkFM",
+  "question": "how to insert the catheter all the way to the bifurcation of the catheter tubing",
+  "segment_start": "10:00",
+  "segment_end": "10:57",
+  "steps_list": [
+    {
+      "step_caption": "Hold the tubing 1 to 2 inches from the insertion point and have the patient bear down.",
+      "step_caption_start": "10:00",
+      "step_caption_end": "10:17"
+    },
+    {
+      "step_caption": "Slightly insert the catheter into the patient's meatus and instruct them to take deep breaths.",
+      "step_caption_start": "10:17",
+      "step_caption_end": "10:29"
+    },
+    {
+      "step_caption": "Work your fingers back along the catheter tubing to insert it more.",
+      "step_caption_start": "10:29",
+      "step_caption_end": "10:36"
+    },
+    {
+      "step_caption": "Rotate the tubing slightly if you feel resistance and try to insert it further.",
+      "step_caption_start": "10:36",
+      "step_caption_end": "10:49"
+    },
+    {
+      "step_caption": "Continue inserting the catheter all the way to the bifurcation of the tubing.",
+      "step_caption_start": "10:49",
+      "step_caption_end": "10:57"
+    }
+  ],
+  "video_length": 868
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 68972,
+  "video_id": "CF4WbcqR9RI",
+  "question": "how to inspect the ratchets on a forceps?",
+  "segment_start": "03:42",
+  "segment_end": "06:05",
+  "steps_list": [
+    {
+      "step_caption": "Grasp the ring handles and wiggle them to check for any movement in the box lock.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "03:58"
+    },
+    {
+      "step_caption": "Inspect the ratchets to confirm they align in a straight line, touch almost completely, and properly mesh when closed.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:31"
+    },
+    {
+      "step_caption": "Examine the jaws from the side to verify they do not overlap, and use a backlight to ensure they close evenly without gaps.",
+      "step_caption_start": "04:31",
+      "step_caption_end": "05:24"
+    },
+    {
+      "step_caption": "Inspect the instrument for burrs by visually checking for sharp distortions and feeling the surface for micro burrs.",
+      "step_caption_start": "05:24",
+      "step_caption_end": "06:05"
+    }
+  ],
+  "video_length": 757
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 7189,
+  "video_id": "XR3f3Q4mPIc",
+  "question": "how to connect the nebulizer to the CPAP machine?",
+  "segment_start": "01:48",
+  "segment_end": "03:12",
+  "steps_list": [
+    {
+      "step_caption": "Empty both medications into the nebulizer container.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Securely reconnect the top of the nebulizer.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Attach the plastic T-piece to the top of the nebulizer.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Retrieve the flow-safe CPAP mask setup.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Regulate the PEEP valve by adjusting the oxygen flow meter.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "03:12"
+    }
+  ],
+  "video_length": 390
+}

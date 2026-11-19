@@ -1,0 +1,30 @@
+{
+  "sample_id": 69843,
+  "video_id": "4YjFZoQ47do",
+  "question": "how to prepare for a catheter insertion?",
+  "segment_start": "03:50",
+  "segment_end": "04:18",
+  "steps_list": [
+    {
+      "step_caption": "Wash and dry the patient's perineal area.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Take off your gloves and throw them away.",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:05"
+    },
+    {
+      "step_caption": "Wash your hands.",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:11"
+    },
+    {
+      "step_caption": "Gather all the necessary supplies for the procedure.",
+      "step_caption_start": "04:11",
+      "step_caption_end": "04:18"
+    }
+  ],
+  "video_length": 819
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 30951,
+  "video_id": "XDTWRMs07XU",
+  "question": "how to use surgical retractors and a Poole suction nozzle",
+  "segment_start": "13:04",
+  "segment_end": "14:46",
+  "steps_list": [
+    {
+      "step_caption": "Insert a Deaver retractor into the abdomen and gently pull back to retract tissue.",
+      "step_caption_start": "13:04",
+      "step_caption_end": "13:14"
+    },
+    {
+      "step_caption": "Hold the handle of a Kelly retractor to safely pull back tissue during open surgery.",
+      "step_caption_start": "13:14",
+      "step_caption_end": "13:54"
+    },
+    {
+      "step_caption": "Attach suction tubing to the Poole suction nozzle to clear large pools of fluid.",
+      "step_caption_start": "13:54",
+      "step_caption_end": "14:21"
+    },
+    {
+      "step_caption": "Remove the outer guard of the Poole suction nozzle to perform targeted suction in small areas.",
+      "step_caption_start": "14:21",
+      "step_caption_end": "14:46"
+    }
+  ],
+  "video_length": 1022
+}

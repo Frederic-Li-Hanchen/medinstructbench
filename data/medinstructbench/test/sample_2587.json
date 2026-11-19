@@ -1,0 +1,37 @@
+{
+  "sample_id": 2587,
+  "question": "How can I relieve piriformis muscle pain?",
+  "video_id": "Mx0PPNwfdvE",
+  "segment_start": "05:45",
+  "segment_end": "06:20",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Shift more of your weight onto the opposite buttock while sitting.",
+      "step_caption_start": "05:45",
+      "step_caption_end": "05:48"
+    },
+    {
+      "step_caption": "Stand up and work while standing instead of sitting for long periods.",
+      "step_caption_start": "05:48",
+      "step_caption_end": "06:00"
+    },
+    {
+      "step_caption": "Put one foot up on a stool while standing.",
+      "step_caption_start": "06:00",
+      "step_caption_end": "06:02"
+    },
+    {
+      "step_caption": "Switch to the other foot on the stool.",
+      "step_caption_start": "06:02",
+      "step_caption_end": "06:04"
+    },
+    {
+      "step_caption": "Avoid standing lazily leaning into one hip.",
+      "step_caption_start": "06:04",
+      "step_caption_end": "06:20"
+    }
+  ],
+  "video_length": 849
+}

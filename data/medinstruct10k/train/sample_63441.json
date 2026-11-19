@@ -1,0 +1,30 @@
+{
+  "sample_id": 63441,
+  "video_id": "wW1Qwc0i7xc",
+  "question": "how to prepare the mikki feeding tube?",
+  "segment_start": "00:10",
+  "segment_end": "00:37",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:13"
+    },
+    {
+      "step_caption": "Flush and pre-lubricate the extension set and tube.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:21"
+    },
+    {
+      "step_caption": "Check the MIC-KEY feeding tube.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Consult your guide book, or ask your nurse or doctor.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:37"
+    }
+  ],
+  "video_length": 97
+}

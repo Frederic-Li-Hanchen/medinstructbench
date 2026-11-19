@@ -1,0 +1,52 @@
+{
+  "sample_id": 1405,
+  "question": "How to quickly relieve neck tightness and muscle spasms?",
+  "video_id": "cbLC7v2AgL8",
+  "segment_start": "00:25",
+  "segment_end": "01:39",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Locate the painful spot on the side of your neck, anywhere from the ear to the upper shoulder.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Press firmly into the painful spot without causing pain and hold for about five seconds.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Turn your head to look over the opposite shoulder while maintaining pressure and hold for about five seconds.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Bring your chin down toward the opposite shoulder and hold for about 10 seconds.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Find the painful spot in your neck again.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Press into the spot without causing pain.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Look over the opposite shoulder while maintaining pressure.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Lower your chin down toward the opposite shoulder.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:39"
+    }
+  ],
+  "video_length": 117
+}

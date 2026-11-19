@@ -1,0 +1,42 @@
+{
+  "sample_id": 2523,
+  "question": "How to prevent the foot from dragging while walking if you suffered a stroke?",
+  "video_id": "GSbjwzyuUoo",
+  "segment_start": "10:04",
+  "segment_end": "12:37",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get a theraband of the same length used for the hip to correct an outwardly rotated, dragging foot.",
+      "step_caption_start": "10:04",
+      "step_caption_end": "10:23"
+    },
+    {
+      "step_caption": "Wrap the theraband twice around the front of the foot to anchor it snugly.",
+      "step_caption_start": "10:23",
+      "step_caption_end": "10:46"
+    },
+    {
+      "step_caption": "Spiral the band up the leg opposite to the outward rotation, passing between the legs and behind the calf.",
+      "step_caption_start": "10:46",
+      "step_caption_end": "11:23"
+    },
+    {
+      "step_caption": "Wrap a second band around the waist and loop the end of the leg band over it at the hip.",
+      "step_caption_start": "11:23",
+      "step_caption_end": "11:45"
+    },
+    {
+      "step_caption": "Tie the band ends together at the front of the waist to secure it.",
+      "step_caption_start": "11:45",
+      "step_caption_end": "11:48"
+    },
+    {
+      "step_caption": "Walk forward with the band in place so it pulls the foot into neutral and lifts the toes.",
+      "step_caption_start": "11:48",
+      "step_caption_end": "12:37"
+    }
+  ],
+  "video_length": 864
+}

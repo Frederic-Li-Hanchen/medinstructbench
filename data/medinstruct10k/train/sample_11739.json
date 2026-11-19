@@ -1,0 +1,25 @@
+{
+  "sample_id": 11739,
+  "video_id": "dkv2BrgLKa4",
+  "question": "how to use an automated external defibrillator?",
+  "segment_start": "00:24",
+  "segment_end": "00:42",
+  "steps_list": [
+    {
+      "step_caption": "Set the AED next to the patient.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Press the ON button.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Remove clothing from the patient's chest.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:42"
+    }
+  ],
+  "video_length": 259
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 7059,
+  "video_id": "HGahbLOFewM",
+  "question": "how to power the trek s?",
+  "segment_start": "03:43",
+  "segment_end": "04:14",
+  "steps_list": [
+    {
+      "step_caption": "Ensure the switch is in the OFF position.",
+      "step_caption_start": "03:43",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Plug the AC or 12-volt DC adapter into the power receptacle on the Trek S or optional battery.",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:06"
+    },
+    {
+      "step_caption": "Plug the AC adapter directly into a polarized wall outlet without an extension cord.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:14"
+    }
+  ],
+  "video_length": 430
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 7816,
+  "video_id": "y8CYSFgBJiI",
+  "question": "how to treat a bleeding wound?",
+  "segment_start": "00:26",
+  "segment_end": "00:43",
+  "steps_list": [
+    {
+      "step_caption": "Wash off any blood from the person.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Obtain a clean cloth, towel, or gauze.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Place the cloth on top of the bleeding wound.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Apply firm pressure to the wound and hold it.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:43"
+    }
+  ],
+  "video_length": 123
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 7239,
+  "video_id": "L_Cv8igWv04",
+  "question": "how to use a plaque disclosing solution to identify dental plaque",
+  "segment_start": "00:12",
+  "segment_end": "01:25",
+  "steps_list": [
+    {
+      "step_caption": "Apply Vaseline to the patient's lips to protect them from discoloration.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Saturate a cotton swab with the plaque disclosing solution.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Paint the disclosing solution directly onto the surfaces of the teeth.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Rinse the teeth with water and aspirate the excess to reveal older plaque stained blue and newer plaque stained pink.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Review the color-stained plaque with the patient using a mirror to identify areas requiring more thorough brushing.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:25"
+    }
+  ],
+  "video_length": 90
+}

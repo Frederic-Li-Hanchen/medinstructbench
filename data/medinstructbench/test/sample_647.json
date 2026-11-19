@@ -1,0 +1,22 @@
+{
+  "sample_id": 647,
+  "question": "How do I do exercise with a weight that strengthens the hamstring muscles in case of an injured hamstring?",
+  "video_id": "wr7x8468te8",
+  "segment_start": "07:43",
+  "segment_end": "08:54",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Wrap the ankle weight around your ankle and fasten it securely.",
+      "step_caption_start": "07:43",
+      "step_caption_end": "08:11"
+    },
+    {
+      "step_caption": "Lie prone on the mat and perform slow, controlled hamstring curls with the ankle weight, without bending past 90 degrees.",
+      "step_caption_start": "08:11",
+      "step_caption_end": "08:54"
+    }
+  ],
+  "video_length": 773
+}

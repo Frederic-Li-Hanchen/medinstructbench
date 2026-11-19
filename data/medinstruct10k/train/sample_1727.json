@@ -1,0 +1,30 @@
+{
+  "sample_id": 1727,
+  "video_id": "_4sR3Ph8MBk",
+  "question": "how to prepare the dram vial?",
+  "segment_start": "04:30",
+  "segment_end": "04:52",
+  "steps_list": [
+    {
+      "step_caption": "Mix the oil in the mason jar using a syringe.",
+      "step_caption_start": "04:30",
+      "step_caption_end": "04:37"
+    },
+    {
+      "step_caption": "Transfer the oil to the dram vial using the syringe.",
+      "step_caption_start": "04:37",
+      "step_caption_end": "04:43"
+    },
+    {
+      "step_caption": "Rinse the mason jar with a small amount of acetone.",
+      "step_caption_start": "04:43",
+      "step_caption_end": "04:47"
+    },
+    {
+      "step_caption": "Transfer the acetone rinse to the dram vial using the syringe.",
+      "step_caption_start": "04:47",
+      "step_caption_end": "04:52"
+    }
+  ],
+  "video_length": 315
+}

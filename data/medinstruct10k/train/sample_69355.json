@@ -1,0 +1,35 @@
+{
+  "sample_id": 69355,
+  "video_id": "aO0xyXRPyCE",
+  "question": "how to walk with the crutches?",
+  "segment_start": "02:25",
+  "segment_end": "02:51",
+  "steps_list": [
+    {
+      "step_caption": "Look forward and let your hands carry your weight instead of your armpits.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Hold your crutches firmly between your rib cage and arms.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Place your crutches and injured leg a normal step size ahead of your body.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Place your weight on your hands and step forward with your good foot past the crutches.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Repeat the walking motion and continue without hopping.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:51"
+    }
+  ],
+  "video_length": 430
+}

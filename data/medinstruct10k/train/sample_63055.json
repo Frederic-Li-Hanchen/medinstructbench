@@ -1,0 +1,60 @@
+{
+  "sample_id": 63055,
+  "video_id": "JqbvQnNw2lc",
+  "question": "how to measure the range of motion of the first interphalangeal joint using a goniometer?",
+  "segment_start": "04:31",
+  "segment_end": "06:14",
+  "steps_list": [
+    {
+      "step_caption": "Place the patient in the testing position for first metacarpophalangeal joint extension.",
+      "step_caption_start": "04:31",
+      "step_caption_end": "04:58"
+    },
+    {
+      "step_caption": "Stabilize the first metacarpal to prevent wrist motion and flexion of the carpometacarpal joint.",
+      "step_caption_start": "04:58",
+      "step_caption_end": "05:05"
+    },
+    {
+      "step_caption": "Align the stationary arm over the dorsal midline of the first metacarpal.",
+      "step_caption_start": "05:05",
+      "step_caption_end": "05:10"
+    },
+    {
+      "step_caption": "Align the moving arm over the dorsal midline of the proximal phalanx.",
+      "step_caption_start": "05:10",
+      "step_caption_end": "05:14"
+    },
+    {
+      "step_caption": "Align the fulcrum over the dorsal aspect of the metacarpophalangeal joint.",
+      "step_caption_start": "05:14",
+      "step_caption_end": "05:25"
+    },
+    {
+      "step_caption": "Place the patient in the testing position for first interphalangeal joint flexion.",
+      "step_caption_start": "05:25",
+      "step_caption_end": "05:52"
+    },
+    {
+      "step_caption": "Stabilize the first proximal phalanx to prevent motion of the metacarpophalangeal joint.",
+      "step_caption_start": "05:52",
+      "step_caption_end": "06:01"
+    },
+    {
+      "step_caption": "Align the stationary arm over the dorsal midline of the proximal phalanx.",
+      "step_caption_start": "06:01",
+      "step_caption_end": "06:05"
+    },
+    {
+      "step_caption": "Align the moving arm over the dorsal midline of the distal phalanx.",
+      "step_caption_start": "06:05",
+      "step_caption_end": "06:09"
+    },
+    {
+      "step_caption": "Align the fulcrum over the dorsal aspect of the interphalangeal joint.",
+      "step_caption_start": "06:09",
+      "step_caption_end": "06:14"
+    }
+  ],
+  "video_length": 457
+}

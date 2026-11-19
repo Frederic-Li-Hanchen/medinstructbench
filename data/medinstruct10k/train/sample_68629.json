@@ -1,0 +1,45 @@
+{
+  "sample_id": 68629,
+  "video_id": "z1ehShXFToc",
+  "question": "how to perform autonomous robotic suturing?",
+  "segment_start": "00:46",
+  "segment_end": "01:26",
+  "steps_list": [
+    {
+      "step_caption": "Insert the needle into the tissue.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Re-grasp the needle and pull it through the tissue.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Hand-off the needle to the other robotic arm.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Orient the needle for the next insertion.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Insert the needle into the tissue.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Re-grasp the needle and pull it through the tissue.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Hand-off the needle to the other robotic arm.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:26"
+    }
+  ],
+  "video_length": 223
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 1318,
+  "video_id": "mmHiWGSMgPU",
+  "question": "how to make rice bags from cotton sock?",
+  "segment_start": "00:32",
+  "segment_end": "01:08",
+  "steps_list": [
+    {
+      "step_caption": "Get a long clean cotton sock.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Fill up the sock with rice.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Add herbs inside the sock.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:08"
+    }
+  ],
+  "video_length": 145
+}

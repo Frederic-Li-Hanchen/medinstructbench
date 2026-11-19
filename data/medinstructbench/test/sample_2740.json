@@ -1,0 +1,62 @@
+{
+  "sample_id": 2740,
+  "question": "How to practice speech therapy with an iPad after suffering a stroke?",
+  "video_id": "LqMs2kA5Y88",
+  "segment_start": "01:50",
+  "segment_end": "04:26",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Introduce the iPad activity and open the Visual Attention application.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Enter the app's practice mode.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Explain the task of touching every indicated symbol or letter as quickly and accurately as possible.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Select the 'similar letters' level on the Choose Your Levels screen.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Review the practice instructions to touch each target in order from left to right and top to bottom.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Have the patient touch every target letter (I and H) across the grid.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "03:22"
+    },
+    {
+      "step_caption": "Review the results screen for time, number of targets, and first-try accuracy.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Start the number-response task, touching each number as it is spoken.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "04:04"
+    },
+    {
+      "step_caption": "Review the feedback and compare response times between trials.",
+      "step_caption_start": "04:04",
+      "step_caption_end": "04:17"
+    },
+    {
+      "step_caption": "Repeat the number-response trial.",
+      "step_caption_start": "04:17",
+      "step_caption_end": "04:26"
+    }
+  ],
+  "video_length": 285
+}

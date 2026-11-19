@@ -1,0 +1,30 @@
+{
+  "sample_id": 68451,
+  "video_id": "OyR3Lev2tZ8",
+  "question": "how to perform chest compressions?",
+  "segment_start": "01:09",
+  "segment_end": "02:24",
+  "steps_list": [
+    {
+      "step_caption": "Tilt the head back and deliver two breaths to the victim.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Remove the victim's clothing to access their chest.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Find the center of the chest and place the heel of one hand with the other hand on top.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Perform 30 compressions at a depth of 1/2 to 1/3 of the chest.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:24"
+    }
+  ],
+  "video_length": 145
+}

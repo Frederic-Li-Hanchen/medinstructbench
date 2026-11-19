@@ -1,0 +1,25 @@
+{
+  "sample_id": 27968,
+  "video_id": "jiKacp7lfnI",
+  "question": "how to clean the microphone port?",
+  "segment_start": "00:44",
+  "segment_end": "01:18",
+  "steps_list": [
+    {
+      "step_caption": "Check the microphone port with a magnifying glass.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Clean the microphone port with a wax loop.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Brush off the microphone port with a brush.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:18"
+    }
+  ],
+  "video_length": 162
+}

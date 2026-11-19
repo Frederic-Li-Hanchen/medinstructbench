@@ -1,0 +1,30 @@
+{
+  "sample_id": 2983,
+  "video_id": "KwCExykwVGI",
+  "question": "how to identify a pressure ulcer?",
+  "segment_start": "00:02",
+  "segment_end": "00:59",
+  "steps_list": [
+    {
+      "step_caption": "Review the patient's chart.",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Identify a suspected deep tissue injury.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Identify a stage 1 pressure ulcer.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Identify a stage 2 pressure ulcer.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:59"
+    }
+  ],
+  "video_length": 508
+}

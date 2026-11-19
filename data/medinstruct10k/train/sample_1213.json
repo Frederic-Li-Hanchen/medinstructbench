@@ -1,0 +1,30 @@
+{
+  "sample_id": 1213,
+  "video_id": "oFCXcEbOe5E",
+  "question": "how to check if a patient is prone to cold or has tumors?",
+  "segment_start": "00:58",
+  "segment_end": "01:20",
+  "steps_list": [
+    {
+      "step_caption": "Greet the patient and ask for their name.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Ask the patient if they have any sensitivity to heat or cold.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Inquire if the patient has any issues with tumors on their skin.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Inform the patient that these questions are to check for basic contraindications.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:20"
+    }
+  ],
+  "video_length": 186
+}

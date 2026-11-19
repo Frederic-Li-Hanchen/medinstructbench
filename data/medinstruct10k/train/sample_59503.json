@@ -1,0 +1,20 @@
+{
+  "sample_id": 59503,
+  "video_id": "JpGuSxDQ8js",
+  "question": "how to test for oxygen saturation?",
+  "segment_start": "02:48",
+  "segment_end": "03:12",
+  "steps_list": [
+    {
+      "step_caption": "Place the oximeter on the index finger.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Look for the oxygen saturation reading on the oximeter.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:12"
+    }
+  ],
+  "video_length": 534
+}

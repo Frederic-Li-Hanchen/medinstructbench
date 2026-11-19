@@ -1,0 +1,30 @@
+{
+  "sample_id": 7003,
+  "video_id": "p3yBBNM3l4Y",
+  "question": "how to put the medication into the kit?",
+  "segment_start": "02:05",
+  "segment_end": "02:47",
+  "steps_list": [
+    {
+      "step_caption": "Get 1 ml of the medication using a syringe.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Put the 1 ml of medication inside the kit.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Place the cap of the bottle top side down to keep it sterile.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Open the Atrovent vial.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:47"
+    }
+  ],
+  "video_length": 602
+}

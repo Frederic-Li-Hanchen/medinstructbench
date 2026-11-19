@@ -1,0 +1,32 @@
+{
+  "sample_id": 3039,
+  "question": "How to fix neck stiffness by performing upper trap stretches?",
+  "video_id": "AtKU8zw2Jxg",
+  "segment_start": "08:32",
+  "segment_end": "09:39",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Sit on the hand of the side you want to stretch to hold that shoulder down.",
+      "step_caption_start": "08:32",
+      "step_caption_end": "09:07"
+    },
+    {
+      "step_caption": "Reach the opposite hand over the head and gently pull the ear toward the shoulder, holding the upper trapezius stretch for 30 seconds.",
+      "step_caption_start": "09:07",
+      "step_caption_end": "09:30"
+    },
+    {
+      "step_caption": "Switch sides by sitting on the other hand to hold that shoulder down.",
+      "step_caption_start": "09:30",
+      "step_caption_end": "09:32"
+    },
+    {
+      "step_caption": "Reach the free hand up and over the head and gently pull the ear toward the shoulder to stretch the other upper trapezius.",
+      "step_caption_start": "09:32",
+      "step_caption_end": "09:39"
+    }
+  ],
+  "video_length": 595
+}

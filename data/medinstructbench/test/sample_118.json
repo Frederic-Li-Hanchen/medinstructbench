@@ -1,0 +1,37 @@
+{
+  "sample_id": 118,
+  "question": "How to stretch the lower back with a pillow to fix bulging disc pain?",
+  "video_id": "SPAQJIKakm0",
+  "segment_start": "04:06",
+  "segment_end": "04:45",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Find a level surface close to hip height, such as a mattress, couch or countertop, and get a pillow.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:18"
+    },
+    {
+      "step_caption": "Place the pillow at the edge of the surface.",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Lean forward and rest your upper body weight on the pillow.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:25"
+    },
+    {
+      "step_caption": "Let your lower body hang down with gravity, bending your knees toward the floor.",
+      "step_caption_start": "04:25",
+      "step_caption_end": "04:29"
+    },
+    {
+      "step_caption": "Stabilize yourself with your toes, relax, and hold the position for 15 to 30 seconds.",
+      "step_caption_start": "04:29",
+      "step_caption_end": "04:45"
+    }
+  ],
+  "video_length": 329
+}

@@ -1,0 +1,45 @@
+{
+  "sample_id": 69670,
+  "video_id": "Mwk4g5es6fo",
+  "question": "how to use the glucagon injection kit?",
+  "segment_start": "00:02",
+  "segment_end": "01:22",
+  "steps_list": [
+    {
+      "step_caption": "Identify the kit components, including the liquid syringe and the sugar vial.",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Remove the cap from the syringe.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Inject all the liquid from the syringe into the vial.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Remove the syringe and shake the vial vigorously to mix the liquid and powder.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Insert the needle back into the vial and draw the mixed liquid back into the syringe.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Flick the syringe and push the plunger up until a little liquid comes out to remove any air.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Administer the glucagon into a muscle, such as the top of the leg, buttocks, or arm.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:22"
+    }
+  ],
+  "video_length": 97
+}

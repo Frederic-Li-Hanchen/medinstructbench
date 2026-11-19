@@ -1,0 +1,25 @@
+{
+  "sample_id": 16783,
+  "video_id": "kXI4AFEeHA8",
+  "question": "how to tell if you have periodontal disease from a probe reading?",
+  "segment_start": "01:57",
+  "segment_end": "02:23",
+  "steps_list": [
+    {
+      "step_caption": "Insert a periodontal probe into the gums to measure pocket depth.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Observe the gums for bleeding during the probing process.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Examine dental x-rays to assess the bone level around the teeth.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:23"
+    }
+  ],
+  "video_length": 176
+}

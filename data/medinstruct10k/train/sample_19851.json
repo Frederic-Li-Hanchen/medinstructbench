@@ -1,0 +1,40 @@
+{
+  "sample_id": 19851,
+  "video_id": "eq1a1qJuPH0",
+  "question": "how to size and fit a dental impression tray?",
+  "segment_start": "03:31",
+  "segment_end": "06:14",
+  "steps_list": [
+    {
+      "step_caption": "Relax the patient's cheeks and lips to prepare for tray insertion",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:54"
+    },
+    {
+      "step_caption": "Insert and test the fit of the initial lower impression tray",
+      "step_caption_start": "03:54",
+      "step_caption_end": "04:15"
+    },
+    {
+      "step_caption": "Remove the oversized tray and select a smaller size",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:36"
+    },
+    {
+      "step_caption": "Insert and evaluate the fit of the smaller lower tray",
+      "step_caption_start": "04:36",
+      "step_caption_end": "05:11"
+    },
+    {
+      "step_caption": "Test the fit of an upper impression tray",
+      "step_caption_start": "05:11",
+      "step_caption_end": "05:35"
+    },
+    {
+      "step_caption": "Switch to a different size upper tray and test the fit",
+      "step_caption_start": "05:35",
+      "step_caption_end": "06:14"
+    }
+  ],
+  "video_length": 373
+}

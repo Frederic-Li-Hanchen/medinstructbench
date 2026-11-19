@@ -1,0 +1,30 @@
+{
+  "sample_id": 54257,
+  "video_id": "sh1E-SgNGPw",
+  "question": "how to clean the gum with a toothbrush?",
+  "segment_start": "00:25",
+  "segment_end": "01:06",
+  "steps_list": [
+    {
+      "step_caption": "Place the toothbrush on the zero degree mark.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Slide the toothbrush down until it touches the gum.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Keep the toothbrush still against the tooth for three seconds.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Move the toothbrush to the next tooth.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:06"
+    }
+  ],
+  "video_length": 64
+}

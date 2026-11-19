@@ -1,0 +1,30 @@
+{
+  "sample_id": 15874,
+  "video_id": "HM6KLTXukXU",
+  "question": "how to perform hip flexion-extension?",
+  "segment_start": "00:02",
+  "segment_end": "00:48",
+  "steps_list": [
+    {
+      "step_caption": "Instruct the patient to lie in a supine position.",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:17"
+    },
+    {
+      "step_caption": "Instruct the patient to flex the contralateral knee to reduce discomfort.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Place a small towel roll under the patient's ankle to modify the standard position.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Remove the patient's shoe.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:48"
+    }
+  ],
+  "video_length": 449
+}

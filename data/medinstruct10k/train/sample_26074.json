@@ -1,0 +1,30 @@
+{
+  "sample_id": 26074,
+  "video_id": "FsrW5seiYG8",
+  "question": "how to measure and fit forearm crutches?",
+  "segment_start": "07:11",
+  "segment_end": "07:50",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the crutch's length.",
+      "step_caption_start": "07:11",
+      "step_caption_end": "07:16"
+    },
+    {
+      "step_caption": "Have the patient stand up with the crutches.",
+      "step_caption_start": "07:16",
+      "step_caption_end": "07:30"
+    },
+    {
+      "step_caption": "Measure the base of each cane at a 45-degree angle from the foot.",
+      "step_caption_start": "07:30",
+      "step_caption_end": "07:45"
+    },
+    {
+      "step_caption": "Check the olecranon to ensure proper fit.",
+      "step_caption_start": "07:45",
+      "step_caption_end": "07:50"
+    }
+  ],
+  "video_length": 488
+}

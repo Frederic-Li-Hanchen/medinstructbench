@@ -1,0 +1,27 @@
+{
+  "sample_id": 539,
+  "question": "How to detect if your hip abductor muscles are weak with the trendelenburg test?",
+  "video_id": "zzoRfu1gzC0",
+  "segment_start": "02:03",
+  "segment_end": "02:59",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand up with your feet close together.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Place your hands on your hips.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Bend one knee to stand on one leg and check whether your hips stay level.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:59"
+    }
+  ],
+  "video_length": 464
+}

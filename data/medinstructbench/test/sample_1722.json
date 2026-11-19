@@ -1,0 +1,42 @@
+{
+  "sample_id": 1722,
+  "question": "How to examine the ear for better hearing?",
+  "video_id": "FE0sot4OoAE",
+  "segment_start": "00:34",
+  "segment_end": "01:03",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Inspect the external ear using the light of the otoscope.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Assess the skin colour and the shape of the pinna.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Look for abnormalities such as tophi and congenital defects.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Check for surgical scars, including an endaural scar between the root of the helix and the tragus.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Fold the pinna forward and inspect behind it for a postauricular scar.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Perform otoscopy.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:03"
+    }
+  ],
+  "video_length": 190
+}

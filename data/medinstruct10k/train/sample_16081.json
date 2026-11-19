@@ -1,0 +1,40 @@
+{
+  "sample_id": 16081,
+  "video_id": "LdjfjJWQQZc",
+  "question": "how to measure cervical flexion and extension using a goniometer?",
+  "segment_start": "00:00",
+  "segment_end": "01:12",
+  "steps_list": [
+    {
+      "step_caption": "Ensure the patient is seated upright with their feet flat on the ground and back supported.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Instruct the patient to perform cervical flexion by bringing their chin down to their chest.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Place the fulcrum of the goniometer over the patient's external auditory meatus.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Position the stationary arm of the goniometer so it is perpendicular to the ground.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Align the moving arm of the goniometer with the base of the patient's nares.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Have the patient relax and read the measurement on the goniometer.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:12"
+    }
+  ],
+  "video_length": 98
+}

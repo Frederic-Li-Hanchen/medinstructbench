@@ -1,0 +1,40 @@
+{
+  "sample_id": 71158,
+  "video_id": "O2z_In1o6go",
+  "question": "how to perform CPR?",
+  "segment_start": "00:06",
+  "segment_end": "01:01",
+  "steps_list": [
+    {
+      "step_caption": "Check for responsiveness and yell for help.",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:14"
+    },
+    {
+      "step_caption": "Instruct someone to call 911 and get an AED.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:21"
+    },
+    {
+      "step_caption": "Open the airway and check for breathing.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Give two breaths.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Remove clothing from the chest and perform 30 chest compressions.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Give two more breaths.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:01"
+    }
+  ],
+  "video_length": 160
+}

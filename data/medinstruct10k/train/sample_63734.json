@@ -1,0 +1,35 @@
+{
+  "sample_id": 63734,
+  "video_id": "XZNtrYEN_uw",
+  "question": "how to reposition a patient?",
+  "segment_start": "02:22",
+  "segment_end": "04:02",
+  "steps_list": [
+    {
+      "step_caption": "Place a pillow under the patient's top leg",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Place a pillow under the patient's top arm",
+      "step_caption_start": "02:42",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Hand the patient the call light and cover them with the sheet",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Lower the bed to the lowest position",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:32"
+    },
+    {
+      "step_caption": "Open the privacy curtain and wash hands",
+      "step_caption_start": "03:32",
+      "step_caption_end": "04:02"
+    }
+  ],
+  "video_length": 241
+}

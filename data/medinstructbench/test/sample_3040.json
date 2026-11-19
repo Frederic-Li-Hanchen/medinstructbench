@@ -1,0 +1,27 @@
+{
+  "sample_id": 3040,
+  "question": "How can i massage the area where the neck meets the skull to relieve neck pain and tension? ",
+  "video_id": "N59oOxyaE1A",
+  "segment_start": "01:48",
+  "segment_end": "03:35",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Massage the area under the base of the skull, where the neck meets it, using small circles with your fingertips.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Perform a splaying massage under the skull by bringing the fingers together and pulling them apart.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Work your way down the neck with the splaying massage, pulling the fingers toward the front.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:35"
+    }
+  ],
+  "video_length": 617
+}

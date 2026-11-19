@@ -1,0 +1,35 @@
+{
+  "sample_id": 20349,
+  "video_id": "skVfeipcXps",
+  "question": "how to use an AED and initiate CPR",
+  "segment_start": "00:52",
+  "segment_end": "01:54",
+  "steps_list": [
+    {
+      "step_caption": "Ensure everyone is clear of the patient while the AED charges",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Press the shock button when prompted by the AED",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Immediately begin CPR starting with chest compressions",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Switch compressor roles every two minutes or five cycles",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Address special situations like water, medication patches, chest hair, or implanted devices before applying AED pads",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:54"
+    }
+  ],
+  "video_length": 116
+}

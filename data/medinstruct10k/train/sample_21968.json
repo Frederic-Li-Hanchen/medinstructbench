@@ -1,0 +1,25 @@
+{
+  "sample_id": 21968,
+  "video_id": "iCKanUv60yI",
+  "question": "how to insert a needle into a diabetic pen?",
+  "segment_start": "00:12",
+  "segment_end": "00:32",
+  "steps_list": [
+    {
+      "step_caption": "Get a diabetic pen and a needle.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Screw the needle tip onto the pen.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Take off the needle covers.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:32"
+    }
+  ],
+  "video_length": 76
+}

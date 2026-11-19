@@ -1,0 +1,50 @@
+{
+  "sample_id": 27747,
+  "video_id": "c5K4CQZNEg8",
+  "question": "how to perform cpr on an unconscious person?",
+  "segment_start": "01:10",
+  "segment_end": "03:41",
+  "steps_list": [
+    {
+      "step_caption": "Check the person for a response and send for help",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Clear and open the patient's airway",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Check the patient for normal breathing",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Perform thirty chest compressions",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Provide two rescue breaths",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Continue with another set of thirty compressions",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Perform hands-only CPR if unwilling to give rescue breaths",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:32"
+    },
+    {
+      "step_caption": "Transition to the child CPR procedure",
+      "step_caption_start": "03:32",
+      "step_caption_end": "03:41"
+    }
+  ],
+  "video_length": 346
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 62648,
+  "video_id": "zl7pmGXC27k",
+  "question": "how to perform a 24-hour urine collection",
+  "segment_start": "00:00",
+  "segment_end": "03:20",
+  "steps_list": [
+    {
+      "step_caption": "Understand the process of urine collection.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Place the measuring cup on the toilet seat.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Urinate into the measuring cup.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Pour the urine into the collection container.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "03:20"
+    }
+  ],
+  "video_length": 360
+}

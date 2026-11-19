@@ -1,0 +1,42 @@
+{
+  "sample_id": 2622,
+  "question": "How to properly align the spine while pushing against the wall?",
+  "video_id": "eU-oa6NePl0",
+  "segment_start": "03:17",
+  "segment_end": "03:54",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand facing the wall and position yourself against it for a wall push-up.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Align the spine.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Keep the front of the ribcage down.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:33"
+    },
+    {
+      "step_caption": "Place your palms on the wall slightly wider than shoulder-width apart.",
+      "step_caption_start": "03:33",
+      "step_caption_end": "03:36"
+    },
+    {
+      "step_caption": "Rise up onto your tiptoes, or keep feet flat if you have foot problems.",
+      "step_caption_start": "03:36",
+      "step_caption_end": "03:42"
+    },
+    {
+      "step_caption": "Perform small wall push-ups, pushing away while maintaining shoulder blade and spinal alignment.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "03:54"
+    }
+  ],
+  "video_length": 279
+}

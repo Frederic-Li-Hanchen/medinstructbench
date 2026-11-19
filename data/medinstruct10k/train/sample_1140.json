@@ -1,0 +1,35 @@
+{
+  "sample_id": 1140,
+  "video_id": "ON9FYOBpN-c",
+  "question": "how to measure blood pressure using a Doppler?",
+  "segment_start": "00:06",
+  "segment_end": "00:38",
+  "steps_list": [
+    {
+      "step_caption": "Place the blood pressure cuff on the arm.",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:11"
+    },
+    {
+      "step_caption": "Apply doppler gel to the patient's arm.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Turn on the doppler.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Find the strongest pulse with the doppler probe.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Inflate the blood pressure cuff until the pulse sound stops.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:38"
+    }
+  ],
+  "video_length": 81
+}

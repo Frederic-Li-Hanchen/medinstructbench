@@ -1,0 +1,35 @@
+{
+  "sample_id": 58524,
+  "video_id": "cj1p5ITOdmc",
+  "question": "how to insert the intravenous catheter?",
+  "segment_start": "01:17",
+  "segment_end": "03:18",
+  "steps_list": [
+    {
+      "step_caption": "Apply the tourniquet.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Prep the skin.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Apply local anesthetic.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Insert the catheter.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Remove the tourniquet and flush the IV.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:18"
+    }
+  ],
+  "video_length": 244
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 58612,
+  "video_id": "udV59SMxZi8",
+  "question": "how to record the buccal and lingual plaque levels?",
+  "segment_start": "00:18",
+  "segment_end": "02:41",
+  "steps_list": [
+    {
+      "step_caption": "Check for missing teeth and mark them with a straight vertical line.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Note the sections to record buccal and lingual scores.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Note the scores given for the plaque levels on the teeth.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Record the plaque levels on the buccal and lingual surfaces of the teeth.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Have the recording confirmed by a facilitator.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:41"
+    }
+  ],
+  "video_length": 161
+}

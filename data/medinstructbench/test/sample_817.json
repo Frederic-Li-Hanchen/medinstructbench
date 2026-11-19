@@ -1,0 +1,22 @@
+{
+  "sample_id": 817,
+  "question": "How to get relief from tennis elbow pain by doing cross-fiber friction exercise?",
+  "video_id": "NExFfXSe2Mc",
+  "segment_start": "04:45",
+  "segment_end": "06:06",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Locate the tender spot just off the lateral epicondyle, moving slightly toward the hand.",
+      "step_caption_start": "04:45",
+      "step_caption_end": "04:54"
+    },
+    {
+      "step_caption": "Massage across the tendon fibers with one or two fingers (cross-fiber friction) for about five minutes daily as tolerated.",
+      "step_caption_start": "04:54",
+      "step_caption_end": "06:06"
+    }
+  ],
+  "video_length": 658
+}

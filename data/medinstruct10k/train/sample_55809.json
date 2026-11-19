@@ -1,0 +1,40 @@
+{
+  "sample_id": 55809,
+  "video_id": "wGZNWYAOtkw",
+  "question": "how to apply a swat team tourniquet?",
+  "segment_start": "03:04",
+  "segment_end": "04:25",
+  "steps_list": [
+    {
+      "step_caption": "Apply the tourniquet between the wound and the body tightly enough to stem blood flow.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:20"
+    },
+    {
+      "step_caption": "Wrap the band tightly around the limb, stretching the pressure indicator markings.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Tuck the tail end under the final wrap to secure the tourniquet.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "04:01"
+    },
+    {
+      "step_caption": "Place a hemostatic dressing on wounds that are not amenable to tourniquet placement.",
+      "step_caption_start": "04:01",
+      "step_caption_end": "04:08"
+    },
+    {
+      "step_caption": "Wrap the tourniquet over the dressing as a pressure dressing, ensuring the indicators are not distorted.",
+      "step_caption_start": "04:08",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Record the patient's vital information on the tourniquet application band.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:25"
+    }
+  ],
+  "video_length": 306
+}

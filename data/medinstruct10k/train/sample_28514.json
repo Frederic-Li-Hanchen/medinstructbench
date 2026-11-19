@@ -1,0 +1,30 @@
+{
+  "sample_id": 28514,
+  "video_id": "YaBzQgTK9Yk",
+  "question": "how to determine if someone is in shock?",
+  "segment_start": "01:05",
+  "segment_end": "01:59",
+  "steps_list": [
+    {
+      "step_caption": "Pinch the nail bed and let go to perform a capillary refill test.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Evaluate if the capillary refill time takes longer than two seconds.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Check the person for cold hands or poor circulation.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Call 911, lay the person down, and elevate their legs if shock is suspected.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:59"
+    }
+  ],
+  "video_length": 154
+}

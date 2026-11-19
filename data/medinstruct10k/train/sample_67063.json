@@ -1,0 +1,40 @@
+{
+  "sample_id": 67063,
+  "video_id": "UEZZ7U-5Irc",
+  "question": "how to clean a syringe?",
+  "segment_start": "00:58",
+  "segment_end": "03:25",
+  "steps_list": [
+    {
+      "step_caption": "Rinse the syringe and needle under cold running water.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Wash the syringe parts with a hot detergent solution.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Rinse the syringe components under running water again.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Boil the dismantled syringes and needles in distilled water.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Perform an amidopyrine or benzidine test to check for blood residue.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Dry the wet syringes in a dry heat sterilizer at 60 degrees.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:25"
+    }
+  ],
+  "video_length": 223
+}

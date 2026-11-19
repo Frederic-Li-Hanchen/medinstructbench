@@ -1,0 +1,35 @@
+{
+  "sample_id": 26019,
+  "video_id": "NzKgV2v3IK8",
+  "question": "how to sit on a chair with crutches?",
+  "segment_start": "02:29",
+  "segment_end": "03:20",
+  "steps_list": [
+    {
+      "step_caption": "Walk to the side of the chair with your crutches.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Place both crutches in one hand and grab the back of the chair with your other hand.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Keep your injured leg extended in front of you and slowly lower yourself down onto the chair.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "03:03"
+    },
+    {
+      "step_caption": "To get up, rotate your body to the side of the chair and gather both crutches in one hand.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Pull your uninjured foot back underneath you and lean your body forward over your toes.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:20"
+    }
+  ],
+  "video_length": 216
+}

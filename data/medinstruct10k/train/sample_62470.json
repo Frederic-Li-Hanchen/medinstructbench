@@ -1,0 +1,30 @@
+{
+  "sample_id": 62470,
+  "video_id": "RW2AyyMBa6w",
+  "question": "how to remove and clean contact lenses?",
+  "segment_start": "01:08",
+  "segment_end": "01:48",
+  "steps_list": [
+    {
+      "step_caption": "Dry your hands completely with a towel.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Pull your lower eyelid down with your middle finger and look up.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Pinch the lens between your index finger and thumb to remove it.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Repeat the process for your other eye, then clean or dispose of the lenses.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:48"
+    }
+  ],
+  "video_length": 111
+}

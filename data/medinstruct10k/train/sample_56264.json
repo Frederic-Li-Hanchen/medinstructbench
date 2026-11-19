@@ -1,0 +1,30 @@
+{
+  "sample_id": 56264,
+  "video_id": "4qWLO4CJQQI",
+  "question": "how to test the water for numbness in the foot?",
+  "segment_start": "05:48",
+  "segment_end": "08:50",
+  "steps_list": [
+    {
+      "step_caption": "test the water with your elbow",
+      "step_caption_start": "05:48",
+      "step_caption_end": "06:46"
+    },
+    {
+      "step_caption": "add warm water to the bucket and re-test",
+      "step_caption_start": "06:46",
+      "step_caption_end": "07:16"
+    },
+    {
+      "step_caption": "place the foot in the hot water for about three minutes",
+      "step_caption_start": "07:16",
+      "step_caption_end": "07:39"
+    },
+    {
+      "step_caption": "transfer your foot to cool water",
+      "step_caption_start": "07:39",
+      "step_caption_end": "08:50"
+    }
+  ],
+  "video_length": 1709
+}

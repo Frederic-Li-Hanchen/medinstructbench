@@ -1,0 +1,20 @@
+{
+  "sample_id": 24283,
+  "video_id": "OXYnFacqtXQ",
+  "question": "how to perform subcutaneous catheter insertion?",
+  "segment_start": "01:58",
+  "segment_end": "02:12",
+  "steps_list": [
+    {
+      "step_caption": "Gather necessary equipment including an 18 or 20 gauge catheter and a sharps container",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Select an appropriate site on the patient for the catheter insertion",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:12"
+    }
+  ],
+  "video_length": 292
+}

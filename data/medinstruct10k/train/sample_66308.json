@@ -1,0 +1,30 @@
+{
+  "sample_id": 66308,
+  "video_id": "URvrHHBfkKk",
+  "question": "how to prime the feeding tube?",
+  "segment_start": "00:01",
+  "segment_end": "01:02",
+  "steps_list": [
+    {
+      "step_caption": "Open the small port on the extension tubing and insert a syringe filled with water.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Unclamp the extension tubing and inject water until it is completely filled.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Clamp the tubing, remove the syringe, and close the small port.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Open the port on the G-button and attach the primed extension tubing.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:02"
+    }
+  ],
+  "video_length": 61
+}

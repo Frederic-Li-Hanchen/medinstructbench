@@ -1,0 +1,25 @@
+{
+  "sample_id": 64003,
+  "video_id": "gHKFQ1CsHEU",
+  "question": "how to use a portable nebulizer?",
+  "segment_start": "03:22",
+  "segment_end": "04:22",
+  "steps_list": [
+    {
+      "step_caption": "Assemble the medication cup and mouthpiece.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:26"
+    },
+    {
+      "step_caption": "Attach one end of the tubing to the bottom of the medication cup.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Attach the other end of the tubing to the nebulizer machine.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "04:22"
+    }
+  ],
+  "video_length": 267
+}

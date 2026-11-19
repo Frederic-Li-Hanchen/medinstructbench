@@ -1,0 +1,32 @@
+{
+  "sample_id": 465,
+  "question": "How to perform plyometric- single leg line jump and hold that helps to build muscle  power after ACL reconstruction surgery?",
+  "video_id": "ZWu9MSC6WMw",
+  "segment_start": "04:04",
+  "segment_end": "04:32",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Jump forward and backward over a floor line on one leg and hold the landing.",
+      "step_caption_start": "04:04",
+      "step_caption_end": "04:09"
+    },
+    {
+      "step_caption": "Repeat the front/back single-leg line jump and hold on the other leg.",
+      "step_caption_start": "04:09",
+      "step_caption_end": "04:19"
+    },
+    {
+      "step_caption": "Jump side to side over the line on one leg and hold the balance position.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:28"
+    },
+    {
+      "step_caption": "Repeat the side-to-side single-leg jump and hold on the other leg.",
+      "step_caption_start": "04:28",
+      "step_caption_end": "04:32"
+    }
+  ],
+  "video_length": 782
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 20031,
+  "video_id": "5KxqOOK6UDo",
+  "question": "how to examine an infant for a frenulum tear",
+  "segment_start": "01:53",
+  "segment_end": "02:28",
+  "steps_list": [
+    {
+      "step_caption": "Position the infant supine on the examination table with the help of the caregiver.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Instruct the caregiver to secure the infant's hands to prevent interference during the examination.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Gently retract the infant's upper lip to fully expose and inspect the frenulum for tears or bruising.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:28"
+    }
+  ],
+  "video_length": 210
+}

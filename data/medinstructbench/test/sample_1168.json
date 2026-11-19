@@ -1,0 +1,37 @@
+{
+  "sample_id": 1168,
+  "question": "How do I walk with crutches without putting weight on my leg?",
+  "video_id": "hu0nq4hax0o",
+  "segment_start": "00:42",
+  "segment_end": "01:27",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Keep the crutches under your arms and close to your sides.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Squeeze the crutch tops into your sides and bear weight through your hands, not your armpits.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Move the crutches forward 6 to 12 inches.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Push down on the hand grips and step forward on the healthy leg, holding the injured leg out in front.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Keep the crutch tips and the healthy leg in a triangle for stability, bending the injured knee if allowed.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:27"
+    }
+  ],
+  "video_length": 168
+}

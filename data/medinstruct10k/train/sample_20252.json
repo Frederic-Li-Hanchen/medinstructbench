@@ -1,0 +1,30 @@
+{
+  "sample_id": 20252,
+  "video_id": "HXOPvHwjNm0",
+  "question": "how to administer a shock to an unconscious person?",
+  "segment_start": "02:26",
+  "segment_end": "02:55",
+  "steps_list": [
+    {
+      "step_caption": "Place one pad at the base of the rib cage.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Place the other pad at the collar bone.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Ensure nobody is touching the person while the machine analyzes the heart's rhythm.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "If a shock is advised, press the flashing button to deliver the shock.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "02:55"
+    }
+  ],
+  "video_length": 199
+}

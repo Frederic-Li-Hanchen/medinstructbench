@@ -1,0 +1,30 @@
+{
+  "sample_id": 69294,
+  "video_id": "bQu8GZSgZFs",
+  "question": "how to check if an ear plug is in the ear?",
+  "segment_start": "00:00",
+  "segment_end": "01:03",
+  "steps_list": [
+    {
+      "step_caption": "Put the ear plug in the left ear.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:17"
+    },
+    {
+      "step_caption": "Check if the ear plug is secured properly by observing the earlobe.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Put the ear plug in the right ear.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Verify if the right ear plug is inserted correctly by checking the earlobe.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:03"
+    }
+  ],
+  "video_length": 62
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 2153,
+  "question": "How to inject insulin into the adult body?",
+  "video_id": "vxjOVTKdZ9g",
+  "segment_start": "02:39",
+  "segment_end": "03:02",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Press the injection button fully down until the dose dial returns to zero.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Keep the needle in the skin and count slowly to 10 so the insulin can enter the body.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Withdraw the needle from the skin.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:02"
+    }
+  ],
+  "video_length": 220
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 61801,
+  "video_id": "CiAac9ZSMD8",
+  "question": "how to tape the foot to relieve foot pain?",
+  "segment_start": "01:35",
+  "segment_end": "03:19",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the foot with the first piece of tape in a figure eight.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Wrap the foot with the second piece of tape in a figure eight slightly higher up.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Tape the foot horizontally with a three to four inch piece of tape at the bottom halfway between the heel and the start of the pain.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Place another piece of tape overlapping the bottom one by half.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "03:19"
+    }
+  ],
+  "video_length": 199
+}

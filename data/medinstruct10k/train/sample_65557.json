@@ -1,0 +1,20 @@
+{
+  "sample_id": 65557,
+  "video_id": "UUIenEdS2sQ",
+  "question": "how to walk with crutches?",
+  "segment_start": "01:48",
+  "segment_end": "02:38",
+  "steps_list": [
+    {
+      "step_caption": "Step forward with your crutches, follow with your flat foot, and then bring your other leg forward to bear half your weight.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Perform a non-weight bearing walk by keeping your surgical leg in the air, moving the crutches forward, and hopping through with your opposite leg.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:38"
+    }
+  ],
+  "video_length": 164
+}

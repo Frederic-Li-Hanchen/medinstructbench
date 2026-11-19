@@ -1,0 +1,35 @@
+{
+  "sample_id": 18021,
+  "video_id": "0dlDf8HiiQw",
+  "question": "how to sterilize empty bottles in an autoclave?",
+  "segment_start": "02:18",
+  "segment_end": "02:54",
+  "steps_list": [
+    {
+      "step_caption": "Loosen the caps on the empty bottles halfway.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Place autoclave tape over the lids and put the bottles in the basket.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Set the autoclave parameters to 121 degrees Celsius, 15 PSI, and 20 minutes runtime, and select fast exhaust mode.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Fill out the log.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Open the autoclave door slowly and remove the basket once the cycle is over.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "02:54"
+    }
+  ],
+  "video_length": 197
+}

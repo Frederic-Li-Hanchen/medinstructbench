@@ -1,0 +1,37 @@
+{
+  "sample_id": 2430,
+  "question": "How to stretch and mobile shoulder joint?",
+  "video_id": "Q8m25MkEr0o",
+  "segment_start": "07:02",
+  "segment_end": "07:44",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Reach one arm up behind your back and hold the shoulder stretch for 10\u201315 seconds.",
+      "step_caption_start": "07:02",
+      "step_caption_end": "07:13"
+    },
+    {
+      "step_caption": "Reach the other arm over your shoulder behind your head and try to clasp both hands behind your back.",
+      "step_caption_start": "07:13",
+      "step_caption_end": "07:24"
+    },
+    {
+      "step_caption": "Switch sides and place the other arm up behind your back.",
+      "step_caption_start": "07:24",
+      "step_caption_end": "07:27"
+    },
+    {
+      "step_caption": "Reach the opposite arm over your shoulder behind your head and hold the stretch for 10\u201315 seconds, staying within your own range.",
+      "step_caption_start": "07:27",
+      "step_caption_end": "07:40"
+    },
+    {
+      "step_caption": "If you have a shoulder injury, reach your hand only partway up your back to a comfortable level.",
+      "step_caption_start": "07:40",
+      "step_caption_end": "07:44"
+    }
+  ],
+  "video_length": 1315
+}

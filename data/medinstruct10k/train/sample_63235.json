@@ -1,0 +1,35 @@
+{
+  "sample_id": 63235,
+  "video_id": "W2t0KuMOosE",
+  "question": "how to properly brush your teeth to prevent gum disease?",
+  "segment_start": "12:24",
+  "segment_end": "13:19",
+  "steps_list": [
+    {
+      "step_caption": "Hold the toothbrush vertically to brush the curved areas of the mouth.",
+      "step_caption_start": "12:24",
+      "step_caption_end": "12:39"
+    },
+    {
+      "step_caption": "Brush the inner surfaces of the upper teeth.",
+      "step_caption_start": "12:39",
+      "step_caption_end": "12:44"
+    },
+    {
+      "step_caption": "Brush the outer and inner surfaces of the lower teeth using the same motion.",
+      "step_caption_start": "12:44",
+      "step_caption_end": "13:02"
+    },
+    {
+      "step_caption": "Clean the chewing surfaces of your teeth with a vibrating motion.",
+      "step_caption_start": "13:02",
+      "step_caption_end": "13:10"
+    },
+    {
+      "step_caption": "Place the bristles on the enamel and gum line to brush your teeth.",
+      "step_caption_start": "13:10",
+      "step_caption_end": "13:19"
+    }
+  ],
+  "video_length": 1118
+}

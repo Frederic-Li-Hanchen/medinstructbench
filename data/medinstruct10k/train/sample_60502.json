@@ -1,0 +1,50 @@
+{
+  "sample_id": 60502,
+  "video_id": "mjqnFj8mFWo",
+  "question": "how to apply the bladder cuff?",
+  "segment_start": "06:02",
+  "segment_end": "07:46",
+  "steps_list": [
+    {
+      "step_caption": "Apply wool padding around the limb.",
+      "step_caption_start": "06:02",
+      "step_caption_end": "06:17"
+    },
+    {
+      "step_caption": "Place the appropriately sized bladder cuff on the arm.",
+      "step_caption_start": "06:17",
+      "step_caption_end": "06:25"
+    },
+    {
+      "step_caption": "Overlap the cuff.",
+      "step_caption_start": "06:25",
+      "step_caption_end": "06:42"
+    },
+    {
+      "step_caption": "Fasten the straps and tie them together.",
+      "step_caption_start": "06:42",
+      "step_caption_end": "06:56"
+    },
+    {
+      "step_caption": "Position the cuff tubing.",
+      "step_caption_start": "06:56",
+      "step_caption_end": "07:05"
+    },
+    {
+      "step_caption": "Pull the stockinette over the bladder cuff.",
+      "step_caption_start": "07:05",
+      "step_caption_end": "07:23"
+    },
+    {
+      "step_caption": "Connect the hose to the port of the bladder cuff.",
+      "step_caption_start": "07:23",
+      "step_caption_end": "07:31"
+    },
+    {
+      "step_caption": "Apply a skin protector under the cuff.",
+      "step_caption_start": "07:31",
+      "step_caption_end": "07:46"
+    }
+  ],
+  "video_length": 512
+}

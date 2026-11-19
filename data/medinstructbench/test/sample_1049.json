@@ -1,0 +1,37 @@
+{
+  "sample_id": 1049,
+  "question": "How to stretch the calf muscles for pain relief?",
+  "video_id": "_RN3AVn2ovM",
+  "segment_start": "00:24",
+  "segment_end": "01:15",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit on the mat with both legs extended in front of you.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Bend the non-stretching leg and pull it up close to you in a comfortable position.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Get a strap, or use a dog leash, towel or belt instead.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Loop the strap around the ball of the foot of the leg to be stretched.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Relax the foot and pull the strap toward you to stretch the calf, holding about 30 seconds and repeating three times.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:15"
+    }
+  ],
+  "video_length": 469
+}

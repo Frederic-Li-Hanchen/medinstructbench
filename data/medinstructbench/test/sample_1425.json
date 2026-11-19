@@ -1,0 +1,22 @@
+{
+  "sample_id": 1425,
+  "question": "How to keep the mobility of patellar up after surgery?",
+  "video_id": "7TAslg8p2Vo",
+  "segment_start": "02:00",
+  "segment_end": "02:17",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Sit on the table with both legs extended straight in front of you.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Push and hold the patella in various directions to mobilize it.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:17"
+    }
+  ],
+  "video_length": 304
+}

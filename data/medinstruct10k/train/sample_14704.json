@@ -1,0 +1,35 @@
+{
+  "sample_id": 14704,
+  "video_id": "VbSZin0P1go",
+  "question": "how to obtain a sterile urine specimen from an indwelling urinary catheter?",
+  "segment_start": "00:40",
+  "segment_end": "01:50",
+  "steps_list": [
+    {
+      "step_caption": "Open the sterile packaging.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Attach the needle to the syringe.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Insert the needle into the catheter's sampling port and draw urine.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Deposit the urine into the specimen container and secure the lid.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Label the specimen container.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:50"
+    }
+  ],
+  "video_length": 161
+}

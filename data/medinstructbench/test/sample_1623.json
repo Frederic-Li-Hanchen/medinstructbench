@@ -1,0 +1,27 @@
+{
+  "sample_id": 1623,
+  "question": "How to tie the strap across the pole?",
+  "video_id": "sJajuiCYF5s",
+  "segment_start": "01:12",
+  "segment_end": "01:36",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Slide the strap carefully underneath the casualty's thigh and buttock without moving the leg.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Wrap the strap around the walking pole and thigh so the pole is held firmly.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Tie the strap in a knot at the side of the groin to secure the pole.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:36"
+    }
+  ],
+  "video_length": 331
+}

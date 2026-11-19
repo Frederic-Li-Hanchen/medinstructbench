@@ -1,0 +1,35 @@
+{
+  "sample_id": 58014,
+  "video_id": "rPTLcEBI5Fc",
+  "question": "how to administer a subcutaneous injection?",
+  "segment_start": "00:56",
+  "segment_end": "03:06",
+  "steps_list": [
+    {
+      "step_caption": "Identify the injection site and roll up the patient's sleeve.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Clean the injection site with an alcohol swab using a circular motion.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Prepare a cotton ball, remove the syringe cap, and pinch the skin at the injection site.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Insert the needle at a 45-degree angle and slowly inject the medication.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Remove the needle, apply a cotton ball, dispose of the syringe, and apply a bandage.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "03:06"
+    }
+  ],
+  "video_length": 185
+}

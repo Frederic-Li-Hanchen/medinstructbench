@@ -1,0 +1,30 @@
+{
+  "sample_id": 55846,
+  "video_id": "znx2IlYTyUk",
+  "question": "how to clean your nose with a neti pot?",
+  "segment_start": "10:17",
+  "segment_end": "14:45",
+  "steps_list": [
+    {
+      "step_caption": "pour water into the neti pot and use it for one side of your nose",
+      "step_caption_start": "10:17",
+      "step_caption_end": "11:38"
+    },
+    {
+      "step_caption": "do the same thing for the other side of your nose",
+      "step_caption_start": "11:38",
+      "step_caption_end": "12:43"
+    },
+    {
+      "step_caption": "blow out your nose",
+      "step_caption_start": "12:43",
+      "step_caption_end": "13:16"
+    },
+    {
+      "step_caption": "wipe your nose clean and blow out your nose",
+      "step_caption_start": "13:16",
+      "step_caption_end": "14:45"
+    }
+  ],
+  "video_length": 884
+}

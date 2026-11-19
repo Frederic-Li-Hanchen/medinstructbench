@@ -1,0 +1,22 @@
+{
+  "sample_id": 1817,
+  "question": "How to connect oxygen tube to the mask?",
+  "video_id": "gQ4XcIWRDoI",
+  "segment_start": "05:16",
+  "segment_end": "05:25",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Pick up one end of the oxygen tubing.",
+      "step_caption_start": "05:16",
+      "step_caption_end": "05:19"
+    },
+    {
+      "step_caption": "Connect the oxygen tubing end to the port at the bottom of the mask.",
+      "step_caption_start": "05:19",
+      "step_caption_end": "05:25"
+    }
+  ],
+  "video_length": 663
+}

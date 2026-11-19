@@ -1,0 +1,25 @@
+{
+  "sample_id": 72447,
+  "video_id": "CjotehYttpE",
+  "question": "how to position landmarks and a goniometer for hip range of motion measurement?",
+  "segment_start": "02:21",
+  "segment_end": "02:55",
+  "steps_list": [
+    {
+      "step_caption": "Abduct the non-test hip out of the way.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Palpate the ASIS landmarks.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Position the goniometer fulcrum and stationary arm.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:55"
+    }
+  ],
+  "video_length": 197
+}

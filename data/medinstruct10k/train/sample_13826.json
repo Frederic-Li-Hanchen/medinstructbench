@@ -1,0 +1,20 @@
+{
+  "sample_id": 13826,
+  "video_id": "7mDWDlzFobQ",
+  "question": "how to perform walking lunges?",
+  "segment_start": "00:04",
+  "segment_end": "00:16",
+  "steps_list": [
+    {
+      "step_caption": "Lunge forward and backward in place if space is limited.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:12"
+    },
+    {
+      "step_caption": "Walk forward continuously with lunges if space allows.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:16"
+    }
+  ],
+  "video_length": 100
+}

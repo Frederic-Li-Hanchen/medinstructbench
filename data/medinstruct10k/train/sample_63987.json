@@ -1,0 +1,20 @@
+{
+  "sample_id": 63987,
+  "video_id": "7qM9oLrX-ZE",
+  "question": "how to perform chest compressions during CPR",
+  "segment_start": "01:42",
+  "segment_end": "01:48",
+  "steps_list": [
+    {
+      "step_caption": "Place your hands in the middle of the chest.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Press directly down on the chest in time with the metronome.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:48"
+    }
+  ],
+  "video_length": 215
+}

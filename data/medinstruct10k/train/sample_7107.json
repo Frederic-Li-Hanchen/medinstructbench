@@ -1,0 +1,60 @@
+{
+  "sample_id": 7107,
+  "video_id": "ej8FtBEpKUY",
+  "question": "how to use a nebulizer?",
+  "segment_start": "00:38",
+  "segment_end": "01:51",
+  "steps_list": [
+    {
+      "step_caption": "Insert the bubbler piece into the post inside the cup.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Snap the top off the medication vial and pour it into the cup.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Place the lid on the cup.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Attach the mouthpiece to the front opening of the nebulizer cap.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Connect the loose end of the tubing from the compressor to the bottom of the nebulizer cup.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Turn on the compressor and verify a fine mist is coming out of the mouthpiece.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Place the mouthpiece between the teeth and seal the lips around it.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Breathe normally through the mouth until the medication is gone.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Remove the device once the mist stops, indicating the medication is finished.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Rinse out the mouthpiece and nebulizer cup.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:51"
+    }
+  ],
+  "video_length": 170
+}

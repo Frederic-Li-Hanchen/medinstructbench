@@ -1,0 +1,35 @@
+{
+  "sample_id": 29007,
+  "video_id": "cefet417zJw",
+  "question": "how to make a rice heating pad?",
+  "segment_start": "00:12",
+  "segment_end": "03:13",
+  "steps_list": [
+    {
+      "step_caption": "Gather a measuring cup, dried rice, and two tube socks.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Fill the first tube sock with rice using a measuring cup.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Tie the top of the sock into a knot.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Slip the second tube sock over the first one.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Heat the rice pad in the microwave for about a minute.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "03:13"
+    }
+  ],
+  "video_length": 201
+}

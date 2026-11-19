@@ -1,0 +1,30 @@
+{
+  "sample_id": 61340,
+  "video_id": "_fCqEIn7ccA",
+  "question": "how to sanitize hands and prepare an insulin pen for injection?",
+  "segment_start": "00:16",
+  "segment_end": "00:52",
+  "steps_list": [
+    {
+      "step_caption": "Apply hand sanitizer to your hands.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Rub your hands together until they are completely dry.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Remove the cap from the insulin pen.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "If using cloudy insulin, mix it by rolling the pen between your palms.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:52"
+    }
+  ],
+  "video_length": 233
+}

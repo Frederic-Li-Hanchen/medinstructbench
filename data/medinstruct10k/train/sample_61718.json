@@ -1,0 +1,25 @@
+{
+  "sample_id": 61718,
+  "video_id": "IEIWdEDFlQY",
+  "question": "how to make an ice pack from dish soap and a ziploc bag?",
+  "segment_start": "00:03",
+  "segment_end": "00:43",
+  "steps_list": [
+    {
+      "step_caption": "Fill up a ziploc bag with dish soap.",
+      "step_caption_start": "00:03",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Seal it up and put it in your freezer for a few hours.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Once it's cold, apply to your injury.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:43"
+    }
+  ],
+  "video_length": 42
+}

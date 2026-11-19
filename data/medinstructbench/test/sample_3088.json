@@ -1,0 +1,22 @@
+{
+  "sample_id": 3088,
+  "question": "How to sit properly in a chair if you have shoulder bursitis?",
+  "video_id": "m9ml29HVKH4",
+  "segment_start": "11:09",
+  "segment_end": "11:42",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit in the chair and keep the affected arm supported on a pillow rather than letting it hang.",
+      "step_caption_start": "11:09",
+      "step_caption_end": "11:25"
+    },
+    {
+      "step_caption": "Sit upright with good posture using a lumbar roll or rolled-up towel behind your back.",
+      "step_caption_start": "11:25",
+      "step_caption_end": "11:42"
+    }
+  ],
+  "video_length": 731
+}

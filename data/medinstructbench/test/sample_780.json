@@ -1,0 +1,27 @@
+{
+  "sample_id": 780,
+  "question": "How to do glute exercise to rehab a knee injury?",
+  "video_id": "sJR7oMWQ2i8",
+  "segment_start": "03:58",
+  "segment_end": "04:12",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back with knees bent, push through your heels to bridge your bottom off the floor, then slowly lower back down.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:05"
+    },
+    {
+      "step_caption": "Perform a bridge while squeezing a ball between your knees.",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:07"
+    },
+    {
+      "step_caption": "Perform a single-leg bridge with one leg extended, squeezing the glute as you roll up, then lower back down.",
+      "step_caption_start": "04:07",
+      "step_caption_end": "04:12"
+    }
+  ],
+  "video_length": 750
+}

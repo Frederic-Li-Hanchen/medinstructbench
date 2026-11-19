@@ -1,0 +1,20 @@
+{
+  "sample_id": 12012,
+  "video_id": "dlu_watiRmU",
+  "question": "how to use a defibrillator during an emergency?",
+  "segment_start": "00:02",
+  "segment_end": "00:11",
+  "steps_list": [
+    {
+      "step_caption": "Perform CPR if the person is unconscious and not breathing.",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:07"
+    },
+    {
+      "step_caption": "Obtain a defibrillator.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:11"
+    }
+  ],
+  "video_length": 367
+}

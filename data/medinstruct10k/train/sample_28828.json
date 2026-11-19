@@ -1,0 +1,25 @@
+{
+  "sample_id": 28828,
+  "video_id": "fGbPXDgxMY4",
+  "question": "how to administer ear drops using a straw as a pipette?",
+  "segment_start": "01:05",
+  "segment_end": "01:29",
+  "steps_list": [
+    {
+      "step_caption": "Place the straw into the measuring cup containing the solution.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Suck on the straw to draw the solution into it.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Dispense the drops into the ear from the straw.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:29"
+    }
+  ],
+  "video_length": 233
+}

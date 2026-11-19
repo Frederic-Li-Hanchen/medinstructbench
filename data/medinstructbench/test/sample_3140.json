@@ -1,0 +1,32 @@
+{
+  "sample_id": 3140,
+  "question": "How to self-massage the upper back with a tennis ball for muscle spasms?",
+  "video_id": "2AN6nO_3t8s",
+  "segment_start": "04:05",
+  "segment_end": "04:54",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Locate the muscle knot or spasm spot in your upper back.",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Place the tennis ball over the knot in your upper back.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:25"
+    },
+    {
+      "step_caption": "Slowly lean against a wall until you feel a good amount of pressure on the spot.",
+      "step_caption_start": "04:25",
+      "step_caption_end": "04:34"
+    },
+    {
+      "step_caption": "Use your body weight to make circular motions and massage the spasm out.",
+      "step_caption_start": "04:34",
+      "step_caption_end": "04:54"
+    }
+  ],
+  "video_length": 353
+}

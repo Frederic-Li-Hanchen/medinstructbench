@@ -1,0 +1,27 @@
+{
+  "sample_id": 1150,
+  "question": "How to find temporalis muscles trigger points for headache on your face?",
+  "video_id": "JcWINba6inw",
+  "segment_start": "01:06",
+  "segment_end": "01:17",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Press the front of the temporalis muscle near the back of the eye to find the trigger point.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Move the finger farther back along the temporalis muscle and press the next trigger point.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Move farther back again and press the posterior temporalis trigger point.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:17"
+    }
+  ],
+  "video_length": 149
+}

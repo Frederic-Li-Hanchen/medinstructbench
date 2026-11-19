@@ -1,0 +1,20 @@
+{
+  "sample_id": 66293,
+  "video_id": "P5h6g5x9iW8",
+  "question": "how to prepare an insulin dose for injection",
+  "segment_start": "05:02",
+  "segment_end": "06:36",
+  "steps_list": [
+    {
+      "step_caption": "Roll the insulin vial between your hands to mix.",
+      "step_caption_start": "05:02",
+      "step_caption_end": "06:12"
+    },
+    {
+      "step_caption": "Pull back the plunger to the desired amount of insulin you will inject.",
+      "step_caption_start": "06:12",
+      "step_caption_end": "06:36"
+    }
+  ],
+  "video_length": 538
+}

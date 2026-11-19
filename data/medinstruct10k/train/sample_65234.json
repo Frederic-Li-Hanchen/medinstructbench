@@ -1,0 +1,30 @@
+{
+  "sample_id": 65234,
+  "video_id": "wl_aSwpGKSU",
+  "question": "how to perform a swing-through gait with crutches",
+  "segment_start": "05:18",
+  "segment_end": "05:57",
+  "steps_list": [
+    {
+      "step_caption": "Advance both crutches forward.",
+      "step_caption_start": "05:18",
+      "step_caption_end": "05:27"
+    },
+    {
+      "step_caption": "Push down on the handgrips and swing the body through the crutches.",
+      "step_caption_start": "05:27",
+      "step_caption_end": "05:33"
+    },
+    {
+      "step_caption": "Pivot on the strong leg to turn around.",
+      "step_caption_start": "05:33",
+      "step_caption_end": "05:38"
+    },
+    {
+      "step_caption": "Repeat the swing-through gait.",
+      "step_caption_start": "05:38",
+      "step_caption_end": "05:57"
+    }
+  ],
+  "video_length": 410
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 70493,
+  "video_id": "UMVLmQVQ4zg",
+  "question": "how to make a rice sock heating pad?",
+  "segment_start": "01:50",
+  "segment_end": "08:01",
+  "steps_list": [
+    {
+      "step_caption": "Measure out the rice in a bowl",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Add spice to the rice",
+      "step_caption_start": "02:46",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Put a tea bag into the sock and fill with rice",
+      "step_caption_start": "03:50",
+      "step_caption_end": "04:35"
+    },
+    {
+      "step_caption": "Add another cup of rice to the sock",
+      "step_caption_start": "04:35",
+      "step_caption_end": "05:56"
+    },
+    {
+      "step_caption": "Add a third cup of rice to the sock",
+      "step_caption_start": "05:56",
+      "step_caption_end": "06:54"
+    },
+    {
+      "step_caption": "Tie a knot at the end of the sock",
+      "step_caption_start": "06:54",
+      "step_caption_end": "08:01"
+    }
+  ],
+  "video_length": 596
+}

@@ -1,0 +1,32 @@
+{
+  "sample_id": 8,
+  "question": "How to do a jump squat to prevent ACL injuries?",
+  "video_id": "xWBSf4BfKRk",
+  "segment_start": "01:27",
+  "segment_end": "01:42",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Stand with feet hip-width apart and sink into a squat, keeping the knees, hips and feet aligned.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Hold the loaded squat position with arms back to prepare for the jump.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Jump straight up explosively.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Land softly, dropping back onto the heels into a seated squat position.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:42"
+    }
+  ],
+  "video_length": 243
+}

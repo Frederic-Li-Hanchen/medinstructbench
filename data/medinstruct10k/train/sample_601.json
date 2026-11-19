@@ -1,0 +1,30 @@
+{
+  "sample_id": 601,
+  "video_id": "hyVbQ4kDsbY",
+  "question": "how to perform isometric mandible protraction?",
+  "segment_start": "02:25",
+  "segment_end": "04:18",
+  "steps_list": [
+    {
+      "step_caption": "Place your chin inside your fist, sit up tall, elevate your sternum, and hold a light neck retraction.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Place your tongue at the roof of your mouth.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Isometrically push your mandible forward into your fist.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:40"
+    },
+    {
+      "step_caption": "Hold a light neck retraction with your tongue at the roof of your mouth and teeth apart, then depress your mandible into your fist.",
+      "step_caption_start": "03:40",
+      "step_caption_end": "04:18"
+    }
+  ],
+  "video_length": 419
+}

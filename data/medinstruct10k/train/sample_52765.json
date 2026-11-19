@@ -1,0 +1,45 @@
+{
+  "sample_id": 52765,
+  "video_id": "5wtwrlH9ttk",
+  "question": "how to prepare and administer a GlucaGen HypoKit injection?",
+  "segment_start": "00:55",
+  "segment_end": "03:37",
+  "steps_list": [
+    {
+      "step_caption": "Open the kit and review the instruction manual",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Take out the vial of glucagon powder and remove the orange cap",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Take out the syringe filled with liquid and remove the needle cover",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Insert the needle into the vial and inject all the liquid",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Shake the vial gently until the liquid becomes clear",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Withdraw the liquid back into the syringe",
+      "step_caption_start": "02:37",
+      "step_caption_end": "03:03"
+    },
+    {
+      "step_caption": "Inject the solution",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:37"
+    }
+  ],
+  "video_length": 225
+}

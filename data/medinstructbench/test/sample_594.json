@@ -1,0 +1,42 @@
+{
+  "sample_id": 594,
+  "question": "How to place someone in the recovery position?",
+  "video_id": "2McMIO1pek0",
+  "segment_start": "00:19",
+  "segment_end": "00:36",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Place the patient's near arm out at a right angle to their body.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Bring the far arm across the chest and hold the back of the hand against the patient's near cheek.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Bend the patient's far knee up, keeping the foot flat on the floor.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Pull on the bent knee to roll the patient towards you onto their side.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Tilt the head back and adjust the hand under the cheek to keep the airway open.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Adjust the upper leg so the hip and knee are bent at right angles.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:36"
+    }
+  ],
+  "video_length": 49
+}

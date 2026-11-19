@@ -1,0 +1,27 @@
+{
+  "sample_id": 1601,
+  "question": "How can i relieve pinpoint  pain in my neck?",
+  "video_id": "Hk5-7RFSsR0",
+  "segment_start": "01:09",
+  "segment_end": "01:44",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Press down on the pinpoint painful spot in the neck with your own hands.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Press the knob of a massage cane with moderate force on the painful spot in the neck or at the base of the skull.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Push your thumb into the painful spot at the base of the skull and work through it.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 357
+}

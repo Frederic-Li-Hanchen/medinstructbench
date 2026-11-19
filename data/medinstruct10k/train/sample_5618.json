@@ -1,0 +1,25 @@
+{
+  "sample_id": 5618,
+  "video_id": "gh1PTNnaykU",
+  "question": "how to apply a bandage to a finger",
+  "segment_start": "02:41",
+  "segment_end": "03:09",
+  "steps_list": [
+    {
+      "step_caption": "Cross the adhesive strips of the bandage in an 'X' shape over the fingertip.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Bend and straighten the finger to show how a normally applied bandage creates gaps over the joint.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Cross the adhesive strips of the bandage in an 'X' shape over the finger joint to prevent gaps.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:09"
+    }
+  ],
+  "video_length": 190
+}

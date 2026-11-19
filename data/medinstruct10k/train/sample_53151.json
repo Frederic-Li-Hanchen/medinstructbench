@@ -1,0 +1,25 @@
+{
+  "sample_id": 53151,
+  "video_id": "ZMAhHaLg0lQ",
+  "question": "how to remove the needle from an insulin pen?",
+  "segment_start": "02:11",
+  "segment_end": "02:40",
+  "steps_list": [
+    {
+      "step_caption": "Put the inner cap back on the needle.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Use a counter-clockwise motion to take the needle off.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Throw away the needle into a safe container.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:40"
+    }
+  ],
+  "video_length": 164
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 20044,
+  "video_id": "Hcs2F_nZsW0",
+  "question": "how to perform the Thompson test for Achilles tendon rupture by squeezing the calf",
+  "segment_start": "00:29",
+  "segment_end": "01:04",
+  "steps_list": [
+    {
+      "step_caption": "Squeeze the calf of the normal leg to observe foot movement.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Squeeze the calf of the injured leg and note the lack of foot movement.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Observe the balled-up Achilles tendon indicating a rupture.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:04"
+    }
+  ],
+  "video_length": 86
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 2904,
+  "video_id": "DSrw9abKVj4",
+  "question": "how to apply a MAT tourniquet?",
+  "segment_start": "00:34",
+  "segment_end": "01:35",
+  "steps_list": [
+    {
+      "step_caption": "Slide the tourniquet over the arm",
+      "step_caption_start": "00:34",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Pull the strap tight",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Wind the handle to apply pressure",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Secure the tab and record the time",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:35"
+    }
+  ],
+  "video_length": 201
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 55087,
+  "video_id": "Ww2uUXztuRA",
+  "question": "how to observe a patient's respiratory cycle?",
+  "segment_start": "01:31",
+  "segment_end": "01:50",
+  "steps_list": [
+    {
+      "step_caption": "Place the patient in a comfortable sitting or lying position with the head of the bed elevated.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Place the patient's arm across their abdomen or lower chest to facilitate observation.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Observe a complete respiratory cycle, consisting of one inspiration and one expiration.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:50"
+    }
+  ],
+  "video_length": 177
+}

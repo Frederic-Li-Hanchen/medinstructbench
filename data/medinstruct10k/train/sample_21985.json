@@ -1,0 +1,30 @@
+{
+  "sample_id": 21985,
+  "video_id": "KP6Zm9vl3FM",
+  "question": "how to inject insulin if any of it leaks out?",
+  "segment_start": "04:14",
+  "segment_end": "04:31",
+  "steps_list": [
+    {
+      "step_caption": "Pull out the needle.",
+      "step_caption_start": "04:14",
+      "step_caption_end": "04:15"
+    },
+    {
+      "step_caption": "Make a note in your insulin and blood sugar log if any insulin leaks out.",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Do not rub the injection site to prevent the insulin from being absorbed too fast.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:28"
+    },
+    {
+      "step_caption": "Throw away the syringe in a designated sharps container.",
+      "step_caption_start": "04:28",
+      "step_caption_end": "04:31"
+    }
+  ],
+  "video_length": 358
+}

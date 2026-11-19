@@ -1,0 +1,30 @@
+{
+  "sample_id": 8071,
+  "video_id": "AXNRHC_jhw4",
+  "question": "how to walk with the crutches?",
+  "segment_start": "00:19",
+  "segment_end": "01:10",
+  "steps_list": [
+    {
+      "step_caption": "Place your weight on your hands and push the top of the crutches into your ribcage",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Keep your arms stiff with a slight bend in your elbow",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Keep your injured foot up and behind you",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Walk forward in small steps by rocking forward on the crutches",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:10"
+    }
+  ],
+  "video_length": 88
+}

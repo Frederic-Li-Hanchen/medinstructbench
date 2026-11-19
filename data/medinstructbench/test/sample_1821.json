@@ -1,0 +1,22 @@
+{
+  "sample_id": 1821,
+  "question": "How to do lower rib cage expansion?",
+  "video_id": "Ji30UiIW6rs",
+  "segment_start": "03:36",
+  "segment_end": "04:07",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Place the paper roll against the side of the lower rib cage.",
+      "step_caption_start": "03:36",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Inhale and expand the lower rib cage outward to the side, pushing the roll up and out.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "04:07"
+    }
+  ],
+  "video_length": 602
+}

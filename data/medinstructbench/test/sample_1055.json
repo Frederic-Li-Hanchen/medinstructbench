@@ -1,0 +1,27 @@
+{
+  "sample_id": 1055,
+  "question": "How to exercise the calf muscles for pain relief?",
+  "video_id": "_RN3AVn2ovM",
+  "segment_start": "06:59",
+  "segment_end": "07:30",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand with your feet about shoulder-width apart, holding the back of a chair for balance.",
+      "step_caption_start": "06:59",
+      "step_caption_end": "07:07"
+    },
+    {
+      "step_caption": "Perform double-leg heel raises, rising onto your toes and slowly lowering your heels back down.",
+      "step_caption_start": "07:07",
+      "step_caption_end": "07:19"
+    },
+    {
+      "step_caption": "Progress to single-leg heel raises, rising onto the toes of one foot and slowly lowering back down.",
+      "step_caption_start": "07:19",
+      "step_caption_end": "07:30"
+    }
+  ],
+  "video_length": 469
+}

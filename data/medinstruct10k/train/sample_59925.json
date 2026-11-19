@@ -1,0 +1,25 @@
+{
+  "sample_id": 59925,
+  "video_id": "anr7062b3Ko",
+  "question": "how to tell if a contact lens is inside out",
+  "segment_start": "00:00",
+  "segment_end": "00:52",
+  "steps_list": [
+    {
+      "step_caption": "Identify the correct side of the contact lens by checking if it forms a perfect bowl shape.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Identify the wrong side of the contact lens by checking if the edges flare out.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Ensure the contact lens is on the correct side before inserting it.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:52"
+    }
+  ],
+  "video_length": 53
+}

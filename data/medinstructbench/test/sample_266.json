@@ -1,0 +1,32 @@
+{
+  "sample_id": 266,
+  "question": "How to massage on your eyebrow for eustachian tubes draining?",
+  "video_id": "1-SZ1r1dnho",
+  "segment_start": "00:08",
+  "segment_end": "00:45",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Place your fingertips between your eyebrows.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:12"
+    },
+    {
+      "step_caption": "Massage between the eyebrows with small circular motions.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:14"
+    },
+    {
+      "step_caption": "Rub between the eyebrows with vertical and horizontal strokes using both hands.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Resume massaging between the eyebrows with one hand.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:45"
+    }
+  ],
+  "video_length": 614
+}

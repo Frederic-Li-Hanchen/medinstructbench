@@ -1,0 +1,27 @@
+{
+  "sample_id": 954,
+  "question": "How to remove the gauze dressing around the drain insertion site?",
+  "video_id": "khhgqXuZk2g",
+  "segment_start": "06:44",
+  "segment_end": "06:52",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Gently remove the old tape and outer gauze dressing from around the drain site before showering.",
+      "step_caption_start": "06:44",
+      "step_caption_end": "06:48"
+    },
+    {
+      "step_caption": "Throw away the old tape and gauze.",
+      "step_caption_start": "06:48",
+      "step_caption_end": "06:50"
+    },
+    {
+      "step_caption": "Peel off the remaining gauze dressing beneath the drain tubes.",
+      "step_caption_start": "06:50",
+      "step_caption_end": "06:52"
+    }
+  ],
+  "video_length": 1011
+}

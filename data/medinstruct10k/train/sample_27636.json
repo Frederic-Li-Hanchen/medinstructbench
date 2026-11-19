@@ -1,0 +1,20 @@
+{
+  "sample_id": 27636,
+  "video_id": "CuUXdQI5LLs",
+  "question": "how to deliver rescue breaths and observe chest rise",
+  "segment_start": "04:36",
+  "segment_end": "04:54",
+  "steps_list": [
+    {
+      "step_caption": "Deliver one breath into the mask",
+      "step_caption_start": "04:36",
+      "step_caption_end": "04:45"
+    },
+    {
+      "step_caption": "Observe chest rise and deliver another breath",
+      "step_caption_start": "04:45",
+      "step_caption_end": "04:54"
+    }
+  ],
+  "video_length": 540
+}

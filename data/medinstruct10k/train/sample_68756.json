@@ -1,0 +1,40 @@
+{
+  "sample_id": 68756,
+  "video_id": "sl1RApVpIpU",
+  "question": "how to use arrayformula to graph your energy levels?",
+  "segment_start": "03:34",
+  "segment_end": "05:37",
+  "steps_list": [
+    {
+      "step_caption": "Rename the new form responses tab to 'Responses'.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Update the arrayformula in the 'Results' sheet to reference the 'Responses' tab.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "04:07"
+    },
+    {
+      "step_caption": "Generate a shortened link for your form and send it to your phone.",
+      "step_caption_start": "04:07",
+      "step_caption_end": "04:43"
+    },
+    {
+      "step_caption": "Open the form link on your phone and add it to your home screen.",
+      "step_caption_start": "04:43",
+      "step_caption_end": "04:52"
+    },
+    {
+      "step_caption": "Set up an hourly reminder app on your phone.",
+      "step_caption_start": "04:52",
+      "step_caption_end": "05:31"
+    },
+    {
+      "step_caption": "Use the home screen shortcut to enter your energy level data.",
+      "step_caption_start": "05:31",
+      "step_caption_end": "05:37"
+    }
+  ],
+  "video_length": 435
+}

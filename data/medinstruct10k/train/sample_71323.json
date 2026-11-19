@@ -1,0 +1,35 @@
+{
+  "sample_id": 71323,
+  "video_id": "XqI3VnCODys",
+  "question": "how to measure cervical flexion using bubble inclinometers?",
+  "segment_start": "00:16",
+  "segment_end": "03:31",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient sitting upright and palpate the neck to locate the C7 vertebra.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Place the first bubble inclinometer over the C7 vertebra and adjust the dial to align the zero mark with the fluid.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Place a second bubble inclinometer on the patient's occiput and adjust its dial to zero.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Instruct the patient to perform cervical flexion and record the degrees indicated on both inclinometers.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "03:03"
+    },
+    {
+      "step_caption": "Calculate the total cervical flexion by subtracting the lower inclinometer reading from the upper inclinometer reading.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:31"
+    }
+  ],
+  "video_length": 305
+}

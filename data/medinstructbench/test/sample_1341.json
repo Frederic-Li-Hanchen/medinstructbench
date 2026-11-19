@@ -1,0 +1,27 @@
+{
+  "sample_id": 1341,
+  "question": "How should you exercise using a swiss ball to get upper abs muscles?",
+  "video_id": "YdJ_SnygbM4",
+  "segment_start": "04:44",
+  "segment_end": "05:39",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Perform straight Swiss ball crunches, extending back over the ball and curling up to target the upper abs.",
+      "step_caption_start": "04:44",
+      "step_caption_end": "05:01"
+    },
+    {
+      "step_caption": "Perform oblique crunches on the ball, driving the left shoulder toward the right hip.",
+      "step_caption_start": "05:01",
+      "step_caption_end": "05:20"
+    },
+    {
+      "step_caption": "Switch sides and perform oblique crunches driving the right shoulder toward the left hip, extending fully over the ball each time.",
+      "step_caption_start": "05:20",
+      "step_caption_end": "05:39"
+    }
+  ],
+  "video_length": 715
+}

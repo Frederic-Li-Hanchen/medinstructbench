@@ -1,0 +1,30 @@
+{
+  "sample_id": 59197,
+  "video_id": "KCALJSjGZNc",
+  "question": "how to use a nebulizer with a child?",
+  "segment_start": "00:00",
+  "segment_end": "01:29",
+  "steps_list": [
+    {
+      "step_caption": "Place the compressor on a flat surface and plug it in.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Place the mask over the child's nose and mouth.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Keep the child occupied with a book while doing the treatment.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Turn on the machine and wait until all the medication is gone.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:29"
+    }
+  ],
+  "video_length": 92
+}

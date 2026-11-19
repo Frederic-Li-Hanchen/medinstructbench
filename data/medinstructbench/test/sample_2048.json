@@ -1,0 +1,32 @@
+{
+  "sample_id": 2048,
+  "question": "How can I do lunge stretch for strengthening the knees?",
+  "video_id": "MNbwlsqgKLc",
+  "segment_start": "18:04",
+  "segment_end": "19:04",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Step into a lunge stance with the left leg forward and the right leg back.",
+      "step_caption_start": "18:04",
+      "step_caption_end": "18:09"
+    },
+    {
+      "step_caption": "Lift the chest and raise both arms overhead.",
+      "step_caption_start": "18:09",
+      "step_caption_end": "18:12"
+    },
+    {
+      "step_caption": "Interlace the thumbs, straighten the arms and lean to the side to stretch the back-leg hip flexor, holding for a few deep breaths.",
+      "step_caption_start": "18:12",
+      "step_caption_end": "18:34"
+    },
+    {
+      "step_caption": "Switch sides and repeat the overhead side-bend lunge stretch to the other side.",
+      "step_caption_start": "18:34",
+      "step_caption_end": "19:04"
+    }
+  ],
+  "video_length": 1601
+}

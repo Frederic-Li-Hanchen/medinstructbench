@@ -1,0 +1,25 @@
+{
+  "sample_id": 16067,
+  "video_id": "ODWCaJghiF8",
+  "question": "how to measure the mcp joint motion with a goniometer?",
+  "segment_start": "01:05",
+  "segment_end": "01:39",
+  "steps_list": [
+    {
+      "step_caption": "Have the patient move their finger.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Place the axis on the MCP joint, stationary arm on the metacarpal, and moving arm on the proximal phalanx.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Have the patient move their finger.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:39"
+    }
+  ],
+  "video_length": 429
+}

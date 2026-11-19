@@ -1,0 +1,27 @@
+{
+  "sample_id": 1878,
+  "question": "How to better communicate after suffering a stroke?",
+  "video_id": "Kf23mreNxoQ",
+  "segment_start": "04:34",
+  "segment_end": "04:58",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Give yourself time to communicate.",
+      "step_caption_start": "04:34",
+      "step_caption_end": "04:45"
+    },
+    {
+      "step_caption": "Use other ways of communicating, such as writing, drawing, pointing, gesturing, or a communication board.",
+      "step_caption_start": "04:45",
+      "step_caption_end": "04:55"
+    },
+    {
+      "step_caption": "Rephrase your message using another word.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "04:58"
+    }
+  ],
+  "video_length": 421
+}

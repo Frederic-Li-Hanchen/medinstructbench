@@ -1,0 +1,30 @@
+{
+  "sample_id": 68250,
+  "video_id": "OUT-tvoTlxM",
+  "question": "how to use a wide-tip syringe to flush and clean a catheter",
+  "segment_start": "05:50",
+  "segment_end": "06:31",
+  "steps_list": [
+    {
+      "step_caption": "Attach a wide-tip syringe to the end of the catheter.",
+      "step_caption_start": "05:50",
+      "step_caption_end": "05:58"
+    },
+    {
+      "step_caption": "Place the other end of the catheter into the toilet water.",
+      "step_caption_start": "05:58",
+      "step_caption_end": "06:03"
+    },
+    {
+      "step_caption": "Flush the catheter by pulling and pushing water with the syringe until clean.",
+      "step_caption_start": "06:03",
+      "step_caption_end": "06:17"
+    },
+    {
+      "step_caption": "Remove the plunger from the syringe barrel for storage between uses.",
+      "step_caption_start": "06:17",
+      "step_caption_end": "06:31"
+    }
+  ],
+  "video_length": 391
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 11050,
+  "video_id": "Vbfvp7TPy4o",
+  "question": "how to make a gel pack",
+  "segment_start": "02:09",
+  "segment_end": "02:43",
+  "steps_list": [
+    {
+      "step_caption": "Seal the top of the plastic bag.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Inspect the seal to ensure the bag is completely closed.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Squish the bag to mix the contents thoroughly.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Freeze the bag to finish making the gel pack.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:43"
+    }
+  ],
+  "video_length": 190
+}

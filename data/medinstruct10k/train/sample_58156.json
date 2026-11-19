@@ -1,0 +1,25 @@
+{
+  "sample_id": 58156,
+  "video_id": "WEMnRC22oOs",
+  "question": "how to prepare a fecal transplant mixture using a blender",
+  "segment_start": "12:23",
+  "segment_end": "15:53",
+  "steps_list": [
+    {
+      "step_caption": "Put on rubber gloves.",
+      "step_caption_start": "12:23",
+      "step_caption_end": "13:44"
+    },
+    {
+      "step_caption": "Put stool in blender.",
+      "step_caption_start": "13:44",
+      "step_caption_end": "14:27"
+    },
+    {
+      "step_caption": "Pour water into the blender.",
+      "step_caption_start": "14:27",
+      "step_caption_end": "15:53"
+    }
+  ],
+  "video_length": 1780
+}

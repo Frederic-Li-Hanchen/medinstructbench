@@ -1,0 +1,25 @@
+{
+  "sample_id": 70012,
+  "video_id": "BGyXV9TSboI",
+  "question": "how to treat a burn with witch hazel?",
+  "segment_start": "01:42",
+  "segment_end": "02:51",
+  "steps_list": [
+    {
+      "step_caption": "Apply witch hazel to a cloth or gauze to use as a compress.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Use black or chamomile tea bags as a compress.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Apply apple cider or white vinegar as a compress or add to a bath.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:51"
+    }
+  ],
+  "video_length": 326
+}

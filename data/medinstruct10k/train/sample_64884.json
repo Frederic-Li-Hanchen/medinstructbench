@@ -1,0 +1,30 @@
+{
+  "sample_id": 64884,
+  "video_id": "wyZWdCn1JVM",
+  "question": "how to make a microwaveable rice sock for heat therapy",
+  "segment_start": "02:07",
+  "segment_end": "05:40",
+  "steps_list": [
+    {
+      "step_caption": "Hold the top of the sock open.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Pour rice into the sock.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:59"
+    },
+    {
+      "step_caption": "Tie a tight knot at the top of the sock.",
+      "step_caption_start": "03:59",
+      "step_caption_end": "05:04"
+    },
+    {
+      "step_caption": "Heat the rice sock in the microwave.",
+      "step_caption_start": "05:04",
+      "step_caption_end": "05:40"
+    }
+  ],
+  "video_length": 353
+}

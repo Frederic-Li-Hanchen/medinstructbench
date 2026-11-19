@@ -1,0 +1,35 @@
+{
+  "sample_id": 7243,
+  "video_id": "QIkYNleLdtU",
+  "question": "how to use a sprayer to clean the gums?",
+  "segment_start": "02:17",
+  "segment_end": "03:29",
+  "steps_list": [
+    {
+      "step_caption": "Massage the gums with a tufted brush",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Turn on the sprayer at the back",
+      "step_caption_start": "02:37",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Fill the sprayer with mouthwash or water",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Press the button to spray air and water",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:09"
+    },
+    {
+      "step_caption": "Put the nozzle between the gaps and spray all the way around",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:29"
+    }
+  ],
+  "video_length": 234
+}

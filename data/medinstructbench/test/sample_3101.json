@@ -1,0 +1,42 @@
+{
+  "sample_id": 3101,
+  "question": "How to check if your crutches fit properly to you?",
+  "video_id": "pYzUQb79_Rw",
+  "segment_start": "00:21",
+  "segment_end": "01:28",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Use the height markings on the crutch to set it to your height as a general reference.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Turn the crutches right side up.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Stand tall with the crutches at your sides and your arms hanging down.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Check that the handgrip lines up with your wrist.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Grip the handles and check that your elbows have a slight bend.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Check that there is a small gap between your armpit and the top of the crutch, and avoid leaning your armpits on the pads.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:28"
+    }
+  ],
+  "video_length": 325
+}

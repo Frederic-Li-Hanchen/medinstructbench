@@ -1,0 +1,32 @@
+{
+  "sample_id": 3073,
+  "question": "How to strengthen the rotator cuff with a standing cable extension with external rotation exercise?",
+  "video_id": "s4wUKmr2xtA",
+  "segment_start": "10:30",
+  "segment_end": "11:21",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand facing the cable anchor to set up the extension with external rotation exercise.",
+      "step_caption_start": "10:30",
+      "step_caption_end": "10:39"
+    },
+    {
+      "step_caption": "Hold the handle with the elbow straight and the shoulder flexed to about shoulder height.",
+      "step_caption_start": "10:39",
+      "step_caption_end": "10:46"
+    },
+    {
+      "step_caption": "Pull the cable straight down and back behind you, keeping the elbow straight.",
+      "step_caption_start": "10:46",
+      "step_caption_end": "10:51"
+    },
+    {
+      "step_caption": "Rotate the arm outward during the pull, going from thumb up at the start to thumb pointing out or back at the bottom.",
+      "step_caption_start": "10:51",
+      "step_caption_end": "11:21"
+    }
+  ],
+  "video_length": 826
+}

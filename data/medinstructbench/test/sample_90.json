@@ -1,0 +1,37 @@
+{
+  "sample_id": 90,
+  "question": "How to push the back of the hand to find a vein?",
+  "video_id": "ysHhEcwrgLw",
+  "segment_start": "03:29",
+  "segment_end": "04:30",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Bend the patient's elbow slightly while palpating the antecubital area for a vein.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Twist and bend the arm while pushing with the fingertip to feel for the vein, then move to the back of the hand.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:55"
+    },
+    {
+      "step_caption": "Push down firmly on the back of the hand, hold pressure for a few seconds, and lift up to see the vein through the imprint.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Ensure the tourniquet is applied 3 to 4 inches above the site.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:27"
+    },
+    {
+      "step_caption": "Push down on the back of the hand again, hold pressure, and lift up to reveal the vein.",
+      "step_caption_start": "04:27",
+      "step_caption_end": "04:30"
+    }
+  ],
+  "video_length": 351
+}

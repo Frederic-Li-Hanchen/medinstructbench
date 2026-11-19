@@ -1,0 +1,20 @@
+{
+  "sample_id": 10785,
+  "video_id": "wPhRjS36eXo",
+  "question": "how to remove the brace for cleaning?",
+  "segment_start": "00:50",
+  "segment_end": "01:10",
+  "steps_list": [
+    {
+      "step_caption": "Carefully remove the brace.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Wash the area of your arm and wrist covered by the brace.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:10"
+    }
+  ],
+  "video_length": 237
+}

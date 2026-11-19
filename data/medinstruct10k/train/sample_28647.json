@@ -1,0 +1,25 @@
+{
+  "sample_id": 28647,
+  "video_id": "jKNe6U44m9g",
+  "question": "how to check a patient's pulse",
+  "segment_start": "00:29",
+  "segment_end": "00:50",
+  "steps_list": [
+    {
+      "step_caption": "Confirm the patient ID or number.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Place your forefingers on the patient's wrist.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Note the rate of the pulse per minute.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:50"
+    }
+  ],
+  "video_length": 71
+}

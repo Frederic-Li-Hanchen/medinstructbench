@@ -1,0 +1,20 @@
+{
+  "sample_id": 11999,
+  "video_id": "RwO5JJ66VZA",
+  "question": "how to do casualty clear?",
+  "segment_start": "08:19",
+  "segment_end": "08:29",
+  "steps_list": [
+    {
+      "step_caption": "Stop the CPR process.",
+      "step_caption_start": "08:19",
+      "step_caption_end": "08:24"
+    },
+    {
+      "step_caption": "Step back and stay clear.",
+      "step_caption_start": "08:24",
+      "step_caption_end": "08:29"
+    }
+  ],
+  "video_length": 1067
+}

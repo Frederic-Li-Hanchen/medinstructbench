@@ -1,0 +1,25 @@
+{
+  "sample_id": 28871,
+  "video_id": "WQu8nY3CXIw",
+  "question": "how to squirt water into the ear for pain relief?",
+  "segment_start": "00:26",
+  "segment_end": "01:57",
+  "steps_list": [
+    {
+      "step_caption": "Place a broken pen into the cap of a water bottle.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Fill the bottle with warm water.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Squirt the water into the ear.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:57"
+    }
+  ],
+  "video_length": 214
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 14615,
+  "video_id": "c2rFoy0vHvk",
+  "question": "how to obtain a urinary specimen at the time of the catheter insertion?",
+  "segment_start": "00:03",
+  "segment_end": "00:40",
+  "steps_list": [
+    {
+      "step_caption": "Clean the port with an alcohol swab and draw urine out using a needle.",
+      "step_caption_start": "00:03",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Alternatively, collect a specimen from the bag immediately after insertion.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:40"
+    }
+  ],
+  "video_length": 177
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 1102,
+  "question": "How should you appropriately seal the bag valve mask?",
+  "video_id": "oZBIFnFpoHQ",
+  "segment_start": "04:45",
+  "segment_end": "05:05",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Have a second rescuer seal the mask to the patient's face with both hands while you focus on squeezing the bag.",
+      "step_caption_start": "04:45",
+      "step_caption_end": "04:56"
+    },
+    {
+      "step_caption": "Once the partner confirms the seal, squeeze the bag to ventilate.",
+      "step_caption_start": "04:56",
+      "step_caption_end": "05:00"
+    },
+    {
+      "step_caption": "Watch for the chest to rise and fall.",
+      "step_caption_start": "05:00",
+      "step_caption_end": "05:05"
+    }
+  ],
+  "video_length": 437
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 3039,
+  "video_id": "PearAhgBeuo",
+  "question": "how to clean a wound?",
+  "segment_start": "00:29",
+  "segment_end": "00:51",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands, put on gloves, place a towel under the wound, and remove the current dressing.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Twist the top off of the pink bullet of saline.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:51"
+    }
+  ],
+  "video_length": 105
+}

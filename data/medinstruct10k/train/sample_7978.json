@@ -1,0 +1,25 @@
+{
+  "sample_id": 7978,
+  "video_id": "T0CeO4OnVMQ",
+  "question": "how to descend stairs with crutches",
+  "segment_start": "00:13",
+  "segment_end": "00:44",
+  "steps_list": [
+    {
+      "step_caption": "Put your crutches down first, then step down with your bad leg.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Step down with your good leg.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "If non-weight bearing, keep your bad leg up, move the crutches down to the next step, and hop down with your good leg.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:44"
+    }
+  ],
+  "video_length": 43
+}

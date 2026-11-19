@@ -1,0 +1,30 @@
+{
+  "sample_id": 16090,
+  "video_id": "mcndOfBoMlo",
+  "question": "how to use a goniometer to measure joint range of motion",
+  "segment_start": "00:21",
+  "segment_end": "00:54",
+  "steps_list": [
+    {
+      "step_caption": "Identify goniometers with an arm perpendicular to the measuring scale.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Identify a goniometer with an arm parallel to the measuring scale.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Lay a perpendicular goniometer flat on the dorsum of the hand.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Hold a parallel goniometer upright on the dorsum of the hand.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:54"
+    }
+  ],
+  "video_length": 179
+}

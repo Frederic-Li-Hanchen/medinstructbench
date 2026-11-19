@@ -1,0 +1,35 @@
+{
+  "sample_id": 36092,
+  "video_id": "yxMB-moOc08",
+  "question": "how to prepare herbal tinctures?",
+  "segment_start": "10:13",
+  "segment_end": "11:51",
+  "steps_list": [
+    {
+      "step_caption": "Place plastic over the mouth of the jar.",
+      "step_caption_start": "10:13",
+      "step_caption_end": "10:28"
+    },
+    {
+      "step_caption": "Shake the jar.",
+      "step_caption_start": "10:28",
+      "step_caption_end": "10:40"
+    },
+    {
+      "step_caption": "Cover the jar with a towel.",
+      "step_caption_start": "10:40",
+      "step_caption_end": "11:07"
+    },
+    {
+      "step_caption": "Strain the mixture into a cup.",
+      "step_caption_start": "11:07",
+      "step_caption_end": "11:27"
+    },
+    {
+      "step_caption": "Bottle the liquid into dark bottles.",
+      "step_caption_start": "11:27",
+      "step_caption_end": "11:51"
+    }
+  ],
+  "video_length": 790
+}

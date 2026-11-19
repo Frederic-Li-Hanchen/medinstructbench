@@ -1,0 +1,25 @@
+{
+  "sample_id": 3810,
+  "video_id": "PTWLQTGsCtc",
+  "question": "how to apply sunscreen on children?",
+  "segment_start": "00:58",
+  "segment_end": "01:22",
+  "steps_list": [
+    {
+      "step_caption": "Dispense a small amount of broad-spectrum, water-resistant sunscreen with an SPF of at least 30 onto your hands.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Gently apply the sunscreen to a small area of the child's exposed skin.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Choose a sunscreen containing titanium dioxide or zinc oxide to minimize skin irritation.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:22"
+    }
+  ],
+  "video_length": 141
+}

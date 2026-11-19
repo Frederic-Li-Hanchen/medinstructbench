@@ -1,0 +1,42 @@
+{
+  "sample_id": 1462,
+  "question": "How to activate the muscles between the shoulder blades?",
+  "video_id": "QBzwQRcTRIA",
+  "segment_start": "08:12",
+  "segment_end": "09:11",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand with your back flush against the wall.",
+      "step_caption_start": "08:12",
+      "step_caption_end": "08:14"
+    },
+    {
+      "step_caption": "Bend the elbows to 90 degrees.",
+      "step_caption_start": "08:14",
+      "step_caption_end": "08:16"
+    },
+    {
+      "step_caption": "Place the elbows at your sides and press them back against the wall.",
+      "step_caption_start": "08:16",
+      "step_caption_end": "08:21"
+    },
+    {
+      "step_caption": "Drive the elbows into the wall and lift the pelvis forward, squeezing the shoulder blades together and holding up to 10 seconds.",
+      "step_caption_start": "08:21",
+      "step_caption_end": "08:46"
+    },
+    {
+      "step_caption": "Relax and repeat up to five times.",
+      "step_caption_start": "08:46",
+      "step_caption_end": "09:05"
+    },
+    {
+      "step_caption": "Lie prone on the table with your arms hanging over the edge for the next exercise.",
+      "step_caption_start": "09:05",
+      "step_caption_end": "09:11"
+    }
+  ],
+  "video_length": 652
+}

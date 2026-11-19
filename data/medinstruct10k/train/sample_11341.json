@@ -1,0 +1,30 @@
+{
+  "sample_id": 11341,
+  "video_id": "Xptw5wOSLLQ",
+  "question": "how to strap a foot for plantar fasciitis?",
+  "segment_start": "01:09",
+  "segment_end": "02:50",
+  "steps_list": [
+    {
+      "step_caption": "Prepare six strips of 1.5-inch medical tape, each approximately six inches long.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Apply two strips of tape in an 'X' pattern on the plantar aspect of the heel to create a smooth base layer.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Apply the first support strip horizontally across the arch from the outside of the foot with slight tension.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Apply three additional support strips across the arch, overlapping each preceding strip by fifty percent to complete the strapping.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:50"
+    }
+  ],
+  "video_length": 170
+}

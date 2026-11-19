@@ -1,0 +1,30 @@
+{
+  "sample_id": 36854,
+  "video_id": "8yF1n_H6eg0",
+  "question": "how to prepare a cup of coffee for a colonic?",
+  "segment_start": "10:31",
+  "segment_end": "11:44",
+  "steps_list": [
+    {
+      "step_caption": "Pour the coffee out of the pot and pass it through a strainer.",
+      "step_caption_start": "10:31",
+      "step_caption_end": "11:05"
+    },
+    {
+      "step_caption": "Pour the strained coffee into a cup.",
+      "step_caption_start": "11:05",
+      "step_caption_end": "11:17"
+    },
+    {
+      "step_caption": "Pour the coffee from the cup into the colonic container.",
+      "step_caption_start": "11:17",
+      "step_caption_end": "11:22"
+    },
+    {
+      "step_caption": "Lay down on your right side for the colonic.",
+      "step_caption_start": "11:22",
+      "step_caption_end": "11:44"
+    }
+  ],
+  "video_length": 1421
+}

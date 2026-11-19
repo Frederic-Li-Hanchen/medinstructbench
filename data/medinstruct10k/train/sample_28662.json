@@ -1,0 +1,35 @@
+{
+  "sample_id": 28662,
+  "video_id": "rv6Fhkgb9bo",
+  "question": "how to assess a patient's orientation and mental status",
+  "segment_start": "06:31",
+  "segment_end": "06:51",
+  "steps_list": [
+    {
+      "step_caption": "Ask the patient for their consent to be assessed.",
+      "step_caption_start": "06:31",
+      "step_caption_end": "06:35"
+    },
+    {
+      "step_caption": "Ask the patient to state the current day.",
+      "step_caption_start": "06:35",
+      "step_caption_end": "06:39"
+    },
+    {
+      "step_caption": "Ask the patient to state the current month.",
+      "step_caption_start": "06:39",
+      "step_caption_end": "06:41"
+    },
+    {
+      "step_caption": "Ask the patient to state the current year.",
+      "step_caption_start": "06:41",
+      "step_caption_end": "06:43"
+    },
+    {
+      "step_caption": "Ask the patient to explain why they need medical assistance.",
+      "step_caption_start": "06:43",
+      "step_caption_end": "06:51"
+    }
+  ],
+  "video_length": 460
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 23593,
+  "video_id": "zrINep2Lw_I",
+  "question": "how to prepare the clay for external use?",
+  "segment_start": "00:04",
+  "segment_end": "00:55",
+  "steps_list": [
+    {
+      "step_caption": "Mix two parts water to one part clay.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:13"
+    },
+    {
+      "step_caption": "Put the water in first, then the clay, and then the water.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Use glass jars to mix the clay.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:55"
+    }
+  ],
+  "video_length": 297
+}

@@ -1,0 +1,32 @@
+{
+  "sample_id": 1749,
+  "question": "How to open and close the valve using a cylinder wrench?",
+  "video_id": "QoTZuYleYAU",
+  "segment_start": "00:43",
+  "segment_end": "01:08",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Turn on the tank by turning the valve on top to the left with the cylinder wrench.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Check that the pressure gauge needle moves up.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Turn the flow control to the prescribed oxygen flow rate.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Listen and feel for oxygen flow at the outlet.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:08"
+    }
+  ],
+  "video_length": 280
+}

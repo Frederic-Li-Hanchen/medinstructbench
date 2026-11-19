@@ -1,0 +1,32 @@
+{
+  "sample_id": 272,
+  "question": "How can I do Occipital Lifts for eustachian tubes draining?",
+  "video_id": "1-SZ1r1dnho",
+  "segment_start": "06:57",
+  "segment_end": "08:24",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the base of your thumbs on the mastoid processes behind your ears.",
+      "step_caption_start": "06:57",
+      "step_caption_end": "07:14"
+    },
+    {
+      "step_caption": "Lift one side of the head while pulling down on the other, alternating sides repeatedly.",
+      "step_caption_start": "07:14",
+      "step_caption_end": "07:35"
+    },
+    {
+      "step_caption": "Press firmly on any blocked or tender area behind the ear, adjusting the angle as needed.",
+      "step_caption_start": "07:35",
+      "step_caption_end": "07:40"
+    },
+    {
+      "step_caption": "Resume alternating occipital lifts, lifting one side and pulling down the other.",
+      "step_caption_start": "07:40",
+      "step_caption_end": "08:24"
+    }
+  ],
+  "video_length": 614
+}

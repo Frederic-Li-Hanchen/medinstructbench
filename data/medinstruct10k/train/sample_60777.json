@@ -1,0 +1,40 @@
+{
+  "sample_id": 60777,
+  "video_id": "dQRx-U9dkVw",
+  "question": "how to prepare an ice bag for a cold compress?",
+  "segment_start": "00:18",
+  "segment_end": "02:29",
+  "steps_list": [
+    {
+      "step_caption": "Unscrew the cap and pour water into the ice bag.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Screw the cap on and turn the ice bag upside down to check for leakages.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Remove the water from the ice bag.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Fill the bag with ice.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Expel the air inside the ice bag by laying it flat.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Screw the cap back onto the ice bag.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:29"
+    }
+  ],
+  "video_length": 447
+}

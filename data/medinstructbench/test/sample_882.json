@@ -1,0 +1,22 @@
+{
+  "sample_id": 882,
+  "question": "How can I do jumping-jack movements for warmup? ",
+  "video_id": "UAA3E5MLqrM",
+  "segment_start": "01:11",
+  "segment_end": "01:27",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Raise and lower your arms overhead in seated jumping-jack movements.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Extend your arms in front at shoulder height and open them out to the sides and back in.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:27"
+    }
+  ],
+  "video_length": 774
+}

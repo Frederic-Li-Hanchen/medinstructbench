@@ -1,0 +1,30 @@
+{
+  "sample_id": 11296,
+  "video_id": "x272_NziK2g",
+  "question": "how to tape the foot for arch pain relief?",
+  "segment_start": "00:05",
+  "segment_end": "01:43",
+  "steps_list": [
+    {
+      "step_caption": "Tear the first piece of tape near the anchor point to prepare for application.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Apply the tape along the arch of the foot, flex the foot, lay the tape over the heel, anchor the top with no tension, and rub to secure.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Take a second piece of tape and tear the backing near the anchor point.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Apply the second tape across the arch with tension, lay the anchor ends down with no tension, and rub it on to secure.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:43"
+    }
+  ],
+  "video_length": 118
+}

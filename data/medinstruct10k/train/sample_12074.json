@@ -1,0 +1,20 @@
+{
+  "sample_id": 12074,
+  "video_id": "7LRP1zbsdO0",
+  "question": "how to use a defibrillator?",
+  "segment_start": "00:55",
+  "segment_end": "01:04",
+  "steps_list": [
+    {
+      "step_caption": "Expose the victim's chest.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Take out the AED pads from the defibrillator.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:04"
+    }
+  ],
+  "video_length": 805
+}

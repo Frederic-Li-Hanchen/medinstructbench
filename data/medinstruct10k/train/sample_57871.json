@@ -1,0 +1,30 @@
+{
+  "sample_id": 57871,
+  "video_id": "gKNxRqBomwY",
+  "question": "how to replace a low-profile gastrostomy tube (G-tube) button",
+  "segment_start": "00:19",
+  "segment_end": "01:20",
+  "steps_list": [
+    {
+      "step_caption": "Remove the old G-tube button from the stomach and wipe the area.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Insert the new, lubricated G-tube button into the stoma.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Attach a water-filled syringe to the balloon port and inflate the balloon.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Remove the syringe and attach the extension tube to check for stomach content.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:20"
+    }
+  ],
+  "video_length": 149
+}

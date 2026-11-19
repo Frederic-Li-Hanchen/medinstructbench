@@ -1,0 +1,35 @@
+{
+  "sample_id": 7070,
+  "video_id": "Z3d5Yt2fKwE",
+  "question": "how to use a vaporizer to administer the medication?",
+  "segment_start": "01:42",
+  "segment_end": "02:59",
+  "steps_list": [
+    {
+      "step_caption": "Unscrew the top portion of the cup.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Uncap the ampule and squeeze the medication into the cup.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Replace the top portion onto the cup.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Turn on the machine and place your mouth on the end of the tube.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Breathe normally through your mouth.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:59"
+    }
+  ],
+  "video_length": 184
+}

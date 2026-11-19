@@ -1,0 +1,30 @@
+{
+  "sample_id": 10192,
+  "video_id": "MyjvPBZkLWM",
+  "question": "how to perform the transverse colon protocol to treat constipation?",
+  "segment_start": "03:26",
+  "segment_end": "04:01",
+  "steps_list": [
+    {
+      "step_caption": "Walk the large intestine reflex.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Trace the path of the transverse, descending, and sigmoid colon.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Hold the specific reflex point for good measure.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "End the protocol with the solar plexus reflex.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "04:01"
+    }
+  ],
+  "video_length": 245
+}

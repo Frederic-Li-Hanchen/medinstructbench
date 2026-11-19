@@ -1,0 +1,25 @@
+{
+  "sample_id": 3686,
+  "video_id": "X3ut3gpNptc",
+  "question": "how to make a simple saline solution?",
+  "segment_start": "00:53",
+  "segment_end": "01:29",
+  "steps_list": [
+    {
+      "step_caption": "Take 1 teaspoon of salt.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Dump it in 1 cup of water.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Stir the solution.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:29"
+    }
+  ],
+  "video_length": 154
+}

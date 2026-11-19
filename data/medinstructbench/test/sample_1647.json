@@ -1,0 +1,52 @@
+{
+  "sample_id": 1647,
+  "question": "How should you do squatting for ankle and hip mobility?",
+  "video_id": "vwPDlQx7DBc",
+  "segment_start": "00:40",
+  "segment_end": "02:17",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Squat with your feet slightly wider than shoulder-width and sit back into the position.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Extend your arms forward and rest them on your knees as a counterbalance.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Place a heel lift, such as a thick folded towel, under your heels and squat on it.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Thread one arm inside the knee to the outside of the foot, press the elbow into the knee, and sit upright to open the chest and hips.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Lean to one side at about 45 degrees in the squat and hold for 10 to 30 seconds.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Lean diagonally to the other side and hold.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Lean horizontally to one side and hold for 20 to 30 seconds.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Lean horizontally to the other side and hold.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:17"
+    }
+  ],
+  "video_length": 232
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 2147,
+  "question": "How should you strengthen your elbow muscles to prevent injury?",
+  "video_id": "17skP0jRy5U",
+  "segment_start": "00:53",
+  "segment_end": "01:02",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Perform wrist flexion curls with a dumbbell, palm up and forearm supported on the bench, to strengthen the inner elbow muscles.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Turn the wrist over to a palm-down position.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Perform wrist extensions in this same position.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:02"
+    }
+  ],
+  "video_length": 120
+}

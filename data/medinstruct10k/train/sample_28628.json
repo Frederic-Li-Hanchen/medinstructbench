@@ -1,0 +1,30 @@
+{
+  "sample_id": 28628,
+  "video_id": "JzNDRVIZLcs",
+  "question": "how to secure a patient to a backboard for spinal immobilization?",
+  "segment_start": "07:59",
+  "segment_end": "09:04",
+  "steps_list": [
+    {
+      "step_caption": "Fasten and tighten the pelvic strap across the patient",
+      "step_caption_start": "07:59",
+      "step_caption_end": "08:25"
+    },
+    {
+      "step_caption": "Position the patient's arms across their chest",
+      "step_caption_start": "08:25",
+      "step_caption_end": "08:42"
+    },
+    {
+      "step_caption": "Lift the foot of the backboard straight up to retrieve trapped straps",
+      "step_caption_start": "08:42",
+      "step_caption_end": "08:51"
+    },
+    {
+      "step_caption": "Fasten and tighten the chest strap over the patient's arms",
+      "step_caption_start": "08:51",
+      "step_caption_end": "09:04"
+    }
+  ],
+  "video_length": 564
+}

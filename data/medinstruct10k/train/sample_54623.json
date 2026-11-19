@@ -1,0 +1,35 @@
+{
+  "sample_id": 54623,
+  "video_id": "OrQ9nr9lQzY",
+  "question": "how to insert the contact lens?",
+  "segment_start": "01:01",
+  "segment_end": "02:17",
+  "steps_list": [
+    {
+      "step_caption": "Remove the contact lens from its blister and place it in the palm.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Rinse the contact lens with solution.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Examine the contact lens to ensure it is not inside out.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Hold your upper and lower eyelids open.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Place the lens onto the eye and release your eyelids.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:17"
+    }
+  ],
+  "video_length": 256
+}

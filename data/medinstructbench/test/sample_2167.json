@@ -1,0 +1,47 @@
+{
+  "sample_id": 2167,
+  "question": "How one can get more range of motion in dorsiflexion by using a foam roller?",
+  "video_id": "cWUrmjwKLWc",
+  "segment_start": "02:03",
+  "segment_end": "02:34",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the Achilles tendon on top of the foam roller.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Roll the Achilles and calf up and down on the foam roller.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Stack the other leg on top of the rolling leg to add pressure.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Glide the stacked legs back and forth over the roller.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Actively dorsiflex the foot back and forth while on the roller.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Repeat the foam rolling on the other leg.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Roll each leg for about a minute, then rest and repeat for 3-4 sets.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:34"
+    }
+  ],
+  "video_length": 196
+}

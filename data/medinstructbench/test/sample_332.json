@@ -1,0 +1,37 @@
+{
+  "sample_id": 332,
+  "question": "How to do lifts for quick knee rehab?",
+  "video_id": "ozd0UcBUzpE",
+  "segment_start": "08:51",
+  "segment_end": "10:23",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back with one knee bent and the other leg extended straight on the mat.",
+      "step_caption_start": "08:51",
+      "step_caption_end": "08:58"
+    },
+    {
+      "step_caption": "Fully contract the quadriceps of the straight leg.",
+      "step_caption_start": "08:58",
+      "step_caption_end": "09:01"
+    },
+    {
+      "step_caption": "Perform repeated straight leg raises, lifting the locked leg toward the ceiling and lowering it while keeping the low back pressed down.",
+      "step_caption_start": "09:01",
+      "step_caption_end": "09:44"
+    },
+    {
+      "step_caption": "Bend the working leg and plant that foot on the mat.",
+      "step_caption_start": "09:44",
+      "step_caption_end": "09:47"
+    },
+    {
+      "step_caption": "Perform straight leg raises with the other leg, keeping it fully straightened on every rep.",
+      "step_caption_start": "09:47",
+      "step_caption_end": "10:23"
+    }
+  ],
+  "video_length": 1353
+}

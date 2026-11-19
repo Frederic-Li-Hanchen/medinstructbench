@@ -1,0 +1,25 @@
+{
+  "sample_id": 16054,
+  "video_id": "qWdRVA6AfOs",
+  "question": "how to measure trunk rotation range of motion with a goniometer while seated?",
+  "segment_start": "02:09",
+  "segment_end": "02:55",
+  "steps_list": [
+    {
+      "step_caption": "Align the goniometer with the acromion processes and anterior superior iliac spine.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Instruct the patient to cross their arms across their chest to prevent pushing or pulling.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Ask the patient to twist their upper body to one side while keeping their hips planted, and measure the rotation with the goniometer.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:55"
+    }
+  ],
+  "video_length": 242
+}

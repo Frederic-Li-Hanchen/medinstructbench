@@ -1,0 +1,35 @@
+{
+  "sample_id": 15766,
+  "video_id": "Murq9XJSKig",
+  "question": "how to measure the Q-angle of the knee?",
+  "segment_start": "00:00",
+  "segment_end": "01:42",
+  "steps_list": [
+    {
+      "step_caption": "Ask the patient to contract their quadriceps to locate and mark the tibial tuberosity.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Palpate the corners of the patella and mark its midpoint to establish the axis point.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Place the axis of the goniometer on the marked midpoint of the patella.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Align the superior arm of the goniometer with the ASIS and the inferior arm with the tibial tuberosity.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Read the measurement on the goniometer to determine the Q-angle.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:42"
+    }
+  ],
+  "video_length": 103
+}

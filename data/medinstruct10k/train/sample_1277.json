@@ -1,0 +1,25 @@
+{
+  "sample_id": 1277,
+  "video_id": "sXbQ3uYXHkU",
+  "question": "how to prepare a patient for cryotherapy with a gel pack?",
+  "segment_start": "01:26",
+  "segment_end": "02:23",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient properly by ensuring pillows are placed under their head, knee, and ankle for support.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Obtain and prepare the appropriate gel pack for the cryotherapy treatment.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Prepare a towel and explain the expected sensations of the treatment to the patient.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:23"
+    }
+  ],
+  "video_length": 275
+}

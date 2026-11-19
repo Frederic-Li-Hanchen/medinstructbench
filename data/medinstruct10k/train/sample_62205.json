@@ -1,0 +1,20 @@
+{
+  "sample_id": 62205,
+  "video_id": "RW2AyyMBa6w",
+  "question": "how to properly wash and dry your hands?",
+  "segment_start": "00:52",
+  "segment_end": "01:12",
+  "steps_list": [
+    {
+      "step_caption": "Gather the necessary supplies, including a towel, wash basin, mirror, and ensure there is plenty of light.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Wash your hands thoroughly with soap and warm water, rinse off the soap, and dry them completely with a towel.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:12"
+    }
+  ],
+  "video_length": 111
+}

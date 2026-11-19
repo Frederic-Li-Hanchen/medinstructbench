@@ -1,0 +1,25 @@
+{
+  "sample_id": 3010,
+  "video_id": "XwCAjHL3F0g",
+  "question": "how to fix a broken leg with scaffolding?",
+  "segment_start": "00:58",
+  "segment_end": "01:16",
+  "steps_list": [
+    {
+      "step_caption": "Drill a hole into the broken bone.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Bridge the break using scaffolding.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Fix the scaffolding into place with a screwdriver and screws.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:16"
+    }
+  ],
+  "video_length": 75
+}

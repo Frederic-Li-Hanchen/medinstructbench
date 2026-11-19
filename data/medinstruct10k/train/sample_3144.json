@@ -1,0 +1,30 @@
+{
+  "sample_id": 3144,
+  "video_id": "B76oGAFKb28",
+  "question": "how to summarize the findings of a lower limb examination?",
+  "segment_start": "04:42",
+  "segment_end": "05:00",
+  "steps_list": [
+    {
+      "step_caption": "Thank the patient for their time.",
+      "step_caption_start": "04:42",
+      "step_caption_end": "04:44"
+    },
+    {
+      "step_caption": "Wash your hands.",
+      "step_caption_start": "04:44",
+      "step_caption_end": "04:48"
+    },
+    {
+      "step_caption": "Provide a summary of the examination findings.",
+      "step_caption_start": "04:48",
+      "step_caption_end": "04:58"
+    },
+    {
+      "step_caption": "Suggest further assessments to complete the examination.",
+      "step_caption_start": "04:58",
+      "step_caption_end": "05:00"
+    }
+  ],
+  "video_length": 326
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 5662,
+  "video_id": "e6gY-5agEVg",
+  "question": "how to treat a wart?",
+  "segment_start": "00:00",
+  "segment_end": "01:22",
+  "steps_list": [
+    {
+      "step_caption": "Apply a wart remover gel to the wart.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:21"
+    },
+    {
+      "step_caption": "Place a medicated disc over the wart.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Remove the backing from a band-aid.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Wrap the band-aid around the finger.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:22"
+    }
+  ],
+  "video_length": 81
+}

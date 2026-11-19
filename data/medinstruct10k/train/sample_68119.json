@@ -1,0 +1,20 @@
+{
+  "sample_id": 68119,
+  "video_id": "qq5Dv-zlLFs",
+  "question": "how to use the bell of a stethoscope to listen to heart sounds?",
+  "segment_start": "05:09",
+  "segment_end": "05:45",
+  "steps_list": [
+    {
+      "step_caption": "Identify the bell of the stethoscope which is used for listening to the lowest sounds.",
+      "step_caption_start": "05:09",
+      "step_caption_end": "05:17"
+    },
+    {
+      "step_caption": "Place the bell gently over the heart to listen to the sounds.",
+      "step_caption_start": "05:17",
+      "step_caption_end": "05:45"
+    }
+  ],
+  "video_length": 344
+}

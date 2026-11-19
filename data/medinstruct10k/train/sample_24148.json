@@ -1,0 +1,30 @@
+{
+  "sample_id": 24148,
+  "video_id": "t9chmk8iFno",
+  "question": "how to prepare a sterile field before treating a patient?",
+  "segment_start": "02:29",
+  "segment_end": "04:10",
+  "steps_list": [
+    {
+      "step_caption": "Open the sterile packaging by folding the flaps outward.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Unfold the sterile drape and place it under the patient.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Remove the sterile gloves from the packaging and set them aside.",
+      "step_caption_start": "03:37",
+      "step_caption_end": "04:03"
+    },
+    {
+      "step_caption": "Remove the center box of supplies from the sterile field.",
+      "step_caption_start": "04:03",
+      "step_caption_end": "04:10"
+    }
+  ],
+  "video_length": 462
+}

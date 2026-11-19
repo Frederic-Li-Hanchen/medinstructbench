@@ -1,0 +1,30 @@
+{
+  "sample_id": 27665,
+  "video_id": "SWJYL4hwMWY",
+  "question": "how to perform CPR on an adult",
+  "segment_start": "00:53",
+  "segment_end": "01:29",
+  "steps_list": [
+    {
+      "step_caption": "Check to see if the patient is breathing.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Give the patient two rescue breaths.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Check for a carotid pulse.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:29"
+    }
+  ],
+  "video_length": 130
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 3113,
+  "question": "How to arch backwards for lower back pain relief?",
+  "video_id": "CmGVHk0Ax4M",
+  "segment_start": "07:51",
+  "segment_end": "09:18",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Stand up and arch your back backwards.",
+      "step_caption_start": "07:51",
+      "step_caption_end": "08:21"
+    },
+    {
+      "step_caption": "Place your hands or palms on your lower back and brace against it with counterpressure while arching backwards.",
+      "step_caption_start": "08:21",
+      "step_caption_end": "08:35"
+    },
+    {
+      "step_caption": "Wrap a towel roll or belt across your lower back and pull on it for support while arching backwards.",
+      "step_caption_start": "08:35",
+      "step_caption_end": "09:18"
+    }
+  ],
+  "video_length": 718
+}

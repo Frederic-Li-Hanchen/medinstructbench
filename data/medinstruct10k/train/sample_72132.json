@@ -1,0 +1,20 @@
+{
+  "sample_id": 72132,
+  "video_id": "FcA_F-AS_dc",
+  "question": "how to measure thumb MCP extension range of motion using a goniometer",
+  "segment_start": "00:00",
+  "segment_end": "00:36",
+  "steps_list": [
+    {
+      "step_caption": "Position the hand and place the goniometer on the thumb MCP joint",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Instruct the patient to extend their thumb and read the goniometer",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:36"
+    }
+  ],
+  "video_length": 56
+}

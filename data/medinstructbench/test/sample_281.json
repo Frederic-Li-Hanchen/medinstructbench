@@ -1,0 +1,22 @@
+{
+  "sample_id": 281,
+  "question": "How to heal tennis elbow using a massage gun?",
+  "video_id": "OfMZ3mm-334",
+  "segment_start": "04:06",
+  "segment_end": "05:07",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Apply the massage gun to the forearm extensor muscle belly at an angle across the fibers, not straight down, to release knots.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:38"
+    },
+    {
+      "step_caption": "Gradually work the massage gun closer to the injured tendon at the elbow without causing sharp pain.",
+      "step_caption_start": "04:38",
+      "step_caption_end": "05:07"
+    }
+  ],
+  "video_length": 747
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 57508,
+  "video_id": "g-RevmYnhSs",
+  "question": "how to remove your contacts using a cotton bud?",
+  "segment_start": "00:23",
+  "segment_end": "01:07",
+  "steps_list": [
+    {
+      "step_caption": "Fold a cotton bud in half.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Take out the contact on the right eye.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Do the same process on the other eye.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:07"
+    }
+  ],
+  "video_length": 70
+}

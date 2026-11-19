@@ -1,0 +1,47 @@
+{
+  "sample_id": 619,
+  "question": "How do i control severe bleeding with direct pressure?",
+  "video_id": "BVij7f6Brgo",
+  "segment_start": "02:10",
+  "segment_end": "03:20",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Put a glove on your first hand before rendering any care.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Put a glove on your other hand.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Take gauze or a clean cloth and fold it.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Place the folded cloth directly over the wound.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "02:57"
+    },
+    {
+      "step_caption": "Put the heel of one hand on the cloth.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Place the heel of your other hand on top of your first hand.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:03"
+    },
+    {
+      "step_caption": "Lean in and apply firm, continuous pressure on the wound without peeking until medical help arrives.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:20"
+    }
+  ],
+  "video_length": 408
+}

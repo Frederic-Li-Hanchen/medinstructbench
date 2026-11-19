@@ -1,0 +1,47 @@
+{
+  "sample_id": 2770,
+  "question": "How to improve blood circulation with a downward dog pose?",
+  "video_id": "x3YFqBzO5Uw",
+  "segment_start": "01:05",
+  "segment_end": "01:40",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Begin the Downward Facing Dog pose by coming onto your hands and knees on the mat.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Press your hands firmly into the mat in a tabletop position.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Tuck your toes under.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Engage your navel (core).",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Slowly lift your hips back and up into downward dog, lengthening your spine.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Draw your stomach in.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Keeping your spine straight, press your heels into the floor.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:40"
+    }
+  ],
+  "video_length": 149
+}

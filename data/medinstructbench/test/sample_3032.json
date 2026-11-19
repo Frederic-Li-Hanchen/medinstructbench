@@ -1,0 +1,22 @@
+{
+  "sample_id": 3032,
+  "question": "How to improve blood flow to treat varicose veins by performing squats?",
+  "video_id": "G_AzQnDFaBU",
+  "segment_start": "03:07",
+  "segment_end": "03:47",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand with your feet about shoulder-width apart to prepare for a squat.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Keeping your heels on the ground, push your bottom back and squat down slowly, then come back up, repeating about 10 times.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:47"
+    }
+  ],
+  "video_length": 241
+}

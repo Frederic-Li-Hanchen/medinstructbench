@@ -1,0 +1,35 @@
+{
+  "sample_id": 54926,
+  "video_id": "LKlu2mJ6cz4",
+  "question": "how to use a tourniquet?",
+  "segment_start": "00:31",
+  "segment_end": "03:19",
+  "steps_list": [
+    {
+      "step_caption": "Examine the tourniquet components, including the elastic band and metal hooks.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Review the application instructions provided on the packaging.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Apply the tourniquet to the arm by securing the first hook, stretching the band, and securing the second hook.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Apply the tourniquet to the leg using the same wrapping technique.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Fold the tourniquet neatly for compact storage.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "03:19"
+    }
+  ],
+  "video_length": 199
+}

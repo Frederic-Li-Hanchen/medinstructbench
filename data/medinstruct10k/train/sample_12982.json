@@ -1,0 +1,40 @@
+{
+  "sample_id": 12982,
+  "video_id": "1ltdyW8Fsfs",
+  "question": "how to replace a MIC-KEY gastrostomy tube button",
+  "segment_start": "00:20",
+  "segment_end": "03:19",
+  "steps_list": [
+    {
+      "step_caption": "Test the balloon of the new MIC-KEY button",
+      "step_caption_start": "00:20",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Deflate the existing button's balloon",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Remove the old button and clean the stoma area",
+      "step_caption_start": "01:41",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Lubricate and insert the new button",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Inflate the new button's balloon with sterile water",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:57"
+    },
+    {
+      "step_caption": "Verify the placement of the new button",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:19"
+    }
+  ],
+  "video_length": 199
+}

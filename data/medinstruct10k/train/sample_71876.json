@@ -1,0 +1,30 @@
+{
+  "sample_id": 71876,
+  "video_id": "9uSSBu-5eSY",
+  "question": "how to prepare a new bottle of insulin?",
+  "segment_start": "01:50",
+  "segment_end": "02:50",
+  "steps_list": [
+    {
+      "step_caption": "Remove the plastic cap from the bottle and record the date opened.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Visually inspect the insulin for any lumps, crystals, or discoloration.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Gently roll the bottle between your hands to mix cloudy insulin.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Wipe the top of the bottle with an alcohol swab and let it air dry.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:50"
+    }
+  ],
+  "video_length": 438
+}

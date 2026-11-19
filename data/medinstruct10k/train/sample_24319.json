@@ -1,0 +1,30 @@
+{
+  "sample_id": 24319,
+  "video_id": "59QVgawKuTQ",
+  "question": "how to identify the components of a fecal management system?",
+  "segment_start": "02:59",
+  "segment_end": "03:18",
+  "steps_list": [
+    {
+      "step_caption": "Locate the blue finger pocket.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Note the connector at the opposite end for attaching the collection bag.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Observe the collection bag that collects fecal waste.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Identify the two ports attached to the silicone catheter.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:18"
+    }
+  ],
+  "video_length": 1268
+}

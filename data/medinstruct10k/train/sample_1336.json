@@ -1,0 +1,25 @@
+{
+  "sample_id": 1336,
+  "video_id": "2y4D155qLc8",
+  "question": "how to treat a knee sprain?",
+  "segment_start": "00:15",
+  "segment_end": "01:20",
+  "steps_list": [
+    {
+      "step_caption": "Evaluate the knee for swelling and fracture",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Apply a cold compress to the knee",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Wrap a bandage around the knee",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:20"
+    }
+  ],
+  "video_length": 122
+}

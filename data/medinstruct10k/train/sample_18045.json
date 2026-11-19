@@ -1,0 +1,20 @@
+{
+  "sample_id": 18045,
+  "video_id": "JZqMnEvdNvs",
+  "question": "how to lubricate surgical instruments after ultrasonic cleaning",
+  "segment_start": "02:00",
+  "segment_end": "02:33",
+  "steps_list": [
+    {
+      "step_caption": "Remove instruments from the ultrasonic cleaner and place them on a towel.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Spray all moving parts with a milk bath.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:33"
+    }
+  ],
+  "video_length": 179
+}

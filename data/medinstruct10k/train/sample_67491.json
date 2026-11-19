@@ -1,0 +1,30 @@
+{
+  "sample_id": 67491,
+  "video_id": "dt3QV1vZ8QY",
+  "question": "how to apply a tourniquet to stop bleeding?",
+  "segment_start": "01:22",
+  "segment_end": "02:04",
+  "steps_list": [
+    {
+      "step_caption": "Apply direct pressure to the bleeding site.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Slide the tourniquet up over the arm, about 2 inches above the injury site.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Wrap the tourniquet around the arm and tighten it.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Spin the windlass to tighten the tourniquet until the bleeding stops.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:04"
+    }
+  ],
+  "video_length": 145
+}

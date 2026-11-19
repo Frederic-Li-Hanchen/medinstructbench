@@ -1,0 +1,52 @@
+{
+  "sample_id": 1076,
+  "question": "How to wrap a compression bandage around an injured ankle?",
+  "video_id": "BZMD3cfyjVI",
+  "segment_start": "01:12",
+  "segment_end": "02:35",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Leave the cold compress on the ankle for ten minutes, then remove it.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Get a compression bandage to apply pressure over the injury.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Remove and discard the bandage clip.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Anchor the bandage with turns starting above the ankle joint.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Wrap the bandage in a figure of eight around the ankle, keeping it tight.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Finish the end of the bandage around the ankle.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Secure the bandage end with a first piece of tape.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Apply a second piece of tape to secure the bandage.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:35"
+    }
+  ],
+  "video_length": 172
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 52723,
+  "video_id": "kgw5kqe9AYk",
+  "question": "how to use an aed?",
+  "segment_start": "02:41",
+  "segment_end": "03:22",
+  "steps_list": [
+    {
+      "step_caption": "Open the AED, ensure 911 is called, and expose the patient's bare chest.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Remove the white package from the AED lid, tear it open, and take out the pads.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Peel one white pad from the blue plastic and place it firmly on the patient.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Peel the second white pad from the blue plastic and place it firmly on the patient's other location.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Do not touch the patient while the AED analyzes the heart rhythm.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:22"
+    }
+  ],
+  "video_length": 263
+}

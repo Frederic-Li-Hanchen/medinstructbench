@@ -1,0 +1,35 @@
+{
+  "sample_id": 65189,
+  "video_id": "54X2Y1R-CIE",
+  "question": "how to index the plaque on the teeth?",
+  "segment_start": "02:30",
+  "segment_end": "03:30",
+  "steps_list": [
+    {
+      "step_caption": "Check the plaque on the teeth.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Assign a 0 for a teeth with no plaque.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Assign a 1 for a teeth with specks of plaque up to 1/3 of the teeth.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Assign a 2 for a teeth with plaque up to 2/3 of the teeth.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Assign a 3 for a teeth with plaque up to full coverage of the teeth.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:30"
+    }
+  ],
+  "video_length": 214
+}

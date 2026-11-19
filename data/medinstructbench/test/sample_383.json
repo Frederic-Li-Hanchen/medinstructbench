@@ -1,0 +1,57 @@
+{
+  "sample_id": 383,
+  "question": "How to properly use a nebulizer?",
+  "video_id": "idjeYf9C5IU",
+  "segment_start": "00:22",
+  "segment_end": "01:20",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Use a clean nebulizer.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Place the medication inside the nebulizer cup.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Connect the tubing from the nebulizer to the air compressor.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Put the nebulizer lid back on.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Attach a mouthpiece or a mask to the nebulizer.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Turn the compressor on and check that the nebulizer is misting.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Place the mouthpiece between your teeth and close your lips around it.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Hold the nebulizer in an upright position.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Breathe gently in and out through the mouthpiece while the medication mists.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:20"
+    }
+  ],
+  "video_length": 128
+}

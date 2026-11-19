@@ -1,0 +1,47 @@
+{
+  "sample_id": 1923,
+  "question": "How to relieve muscle soreness?",
+  "video_id": "VjjuPSPVWIQ",
+  "segment_start": "04:49",
+  "segment_end": "06:57",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the foam roller on the floor and sit on it to roll the gluteal muscles.",
+      "step_caption_start": "04:49",
+      "step_caption_end": "05:22"
+    },
+    {
+      "step_caption": "Move the foam roller under the thighs and roll the hamstrings.",
+      "step_caption_start": "05:22",
+      "step_caption_end": "05:38"
+    },
+    {
+      "step_caption": "Move the foam roller down and roll the calves.",
+      "step_caption_start": "05:38",
+      "step_caption_end": "05:50"
+    },
+    {
+      "step_caption": "Turn onto your side and roll the IT band on the outer thigh, supporting your weight with your arm.",
+      "step_caption_start": "05:50",
+      "step_caption_end": "06:17"
+    },
+    {
+      "step_caption": "Lie back on the foam roller and roll the mid (thoracic) back with your hands behind your head.",
+      "step_caption_start": "06:17",
+      "step_caption_end": "06:34"
+    },
+    {
+      "step_caption": "Roll onto your side and roll the latissimus dorsi, adjusting the pressure over the rib cage.",
+      "step_caption_start": "06:34",
+      "step_caption_end": "06:52"
+    },
+    {
+      "step_caption": "Turn face down onto the foam roller to roll the hip flexor.",
+      "step_caption_start": "06:52",
+      "step_caption_end": "06:57"
+    }
+  ],
+  "video_length": 484
+}

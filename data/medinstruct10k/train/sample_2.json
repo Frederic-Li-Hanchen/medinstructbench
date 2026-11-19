@@ -1,0 +1,30 @@
+{
+  "sample_id": 2,
+  "video_id": "Ga54lTAu9Fw",
+  "question": "how to perform ear irrigation for earwax removal",
+  "segment_start": "00:15",
+  "segment_end": "00:48",
+  "steps_list": [
+    {
+      "step_caption": "Flush the ear with water using a syringe.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Perform a second flush to dislodge the earwax.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Inspect the collection basin for removed earwax.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Provide a paper towel to the patient to catch dripping water.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:48"
+    }
+  ],
+  "video_length": 110
+}

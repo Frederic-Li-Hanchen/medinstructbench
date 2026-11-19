@@ -1,0 +1,25 @@
+{
+  "sample_id": 3360,
+  "video_id": "E_P8NEHR0hE",
+  "question": "how to put on a new diaper?",
+  "segment_start": "01:22",
+  "segment_end": "02:03",
+  "steps_list": [
+    {
+      "step_caption": "Remove the old diaper and slide the new diaper underneath the baby.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Keep a hand over the baby to catch any pee and review specific cleaning instructions for boys.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Pull up the front of the new diaper and securely fasten the straps on both sides.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:03"
+    }
+  ],
+  "video_length": 128
+}

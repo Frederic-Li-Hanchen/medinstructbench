@@ -1,0 +1,20 @@
+{
+  "sample_id": 5099,
+  "video_id": "T7aH2wGUpSk",
+  "question": "how to treat a wound with neosporin ointment",
+  "segment_start": "01:37",
+  "segment_end": "01:55",
+  "steps_list": [
+    {
+      "step_caption": "Apply Neosporin ointment to the wound.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Seal the wound with a non-stick pad or gauze pad.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:55"
+    }
+  ],
+  "video_length": 148
+}

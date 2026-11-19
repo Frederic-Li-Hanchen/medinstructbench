@@ -1,0 +1,25 @@
+{
+  "sample_id": 7031,
+  "video_id": "r8k8VBNzvZM",
+  "question": "how to prepare a nebulizer treatment",
+  "segment_start": "02:03",
+  "segment_end": "02:33",
+  "steps_list": [
+    {
+      "step_caption": "Remove the top from the nebulizer cup.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Twist the top off the medication ampule.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Squeeze the medication into the nebulizer cup.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:33"
+    }
+  ],
+  "video_length": 227
+}

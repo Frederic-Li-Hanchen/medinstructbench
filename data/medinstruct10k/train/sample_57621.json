@@ -1,0 +1,25 @@
+{
+  "sample_id": 57621,
+  "video_id": "Zs8vREv-gKI",
+  "question": "how to use a water sterilizer?",
+  "segment_start": "01:51",
+  "segment_end": "03:30",
+  "steps_list": [
+    {
+      "step_caption": "Push the button on the sterilizer.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Submerge the sterilizer in the water and stir for one minute.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Pour the water into a glass and drink.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "03:30"
+    }
+  ],
+  "video_length": 393
+}

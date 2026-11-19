@@ -1,0 +1,35 @@
+{
+  "sample_id": 55189,
+  "video_id": "QWeHy7W669A",
+  "question": "how to remove the catheter from the body?",
+  "segment_start": "03:45",
+  "segment_end": "04:57",
+  "steps_list": [
+    {
+      "step_caption": "Introduce yourself, explain the procedure to the patient, and wash hands.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "04:06"
+    },
+    {
+      "step_caption": "Put on the gloves.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:18"
+    },
+    {
+      "step_caption": "Pull back the blanket.",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:28"
+    },
+    {
+      "step_caption": "Keep the paper towel ready.",
+      "step_caption_start": "04:28",
+      "step_caption_end": "04:39"
+    },
+    {
+      "step_caption": "Put the syringe and pull back the fluid.",
+      "step_caption_start": "04:39",
+      "step_caption_end": "04:57"
+    }
+  ],
+  "video_length": 303
+}

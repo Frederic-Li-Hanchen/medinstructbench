@@ -1,0 +1,35 @@
+{
+  "sample_id": 15876,
+  "video_id": "HM6KLTXukXU",
+  "question": "how to test for knee extension?",
+  "segment_start": "04:11",
+  "segment_end": "06:11",
+  "steps_list": [
+    {
+      "step_caption": "Observe active knee extension with the patient flat on the table",
+      "step_caption_start": "04:11",
+      "step_caption_end": "04:35"
+    },
+    {
+      "step_caption": "Prop the ankle on a towel to test for hyperextension",
+      "step_caption_start": "04:35",
+      "step_caption_end": "05:11"
+    },
+    {
+      "step_caption": "Elevate both ankles with a bolster to allow for full extension",
+      "step_caption_start": "05:11",
+      "step_caption_end": "05:34"
+    },
+    {
+      "step_caption": "Align the goniometer with the leg's anatomical landmarks",
+      "step_caption_start": "05:34",
+      "step_caption_end": "05:42"
+    },
+    {
+      "step_caption": "Instruct the patient to fully extend the knee and read the measurement",
+      "step_caption_start": "05:42",
+      "step_caption_end": "06:11"
+    }
+  ],
+  "video_length": 449
+}

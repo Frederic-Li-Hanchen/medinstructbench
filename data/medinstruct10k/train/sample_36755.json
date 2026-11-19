@@ -1,0 +1,30 @@
+{
+  "sample_id": 36755,
+  "video_id": "OY3ENrlxC20",
+  "question": "how to make a coffee enema?",
+  "segment_start": "00:00",
+  "segment_end": "02:45",
+  "steps_list": [
+    {
+      "step_caption": "Grind organic, light-roasted coffee beans in a coffee grinder.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Measure out three rounded tablespoons of ground coffee per enema.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Bring water to a boil, add the coffee, and simmer on low for 15 minutes.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Filter the coffee by slowly pouring the liquid into another pot, leaving the grounds behind.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "02:45"
+    }
+  ],
+  "video_length": 200
+}

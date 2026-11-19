@@ -1,0 +1,22 @@
+{
+  "sample_id": 606,
+  "question": "How to do one foot at time in heel toe raises for pain relief?",
+  "video_id": "VWMxjFuYHPc",
+  "segment_start": "11:40",
+  "segment_end": "11:48",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Stand beside a chair and hold its back for balance.",
+      "step_caption_start": "11:40",
+      "step_caption_end": "11:43"
+    },
+    {
+      "step_caption": "Lift one foot off the floor and perform the heel-toe raises on the standing foot only.",
+      "step_caption_start": "11:43",
+      "step_caption_end": "11:48"
+    }
+  ],
+  "video_length": 806
+}

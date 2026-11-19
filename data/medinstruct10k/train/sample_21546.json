@@ -1,0 +1,25 @@
+{
+  "sample_id": 21546,
+  "video_id": "kudig71AWjY",
+  "question": "how to use an ozone generator to get oxygenated water?",
+  "segment_start": "00:47",
+  "segment_end": "01:26",
+  "steps_list": [
+    {
+      "step_caption": "Get a glass of water.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Drop the airstone into the glass.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Turn on the BioBlaster and wait for a couple of minutes to get oxygenated water.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:26"
+    }
+  ],
+  "video_length": 582
+}

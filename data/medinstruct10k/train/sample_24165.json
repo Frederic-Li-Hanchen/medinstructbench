@@ -1,0 +1,40 @@
+{
+  "sample_id": 24165,
+  "video_id": "ii8uALXIPSc",
+  "question": "how to prepare for a urinary catheterization?",
+  "segment_start": "01:15",
+  "segment_end": "02:19",
+  "steps_list": [
+    {
+      "step_caption": "Gather necessary supplies for the catheterization procedure.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Remove the adhesive cover and attach the catheter package to a clean, accessible surface.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Open the upper end of the catheter package by pulling the ring downwards.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Connect the urine bag to the colored funnel on the catheter.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Arrange your clothes to allow for free movement during the procedure.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Attempt to urinate on your own before proceeding with the catheterization.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:19"
+    }
+  ],
+  "video_length": 335
+}

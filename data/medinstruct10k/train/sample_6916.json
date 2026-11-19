@@ -1,0 +1,30 @@
+{
+  "sample_id": 6916,
+  "video_id": "SliQWGrBPkE",
+  "question": "how to suction the lungs with a capnography filter line attached to an endotracheal tube",
+  "segment_start": "03:21",
+  "segment_end": "03:53",
+  "steps_list": [
+    {
+      "step_caption": "Inspect the suction port and the capnography filter line.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Disconnect the capnography adapter from the endotracheal tube.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Suction directly down the endotracheal tube.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "03:48"
+    },
+    {
+      "step_caption": "Reconnect the capnography adapter to the endotracheal tube.",
+      "step_caption_start": "03:48",
+      "step_caption_end": "03:53"
+    }
+  ],
+  "video_length": 248
+}

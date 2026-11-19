@@ -1,0 +1,30 @@
+{
+  "sample_id": 18023,
+  "video_id": "QFayyCIMO-c",
+  "question": "how to clean and sterilize medical instruments?",
+  "segment_start": "00:38",
+  "segment_end": "01:37",
+  "steps_list": [
+    {
+      "step_caption": "Scrub the medical instruments thoroughly.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Rinse the instruments in warm water and set them out to dry.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Place the instruments in a sterilization cassette.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Place a sterilization indicator with the instruments.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:37"
+    }
+  ],
+  "video_length": 391
+}

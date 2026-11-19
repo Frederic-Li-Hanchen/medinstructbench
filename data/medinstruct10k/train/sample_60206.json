@@ -1,0 +1,30 @@
+{
+  "sample_id": 60206,
+  "video_id": "-DnILzMwxj0",
+  "question": "how to apply kinesio tape to the lower back for pain relief?",
+  "segment_start": "00:38",
+  "segment_end": "02:35",
+  "steps_list": [
+    {
+      "step_caption": "Have the patient stand up, turn, and bend forward to touch the table.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Apply the first strip of pre-cut kinesio tape vertically along one side of the lower spine.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Apply the second strip of pre-cut kinesio tape vertically along the other side of the lower spine.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Apply a third, shorter strip of tape horizontally across the middle of the two vertical strips for extra support.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:35"
+    }
+  ],
+  "video_length": 159
+}

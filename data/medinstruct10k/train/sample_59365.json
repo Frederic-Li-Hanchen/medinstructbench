@@ -1,0 +1,30 @@
+{
+  "sample_id": 59365,
+  "video_id": "aMjclTF3Po0",
+  "question": "how to place a dental splint over a patient's teeth?",
+  "segment_start": "03:45",
+  "segment_end": "04:13",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the prefabricated appliance.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Place the prefabricated appliance over the patient's upper teeth.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Center the appliance with the patient's lower jaw.",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:03"
+    },
+    {
+      "step_caption": "Instruct the patient to close their mouth gently, tap their teeth together, open, and slide their jaw forward.",
+      "step_caption_start": "04:03",
+      "step_caption_end": "04:13"
+    }
+  ],
+  "video_length": 476
+}

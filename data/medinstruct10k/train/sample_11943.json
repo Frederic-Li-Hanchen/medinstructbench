@@ -1,0 +1,20 @@
+{
+  "sample_id": 11943,
+  "video_id": "RSVujTbszKg",
+  "question": "how to use a pacer to shock the patient?",
+  "segment_start": "03:32",
+  "segment_end": "03:53",
+  "steps_list": [
+    {
+      "step_caption": "Pick a different rhythm, a third degree.",
+      "step_caption_start": "03:32",
+      "step_caption_end": "03:42"
+    },
+    {
+      "step_caption": "Switch the selector switch to pacer to shock the patient into a faster rate.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "03:53"
+    }
+  ],
+  "video_length": 340
+}

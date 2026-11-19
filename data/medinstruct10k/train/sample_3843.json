@@ -1,0 +1,25 @@
+{
+  "sample_id": 3843,
+  "video_id": "XZ14TP7FSQk",
+  "question": "how to remove a tick with tweezers?",
+  "segment_start": "00:37",
+  "segment_end": "01:04",
+  "steps_list": [
+    {
+      "step_caption": "Grasp the tick as close to the skin as possible",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Slowly pull the tick out",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Put the tick in alcohol",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:04"
+    }
+  ],
+  "video_length": 179
+}

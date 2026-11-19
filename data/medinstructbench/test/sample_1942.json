@@ -1,0 +1,47 @@
+{
+  "sample_id": 1942,
+  "question": "How should i pull my head at 45 degree angle to relieve shoulder pain?",
+  "video_id": "VuHhHHcr35c",
+  "segment_start": "04:57",
+  "segment_end": "06:30",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place one hand behind the same-side shoulder with the elbow pointing up to keep the shoulder blade down.",
+      "step_caption_start": "04:57",
+      "step_caption_end": "05:16"
+    },
+    {
+      "step_caption": "Bring the other hand up over the top of the head like a helmet.",
+      "step_caption_start": "05:16",
+      "step_caption_end": "05:29"
+    },
+    {
+      "step_caption": "Pull the head down and in at a 45-degree angle, tucking the nose toward the armpit, and hold for 30 seconds.",
+      "step_caption_start": "05:29",
+      "step_caption_end": "06:06"
+    },
+    {
+      "step_caption": "Release the stretch and bring the head back up.",
+      "step_caption_start": "06:06",
+      "step_caption_end": "06:08"
+    },
+    {
+      "step_caption": "Switch sides and place the other hand behind the shoulder with the elbow up.",
+      "step_caption_start": "06:08",
+      "step_caption_end": "06:15"
+    },
+    {
+      "step_caption": "Bring the opposite hand over the top of the head.",
+      "step_caption_start": "06:15",
+      "step_caption_end": "06:19"
+    },
+    {
+      "step_caption": "Pull the head down at a 45-degree angle, tucking the nose toward the armpit, to stretch the shoulder.",
+      "step_caption_start": "06:19",
+      "step_caption_end": "06:30"
+    }
+  ],
+  "video_length": 522
+}

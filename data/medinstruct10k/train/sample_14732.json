@@ -1,0 +1,25 @@
+{
+  "sample_id": 14732,
+  "video_id": "ZzRHqNZV3nY",
+  "question": "how to squeeze a solution into a mannequin?",
+  "segment_start": "04:52",
+  "segment_end": "05:13",
+  "steps_list": [
+    {
+      "step_caption": "Put the solution in the clamp.",
+      "step_caption_start": "04:52",
+      "step_caption_end": "04:55"
+    },
+    {
+      "step_caption": "Unclamp and squeeze the solution in.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "05:05"
+    },
+    {
+      "step_caption": "Clamp it again.",
+      "step_caption_start": "05:05",
+      "step_caption_end": "05:13"
+    }
+  ],
+  "video_length": 486
+}

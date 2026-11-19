@@ -1,0 +1,25 @@
+{
+  "sample_id": 18858,
+  "video_id": "hqoKp9MLInQ",
+  "question": "how to cough with the mouth and nose closed?",
+  "segment_start": "02:47",
+  "segment_end": "03:17",
+  "steps_list": [
+    {
+      "step_caption": "Keep your mouth closed and cough only through your nose.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Close your mouth and pinch your nose.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "02:57"
+    },
+    {
+      "step_caption": "Try coughing with your mouth and nose closed.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:17"
+    }
+  ],
+  "video_length": 394
+}

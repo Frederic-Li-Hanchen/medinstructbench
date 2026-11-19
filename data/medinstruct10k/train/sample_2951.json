@@ -1,0 +1,30 @@
+{
+  "sample_id": 2951,
+  "video_id": "42ULjmcc-E4",
+  "question": "how to prepare and position a tourniquet on a limb?",
+  "segment_start": "01:18",
+  "segment_end": "02:01",
+  "steps_list": [
+    {
+      "step_caption": "Secure the tourniquet in place by routing the strap through the buckle.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Fold the strap over itself to secure it further.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Tighten the windlass rod and secure it into the clip.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Position the tourniquet high and tight on the injured limb.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:01"
+    }
+  ],
+  "video_length": 439
+}

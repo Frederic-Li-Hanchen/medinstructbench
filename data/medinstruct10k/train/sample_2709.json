@@ -1,0 +1,60 @@
+{
+  "sample_id": 2709,
+  "video_id": "e9cUspG74eM",
+  "question": "how to tie a tourniquet?",
+  "segment_start": "00:01",
+  "segment_end": "01:04",
+  "steps_list": [
+    {
+      "step_caption": "Place the tourniquet under the patient's arm.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:11"
+    },
+    {
+      "step_caption": "Pull the ends of the tourniquet upward and cross them.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:21"
+    },
+    {
+      "step_caption": "Pull one end of the tourniquet tightly.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Tuck the pulled end halfway underneath the crossed section.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Pull the tucked end to release the tourniquet.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Place the tourniquet under the arm again to repeat the demonstration.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Cross the ends of the tourniquet over each other again.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Pull one end of the tourniquet tightly again.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Tuck the pulled end underneath the crossed section again.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Pull on the tucked end to release the tourniquet.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:04"
+    }
+  ],
+  "video_length": 64
+}

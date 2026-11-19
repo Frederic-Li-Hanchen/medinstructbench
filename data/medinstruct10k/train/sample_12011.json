@@ -1,0 +1,40 @@
+{
+  "sample_id": 12011,
+  "video_id": "GDuhatOr3go",
+  "question": "how to adjust pacing parameters and verify electrical capture on a defibrillator monitor?",
+  "segment_start": "02:55",
+  "segment_end": "04:07",
+  "steps_list": [
+    {
+      "step_caption": "Set the initial pacer output.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Initiate pacing by pressing the start pacing button.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Look for pacer spikes followed by QRS complexes on the monitor to identify electrical capture.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:36"
+    },
+    {
+      "step_caption": "Increase the pacer output if there is no electrical capture.",
+      "step_caption_start": "03:36",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Verify electrical capture by confirming a pacer spike before each QRS complex.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "03:58"
+    },
+    {
+      "step_caption": "Ensure the displayed heart rate matches the set pacing rate.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:07"
+    }
+  ],
+  "video_length": 250
+}

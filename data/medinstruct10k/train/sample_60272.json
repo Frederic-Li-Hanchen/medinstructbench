@@ -1,0 +1,35 @@
+{
+  "sample_id": 60272,
+  "video_id": "OMqWRlxo1oQ",
+  "question": "how to examine the brain for multiple sclerosis?",
+  "segment_start": "02:21",
+  "segment_end": "04:58",
+  "steps_list": [
+    {
+      "step_caption": "Separate the brain stem and the cerebellum from the rest of the brain.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Cut the brain in half using a bread knife.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Slice the brain up into coronal sections.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "04:06"
+    },
+    {
+      "step_caption": "Inspect each slice individually looking for any signs of change.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:32"
+    },
+    {
+      "step_caption": "Sample specific anatomical areas from the slices.",
+      "step_caption_start": "04:32",
+      "step_caption_end": "04:58"
+    }
+  ],
+  "video_length": 427
+}

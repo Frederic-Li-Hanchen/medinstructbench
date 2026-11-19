@@ -1,0 +1,25 @@
+{
+  "sample_id": 60345,
+  "video_id": "CYeGdqH9trM",
+  "question": "how to check if a person is breathing?",
+  "segment_start": "01:18",
+  "segment_end": "02:32",
+  "steps_list": [
+    {
+      "step_caption": "Get down to the victim's level to check for breathing.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Call 911 if they are not breathing normally.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Begin chest compressions if they are not breathing.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:32"
+    }
+  ],
+  "video_length": 300
+}

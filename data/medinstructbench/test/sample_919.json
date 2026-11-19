@@ -1,0 +1,37 @@
+{
+  "sample_id": 919,
+  "question": "How to use a foam roller to treat muscle knots?",
+  "video_id": "9PC9Mn0VO00",
+  "segment_start": "08:13",
+  "segment_end": "09:31",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Grab a full-length foam roller (about 6 inches by 36 inches).",
+      "step_caption_start": "08:13",
+      "step_caption_end": "08:36"
+    },
+    {
+      "step_caption": "Lay the foam roller lengthwise along the table.",
+      "step_caption_start": "08:36",
+      "step_caption_end": "08:39"
+    },
+    {
+      "step_caption": "Sit down on the end of the foam roller with the knees bent and feet on the table.",
+      "step_caption_start": "08:39",
+      "step_caption_end": "08:43"
+    },
+    {
+      "step_caption": "Lie back along the foam roller so the spine and head rest on it.",
+      "step_caption_start": "08:43",
+      "step_caption_end": "08:51"
+    },
+    {
+      "step_caption": "Raise the arms up and over the head into a Y, hold about 10 seconds to stretch the chest and shoulders, then lower them, repeating.",
+      "step_caption_start": "08:51",
+      "step_caption_end": "09:31"
+    }
+  ],
+  "video_length": 922
+}

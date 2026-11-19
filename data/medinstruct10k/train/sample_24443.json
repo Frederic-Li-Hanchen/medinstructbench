@@ -1,0 +1,35 @@
+{
+  "sample_id": 24443,
+  "video_id": "8JdtbrVqg4g",
+  "question": "how to position and cover a patient after providing perineal care?",
+  "segment_start": "09:26",
+  "segment_end": "10:18",
+  "steps_list": [
+    {
+      "step_caption": "Cover the patient with the bath blanket.",
+      "step_caption_start": "09:26",
+      "step_caption_end": "09:35"
+    },
+    {
+      "step_caption": "Take off the pink pad from underneath the patient.",
+      "step_caption_start": "09:35",
+      "step_caption_end": "09:44"
+    },
+    {
+      "step_caption": "Lay the patient comfortably.",
+      "step_caption_start": "09:44",
+      "step_caption_end": "09:52"
+    },
+    {
+      "step_caption": "Pull the blanket up over the patient.",
+      "step_caption_start": "09:52",
+      "step_caption_end": "10:07"
+    },
+    {
+      "step_caption": "Lower the bed to a safe height.",
+      "step_caption_start": "10:07",
+      "step_caption_end": "10:18"
+    }
+  ],
+  "video_length": 810
+}

@@ -1,0 +1,45 @@
+{
+  "sample_id": 6915,
+  "video_id": "SliQWGrBPkE",
+  "question": "how to hook up a nebulizer?",
+  "segment_start": "02:19",
+  "segment_end": "03:17",
+  "steps_list": [
+    {
+      "step_caption": "Verify endotracheal tube placement and capnography.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Prepare the nebulizer cup with medication.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Connect oxygen tubing to the bottom of the nebulizer cup.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Attach the T-piece to the top of the nebulizer cup.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Connect the T-piece to the endotracheal tube.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Connect a bag-valve mask to the T-piece.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Keep the nebulizer cup upright to ensure proper medication delivery.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:17"
+    }
+  ],
+  "video_length": 248
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 46637,
+  "video_id": "1tYIpX7say0",
+  "question": "how to clean a bedpan",
+  "segment_start": "09:25",
+  "segment_end": "09:49",
+  "steps_list": [
+    {
+      "step_caption": "Clean and return the bedpan to storage.",
+      "step_caption_start": "09:25",
+      "step_caption_end": "09:33"
+    },
+    {
+      "step_caption": "Remove gloves and wash hands.",
+      "step_caption_start": "09:33",
+      "step_caption_end": "09:37"
+    },
+    {
+      "step_caption": "Make the patient comfortable and replace the signal cord.",
+      "step_caption_start": "09:37",
+      "step_caption_end": "09:41"
+    },
+    {
+      "step_caption": "Assist the patient with hand washing.",
+      "step_caption_start": "09:41",
+      "step_caption_end": "09:45"
+    },
+    {
+      "step_caption": "Wash hands again.",
+      "step_caption_start": "09:45",
+      "step_caption_end": "09:49"
+    }
+  ],
+  "video_length": 1543
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 2842,
+  "video_id": "wGZNWYAOtkw",
+  "question": "how to apply a swat team tourniquet?",
+  "segment_start": "03:04",
+  "segment_end": "05:01",
+  "steps_list": [
+    {
+      "step_caption": "Wrap and stretch the tourniquet around the limb between the wound and the body, checking the pressure indicators.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Secure the tourniquet by tucking the tail end under the final wrap.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "04:02"
+    },
+    {
+      "step_caption": "Apply the SWAT-T as a pressure dressing over hemostatic gauze for wounds where a tourniquet cannot be placed.",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Record the patient's vitals and application time on the Tourniquet Application Band, then attach it to their limb.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "05:01"
+    }
+  ],
+  "video_length": 306
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 24487,
+  "video_id": "Ncb09knRlbo",
+  "question": "how to remove a bandage painlessly using a cotton ball and adhesive remover",
+  "segment_start": "00:40",
+  "segment_end": "01:14",
+  "steps_list": [
+    {
+      "step_caption": "Soak a cotton ball with adhesive remover.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Rub the soaked cotton ball over the top of the bandage.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Lift the edge of the bandage to get it started.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Wipe underneath the peeling bandage with the cotton ball to remove it completely.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:14"
+    }
+  ],
+  "video_length": 155
+}

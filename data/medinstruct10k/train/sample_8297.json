@@ -1,0 +1,25 @@
+{
+  "sample_id": 8297,
+  "video_id": "mQ6m4Q2b_P4",
+  "question": "how to remove a soft contact lens from the eye?",
+  "segment_start": "00:53",
+  "segment_end": "02:05",
+  "steps_list": [
+    {
+      "step_caption": "Observe the contact lens coverage and centration in different positions of gaze.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Perform the push-up test to assess the tightness of the contact lens.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Hold the upper eyelashes and lower eyelid, and pinch the soft contact lens to remove it.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "02:05"
+    }
+  ],
+  "video_length": 134
+}

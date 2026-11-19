@@ -1,0 +1,20 @@
+{
+  "sample_id": 16819,
+  "video_id": "RvevqkWOMfU",
+  "question": "how to perform an otoscopic ear examination to check for earwax",
+  "segment_start": "00:37",
+  "segment_end": "00:52",
+  "steps_list": [
+    {
+      "step_caption": "Insert the otoscope into the ear canal.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Examine the ear canal to check for earwax.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:52"
+    }
+  ],
+  "video_length": 488
+}

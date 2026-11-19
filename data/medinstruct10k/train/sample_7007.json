@@ -1,0 +1,20 @@
+{
+  "sample_id": 7007,
+  "video_id": "p3yBBNM3l4Y",
+  "question": "how to determine if a nebulizer treatment is complete?",
+  "segment_start": "07:49",
+  "segment_end": "08:10",
+  "steps_list": [
+    {
+      "step_caption": "Wait 20 to 25 minutes to see if the medication is finished.",
+      "step_caption_start": "07:49",
+      "step_caption_end": "07:57"
+    },
+    {
+      "step_caption": "Listen for the absence of sound to indicate the medication is finished.",
+      "step_caption_start": "07:57",
+      "step_caption_end": "08:10"
+    }
+  ],
+  "video_length": 602
+}

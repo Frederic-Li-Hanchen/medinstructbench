@@ -1,0 +1,25 @@
+{
+  "sample_id": 24454,
+  "video_id": "zwnzQlEGHa8",
+  "question": "how to insert a foley catheter?",
+  "segment_start": "00:01",
+  "segment_end": "00:27",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:14"
+    },
+    {
+      "step_caption": "Introduce yourself and ask the patient to state their name and date of birth.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Verify the patient's identity by checking their wristband.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:27"
+    }
+  ],
+  "video_length": 274
+}

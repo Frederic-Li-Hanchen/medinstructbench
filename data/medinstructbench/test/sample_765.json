@@ -1,0 +1,37 @@
+{
+  "sample_id": 765,
+  "question": "How to use an ice pad over the leg?",
+  "video_id": "xI-ge1LOU20",
+  "segment_start": "00:39",
+  "segment_end": "01:21",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place a thin layer of clothing, such as thin pants or a t-shirt material, between the skin and the ice pad.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Position the ice pad over the leg with the tubing connector at the top.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Unfasten the velcro straps of the ice pad to prepare them for wrapping.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Wrap and fasten the upper velcro strap around the leg, snug but not too tight.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Wrap and fasten the lower velcro strap around the leg.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:21"
+    }
+  ],
+  "video_length": 329
+}

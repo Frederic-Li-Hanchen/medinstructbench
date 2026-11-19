@@ -1,0 +1,30 @@
+{
+  "sample_id": 4711,
+  "video_id": "oj-k0OaKjxk",
+  "question": "how to use a neti pot for sinus headache relief?",
+  "segment_start": "00:19",
+  "segment_end": "01:22",
+  "steps_list": [
+    {
+      "step_caption": "Stir the saline solution until dissolved and position yourself over a sink.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Tilt your head sideways, insert the neti pot spout into your top nostril, and slowly pour the solution.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Adjust the angle of your head to ensure proper flow and continue pouring the solution.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Lightly blow your nose with a tissue to clear excess water and mucus, then repeat on the opposite nostril.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:22"
+    }
+  ],
+  "video_length": 83
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 61198,
+  "video_id": "99sUJ9iU2SE",
+  "question": "how to clean medical instruments and prepare a cleaning solution?",
+  "segment_start": "03:34",
+  "segment_end": "05:24",
+  "steps_list": [
+    {
+      "step_caption": "Put on gloves, face mask, and gown.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:42"
+    },
+    {
+      "step_caption": "Clean the instruments under running tap water to remove debris.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "04:49"
+    },
+    {
+      "step_caption": "Prepare a cleaning solution by filling a basin with water and dispensing concentrate.",
+      "step_caption_start": "04:49",
+      "step_caption_end": "05:24"
+    }
+  ],
+  "video_length": 614
+}

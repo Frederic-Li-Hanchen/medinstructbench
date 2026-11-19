@@ -1,0 +1,20 @@
+{
+  "sample_id": 14668,
+  "video_id": "LRGSDAwcvVU",
+  "question": "how to label the patient's cup?",
+  "segment_start": "01:31",
+  "segment_end": "02:00",
+  "steps_list": [
+    {
+      "step_caption": "Label the patient's cup with their name, date, and time.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Include the patient's MRN, room number, doctor ordering, and date of birth.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "02:00"
+    }
+  ],
+  "video_length": 374
+}

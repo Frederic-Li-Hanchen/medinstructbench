@@ -1,0 +1,30 @@
+{
+  "sample_id": 52384,
+  "video_id": "hue_HkIpxKU",
+  "question": "how to mix a cloudy type of insulin before using it?",
+  "segment_start": "04:38",
+  "segment_end": "05:30",
+  "steps_list": [
+    {
+      "step_caption": "Roll the pen horizontally between your palms 10 times.",
+      "step_caption_start": "04:38",
+      "step_caption_end": "04:57"
+    },
+    {
+      "step_caption": "Turn the pen up and down 10 times.",
+      "step_caption_start": "04:57",
+      "step_caption_end": "05:02"
+    },
+    {
+      "step_caption": "Check the insulin window to ensure it is evenly mixed and cloudy white without clumps.",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:18"
+    },
+    {
+      "step_caption": "Attach the needle to the insulin pen and wipe the area with an alcohol swab.",
+      "step_caption_start": "05:18",
+      "step_caption_end": "05:30"
+    }
+  ],
+  "video_length": 752
+}

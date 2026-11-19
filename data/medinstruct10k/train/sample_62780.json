@@ -1,0 +1,45 @@
+{
+  "sample_id": 62780,
+  "video_id": "Xccb9ZRB6pg",
+  "question": "how to apply a tourniquet?",
+  "segment_start": "00:49",
+  "segment_end": "03:23",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the tourniquet",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Place the tourniquet on the limb",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Tighten the strap",
+      "step_caption_start": "01:32",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Turn the windlass",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Secure the windlass",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Mark the time of application",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Check for a pulse to ensure the bleeding has stopped",
+      "step_caption_start": "02:46",
+      "step_caption_end": "03:23"
+    }
+  ],
+  "video_length": 222
+}

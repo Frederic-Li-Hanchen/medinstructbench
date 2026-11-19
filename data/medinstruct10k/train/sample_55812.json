@@ -1,0 +1,25 @@
+{
+  "sample_id": 55812,
+  "video_id": "L4J1YCR9pAc",
+  "question": "how to apply pads to the patient?",
+  "segment_start": "05:56",
+  "segment_end": "06:57",
+  "steps_list": [
+    {
+      "step_caption": "Peel one pad off the blue plastic and apply it to the bare skin on the upper right chest, pressing firmly.",
+      "step_caption_start": "05:56",
+      "step_caption_end": "06:10"
+    },
+    {
+      "step_caption": "Peel the other pad off the blue plastic and apply it to the bare skin under the left arm, pressing firmly.",
+      "step_caption_start": "06:10",
+      "step_caption_end": "06:33"
+    },
+    {
+      "step_caption": "If the patient has a hairy chest, use a razor to shave the area where the pads will be applied to ensure good skin contact.",
+      "step_caption_start": "06:33",
+      "step_caption_end": "06:57"
+    }
+  ],
+  "video_length": 818
+}

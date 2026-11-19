@@ -1,0 +1,30 @@
+{
+  "sample_id": 4813,
+  "video_id": "LLwIkpiViak",
+  "question": "how to use a neti pot to clear your sinuses?",
+  "segment_start": "00:05",
+  "segment_end": "03:03",
+  "steps_list": [
+    {
+      "step_caption": "Pour the saline packet into the neti pot filled with lukewarm water.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Stir the mixture with a spoon until the saline is fully dissolved.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Tilt your head, insert the spout into one nostril, and allow the solution to flow out the other nostril.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Gently blow your nose into a tissue to clear out any remaining solution.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "03:03"
+    }
+  ],
+  "video_length": 235
+}

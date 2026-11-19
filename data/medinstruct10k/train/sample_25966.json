@@ -1,0 +1,30 @@
+{
+  "sample_id": 25966,
+  "video_id": "d8lOOdLnmms",
+  "question": "how to determine if a crutch is suitable for your height?",
+  "segment_start": "00:25",
+  "segment_end": "01:20",
+  "steps_list": [
+    {
+      "step_caption": "Identify an improperly fitted crutch that causes incorrect posture.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Check that the handgrip height allows for approximately 15 degrees of elbow flexion.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Ensure the forearm cuff rests securely against the bulkiest part of the forearm.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Locate the adjustment mechanisms to modify the height of the forearm crutch.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:20"
+    }
+  ],
+  "video_length": 155
+}

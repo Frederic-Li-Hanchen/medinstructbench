@@ -1,0 +1,35 @@
+{
+  "sample_id": 66175,
+  "video_id": "QP2XjUegmoA",
+  "question": "how to test if a tourniquet is working?",
+  "segment_start": "02:44",
+  "segment_end": "04:48",
+  "steps_list": [
+    {
+      "step_caption": "Place the tourniquet as close to the bleeding wound as possible.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "03:27"
+    },
+    {
+      "step_caption": "Turn the tourniquet handle until the bleeding stops.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:57"
+    },
+    {
+      "step_caption": "Fasten the handle into the designated resting spot.",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:15"
+    },
+    {
+      "step_caption": "Perform a capillary refill test on the patient's fingers.",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:31"
+    },
+    {
+      "step_caption": "Finish applying the bandage and mark the time of application on the patient.",
+      "step_caption_start": "04:31",
+      "step_caption_end": "04:48"
+    }
+  ],
+  "video_length": 337
+}

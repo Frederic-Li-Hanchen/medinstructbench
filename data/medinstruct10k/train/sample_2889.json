@@ -1,0 +1,25 @@
+{
+  "sample_id": 2889,
+  "video_id": "U4r_1cuUDkE",
+  "question": "how to use a tourniquet?",
+  "segment_start": "03:18",
+  "segment_end": "04:16",
+  "steps_list": [
+    {
+      "step_caption": "Examine the tourniquet band and note its width.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "Locate the time reference label on the end of the tourniquet strap.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "04:02"
+    },
+    {
+      "step_caption": "Slide the tourniquet onto the injured limb a few inches above the bleeding site while avoiding joints.",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:16"
+    }
+  ],
+  "video_length": 296
+}

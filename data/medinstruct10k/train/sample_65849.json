@@ -1,0 +1,45 @@
+{
+  "sample_id": 65849,
+  "video_id": "FsrW5seiYG8",
+  "question": "how to measure and refit a crutch?",
+  "segment_start": "01:10",
+  "segment_end": "02:46",
+  "steps_list": [
+    {
+      "step_caption": "Stand up with the assistance of the crutch.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Position the crutch base 6 inches at a 45-degree angle.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Measure the space between the crutch and the axilla.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Sit back down.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Refit the crutch to a different height.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Stand up again and position the crutch base.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Re-measure the space between the crutch and the axilla.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:46"
+    }
+  ],
+  "video_length": 488
+}

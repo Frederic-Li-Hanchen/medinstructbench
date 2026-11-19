@@ -1,0 +1,35 @@
+{
+  "sample_id": 58155,
+  "video_id": "GAOCDMbDvRQ",
+  "question": "how to prepare surgical instrument trays for sterilization?",
+  "segment_start": "05:28",
+  "segment_end": "05:57",
+  "steps_list": [
+    {
+      "step_caption": "Obtain an empty surgical tray container from the shelf.",
+      "step_caption_start": "05:28",
+      "step_caption_end": "05:32"
+    },
+    {
+      "step_caption": "Place a steam heat filter into the lid of the container.",
+      "step_caption_start": "05:32",
+      "step_caption_end": "05:39"
+    },
+    {
+      "step_caption": "Place a tray over the filter.",
+      "step_caption_start": "05:39",
+      "step_caption_end": "05:44"
+    },
+    {
+      "step_caption": "Place a filter inside the surgical tray.",
+      "step_caption_start": "05:44",
+      "step_caption_end": "05:54"
+    },
+    {
+      "step_caption": "Place a tray of surgical instruments into the container.",
+      "step_caption_start": "05:54",
+      "step_caption_end": "05:57"
+    }
+  ],
+  "video_length": 733
+}

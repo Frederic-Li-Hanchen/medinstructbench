@@ -1,0 +1,22 @@
+{
+  "sample_id": 2190,
+  "question": "How to perform nerve flossing to treat sciatica and spinal stenosis?",
+  "video_id": "GbJgE0LPKCk",
+  "segment_start": "08:07",
+  "segment_end": "10:56",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit on a high table or bench that lets your legs swing freely underneath.",
+      "step_caption_start": "08:07",
+      "step_caption_end": "09:16"
+    },
+    {
+      "step_caption": "Floss the sciatic nerve by straightening the painful-side knee, extending the neck and pulling the toes up, then bending the knee, flexing the neck and pointing the toes down, repeating the cycle.",
+      "step_caption_start": "09:16",
+      "step_caption_end": "10:56"
+    }
+  ],
+  "video_length": 847
+}

@@ -1,0 +1,32 @@
+{
+  "sample_id": 2649,
+  "question": "How to perform acupressure to treat nausea and vomiting?",
+  "video_id": "XNDoQm8wxHg",
+  "segment_start": "00:13",
+  "segment_end": "01:19",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Hold one hand palm up to locate the P6 acupressure point.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Measure three finger widths below the wrist crease to find the P6 point.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Place your thumb below the index finger, between the two large tendons.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Apply firm pressure in a circular motion to the P6 point.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "01:19"
+    }
+  ],
+  "video_length": 90
+}

@@ -1,0 +1,45 @@
+{
+  "sample_id": 2666,
+  "video_id": "dt3QV1vZ8QY",
+  "question": "how to put a tourniquet on an injured person?",
+  "segment_start": "00:54",
+  "segment_end": "02:04",
+  "steps_list": [
+    {
+      "step_caption": "Open the tourniquet and slide it over the arm just above the injury site.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Tighten the velcro and wrap it securely around the arm.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Spin the windlass to apply tension until the bleeding stops.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Place the windlass in the clip, secure it with the safety tag, and document the time.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Attempt to stop the bleeding with direct pressure, and if unsuccessful, slide the tourniquet over the arm above the injury.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Tighten the velcro strap securely around the arm.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Spin the windlass to tighten the tourniquet until the bleeding stops.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:04"
+    }
+  ],
+  "video_length": 145
+}

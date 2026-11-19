@@ -1,0 +1,30 @@
+{
+  "sample_id": 59539,
+  "video_id": "Ip9WeqvsrmI",
+  "question": "how to release the pubic symphysis joint?",
+  "segment_start": "01:25",
+  "segment_end": "02:28",
+  "steps_list": [
+    {
+      "step_caption": "Place a fist between the patient's knees and ask them to squeeze them together firmly.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Place hands on the outside of the patient's knees and ask them to push outwards.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Place hands on the inside of the knees, ask the patient to squeeze them together, and then quickly separate their knees.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Ask the patient to bring their legs down and repalpate the area to check for alignment.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:28"
+    }
+  ],
+  "video_length": 149
+}

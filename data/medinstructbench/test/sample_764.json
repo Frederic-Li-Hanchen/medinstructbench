@@ -1,0 +1,22 @@
+{
+  "sample_id": 764,
+  "question": "How to perform the bridge exercise to strengthen the lower back?",
+  "video_id": "NB98jKPF19o",
+  "segment_start": "07:14",
+  "segment_end": "08:05",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie flat on your back with your knees bent and feet flat on the table.",
+      "step_caption_start": "07:14",
+      "step_caption_end": "07:27"
+    },
+    {
+      "step_caption": "Lift your hips into a bridge so your knees, hips and shoulders form a straight line, hold for 10 to 15 seconds, then lower and repeat five times.",
+      "step_caption_start": "07:27",
+      "step_caption_end": "08:05"
+    }
+  ],
+  "video_length": 496
+}

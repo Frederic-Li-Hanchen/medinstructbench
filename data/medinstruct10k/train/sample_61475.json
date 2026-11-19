@@ -1,0 +1,25 @@
+{
+  "sample_id": 61475,
+  "video_id": "lWh-Uo99dhs",
+  "question": "how to use a ventilator in case of cardiac arrest?",
+  "segment_start": "02:52",
+  "segment_end": "03:21",
+  "steps_list": [
+    {
+      "step_caption": "Use the self inflating bag on the patient.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Connect it to the oxygen supply.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Position the patient correctly to maintain the airway.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:21"
+    }
+  ],
+  "video_length": 588
+}

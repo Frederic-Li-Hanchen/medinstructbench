@@ -1,0 +1,35 @@
+{
+  "sample_id": 1286,
+  "video_id": "jT7Sa8liYdM",
+  "question": "how to use a cold compression ankle cuff?",
+  "segment_start": "00:19",
+  "segment_end": "01:40",
+  "steps_list": [
+    {
+      "step_caption": "Freeze the gel pad",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Wrap the velcro around your ankle",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Inflate the cuff using the air pump",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Turn the valve to detach the pump",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Turn the valve to take off the cuff",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:40"
+    }
+  ],
+  "video_length": 105
+}

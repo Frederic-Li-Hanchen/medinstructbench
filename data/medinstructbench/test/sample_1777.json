@@ -1,0 +1,27 @@
+{
+  "sample_id": 1777,
+  "question": "How to treat medial epicondylitis by stretching the muscle using a hammer?",
+  "video_id": "xCZoFTVKJQk",
+  "segment_start": "10:42",
+  "segment_end": "11:31",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Hold the hammer near its head and rotate the forearm through full supination and pronation.",
+      "step_caption_start": "10:42",
+      "step_caption_end": "10:50"
+    },
+    {
+      "step_caption": "Slide your grip down the handle away from the hammer head to increase the resistance.",
+      "step_caption_start": "10:50",
+      "step_caption_end": "10:53"
+    },
+    {
+      "step_caption": "Hold the hammer at the end of the handle and perform slow, controlled full-range supination and pronation for about ten repetitions, using a heavier hammer as you get stronger.",
+      "step_caption_start": "10:53",
+      "step_caption_end": "11:31"
+    }
+  ],
+  "video_length": 840
+}

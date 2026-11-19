@@ -1,0 +1,25 @@
+{
+  "sample_id": 57112,
+  "video_id": "IfrP8_5AsII",
+  "question": "how to prepare lukewarm water for salt rinse?",
+  "segment_start": "02:45",
+  "segment_end": "05:28",
+  "steps_list": [
+    {
+      "step_caption": "Turn on the faucet to get warm water.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "03:43"
+    },
+    {
+      "step_caption": "Add a small amount of warm water to the measuring cup and swirl to dissolve the salt.",
+      "step_caption_start": "03:43",
+      "step_caption_end": "04:49"
+    },
+    {
+      "step_caption": "Adjust the faucet to provide cooler water and fill the cup to the 300 ml mark.",
+      "step_caption_start": "04:49",
+      "step_caption_end": "05:28"
+    }
+  ],
+  "video_length": 575
+}

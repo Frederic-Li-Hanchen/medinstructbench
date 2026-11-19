@@ -1,0 +1,27 @@
+{
+  "sample_id": 537,
+  "question": "How to do a cross fiction massage to cure Your Shoulder Tendonitis, Bursitis, & Impingement?",
+  "video_id": "K8-ruqhKhF4",
+  "segment_start": "10:28",
+  "segment_end": "11:23",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Put your fingers together, stacking them on top of each other to form the massage tool.",
+      "step_caption_start": "10:28",
+      "step_caption_end": "10:37"
+    },
+    {
+      "step_caption": "Place your fingertips over the front of the shoulder and find the sore spot over the tendon.",
+      "step_caption_start": "10:37",
+      "step_caption_end": "10:48"
+    },
+    {
+      "step_caption": "Massage deeply back and forth across the sore spot for about three to five minutes.",
+      "step_caption_start": "10:48",
+      "step_caption_end": "11:23"
+    }
+  ],
+  "video_length": 795
+}

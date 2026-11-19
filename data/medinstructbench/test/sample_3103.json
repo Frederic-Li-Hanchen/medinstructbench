@@ -1,0 +1,47 @@
+{
+  "sample_id": 3103,
+  "question": "How do I sit down with crutches?",
+  "video_id": "pYzUQb79_Rw",
+  "segment_start": "02:06",
+  "segment_end": "02:44",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Back up to the chair or bed with your crutches until you feel it behind your unaffected leg.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Move the crutch from your unaffected side over to your injured side.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Remove the crutches from underneath your armpits.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Hold both crutches by the hand grips with one hand.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Reach down for the chair or bed with your opposite hand.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Kick your affected leg forward.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Sit down on the chair.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:44"
+    }
+  ],
+  "video_length": 325
+}

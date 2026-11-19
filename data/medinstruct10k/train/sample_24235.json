@@ -1,0 +1,45 @@
+{
+  "sample_id": 24235,
+  "video_id": "OsOiTf2A36E",
+  "question": "how to insert a foley catheter in a female patient?",
+  "segment_start": "12:10",
+  "segment_end": "14:31",
+  "steps_list": [
+    {
+      "step_caption": "Insert the foley catheter into the urethra.",
+      "step_caption_start": "12:10",
+      "step_caption_end": "12:42"
+    },
+    {
+      "step_caption": "Push the catheter 1-2 more inches inside after seeing the yellow urine.",
+      "step_caption_start": "12:42",
+      "step_caption_end": "13:04"
+    },
+    {
+      "step_caption": "Inflate the balloon attached to the catheter with the help of a syringe.",
+      "step_caption_start": "13:04",
+      "step_caption_end": "13:22"
+    },
+    {
+      "step_caption": "Remove the syringe and gently pull out the catheter.",
+      "step_caption_start": "13:22",
+      "step_caption_end": "13:31"
+    },
+    {
+      "step_caption": "Secure the catheter into the patient's thigh.",
+      "step_caption_start": "13:31",
+      "step_caption_end": "13:41"
+    },
+    {
+      "step_caption": "Connect the other end of the catheter to the bed.",
+      "step_caption_start": "13:41",
+      "step_caption_end": "14:14"
+    },
+    {
+      "step_caption": "Cover the patient's lower part and make her feel comfortable.",
+      "step_caption_start": "14:14",
+      "step_caption_end": "14:31"
+    }
+  ],
+  "video_length": 915
+}

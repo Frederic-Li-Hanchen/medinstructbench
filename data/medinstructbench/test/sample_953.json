@@ -1,0 +1,22 @@
+{
+  "sample_id": 953,
+  "question": "How can I do chin tuck exercise like a King Tut to relieve neck pain?",
+  "video_id": "31O1RiYYWsk",
+  "segment_start": "08:19",
+  "segment_end": "09:01",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the hands together, palms flat, right under the chin in a King Tut position.",
+      "step_caption_start": "08:19",
+      "step_caption_end": "08:30"
+    },
+    {
+      "step_caption": "Glide the head side to side over the hands, keeping the head and eyes level.",
+      "step_caption_start": "08:30",
+      "step_caption_end": "09:01"
+    }
+  ],
+  "video_length": 655
+}

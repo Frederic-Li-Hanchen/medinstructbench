@@ -1,0 +1,30 @@
+{
+  "sample_id": 13988,
+  "video_id": "F9R5WlaRWS0",
+  "question": "how to treat lazy eye with a pen?",
+  "segment_start": "00:28",
+  "segment_end": "02:07",
+  "steps_list": [
+    {
+      "step_caption": "Hold a pen vertically in front of your face.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Relax your vision into lazy eye mode.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Move your lazy eye inward to focus on the pen.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Repeat the exercise slowly for thirty seconds without overstraining.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "02:07"
+    }
+  ],
+  "video_length": 170
+}

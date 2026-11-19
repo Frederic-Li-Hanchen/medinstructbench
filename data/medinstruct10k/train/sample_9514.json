@@ -1,0 +1,30 @@
+{
+  "sample_id": 9514,
+  "video_id": "joziuSwB0Wk",
+  "question": "how to treat cracked feet?",
+  "segment_start": "01:33",
+  "segment_end": "03:18",
+  "steps_list": [
+    {
+      "step_caption": "Soak your feet in warm water with shampoo.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Scrub your feet to remove dead skin.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Let your feet dry and apply foot cream to the cracks.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Put on socks.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "03:18"
+    }
+  ],
+  "video_length": 262
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 1244,
+  "question": "How to do an upright stick internal rotation exercise that helps in shoulder pain relief and strengthens the rotator cuff?",
+  "video_id": "vO76FlkROnk",
+  "segment_start": "03:38",
+  "segment_end": "04:05",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Hold the stick horizontally behind your back and use the opposite arm to help lift the involved arm up behind your back.",
+      "step_caption_start": "03:38",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Bend your elbows to raise the stick higher up your back.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "03:49"
+    },
+    {
+      "step_caption": "Slowly move the stick side to side behind your back to increase the stretch.",
+      "step_caption_start": "03:49",
+      "step_caption_end": "04:05"
+    }
+  ],
+  "video_length": 484
+}

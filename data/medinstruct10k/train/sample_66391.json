@@ -1,0 +1,30 @@
+{
+  "sample_id": 66391,
+  "video_id": "DLglcYzn_DI",
+  "question": "how to stand using the crutches?",
+  "segment_start": "03:27",
+  "segment_end": "03:50",
+  "steps_list": [
+    {
+      "step_caption": "Grasp both crutch handles using the hand on the surgical side.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:32"
+    },
+    {
+      "step_caption": "Place your other hand beside you for support.",
+      "step_caption_start": "03:32",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Push yourself into a standing position using your non-surgical foot and transfer your weight onto the crutches.",
+      "step_caption_start": "03:37",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Slowly release your grip once in a standing position.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "03:50"
+    }
+  ],
+  "video_length": 356
+}

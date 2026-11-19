@@ -1,0 +1,62 @@
+{
+  "sample_id": 1415,
+  "question": "How to find a vein to inject or to draw blood from?",
+  "video_id": "NkKNLBMq-C8",
+  "segment_start": "01:14",
+  "segment_end": "05:56",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Tell the patient you will be looking for a vein and inspect the arm for visible veins.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Tell the patient you are applying the tourniquet and tie it around the upper arm, tight but not too tight.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Ask the patient if the tourniquet is too tight and check that the veins begin to engorge with blood.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Have the patient lower the arm so blood pools in the extremity.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Have the patient pump their hand to engorge the veins.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Identify the veins in the antecubital (AC) area.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Palpate the vein with your index finger to feel its springiness.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "04:30"
+    },
+    {
+      "step_caption": "Identify the veins in the forearm.",
+      "step_caption_start": "04:30",
+      "step_caption_end": "05:10"
+    },
+    {
+      "step_caption": "Trim the hair on the arm with clippers so the IV can be taped down securely.",
+      "step_caption_start": "05:10",
+      "step_caption_end": "05:40"
+    },
+    {
+      "step_caption": "Identify the superficial veins on the back of the hand.",
+      "step_caption_start": "05:40",
+      "step_caption_end": "05:56"
+    }
+  ],
+  "video_length": 482
+}

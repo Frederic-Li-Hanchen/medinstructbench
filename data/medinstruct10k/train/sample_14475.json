@@ -1,0 +1,30 @@
+{
+  "sample_id": 14475,
+  "video_id": "fhWoRMGSbwo",
+  "question": "how to use a bag mask to give rescue breaths?",
+  "segment_start": "02:40",
+  "segment_end": "03:24",
+  "steps_list": [
+    {
+      "step_caption": "Position yourself at the top of the victim's head and place the mask over their nose and mouth.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:49"
+    },
+    {
+      "step_caption": "Form a tight seal with your thumb and index finger, lifting the jaw up into the mask with your other fingers.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Squeeze the bag with your free hand to deliver breaths, watching for chest rise.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Perform the procedure with two rescuers if available.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:24"
+    }
+  ],
+  "video_length": 220
+}

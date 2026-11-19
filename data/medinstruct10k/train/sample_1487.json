@@ -1,0 +1,30 @@
+{
+  "sample_id": 1487,
+  "video_id": "habiqUSufIE",
+  "question": "how to remove a sting from a honey bee?",
+  "segment_start": "01:06",
+  "segment_end": "02:35",
+  "steps_list": [
+    {
+      "step_caption": "Scrape the stinger out at a 45-degree angle with a knife.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Use a raking motion with a fingernail to scrape the stinger out without squeezing the venom sac.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Use the edge of a credit card to scrape the stinger out.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Remove the stinger immediately to prevent the venom sac from pumping.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:35"
+    }
+  ],
+  "video_length": 221
+}

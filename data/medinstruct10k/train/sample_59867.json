@@ -1,0 +1,30 @@
+{
+  "sample_id": 59867,
+  "video_id": "VYfom_aZjyo",
+  "question": "how to apply the adhesive strip to the area of pain?",
+  "segment_start": "00:41",
+  "segment_end": "01:03",
+  "steps_list": [
+    {
+      "step_caption": "Tear the center of a strip to expose the adhesive and apply it gently to the area of pain with a slight stretch.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Lay down the ends with no stretch and rub to activate the adhesive.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Apply a second strip to create an X pattern.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Apply a third strip to create an asterisk or starburst pattern.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:03"
+    }
+  ],
+  "video_length": 80
+}

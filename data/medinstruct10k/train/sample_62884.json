@@ -1,0 +1,30 @@
+{
+  "sample_id": 62884,
+  "video_id": "SrL7B9AGf8k",
+  "question": "how to puncture the skin with a needle?",
+  "segment_start": "01:10",
+  "segment_end": "02:13",
+  "steps_list": [
+    {
+      "step_caption": "Open the twenty-six gauge half-inch needle.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Secure the patient's head and spread the skin.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Puncture the superficial layer of the skin with the needle.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Place the needle in a safe area.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:13"
+    }
+  ],
+  "video_length": 232
+}

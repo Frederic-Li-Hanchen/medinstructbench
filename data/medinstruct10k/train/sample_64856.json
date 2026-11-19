@@ -1,0 +1,25 @@
+{
+  "sample_id": 64856,
+  "video_id": "KtFiMMl6laU",
+  "question": "how to go down stairs while seated and stand up from a chair using crutches?",
+  "segment_start": "05:01",
+  "segment_end": "05:25",
+  "steps_list": [
+    {
+      "step_caption": "Face downstairs and bring yourself to the lower step using your arm strength and good leg.",
+      "step_caption_start": "05:01",
+      "step_caption_end": "05:12"
+    },
+    {
+      "step_caption": "Grip both crutch handles with the hand on the injured leg's side.",
+      "step_caption_start": "05:12",
+      "step_caption_end": "05:21"
+    },
+    {
+      "step_caption": "Push up on the armrest or seating surface to stand.",
+      "step_caption_start": "05:21",
+      "step_caption_end": "05:25"
+    }
+  ],
+  "video_length": 407
+}

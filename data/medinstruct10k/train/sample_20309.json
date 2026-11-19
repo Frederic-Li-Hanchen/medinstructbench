@@ -1,0 +1,40 @@
+{
+  "sample_id": 20309,
+  "video_id": "ZiQzvmXqenA",
+  "question": "how to perform cpr on a child?",
+  "segment_start": "00:01",
+  "segment_end": "01:41",
+  "steps_list": [
+    {
+      "step_caption": "Position the child on their back, tilt their head back, and lift their chin to open the airway.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:17"
+    },
+    {
+      "step_caption": "Place your ear over their mouth to listen for breathing and watch their chest for movement.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Check for a heartbeat by placing your fingers on the side of the child's neck.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Assist with breathing by covering their nose and mouth with your mouth and breathing out.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Perform three quick chest compressions using one or two hands depending on the child's size.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Alternate between chest compressions and breathing, and ensure someone calls 911.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:41"
+    }
+  ],
+  "video_length": 110
+}

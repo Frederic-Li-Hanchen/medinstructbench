@@ -1,0 +1,35 @@
+{
+  "sample_id": 57552,
+  "video_id": "RwO5JJ66VZA",
+  "question": "how to perform cpr on an adult casualty?",
+  "segment_start": "06:40",
+  "segment_end": "08:09",
+  "steps_list": [
+    {
+      "step_caption": "Press the flashing blue button.",
+      "step_caption_start": "06:40",
+      "step_caption_end": "06:49"
+    },
+    {
+      "step_caption": "Place the heel of one hand in the center of the chest and place your other hand on top of the first.",
+      "step_caption_start": "06:49",
+      "step_caption_end": "06:58"
+    },
+    {
+      "step_caption": "Push the chest down firmly two inches, keeping time with the beat.",
+      "step_caption_start": "06:58",
+      "step_caption_end": "07:20"
+    },
+    {
+      "step_caption": "Pinch the nose, tilt the head, and give two full breaths.",
+      "step_caption_start": "07:20",
+      "step_caption_end": "07:30"
+    },
+    {
+      "step_caption": "Continue with compressions.",
+      "step_caption_start": "07:30",
+      "step_caption_end": "08:09"
+    }
+  ],
+  "video_length": 1067
+}

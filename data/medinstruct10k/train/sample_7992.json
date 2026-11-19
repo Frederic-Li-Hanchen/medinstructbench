@@ -1,0 +1,30 @@
+{
+  "sample_id": 7992,
+  "video_id": "bvtCcN4lvpA",
+  "question": "how to walk with partial weight bearing using the crutches?",
+  "segment_start": "00:39",
+  "segment_end": "01:06",
+  "steps_list": [
+    {
+      "step_caption": "Hold the crutches to the sides of your body and place them forward a comfortable distance.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Keep the operative leg up and transfer your weight to your hands and wrists.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Step forward to bring the non-operative leg in between the two crutches.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Grasp the padded hand grips and squeeze the top of the crutches against your body, just under the armpits, to prepare for partial weight bearing.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:06"
+    }
+  ],
+  "video_length": 185
+}

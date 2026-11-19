@@ -1,0 +1,30 @@
+{
+  "sample_id": 55609,
+  "video_id": "r-9OxwOQX9c",
+  "question": "how to walk with crutches?",
+  "segment_start": "04:18",
+  "segment_end": "04:51",
+  "steps_list": [
+    {
+      "step_caption": "Hold both crutches in one hand and push off the armrest to stand.",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:24"
+    },
+    {
+      "step_caption": "Place one crutch under each arm.",
+      "step_caption_start": "04:24",
+      "step_caption_end": "04:32"
+    },
+    {
+      "step_caption": "To sit, hold both crutches in one hand, reach back for the chair, and lower yourself.",
+      "step_caption_start": "04:32",
+      "step_caption_end": "04:43"
+    },
+    {
+      "step_caption": "Learn about the correct weight-bearing status for walking safely with crutches.",
+      "step_caption_start": "04:43",
+      "step_caption_end": "04:51"
+    }
+  ],
+  "video_length": 730
+}

@@ -1,0 +1,52 @@
+{
+  "sample_id": 2212,
+  "question": "How to fit and measure your foot at home?",
+  "video_id": "HCfS1qQVSb4",
+  "segment_start": "08:18",
+  "segment_end": "09:36",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place a sheet of paper, or cardboard if your foot is longer than 11 inches, flat on the floor.",
+      "step_caption_start": "08:18",
+      "step_caption_end": "08:26"
+    },
+    {
+      "step_caption": "Stand on the cardboard with your full weight on the foot.",
+      "step_caption_start": "08:26",
+      "step_caption_end": "08:30"
+    },
+    {
+      "step_caption": "Trace the outline of your foot on the cardboard with a marker.",
+      "step_caption_start": "08:30",
+      "step_caption_end": "08:41"
+    },
+    {
+      "step_caption": "Draw a mark a finger's width beyond both sides of the widest part of the outline to allow room for socks and swelling.",
+      "step_caption_start": "08:41",
+      "step_caption_end": "08:47"
+    },
+    {
+      "step_caption": "Draw a mark a finger's width beyond the heel and the tip of the longest toe.",
+      "step_caption_start": "08:47",
+      "step_caption_end": "08:55"
+    },
+    {
+      "step_caption": "Measure the length of the outline from heel line to toe line with a tape measure.",
+      "step_caption_start": "08:55",
+      "step_caption_end": "09:01"
+    },
+    {
+      "step_caption": "Measure the width of the outline at its widest point.",
+      "step_caption_start": "09:01",
+      "step_caption_end": "09:16"
+    },
+    {
+      "step_caption": "Enter your length and width measurements into an online shoe size calculator and sizing chart.",
+      "step_caption_start": "09:16",
+      "step_caption_end": "09:36"
+    }
+  ],
+  "video_length": 588
+}

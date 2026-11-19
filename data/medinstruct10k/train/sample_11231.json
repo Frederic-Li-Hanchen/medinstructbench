@@ -1,0 +1,30 @@
+{
+  "sample_id": 11231,
+  "video_id": "rRWvsL3MPW4",
+  "question": "how to tape the foot for pain relief?",
+  "segment_start": "00:54",
+  "segment_end": "03:43",
+  "steps_list": [
+    {
+      "step_caption": "Apply four strips of tape across the bottom of the foot",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Use ripped in half tape to loop around the heel",
+      "step_caption_start": "01:26",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Overlap four more strips of tape over the original strips",
+      "step_caption_start": "02:30",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Cover the ends of the tape strips on each side of the foot",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:43"
+    }
+  ],
+  "video_length": 232
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 20208,
+  "video_id": "toStEtTx5zo",
+  "question": "how to check if a child is breathing?",
+  "segment_start": "00:45",
+  "segment_end": "01:36",
+  "steps_list": [
+    {
+      "step_caption": "Assess the child's responsiveness by tapping their chest and shouting to see if they react.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Place one hand on the child's forehead and two fingers on the base of their jaw to tilt the head back and open the airway.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Lean close to the child's face to look for chest rise, listen for airflow, and feel for breathing for 5 to 10 seconds.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:36"
+    }
+  ],
+  "video_length": 297
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 25969,
+  "video_id": "EDXAkr5haA0",
+  "question": "how to adjust the height of a crutch?",
+  "segment_start": "00:18",
+  "segment_end": "01:25",
+  "steps_list": [
+    {
+      "step_caption": "Locate the height measurements on the crutch.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Push in the button and adjust the length.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Check the height of the crutch by placing it under your arm.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Check the height of the handle by placing your arm down by your side.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:25"
+    }
+  ],
+  "video_length": 142
+}

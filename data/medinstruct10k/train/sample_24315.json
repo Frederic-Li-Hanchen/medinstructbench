@@ -1,0 +1,30 @@
+{
+  "sample_id": 24315,
+  "video_id": "ZBMhi5HrS2s",
+  "question": "how to float a central catheter?",
+  "segment_start": "01:46",
+  "segment_end": "02:36",
+  "steps_list": [
+    {
+      "step_caption": "Insert the central catheter and dilator over the guidewire.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Make a small nick in the skin using a scalpel.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Guide the dilator and central catheter over the wire.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Remove the dilator and wire.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:36"
+    }
+  ],
+  "video_length": 358
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 66169,
+  "video_id": "DUu-y3Oc-Us",
+  "question": "how to take a baby's temperature?",
+  "segment_start": "00:14",
+  "segment_end": "01:27",
+  "steps_list": [
+    {
+      "step_caption": "Clean the digital rectal thermometer and coat the tip with petroleum jelly.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Place the baby on his back or belly.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Turn the thermometer on, insert the tip about three-quarters of an inch, and wait for it to beep.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Remove the thermometer, read the temperature, and contact your doctor if the temperature is high.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:27"
+    }
+  ],
+  "video_length": 118
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 2374,
+  "question": "How one can do table slides elevation exercises that help in shoulder injury recovery?",
+  "video_id": "7Vm1ioTcvls",
+  "segment_start": "00:49",
+  "segment_end": "01:12",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Place a towel under your hand on the tabletop.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Lean forward and gently slide the arm out until you feel a gentle shoulder stretch, hold for 30 seconds, then slide back.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:12"
+    }
+  ],
+  "video_length": 257
+}

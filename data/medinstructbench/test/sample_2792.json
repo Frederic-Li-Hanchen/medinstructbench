@@ -1,0 +1,32 @@
+{
+  "sample_id": 2792,
+  "question": "How to do an ATY mobilization exercise to get rid of the neck hump?",
+  "video_id": "fsdchGejKmU",
+  "segment_start": "01:40",
+  "segment_end": "03:18",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Lie face down on a mat with a towel under your forehead and tuck your chin in.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "With palms facing down, raise your arms about 30 degrees from your body into an A position as high as you can, holding 10 seconds for 5 repetitions.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Spread your arms out wide into a T position with palms down and raise them as high as possible, holding 10 seconds for 5 repetitions.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Place both arms overhead in a Y position with palms down and raise them, holding 10 seconds for 5 repetitions.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "03:18"
+    }
+  ],
+  "video_length": 617
+}

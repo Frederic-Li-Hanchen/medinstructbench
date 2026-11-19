@@ -1,0 +1,35 @@
+{
+  "sample_id": 7781,
+  "video_id": "2WdJVGSkdes",
+  "question": "how to stabilize an impaled object with a ring pad and check circulation?",
+  "segment_start": "00:39",
+  "segment_end": "02:51",
+  "steps_list": [
+    {
+      "step_caption": "Make a ring pad with a bandage.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Wipe off the blood from the victim's arm.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Stabilize the impaled object with the ring pad.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Hold the ring pad in place with an extra scarf.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Check the circulation on the victim's hand.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:51"
+    }
+  ],
+  "video_length": 189
+}

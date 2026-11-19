@@ -1,0 +1,50 @@
+{
+  "sample_id": 63484,
+  "video_id": "j7aNiShpa7Y",
+  "question": "how to use an aed?",
+  "segment_start": "01:39",
+  "segment_end": "03:33",
+  "steps_list": [
+    {
+      "step_caption": "Ensure the area is safe and check the victim for a response by gently shaking their shoulders.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Turn the victim onto their back, tilt their head back to open their airway, and check for breathing.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Call for emergency help if the victim is unresponsive.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Obtain an AED and perform CPR until it arrives.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Open the AED cover to turn it on and follow its visual and verbal instructions.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Apply the electrodes to the patient's bare chest.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Use scissors to cut the patient's clothes if needed, peel the backing off the electrodes, and stick them onto the chest.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Stand clear and do not touch the patient while the AED analyzes their heart rhythm and prepares to deliver a shock if necessary.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:33"
+    }
+  ],
+  "video_length": 528
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 24382,
+  "video_id": "dcTvagIYcuA",
+  "question": "how to prepare the equipment for a tunneled pleural catheter insertion?",
+  "segment_start": "04:40",
+  "segment_end": "05:37",
+  "steps_list": [
+    {
+      "step_caption": "Shorten the length of the fenestrated tip of the catheter using a scalpel.",
+      "step_caption_start": "04:40",
+      "step_caption_end": "04:59"
+    },
+    {
+      "step_caption": "Attach the metallic tunneling device to the fenestrated end of the catheter.",
+      "step_caption_start": "04:59",
+      "step_caption_end": "05:08"
+    },
+    {
+      "step_caption": "Keep the dilating devices at an arm's distance.",
+      "step_caption_start": "05:08",
+      "step_caption_end": "05:21"
+    },
+    {
+      "step_caption": "Place the introducer and tear-away sheath nearby.",
+      "step_caption_start": "05:21",
+      "step_caption_end": "05:31"
+    },
+    {
+      "step_caption": "Ensure that the guidewire is easily available.",
+      "step_caption_start": "05:31",
+      "step_caption_end": "05:37"
+    }
+  ],
+  "video_length": 889
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 2937,
+  "video_id": "PEODCkW1gGs",
+  "question": "how to apply a tourniquet?",
+  "segment_start": "00:19",
+  "segment_end": "01:28",
+  "steps_list": [
+    {
+      "step_caption": "Place the tourniquet loop onto the arm or leg.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Pull the tourniquet strap down tightly and secure it.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Twist the windlass rod to apply tension until bleeding stops.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:28"
+    }
+  ],
+  "video_length": 198
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 23931,
+  "video_id": "7oXFIteC9h0",
+  "question": "how to remove the d50 from the catheter?",
+  "segment_start": "03:25",
+  "segment_end": "03:43",
+  "steps_list": [
+    {
+      "step_caption": "Push the D50 solution",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Remove the D50 syringe from the catheter",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:35"
+    },
+    {
+      "step_caption": "Leave the line open to allow it to flush",
+      "step_caption_start": "03:35",
+      "step_caption_end": "03:43"
+    }
+  ],
+  "video_length": 244
+}

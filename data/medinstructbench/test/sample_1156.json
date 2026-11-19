@@ -1,0 +1,32 @@
+{
+  "sample_id": 1156,
+  "question": "How should you do supine pec stretch with a foam roll?",
+  "video_id": "rG0tAy3WUmM",
+  "segment_start": "06:25",
+  "segment_end": "07:44",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Lie back lengthwise on the foam roll so your spine and head are supported.",
+      "step_caption_start": "06:25",
+      "step_caption_end": "06:40"
+    },
+    {
+      "step_caption": "Stretch your arms out to the sides and hold to open up the chest.",
+      "step_caption_start": "06:40",
+      "step_caption_end": "06:56"
+    },
+    {
+      "step_caption": "Perform snow angels by sweeping your arms overhead and back down, keeping the backs of your hands on the floor.",
+      "step_caption_start": "06:56",
+      "step_caption_end": "07:08"
+    },
+    {
+      "step_caption": "Perform chicken wings by bending your elbows with your hands at your ears, squeezing your shoulder blades around the foam roll.",
+      "step_caption_start": "07:08",
+      "step_caption_end": "07:44"
+    }
+  ],
+  "video_length": 497
+}

@@ -1,0 +1,45 @@
+{
+  "sample_id": 7190,
+  "video_id": "XR3f3Q4mPIc",
+  "question": "how to attach the CPAP mask to the flow safe harness?",
+  "segment_start": "03:27",
+  "segment_end": "05:39",
+  "steps_list": [
+    {
+      "step_caption": "Insert the smaller end of the T-piece into the front port of the CPAP mask.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:55"
+    },
+    {
+      "step_caption": "Insert the flow meter into the opposite end of the T-piece.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:03"
+    },
+    {
+      "step_caption": "Connect the oxygen tubing from the nebulizer to the oxygen source.",
+      "step_caption_start": "04:03",
+      "step_caption_end": "04:26"
+    },
+    {
+      "step_caption": "Position the CPAP mask over the patient's nose and mouth with the top pads resting on the forehead.",
+      "step_caption_start": "04:26",
+      "step_caption_end": "04:57"
+    },
+    {
+      "step_caption": "Place the harness on the back of the patient's head and adjust the top velcro straps.",
+      "step_caption_start": "04:57",
+      "step_caption_end": "05:21"
+    },
+    {
+      "step_caption": "Clip the top harness straps onto the corresponding slots on the CPAP mask.",
+      "step_caption_start": "05:21",
+      "step_caption_end": "05:30"
+    },
+    {
+      "step_caption": "Adjust the bottom velcro straps of the harness to properly secure the mask.",
+      "step_caption_start": "05:30",
+      "step_caption_end": "05:39"
+    }
+  ],
+  "video_length": 390
+}

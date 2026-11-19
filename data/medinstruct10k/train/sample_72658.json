@@ -1,0 +1,30 @@
+{
+  "sample_id": 72658,
+  "video_id": "g88dmDWZSec",
+  "question": "how to use a defibrillator?",
+  "segment_start": "02:21",
+  "segment_end": "05:00",
+  "steps_list": [
+    {
+      "step_caption": "Perform CPR.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Open and apply the defibrillator pads to the patient's bare chest.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Allow the machine to analyze the patient and deliver a shock.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:42"
+    },
+    {
+      "step_caption": "Resume CPR until the machine instructs otherwise.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "05:00"
+    }
+  ],
+  "video_length": 305
+}

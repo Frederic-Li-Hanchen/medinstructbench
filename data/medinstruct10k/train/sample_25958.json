@@ -1,0 +1,25 @@
+{
+  "sample_id": 25958,
+  "video_id": "wl_aSwpGKSU",
+  "question": "how to inspect the crutches before using them?",
+  "segment_start": "00:21",
+  "segment_end": "01:00",
+  "steps_list": [
+    {
+      "step_caption": "Select the appropriate crutches for the patient.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Inspect the top and bottom pads of the crutches for wear and tear.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Inspect the hand pads of the crutches.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:00"
+    }
+  ],
+  "video_length": 410
+}

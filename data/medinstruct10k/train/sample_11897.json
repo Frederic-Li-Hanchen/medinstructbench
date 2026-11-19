@@ -1,0 +1,20 @@
+{
+  "sample_id": 11897,
+  "video_id": "hxHRS9epB6U",
+  "question": "how to perform cardiopulmonary resuscitation?",
+  "segment_start": "02:07",
+  "segment_end": "02:14",
+  "steps_list": [
+    {
+      "step_caption": "Perform CPR for two minutes.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Stand clear.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:14"
+    }
+  ],
+  "video_length": 210
+}

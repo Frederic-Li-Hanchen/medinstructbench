@@ -1,0 +1,30 @@
+{
+  "sample_id": 57987,
+  "video_id": "Wcsn10sfI0A",
+  "question": "how to adjust the crutches?",
+  "segment_start": "00:11",
+  "segment_end": "02:25",
+  "steps_list": [
+    {
+      "step_caption": "Use the velcro strap to adjust to the different sizes of the user's arms.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Adjust the depth of the arm to fit the length of the forearm.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Pivot the hand grip according to the user.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Put the weight on your forearm rather than through your hands.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "02:25"
+    }
+  ],
+  "video_length": 153
+}

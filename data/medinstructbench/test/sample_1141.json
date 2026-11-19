@@ -1,0 +1,62 @@
+{
+  "sample_id": 1141,
+  "question": "How can I do exercise to help full back posture using a chair?",
+  "video_id": "50z5I2yGnkU",
+  "segment_start": "03:20",
+  "segment_end": "05:22",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Kneel on a pillow or towel in front of a flat elevated surface such as a chair.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:32"
+    },
+    {
+      "step_caption": "Move forward on your knees up to the chair.",
+      "step_caption_start": "03:32",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Bend your elbows and rest the backs of your upper arms flat on the chair seat.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "Place your hands on your upper back over your shoulders.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Tuck your chin down toward your chest.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "03:52"
+    },
+    {
+      "step_caption": "Sit your hips back toward your heels and let your chest sag toward the floor to stretch your back, holding for 20 to 30 seconds.",
+      "step_caption_start": "03:52",
+      "step_caption_end": "04:44"
+    },
+    {
+      "step_caption": "Lift one elbow and rotate it up toward the ceiling, holding for 5 to 10 seconds.",
+      "step_caption_start": "04:44",
+      "step_caption_end": "05:02"
+    },
+    {
+      "step_caption": "Perform the elbow rotation on the other side, about ten repetitions per side.",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:14"
+    },
+    {
+      "step_caption": "Push up from the chair to kneel upright to begin the bird dog exercise.",
+      "step_caption_start": "05:14",
+      "step_caption_end": "05:20"
+    },
+    {
+      "step_caption": "Put your fists together.",
+      "step_caption_start": "05:20",
+      "step_caption_end": "05:22"
+    }
+  ],
+  "video_length": 795
+}

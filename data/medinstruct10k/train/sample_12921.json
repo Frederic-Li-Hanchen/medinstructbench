@@ -1,0 +1,45 @@
+{
+  "sample_id": 12921,
+  "video_id": "QXivmf7Evgw",
+  "question": "how to test and secure a gastrostomy tube (G-tube)",
+  "segment_start": "00:23",
+  "segment_end": "02:24",
+  "steps_list": [
+    {
+      "step_caption": "Attach a water-filled syringe to the port and inflate the balloon.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Dip the inflated balloon in sterile water to check for air leaks.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Withdraw the water from the port to deflate the balloon.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Insert the deflated G-tube into the stomach.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Re-inflate the balloon inside the stomach to anchor the tube.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Slide the flange down to secure the tube against the stomach.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Use the feeding port to administer food and water with a syringe.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:24"
+    }
+  ],
+  "video_length": 601
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 56489,
+  "video_id": "jJbvHsHH6XE",
+  "question": "how to sterilize anything in a microwave?",
+  "segment_start": "00:05",
+  "segment_end": "01:13",
+  "steps_list": [
+    {
+      "step_caption": "Place the object in a bowl of water.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Cover the bowl with a lid.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Set the microwave for five minutes.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Place the bowl inside the microwave.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Close the microwave door to begin.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:13"
+    }
+  ],
+  "video_length": 96
+}

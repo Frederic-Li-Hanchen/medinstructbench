@@ -1,0 +1,27 @@
+{
+  "sample_id": 1095,
+  "question": "How to treat a stiff neck by pulling the spine?",
+  "video_id": "oM36CrMj7QE",
+  "segment_start": "10:33",
+  "segment_end": "11:57",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Locate the spinous processes at the back of the neck, including the prominent C7 vertebra.",
+      "step_caption_start": "10:33",
+      "step_caption_end": "10:59"
+    },
+    {
+      "step_caption": "Grip the spinous process through the skin and pull it to help the spine move.",
+      "step_caption_start": "10:59",
+      "step_caption_end": "11:22"
+    },
+    {
+      "step_caption": "Hold the spinous process pulled to one side while rotating the head the opposite way.",
+      "step_caption_start": "11:22",
+      "step_caption_end": "11:57"
+    }
+  ],
+  "video_length": 742
+}

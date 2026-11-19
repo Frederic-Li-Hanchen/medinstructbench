@@ -1,0 +1,25 @@
+{
+  "sample_id": 12904,
+  "video_id": "f2x_zdty8Uc",
+  "question": "how to prepare a soapy water solution for clinical procedures",
+  "segment_start": "04:06",
+  "segment_end": "04:26",
+  "steps_list": [
+    {
+      "step_caption": "Pour water into a small cup.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:14"
+    },
+    {
+      "step_caption": "Add a single drop of soap to the cup.",
+      "step_caption_start": "04:14",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Swirl the mixture to create the soapy water solution.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:26"
+    }
+  ],
+  "video_length": 398
+}

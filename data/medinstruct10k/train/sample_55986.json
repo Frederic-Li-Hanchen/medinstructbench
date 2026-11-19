@@ -1,0 +1,25 @@
+{
+  "sample_id": 55986,
+  "video_id": "ZL3m5ExD4Ww",
+  "question": "how to apply an ice compress for pain relief?",
+  "segment_start": "00:06",
+  "segment_end": "00:31",
+  "steps_list": [
+    {
+      "step_caption": "Get a frozen ice pack or package of frozen vegetables.",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:16"
+    },
+    {
+      "step_caption": "Place a towel on the area in pain.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:21"
+    },
+    {
+      "step_caption": "Place the ice pack on the towel and leave it on for 15 to 20 minutes.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:31"
+    }
+  ],
+  "video_length": 65
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 1128,
+  "video_id": "QsgNKpq_iCg",
+  "question": "how to identify the components of a Doppler DD-82X and select the appropriate blood pressure cuff size?",
+  "segment_start": "01:51",
+  "segment_end": "02:35",
+  "steps_list": [
+    {
+      "step_caption": "Identify the power, volume, and menu buttons on the Doppler.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Locate the ports for connecting the probe and earphones.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Find the AC charger port for battery charging.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Identify the lanyard for securing the device.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Review the available blood pressure cuff sizes.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:35"
+    }
+  ],
+  "video_length": 381
+}

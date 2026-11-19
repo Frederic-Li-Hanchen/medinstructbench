@@ -1,0 +1,30 @@
+{
+  "sample_id": 64104,
+  "video_id": "j8sDIbRAXlg",
+  "question": "how to perform a nasal wash using a neti pot?",
+  "segment_start": "00:44",
+  "segment_end": "01:18",
+  "steps_list": [
+    {
+      "step_caption": "Pour the saline solution into one nostril while breathing continuously through your mouth.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Forcefully exhale through both nostrils into a tissue once the neti pot is empty.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Refill the neti pot and repeat the nasal wash procedure with the other nostril.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Bend forward from the waist and gently turn your head from side to side to expel any remaining saline solution.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:18"
+    }
+  ],
+  "video_length": 126
+}

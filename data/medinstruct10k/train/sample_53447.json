@@ -1,0 +1,55 @@
+{
+  "sample_id": 53447,
+  "video_id": "U7aAhahzHrg",
+  "question": "how to prepare an injection pen?",
+  "segment_start": "00:16",
+  "segment_end": "02:40",
+  "steps_list": [
+    {
+      "step_caption": "Remove the injection pen from the carrying case.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:20"
+    },
+    {
+      "step_caption": "Open the lid of the medication cartridge.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Insert the injection pen into the medication cartridge, twist clockwise, and pull it out to load the pen.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Unscrew the blue cap from the end of the injection pen.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Remove the glass syringe from inside the blue cap.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Measure the required dose depth using a custom stylus.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Insert the custom stylus into the glass syringe and push the plunger down to administer the partial dose.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Place the glass syringe back into the blue cap.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Return the blue cap to the medication cartridge and close the lid.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:40"
+    }
+  ],
+  "video_length": 159
+}

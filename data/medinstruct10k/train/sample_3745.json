@@ -1,0 +1,30 @@
+{
+  "sample_id": 3745,
+  "video_id": "xiPQNzhuN9o",
+  "question": "how to remove a tick?",
+  "segment_start": "00:26",
+  "segment_end": "01:03",
+  "steps_list": [
+    {
+      "step_caption": "Grab a pair of tweezers and put on gloves.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Sterilize the tweezers.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Press the tweezers close to the skin and grasp the tick's head.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Pull the tick directly away from the skin.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:03"
+    }
+  ],
+  "video_length": 126
+}

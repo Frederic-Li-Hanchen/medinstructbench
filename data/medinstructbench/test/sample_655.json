@@ -1,0 +1,27 @@
+{
+  "sample_id": 655,
+  "question": "How can I do wrist flexor stretch exercise with elbow extensions?",
+  "video_id": "BXAzcjxIHMg",
+  "segment_start": "02:21",
+  "segment_end": "02:43",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Extend one arm straight out in front with the elbow straight.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Bend the wrist back to bring the fingers up.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Pull the fingers back with the other hand and hold the stretch, repeating as needed.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:43"
+    }
+  ],
+  "video_length": 437
+}

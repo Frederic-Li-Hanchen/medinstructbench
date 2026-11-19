@@ -1,0 +1,45 @@
+{
+  "sample_id": 27668,
+  "video_id": "OwrqRXfSZoc",
+  "question": "how to perform CPR on an adult",
+  "segment_start": "01:46",
+  "segment_end": "02:42",
+  "steps_list": [
+    {
+      "step_caption": "Activate emergency medical services or call a code.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Check for a carotid pulse for no more than ten seconds.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions at least two inches deep.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Perform the head-tilt, chin-lift maneuver to open the airway.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Provide two full ventilations using a one-way valve mask.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Check for chest rise and fall after giving breaths.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Readjust the head position if the chest does not rise and fall.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:42"
+    }
+  ],
+  "video_length": 371
+}

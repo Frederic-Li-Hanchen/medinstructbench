@@ -1,0 +1,37 @@
+{
+  "sample_id": 1910,
+  "question": "What is the basic first aid for minor knife wounds?",
+  "video_id": "0NwEgbVKDhk",
+  "segment_start": "00:47",
+  "segment_end": "01:21",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stop the bleeding by applying direct, constant pressure to the wound for 15 minutes with gauze, a clean cloth, or your hand.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Elevate the wound above the level of the heart.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Wash the wound with clean water and mild soap.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Apply antibiotic ointment to the wound, if available.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Cover the wound with a sterile bandage and secure it with tape.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:21"
+    }
+  ],
+  "video_length": 123
+}

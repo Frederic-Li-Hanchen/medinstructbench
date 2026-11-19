@@ -1,0 +1,30 @@
+{
+  "sample_id": 8655,
+  "video_id": "pr32HwDuqVc",
+  "question": "how to insert a contact lens",
+  "segment_start": "02:16",
+  "segment_end": "03:05",
+  "steps_list": [
+    {
+      "step_caption": "Position the contact lens on your index finger.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Pull down your lower eyelid.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Gently place the contact lens onto your eye.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Release your eyelid and blink to secure the lens.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "03:05"
+    }
+  ],
+  "video_length": 407
+}

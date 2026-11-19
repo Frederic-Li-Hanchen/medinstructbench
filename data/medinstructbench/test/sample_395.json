@@ -1,0 +1,42 @@
+{
+  "sample_id": 395,
+  "question": "How can I do hamstring stretch using a strap for knee pain?",
+  "video_id": "NkOwuoJCAuQ",
+  "segment_start": "03:12",
+  "segment_end": "05:43",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Loop a strap around the bottom of your foot and secure it low and snug.",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Lie down on your back.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Keeping your knee straight, pull the strap to raise your leg as far as comfortable and hold the hamstring stretch for 30 seconds.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "04:00"
+    },
+    {
+      "step_caption": "Lower your leg to rest for about 10 seconds, then repeat the straight-leg strap stretch for two more 30-second holds, keeping your other knee bent.",
+      "step_caption_start": "04:00",
+      "step_caption_end": "05:37"
+    },
+    {
+      "step_caption": "Sit up.",
+      "step_caption_start": "05:37",
+      "step_caption_end": "05:38"
+    },
+    {
+      "step_caption": "Remove the strap from your foot.",
+      "step_caption_start": "05:38",
+      "step_caption_end": "05:43"
+    }
+  ],
+  "video_length": 799
+}

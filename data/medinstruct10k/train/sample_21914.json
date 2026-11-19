@@ -1,0 +1,40 @@
+{
+  "sample_id": 21914,
+  "video_id": "92U8T4k8L_c",
+  "question": "how to inject insulin into the body?",
+  "segment_start": "04:55",
+  "segment_end": "06:00",
+  "steps_list": [
+    {
+      "step_caption": "Pull 10 units of air into the syringe.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "05:04"
+    },
+    {
+      "step_caption": "Inject the air into the insulin vial.",
+      "step_caption_start": "05:04",
+      "step_caption_end": "05:10"
+    },
+    {
+      "step_caption": "Draw 10 units of insulin from the vial into the syringe.",
+      "step_caption_start": "05:10",
+      "step_caption_end": "05:19"
+    },
+    {
+      "step_caption": "Clean the injection area with an alcohol swab and let it air dry.",
+      "step_caption_start": "05:19",
+      "step_caption_end": "05:29"
+    },
+    {
+      "step_caption": "Inject the needle at a 45-degree angle, push the plunger, hold for 10 seconds, and pull it out.",
+      "step_caption_start": "05:29",
+      "step_caption_end": "05:48"
+    },
+    {
+      "step_caption": "Dispose of the used syringe in a sharps container.",
+      "step_caption_start": "05:48",
+      "step_caption_end": "06:00"
+    }
+  ],
+  "video_length": 557
+}

@@ -1,0 +1,47 @@
+{
+  "sample_id": 1357,
+  "question": "How can you tell if you have an impingement problem?",
+  "video_id": "dvcEKpJB4EA",
+  "segment_start": "01:37",
+  "segment_end": "02:44",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Raise the arm straight forward to shoulder height with the thumb pointing up.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Move the raised arm out about 30 degrees to the side.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Rotate the arm so the thumb points down (empty can test) and note any shoulder pain.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Push down on the test arm with the other hand while resisting with the test arm.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Raise the painful arm forward to shoulder height with the elbow bent to 90 degrees (Hawkins-Kennedy position).",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Grab the elbow of the raised arm with the opposite hand to support it.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Push down on the back of the raised hand with the other elbow to internally rotate the shoulder and note whether this reproduces your pain.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:44"
+    }
+  ],
+  "video_length": 535
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 8012,
+  "video_id": "vPsA7SyuKZo",
+  "question": "how to go up and down stairs with crutches?",
+  "segment_start": "05:13",
+  "segment_end": "05:56",
+  "steps_list": [
+    {
+      "step_caption": "Descend the stairs carefully, ensuring your crutches go first.",
+      "step_caption_start": "05:13",
+      "step_caption_end": "05:23"
+    },
+    {
+      "step_caption": "Hand your crutches to an adult to carry before navigating the stairs on your bum.",
+      "step_caption_start": "05:23",
+      "step_caption_end": "05:31"
+    },
+    {
+      "step_caption": "Lower yourself safely to the highest step you can comfortably sit on.",
+      "step_caption_start": "05:31",
+      "step_caption_end": "05:36"
+    },
+    {
+      "step_caption": "Scoot up the stairs using your hands and good leg while an adult supports your injured leg.",
+      "step_caption_start": "05:36",
+      "step_caption_end": "05:49"
+    },
+    {
+      "step_caption": "Stand up safely at the top of the stairs using a small bench and your crutches.",
+      "step_caption_start": "05:49",
+      "step_caption_end": "05:56"
+    }
+  ],
+  "video_length": 412
+}

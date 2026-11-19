@@ -1,0 +1,30 @@
+{
+  "sample_id": 64729,
+  "video_id": "JIrJGjxh2VY",
+  "question": "how to properly fit axillary crutches?",
+  "segment_start": "00:21",
+  "segment_end": "01:18",
+  "steps_list": [
+    {
+      "step_caption": "Place an axillary crutch on one or both sides of the body.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Rest the cushion up against the axilla.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Adjust the cushion so that it rests on the axilla.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Avoid leaning into the crutches to prevent hurting your armpit.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:18"
+    }
+  ],
+  "video_length": 903
+}

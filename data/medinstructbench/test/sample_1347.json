@@ -1,0 +1,27 @@
+{
+  "sample_id": 1347,
+  "question": "How to perform a patellar stretch to relieve a painful or sore knee?",
+  "video_id": "U8HsGT8I0ls",
+  "segment_start": "07:46",
+  "segment_end": "09:12",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit with your leg straightened out and your heel resting on a chair, and place your fingers on the kneecap.",
+      "step_caption_start": "07:46",
+      "step_caption_end": "08:13"
+    },
+    {
+      "step_caption": "Completely relax your quadriceps so the kneecap can move freely.",
+      "step_caption_start": "08:13",
+      "step_caption_end": "08:35"
+    },
+    {
+      "step_caption": "Glide the kneecap up and down, side to side, and diagonally, applying pressure on and off and avoiding any direction that keeps increasing pain.",
+      "step_caption_start": "08:35",
+      "step_caption_end": "09:12"
+    }
+  ],
+  "video_length": 734
+}

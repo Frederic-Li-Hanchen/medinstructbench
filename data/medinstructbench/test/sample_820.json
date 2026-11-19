@@ -1,0 +1,22 @@
+{
+  "sample_id": 820,
+  "question": "How to strengthen the tennis elbow muscles with a resistive band?",
+  "video_id": "NExFfXSe2Mc",
+  "segment_start": "10:04",
+  "segment_end": "10:40",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Hold the resistance band anchored under your foot with your forearm resting on your thigh.",
+      "step_caption_start": "10:04",
+      "step_caption_end": "10:10"
+    },
+    {
+      "step_caption": "Lift the wrist up with the other hand and lower it slowly.",
+      "step_caption_start": "10:10",
+      "step_caption_end": "10:40"
+    }
+  ],
+  "video_length": 658
+}

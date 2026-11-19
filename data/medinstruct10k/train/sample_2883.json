@@ -1,0 +1,35 @@
+{
+  "sample_id": 2883,
+  "video_id": "upEgTfrtYGg",
+  "question": "how to wrap the leg to stop blood flow?",
+  "segment_start": "00:47",
+  "segment_end": "01:26",
+  "steps_list": [
+    {
+      "step_caption": "Run the strap through the loop.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Pull the strap down tightly.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Wrap the strap circumferentially around the leg.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Secure the end of the strap into the cleat.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Check the pulse oximeter to verify that blood flow has stopped.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:26"
+    }
+  ],
+  "video_length": 115
+}

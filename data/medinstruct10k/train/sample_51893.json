@@ -1,0 +1,30 @@
+{
+  "sample_id": 51893,
+  "video_id": "7jTKOdqpLGU",
+  "question": "how to fit a belted incontinence pad on a patient?",
+  "segment_start": "12:46",
+  "segment_end": "13:59",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the belt around the patient's waist and fasten it.",
+      "step_caption_start": "12:46",
+      "step_caption_end": "13:22"
+    },
+    {
+      "step_caption": "Pull the product down and between the patient's legs.",
+      "step_caption_start": "13:22",
+      "step_caption_end": "13:29"
+    },
+    {
+      "step_caption": "Pull the front part of the pad up and attach it to the belt.",
+      "step_caption_start": "13:29",
+      "step_caption_end": "13:40"
+    },
+    {
+      "step_caption": "Unfasten the front part of the pad for toileting and reapply it afterwards.",
+      "step_caption_start": "13:40",
+      "step_caption_end": "13:59"
+    }
+  ],
+  "video_length": 976
+}

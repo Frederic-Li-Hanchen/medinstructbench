@@ -1,0 +1,25 @@
+{
+  "sample_id": 5733,
+  "video_id": "iAcWfwEX51Y",
+  "question": "how to prepare food with an arm in a sling",
+  "segment_start": "01:33",
+  "segment_end": "02:32",
+  "steps_list": [
+    {
+      "step_caption": "Pour the dressing over the salad.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Stir the salad using your uninjured hand.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Add toasted walnuts to the top of the salad.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:32"
+    }
+  ],
+  "video_length": 156
+}

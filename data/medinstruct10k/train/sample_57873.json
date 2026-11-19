@@ -1,0 +1,25 @@
+{
+  "sample_id": 57873,
+  "video_id": "0OaDMnhACO0",
+  "question": "how to make orange and peppermint tea for bronchitis?",
+  "segment_start": "00:50",
+  "segment_end": "01:42",
+  "steps_list": [
+    {
+      "step_caption": "Boil water in a pan.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Add the peel of two oranges to the boiling water.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Add some dried peppermint to the pan.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:42"
+    }
+  ],
+  "video_length": 242
+}

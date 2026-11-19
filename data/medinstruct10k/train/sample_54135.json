@@ -1,0 +1,30 @@
+{
+  "sample_id": 54135,
+  "video_id": "kWNF_G_6mkI",
+  "question": "how to do sinus rinse?",
+  "segment_start": "00:48",
+  "segment_end": "03:07",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the nasal sinus rinse product.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Pour the water into one side of the nostril.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Pour the water into the other side of the nostril.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Wipe and blow the nose.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "03:07"
+    }
+  ],
+  "video_length": 202
+}

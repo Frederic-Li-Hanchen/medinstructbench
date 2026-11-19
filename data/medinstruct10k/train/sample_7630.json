@@ -1,0 +1,30 @@
+{
+  "sample_id": 7630,
+  "video_id": "YXbsujadP8Y",
+  "question": "how to clean and bandage a minor wound",
+  "segment_start": "06:05",
+  "segment_end": "08:09",
+  "steps_list": [
+    {
+      "step_caption": "Clean the wound with an antiseptic wipe.",
+      "step_caption_start": "06:05",
+      "step_caption_end": "06:09"
+    },
+    {
+      "step_caption": "Clean a larger area around the wound with a new wipe.",
+      "step_caption_start": "06:09",
+      "step_caption_end": "06:27"
+    },
+    {
+      "step_caption": "Apply antibiotic ointment to a dressing and place it on the wound.",
+      "step_caption_start": "06:27",
+      "step_caption_end": "07:17"
+    },
+    {
+      "step_caption": "Wrap a roller gauze around the arm to secure the dressing.",
+      "step_caption_start": "07:17",
+      "step_caption_end": "08:09"
+    }
+  ],
+  "video_length": 542
+}

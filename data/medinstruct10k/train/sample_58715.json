@@ -1,0 +1,40 @@
+{
+  "sample_id": 58715,
+  "video_id": "FlNXMZ_cUGM",
+  "question": "how to measure lumbar spine range of motion using dual inclinometers",
+  "segment_start": "02:35",
+  "segment_end": "03:40",
+  "steps_list": [
+    {
+      "step_caption": "Instruct the patient to bend forward as far as possible to measure lumbar flexion.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Read the measurements on the top and bottom inclinometers at maximum flexion.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Subtract the bottom inclinometer value from the top value to calculate the degrees of lumbar flexion.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Have the patient place their hands on their hips in preparation for lumbar extension.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Zero the inclinometers while the patient is standing in a neutral upright position.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Instruct the patient to lean backwards into extension, read the inclinometers, and calculate the difference.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:40"
+    }
+  ],
+  "video_length": 228
+}

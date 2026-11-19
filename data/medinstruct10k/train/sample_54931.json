@@ -1,0 +1,35 @@
+{
+  "sample_id": 54931,
+  "video_id": "GgATdgUStg0",
+  "question": "how to use an autoclave?",
+  "segment_start": "00:12",
+  "segment_end": "01:46",
+  "steps_list": [
+    {
+      "step_caption": "Shut the autoclave door and turn on the switch.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:21"
+    },
+    {
+      "step_caption": "Choose the 'unwrapped cycle' option.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Push the start button.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Wait for two to three minutes.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Autoclave will start the heating process.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:46"
+    }
+  ],
+  "video_length": 104
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 8383,
+  "video_id": "IwksOkveQuE",
+  "question": "how to take a contact lens out of the case?",
+  "segment_start": "00:19",
+  "segment_end": "01:26",
+  "steps_list": [
+    {
+      "step_caption": "Remove the contact lens from the case using your fingers.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Wipe your wet fingers with a tissue and note the tissue particles that can transfer to the contact lens and your eye.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:26"
+    }
+  ],
+  "video_length": 293
+}

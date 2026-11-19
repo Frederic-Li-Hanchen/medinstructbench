@@ -1,0 +1,27 @@
+{
+  "sample_id": 988,
+  "question": "How to relieve sacroiliac joint pain while lying on your bed?",
+  "video_id": "iUVY4CpI7vI",
+  "segment_start": "06:37",
+  "segment_end": "07:28",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back close to the side of the bed.",
+      "step_caption_start": "06:37",
+      "step_caption_end": "06:49"
+    },
+    {
+      "step_caption": "Gently let the painful-side leg hang down off the side of the bed to stretch.",
+      "step_caption_start": "06:49",
+      "step_caption_end": "07:09"
+    },
+    {
+      "step_caption": "Hug the opposite knee to your chest while the painful leg hangs down.",
+      "step_caption_start": "07:09",
+      "step_caption_end": "07:28"
+    }
+  ],
+  "video_length": 701
+}

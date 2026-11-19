@@ -1,0 +1,25 @@
+{
+  "sample_id": 16207,
+  "video_id": "tO9pchcD_Sw",
+  "question": "how to treat skin inflammation using a milk compress",
+  "segment_start": "00:36",
+  "segment_end": "01:05",
+  "steps_list": [
+    {
+      "step_caption": "Mix milk with ice water.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Dip a compress into the mixture.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Apply the compress to the inflamed skin.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:05"
+    }
+  ],
+  "video_length": 128
+}

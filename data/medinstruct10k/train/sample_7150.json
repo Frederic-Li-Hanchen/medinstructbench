@@ -1,0 +1,50 @@
+{
+  "sample_id": 7150,
+  "video_id": "rqBiByEbMHc",
+  "question": "how to use a compressor nebulizer?",
+  "segment_start": "01:14",
+  "segment_end": "03:08",
+  "steps_list": [
+    {
+      "step_caption": "Place the compressor nebulizer on a flat stable surface.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Plug the power cord into an appropriate electrical wall outlet.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Add the prescribed medication to the nebulizer cup.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Add the T-connector and mouthpiece.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Connect the reservoir tube and air inlet connector.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Attach the nebulizer cup to the compressor.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Turn on the compressor power switch to the I position.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Turn the unit off to interrupt the treatment.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:08"
+    }
+  ],
+  "video_length": 408
+}

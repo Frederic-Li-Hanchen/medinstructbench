@@ -1,0 +1,25 @@
+{
+  "sample_id": 24384,
+  "video_id": "dcTvagIYcuA",
+  "question": "how to inject lidocaine into the tunneling tract?",
+  "segment_start": "06:07",
+  "segment_end": "06:40",
+  "steps_list": [
+    {
+      "step_caption": "Make a wheel and flare around the marked area",
+      "step_caption_start": "06:07",
+      "step_caption_end": "06:19"
+    },
+    {
+      "step_caption": "Inject a generous amount of lidocaine into the adjacent marked area",
+      "step_caption_start": "06:19",
+      "step_caption_end": "06:27"
+    },
+    {
+      "step_caption": "Use a longer needle to inject the tunneling tract",
+      "step_caption_start": "06:27",
+      "step_caption_end": "06:40"
+    }
+  ],
+  "video_length": 889
+}

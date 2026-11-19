@@ -1,0 +1,30 @@
+{
+  "sample_id": 21873,
+  "video_id": "o_AgLYBvYx8",
+  "question": "how to perform a subcutaneous injection in the abdomen?",
+  "segment_start": "00:47",
+  "segment_end": "01:39",
+  "steps_list": [
+    {
+      "step_caption": "Check the dosage in the syringe.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Wipe the injection site with an alcohol pad.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Uncap the syringe and position the needle with the bevel facing up.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Pinch the skin at the injection site.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:39"
+    }
+  ],
+  "video_length": 145
+}

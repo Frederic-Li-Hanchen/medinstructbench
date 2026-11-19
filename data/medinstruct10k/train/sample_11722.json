@@ -1,0 +1,30 @@
+{
+  "sample_id": 11722,
+  "video_id": "fANSZJlBRk8",
+  "question": "how to use foam ear plugs?",
+  "segment_start": "01:21",
+  "segment_end": "03:02",
+  "steps_list": [
+    {
+      "step_caption": "Roll the earplug between your thumb and forefinger to compress it.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Lift the top of your ear and gently insert the earplug.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Hold your finger against the earplug to keep it in place while it expands.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Grab the earplug and pull it out to remove it from your ear.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "03:02"
+    }
+  ],
+  "video_length": 348
+}

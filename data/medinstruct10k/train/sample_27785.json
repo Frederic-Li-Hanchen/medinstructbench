@@ -1,0 +1,25 @@
+{
+  "sample_id": 27785,
+  "video_id": "AYfgM374lBY",
+  "question": "how to perform chest compressions with an aed?",
+  "segment_start": "02:30",
+  "segment_end": "03:01",
+  "steps_list": [
+    {
+      "step_caption": "Exchange roles with the initial compressor to allow them to take a break.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Maintain continuous chest compressions at a depth of at least two inches and a rate of 100 compressions per minute.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Retrieve the AED and prepare the patient's chest for pad placement.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:01"
+    }
+  ],
+  "video_length": 375
+}

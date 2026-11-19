@@ -1,0 +1,35 @@
+{
+  "sample_id": 8381,
+  "video_id": "pMDFkrK0KRc",
+  "question": "how to put a contact lens on your eye?",
+  "segment_start": "01:03",
+  "segment_end": "02:21",
+  "steps_list": [
+    {
+      "step_caption": "Dip your finger into the solution and grab the contact lens.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Pinch the contact lens and flip it around so that it is shaped like a bowl.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Open your eyelids with your other hand and insert the lens onto your eye.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Let go of your eyelid and allow the contact lens to center itself.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Grab and flip the other contact lens to prepare it for your other eye.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:21"
+    }
+  ],
+  "video_length": 185
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 58082,
+  "video_id": "evD9cklswwc",
+  "question": "how to prepare the sterile field?",
+  "segment_start": "02:42",
+  "segment_end": "04:21",
+  "steps_list": [
+    {
+      "step_caption": "Open the dressing pack onto the working surface, using the corners only to prevent contamination.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Remove the apron from the dressing pack and put it on.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:26"
+    },
+    {
+      "step_caption": "Arrange the equipment on the sterile field using a non-touch technique with the waste bag, then position the waste bag nearby.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "04:05"
+    },
+    {
+      "step_caption": "Prepare for wound cleansing by opening the cleansing materials.",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:21"
+    }
+  ],
+  "video_length": 625
+}

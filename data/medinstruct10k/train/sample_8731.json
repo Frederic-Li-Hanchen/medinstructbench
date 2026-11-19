@@ -1,0 +1,40 @@
+{
+  "sample_id": 8731,
+  "video_id": "oz8E2CK77uY",
+  "question": "how to put in a contact lens?",
+  "segment_start": "03:42",
+  "segment_end": "05:09",
+  "steps_list": [
+    {
+      "step_caption": "Place the contact lens directly onto the iris of the eye.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "03:52"
+    },
+    {
+      "step_caption": "Dab away any excess liquid from around the eye using a paper towel.",
+      "step_caption_start": "03:52",
+      "step_caption_end": "04:10"
+    },
+    {
+      "step_caption": "Place the second contact lens into the palm of the hand and rinse it with contact solution.",
+      "step_caption_start": "04:10",
+      "step_caption_end": "04:18"
+    },
+    {
+      "step_caption": "Place the rinsed contact lens onto the tip of the index finger.",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:23"
+    },
+    {
+      "step_caption": "Hold the eyelids open and gently insert the contact lens into the other eye.",
+      "step_caption_start": "04:23",
+      "step_caption_end": "04:31"
+    },
+    {
+      "step_caption": "Adjust the contact lens on the eye until it sits comfortably and avoid blinking until it is secure.",
+      "step_caption_start": "04:31",
+      "step_caption_end": "05:09"
+    }
+  ],
+  "video_length": 328
+}

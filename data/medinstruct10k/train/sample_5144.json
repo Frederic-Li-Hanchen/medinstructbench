@@ -1,0 +1,35 @@
+{
+  "sample_id": 5144,
+  "video_id": "U25kRylCg04",
+  "question": "how to secure a gauze sponge with a triangular bandage?",
+  "segment_start": "04:32",
+  "segment_end": "05:40",
+  "steps_list": [
+    {
+      "step_caption": "Unfold the triangular bandage into a cravat.",
+      "step_caption_start": "04:32",
+      "step_caption_end": "04:38"
+    },
+    {
+      "step_caption": "Place the cravat over the gauze sponge.",
+      "step_caption_start": "04:38",
+      "step_caption_end": "04:47"
+    },
+    {
+      "step_caption": "Wrap the cravat around the arm.",
+      "step_caption_start": "04:47",
+      "step_caption_end": "05:01"
+    },
+    {
+      "step_caption": "Tie off the ends of the bandage.",
+      "step_caption_start": "05:01",
+      "step_caption_end": "05:23"
+    },
+    {
+      "step_caption": "Check for circulation distal to the bandage.",
+      "step_caption_start": "05:23",
+      "step_caption_end": "05:40"
+    }
+  ],
+  "video_length": 1069
+}

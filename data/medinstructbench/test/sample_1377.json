@@ -1,0 +1,32 @@
+{
+  "sample_id": 1377,
+  "question": "How to stretch the calf leg muscle to treat Osgood Schlatter's disease?",
+  "video_id": "AcTLP5Fsz7A",
+  "segment_start": "02:59",
+  "segment_end": "03:30",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Stand with the foot on the incline board placed against a wall, holding on to the wall or table for support.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Lean forward with the foot on the incline to stretch the calf, holding for 30 seconds and repeating several times.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:27"
+    },
+    {
+      "step_caption": "Step off the board between repetitions.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Switch legs each time.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:30"
+    }
+  ],
+  "video_length": 608
+}

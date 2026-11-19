@@ -1,0 +1,35 @@
+{
+  "sample_id": 63791,
+  "video_id": "vX-VZT-Px8g",
+  "question": "how to replace a Mickey button (gastrostomy tube) for an infant",
+  "segment_start": "04:04",
+  "segment_end": "06:30",
+  "steps_list": [
+    {
+      "step_caption": "Empty the old water from the balloon.",
+      "step_caption_start": "04:04",
+      "step_caption_end": "04:55"
+    },
+    {
+      "step_caption": "Fill a syringe with water for the new balloon.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "05:19"
+    },
+    {
+      "step_caption": "Apply a small amount of lubricant to the new Mickey button.",
+      "step_caption_start": "05:19",
+      "step_caption_end": "05:40"
+    },
+    {
+      "step_caption": "Replace the old Mickey button with the new one.",
+      "step_caption_start": "05:40",
+      "step_caption_end": "05:52"
+    },
+    {
+      "step_caption": "Fill the new balloon with water.",
+      "step_caption_start": "05:52",
+      "step_caption_end": "06:30"
+    }
+  ],
+  "video_length": 493
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 65959,
+  "video_id": "lcU_AqHzp_4",
+  "question": "how to apply a tourniquet correctly?",
+  "segment_start": "02:21",
+  "segment_end": "03:41",
+  "steps_list": [
+    {
+      "step_caption": "Place the tail of the tourniquet to the outer side of the body.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Place the tourniquet above the wound and pull out the slack.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Turn the windlass until the bleeding stops.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:26"
+    },
+    {
+      "step_caption": "Lock the windlass in the locking triangle.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:41"
+    }
+  ],
+  "video_length": 223
+}

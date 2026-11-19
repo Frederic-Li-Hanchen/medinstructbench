@@ -1,0 +1,37 @@
+{
+  "sample_id": 2112,
+  "question": "How to do treat pill swallowing difficulty using the lean forward method?",
+  "video_id": "JThiKkplH9k",
+  "segment_start": "01:46",
+  "segment_end": "02:09",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Start with your chin up and your shoulders back.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Place the pill in your mouth.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Take a medium-sized sip of water.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Tilt your head forward, touching your chin to your chest.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Swallow the pill and water while keeping your head bent forward.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:09"
+    }
+  ],
+  "video_length": 176
+}

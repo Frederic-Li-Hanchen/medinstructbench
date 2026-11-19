@@ -1,0 +1,25 @@
+{
+  "sample_id": 56214,
+  "video_id": "vGQAh32rU5c",
+  "question": "how to apply a vacuum splint?",
+  "segment_start": "09:06",
+  "segment_end": "09:36",
+  "steps_list": [
+    {
+      "step_caption": "Place the patient on the vacuum splint.",
+      "step_caption_start": "09:06",
+      "step_caption_end": "09:11"
+    },
+    {
+      "step_caption": "Mold the splint around the patient's head and shoulders.",
+      "step_caption_start": "09:11",
+      "step_caption_end": "09:20"
+    },
+    {
+      "step_caption": "Evacuate the splint and secure the patient to the backboard.",
+      "step_caption_start": "09:20",
+      "step_caption_end": "09:36"
+    }
+  ],
+  "video_length": 586
+}

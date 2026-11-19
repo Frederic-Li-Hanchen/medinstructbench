@@ -1,0 +1,20 @@
+{
+  "sample_id": 12010,
+  "video_id": "GDuhatOr3go",
+  "question": "how to use a pacing device on a patient?",
+  "segment_start": "02:21",
+  "segment_end": "02:36",
+  "steps_list": [
+    {
+      "step_caption": "Take the device off sync mode and switch to pacer mode.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Press the pacer rate button to set the pacing rate.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:36"
+    }
+  ],
+  "video_length": 250
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 3051,
+  "question": "How to apply wipes to pull the dry skin from the back?",
+  "video_id": "5GO18A5-ZtQ",
+  "segment_start": "03:30",
+  "segment_end": "03:42",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Use one wipe to clean the back, starting at the base of the neck and ending at the waistline.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Wipe the buttocks.",
+      "step_caption_start": "03:37",
+      "step_caption_end": "03:42"
+    }
+  ],
+  "video_length": 572
+}

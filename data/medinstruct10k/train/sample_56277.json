@@ -1,0 +1,25 @@
+{
+  "sample_id": 56277,
+  "video_id": "B76oGAFKb28",
+  "question": "how to begin a clinical examination of the knee by gaining consent and observing gait?",
+  "segment_start": "00:24",
+  "segment_end": "00:36",
+  "steps_list": [
+    {
+      "step_caption": "Ask the patient if they have any pain in their knees before beginning.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Ask the patient to stand up and walk to obtain consent for the next part of the exam.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Observe the patient's gait as they walk across the room.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:36"
+    }
+  ],
+  "video_length": 326
+}

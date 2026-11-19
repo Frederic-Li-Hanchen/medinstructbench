@@ -1,0 +1,30 @@
+{
+  "sample_id": 21851,
+  "video_id": "P5h6g5x9iW8",
+  "question": "how to draw a single dose of insulin from a vial into a syringe?",
+  "segment_start": "07:26",
+  "segment_end": "07:53",
+  "steps_list": [
+    {
+      "step_caption": "Pull the plunger down to draw an excess amount of insulin into the syringe.",
+      "step_caption_start": "07:26",
+      "step_caption_end": "07:33"
+    },
+    {
+      "step_caption": "Hold the syringe steady to allow air bubbles to rise to the top.",
+      "step_caption_start": "07:33",
+      "step_caption_end": "07:36"
+    },
+    {
+      "step_caption": "Push the plunger up to adjust the insulin to the exact dose.",
+      "step_caption_start": "07:36",
+      "step_caption_end": "07:39"
+    },
+    {
+      "step_caption": "Remove the syringe from the vial and set the vial down.",
+      "step_caption_start": "07:39",
+      "step_caption_end": "07:53"
+    }
+  ],
+  "video_length": 538
+}

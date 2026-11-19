@@ -1,0 +1,25 @@
+{
+  "sample_id": 15825,
+  "video_id": "jFBD1wZvXIc",
+  "question": "how to do an internal and external rotation of the femur?",
+  "segment_start": "00:26",
+  "segment_end": "00:47",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient in a short sitting posture on the edge of the table.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Place a rolled towel underneath the patient's distal femur.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Stand in front of the patient to provide instructions.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:47"
+    }
+  ],
+  "video_length": 147
+}

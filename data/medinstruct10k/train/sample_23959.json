@@ -1,0 +1,25 @@
+{
+  "sample_id": 23959,
+  "video_id": "49L5RI5Owbc",
+  "question": "how to use an adrenaline auto-injector",
+  "segment_start": "03:28",
+  "segment_end": "03:48",
+  "steps_list": [
+    {
+      "step_caption": "Hold the auto-injector in a fist, leaving a gap.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:32"
+    },
+    {
+      "step_caption": "Take the safety catch off.",
+      "step_caption_start": "03:32",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Swing the auto-injector to administer the dose, hold it in place for 10 seconds, and then remove it.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:48"
+    }
+  ],
+  "video_length": 375
+}

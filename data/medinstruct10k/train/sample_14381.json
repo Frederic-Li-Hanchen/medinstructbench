@@ -1,0 +1,25 @@
+{
+  "sample_id": 14381,
+  "video_id": "cCEtTjlR-GM",
+  "question": "how to perform mouth-to-mouth resuscitation using a pillow for airway positioning?",
+  "segment_start": "09:14",
+  "segment_end": "09:51",
+  "steps_list": [
+    {
+      "step_caption": "Place a pillow under the patient's shoulder to tilt the head back and lift the chin.",
+      "step_caption_start": "09:14",
+      "step_caption_end": "09:22"
+    },
+    {
+      "step_caption": "Put a piece of paper or a handkerchief over the patient's mouth.",
+      "step_caption_start": "09:22",
+      "step_caption_end": "09:29"
+    },
+    {
+      "step_caption": "Close the patient's nostrils, take a deep breath, and blow air into their mouth.",
+      "step_caption_start": "09:29",
+      "step_caption_end": "09:51"
+    }
+  ],
+  "video_length": 769
+}

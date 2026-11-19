@@ -1,0 +1,25 @@
+{
+  "sample_id": 27786,
+  "video_id": "AYfgM374lBY",
+  "question": "how to use an automated external defibrillator?",
+  "segment_start": "05:09",
+  "segment_end": "05:24",
+  "steps_list": [
+    {
+      "step_caption": "Make sure the scene is safe to use the AED.",
+      "step_caption_start": "05:09",
+      "step_caption_end": "05:11"
+    },
+    {
+      "step_caption": "Attach the pad firmly to the person's chest.",
+      "step_caption_start": "05:11",
+      "step_caption_end": "05:15"
+    },
+    {
+      "step_caption": "Attach the second pad to the person's chest.",
+      "step_caption_start": "05:15",
+      "step_caption_end": "05:24"
+    }
+  ],
+  "video_length": 375
+}

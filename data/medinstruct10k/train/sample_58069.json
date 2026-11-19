@@ -1,0 +1,25 @@
+{
+  "sample_id": 58069,
+  "video_id": "toStEtTx5zo",
+  "question": "how to perform cpr on a child?",
+  "segment_start": "01:49",
+  "segment_end": "02:56",
+  "steps_list": [
+    {
+      "step_caption": "Check the child for moving, coughing, or signs of life.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions on the child's chest.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Give two breaths and repeat the cycle of 30 compressions and 2 breaths.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:56"
+    }
+  ],
+  "video_length": 297
+}

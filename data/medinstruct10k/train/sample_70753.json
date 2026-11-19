@@ -1,0 +1,25 @@
+{
+  "sample_id": 70753,
+  "video_id": "OvhPCNhodmI",
+  "question": "how to align the foot with kinesiotape?",
+  "segment_start": "02:04",
+  "segment_end": "03:42",
+  "steps_list": [
+    {
+      "step_caption": "Find a neutral foot position.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Attach kinesio tape to the outer foot.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Stretch the kinesio tape under the heel and trim the excess.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:42"
+    }
+  ],
+  "video_length": 418
+}

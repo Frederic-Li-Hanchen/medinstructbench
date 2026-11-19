@@ -1,0 +1,35 @@
+{
+  "sample_id": 60466,
+  "video_id": "zMGyIT9X_vM",
+  "question": "how to pull the upper eyelid by the eyelashes to induce tearing and flush an irritant from the eye",
+  "segment_start": "00:11",
+  "segment_end": "00:33",
+  "steps_list": [
+    {
+      "step_caption": "Grab the upper eyelid by the eyelashes.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:20"
+    },
+    {
+      "step_caption": "Pull the upper eyelid out slightly.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Pull the upper eyelid down over the bottom eyelashes.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Let go of the upper eyelid to induce tearing.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Tilt your head to the side to allow tears to drain.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:33"
+    }
+  ],
+  "video_length": 65
+}

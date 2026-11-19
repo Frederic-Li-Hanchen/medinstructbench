@@ -1,0 +1,35 @@
+{
+  "sample_id": 24022,
+  "video_id": "cuqfKMH62tM",
+  "question": "how to reconstitute powdered medication with saline solution using a syringe?",
+  "segment_start": "00:34",
+  "segment_end": "01:53",
+  "steps_list": [
+    {
+      "step_caption": "Uncap the needle.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Draw the saline solution into the syringe.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Add the saline solution to the powdered medication.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Shake the vial to mix the solution.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Change the needle.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:53"
+    }
+  ],
+  "video_length": 178
+}

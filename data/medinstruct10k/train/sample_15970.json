@@ -1,0 +1,35 @@
+{
+  "sample_id": 15970,
+  "video_id": "3w1XiJWQVx4",
+  "question": "how to test the range of motion of the knee while lying down?",
+  "segment_start": "05:46",
+  "segment_end": "06:57",
+  "steps_list": [
+    {
+      "step_caption": "Instruct the patient to lie on their back.",
+      "step_caption_start": "05:46",
+      "step_caption_end": "05:59"
+    },
+    {
+      "step_caption": "Place a towel under the patient's foot to check knee extension.",
+      "step_caption_start": "05:59",
+      "step_caption_end": "06:08"
+    },
+    {
+      "step_caption": "Ask the patient to bring their heel toward their bottom to test active flexion.",
+      "step_caption_start": "06:08",
+      "step_caption_end": "06:18"
+    },
+    {
+      "step_caption": "Have the patient repeat the motion and apply pressure to test passive flexion.",
+      "step_caption_start": "06:18",
+      "step_caption_end": "06:29"
+    },
+    {
+      "step_caption": "Measure the knee flexion angle with a goniometer.",
+      "step_caption_start": "06:29",
+      "step_caption_end": "06:57"
+    }
+  ],
+  "video_length": 417
+}

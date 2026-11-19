@@ -1,0 +1,40 @@
+{
+  "sample_id": 19014,
+  "video_id": "HdBD268zoY0",
+  "question": "how to tape the knee to treat patellofemoral pain?",
+  "segment_start": "00:20",
+  "segment_end": "01:21",
+  "steps_list": [
+    {
+      "step_caption": "Flex the patient's knee to place the tissue on a stretch.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Anchor the unsplit base of the tape at the tibial tuberosity with no stretch.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Peel the paper backing off both split tails of the tape.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Apply the first tape tail around one side of the patella with no stretch.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Apply the second tape tail around the opposite side of the patella and cross it over the top.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Tear the paper backing on the second piece of tape to prepare its anchor.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:21"
+    }
+  ],
+  "video_length": 151
+}

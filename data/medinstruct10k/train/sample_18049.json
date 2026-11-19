@@ -1,0 +1,35 @@
+{
+  "sample_id": 18049,
+  "video_id": "kyBpDjlLxVg",
+  "question": "how to assemble a vaginal pack?",
+  "segment_start": "03:16",
+  "segment_end": "06:50",
+  "steps_list": [
+    {
+      "step_caption": "Check that the speculum is open and loose.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:27"
+    },
+    {
+      "step_caption": "Arrange the tools in an orderly fashion on the wrappers.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "04:13"
+    },
+    {
+      "step_caption": "Place a steam indicator strip inside the assembled tools.",
+      "step_caption_start": "04:13",
+      "step_caption_end": "04:28"
+    },
+    {
+      "step_caption": "Wrap the tools with the first layer of paper.",
+      "step_caption_start": "04:28",
+      "step_caption_end": "05:50"
+    },
+    {
+      "step_caption": "Wrap the pack with the second layer of paper.",
+      "step_caption_start": "05:50",
+      "step_caption_end": "06:50"
+    }
+  ],
+  "video_length": 559
+}

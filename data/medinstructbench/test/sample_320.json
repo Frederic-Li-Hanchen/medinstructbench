@@ -1,0 +1,37 @@
+{
+  "sample_id": 320,
+  "question": "How to do exercise without the help of the rolling chair to fix latissimus dorsi?",
+  "video_id": "kB7GsWgWZAI",
+  "segment_start": "04:05",
+  "segment_end": "04:23",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Kneel on the floor and reach both arms forward, placing your hands on the floor.",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:13"
+    },
+    {
+      "step_caption": "Tuck your chin.",
+      "step_caption_start": "04:13",
+      "step_caption_end": "04:14"
+    },
+    {
+      "step_caption": "Sink your torso all the way down toward the floor.",
+      "step_caption_start": "04:14",
+      "step_caption_end": "04:15"
+    },
+    {
+      "step_caption": "Shift your body weight over to one side.",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:18"
+    },
+    {
+      "step_caption": "Crawl your hands over to one side.",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:23"
+    }
+  ],
+  "video_length": 607
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 16095,
+  "video_id": "D5uywZB79HY",
+  "question": "how to perform a goniometer test to diagnose shoulder pain?",
+  "segment_start": "00:56",
+  "segment_end": "01:19",
+  "steps_list": [
+    {
+      "step_caption": "Instruct the patient to sit straight and keep the arms straight.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Position the goniometer on the patient's shoulder.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Move the patient's arm backwards to measure the angle of extension.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:19"
+    }
+  ],
+  "video_length": 463
+}

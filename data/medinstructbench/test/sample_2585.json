@@ -1,0 +1,22 @@
+{
+  "sample_id": 2585,
+  "question": "how can I find my piriformis muscle?",
+  "video_id": "Mx0PPNwfdvE",
+  "segment_start": "01:13",
+  "segment_end": "01:42",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place your palm on the outside of your hip over the greater trochanter, where the piriformis inserts.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Log roll your foot in and out to feel the greater trochanter move under your palm.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:42"
+    }
+  ],
+  "video_length": 849
+}

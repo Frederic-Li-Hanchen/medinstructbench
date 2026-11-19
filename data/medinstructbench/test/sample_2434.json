@@ -1,0 +1,37 @@
+{
+  "sample_id": 2434,
+  "question": "How to do child pose stretch for which helps for shoulder and lower back mobility?",
+  "video_id": "Q8m25MkEr0o",
+  "segment_start": "11:07",
+  "segment_end": "12:44",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Kneel with a towel under your feet, sit back and reach both arms forward into child pose, relaxing your back and breathing for 10-15 seconds.",
+      "step_caption_start": "11:07",
+      "step_caption_end": "11:29"
+    },
+    {
+      "step_caption": "Walk both arms over to the right side and hold to stretch the shoulder and lower back with rotation.",
+      "step_caption_start": "11:29",
+      "step_caption_end": "11:56"
+    },
+    {
+      "step_caption": "Bring the arms back to the center and relax in child pose.",
+      "step_caption_start": "11:56",
+      "step_caption_end": "12:08"
+    },
+    {
+      "step_caption": "Walk both arms over to the left side and hold, breathing in and out.",
+      "step_caption_start": "12:08",
+      "step_caption_end": "12:27"
+    },
+    {
+      "step_caption": "Come up out of the pose and repeat for 3-4 sets, holding 10-15 seconds each.",
+      "step_caption_start": "12:27",
+      "step_caption_end": "12:44"
+    }
+  ],
+  "video_length": 1315
+}

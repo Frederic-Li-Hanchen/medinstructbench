@@ -1,0 +1,35 @@
+{
+  "sample_id": 20169,
+  "video_id": "Ion-i-FtrwU",
+  "question": "how to wrap a strip of bandage around an injured arm?",
+  "segment_start": "04:42",
+  "segment_end": "06:09",
+  "steps_list": [
+    {
+      "step_caption": "Take out a square strip to put onto the wound",
+      "step_caption_start": "04:42",
+      "step_caption_end": "04:48"
+    },
+    {
+      "step_caption": "Stick the strip over the wound and ask someone to hold it",
+      "step_caption_start": "04:48",
+      "step_caption_end": "04:58"
+    },
+    {
+      "step_caption": "Pull out a strip of bandage to wrap the arm",
+      "step_caption_start": "04:58",
+      "step_caption_end": "05:25"
+    },
+    {
+      "step_caption": "Continue wrapping it tight around the elbow and arm",
+      "step_caption_start": "05:25",
+      "step_caption_end": "05:52"
+    },
+    {
+      "step_caption": "Get a piece of tape and cut it to stick onto the wrapped bandage",
+      "step_caption_start": "05:52",
+      "step_caption_end": "06:09"
+    }
+  ],
+  "video_length": 437
+}

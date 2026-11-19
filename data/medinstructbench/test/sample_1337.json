@@ -1,0 +1,22 @@
+{
+  "sample_id": 1337,
+  "question": "What is the ideal position for sleeping with sciatica pain?",
+  "video_id": "w4EUi7XcVmA",
+  "segment_start": "00:34",
+  "segment_end": "00:57",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie flat on your back with your body aligned straight.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Place a small pillow or bolster under your knees to keep them bent.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:57"
+    }
+  ],
+  "video_length": 131
+}

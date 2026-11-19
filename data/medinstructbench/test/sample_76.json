@@ -1,0 +1,42 @@
+{
+  "sample_id": 76,
+  "question": "How to perform mindfulness and distract yourself to reduce pain?",
+  "video_id": "6wurtXEnBYw",
+  "segment_start": "07:27",
+  "segment_end": "08:32",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Focus on the area of the pain and identify what kind of pain it is, such as burning or throbbing.",
+      "step_caption_start": "07:27",
+      "step_caption_end": "07:47"
+    },
+    {
+      "step_caption": "Treat the painful area with kindness, as if nurturing a child in pain.",
+      "step_caption_start": "07:47",
+      "step_caption_end": "07:51"
+    },
+    {
+      "step_caption": "Concentrate all your attention on a part of your body that isn't in pain.",
+      "step_caption_start": "07:51",
+      "step_caption_end": "07:59"
+    },
+    {
+      "step_caption": "Breathe in and out while keeping your thoughts on the non-painful part of your body.",
+      "step_caption_start": "07:59",
+      "step_caption_end": "08:05"
+    },
+    {
+      "step_caption": "Practice outside in the sunshine, focusing on the sun's rays warming your body.",
+      "step_caption_start": "08:05",
+      "step_caption_end": "08:14"
+    },
+    {
+      "step_caption": "Distract yourself from the pain by engaging with external stimuli or activities.",
+      "step_caption_start": "08:14",
+      "step_caption_end": "08:32"
+    }
+  ],
+  "video_length": 624
+}

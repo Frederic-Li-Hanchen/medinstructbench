@@ -1,0 +1,25 @@
+{
+  "sample_id": 66746,
+  "video_id": "hjJLjPWSY_Y",
+  "question": "how to treat burns with egg white?",
+  "segment_start": "00:24",
+  "segment_end": "01:14",
+  "steps_list": [
+    {
+      "step_caption": "Crack an egg, separate the yolk, and place the egg white into a small bowl.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Dab your finger into the egg white and smear it directly onto the burn.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Continue rubbing the egg white over the burn to help alleviate the sting.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "01:14"
+    }
+  ],
+  "video_length": 77
+}

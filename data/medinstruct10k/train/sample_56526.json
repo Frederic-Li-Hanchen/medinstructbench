@@ -1,0 +1,20 @@
+{
+  "sample_id": 56526,
+  "video_id": "SliQWGrBPkE",
+  "question": "how to identify the contents of an ambulance nebulizer kit?",
+  "segment_start": "01:43",
+  "segment_end": "01:54",
+  "steps_list": [
+    {
+      "step_caption": "Show the ziploc bag containing the nebulizer kit.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Take out the regular nebulizer from the bag.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "01:54"
+    }
+  ],
+  "video_length": 248
+}

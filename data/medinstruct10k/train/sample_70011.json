@@ -1,0 +1,20 @@
+{
+  "sample_id": 70011,
+  "video_id": "BGyXV9TSboI",
+  "question": "how to cool the burned area?",
+  "segment_start": "00:37",
+  "segment_end": "01:24",
+  "steps_list": [
+    {
+      "step_caption": "Plunge the burned area into a bowl of clean water for at least 10 minutes.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Alternatively, use a water bottle or pitcher to pour water over the burned area for 10 minutes.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:24"
+    }
+  ],
+  "video_length": 326
+}

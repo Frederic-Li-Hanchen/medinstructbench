@@ -1,0 +1,30 @@
+{
+  "sample_id": 8630,
+  "video_id": "qBMkga6xeq0",
+  "question": "how to clean hard contact lenses?",
+  "segment_start": "00:20",
+  "segment_end": "01:14",
+  "steps_list": [
+    {
+      "step_caption": "Place the contact lens in the palm of the hand.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Put the contact lens cleaning solution.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Rub the contact lens.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Rinse off the contact lens.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:14"
+    }
+  ],
+  "video_length": 103
+}

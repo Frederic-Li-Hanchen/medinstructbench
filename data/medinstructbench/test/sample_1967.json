@@ -1,0 +1,32 @@
+{
+  "sample_id": 1967,
+  "question": "How to prepare and warm the injection needle?",
+  "video_id": "5vq6rPKpUnc",
+  "segment_start": "01:56",
+  "segment_end": "02:21",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Store the Bicillin in the refrigerator.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Remove the Bicillin syringe from the fridge immediately before the injection.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Warm the syringe to room temperature by rolling it between your warm hands.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Let the patient roll the syringe between their own hands to warm it.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:21"
+    }
+  ],
+  "video_length": 536
+}

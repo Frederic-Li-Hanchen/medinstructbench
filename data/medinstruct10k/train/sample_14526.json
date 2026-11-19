@@ -1,0 +1,30 @@
+{
+  "sample_id": 14526,
+  "video_id": "vZvY_pPfLKQ",
+  "question": "how to perform rescue breaths on an infant and ensure the chest rises",
+  "segment_start": "00:38",
+  "segment_end": "01:07",
+  "steps_list": [
+    {
+      "step_caption": "Give the infant a rescue breath and observe whether the chest rises.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Reopen the airway by returning the infant's head to a normal, neutral position and then tilting it back again.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Provide another rescue breath to ensure the chest rises, minimizing interruptions to compressions.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Resume chest compressions immediately if the infant's chest still fails to rise.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:07"
+    }
+  ],
+  "video_length": 187
+}

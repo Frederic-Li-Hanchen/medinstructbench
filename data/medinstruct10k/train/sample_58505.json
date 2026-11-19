@@ -1,0 +1,30 @@
+{
+  "sample_id": 58505,
+  "video_id": "vp3DoSZRmgc",
+  "question": "how to fix the patella femoral joint with fixable tape?",
+  "segment_start": "00:05",
+  "segment_end": "02:37",
+  "steps_list": [
+    {
+      "step_caption": "Have the leg in normal extension and cut two pieces of fixable tape.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Peel the backing off the fixable tape and apply the first piece slightly inferior to the patella, then apply the second piece directly over it.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Apply the leuko tape from the center of the patella down to the MCL with a slight medial tilt.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Apply the second piece of leuko tape from the lateral side to the medial side.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:37"
+    }
+  ],
+  "video_length": 244
+}

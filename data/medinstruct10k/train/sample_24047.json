@@ -1,0 +1,40 @@
+{
+  "sample_id": 24047,
+  "video_id": "QrfYEFsx7jc",
+  "question": "how to reconstitute glucagon for injection?",
+  "segment_start": "01:39",
+  "segment_end": "03:20",
+  "steps_list": [
+    {
+      "step_caption": "Remove the caps from both the powder and liquid vials.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Clean the tops of both vials using an alcohol wipe.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Draw 1 mL of air into the syringe.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Inject the air into the sterile water vial and withdraw the liquid.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Inject the withdrawn sterile water into the glucagon powder vial.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Gently shake the vial to mix the solution until no powder marks are visible.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:20"
+    }
+  ],
+  "video_length": 232
+}

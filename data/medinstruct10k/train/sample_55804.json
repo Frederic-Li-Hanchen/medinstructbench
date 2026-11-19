@@ -1,0 +1,25 @@
+{
+  "sample_id": 55804,
+  "video_id": "8DqPbFRfz4o",
+  "question": "how to apply a lemon compress to the back",
+  "segment_start": "00:48",
+  "segment_end": "01:11",
+  "steps_list": [
+    {
+      "step_caption": "Pour lemon juice into the bowl of water.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Soak the compress cloth in the lemon water mixture.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Apply the lemon compress to the back.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:11"
+    }
+  ],
+  "video_length": 72
+}

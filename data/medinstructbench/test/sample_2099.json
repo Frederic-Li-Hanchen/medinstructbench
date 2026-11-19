@@ -1,0 +1,37 @@
+{
+  "sample_id": 2099,
+  "question": "How to do Child's pose exercise to get rid of muscle knots and pain in your lower back?",
+  "video_id": "-PuVD8OQ2_A",
+  "segment_start": "04:52",
+  "segment_end": "05:53",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Kneel on the table, sit back on your heels, and stretch your hands out in front of you in child's pose to stretch the lower back.",
+      "step_caption_start": "04:52",
+      "step_caption_end": "05:09"
+    },
+    {
+      "step_caption": "Walk your hands over to the right side.",
+      "step_caption_start": "05:09",
+      "step_caption_end": "05:13"
+    },
+    {
+      "step_caption": "Sit your hips down and to the left to increase the stretch on the lower left back.",
+      "step_caption_start": "05:13",
+      "step_caption_end": "05:40"
+    },
+    {
+      "step_caption": "Walk your hands over to the left side to stretch the lower right back, holding about 20 seconds and repeating three times.",
+      "step_caption_start": "05:40",
+      "step_caption_end": "05:50"
+    },
+    {
+      "step_caption": "Roll over onto your back for the next stretch.",
+      "step_caption_start": "05:50",
+      "step_caption_end": "05:53"
+    }
+  ],
+  "video_length": 1062
+}

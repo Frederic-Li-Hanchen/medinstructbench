@@ -1,0 +1,30 @@
+{
+  "sample_id": 21987,
+  "video_id": "yuu9PJ3sJAA",
+  "question": "how to inject insulin into a syringe?",
+  "segment_start": "01:35",
+  "segment_end": "02:57",
+  "steps_list": [
+    {
+      "step_caption": "Sanitize the top of the insulin container.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Draw air into the syringe.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Inject the air into the insulin container.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Draw insulin into the syringe and remove any air bubbles.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:57"
+    }
+  ],
+  "video_length": 498
+}

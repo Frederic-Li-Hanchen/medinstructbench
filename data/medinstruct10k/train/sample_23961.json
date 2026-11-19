@@ -1,0 +1,40 @@
+{
+  "sample_id": 23961,
+  "video_id": "49L5RI5Owbc",
+  "question": "how to inject an epi pen?",
+  "segment_start": "04:39",
+  "segment_end": "06:07",
+  "steps_list": [
+    {
+      "step_caption": "Sit down if experiencing breathing difficulties or lie down with legs elevated if feeling faint.",
+      "step_caption_start": "04:39",
+      "step_caption_end": "05:25"
+    },
+    {
+      "step_caption": "Hold the EpiPen firmly in a fist.",
+      "step_caption_start": "05:25",
+      "step_caption_end": "05:30"
+    },
+    {
+      "step_caption": "Position the EpiPen over the outer aspect of the thigh, leaving a gap.",
+      "step_caption_start": "05:30",
+      "step_caption_end": "05:41"
+    },
+    {
+      "step_caption": "Remove the safety catch and stabilize the patient's leg.",
+      "step_caption_start": "05:41",
+      "step_caption_end": "05:47"
+    },
+    {
+      "step_caption": "Push the EpiPen into the thigh and hold it in place for 10 seconds.",
+      "step_caption_start": "05:47",
+      "step_caption_end": "05:53"
+    },
+    {
+      "step_caption": "Remove the EpiPen from the thigh.",
+      "step_caption_start": "05:53",
+      "step_caption_end": "06:07"
+    }
+  ],
+  "video_length": 375
+}

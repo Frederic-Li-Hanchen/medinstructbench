@@ -1,0 +1,30 @@
+{
+  "sample_id": 43418,
+  "video_id": "SL2eMFka_ag",
+  "question": "how to record and format physical exam findings in an EHR",
+  "segment_start": "12:45",
+  "segment_end": "13:47",
+  "steps_list": [
+    {
+      "step_caption": "Click the green arrows to log normal findings for general categories.",
+      "step_caption_start": "12:45",
+      "step_caption_end": "12:56"
+    },
+    {
+      "step_caption": "Click the notes icon for a specific category to open the detailed entry window.",
+      "step_caption_start": "12:56",
+      "step_caption_end": "13:00"
+    },
+    {
+      "step_caption": "Type custom physical exam findings into the free-text box.",
+      "step_caption_start": "13:00",
+      "step_caption_end": "13:23"
+    },
+    {
+      "step_caption": "Highlight and apply formatting to abnormal findings for emphasis.",
+      "step_caption_start": "13:23",
+      "step_caption_end": "13:47"
+    }
+  ],
+  "video_length": 1870
+}

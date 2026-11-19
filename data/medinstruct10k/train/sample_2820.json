@@ -1,0 +1,40 @@
+{
+  "sample_id": 2820,
+  "video_id": "QbgsMTUWKKs",
+  "question": "how to use a cat torniquet?",
+  "segment_start": "00:25",
+  "segment_end": "01:30",
+  "steps_list": [
+    {
+      "step_caption": "Examine the main loop and velcro section of the tourniquet",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Open the velcro strap",
+      "step_caption_start": "00:51",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Pull the strap to test the tightening mechanism",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Locate the white tab used for recording the application time",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Fold the white tab back and clip it out of the way",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Locate the main arm used to tighten the tourniquet",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:30"
+    }
+  ],
+  "video_length": 342
+}

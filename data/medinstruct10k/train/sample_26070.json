@@ -1,0 +1,25 @@
+{
+  "sample_id": 26070,
+  "video_id": "FsrW5seiYG8",
+  "question": "how to measure the height of the crutches?",
+  "segment_start": "04:06",
+  "segment_end": "05:18",
+  "steps_list": [
+    {
+      "step_caption": "Hold both crutches in one hand and push off the chair with the other hand to stand up.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:47"
+    },
+    {
+      "step_caption": "Transfer one crutch to the other hand and place your arms through the cuffs.",
+      "step_caption_start": "04:47",
+      "step_caption_end": "05:00"
+    },
+    {
+      "step_caption": "Stand straight with arms relaxed by your side to verify that the crutch handle aligns with your ulnar styloid process.",
+      "step_caption_start": "05:00",
+      "step_caption_end": "05:18"
+    }
+  ],
+  "video_length": 488
+}

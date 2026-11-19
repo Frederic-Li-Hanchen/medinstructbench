@@ -1,0 +1,22 @@
+{
+  "sample_id": 1882,
+  "question": "How to treat wound area with cold compress?",
+  "video_id": "B68VFrisbkc",
+  "segment_start": "02:29",
+  "segment_end": "02:49",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Apply direct pressure to the injured area to decrease bleeding under the skin.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Apply a cold compress over a thin barrier on the injured area to control pain and swelling.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:49"
+    }
+  ],
+  "video_length": 194
+}

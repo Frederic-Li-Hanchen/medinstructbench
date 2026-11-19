@@ -1,0 +1,25 @@
+{
+  "sample_id": 56081,
+  "video_id": "fhWoRMGSbwo",
+  "question": "how to use a bag mask to administer oxygen?",
+  "segment_start": "02:52",
+  "segment_end": "03:27",
+  "steps_list": [
+    {
+      "step_caption": "Place your fingers along the bony portion of the jaw and lift the jaw up into the mask.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Use your other hand to squeeze the bag, delivering each breath for one second while watching for chest rise.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:12"
+    },
+    {
+      "step_caption": "In a two-person rescue, have one rescuer hold the mask in place to create a seal and maintain an open airway, while the other rescuer squeezes the bag for one second and observes for chest rise.",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:27"
+    }
+  ],
+  "video_length": 220
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 706,
+  "question": "What to do if the person is unconscious?",
+  "video_id": "CcxEh0gYYeU",
+  "segment_start": "00:44",
+  "segment_end": "00:58",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Tilt the casualty's head backwards and lift the chin to open the airway.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Check for normal breathing by looking, listening and feeling for breath with your cheek near the casualty's mouth.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:58"
+    }
+  ],
+  "video_length": 182
+}

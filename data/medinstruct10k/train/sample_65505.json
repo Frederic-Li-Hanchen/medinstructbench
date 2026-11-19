@@ -1,0 +1,25 @@
+{
+  "sample_id": 65505,
+  "video_id": "0Sl5E00lMks",
+  "question": "how to apply kinesiology tape to the lower leg for posterior compartment support?",
+  "segment_start": "00:44",
+  "segment_end": "02:30",
+  "steps_list": [
+    {
+      "step_caption": "Apply the first piece of tape to the lower leg.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Take the second piece of tape and cut it.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Apply the second piece of tape to the lower leg.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:30"
+    }
+  ],
+  "video_length": 159
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 2180,
+  "question": "How to stabilize the impaled object?",
+  "video_id": "ySsrP5PSDpY",
+  "segment_start": "01:10",
+  "segment_end": "02:04",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the rolls of Kerlix gauze around the impaled pen to support it.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Wrap a roll of gauze around the limb and the supporting rolls to secure them.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Tuck in the loose end of the gauze.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:04"
+    }
+  ],
+  "video_length": 135
+}

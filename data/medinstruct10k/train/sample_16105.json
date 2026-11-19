@@ -1,0 +1,30 @@
+{
+  "sample_id": 16105,
+  "video_id": "FlNXMZ_cUGM",
+  "question": "how to measure lumbar flexion range of motion using inclinometers?",
+  "segment_start": "02:08",
+  "segment_end": "03:00",
+  "steps_list": [
+    {
+      "step_caption": "Place the inclinometers on the T12 and sacral levels.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Zero the inclinometers.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Instruct the patient to bend forward.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Note the readings on the inclinometers and subtract the lower reading from the upper reading to get the total degrees of flexion.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "03:00"
+    }
+  ],
+  "video_length": 228
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 53758,
+  "video_id": "OMqWRlxo1oQ",
+  "question": "how to examine the brain after a stroke?",
+  "segment_start": "00:55",
+  "segment_end": "02:20",
+  "steps_list": [
+    {
+      "step_caption": "Examine the external features of the brain.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Examine the patterns on the surface of the brain.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Examine the blood vessels at the base of the brain.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Make a cut through the brain stem.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:20"
+    }
+  ],
+  "video_length": 427
+}

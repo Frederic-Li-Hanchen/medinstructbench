@@ -1,0 +1,32 @@
+{
+  "sample_id": 2603,
+  "question": "How to perform groin Magnus test to diagnose any groin injury?",
+  "video_id": "qQXgTKiGFFo",
+  "segment_start": "02:52",
+  "segment_end": "04:17",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Strap an ankle weight of about 2.5 to 10 lb onto the ankle of the bottom leg.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Lie on your side, keeping it light and open chain without posting on the hand.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Turn the foot of the weighted bottom leg downward.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Lift the weighted bottom leg for 15 repetitions while watching for compensations.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "04:17"
+    }
+  ],
+  "video_length": 418
+}

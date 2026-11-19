@@ -1,0 +1,30 @@
+{
+  "sample_id": 59550,
+  "video_id": "54BQkN2GGT0",
+  "question": "how to floss between teeth?",
+  "segment_start": "07:12",
+  "segment_end": "08:05",
+  "steps_list": [
+    {
+      "step_caption": "Show the threader floss.",
+      "step_caption_start": "07:12",
+      "step_caption_end": "07:25"
+    },
+    {
+      "step_caption": "Take out the threader floss from its packet.",
+      "step_caption_start": "07:25",
+      "step_caption_end": "07:35"
+    },
+    {
+      "step_caption": "Insert the floss between the brackets and floss the teeth.",
+      "step_caption_start": "07:35",
+      "step_caption_end": "08:00"
+    },
+    {
+      "step_caption": "Show the mouthwash to be used after flossing.",
+      "step_caption_start": "08:00",
+      "step_caption_end": "08:05"
+    }
+  ],
+  "video_length": 548
+}

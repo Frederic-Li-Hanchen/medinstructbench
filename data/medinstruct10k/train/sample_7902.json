@@ -1,0 +1,30 @@
+{
+  "sample_id": 7902,
+  "video_id": "vk9CqjIp3Ks",
+  "question": "how to clean an ear piercing with a sea salt soak",
+  "segment_start": "01:38",
+  "segment_end": "02:23",
+  "steps_list": [
+    {
+      "step_caption": "Pour sea salt into a clean container.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Add warm water to the container and mix the solution.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Soak a cotton ball in the solution.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Wash the outside of the piercing with the soaked cotton ball.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:23"
+    }
+  ],
+  "video_length": 279
+}

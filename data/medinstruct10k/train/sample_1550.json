@@ -1,0 +1,30 @@
+{
+  "sample_id": 1550,
+  "video_id": "b-yEG1CzoqI",
+  "question": "how to insert the Endometrin vaginal suppository?",
+  "segment_start": "00:04",
+  "segment_end": "00:50",
+  "steps_list": [
+    {
+      "step_caption": "Place the tablet in the applicator.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:17"
+    },
+    {
+      "step_caption": "Sprinkle water on the tablet to ease insertion.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:21"
+    },
+    {
+      "step_caption": "Insert the applicator up to your first knuckle.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Press the button to release the tablet and remove the applicator.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:50"
+    }
+  ],
+  "video_length": 51
+}

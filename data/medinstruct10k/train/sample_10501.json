@@ -1,0 +1,25 @@
+{
+  "sample_id": 10501,
+  "video_id": "dh-sgPssMRc",
+  "question": "how to correctly place a foley catheter into a statlock device?",
+  "segment_start": "02:01",
+  "segment_end": "02:29",
+  "steps_list": [
+    {
+      "step_caption": "Fit the Foley catheter correctly into the StatLock device.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Close the StatLock to secure the Foley catheter and verify correct placement.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Review examples of incorrect StatLock placement to avoid errors.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:29"
+    }
+  ],
+  "video_length": 250
+}

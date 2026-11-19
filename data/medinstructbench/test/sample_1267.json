@@ -1,0 +1,37 @@
+{
+  "sample_id": 1267,
+  "question": "How do I properly do bodyweight lunges exercise?",
+  "video_id": "Xu6OUXMgKQQ",
+  "segment_start": "09:54",
+  "segment_end": "10:15",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Pick up a kettlebell to add extra resistance to the lunge.",
+      "step_caption_start": "09:54",
+      "step_caption_end": "09:57"
+    },
+    {
+      "step_caption": "Hold the kettlebell close to your chest.",
+      "step_caption_start": "09:57",
+      "step_caption_end": "10:04"
+    },
+    {
+      "step_caption": "Step back into a reverse lunge with one leg while holding the kettlebell, then return to standing.",
+      "step_caption_start": "10:04",
+      "step_caption_end": "10:06"
+    },
+    {
+      "step_caption": "Perform a reverse lunge with the other leg while holding the kettlebell.",
+      "step_caption_start": "10:06",
+      "step_caption_end": "10:10"
+    },
+    {
+      "step_caption": "Lower the kettlebell and put it back on the floor.",
+      "step_caption_start": "10:10",
+      "step_caption_end": "10:15"
+    }
+  ],
+  "video_length": 893
+}

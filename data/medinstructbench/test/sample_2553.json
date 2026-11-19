@@ -1,0 +1,22 @@
+{
+  "sample_id": 2553,
+  "question": "How to progress to walking after a stroke by stretching the leg?",
+  "video_id": "95RhbMsH4CQ",
+  "segment_start": "09:27",
+  "segment_end": "10:07",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Sit with the legs crossed, placing the involved leg on the bottom and the uninvolved leg on top to load the involved leg.",
+      "step_caption_start": "09:27",
+      "step_caption_end": "09:51"
+    },
+    {
+      "step_caption": "Lean forward in the cross-legged position to add more weight through the involved leg while keeping the knee flexed and ankle dorsiflexed.",
+      "step_caption_start": "09:51",
+      "step_caption_end": "10:07"
+    }
+  ],
+  "video_length": 815
+}

@@ -1,0 +1,45 @@
+{
+  "sample_id": 16123,
+  "video_id": "IraCzM84Qd8",
+  "question": "how to measure cervical lateral flexion using a goniometer",
+  "segment_start": "00:32",
+  "segment_end": "02:18",
+  "steps_list": [
+    {
+      "step_caption": "Place the fulcrum of the goniometer at the C7 spinous process and align the stationary arm perpendicular to the ground.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Align the moving arm with the dorsal midline of the head and the occipital protuberance.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Instruct the patient to practice tilting their head towards each shoulder without rotating their nose.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Physically correct the patient's form if they rotate their head during the practice movement.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Reposition the goniometer in the starting alignment to begin the actual measurement.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Ask the patient to tilt their head to the right and record the measured angle.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Ask the patient to tilt their head to the left and follow with the goniometer to measure the angle.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:18"
+    }
+  ],
+  "video_length": 254
+}

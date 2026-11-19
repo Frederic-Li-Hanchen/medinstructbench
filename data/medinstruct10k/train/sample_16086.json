@@ -1,0 +1,30 @@
+{
+  "sample_id": 16086,
+  "video_id": "goQXWvEoDec",
+  "question": "how to take hip external rotation measurements?",
+  "segment_start": "01:37",
+  "segment_end": "04:26",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient and the therapist.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Identify the anatomical landmarks.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Perform the testing procedure.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "04:03"
+    },
+    {
+      "step_caption": "Observe for any common compensations.",
+      "step_caption_start": "04:03",
+      "step_caption_end": "04:26"
+    }
+  ],
+  "video_length": 466
+}

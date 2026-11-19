@@ -1,0 +1,40 @@
+{
+  "sample_id": 58182,
+  "video_id": "hjdIyyC8T-E",
+  "question": "how to use an mdi?",
+  "segment_start": "01:36",
+  "segment_end": "02:54",
+  "steps_list": [
+    {
+      "step_caption": "Remove the cap from the inhaler.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Shake the inhaler.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Hold the inhaler with your thumb at the base and a finger on top.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Breathe out, place the mouthpiece in your mouth, and seal your lips around it.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Breathe in slowly, press the inhaler to release the medication, and continue breathing in.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Hold your breath for 10 seconds.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:54"
+    }
+  ],
+  "video_length": 303
+}

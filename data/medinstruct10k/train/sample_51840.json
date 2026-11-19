@@ -1,0 +1,30 @@
+{
+  "sample_id": 51840,
+  "video_id": "OQ3_IXuhZxQ",
+  "question": "how to perform an awake craniotomy for brain tumor removal",
+  "segment_start": "02:27",
+  "segment_end": "04:15",
+  "steps_list": [
+    {
+      "step_caption": "Keep the patient awake during the surgery",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Perform the surgery",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Ask questions and evaluate responses",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:57"
+    },
+    {
+      "step_caption": "Remove the tumor",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:15"
+    }
+  ],
+  "video_length": 766
+}

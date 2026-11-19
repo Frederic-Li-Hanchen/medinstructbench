@@ -1,0 +1,40 @@
+{
+  "sample_id": 70458,
+  "video_id": "zUG_cQY8rdw",
+  "question": "how to collect a urine sample from an unconscious person?",
+  "segment_start": "09:08",
+  "segment_end": "10:53",
+  "steps_list": [
+    {
+      "step_caption": "Pull back the blanket to expose the catheter tubing.",
+      "step_caption_start": "09:08",
+      "step_caption_end": "09:50"
+    },
+    {
+      "step_caption": "Wipe the port and insert the syringe to withdraw urine.",
+      "step_caption_start": "09:50",
+      "step_caption_end": "10:00"
+    },
+    {
+      "step_caption": "Transfer the urine into a specimen cup.",
+      "step_caption_start": "10:00",
+      "step_caption_end": "10:13"
+    },
+    {
+      "step_caption": "Unclamp the tube and hang the bag.",
+      "step_caption_start": "10:13",
+      "step_caption_end": "10:22"
+    },
+    {
+      "step_caption": "Put the lid on the cup and place it in a biohazard bag.",
+      "step_caption_start": "10:22",
+      "step_caption_end": "10:39"
+    },
+    {
+      "step_caption": "Cover the patient.",
+      "step_caption_start": "10:39",
+      "step_caption_end": "10:53"
+    }
+  ],
+  "video_length": 790
+}

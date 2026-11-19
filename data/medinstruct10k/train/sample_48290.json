@@ -1,0 +1,30 @@
+{
+  "sample_id": 48290,
+  "video_id": "ae1uuF5WtQI",
+  "question": "how to feed a baby by gravity?",
+  "segment_start": "03:40",
+  "segment_end": "04:29",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the feeding tube",
+      "step_caption_start": "03:40",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Hold the syringe higher to increase the feeding speed",
+      "step_caption_start": "03:50",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Hold the syringe lower to decrease the feeding speed",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:10"
+    },
+    {
+      "step_caption": "Close the clamp on the tube to slow down the feeding",
+      "step_caption_start": "04:10",
+      "step_caption_end": "04:29"
+    }
+  ],
+  "video_length": 1478
+}

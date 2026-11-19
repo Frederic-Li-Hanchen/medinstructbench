@@ -1,0 +1,27 @@
+{
+  "sample_id": 1748,
+  "question": "How to determine eye dominance using your thumb?",
+  "video_id": "Sf7TL6S8RNk",
+  "segment_start": "03:07",
+  "segment_end": "03:22",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Find a distant object to focus on.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:12"
+    },
+    {
+      "step_caption": "Hold up your thumb with both eyes open so that it covers the distant object.",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:16"
+    },
+    {
+      "step_caption": "Close or cover one eye and check which eye still sees the thumb covering the object.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:22"
+    }
+  ],
+  "video_length": 293
+}

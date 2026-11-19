@@ -1,0 +1,42 @@
+{
+  "sample_id": 1862,
+  "question": "How to do an extension exercise for a hip with an injured foot or ankles?",
+  "video_id": "KpQMdt3n3qE",
+  "segment_start": "05:13",
+  "segment_end": "05:58",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie prone on the table to prepare for the hip extension exercise.",
+      "step_caption_start": "05:13",
+      "step_caption_end": "05:16"
+    },
+    {
+      "step_caption": "Stand facing the wall, holding a pole for support.",
+      "step_caption_start": "05:16",
+      "step_caption_end": "05:19"
+    },
+    {
+      "step_caption": "Lying prone, lift the straight leg backward to extend the hip.",
+      "step_caption_start": "05:19",
+      "step_caption_end": "05:23"
+    },
+    {
+      "step_caption": "Standing, extend the straight leg backward while keeping the shoulders and trunk upright and steady.",
+      "step_caption_start": "05:23",
+      "step_caption_end": "05:35"
+    },
+    {
+      "step_caption": "Perform the hip extension with the knee bent to isolate the buttock.",
+      "step_caption_start": "05:35",
+      "step_caption_end": "05:45"
+    },
+    {
+      "step_caption": "Standing, extend the hip with the knee bent at 90 degrees to work the hamstrings.",
+      "step_caption_start": "05:45",
+      "step_caption_end": "05:58"
+    }
+  ],
+  "video_length": 597
+}

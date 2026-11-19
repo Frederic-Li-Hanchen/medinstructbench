@@ -1,0 +1,40 @@
+{
+  "sample_id": 14581,
+  "video_id": "fxw3c3jFWVI",
+  "question": "how to collect a urine specimen from an indwelling catheter?",
+  "segment_start": "00:27",
+  "segment_end": "01:41",
+  "steps_list": [
+    {
+      "step_caption": "Assemble the necessary equipment.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Cleanse the port with an alcohol swab.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Prepare the syringe with a needle.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Insert the needle into the side of the port.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Aspirate urine into the syringe.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Prepare the specimen cup to receive the urine.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:41"
+    }
+  ],
+  "video_length": 132
+}

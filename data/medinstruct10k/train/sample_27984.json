@@ -1,0 +1,25 @@
+{
+  "sample_id": 27984,
+  "video_id": "fE5bcsy-wOs",
+  "question": "how to change the hearing aid's dome?",
+  "segment_start": "01:01",
+  "segment_end": "01:40",
+  "steps_list": [
+    {
+      "step_caption": "Flip the dome inside out.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Pull the dome off.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Push the new dome on.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:40"
+    }
+  ],
+  "video_length": 107
+}

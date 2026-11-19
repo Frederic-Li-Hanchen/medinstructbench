@@ -1,0 +1,30 @@
+{
+  "sample_id": 10813,
+  "video_id": "tAJLrle7VG8",
+  "question": "how to make an ice pack?",
+  "segment_start": "02:04",
+  "segment_end": "02:58",
+  "steps_list": [
+    {
+      "step_caption": "Label the plastic bag with a marker to indicate it is an ice pack.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Inspect a pre-frozen bag to confirm its slushy consistency.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Place the slushy bag against your body to verify it conforms to the area.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Seal the prepared bag securely and place it in the freezer for about 12 hours.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:58"
+    }
+  ],
+  "video_length": 177
+}

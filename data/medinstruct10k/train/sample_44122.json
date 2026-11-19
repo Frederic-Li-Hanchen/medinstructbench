@@ -1,0 +1,25 @@
+{
+  "sample_id": 44122,
+  "video_id": "bw__wWpHg-E",
+  "question": "how to apply a finger splint with gauze padding",
+  "segment_start": "03:42",
+  "segment_end": "05:02",
+  "steps_list": [
+    {
+      "step_caption": "Demonstrate the splint and explain the need for gauze padding.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "04:19"
+    },
+    {
+      "step_caption": "Cut a thin piece of gauze to use as padding.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:43"
+    },
+    {
+      "step_caption": "Lay the gauze over the finger and slide the splint into place.",
+      "step_caption_start": "04:43",
+      "step_caption_end": "05:02"
+    }
+  ],
+  "video_length": 627
+}

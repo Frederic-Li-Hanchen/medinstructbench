@@ -1,0 +1,20 @@
+{
+  "sample_id": 11819,
+  "video_id": "Kih6922gd5c",
+  "question": "how to analyze the heart rhythm on a defibrillator monitor during CPR",
+  "segment_start": "02:47",
+  "segment_end": "02:55",
+  "steps_list": [
+    {
+      "step_caption": "Pause chest compressions.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Analyze the waveform.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "02:55"
+    }
+  ],
+  "video_length": 356
+}

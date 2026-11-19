@@ -1,0 +1,25 @@
+{
+  "sample_id": 66099,
+  "video_id": "OrQ9nr9lQzY",
+  "question": "how to position the contact lens?",
+  "segment_start": "02:11",
+  "segment_end": "02:29",
+  "steps_list": [
+    {
+      "step_caption": "Let go of your bottom eyelid first.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Look down to position the lens and release your upper eyelid.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Close your eyes and blink several times to ensure the lens is in place.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:29"
+    }
+  ],
+  "video_length": 256
+}

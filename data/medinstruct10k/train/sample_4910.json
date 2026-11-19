@@ -1,0 +1,30 @@
+{
+  "sample_id": 4910,
+  "video_id": "IWLvRLP-tzM",
+  "question": "how to perform nasal irrigation using a neti pot",
+  "segment_start": "04:46",
+  "segment_end": "05:58",
+  "steps_list": [
+    {
+      "step_caption": "Pour warm water into the neti pot.",
+      "step_caption_start": "04:46",
+      "step_caption_end": "05:00"
+    },
+    {
+      "step_caption": "Measure a teaspoon of non-iodized sea salt and add it to the neti pot.",
+      "step_caption_start": "05:00",
+      "step_caption_end": "05:30"
+    },
+    {
+      "step_caption": "Stir the salt and water mixture in the neti pot.",
+      "step_caption_start": "05:30",
+      "step_caption_end": "05:43"
+    },
+    {
+      "step_caption": "Lean over the sink, tilt your head, and insert the spout into one nostril to irrigate.",
+      "step_caption_start": "05:43",
+      "step_caption_end": "05:58"
+    }
+  ],
+  "video_length": 427
+}

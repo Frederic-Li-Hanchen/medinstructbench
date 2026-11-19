@@ -1,0 +1,52 @@
+{
+  "sample_id": 1626,
+  "question": "How one can measure the core body temperature using an ear thermometer?",
+  "video_id": "NPxmGTQhP80",
+  "segment_start": "02:09",
+  "segment_end": "02:40",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Make sure the person is happy to have their temperature checked.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Make sure the thermometer is clean.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Put a new clean disposable cover on the end of the probe.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Gently pull the ear back.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Insert the probe fully into the ear canal, pointing slightly downwards and towards the face.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Squeeze and hold down the button for one second.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Remove the thermometer from the ear.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Read the temperature.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:40"
+    }
+  ],
+  "video_length": 199
+}

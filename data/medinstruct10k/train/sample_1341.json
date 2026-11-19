@@ -1,0 +1,20 @@
+{
+  "sample_id": 1341,
+  "video_id": "vDCaysOAOFo",
+  "question": "how to check for sensation before applying a cold compression wrap?",
+  "segment_start": "02:20",
+  "segment_end": "02:39",
+  "steps_list": [
+    {
+      "step_caption": "Touch the patient's leg and ask if they can feel it to check for sensation.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Wrap the cold compression cuff securely around the patient's foot and ankle.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:39"
+    }
+  ],
+  "video_length": 190
+}

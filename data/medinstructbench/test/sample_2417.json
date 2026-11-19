@@ -1,0 +1,22 @@
+{
+  "sample_id": 2417,
+  "question": "How to pick proper socks to prevent blisters?",
+  "video_id": "Uj7td2L43pY",
+  "segment_start": "08:07",
+  "segment_end": "08:42",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Get thin, synthetic, moisture-wicking socks.",
+      "step_caption_start": "08:07",
+      "step_caption_end": "08:30"
+    },
+    {
+      "step_caption": "Choose socks without thick stitching at the toe area.",
+      "step_caption_start": "08:30",
+      "step_caption_end": "08:42"
+    }
+  ],
+  "video_length": 559
+}

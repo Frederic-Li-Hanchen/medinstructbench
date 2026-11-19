@@ -1,0 +1,32 @@
+{
+  "sample_id": 1756,
+  "question": "How to strengthen the neck muscles by performing cervical extension?",
+  "video_id": "8NSOwYfrZIo",
+  "segment_start": "07:08",
+  "segment_end": "08:43",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Roll over onto your stomach on the table.",
+      "step_caption_start": "07:08",
+      "step_caption_end": "07:20"
+    },
+    {
+      "step_caption": "Lie prone and let your face and chin hang off the edge of the table.",
+      "step_caption_start": "07:20",
+      "step_caption_end": "07:41"
+    },
+    {
+      "step_caption": "Keeping your head flat, lift the back of your head toward the ceiling, then lower it back down.",
+      "step_caption_start": "07:41",
+      "step_caption_end": "08:34"
+    },
+    {
+      "step_caption": "Resume lifting the back of your head toward the ceiling and lowering it, aiming for 3 sets of 10.",
+      "step_caption_start": "08:34",
+      "step_caption_end": "08:43"
+    }
+  ],
+  "video_length": 840
+}

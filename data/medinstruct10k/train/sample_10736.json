@@ -1,0 +1,35 @@
+{
+  "sample_id": 10736,
+  "video_id": "vGQAh32rU5c",
+  "question": "how to use a vacuum splint for pediatric immobilization?",
+  "segment_start": "08:36",
+  "segment_end": "09:36",
+  "steps_list": [
+    {
+      "step_caption": "Lay the vacuum splint flat on a standard backboard.",
+      "step_caption_start": "08:36",
+      "step_caption_end": "09:02"
+    },
+    {
+      "step_caption": "Spread out the beads evenly inside the vacuum splint.",
+      "step_caption_start": "09:02",
+      "step_caption_end": "09:06"
+    },
+    {
+      "step_caption": "Position the pediatric patient onto the vacuum splint.",
+      "step_caption_start": "09:06",
+      "step_caption_end": "09:11"
+    },
+    {
+      "step_caption": "Mold the vacuum splint manually around the patient's head and shoulders.",
+      "step_caption_start": "09:11",
+      "step_caption_end": "09:20"
+    },
+    {
+      "step_caption": "Extract air from the vacuum splint and secure the patient to the backboard.",
+      "step_caption_start": "09:20",
+      "step_caption_end": "09:36"
+    }
+  ],
+  "video_length": 586
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 14571,
+  "video_id": "QWeHy7W669A",
+  "question": "how to prepare a patient for urinary catheter maintenance",
+  "segment_start": "00:25",
+  "segment_end": "00:50",
+  "steps_list": [
+    {
+      "step_caption": "Verify the patient's identity using their full name, date of birth, and wristband.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Perform hand hygiene.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Position the patient in a dorsal recumbent position.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Palpate the patient's abdomen to check for distention.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Clamp the catheter and flush it out.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:50"
+    }
+  ],
+  "video_length": 303
+}

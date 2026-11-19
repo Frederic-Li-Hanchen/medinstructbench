@@ -1,0 +1,35 @@
+{
+  "sample_id": 63633,
+  "video_id": "LP2JEKEvwDs",
+  "question": "how to properly brush your teeth?",
+  "segment_start": "00:41",
+  "segment_end": "02:08",
+  "steps_list": [
+    {
+      "step_caption": "Begin brushing the back upper teeth using small circular motions at the gum line.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Slowly advance the toothbrush along the side teeth while continuing the gentle circular motions.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Move the toothbrush to brush the front surfaces of the teeth.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Move to the opposite side and brush from the back teeth to the front.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Brush the inside surfaces of the teeth using a back-and-forth motion.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:08"
+    }
+  ],
+  "video_length": 222
+}

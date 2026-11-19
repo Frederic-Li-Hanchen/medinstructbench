@@ -1,0 +1,25 @@
+{
+  "sample_id": 56157,
+  "video_id": "QCBH0GUZamI",
+  "question": "how to identify a tibial stress fracture?",
+  "segment_start": "00:07",
+  "segment_end": "00:58",
+  "steps_list": [
+    {
+      "step_caption": "Identify a specific focus of pain on the tibia.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Run fingers down the shin to note the gradual onset of pain.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Palpate the shin to assess for lingering pain at rest and recommend further investigation.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:58"
+    }
+  ],
+  "video_length": 302
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 57860,
+  "video_id": "lP-UAVczCbk",
+  "question": "how to use an automated external defibrillator (AED) and perform CPR?",
+  "segment_start": "00:27",
+  "segment_end": "01:41",
+  "steps_list": [
+    {
+      "step_caption": "Remove the pads from their packaging and place them on the patient's bare upper chest and bare lower chest.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Press the orange button to allow the AED to analyze the heart rhythm.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Perform CPR, including chest compressions and rescue breaths, if a second person is available.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Ensure no one is touching the patient while the AED analyzes the rhythm and charges.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Press the flashing button to deliver a shock when instructed by the AED.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Resume CPR immediately after the shock is delivered, starting with 30 chest compressions.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:41"
+    }
+  ],
+  "video_length": 115
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 7755,
+  "video_id": "noDxydboLrA",
+  "question": "how to drain pleural fluid from the chest cavity using a syringe",
+  "segment_start": "04:13",
+  "segment_end": "04:50",
+  "steps_list": [
+    {
+      "step_caption": "Disconnect the filled syringe from the chest catheter.",
+      "step_caption_start": "04:13",
+      "step_caption_end": "04:17"
+    },
+    {
+      "step_caption": "Examine the collected pleural fluid in the syringe.",
+      "step_caption_start": "04:17",
+      "step_caption_end": "04:39"
+    },
+    {
+      "step_caption": "Place a cap on the syringe and set it down.",
+      "step_caption_start": "04:39",
+      "step_caption_end": "04:50"
+    }
+  ],
+  "video_length": 537
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 24349,
+  "video_id": "cj1p5ITOdmc",
+  "question": "how to place an IV catheter?",
+  "segment_start": "02:36",
+  "segment_end": "03:53",
+  "steps_list": [
+    {
+      "step_caption": "Insert the needle until the entire catheter tip is in the lumen of the vein.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:57"
+    },
+    {
+      "step_caption": "Remove the tourniquet and apply a 4x4 gauze under the catheter.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Place a catheter cap on the end of the catheter.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Flush the IV.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Apply a Tegaderm to the site to dress the catheter.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:53"
+    }
+  ],
+  "video_length": 244
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 59281,
+  "video_id": "Ip9WeqvsrmI",
+  "question": "how to palpate the pubic symphysis?",
+  "segment_start": "00:00",
+  "segment_end": "00:42",
+  "steps_list": [
+    {
+      "step_caption": "Obtain patient consent and slide the heel of your hand down the midline of the abdomen to the pubic region.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Place a thumb on each pubic tubercle and roll them over the superior borders to palpate.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Compare the relative height of your thumbs to assess for any asymmetry at the pubic symphysis.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:42"
+    }
+  ],
+  "video_length": 149
+}

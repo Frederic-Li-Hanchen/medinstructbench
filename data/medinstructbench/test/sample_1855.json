@@ -1,0 +1,37 @@
+{
+  "sample_id": 1855,
+  "question": "How to use a foam roller to treat muscle knots in the upper back?",
+  "video_id": "1CbUPfDyEtI",
+  "segment_start": "03:55",
+  "segment_end": "05:28",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Grab a foam roller.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Lie back on the foam roller placed perpendicular to the spine at the upper back.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:40"
+    },
+    {
+      "step_caption": "Place your hands behind your head to support it.",
+      "step_caption_start": "04:40",
+      "step_caption_end": "04:47"
+    },
+    {
+      "step_caption": "Lift your hips off the table.",
+      "step_caption_start": "04:47",
+      "step_caption_end": "04:48"
+    },
+    {
+      "step_caption": "Push with your legs to roll slowly up and down over the foam roller, letting your spine extend over it, for about two minutes.",
+      "step_caption_start": "04:48",
+      "step_caption_end": "05:28"
+    }
+  ],
+  "video_length": 704
+}

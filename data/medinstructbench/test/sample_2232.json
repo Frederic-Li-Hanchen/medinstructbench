@@ -1,0 +1,22 @@
+{
+  "sample_id": 2232,
+  "question": "How to check oxygen in a blood using pulse oximeter?",
+  "video_id": "Nc2zl2SeQNo",
+  "segment_start": "00:40",
+  "segment_end": "01:22",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Fit the pulse oximeter probe securely on the nail bed of the patient's finger, removing any nail polish first.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Read the SpO2 percentage displayed on the monitor.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:22"
+    }
+  ],
+  "video_length": 434
+}

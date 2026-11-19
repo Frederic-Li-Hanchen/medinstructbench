@@ -1,0 +1,20 @@
+{
+  "sample_id": 24586,
+  "video_id": "wHV3ATus7ak",
+  "question": "how to remove a bandage and gauze from a leg wound",
+  "segment_start": "01:16",
+  "segment_end": "01:58",
+  "steps_list": [
+    {
+      "step_caption": "Peel off the outer bandage slowly from the leg.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Carefully remove the inner gauze pad from the wound.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:58"
+    }
+  ],
+  "video_length": 134
+}

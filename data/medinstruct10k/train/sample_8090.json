@@ -1,0 +1,40 @@
+{
+  "sample_id": 8090,
+  "video_id": "0IbsCT1IkEw",
+  "question": "how to use crutches on stairs with a secured railing?",
+  "segment_start": "02:34",
+  "segment_end": "04:56",
+  "steps_list": [
+    {
+      "step_caption": "Descend the stairs by lowering the crutches and operated leg first, then the non-operated leg, using a secured railing by holding both crutches in one hand.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Walk on a flat surface by moving both crutches forward, bearing weight on your hands, and swinging the non-operated leg through without putting weight on the operated leg.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Ascend the stairs without a railing by bearing weight on the crutches, stepping up with the non-operated leg first, and lifting the operated leg.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:57"
+    },
+    {
+      "step_caption": "Ascend the stairs using a secured railing by holding both crutches in one hand, holding the railing with the other, and stepping up with the non-operated leg.",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:12"
+    },
+    {
+      "step_caption": "Descend the stairs without a railing by placing the crutches down first, followed by the operated leg, and then stepping down with the non-operated leg.",
+      "step_caption_start": "04:12",
+      "step_caption_end": "04:28"
+    },
+    {
+      "step_caption": "Descend the stairs using a secured railing by holding both crutches in one hand, lowering them with the operated leg, and then stepping down with the non-operated leg.",
+      "step_caption_start": "04:28",
+      "step_caption_end": "04:56"
+    }
+  ],
+  "video_length": 295
+}

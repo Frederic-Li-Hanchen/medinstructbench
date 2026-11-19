@@ -1,0 +1,45 @@
+{
+  "sample_id": 15875,
+  "video_id": "HM6KLTXukXU",
+  "question": "how to measure the knee range of motion using a goniometer?",
+  "segment_start": "01:16",
+  "segment_end": "03:30",
+  "steps_list": [
+    {
+      "step_caption": "Identify the proximal and distal landmarks on the leg.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Position the goniometer axis on the lateral epicondyle of the knee.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Ask the patient to bend their knee as far as possible.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Recheck the landmarks and realign the goniometer arms.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Actively assist the knee flexion to take the measurement.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Have the patient return their leg to a straightened position.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Assess the knee for full extension.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:30"
+    }
+  ],
+  "video_length": 449
+}

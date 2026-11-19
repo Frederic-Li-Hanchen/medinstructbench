@@ -1,0 +1,35 @@
+{
+  "sample_id": 58020,
+  "video_id": "YWInk498OUA",
+  "question": "how to use a nebulizer?",
+  "segment_start": "00:13",
+  "segment_end": "02:53",
+  "steps_list": [
+    {
+      "step_caption": "Open up the sack and take out the chamber.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Put the medication directly into the chamber.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Assemble the T-piece and the mouthpiece.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Assemble the tubing and make sure everything is tight.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Turn the nebulizer on, put the mouthpiece in your mouth, and take slow deep breaths.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:53"
+    }
+  ],
+  "video_length": 172
+}

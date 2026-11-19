@@ -1,0 +1,30 @@
+{
+  "sample_id": 68492,
+  "video_id": "zEL3zgVLx6Q",
+  "question": "how to clean and assess an open wound",
+  "segment_start": "01:15",
+  "segment_end": "02:13",
+  "steps_list": [
+    {
+      "step_caption": "Examine the open wound",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Clean the inside of the wound with gauze",
+      "step_caption_start": "01:51",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Trace the direction of the wound under the skin",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Insert a cotton swab to assess the depth of the wound",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:13"
+    }
+  ],
+  "video_length": 306
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 57261,
+  "video_id": "YIfoJGE2cUU",
+  "question": "how to insert the stethoscope in the ear properly?",
+  "segment_start": "00:09",
+  "segment_end": "01:29",
+  "steps_list": [
+    {
+      "step_caption": "Hold the earpieces of the stethoscope and angle them towards each other.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Insert the earpieces into your ears, ensuring they align with your ear canals.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:29"
+    }
+  ],
+  "video_length": 504
+}

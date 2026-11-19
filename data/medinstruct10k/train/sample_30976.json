@@ -1,0 +1,25 @@
+{
+  "sample_id": 30976,
+  "video_id": "RZvbX54dbAI",
+  "question": "how to verify sterilization of medical instruments in a pouch?",
+  "segment_start": "10:39",
+  "segment_end": "11:06",
+  "steps_list": [
+    {
+      "step_caption": "Identify the chemical indicator mark on the sterilization pouch.",
+      "step_caption_start": "10:39",
+      "step_caption_end": "10:45"
+    },
+    {
+      "step_caption": "Check the indicator mark to ensure it has turned black, confirming sterilization.",
+      "step_caption_start": "10:45",
+      "step_caption_end": "10:59"
+    },
+    {
+      "step_caption": "Inspect the transparent side of the pouch to verify the condition of the instruments inside.",
+      "step_caption_start": "10:59",
+      "step_caption_end": "11:06"
+    }
+  ],
+  "video_length": 897
+}

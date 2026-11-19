@@ -1,0 +1,30 @@
+{
+  "sample_id": 11413,
+  "video_id": "snA0N1IwqjE",
+  "question": "how to make aloe vera spray?",
+  "segment_start": "01:09",
+  "segment_end": "01:32",
+  "steps_list": [
+    {
+      "step_caption": "Pour aloe vera liquid into a container",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Place green tea bags into the container",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Pour hot water over the tea bags",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Allow the mixture to sit until cool",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:32"
+    }
+  ],
+  "video_length": 254
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 71687,
+  "video_id": "xz0eGJF6kh4",
+  "question": "how to walk with crutches?",
+  "segment_start": "01:01",
+  "segment_end": "01:22",
+  "steps_list": [
+    {
+      "step_caption": "Place the crutches under your arms.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Apply pressure on your hands instead of your armpits.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Bend your non-weight bearing leg backward or forward.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:22"
+    }
+  ],
+  "video_length": 184
+}

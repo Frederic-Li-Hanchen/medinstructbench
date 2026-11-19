@@ -1,0 +1,37 @@
+{
+  "sample_id": 1972,
+  "question": "How to get rid of neck pain from sleeping wrong with neck side bending and a towel?",
+  "video_id": "qIsnadUGthg",
+  "segment_start": "02:11",
+  "segment_end": "03:14",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Drape a towel over the shoulder on the painful side of the neck.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Reach behind and grab the back end of the towel.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Pull the front end of the towel diagonally across the chest toward the opposite side, over the sore spot.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Bend the head away from the towel while pulling into it, hold 10-15 seconds, return, and repeat.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Move the towel up or down the neck to target other painful spots.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:14"
+    }
+  ],
+  "video_length": 241
+}

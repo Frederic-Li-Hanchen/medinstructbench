@@ -1,0 +1,77 @@
+{
+  "sample_id": 37,
+  "question": "How to use a bulb syringe on your baby?",
+  "video_id": "FeaSuC2PtuA",
+  "segment_start": "00:51",
+  "segment_end": "02:27",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Hold the bulb syringe with a peace-sign grip around the tip and your thumb on the bulb.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Squeeze all the air out of the bulb before approaching the baby.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Suction the mouth first by inserting the bulb syringe into the side of the baby's cheek and releasing the bulb.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Expel the suctioned contents onto a nearby towel.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Suction the other side of the baby's cheek.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Expel the contents onto the towel.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Occlude one nostril and insert the bulb syringe just inside the tip of the other nostril to suction.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Expel the nasal contents onto the towel.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Repeat suctioning on the other nostril.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Expel the contents onto the towel.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Clean the bulb syringe after every use by drawing up warm soapy water.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Push the soapy water out of the bulb and repeat the rinse a couple of times.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Store the bulb syringe tip-down on the edge of the sink so it drains and dries.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:27"
+    }
+  ],
+  "video_length": 159
+}

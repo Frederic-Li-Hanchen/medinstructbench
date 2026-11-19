@@ -1,0 +1,35 @@
+{
+  "sample_id": 2538,
+  "video_id": "x-admML71vg",
+  "question": "how to apply a cat to control bleeding?",
+  "segment_start": "00:04",
+  "segment_end": "01:42",
+  "steps_list": [
+    {
+      "step_caption": "Route the band around the limb, pass the red tip through the slit of the buckle, and position the CAT two to three inches above the bleeding site.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Pull the band tightly and fasten it back on itself all the way around the limb, avoiding the rod clips.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Twist the rod until the bleeding has stopped.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Secure the rod inside a clip to lock it in place, and check for bleeding and a distal pulse.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Route the remaining band between the clips and over the rod, secure it with the TIME strap, and record the time of application.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:42"
+    }
+  ],
+  "video_length": 108
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 3,
+  "video_id": "Ga54lTAu9Fw",
+  "question": "how to perform ear irrigation for cerumen removal?",
+  "segment_start": "00:59",
+  "segment_end": "01:37",
+  "steps_list": [
+    {
+      "step_caption": "Place a towel around the patient's neck.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Place a basin under the patient's ear.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Irrigate the ear with a syringe.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:37"
+    }
+  ],
+  "video_length": 110
+}

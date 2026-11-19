@@ -1,0 +1,25 @@
+{
+  "sample_id": 20222,
+  "video_id": "cZxui-KQQZc",
+  "question": "how to determine if a person is unconscious?",
+  "segment_start": "00:48",
+  "segment_end": "01:19",
+  "steps_list": [
+    {
+      "step_caption": "Check the scene for safety, number of victims, clues, and other bystanders.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Check for responsiveness by talking, tapping, and shouting.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Call for help or 911 if the person is unresponsive or has a life-threatening condition.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:19"
+    }
+  ],
+  "video_length": 333
+}

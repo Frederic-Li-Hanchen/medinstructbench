@@ -1,0 +1,35 @@
+{
+  "sample_id": 52767,
+  "video_id": "AVqHGc60g3o",
+  "question": "how to use a glucagon emergency kit",
+  "segment_start": "01:29",
+  "segment_end": "03:10",
+  "steps_list": [
+    {
+      "step_caption": "Remove the cap from the vial.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Inject the liquid from the syringe into the vial.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Swirl the vial to mix the liquid and powder.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Draw the mixed fluid back into the syringe.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Inject the fluid into the thigh and roll the person onto their side.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "03:10"
+    }
+  ],
+  "video_length": 191
+}

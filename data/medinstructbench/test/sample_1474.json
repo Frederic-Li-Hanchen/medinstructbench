@@ -1,0 +1,22 @@
+{
+  "sample_id": 1474,
+  "question": "How can I do exercise for strengthing the finger with a band?",
+  "video_id": "c0-urMVG8xw",
+  "segment_start": "20:13",
+  "segment_end": "21:36",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Wrap a small rubber band around the fingertips of each hand.",
+      "step_caption_start": "20:13",
+      "step_caption_end": "20:31"
+    },
+    {
+      "step_caption": "Open the fingers against the band as far as comfortable, then slowly close them, repeating with control.",
+      "step_caption_start": "20:31",
+      "step_caption_end": "21:36"
+    }
+  ],
+  "video_length": 1596
+}

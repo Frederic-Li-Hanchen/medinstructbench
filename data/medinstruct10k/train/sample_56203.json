@@ -1,0 +1,35 @@
+{
+  "sample_id": 56203,
+  "video_id": "9XRuzfLECjQ",
+  "question": "how to use a neti pot for nasal irrigation?",
+  "segment_start": "00:00",
+  "segment_end": "02:37",
+  "steps_list": [
+    {
+      "step_caption": "Get a pre-mixed saline solution.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Pour the solution and water into the neti pot.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Put the lid on and shake the neti pot.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Tilt your head and insert the spout into your nostril.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Blow your nose gently and repeat on the other side.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:37"
+    }
+  ],
+  "video_length": 172
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 64974,
+  "video_id": "FhgQ0Rc1chI",
+  "question": "how to put on ax care waterproof clear bandage?",
+  "segment_start": "03:20",
+  "segment_end": "04:16",
+  "steps_list": [
+    {
+      "step_caption": "Place the bandage over the cut and wrap it around the finger.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Peel off the frame from the bandage.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:59"
+    },
+    {
+      "step_caption": "Pat the bandage down to ensure a secure seal.",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:16"
+    }
+  ],
+  "video_length": 257
+}

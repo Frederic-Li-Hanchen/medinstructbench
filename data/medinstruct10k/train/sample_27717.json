@@ -1,0 +1,30 @@
+{
+  "sample_id": 27717,
+  "video_id": "qQ8xu-tLTc0",
+  "question": "how to do cardiopulmonary resuscitation?",
+  "segment_start": "03:30",
+  "segment_end": "04:04",
+  "steps_list": [
+    {
+      "step_caption": "Call an ambulance after performing CPR for one minute",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Get a defibrillator",
+      "step_caption_start": "03:44",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Continue resuscitation until the ambulance arrives",
+      "step_caption_start": "03:50",
+      "step_caption_end": "03:58"
+    },
+    {
+      "step_caption": "Perform CPR between the defibrillator prompts",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:04"
+    }
+  ],
+  "video_length": 266
+}

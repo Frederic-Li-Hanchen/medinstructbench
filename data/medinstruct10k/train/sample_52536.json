@@ -1,0 +1,30 @@
+{
+  "sample_id": 52536,
+  "video_id": "u55OoE2p2c0",
+  "question": "how to perform chest compressions?",
+  "segment_start": "04:48",
+  "segment_end": "05:29",
+  "steps_list": [
+    {
+      "step_caption": "Use the heel of your hand to compress.",
+      "step_caption_start": "04:48",
+      "step_caption_end": "05:04"
+    },
+    {
+      "step_caption": "Interlock your fingers.",
+      "step_caption_start": "05:04",
+      "step_caption_end": "05:07"
+    },
+    {
+      "step_caption": "Position your shoulders over the victim's chest.",
+      "step_caption_start": "05:07",
+      "step_caption_end": "05:14"
+    },
+    {
+      "step_caption": "Avoid leaning on the victim to allow the chest to recoil fully.",
+      "step_caption_start": "05:14",
+      "step_caption_end": "05:29"
+    }
+  ],
+  "video_length": 775
+}

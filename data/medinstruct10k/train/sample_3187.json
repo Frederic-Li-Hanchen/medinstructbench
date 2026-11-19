@@ -1,0 +1,30 @@
+{
+  "sample_id": 3187,
+  "video_id": "_8NCnMSkCsY",
+  "question": "how to put legs in stirrups while in fetal position?",
+  "segment_start": "00:42",
+  "segment_end": "01:28",
+  "steps_list": [
+    {
+      "step_caption": "Reassure the patient, ensure privacy, and review the checklist.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Position the patient in a left lateral fetal position on the bed.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Adjust the patient's gown to ensure they remain covered.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Lift the patient's bottom leg and place it into the stirrup.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:28"
+    }
+  ],
+  "video_length": 170
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 62397,
+  "video_id": "cHmdBMJe1Pg",
+  "question": "how to inject insulin into the body?",
+  "segment_start": "04:34",
+  "segment_end": "06:02",
+  "steps_list": [
+    {
+      "step_caption": "Hold the insulin pen and prepare the skin for injection",
+      "step_caption_start": "04:34",
+      "step_caption_end": "05:15"
+    },
+    {
+      "step_caption": "Put the pen straight into your skin",
+      "step_caption_start": "05:15",
+      "step_caption_end": "05:22"
+    },
+    {
+      "step_caption": "Press the injection button and hold it for 10 seconds",
+      "step_caption_start": "05:22",
+      "step_caption_end": "05:41"
+    },
+    {
+      "step_caption": "Pull the needle straight out of your skin",
+      "step_caption_start": "05:41",
+      "step_caption_end": "05:44"
+    },
+    {
+      "step_caption": "Remove the needle and dispose of it",
+      "step_caption_start": "05:44",
+      "step_caption_end": "06:02"
+    }
+  ],
+  "video_length": 458
+}

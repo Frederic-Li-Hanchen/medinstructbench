@@ -1,0 +1,45 @@
+{
+  "sample_id": 8587,
+  "video_id": "djvLEfwwQPU",
+  "question": "how to apply contact lenses to your eyes?",
+  "segment_start": "01:09",
+  "segment_end": "03:50",
+  "steps_list": [
+    {
+      "step_caption": "Wash and dry your hands properly.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Remove the contact lens from the case.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Check the lens for any dirt or tears.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Wash the lens with clean solution.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Apply the contact lens to one eye.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Apply the contact lens to the other eye.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Remove the contact lenses.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:50"
+    }
+  ],
+  "video_length": 391
+}

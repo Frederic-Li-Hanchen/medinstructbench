@@ -1,0 +1,32 @@
+{
+  "sample_id": 3135,
+  "question": "How to perform single-leg kneeling stretches to relieve back pain?",
+  "video_id": "0w1GlJTH2x4",
+  "segment_start": "01:06",
+  "segment_end": "01:39",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Kneel in a single-leg lunge position with the back straight.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Lean back slightly into the stretch and hold for 10 to 15 seconds.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Switch legs to kneel with the other leg forward.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Lean into the stretch on the other side and hold for 10 to 15 seconds while breathing in and out.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:39"
+    }
+  ],
+  "video_length": 148
+}

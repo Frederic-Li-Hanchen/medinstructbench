@@ -1,0 +1,30 @@
+{
+  "sample_id": 46340,
+  "video_id": "gRnHosfhhv8",
+  "question": "how to remove impacted earwax using lavage and a curette?",
+  "segment_start": "10:44",
+  "segment_end": "12:14",
+  "steps_list": [
+    {
+      "step_caption": "Irrigate the ear using a lavage tool and water.",
+      "step_caption_start": "10:44",
+      "step_caption_end": "11:06"
+    },
+    {
+      "step_caption": "Examine the ear canal with an otoscope to assess the remaining earwax.",
+      "step_caption_start": "11:06",
+      "step_caption_end": "11:23"
+    },
+    {
+      "step_caption": "Use a lighted curette to manually extract the loosened earwax.",
+      "step_caption_start": "11:23",
+      "step_caption_end": "12:09"
+    },
+    {
+      "step_caption": "Continue cleaning the ear canal with the curette to remove any remaining debris.",
+      "step_caption_start": "12:09",
+      "step_caption_end": "12:14"
+    }
+  ],
+  "video_length": 855
+}

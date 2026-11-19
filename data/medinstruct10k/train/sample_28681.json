@@ -1,0 +1,20 @@
+{
+  "sample_id": 28681,
+  "video_id": "pQnb_MYdl6I",
+  "question": "how to measure blood pressure manually?",
+  "segment_start": "05:31",
+  "segment_end": "05:47",
+  "steps_list": [
+    {
+      "step_caption": "Release pressure slowly, listen for the first sound and note the reading.",
+      "step_caption_start": "05:31",
+      "step_caption_end": "05:39"
+    },
+    {
+      "step_caption": "Continue to release the pressure, listen for the last sound and note the reading.",
+      "step_caption_start": "05:39",
+      "step_caption_end": "05:47"
+    }
+  ],
+  "video_length": 431
+}

@@ -1,0 +1,50 @@
+{
+  "sample_id": 62804,
+  "video_id": "tG31xcNk4mU",
+  "question": "how to inject insulin using a slim b pen?",
+  "segment_start": "01:53",
+  "segment_end": "03:58",
+  "steps_list": [
+    {
+      "step_caption": "Gather your required supplies, including the insulin pen, needles, and a sharps bin.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Wash your hands with soap and warm water, then rinse and dry them thoroughly.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Remove the cap from your insulin pen and securely attach a new needle.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Dial the pen to two units, hold it upright, and press the plunger to prime the pen until a drop of insulin appears.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Turn the knob on the end of the pen to set your correct prescribed dose.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Select your injection site, gently lift the skin, and insert the needle at a 90-degree angle.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Push down the plunger until it reaches zero, count to ten slowly, withdraw the needle, and release the skin fold.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Remove the used needle from the pen and safely dispose of it in a sharps bin.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:58"
+    }
+  ],
+  "video_length": 237
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 13782,
+  "video_id": "S_hoiumFkgE",
+  "question": "how to perform lunges for acl reconstruction after acl reconstruction",
+  "segment_start": "01:58",
+  "segment_end": "02:47",
+  "steps_list": [
+    {
+      "step_caption": "Perform reverse lunges.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Perform forward lunges.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Perform forward lunges from a side view.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:47"
+    }
+  ],
+  "video_length": 252
+}

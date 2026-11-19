@@ -1,0 +1,35 @@
+{
+  "sample_id": 56977,
+  "video_id": "7X-mOkiMS0A",
+  "question": "how to walk with crutches?",
+  "segment_start": "02:13",
+  "segment_end": "02:34",
+  "steps_list": [
+    {
+      "step_caption": "Move your injured leg forward with your crutches.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Lean your weight down through your hands, not your armpits.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Keep your elbows tucked into your sides to keep your crutches from sliding out.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Stand tall and always watch where you are going.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Step forward with your uninjured leg.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:34"
+    }
+  ],
+  "video_length": 245
+}

@@ -1,0 +1,37 @@
+{
+  "sample_id": 1745,
+  "question": "How to determine eye dominance using a distant object?",
+  "video_id": "Sf7TL6S8RNk",
+  "segment_start": "01:21",
+  "segment_end": "02:13",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Look into the distance and find a distant object to focus on.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "With both eyes open, make a triangle with your hands.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Extend your arms and position the triangle over the distant object.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Make the triangle smaller until the object is centered within it.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Close one eye and check whether the object stays centered to identify the dominant eye.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:13"
+    }
+  ],
+  "video_length": 293
+}

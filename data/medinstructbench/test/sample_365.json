@@ -1,0 +1,32 @@
+{
+  "sample_id": 365,
+  "question": "How to perform ankle movements for peripheral neuropathy in the legs?",
+  "video_id": "loUuq7rPTH0",
+  "segment_start": "02:06",
+  "segment_end": "03:12",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place a foam roller under your lower calf so your heel hangs free and can move.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Perform ankle pumps by pulling the foot up and pushing it down about 10 times.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Make about 10 ankle circles in one direction while keeping the leg still.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Reverse direction and make about 10 ankle circles the other way.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:12"
+    }
+  ],
+  "video_length": 423
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 20120,
+  "video_id": "Bg7h_zjU6h8",
+  "question": "how to tape hands to prevent blisters and rips from a bar",
+  "segment_start": "01:56",
+  "segment_end": "02:54",
+  "steps_list": [
+    {
+      "step_caption": "Place your finger through the hole in the tape with the sticky side down.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Spread your hand wide and wrap a base strip of tape around your wrist.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Apply a long strip of tape to the left side of your finger.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Apply a long strip of tape to the right side of your finger.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Wrap two more strips of tape around your wrist to secure the base.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:54"
+    }
+  ],
+  "video_length": 180
+}

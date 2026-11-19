@@ -1,0 +1,35 @@
+{
+  "sample_id": 19989,
+  "video_id": "xaSxRLTl62w",
+  "question": "how to treat a kidney with a kitchen towel?",
+  "segment_start": "04:59",
+  "segment_end": "06:01",
+  "steps_list": [
+    {
+      "step_caption": "Fold the towel.",
+      "step_caption_start": "04:59",
+      "step_caption_end": "05:12"
+    },
+    {
+      "step_caption": "Place the towel on the throat or kidney.",
+      "step_caption_start": "05:12",
+      "step_caption_end": "05:18"
+    },
+    {
+      "step_caption": "Cover with a big fluffy towel to keep the heat in.",
+      "step_caption_start": "05:18",
+      "step_caption_end": "05:26"
+    },
+    {
+      "step_caption": "Dip a second kitchen towel into the hot water, squeeze it out, and cool it a bit.",
+      "step_caption_start": "05:26",
+      "step_caption_end": "05:40"
+    },
+    {
+      "step_caption": "Switch the two kitchen towels for approximately 15 minutes.",
+      "step_caption_start": "05:40",
+      "step_caption_end": "06:01"
+    }
+  ],
+  "video_length": 399
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 69661,
+  "video_id": "EEEZVdI4F6k",
+  "question": "how to use an electric toothbrush to keep your teeth clean?",
+  "segment_start": "00:44",
+  "segment_end": "02:30",
+  "steps_list": [
+    {
+      "step_caption": "Brush the outside of your top teeth with the electric toothbrush.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Brush the inside of your top teeth.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Brush the outside of your bottom teeth.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:30"
+    }
+  ],
+  "video_length": 149
+}

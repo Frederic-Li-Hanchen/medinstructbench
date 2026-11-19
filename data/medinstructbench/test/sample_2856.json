@@ -1,0 +1,32 @@
+{
+  "sample_id": 2856,
+  "question": "How can I do a standing external rotation stretch to help improve mobility in my shoulder?",
+  "video_id": "1PdyCdtkcGk",
+  "segment_start": "11:36",
+  "segment_end": "12:30",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Grab the golf club by the handle and hold it vertically behind your back.",
+      "step_caption_start": "11:36",
+      "step_caption_end": "11:46"
+    },
+    {
+      "step_caption": "Position the shoulder at 90 degrees from the body with the elbow bent to 90 degrees and the hand on the handle.",
+      "step_caption_start": "11:46",
+      "step_caption_end": "11:54"
+    },
+    {
+      "step_caption": "Reach across with the other hand and grab the bottom of the club shaft.",
+      "step_caption_start": "11:54",
+      "step_caption_end": "12:00"
+    },
+    {
+      "step_caption": "Pull the bottom of the club forward to externally rotate the shoulder and hold the stretch.",
+      "step_caption_start": "12:00",
+      "step_caption_end": "12:30"
+    }
+  ],
+  "video_length": 824
+}

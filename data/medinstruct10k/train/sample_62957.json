@@ -1,0 +1,30 @@
+{
+  "sample_id": 62957,
+  "video_id": "Q9a4f6XjyLc",
+  "question": "how to treat foot pain with cold therapy?",
+  "segment_start": "00:08",
+  "segment_end": "00:32",
+  "steps_list": [
+    {
+      "step_caption": "Place a towel on the floor",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:14"
+    },
+    {
+      "step_caption": "Pour water to the desired fill line",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Ease foot gently into the water",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Add ice to the water",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:32"
+    }
+  ],
+  "video_length": 71
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 52701,
+  "video_id": "3_83MqtTOGk",
+  "question": "how to place the apical pedal on the chest?",
+  "segment_start": "03:09",
+  "segment_end": "03:29",
+  "steps_list": [
+    {
+      "step_caption": "Remove the defibrillator paddles from the machine.",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Place the apical paddle on the left lower chest at the apex of the heart.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:29"
+    }
+  ],
+  "video_length": 358
+}

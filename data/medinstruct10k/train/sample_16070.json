@@ -1,0 +1,25 @@
+{
+  "sample_id": 16070,
+  "video_id": "ODWCaJghiF8",
+  "question": "how to measure finger range of motion with a goniometer",
+  "segment_start": "06:28",
+  "segment_end": "06:55",
+  "steps_list": [
+    {
+      "step_caption": "Stabilize the finger and demonstrate the desired bending movement.",
+      "step_caption_start": "06:28",
+      "step_caption_end": "06:37"
+    },
+    {
+      "step_caption": "Align the goniometer on the finger to establish the starting position.",
+      "step_caption_start": "06:37",
+      "step_caption_end": "06:52"
+    },
+    {
+      "step_caption": "Instruct the patient to bend their finger to measure the active range of motion.",
+      "step_caption_start": "06:52",
+      "step_caption_end": "06:55"
+    }
+  ],
+  "video_length": 429
+}

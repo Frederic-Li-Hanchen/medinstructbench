@@ -1,0 +1,45 @@
+{
+  "sample_id": 59490,
+  "video_id": "XouRk_KYkd8",
+  "question": "how to walk with four-point gait using the crutches?",
+  "segment_start": "00:00",
+  "segment_end": "01:59",
+  "steps_list": [
+    {
+      "step_caption": "Stand straight to start the process.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Keep the crutches facing forward and never on their side.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Ensure that the knee rest is inward facing the side of the body and the strap is placed in the forearms.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Distribute the body weight between the right crutch and the two legs.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Move forward with the left crutch about 6 inches, distribute the weight among the crutches and left leg, and move forward with the right leg.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Repeat the cycle very gently and do not jump.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Move the left crutch first about 6 inches followed by the right leg, then move the right crutch forward followed by the left leg and repeat the cycle.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:59"
+    }
+  ],
+  "video_length": 126
+}

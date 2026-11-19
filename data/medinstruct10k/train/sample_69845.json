@@ -1,0 +1,35 @@
+{
+  "sample_id": 69845,
+  "video_id": "4YjFZoQ47do",
+  "question": "how to put on sterile gloves?",
+  "segment_start": "04:55",
+  "segment_end": "06:54",
+  "steps_list": [
+    {
+      "step_caption": "Open the outer wrapping of the sterile glove kit.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "05:18"
+    },
+    {
+      "step_caption": "Open the inner wrapping to expose the sterile gloves.",
+      "step_caption_start": "05:18",
+      "step_caption_end": "05:30"
+    },
+    {
+      "step_caption": "Wash your hands using hand sanitizer.",
+      "step_caption_start": "05:30",
+      "step_caption_end": "05:38"
+    },
+    {
+      "step_caption": "Put on the first sterile glove by grasping the inside of the cuff.",
+      "step_caption_start": "05:38",
+      "step_caption_end": "06:08"
+    },
+    {
+      "step_caption": "Put on the second sterile glove by sliding your gloved fingers under its cuff.",
+      "step_caption_start": "06:08",
+      "step_caption_end": "06:54"
+    }
+  ],
+  "video_length": 819
+}

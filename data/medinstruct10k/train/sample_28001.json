@@ -1,0 +1,30 @@
+{
+  "sample_id": 28001,
+  "video_id": "jvbsEhS7p2o",
+  "question": "how to clean the dome of a hearing aid with a tissue?",
+  "segment_start": "00:00",
+  "segment_end": "01:06",
+  "steps_list": [
+    {
+      "step_caption": "Grab a tissue.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:07"
+    },
+    {
+      "step_caption": "Pinch and wipe the dome of the hearing aid with the tissue to remove earwax.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Discard the used tissue.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Open the battery door to turn off the hearing aid.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:06"
+    }
+  ],
+  "video_length": 100
+}

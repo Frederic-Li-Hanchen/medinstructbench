@@ -1,0 +1,30 @@
+{
+  "sample_id": 24450,
+  "video_id": "zUG_cQY8rdw",
+  "question": "how to collect a urine specimen from a Foley catheter port",
+  "segment_start": "09:31",
+  "segment_end": "09:55",
+  "steps_list": [
+    {
+      "step_caption": "Check the catheter bag and clamp the tubing to collect urine.",
+      "step_caption_start": "09:31",
+      "step_caption_end": "09:43"
+    },
+    {
+      "step_caption": "Retrieve a sample cup for the specimen.",
+      "step_caption_start": "09:43",
+      "step_caption_end": "09:46"
+    },
+    {
+      "step_caption": "Prepare a needle and syringe to aspirate the urine.",
+      "step_caption_start": "09:46",
+      "step_caption_end": "09:51"
+    },
+    {
+      "step_caption": "Clean the aspiration port with an alcohol wipe.",
+      "step_caption_start": "09:51",
+      "step_caption_end": "09:55"
+    }
+  ],
+  "video_length": 790
+}

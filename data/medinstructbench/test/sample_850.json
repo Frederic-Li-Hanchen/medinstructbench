@@ -1,0 +1,22 @@
+{
+  "sample_id": 850,
+  "question": "How to do warm-up before stretching?",
+  "video_id": "6jHsraw2NIk",
+  "segment_start": "01:27",
+  "segment_end": "01:49",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Roll the shoulders in continuous circles to warm up the muscles.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Reverse direction and roll the shoulders five to ten times the other way.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:49"
+    }
+  ],
+  "video_length": 485
+}

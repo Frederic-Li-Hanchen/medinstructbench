@@ -1,0 +1,22 @@
+{
+  "sample_id": 3031,
+  "question": "How to improve blood flow to treat varicose veins by performing calf raises or heel raises?",
+  "video_id": "G_AzQnDFaBU",
+  "segment_start": "02:30",
+  "segment_end": "03:07",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand with your feet about shoulder-width apart, holding a countertop or sturdy chair if needed for balance.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Raise your heels off the ground and slowly lower them back down, starting with 10 repetitions.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "03:07"
+    }
+  ],
+  "video_length": 241
+}

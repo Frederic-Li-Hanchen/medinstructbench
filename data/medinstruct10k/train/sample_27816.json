@@ -1,0 +1,25 @@
+{
+  "sample_id": 27816,
+  "video_id": "cY5N8cks0Vw",
+  "question": "how to switch roles during two-rescuer infant CPR",
+  "segment_start": "03:25",
+  "segment_end": "04:00",
+  "steps_list": [
+    {
+      "step_caption": "Call out for a switch when the compressor's hands get fatigued.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:47"
+    },
+    {
+      "step_caption": "Move around the infant to swap positions with the other rescuer.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "03:55"
+    },
+    {
+      "step_caption": "Get into position to resume CPR in the new roles.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:00"
+    }
+  ],
+  "video_length": 371
+}

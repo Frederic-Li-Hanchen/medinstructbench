@@ -1,0 +1,42 @@
+{
+  "sample_id": 19,
+  "question": "How to fix a crooked lower back with lying back extensions?",
+  "video_id": "EKQCj8LeO_I",
+  "segment_start": "01:03",
+  "segment_end": "03:32",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie face down on a bed or mat with a pillow under your hips, pelvis and stomach for support.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Prop up on your elbows to extend the lower back backwards.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Start propped up in the comfortable position leaning to your tilted side and hold for about 15 seconds.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Relax down from the elbows and slowly try to straighten your body toward midline.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Prop back up on your elbows to extend the lower back, repeating and inching over further each time within your comfort level until you are straight.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Once straight, slowly shift toward the opposite side to a comfortable stretch and keep repeating.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:32"
+    }
+  ],
+  "video_length": 408
+}

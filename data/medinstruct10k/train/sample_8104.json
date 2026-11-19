@@ -1,0 +1,30 @@
+{
+  "sample_id": 8104,
+  "video_id": "gL69gVPPMCY",
+  "question": "how to walk with crutches?",
+  "segment_start": "00:00",
+  "segment_end": "01:17",
+  "steps_list": [
+    {
+      "step_caption": "Ensure proper placement of crutches under your arms.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Walk with the injured leg out in front to get a natural swinging motion.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Keep the weight on your arms and do not come down with force onto your leg.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Walk with the injured leg pointing down during the later stage of recovery.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:17"
+    }
+  ],
+  "video_length": 78
+}

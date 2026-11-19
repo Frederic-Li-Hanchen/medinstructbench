@@ -1,0 +1,20 @@
+{
+  "sample_id": 16192,
+  "video_id": "g0ldWWPS0rs",
+  "question": "how to wrap a burn wound?",
+  "segment_start": "00:54",
+  "segment_end": "01:32",
+  "steps_list": [
+    {
+      "step_caption": "Cover the burn area with bandage material",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Wrap the bandage to secure it in place",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:32"
+    }
+  ],
+  "video_length": 103
+}

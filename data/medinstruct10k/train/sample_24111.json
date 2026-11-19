@@ -1,0 +1,20 @@
+{
+  "sample_id": 24111,
+  "video_id": "P29UJm33GKE",
+  "question": "how to use a sterile drape and prepare Betadine for a medical procedure?",
+  "segment_start": "03:59",
+  "segment_end": "04:35",
+  "steps_list": [
+    {
+      "step_caption": "Adjust your sterile gloves and unfold the sterile drape from the kit.",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:18"
+    },
+    {
+      "step_caption": "Remove the tweezers and Betadine packet from the kit, and verify the patient does not have an iodine allergy.",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:35"
+    }
+  ],
+  "video_length": 643
+}

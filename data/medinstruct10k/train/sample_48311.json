@@ -1,0 +1,35 @@
+{
+  "sample_id": 48311,
+  "video_id": "T17Q6qCt00Q",
+  "question": "how to use the kangaroo joey pump?",
+  "segment_start": "09:38",
+  "segment_end": "10:35",
+  "steps_list": [
+    {
+      "step_caption": "View the history of the pump.",
+      "step_caption_start": "09:38",
+      "step_caption_end": "09:53"
+    },
+    {
+      "step_caption": "Press done to return to the previous screen.",
+      "step_caption_start": "09:53",
+      "step_caption_end": "09:58"
+    },
+    {
+      "step_caption": "Review the feed error screen.",
+      "step_caption_start": "09:58",
+      "step_caption_end": "10:08"
+    },
+    {
+      "step_caption": "Press and hold the power button to turn off the pump.",
+      "step_caption_start": "10:08",
+      "step_caption_end": "10:21"
+    },
+    {
+      "step_caption": "Select the KTO option to keep the feeding tube open.",
+      "step_caption_start": "10:21",
+      "step_caption_end": "10:35"
+    }
+  ],
+  "video_length": 835
+}

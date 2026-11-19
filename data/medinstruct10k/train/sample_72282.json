@@ -1,0 +1,30 @@
+{
+  "sample_id": 72282,
+  "video_id": "Q9ecZm1VIOo",
+  "question": "how to check for breathing and signs of life in an unresponsive adult?",
+  "segment_start": "00:19",
+  "segment_end": "01:08",
+  "steps_list": [
+    {
+      "step_caption": "Tap the person and shout to check for responsiveness.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Call 911 immediately or direct someone else to do so.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Ensure the person is lying flat on their back, then look, listen, and feel for normal breathing and signs of life for up to 10 seconds.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "If the person is not breathing normally, begin CPR by placing your hands on the center of their chest.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:08"
+    }
+  ],
+  "video_length": 134
+}

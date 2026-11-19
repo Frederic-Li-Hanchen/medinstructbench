@@ -1,0 +1,25 @@
+{
+  "sample_id": 51719,
+  "video_id": "Ma-RT0W3KBo",
+  "question": "how to prepare a saline solution for a neti pot",
+  "segment_start": "03:03",
+  "segment_end": "03:39",
+  "steps_list": [
+    {
+      "step_caption": "Take half a spoonful of salt.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:12"
+    },
+    {
+      "step_caption": "Put the salt into the neti pot.",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:26"
+    },
+    {
+      "step_caption": "Stir the solution to dissolve the salt.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:39"
+    }
+  ],
+  "video_length": 703
+}

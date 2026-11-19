@@ -1,0 +1,30 @@
+{
+  "sample_id": 61177,
+  "video_id": "Llae42gRjDA",
+  "question": "how to measure the lateral deviation of the jaw?",
+  "segment_start": "01:51",
+  "segment_end": "04:26",
+  "steps_list": [
+    {
+      "step_caption": "Measure the protrusion of the bottom jaw.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Identify the starting point for measuring the lateral deviation of the jaw.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Measure the excursion of the jaw as the patient moves it to the left.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:55"
+    },
+    {
+      "step_caption": "Measure the excursion of the jaw as the patient moves it to the right.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:26"
+    }
+  ],
+  "video_length": 265
+}

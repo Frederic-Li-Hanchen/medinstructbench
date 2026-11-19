@@ -1,0 +1,35 @@
+{
+  "sample_id": 7993,
+  "video_id": "bvtCcN4lvpA",
+  "question": "how to use the crutches?",
+  "segment_start": "01:06",
+  "segment_end": "01:56",
+  "steps_list": [
+    {
+      "step_caption": "Hold the crutches to the sides of your body.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Place the crutches forward a comfortable distance.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Step forward with the operative leg and use your hands to control your body weight.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Step forward with the non-operative leg to meet the operative leg.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Review the important safety points for using crutches.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:56"
+    }
+  ],
+  "video_length": 185
+}

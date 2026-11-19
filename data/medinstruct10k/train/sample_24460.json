@@ -1,0 +1,30 @@
+{
+  "sample_id": 24460,
+  "video_id": "wqDwMGkBGQs",
+  "question": "how to prepare for a male urinary catheterization",
+  "segment_start": "01:15",
+  "segment_end": "02:01",
+  "steps_list": [
+    {
+      "step_caption": "Provide privacy and pull the gown back.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Position the patient.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Decide where to place the tray.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Wash your hands.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:01"
+    }
+  ],
+  "video_length": 861
+}

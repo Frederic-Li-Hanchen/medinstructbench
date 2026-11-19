@@ -1,0 +1,30 @@
+{
+  "sample_id": 8010,
+  "video_id": "vPsA7SyuKZo",
+  "question": "how to use crutches on stairs with a railing?",
+  "segment_start": "03:13",
+  "segment_end": "04:43",
+  "steps_list": [
+    {
+      "step_caption": "Hold the railing with one hand and your crutch with the other, keeping your injured leg bent and off the ground.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:43"
+    },
+    {
+      "step_caption": "Push down firmly on the crutch and railing, and step up with your good leg to climb the stairs.",
+      "step_caption_start": "03:43",
+      "step_caption_end": "04:01"
+    },
+    {
+      "step_caption": "When preparing to go down, hold the railing and one crutch, and stand near the edge of the stair with your injured leg in front.",
+      "step_caption_start": "04:01",
+      "step_caption_end": "04:20"
+    },
+    {
+      "step_caption": "Lower the crutch to the step below, support your weight with your hands, and step down with your good leg.",
+      "step_caption_start": "04:20",
+      "step_caption_end": "04:43"
+    }
+  ],
+  "video_length": 412
+}

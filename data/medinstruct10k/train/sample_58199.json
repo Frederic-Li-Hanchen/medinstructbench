@@ -1,0 +1,35 @@
+{
+  "sample_id": 58199,
+  "video_id": "v8LtkK2KLtI",
+  "question": "how to remove the cap from the syringe?",
+  "segment_start": "03:02",
+  "segment_end": "03:54",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands and put on gloves.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Recheck the medication kit and medical order.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:22"
+    },
+    {
+      "step_caption": "Make sure the delivery device is in the ready mode.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Remove clothing from the buttocks and drape the area with a barrier.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:48"
+    },
+    {
+      "step_caption": "Push up on the cap with your thumb and pull to remove it from the syringe.",
+      "step_caption_start": "03:48",
+      "step_caption_end": "03:54"
+    }
+  ],
+  "video_length": 359
+}

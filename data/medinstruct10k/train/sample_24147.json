@@ -1,0 +1,25 @@
+{
+  "sample_id": 24147,
+  "video_id": "t9chmk8iFno",
+  "question": "how to set up a waste bag from a medical kit packaging",
+  "segment_start": "01:57",
+  "segment_end": "02:37",
+  "steps_list": [
+    {
+      "step_caption": "Open the medical kit and remove its contents from the packaging.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Fold down the top edges of the empty packaging bag to create an open waste receptacle.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Position the bag near the patient for easy disposal of items during the procedure.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:37"
+    }
+  ],
+  "video_length": 462
+}

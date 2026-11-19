@@ -1,0 +1,52 @@
+{
+  "sample_id": 722,
+  "question": "How to preserve body parts in case of severed parts? ",
+  "video_id": "4zyM_6VyDAk",
+  "segment_start": "01:06",
+  "segment_end": "02:12",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Keep gloves on throughout and avoid touching the cut end of the severed finger.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Gently rinse the severed finger with bottled or tap water.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Wrap the finger gently in sterile gauze or a clean cloth.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Prepare a bag of ice or a cold pack, without placing the finger directly on the ice.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Place the ice and the gauze-wrapped finger together in a bag.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Zip the bag closed.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Give the package to the EMS crew, or bring it with you to the hospital.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Tell the medical staff what time the finger was cut off and that the bag contains the finger.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:12"
+    }
+  ],
+  "video_length": 147
+}

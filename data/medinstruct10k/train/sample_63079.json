@@ -1,0 +1,30 @@
+{
+  "sample_id": 63079,
+  "video_id": "C7htunahCFk",
+  "question": "how to pull a loose tooth with a squirrel",
+  "segment_start": "00:00",
+  "segment_end": "02:57",
+  "steps_list": [
+    {
+      "step_caption": "Tie one end of a piece of dental floss to the loose tooth.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Tie the other end of the floss to a piece of food and place it on a nearby surface.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Wait for a squirrel to grab the food and run away, pulling the tooth out.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Retrieve the tooth from the floss after the squirrel drops it.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:57"
+    }
+  ],
+  "video_length": 198
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 65530,
+  "video_id": "VYz7g13DCbQ",
+  "question": "how to gargle with cayenne pepper to treat a sore throat?",
+  "segment_start": "00:07",
+  "segment_end": "01:32",
+  "steps_list": [
+    {
+      "step_caption": "Fill a glass with warm water.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Add 1/4 teaspoon cayenne pepper to glass of warm water.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Stir the mixture well.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Gargle the mixture for at least 60 seconds and repeat several times throughout the day.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:32"
+    }
+  ],
+  "video_length": 185
+}

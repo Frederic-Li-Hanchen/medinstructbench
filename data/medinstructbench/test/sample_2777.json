@@ -1,0 +1,52 @@
+{
+  "sample_id": 2777,
+  "question": "How to use ear drops effectively in the ear?",
+  "video_id": "v0HODFTrkqs",
+  "segment_start": "00:04",
+  "segment_end": "00:25",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Position the head so the affected ear faces upright.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:06"
+    },
+    {
+      "step_caption": "Pull the outer ear to straighten the ear canal so you can see down it.",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:09"
+    },
+    {
+      "step_caption": "Apply one drop into the ear canal.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:11"
+    },
+    {
+      "step_caption": "Press on the tragus at the front of the ear to help the drop run down to the eardrum.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Apply the next drop into the ear canal.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Press on the tragus again to move the drop down the canal.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:20"
+    },
+    {
+      "step_caption": "Apply the next drop, continuing until all prescribed drops (usually five) are placed.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Press on the tragus again after the drop.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:25"
+    }
+  ],
+  "video_length": 36
+}

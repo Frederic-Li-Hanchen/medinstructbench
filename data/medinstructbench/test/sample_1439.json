@@ -1,0 +1,42 @@
+{
+  "sample_id": 1439,
+  "question": "How can I do exercise for scapular stabilization using a single arm?",
+  "video_id": "ldUwIBccnuw",
+  "segment_start": "02:55",
+  "segment_end": "04:14",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Pull your right shoulder blade down toward your ribs.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:20"
+    },
+    {
+      "step_caption": "Pull your left shoulder blade down while engaging your abs.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:26"
+    },
+    {
+      "step_caption": "Switch sides and pull your right shoulder blade down again.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Pull your left shoulder blade down and dig it into your ribs.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Switch to the right side and pull the shoulder blade down with your palms facing forward.",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:08"
+    },
+    {
+      "step_caption": "Perform a last left-side shoulder blade pull-down.",
+      "step_caption_start": "04:08",
+      "step_caption_end": "04:14"
+    }
+  ],
+  "video_length": 1063
+}

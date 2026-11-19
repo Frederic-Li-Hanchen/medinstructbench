@@ -1,0 +1,30 @@
+{
+  "sample_id": 2805,
+  "video_id": "IjagQ3-px-A",
+  "question": "how to apply a tourniquet?",
+  "segment_start": "02:44",
+  "segment_end": "03:40",
+  "steps_list": [
+    {
+      "step_caption": "Apply padding to the skin to prevent damage before applying the tourniquet.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Position the tourniquet two to four inches proximal to the wound.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Pull the tourniquet strap tightly around the limb and fasten it.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Twist the windlass rod until the bleeding stops and lock it into the clip.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:40"
+    }
+  ],
+  "video_length": 292
+}

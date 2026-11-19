@@ -1,0 +1,27 @@
+{
+  "sample_id": 2697,
+  "question": "How to sleep or lie down properly to avoid poor posture?",
+  "video_id": "EnAyXA3_Mo4",
+  "segment_start": "02:01",
+  "segment_end": "04:18",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie down on your back in bed, avoiding a thick or doubled-up pillow and holding a phone with the head pushed forward.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Replace the thick pillow with a thin pillow to keep the head in good posture through the night.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:49"
+    },
+    {
+      "step_caption": "Slip a piece of plywood between the mattress and box spring to firm up a worn-out mattress.",
+      "step_caption_start": "03:49",
+      "step_caption_end": "04:18"
+    }
+  ],
+  "video_length": 600
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 30945,
+  "video_id": "XDTWRMs07XU",
+  "question": "how to identify and use surgical forceps for handling tissue?",
+  "segment_start": "07:18",
+  "segment_end": "08:09",
+  "steps_list": [
+    {
+      "step_caption": "Identify the Debakey tissue forceps",
+      "step_caption_start": "07:18",
+      "step_caption_end": "07:33"
+    },
+    {
+      "step_caption": "Identify the ridges on the inner gripping surface",
+      "step_caption_start": "07:33",
+      "step_caption_end": "07:47"
+    },
+    {
+      "step_caption": "Grip the tissue gently with the forceps",
+      "step_caption_start": "07:47",
+      "step_caption_end": "08:09"
+    }
+  ],
+  "video_length": 1022
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 8450,
+  "video_id": "58XKideO4CY",
+  "question": "how to remove prescription lenses from the eye?",
+  "segment_start": "00:55",
+  "segment_end": "03:03",
+  "steps_list": [
+    {
+      "step_caption": "Bend a Q-tip in half to create a tweezer-like tool.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Pull down your lower eyelid, place the Q-tips at the bottom of the contact lens, and pinch to remove it.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Place the removed contact lens into a container.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Repeat the process on your other eye to remove the second contact lens.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Place the second contact lens into the container and add fresh contact solution.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "03:03"
+    }
+  ],
+  "video_length": 218
+}

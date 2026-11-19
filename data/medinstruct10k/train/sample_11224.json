@@ -1,0 +1,30 @@
+{
+  "sample_id": 11224,
+  "video_id": "-CIXBfvBi9Y",
+  "question": "how to apply support tape to the foot for treatment of plantar fasciitis?",
+  "segment_start": "00:15",
+  "segment_end": "01:23",
+  "steps_list": [
+    {
+      "step_caption": "Clean and dry the foot.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Anchor the first piece of tape at the bottom of the foot and pull it up the heel and Achilles.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Anchor the second piece of tape on the inside of the ankle and stretch it down the side and around the bottom of the foot to the opposite ankle bone.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Anchor the third piece of tape below the second piece, apply with no stretch to the ankle bone, and use full stretch to wrap around the bottom of the foot and up the other side.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:23"
+    }
+  ],
+  "video_length": 113
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 72359,
+  "video_id": "HgT_zlvBo0A",
+  "question": "how to treat a knife wound?",
+  "segment_start": "00:31",
+  "segment_end": "01:22",
+  "steps_list": [
+    {
+      "step_caption": "Apply direct pressure to the wound to slow down the bleeding.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Do not remove an impaled knife, but pack material around it to stabilize it and secure it with tape.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:22"
+    }
+  ],
+  "video_length": 82
+}

@@ -1,0 +1,55 @@
+{
+  "sample_id": 3630,
+  "video_id": "5ioZYvpSk-w",
+  "question": "how to properly put in contact lenses?",
+  "segment_start": "00:02",
+  "segment_end": "02:25",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands thoroughly with soap and water.",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:10"
+    },
+    {
+      "step_caption": "Dry your hands with a clean towel.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Remove the contact lens from its case and rinse it with solution if needed.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Check the contact lens to make sure it is not inside out using the U-shape, taco, or laser marking tests.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Hold your upper eyelid with your non-dominant hand to prevent blinking.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Pull down your lower eyelid using a finger on your dominant hand.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Place the contact lens gently onto the front of your eye.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Release your eyelids one at a time, then gently close your eyes and move them around to help the lens settle.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Open your eyes and blink a few times to ensure the lens is comfortable and properly placed.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:25"
+    }
+  ],
+  "video_length": 220
+}

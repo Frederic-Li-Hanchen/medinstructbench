@@ -1,0 +1,22 @@
+{
+  "sample_id": 501,
+  "question": "How to know if you have wearing of cartilage or arthritis in the hip?",
+  "video_id": "bdsc241YuFc",
+  "segment_start": "03:32",
+  "segment_end": "04:27",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit on a high surface so your feet dangle.",
+      "step_caption_start": "03:32",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "With knees bent at a right angle, swing the lower legs outward to test hip rotation and compare the two sides.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "04:27"
+    }
+  ],
+  "video_length": 672
+}

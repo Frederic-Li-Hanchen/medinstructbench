@@ -1,0 +1,25 @@
+{
+  "sample_id": 6342,
+  "video_id": "CFboEDCpUpo",
+  "question": "how to fix a wax back that does not turn on?",
+  "segment_start": "02:35",
+  "segment_end": "03:02",
+  "steps_list": [
+    {
+      "step_caption": "Read the instruction manual to troubleshoot the issue.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Search the internet for a solution.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Inspect the battery compartment and correct the battery orientation.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "03:02"
+    }
+  ],
+  "video_length": 351
+}

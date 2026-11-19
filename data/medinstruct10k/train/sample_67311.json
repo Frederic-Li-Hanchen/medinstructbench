@@ -1,0 +1,20 @@
+{
+  "sample_id": 67311,
+  "video_id": "Madpu5b777c",
+  "question": "how to perform CPR (cardiopulmonary resuscitation)",
+  "segment_start": "01:35",
+  "segment_end": "01:59",
+  "steps_list": [
+    {
+      "step_caption": "Perform 30 chest compressions",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Give two rescue breaths",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:59"
+    }
+  ],
+  "video_length": 118
+}

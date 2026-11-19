@@ -1,0 +1,30 @@
+{
+  "sample_id": 69534,
+  "video_id": "OZDaBsnDV7s",
+  "question": "how to apply calamine cream to the g-tube site?",
+  "segment_start": "01:09",
+  "segment_end": "03:10",
+  "steps_list": [
+    {
+      "step_caption": "Open the calamine cream container.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Scoop a small amount of calamine cream onto a Q-tip.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Apply the calamine cream around the G-tube site.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Place a G-tube cover around the site and snap it closed.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "03:10"
+    }
+  ],
+  "video_length": 224
+}

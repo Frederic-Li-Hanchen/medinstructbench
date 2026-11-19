@@ -1,0 +1,25 @@
+{
+  "sample_id": 11245,
+  "video_id": "gpDHj3yOVDQ",
+  "question": "how to measure the length of the tape?",
+  "segment_start": "00:49",
+  "segment_end": "01:21",
+  "steps_list": [
+    {
+      "step_caption": "Ensure your foot is in a seated position.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Measure the tape from the base of the toes to the back of the heel.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Allow extra length for the tape to run over the toes.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:21"
+    }
+  ],
+  "video_length": 344
+}

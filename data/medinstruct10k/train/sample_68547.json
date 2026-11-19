@@ -1,0 +1,45 @@
+{
+  "sample_id": 68547,
+  "video_id": "Tqf6QI3ZWwk",
+  "question": "how to use an automated external defibrillator (aed) and perform cpr?",
+  "segment_start": "01:13",
+  "segment_end": "03:17",
+  "steps_list": [
+    {
+      "step_caption": "Take out the AED pads from the bag",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Peel off the plastic from the first pad and place it firmly on the right side of the chest",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Peel off the plastic from the second pad and place it firmly on the left side of the chest, under the arm",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Step away from the patient when the AED says to stand clear",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Press the flashing button when the AED tells you to deliver a shock",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Perform chest compressions by pushing hard and fast in the center of the chest",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Give two rescue breaths and then go back to giving chest compressions",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:17"
+    }
+  ],
+  "video_length": 223
+}

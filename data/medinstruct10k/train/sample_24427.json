@@ -1,0 +1,30 @@
+{
+  "sample_id": 24427,
+  "video_id": "YACtesAiLlU",
+  "question": "how to inflate the retention balloon during foley catheter insertion",
+  "segment_start": "05:45",
+  "segment_end": "06:26",
+  "steps_list": [
+    {
+      "step_caption": "Depress the plunger of the syringe to inject the entire volume of water, keeping steady pressure.",
+      "step_caption_start": "05:45",
+      "step_caption_end": "05:55"
+    },
+    {
+      "step_caption": "Gently pull back on the catheter to verify the balloon is securely positioned.",
+      "step_caption_start": "05:55",
+      "step_caption_end": "06:10"
+    },
+    {
+      "step_caption": "Hold the catheter in place and detach the syringe by unscrewing it.",
+      "step_caption_start": "06:10",
+      "step_caption_end": "06:17"
+    },
+    {
+      "step_caption": "Conclude the procedure and start clearing away the sterile equipment.",
+      "step_caption_start": "06:17",
+      "step_caption_end": "06:26"
+    }
+  ],
+  "video_length": 533
+}

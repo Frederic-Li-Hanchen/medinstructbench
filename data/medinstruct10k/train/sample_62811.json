@@ -1,0 +1,40 @@
+{
+  "sample_id": 62811,
+  "video_id": "D2f7Rt7DCO0",
+  "question": "how to use an autoclave?",
+  "segment_start": "00:02",
+  "segment_end": "02:51",
+  "steps_list": [
+    {
+      "step_caption": "Place the tools on the tray.",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Add distilled water to the reservoir on top of the unit.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Depress the fill lever to allow water into the chamber.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Close the door and pull the handle to seal.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Set the timer to 15 minutes, then reset it to three minutes.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Release the pressure and let the tools cool.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:51"
+    }
+  ],
+  "video_length": 171
+}

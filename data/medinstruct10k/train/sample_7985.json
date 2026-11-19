@@ -1,0 +1,30 @@
+{
+  "sample_id": 7985,
+  "video_id": "HgwepDw3svY",
+  "question": "how to walk stairs with crutches?",
+  "segment_start": "03:40",
+  "segment_end": "05:09",
+  "steps_list": [
+    {
+      "step_caption": "Move one crutch over to the other arm to start walking.",
+      "step_caption_start": "03:40",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Place both crutches in one hand and grab the railing with the other to hop up the stairs leading with your uninjured leg.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "04:29"
+    },
+    {
+      "step_caption": "Place both crutches in one hand and grab the railing with the other to step down the stairs leading with the crutches.",
+      "step_caption_start": "04:29",
+      "step_caption_end": "04:55"
+    },
+    {
+      "step_caption": "Keep both crutches under your arms and hop up the stairs leading with your uninjured leg.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "05:09"
+    }
+  ],
+  "video_length": 359
+}

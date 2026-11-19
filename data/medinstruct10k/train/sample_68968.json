@@ -1,0 +1,65 @@
+{
+  "sample_id": 68968,
+  "video_id": "G4fcXo-xij4",
+  "question": "how to use an automated external defibrillator?",
+  "segment_start": "00:16",
+  "segment_end": "01:43",
+  "steps_list": [
+    {
+      "step_caption": "Retrieve the AED",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Expose the victim's chest",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Open the AED pads",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Apply the pads",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Ensure wires are attached to the AED box",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Move away from the victim",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Allow the AED to analyze the rhythm",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Check the electrodes if prompted",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Deliver a shock if prompted",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Resume CPR for 2 minutes if the victim is unresponsive",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Repeat steps 5 to 9 if necessary",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:43"
+    }
+  ],
+  "video_length": 103
+}

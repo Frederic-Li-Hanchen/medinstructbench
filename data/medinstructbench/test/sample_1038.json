@@ -1,0 +1,42 @@
+{
+  "sample_id": 1038,
+  "question": "How should you do an exercise that extends your shoulder and reduce shoulder pain? ",
+  "video_id": "hRJ8FomWC1g",
+  "segment_start": "07:18",
+  "segment_end": "09:40",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Hold the stick vertically behind you with the affected arm reaching back and the thumb pointing down.",
+      "step_caption_start": "07:18",
+      "step_caption_end": "07:30"
+    },
+    {
+      "step_caption": "Move your hand up the stick as far as possible.",
+      "step_caption_start": "07:30",
+      "step_caption_end": "07:32"
+    },
+    {
+      "step_caption": "Squat to stretch the shoulder with pressure on and off, stopping if pain increases.",
+      "step_caption_start": "07:32",
+      "step_caption_end": "08:06"
+    },
+    {
+      "step_caption": "Alternatively, stand and pull the stick backward behind you with a rowing motion, applying pressure on and off.",
+      "step_caption_start": "08:06",
+      "step_caption_end": "08:32"
+    },
+    {
+      "step_caption": "Perform the chicken-wing stretch: hold the stick behind your back, bring the arm up, then pull it out to the side, applying pressure on and off.",
+      "step_caption_start": "08:32",
+      "step_caption_end": "08:47"
+    },
+    {
+      "step_caption": "Pull the stick out to the side with pressure on and off until you feel a painless stretch.",
+      "step_caption_start": "08:47",
+      "step_caption_end": "09:40"
+    }
+  ],
+  "video_length": 626
+}

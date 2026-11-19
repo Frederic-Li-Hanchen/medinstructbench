@@ -1,0 +1,20 @@
+{
+  "sample_id": 51711,
+  "video_id": "g0w7Q2aQCpo",
+  "question": "how to force water out of the nose using a glass of saline water",
+  "segment_start": "10:58",
+  "segment_end": "11:48",
+  "steps_list": [
+    {
+      "step_caption": "Put saline water in mouth",
+      "step_caption_start": "10:58",
+      "step_caption_end": "11:31"
+    },
+    {
+      "step_caption": "Force the water out of the nose",
+      "step_caption_start": "11:31",
+      "step_caption_end": "11:48"
+    }
+  ],
+  "video_length": 1288
+}

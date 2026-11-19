@@ -1,0 +1,30 @@
+{
+  "sample_id": 27699,
+  "video_id": "-f4zyFhlviU",
+  "question": "how to treat a person in cardiac arrest?",
+  "segment_start": "01:04",
+  "segment_end": "02:53",
+  "steps_list": [
+    {
+      "step_caption": "Open the patient's airway and check for signs of life.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Call the arrest team and get a crash trolley.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Lay the patient flat on their back.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Perform chest compressions at a rate of 100-120 compressions per minute.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:53"
+    }
+  ],
+  "video_length": 300
+}

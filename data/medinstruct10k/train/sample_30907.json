@@ -1,0 +1,25 @@
+{
+  "sample_id": 30907,
+  "video_id": "62ONh0hzTEI",
+  "question": "how to identify surgical instruments for a gynecological procedure?",
+  "segment_start": "20:40",
+  "segment_end": "21:00",
+  "steps_list": [
+    {
+      "step_caption": "Inspect the tip of the Kocher clamp",
+      "step_caption_start": "20:40",
+      "step_caption_end": "20:49"
+    },
+    {
+      "step_caption": "Locate the longer Kocher clamps on the table",
+      "step_caption_start": "20:49",
+      "step_caption_end": "20:53"
+    },
+    {
+      "step_caption": "Identify the Hegar needle holders",
+      "step_caption_start": "20:53",
+      "step_caption_end": "21:00"
+    }
+  ],
+  "video_length": 1386
+}

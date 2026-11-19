@@ -1,0 +1,27 @@
+{
+  "sample_id": 3146,
+  "question": "How can I do a single knee to chest stretch to treat sciatic nerve pain due to the generative disc?",
+  "video_id": "bgY7uWPOlRA",
+  "segment_start": "06:34",
+  "segment_end": "07:06",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lying supine, extend the right leg out straight on the table.",
+      "step_caption_start": "06:34",
+      "step_caption_end": "06:38"
+    },
+    {
+      "step_caption": "Hug the left knee and pull it toward the chest, then hold for 20 seconds.",
+      "step_caption_start": "06:38",
+      "step_caption_end": "07:02"
+    },
+    {
+      "step_caption": "Repeat the knee-to-chest stretch on the right side, holding for 20 seconds, three times.",
+      "step_caption_start": "07:02",
+      "step_caption_end": "07:06"
+    }
+  ],
+  "video_length": 841
+}

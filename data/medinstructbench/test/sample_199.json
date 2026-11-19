@@ -1,0 +1,32 @@
+{
+  "sample_id": 199,
+  "question": "How to do exercise that focuses on internal hip rotation using a towel to self-pop your hips for instant pain relief? ",
+  "video_id": "cIWsevPWKkY",
+  "segment_start": "02:12",
+  "segment_end": "03:09",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Fold an average hand-drying towel to use for the stretch.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Place the towel on the outside of the knee on the side being treated, with that foot flat and the knee bent.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Cross the other leg and press its ankle into the outside of the towel-side knee as an anchor.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Use the crossed leg to drive the towel-side knee inward into hip internal rotation and hold, repeating up to five times.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "03:09"
+    }
+  ],
+  "video_length": 776
+}

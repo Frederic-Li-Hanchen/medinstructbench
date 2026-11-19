@@ -1,0 +1,27 @@
+{
+  "sample_id": 1501,
+  "question": "How to identify if you may have leg numbness from tarsal tunnel syndrome?",
+  "video_id": "_-h1KxHfzho",
+  "segment_start": "02:41",
+  "segment_end": "03:47",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Have the patient sit with the leg flexed at the knee and the foot resting on the table.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Locate the posterior tibial nerve running behind the medial malleolus through the tarsal tunnel.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Tap just below the medial malleolus for about 30 seconds and check for symptoms radiating into the foot.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:47"
+    }
+  ],
+  "video_length": 633
+}

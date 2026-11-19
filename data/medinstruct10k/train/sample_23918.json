@@ -1,0 +1,35 @@
+{
+  "sample_id": 23918,
+  "video_id": "7mzL_EeyQbY",
+  "question": "how to prepare a medication for injection into the vastus lateralis muscle",
+  "segment_start": "00:12",
+  "segment_end": "00:47",
+  "steps_list": [
+    {
+      "step_caption": "Pick up the syringe containing sterile water.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Inject the sterile water into the medication vial.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Shake the vial to mix the medication.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Draw the mixed medication back into the syringe.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Identify the vastus lateralis muscle for injection.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:47"
+    }
+  ],
+  "video_length": 115
+}

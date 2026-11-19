@@ -1,0 +1,20 @@
+{
+  "sample_id": 60971,
+  "video_id": "fkZA-C0hj6E",
+  "question": "how to perform infant chest compressions?",
+  "segment_start": "01:49",
+  "segment_end": "02:40",
+  "steps_list": [
+    {
+      "step_caption": "Check the infant for breathing and call for emergency assistance.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Place two fingers below the nipple line and perform chest compressions.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:40"
+    }
+  ],
+  "video_length": 178
+}

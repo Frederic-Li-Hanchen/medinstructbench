@@ -1,0 +1,25 @@
+{
+  "sample_id": 15988,
+  "video_id": "b79_Imrc_7M",
+  "question": "how to rotate the phone until it reaches the end point?",
+  "segment_start": "01:02",
+  "segment_end": "01:21",
+  "steps_list": [
+    {
+      "step_caption": "Start the measuring process.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Rotate the phone.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Read the measurement.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:21"
+    }
+  ],
+  "video_length": 210
+}

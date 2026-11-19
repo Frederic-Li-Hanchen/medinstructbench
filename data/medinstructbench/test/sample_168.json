@@ -1,0 +1,37 @@
+{
+  "sample_id": 168,
+  "question": "How one can maximize their shoulder motion by stretching a resistance band vertically after shoulder replacement surgery?",
+  "video_id": "7asp5IGATWI",
+  "segment_start": "03:12",
+  "segment_end": "03:46",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Anchor the TheraBand under your foot and raise the arm forward in front of the body to shoulder level.",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Raise the arm with the band about 45 degrees out to the side (abduction) to shoulder level.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Raise the arm forward in front of the body again with the band.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:36"
+    },
+    {
+      "step_caption": "Raise the arm out to the side to shoulder level and hold for a two count.",
+      "step_caption_start": "03:36",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Raise the arm forward in front of the body with the band.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "03:46"
+    }
+  ],
+  "video_length": 379
+}

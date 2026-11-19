@@ -1,0 +1,30 @@
+{
+  "sample_id": 62639,
+  "video_id": "bBaLCevkINM",
+  "question": "how to apply a contact to the eye?",
+  "segment_start": "00:56",
+  "segment_end": "02:08",
+  "steps_list": [
+    {
+      "step_caption": "Center the contact lens precisely on the plunger inserter.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Lift the upper eyelid and pull down the lower eyelid, then look slightly down and push the plunger towards the eye to insert the contact lens.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Apply rewetting drops to the suction cup to prepare for removal.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Hold both eyelids open, press the suction cup directly onto the contact lens to secure suction, and carefully pull it out of the eye.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "02:08"
+    }
+  ],
+  "video_length": 152
+}

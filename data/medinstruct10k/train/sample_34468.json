@@ -1,0 +1,30 @@
+{
+  "sample_id": 34468,
+  "video_id": "HIBx0kpmhvs",
+  "question": "how to cut the lingual part of a night guard?",
+  "segment_start": "05:28",
+  "segment_end": "07:59",
+  "steps_list": [
+    {
+      "step_caption": "Cut the outside of the material and peel it off.",
+      "step_caption_start": "05:28",
+      "step_caption_end": "06:22"
+    },
+    {
+      "step_caption": "Cut the lingual part of the night guard.",
+      "step_caption_start": "06:22",
+      "step_caption_end": "06:59"
+    },
+    {
+      "step_caption": "Make a cut through the middle and peel the remaining material off.",
+      "step_caption_start": "06:59",
+      "step_caption_end": "07:46"
+    },
+    {
+      "step_caption": "Take the night guard off the mold.",
+      "step_caption_start": "07:46",
+      "step_caption_end": "07:59"
+    }
+  ],
+  "video_length": 884
+}

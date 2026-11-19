@@ -1,0 +1,35 @@
+{
+  "sample_id": 59543,
+  "video_id": "mjqnFj8mFWo",
+  "question": "how to apply a tourniquet?",
+  "segment_start": "04:48",
+  "segment_end": "06:10",
+  "steps_list": [
+    {
+      "step_caption": "Gather and prepare the necessary materials for tourniquet application.",
+      "step_caption_start": "04:48",
+      "step_caption_end": "05:35"
+    },
+    {
+      "step_caption": "Select an appropriate size and length of stockinette.",
+      "step_caption_start": "05:35",
+      "step_caption_end": "05:48"
+    },
+    {
+      "step_caption": "Inspect the skin integrity of the patient's arm where the tourniquet will be placed.",
+      "step_caption_start": "05:48",
+      "step_caption_end": "05:54"
+    },
+    {
+      "step_caption": "Roll the stockinette and slide it onto the patient's arm.",
+      "step_caption_start": "05:54",
+      "step_caption_end": "06:05"
+    },
+    {
+      "step_caption": "Prepare wool padding as an alternative if the proper stockinette size is unavailable.",
+      "step_caption_start": "06:05",
+      "step_caption_end": "06:10"
+    }
+  ],
+  "video_length": 512
+}

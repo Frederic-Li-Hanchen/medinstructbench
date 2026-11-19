@@ -1,0 +1,57 @@
+{
+  "sample_id": 1478,
+  "question": "How should you know if your shoulder pain is caused by shoulder impingement?",
+  "video_id": "hbFm9z_bvhM",
+  "segment_start": "02:42",
+  "segment_end": "03:35",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Raise the affected arm straight ahead to 90 degrees.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Move the arm out to about 30 degrees with the thumb facing the ceiling.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Turn the hand so the thumb faces down.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Press the arm down with the other hand while resisting with the affected arm.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Raise the affected arm out to the side to 90 degrees.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:16"
+    },
+    {
+      "step_caption": "Bend the elbow and bring the arm across in front of the chest.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Place the other hand under the affected elbow.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Rotate the affected forearm downward.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Pull the affected arm further across the chest to check for shoulder pain.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:35"
+    }
+  ],
+  "video_length": 569
+}

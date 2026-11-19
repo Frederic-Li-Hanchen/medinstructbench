@@ -1,0 +1,25 @@
+{
+  "sample_id": 63275,
+  "video_id": "Qmr9S6U1EqY",
+  "question": "how to remove a loose tooth with a paper towel?",
+  "segment_start": "00:24",
+  "segment_end": "02:44",
+  "steps_list": [
+    {
+      "step_caption": "Wrap a piece of paper towel around a loose tooth.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Pull the tooth out.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Put a piece of paper towel in the mouth to stop the bleeding.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:44"
+    }
+  ],
+  "video_length": 231
+}

@@ -1,0 +1,52 @@
+{
+  "sample_id": 628,
+  "question": "How to release a tight neck with a levator scapulae stretch while sitting?",
+  "video_id": "V9j5JkWGwI8",
+  "segment_start": "03:02",
+  "segment_end": "03:54",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "While seated, reach one arm down and hold the underside of the chair to press that shoulder down.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Rotate your head to the side opposite the anchored arm.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:22"
+    },
+    {
+      "step_caption": "Place the free hand on top of your head.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Look down toward your right pocket and gently assist the stretch with the hand on your head.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:33"
+    },
+    {
+      "step_caption": "Switch sides by anchoring the other arm under the chair.",
+      "step_caption_start": "03:33",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Rotate your head to the other side.",
+      "step_caption_start": "03:37",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Place the opposite hand on top of your head.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:42"
+    },
+    {
+      "step_caption": "Look down toward your left pocket and gently press down with the hand, holding 30 seconds for two to three sets per side.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "03:54"
+    }
+  ],
+  "video_length": 306
+}

@@ -1,0 +1,32 @@
+{
+  "sample_id": 185,
+  "question": "How to improve overhead mobility by exercising with foam roll?",
+  "video_id": "YP-QZTenli4",
+  "segment_start": "09:24",
+  "segment_end": "11:42",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your side with the foam roller under your armpit and begin soft tissue rolling of the lats.",
+      "step_caption_start": "09:24",
+      "step_caption_end": "10:11"
+    },
+    {
+      "step_caption": "Continue the soft tissue work for one to two minutes, using active pin-and-stretch arm movements across the lats, teres major and rhomboids.",
+      "step_caption_start": "10:11",
+      "step_caption_end": "10:37"
+    },
+    {
+      "step_caption": "Kneel with your forearms on the foam roller and roll it out, reaching your arms all the way overhead to mobilize the lats.",
+      "step_caption_start": "10:37",
+      "step_caption_end": "11:40"
+    },
+    {
+      "step_caption": "Lie on your stomach for the next exercise.",
+      "step_caption_start": "11:40",
+      "step_caption_end": "11:42"
+    }
+  ],
+  "video_length": 876
+}

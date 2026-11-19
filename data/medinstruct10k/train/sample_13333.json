@@ -1,0 +1,35 @@
+{
+  "sample_id": 13333,
+  "video_id": "INZRc8ygKx0",
+  "question": "how to properly brush and rinse your mouth?",
+  "segment_start": "02:38",
+  "segment_end": "03:04",
+  "steps_list": [
+    {
+      "step_caption": "Brush all surfaces of your teeth.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Pour mouthwash into a small cup.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Pour the mouthwash from the cup into your mouth.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Swish the mouthwash around in your mouth.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Apply lip balm to your lips.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:04"
+    }
+  ],
+  "video_length": 196
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 20151,
+  "video_id": "qYkjR1pI4h0",
+  "question": "how to apply antacid to the eye?",
+  "segment_start": "00:52",
+  "segment_end": "01:11",
+  "steps_list": [
+    {
+      "step_caption": "Explain the procedure to the patient.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Direct the patient to their knees.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Open the patient's eyes and pour the antacid into the corner.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:11"
+    }
+  ],
+  "video_length": 70
+}

@@ -1,0 +1,42 @@
+{
+  "sample_id": 2026,
+  "question": "How to create saline soaks to relieve pain from sore nipples?",
+  "video_id": "1pMmrfLlS3Y",
+  "segment_start": "01:28",
+  "segment_end": "01:49",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Mix one cup of warm water with salt and let the salt dissolve to make a saline soak.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Pour the saline solution onto a nursing pad and let it soak in.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Place the soaked pad on the nipple and leave it for about 15 minutes.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Gently wipe the nipples off when finished.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Let the nipples air dry.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Apply lanolin cream to the nipples.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:49"
+    }
+  ],
+  "video_length": 158
+}

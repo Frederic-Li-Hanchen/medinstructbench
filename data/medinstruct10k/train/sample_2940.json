@@ -1,0 +1,30 @@
+{
+  "sample_id": 2940,
+  "video_id": "LKlu2mJ6cz4",
+  "question": "how to apply a tourniquet?",
+  "segment_start": "00:46",
+  "segment_end": "02:21",
+  "steps_list": [
+    {
+      "step_caption": "Introduce the TK4 tourniquet and its features",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Review the packaging and instructions",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Apply the tourniquet on an arm",
+      "step_caption_start": "01:27",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Apply the tourniquet on a leg",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:21"
+    }
+  ],
+  "video_length": 199
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 56624,
+  "video_id": "C2VPINb9MEg",
+  "question": "how to perform cpr and use an aed on an adult?",
+  "segment_start": "02:33",
+  "segment_end": "03:16",
+  "steps_list": [
+    {
+      "step_caption": "Remove the patient's shirt to bare the chest.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Begin CPR with chest compressions.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Turn on the AED and prepare the pads.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Pause compressions to deliver two rescue breaths.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Resume chest compressions while applying the AED pads to the patient's chest.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:16"
+    }
+  ],
+  "video_length": 450
+}

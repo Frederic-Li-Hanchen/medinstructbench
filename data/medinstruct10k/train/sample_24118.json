@@ -1,0 +1,25 @@
+{
+  "sample_id": 24118,
+  "video_id": "3AfZJ3hUcA0",
+  "question": "how to remove a catheter from the bladder?",
+  "segment_start": "04:37",
+  "segment_end": "05:16",
+  "steps_list": [
+    {
+      "step_caption": "Direct the fluid down into the toilet and wait until the urine flow is complete.",
+      "step_caption_start": "04:37",
+      "step_caption_end": "04:57"
+    },
+    {
+      "step_caption": "Pull the catheter out about a half an inch to check for additional fluid.",
+      "step_caption_start": "04:57",
+      "step_caption_end": "05:02"
+    },
+    {
+      "step_caption": "Pull the catheter completely out and use a tissue to catch the eyes of the catheter to prevent spilling.",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:16"
+    }
+  ],
+  "video_length": 342
+}

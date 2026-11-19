@@ -1,0 +1,20 @@
+{
+  "sample_id": 60282,
+  "video_id": "KtFiMMl6laU",
+  "question": "how to go up and down stairs with crutches?",
+  "segment_start": "03:46",
+  "segment_end": "04:10",
+  "steps_list": [
+    {
+      "step_caption": "Step up with your uninjured leg, then bring the crutches up to the same level.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "03:59"
+    },
+    {
+      "step_caption": "Place the crutches on the lower step, followed by your injured leg, and then bring your uninjured leg down.",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:10"
+    }
+  ],
+  "video_length": 407
+}

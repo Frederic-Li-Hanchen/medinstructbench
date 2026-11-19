@@ -1,0 +1,35 @@
+{
+  "sample_id": 20233,
+  "video_id": "TcYBgS_UtCc",
+  "question": "how to perform chest compressions?",
+  "segment_start": "00:00",
+  "segment_end": "00:51",
+  "steps_list": [
+    {
+      "step_caption": "Place the ball of your dominant hand on the center of the patient's chest.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:08"
+    },
+    {
+      "step_caption": "Interlock your other hand with the dominant hand.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:16"
+    },
+    {
+      "step_caption": "Place the ball of your dominant hand on the center of the patient's chest and interlock your other hand with it.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Push on the patient's chest to a depth of 1.5 to 2 inches.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Perform 30 compressions at a rate of 100 per minute, then give 2 rescue breaths.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:51"
+    }
+  ],
+  "video_length": 52
+}

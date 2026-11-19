@@ -1,0 +1,25 @@
+{
+  "sample_id": 11948,
+  "video_id": "X3L6qLdtUfA",
+  "question": "how to ensure safety and clearance before delivering a shock with a defibrillator",
+  "segment_start": "01:21",
+  "segment_end": "01:44",
+  "steps_list": [
+    {
+      "step_caption": "Press the analyze button on the defibrillator to initiate the heart rhythm analysis.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Wait for the defibrillator to analyze the rhythm, advise a shock, and complete its charging cycle.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Look around and visually confirm that all personnel are clear of the patient and surrounding equipment before pressing the shock button.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 348
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 62214,
+  "video_id": "GOcQhKaUaFo",
+  "question": "how to clean a lens case?",
+  "segment_start": "01:18",
+  "segment_end": "03:07",
+  "steps_list": [
+    {
+      "step_caption": "Open the lens case and empty the contents",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Wash the case with a liquid detergent and rinse with water",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Dry the case completely",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Rinse the case with contact lens solution",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Rinse the case with solution a second time",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Close the case",
+      "step_caption_start": "02:31",
+      "step_caption_end": "03:07"
+    }
+  ],
+  "video_length": 229
+}

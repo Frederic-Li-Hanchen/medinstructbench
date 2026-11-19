@@ -1,0 +1,40 @@
+{
+  "sample_id": 2760,
+  "video_id": "HmX1yxPBSxI",
+  "question": "how to attach the torniquet to the arm?",
+  "segment_start": "00:14",
+  "segment_end": "01:48",
+  "steps_list": [
+    {
+      "step_caption": "Clip the buckle tourniquet around the arm and pull the strap to tighten it.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Press the button on the buckle tourniquet to release it.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Wrap the disposable tourniquet around the arm and secure it with a loop.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Pull the looped end of the disposable tourniquet to release it.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Fasten the button tourniquet by applying tension and securing the button in a fastening hole.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Pull upwards on the band of the button tourniquet to release it.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:48"
+    }
+  ],
+  "video_length": 108
+}

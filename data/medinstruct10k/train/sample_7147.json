@@ -1,0 +1,25 @@
+{
+  "sample_id": 7147,
+  "video_id": "_rs_M7knV1s",
+  "question": "how to clean the air compressor?",
+  "segment_start": "02:05",
+  "segment_end": "02:25",
+  "steps_list": [
+    {
+      "step_caption": "Dry out the inside of the tubing by plugging one end into the compressor and turning it on.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Wipe off the compressor with a damp cloth.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Change the filter when it becomes discolored.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:25"
+    }
+  ],
+  "video_length": 183
+}

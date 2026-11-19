@@ -1,0 +1,25 @@
+{
+  "sample_id": 25953,
+  "video_id": "xIw05RJH22c",
+  "question": "how to remove a thumbscrew and wing nut to adjust crutch handle height",
+  "segment_start": "03:02",
+  "segment_end": "03:37",
+  "steps_list": [
+    {
+      "step_caption": "Unscrew the wing nut from the thumb screw.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:20"
+    },
+    {
+      "step_caption": "Pull the thumb screw out of the crutch.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Remove the handle from the crutch to adjust the height.",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:37"
+    }
+  ],
+  "video_length": 384
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 53548,
+  "video_id": "ZL3m5ExD4Ww",
+  "question": "how to heat a towel to treat muscle spasms?",
+  "segment_start": "00:32",
+  "segment_end": "00:45",
+  "steps_list": [
+    {
+      "step_caption": "Wet a hand towel and wring it out.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Place the moist towel in the microwave and heat for two minutes.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:45"
+    }
+  ],
+  "video_length": 65
+}

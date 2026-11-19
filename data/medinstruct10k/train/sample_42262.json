@@ -1,0 +1,35 @@
+{
+  "sample_id": 42262,
+  "video_id": "W2t0KuMOosE",
+  "question": "how to prevent bad breath by properly brushing and flossing your teeth?",
+  "segment_start": "17:00",
+  "segment_end": "18:02",
+  "steps_list": [
+    {
+      "step_caption": "Examine your teeth for retained plaque.",
+      "step_caption_start": "17:00",
+      "step_caption_end": "17:24"
+    },
+    {
+      "step_caption": "Mark the locations of retained plaque on the plaque removal record.",
+      "step_caption_start": "17:24",
+      "step_caption_end": "17:30"
+    },
+    {
+      "step_caption": "Brush teeth where plaque is retained.",
+      "step_caption_start": "17:30",
+      "step_caption_end": "17:46"
+    },
+    {
+      "step_caption": "Floss between teeth where it is difficult to reach with a brush.",
+      "step_caption_start": "17:46",
+      "step_caption_end": "17:55"
+    },
+    {
+      "step_caption": "Seek professional help if you cannot remove all the plaque after three trials.",
+      "step_caption_start": "17:55",
+      "step_caption_end": "18:02"
+    }
+  ],
+  "video_length": 1118
+}

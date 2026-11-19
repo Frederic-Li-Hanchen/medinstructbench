@@ -1,0 +1,57 @@
+{
+  "sample_id": 1311,
+  "question": "How can i decompress my neck using a countertop? ",
+  "video_id": "vnb03kWEOlo",
+  "segment_start": "03:12",
+  "segment_end": "04:40",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Kneel on a pillow in front of a countertop.",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Place the rolled-up towel behind the base of the skull.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:27"
+    },
+    {
+      "step_caption": "Rest the backs of the arms flat on the countertop, keeping the back straight.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:38"
+    },
+    {
+      "step_caption": "Raise the towel slightly toward the ceiling and hold both ends.",
+      "step_caption_start": "03:38",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Pull the towel forward to remove slack at the base of the skull.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Lower the buttocks toward the heels and hold the neck traction for 15-30 seconds, repeating up to five times.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "04:17"
+    },
+    {
+      "step_caption": "Hold one towel end stationary and lift the other to rotate the head.",
+      "step_caption_start": "04:17",
+      "step_caption_end": "04:26"
+    },
+    {
+      "step_caption": "Lower the buttocks toward the heels in the rotated position and hold 15-30 seconds.",
+      "step_caption_start": "04:26",
+      "step_caption_end": "04:37"
+    },
+    {
+      "step_caption": "Switch the rotation to the other side.",
+      "step_caption_start": "04:37",
+      "step_caption_end": "04:40"
+    }
+  ],
+  "video_length": 553
+}

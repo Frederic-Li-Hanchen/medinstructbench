@@ -1,0 +1,20 @@
+{
+  "sample_id": 24469,
+  "video_id": "wqDwMGkBGQs",
+  "question": "how to insert the catheter into the bladder?",
+  "segment_start": "09:22",
+  "segment_end": "09:50",
+  "steps_list": [
+    {
+      "step_caption": "Insert the catheter smoothly and evenly until urine appears.",
+      "step_caption_start": "09:22",
+      "step_caption_end": "09:32"
+    },
+    {
+      "step_caption": "Hold the catheter in place, position a cup to collect the urine, and clamp the catheter once the required amount is obtained.",
+      "step_caption_start": "09:32",
+      "step_caption_end": "09:50"
+    }
+  ],
+  "video_length": 861
+}

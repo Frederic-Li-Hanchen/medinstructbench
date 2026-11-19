@@ -1,0 +1,20 @@
+{
+  "sample_id": 16191,
+  "video_id": "g0ldWWPS0rs",
+  "question": "how to remove jewelry from burn victim?",
+  "segment_start": "00:22",
+  "segment_end": "00:54",
+  "steps_list": [
+    {
+      "step_caption": "Ensure the scene is safe and assess the burn.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Remove any jewelry from the patient to prevent constriction.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:54"
+    }
+  ],
+  "video_length": 103
+}

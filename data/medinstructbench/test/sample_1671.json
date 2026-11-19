@@ -1,0 +1,67 @@
+{
+  "sample_id": 1671,
+  "question": "How to treat muscle knots in the upper back by rotating the neck while sitting up?",
+  "video_id": "23ZWC5EgdLs",
+  "segment_start": "07:39",
+  "segment_end": "09:26",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Side-bend the neck laterally to the right while seated.",
+      "step_caption_start": "07:39",
+      "step_caption_end": "07:52"
+    },
+    {
+      "step_caption": "Extend the head back slightly.",
+      "step_caption_start": "07:52",
+      "step_caption_end": "07:54"
+    },
+    {
+      "step_caption": "Rotate the head away from the painful side.",
+      "step_caption_start": "07:54",
+      "step_caption_end": "07:56"
+    },
+    {
+      "step_caption": "Elevate the right shoulder toward the ear, ideally while leaning into a supportive chair.",
+      "step_caption_start": "07:56",
+      "step_caption_end": "08:05"
+    },
+    {
+      "step_caption": "Place a pillow under the arm to rest and support it.",
+      "step_caption_start": "08:05",
+      "step_caption_end": "08:10"
+    },
+    {
+      "step_caption": "Place a second pillow behind the upper back and head for support and hold the position.",
+      "step_caption_start": "08:10",
+      "step_caption_end": "08:48"
+    },
+    {
+      "step_caption": "Side-bend the neck laterally to the left for a left-sided knot.",
+      "step_caption_start": "08:48",
+      "step_caption_end": "09:02"
+    },
+    {
+      "step_caption": "Extend the head back slightly.",
+      "step_caption_start": "09:02",
+      "step_caption_end": "09:04"
+    },
+    {
+      "step_caption": "Rotate the head away from the left side.",
+      "step_caption_start": "09:04",
+      "step_caption_end": "09:06"
+    },
+    {
+      "step_caption": "Elevate the left shoulder.",
+      "step_caption_start": "09:06",
+      "step_caption_end": "09:09"
+    },
+    {
+      "step_caption": "Support the elbow and arm, leaning in a chair, so the shoulder muscles can relax.",
+      "step_caption_start": "09:09",
+      "step_caption_end": "09:26"
+    }
+  ],
+  "video_length": 642
+}

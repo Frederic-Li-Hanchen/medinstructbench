@@ -1,0 +1,20 @@
+{
+  "sample_id": 12053,
+  "video_id": "ZRVFvtoLkRM",
+  "question": "how to use an automated external defibrillator?",
+  "segment_start": "02:11",
+  "segment_end": "02:24",
+  "steps_list": [
+    {
+      "step_caption": "Press the shock button if the AED instructs you to do so.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Resume CPR compressions once a shock has been delivered.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:24"
+    }
+  ],
+  "video_length": 290
+}

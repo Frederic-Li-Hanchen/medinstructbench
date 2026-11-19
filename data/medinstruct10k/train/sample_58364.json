@@ -1,0 +1,30 @@
+{
+  "sample_id": 58364,
+  "video_id": "hLbbwq9bchw",
+  "question": "how to perform cpr on an unconscious adult?",
+  "segment_start": "10:32",
+  "segment_end": "11:20",
+  "steps_list": [
+    {
+      "step_caption": "Maintain straight elbows and avoid bouncing on the patient's chest during compressions.",
+      "step_caption_start": "10:32",
+      "step_caption_end": "10:52"
+    },
+    {
+      "step_caption": "Keep your shoulders directly over your hands and avoid rocking back and forth.",
+      "step_caption_start": "10:52",
+      "step_caption_end": "11:02"
+    },
+    {
+      "step_caption": "Use your hips as a fulcrum rather than pushing off your feet to generate force.",
+      "step_caption_start": "11:02",
+      "step_caption_end": "11:13"
+    },
+    {
+      "step_caption": "Maintain a stable head and neck position while delivering chest compressions.",
+      "step_caption_start": "11:13",
+      "step_caption_end": "11:20"
+    }
+  ],
+  "video_length": 768
+}

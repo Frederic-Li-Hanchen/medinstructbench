@@ -1,0 +1,27 @@
+{
+  "sample_id": 1193,
+  "question": "How to relieve neck and shoulder tension by turning the head?",
+  "video_id": "wdW8rnrU0y8",
+  "segment_start": "00:49",
+  "segment_end": "03:04",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Turn your head to the left, hold for five counts, and return to center, repeating five times.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Turn your head to the right, hold, and return to center, repeating five times.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Lower your chin toward your chest, hold for about five counts, and lift back up, repeating several times.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "03:04"
+    }
+  ],
+  "video_length": 430
+}

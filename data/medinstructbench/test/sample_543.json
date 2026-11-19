@@ -1,0 +1,32 @@
+{
+  "sample_id": 543,
+  "question": "How to perform lateral band walks to strengthen the hip abductor muscles?",
+  "video_id": "zzoRfu1gzC0",
+  "segment_start": "05:30",
+  "segment_end": "06:27",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the mini resistance band around your legs just above the knees.",
+      "step_caption_start": "05:30",
+      "step_caption_end": "05:42"
+    },
+    {
+      "step_caption": "Get into a partial squat position.",
+      "step_caption_start": "05:42",
+      "step_caption_end": "05:44"
+    },
+    {
+      "step_caption": "Take a big step to the side with the leading leg, then a half step with the trailing leg.",
+      "step_caption_start": "05:44",
+      "step_caption_end": "05:52"
+    },
+    {
+      "step_caption": "Walk sideways one direction and back to the start, aiming for 15 to 20 steps each way for three sets.",
+      "step_caption_start": "05:52",
+      "step_caption_end": "06:27"
+    }
+  ],
+  "video_length": 464
+}

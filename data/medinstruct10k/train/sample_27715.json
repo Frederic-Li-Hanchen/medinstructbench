@@ -1,0 +1,25 @@
+{
+  "sample_id": 27715,
+  "video_id": "qQ8xu-tLTc0",
+  "question": "how to check if a baby is unconscious?",
+  "segment_start": "00:13",
+  "segment_end": "01:13",
+  "steps_list": [
+    {
+      "step_caption": "Tap the side of the baby's arm or pinch their toe to gently try to wake them.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Place two fingers on the chin and one hand on the forehead to tilt the baby's head back and open the airway.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Place your ear near the baby's mouth to listen and feel for breathing, while looking down their chest for up to ten seconds.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "01:13"
+    }
+  ],
+  "video_length": 266
+}

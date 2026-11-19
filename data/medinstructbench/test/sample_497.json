@@ -1,0 +1,37 @@
+{
+  "sample_id": 497,
+  "question": "How to check the knee for arthritis?",
+  "video_id": "bdsc241YuFc",
+  "segment_start": "09:06",
+  "segment_end": "09:55",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sitting in a chair, bend one knee into full flexion to check for lost flexion.",
+      "step_caption_start": "09:06",
+      "step_caption_end": "09:17"
+    },
+    {
+      "step_caption": "Flex the other knee and compare it with the first side.",
+      "step_caption_start": "09:17",
+      "step_caption_end": "09:27"
+    },
+    {
+      "step_caption": "Lying supine, pull one knee toward the chest to test knee flexion.",
+      "step_caption_start": "09:27",
+      "step_caption_end": "09:33"
+    },
+    {
+      "step_caption": "Flex the other knee while lying down and compare how tight it feels.",
+      "step_caption_start": "09:33",
+      "step_caption_end": "09:39"
+    },
+    {
+      "step_caption": "Repeat the knee flexion and observe the heel-to-buttock distance rather than the knee position.",
+      "step_caption_start": "09:39",
+      "step_caption_end": "09:55"
+    }
+  ],
+  "video_length": 672
+}

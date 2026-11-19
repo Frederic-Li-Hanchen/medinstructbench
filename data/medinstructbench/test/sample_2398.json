@@ -1,0 +1,42 @@
+{
+  "sample_id": 2398,
+  "question": "How to stretch the butt muscles to treat bowed legs while seated?",
+  "video_id": "JnO9-wL2xRo",
+  "segment_start": "06:23",
+  "segment_end": "07:19",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Remove the resistance band from your feet and sit upright in the chair to prepare for the seated figure-four stretch.",
+      "step_caption_start": "06:23",
+      "step_caption_end": "06:33"
+    },
+    {
+      "step_caption": "Cross your right ankle over your left knee in a figure-four position.",
+      "step_caption_start": "06:33",
+      "step_caption_end": "06:42"
+    },
+    {
+      "step_caption": "Sit up tall with your back straight in preparation for the stretch.",
+      "step_caption_start": "06:42",
+      "step_caption_end": "06:45"
+    },
+    {
+      "step_caption": "Lean forward at your hips with a straight back to stretch the glute of the crossed leg, holding for 30 seconds.",
+      "step_caption_start": "06:45",
+      "step_caption_end": "07:05"
+    },
+    {
+      "step_caption": "Switch sides by crossing your left ankle over your right knee, just above the knee.",
+      "step_caption_start": "07:05",
+      "step_caption_end": "07:10"
+    },
+    {
+      "step_caption": "Lean forward at your hips into the stretch, keeping it comfortable but not painful.",
+      "step_caption_start": "07:10",
+      "step_caption_end": "07:19"
+    }
+  ],
+  "video_length": 515
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 53729,
+  "video_id": "u-IngIQwpbY",
+  "question": "how to use a laser therapy device for wrist and nasal treatment?",
+  "segment_start": "02:10",
+  "segment_end": "03:20",
+  "steps_list": [
+    {
+      "step_caption": "Wear the laser therapy device on your left wrist.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Plug the nasal probe into the device and insert the other end into your nose.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Use Mode A for simultaneous treatment through the wrist device and nasal probe.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Use Mode B for treatment exclusively through the nasal probe.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Ensure the device is fully charged before use and do not use it while charging.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "03:20"
+    }
+  ],
+  "video_length": 201
+}

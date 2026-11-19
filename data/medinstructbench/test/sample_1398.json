@@ -1,0 +1,22 @@
+{
+  "sample_id": 1398,
+  "question": "How to do a tongue-side exercise to help TMJ?",
+  "video_id": "EM18snVgV_c",
+  "segment_start": "02:56",
+  "segment_end": "03:04",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Push the tip of your tongue against the inside of your left cheek and hold it there.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Push the tip of your tongue against the inside of your right cheek and hold it there.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:04"
+    }
+  ],
+  "video_length": 686
+}

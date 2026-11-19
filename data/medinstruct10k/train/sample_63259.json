@@ -1,0 +1,25 @@
+{
+  "sample_id": 63259,
+  "video_id": "dkv2BrgLKa4",
+  "question": "how to use an AED's CPR guidance and position hands for chest compressions?",
+  "segment_start": "02:06",
+  "segment_end": "02:19",
+  "steps_list": [
+    {
+      "step_caption": "Press the flashing blue button for CPR guidance.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Place the heel of one hand in the center of the chest between the nipples.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Place your other hand on top of the first hand.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:19"
+    }
+  ],
+  "video_length": 259
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 7171,
+  "video_id": "YbCZ-9unDQg",
+  "question": "how to assemble a portable mesh nebulizer",
+  "segment_start": "04:59",
+  "segment_end": "05:33",
+  "steps_list": [
+    {
+      "step_caption": "Remove the nebulizer part from its packaging",
+      "step_caption_start": "04:59",
+      "step_caption_end": "05:09"
+    },
+    {
+      "step_caption": "Align the part with the main body of the unit",
+      "step_caption_start": "05:09",
+      "step_caption_end": "05:19"
+    },
+    {
+      "step_caption": "Slide the part into the main body of the unit",
+      "step_caption_start": "05:19",
+      "step_caption_end": "05:29"
+    },
+    {
+      "step_caption": "Close the part to secure it to the main body",
+      "step_caption_start": "05:29",
+      "step_caption_end": "05:33"
+    }
+  ],
+  "video_length": 1328
+}

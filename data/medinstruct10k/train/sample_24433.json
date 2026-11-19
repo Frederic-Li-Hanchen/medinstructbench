@@ -1,0 +1,30 @@
+{
+  "sample_id": 24433,
+  "video_id": "A29MvzV4TC0",
+  "question": "how to drape a patient to maintain a sterile field",
+  "segment_start": "03:08",
+  "segment_end": "03:55",
+  "steps_list": [
+    {
+      "step_caption": "Position a sterile underpad beneath the patient's buttocks.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:20"
+    },
+    {
+      "step_caption": "Retrieve and carefully unfold a sterile drape.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Place the sterile drape over the patient's perineal area in a diamond shape.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "Wrap the side corners of the drape around the patient's legs to secure the sterile field.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "03:55"
+    }
+  ],
+  "video_length": 630
+}

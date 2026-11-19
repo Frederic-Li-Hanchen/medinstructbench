@@ -1,0 +1,25 @@
+{
+  "sample_id": 70670,
+  "video_id": "qQ8xu-tLTc0",
+  "question": "how to perform resuscitation on a baby?",
+  "segment_start": "01:51",
+  "segment_end": "04:04",
+  "steps_list": [
+    {
+      "step_caption": "Give five rescue breaths.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Give thirty chest compressions.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "03:12"
+    },
+    {
+      "step_caption": "Continue CPR and call for an ambulance.",
+      "step_caption_start": "03:12",
+      "step_caption_end": "04:04"
+    }
+  ],
+  "video_length": 266
+}

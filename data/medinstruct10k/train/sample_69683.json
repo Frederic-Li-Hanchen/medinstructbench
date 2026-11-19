@@ -1,0 +1,30 @@
+{
+  "sample_id": 69683,
+  "video_id": "ePC4I9E5Cos",
+  "question": "how to clean toes with a cast?",
+  "segment_start": "00:01",
+  "segment_end": "01:14",
+  "steps_list": [
+    {
+      "step_caption": "Get a plastic bag and open it.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Put the bag inside the cast to keep it dry.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Wash your toes with water.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Use a cotton pad to wipe the toes.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:14"
+    }
+  ],
+  "video_length": 107
+}

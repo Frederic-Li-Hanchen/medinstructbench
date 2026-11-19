@@ -1,0 +1,30 @@
+{
+  "sample_id": 23981,
+  "video_id": "Spoz3T5D_SU",
+  "question": "how to draw landmarks on the gluteus maximus muscle?",
+  "segment_start": "02:48",
+  "segment_end": "03:14",
+  "steps_list": [
+    {
+      "step_caption": "Locate the gluteus maximus muscle.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Draw a vertical line on the gluteus maximus muscle.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Draw a horizontal line across the vertical line to form a criss-cross pattern.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Identify the upper outer quadrant for the injection.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:14"
+    }
+  ],
+  "video_length": 299
+}

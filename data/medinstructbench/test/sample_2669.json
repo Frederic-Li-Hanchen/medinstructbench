@@ -1,0 +1,27 @@
+{
+  "sample_id": 2669,
+  "question": "How to stretch the lower back while seated?",
+  "video_id": "sUQlgaZm624",
+  "segment_start": "02:31",
+  "segment_end": "02:52",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit upright at the edge of a chair with good posture and place your hands on the small of your back.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Slowly arch your spine backward to extend your back, hold for 15 to 30 seconds, then relax and repeat three to five times.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Press into the small of your back with your hands to increase the arch, only as far as comfortable.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "02:52"
+    }
+  ],
+  "video_length": 260
+}

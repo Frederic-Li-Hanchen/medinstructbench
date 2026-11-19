@@ -1,0 +1,25 @@
+{
+  "sample_id": 14433,
+  "video_id": "A1qs-l4um6E",
+  "question": "how to apply a face mask to the victim?",
+  "segment_start": "00:05",
+  "segment_end": "01:01",
+  "steps_list": [
+    {
+      "step_caption": "Seal the mask against the victim's face.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Open the airway using a head tilt-chin lift.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Press the mask down and lift the jaw to hold the mask tightly against the face and give 2 breaths.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:01"
+    }
+  ],
+  "video_length": 65
+}

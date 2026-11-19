@@ -1,0 +1,27 @@
+{
+  "sample_id": 1164,
+  "question": "What back and forth exercises will relieve jaw pain? ",
+  "video_id": "RYYkd74EhHo",
+  "segment_start": "01:46",
+  "segment_end": "01:55",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Place a popsicle stick or tongue depressor between your teeth.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Gently slide your lower jaw forward and back while biting the stick.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Stack popsicle sticks on top of each other.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "01:55"
+    }
+  ],
+  "video_length": 160
+}

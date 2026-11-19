@@ -1,0 +1,30 @@
+{
+  "sample_id": 8082,
+  "video_id": "7X-mOkiMS0A",
+  "question": "how to use crutches on stairs that do not have a railing?",
+  "segment_start": "03:13",
+  "segment_end": "04:04",
+  "steps_list": [
+    {
+      "step_caption": "Hold each crutch underneath each arm, keep your injured leg behind you, push through your hands onto the crutches, and step up with your uninjured leg.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:38"
+    },
+    {
+      "step_caption": "Bring the crutches and your injured leg up at the same time.",
+      "step_caption_start": "03:38",
+      "step_caption_end": "03:42"
+    },
+    {
+      "step_caption": "Hold your crutches underneath each arm, keep your injured leg in front of you, push down onto the crutches, and bring your crutches down to the next step by bending your uninjured knee.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "03:57"
+    },
+    {
+      "step_caption": "Step down with your uninjured leg.",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:04"
+    }
+  ],
+  "video_length": 245
+}

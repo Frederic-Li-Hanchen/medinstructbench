@@ -1,0 +1,35 @@
+{
+  "sample_id": 64902,
+  "video_id": "jiKacp7lfnI",
+  "question": "how to clean a hearing aid?",
+  "segment_start": "00:11",
+  "segment_end": "02:07",
+  "steps_list": [
+    {
+      "step_caption": "Check the microphone port for debris",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Clean out any debris using a wax loop",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Brush the hearing aid to remove loosened debris",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Wipe the shell of the hearing aid with a tissue or wet wipe",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Push a wax poker through the vent to clear blockages and brush away the debris",
+      "step_caption_start": "01:32",
+      "step_caption_end": "02:07"
+    }
+  ],
+  "video_length": 162
+}

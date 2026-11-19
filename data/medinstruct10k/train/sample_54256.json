@@ -1,0 +1,30 @@
+{
+  "sample_id": 54256,
+  "video_id": "9NvwPdsbH6g",
+  "question": "how to assemble a nebulizer kit",
+  "segment_start": "00:40",
+  "segment_end": "01:15",
+  "steps_list": [
+    {
+      "step_caption": "Put the top piece into the bottom piece.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Attach the tubing to the top piece.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Attach the mask to the top piece.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Attach the mouthpiece to the top piece.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:15"
+    }
+  ],
+  "video_length": 76
+}

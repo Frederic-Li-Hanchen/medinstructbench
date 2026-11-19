@@ -1,0 +1,20 @@
+{
+  "sample_id": 27659,
+  "video_id": "Oj8JrjVCY_s",
+  "question": "how to perform chest compressions and rescue breaths during CPR?",
+  "segment_start": "03:14",
+  "segment_end": "03:38",
+  "steps_list": [
+    {
+      "step_caption": "Perform deep chest compressions at a rate of 100 to 120 compressions per minute.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Continue the cycle of 30 chest compressions followed by 2 rescue breaths until help arrives or the patient responds.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:38"
+    }
+  ],
+  "video_length": 219
+}

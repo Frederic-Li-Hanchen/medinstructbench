@@ -1,0 +1,30 @@
+{
+  "sample_id": 8058,
+  "video_id": "dG6iFsK-F6Y",
+  "question": "how to use the crutches?",
+  "segment_start": "00:46",
+  "segment_end": "02:24",
+  "steps_list": [
+    {
+      "step_caption": "Go up the stairs by placing your weight on your hands and stepping up with your unaffected foot.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Go down the stairs by placing the crutches down first, shifting weight to your hands, and lowering your healthy foot.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Walk non-weight bearing by placing the crutches forward and sliding the unaffected side through.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Walk weight bearing by bringing the crutches forward with the affected side and sliding the unaffected side through.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:24"
+    }
+  ],
+  "video_length": 149
+}

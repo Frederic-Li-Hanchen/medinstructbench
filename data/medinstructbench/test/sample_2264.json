@@ -1,0 +1,67 @@
+{
+  "sample_id": 2264,
+  "question": "How to help conscious infant when he is choking?",
+  "video_id": "TDrxN-rCi38",
+  "segment_start": "01:21",
+  "segment_end": "02:49",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Support the infant's head and neck by placing your thumb and forefinger over the cheekbones.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Turn the infant face down along your forearm, straddling your bicep, with the head lower than the body.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Give five back blows between the shoulder blades with the heel of the opposite hand.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Sandwich the infant between your arms, supporting the head and neck with your other hand.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Turn the infant over so they are face up along your forearm with the head lower than the body.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Place two fingers on the sternum just below the nipple line and give five chest thrusts.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Sandwich the infant again with your thumb and forefinger over the cheekbones.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Flip the infant face down onto your forearm, straddling your bicep.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Give five more back blows.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Turn the infant face up.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Place your fingers below the nipple line and give five more chest thrusts.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:49"
+    }
+  ],
+  "video_length": 223
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 10702,
+  "video_id": "tLMFmKhb_uA",
+  "question": "how to remove an orthopedic arm cast using scissors",
+  "segment_start": "02:18",
+  "segment_end": "03:10",
+  "steps_list": [
+    {
+      "step_caption": "Cut the arm cast using a scissor from bottom towards the top.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Cut the top of the arm cast using a scissor.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "03:10"
+    }
+  ],
+  "video_length": 236
+}

@@ -1,0 +1,45 @@
+{
+  "sample_id": 21927,
+  "video_id": "9uSSBu-5eSY",
+  "question": "how to perform a subcutaneous insulin injection",
+  "segment_start": "04:55",
+  "segment_end": "06:45",
+  "steps_list": [
+    {
+      "step_caption": "Draw up your dose without any air bubbles.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "05:08"
+    },
+    {
+      "step_caption": "Pull the needle out of the bottle and place the syringe on a flat surface.",
+      "step_caption_start": "05:08",
+      "step_caption_end": "05:27"
+    },
+    {
+      "step_caption": "Clean the injection site with an alcohol swab.",
+      "step_caption_start": "05:27",
+      "step_caption_end": "06:01"
+    },
+    {
+      "step_caption": "Pinch up the area of skin that was just cleaned.",
+      "step_caption_start": "06:01",
+      "step_caption_end": "06:16"
+    },
+    {
+      "step_caption": "Insert the needle and push in the plunger to deliver the insulin.",
+      "step_caption_start": "06:16",
+      "step_caption_end": "06:34"
+    },
+    {
+      "step_caption": "Release the pinch and remove the needle.",
+      "step_caption_start": "06:34",
+      "step_caption_end": "06:38"
+    },
+    {
+      "step_caption": "Dispose of the used syringe and needle in a sharps container.",
+      "step_caption_start": "06:38",
+      "step_caption_end": "06:45"
+    }
+  ],
+  "video_length": 438
+}

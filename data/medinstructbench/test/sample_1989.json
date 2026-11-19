@@ -1,0 +1,32 @@
+{
+  "sample_id": 1989,
+  "question": "How to test if your median nerve is pinched?",
+  "video_id": "AG65mK_gElI",
+  "segment_start": "04:08",
+  "segment_end": "04:56",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Extend the arm straight out to the side to begin the median nerve test.",
+      "step_caption_start": "04:08",
+      "step_caption_end": "04:15"
+    },
+    {
+      "step_caption": "Bend the wrist down (extend it) with the arm held out and the elbow straight.",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:39"
+    },
+    {
+      "step_caption": "Tilt the head and neck away from the outstretched arm while keeping the wrist bent and the elbow straight.",
+      "step_caption_start": "04:39",
+      "step_caption_end": "04:49"
+    },
+    {
+      "step_caption": "Repeat the test on the other arm: raise it level, bend the wrist and tilt the head away.",
+      "step_caption_start": "04:49",
+      "step_caption_end": "04:56"
+    }
+  ],
+  "video_length": 559
+}

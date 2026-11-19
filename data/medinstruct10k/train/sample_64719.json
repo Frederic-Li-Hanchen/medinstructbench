@@ -1,0 +1,20 @@
+{
+  "sample_id": 64719,
+  "video_id": "qUhJdPlXKbs",
+  "question": "how to provide first aid for a bee sting?",
+  "segment_start": "02:11",
+  "segment_end": "02:55",
+  "steps_list": [
+    {
+      "step_caption": "Examine the child's bee sting area.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Wash the sting area with water.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:55"
+    }
+  ],
+  "video_length": 587
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 52,
+  "question": "How can I relieve leg pain with hip flexion using resistance band?",
+  "video_id": "CWVEVBOGNE8",
+  "segment_start": "03:22",
+  "segment_end": "04:15",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Choose the lightest resistance band and loop it around both feet while seated.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:36"
+    },
+    {
+      "step_caption": "Perform seated hip flexion against the band, lifting the knee while keeping the leg out against the band's inward pull.",
+      "step_caption_start": "03:36",
+      "step_caption_end": "04:15"
+    }
+  ],
+  "video_length": 441
+}

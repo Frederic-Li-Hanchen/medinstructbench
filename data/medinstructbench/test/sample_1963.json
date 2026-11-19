@@ -1,0 +1,37 @@
+{
+  "sample_id": 1963,
+  "question": "How to perform floor angels to fix rounded shoulders?",
+  "video_id": "_HK_Kf-4wxU",
+  "segment_start": "08:11",
+  "segment_end": "09:44",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back with your knees bent and feet flat on the floor.",
+      "step_caption_start": "08:11",
+      "step_caption_end": "08:24"
+    },
+    {
+      "step_caption": "Press your low back flat to the floor by drawing your belly button down, without arching your back.",
+      "step_caption_start": "08:24",
+      "step_caption_end": "08:40"
+    },
+    {
+      "step_caption": "Place your arms on the floor in a W position.",
+      "step_caption_start": "08:40",
+      "step_caption_end": "08:43"
+    },
+    {
+      "step_caption": "Slide your arms along the floor out into a Y and back into a W while making sure there is no gap under your low back.",
+      "step_caption_start": "08:43",
+      "step_caption_end": "09:17"
+    },
+    {
+      "step_caption": "Resume sliding your arms out into a Y and back into a W for about 15 reps, 2-3 sets.",
+      "step_caption_start": "09:17",
+      "step_caption_end": "09:44"
+    }
+  ],
+  "video_length": 630
+}

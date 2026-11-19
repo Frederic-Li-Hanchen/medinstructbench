@@ -1,0 +1,32 @@
+{
+  "sample_id": 2748,
+  "question": "How to wash your skin after radiation therapy?",
+  "video_id": "M6WV95X0fRk",
+  "segment_start": "00:09",
+  "segment_end": "00:24",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Splash lukewarm water on the skin using your hands.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:13"
+    },
+    {
+      "step_caption": "Gently cleanse the skin by hand with a mild, low-pH cleanser, without using a washcloth, sponge, or loofah.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Rinse the cleanser off with water, without scrubbing the skin markings.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Apply moisturizer as directed.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:24"
+    }
+  ],
+  "video_length": 90
+}

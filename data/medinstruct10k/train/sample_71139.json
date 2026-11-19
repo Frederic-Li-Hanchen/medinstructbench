@@ -1,0 +1,25 @@
+{
+  "sample_id": 71139,
+  "video_id": "NYmK2B3gYnM",
+  "question": "how to change a wax guard in a hearing aid?",
+  "segment_start": "00:07",
+  "segment_end": "01:10",
+  "steps_list": [
+    {
+      "step_caption": "Pinch the dome with a tissue and wiggle it off to expose the wax guard.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Insert the tool into the old wax guard, twist right 360 degrees, and pull it out.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Flip the tool to the smooth side, push straight in, and pull straight out to place the new wax guard.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:10"
+    }
+  ],
+  "video_length": 95
+}

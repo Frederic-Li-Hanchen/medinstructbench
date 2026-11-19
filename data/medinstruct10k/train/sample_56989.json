@@ -1,0 +1,20 @@
+{
+  "sample_id": 56989,
+  "video_id": "vRO0qNI-Cnk",
+  "question": "how to treat a nosebleed by pinching the nose and leaning forward?",
+  "segment_start": "00:56",
+  "segment_end": "01:09",
+  "steps_list": [
+    {
+      "step_caption": "Pinch your nose and lean forward.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Pinch and hold your nose for 10 minutes.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:09"
+    }
+  ],
+  "video_length": 123
+}

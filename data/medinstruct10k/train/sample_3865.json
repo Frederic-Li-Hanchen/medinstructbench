@@ -1,0 +1,35 @@
+{
+  "sample_id": 3865,
+  "video_id": "LZERKChjxVU",
+  "question": "how to check if a child is ready to transition from a booster seat to a vehicle seat belt",
+  "segment_start": "00:13",
+  "segment_end": "00:47",
+  "steps_list": [
+    {
+      "step_caption": "Ensure the child can sit back against the vehicle seat without slouching.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:21"
+    },
+    {
+      "step_caption": "Check if the child's knees bend comfortably over the edge of the seat.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Verify the sash belt sits across the middle of the shoulder and not on the neck.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Ensure the lap belt sits low across the hip bones and touches the thighs.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Confirm the child can remain seated comfortably like this for the entire trip.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:47"
+    }
+  ],
+  "video_length": 64
+}

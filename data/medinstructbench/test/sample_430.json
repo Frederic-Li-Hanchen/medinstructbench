@@ -1,0 +1,27 @@
+{
+  "sample_id": 430,
+  "question": "How to measure the infant's temperature using ear thermometer? ",
+  "video_id": "nIWHJwAwN6k",
+  "segment_start": "01:49",
+  "segment_end": "02:02",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Gently pull the infant's ear straight back to straighten the ear canal.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Insert the thermometer probe into the ear canal.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Press the button to take the temperature reading.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:02"
+    }
+  ],
+  "video_length": 311
+}

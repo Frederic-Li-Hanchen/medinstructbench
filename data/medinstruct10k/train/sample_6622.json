@@ -1,0 +1,20 @@
+{
+  "sample_id": 6622,
+  "video_id": "EOt8myYEJqE",
+  "question": "how to wrap a towel around the wound?",
+  "segment_start": "04:38",
+  "segment_end": "05:02",
+  "steps_list": [
+    {
+      "step_caption": "Take a second towel.",
+      "step_caption_start": "04:38",
+      "step_caption_end": "04:43"
+    },
+    {
+      "step_caption": "Wrap it around the wound.",
+      "step_caption_start": "04:43",
+      "step_caption_end": "05:02"
+    }
+  ],
+  "video_length": 358
+}

@@ -1,0 +1,32 @@
+{
+  "sample_id": 935,
+  "question": "How to effectively brush your teeth for treating sensitive teeth?",
+  "video_id": "-q7H-HYq_Is",
+  "segment_start": "01:03",
+  "segment_end": "01:46",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Hold the toothbrush lightly with two or three fingers instead of gripping it in your fist.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Brush the front teeth using a circular motion.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Brush the back teeth using a back-and-forth motion.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "If using an electric toothbrush, move it from one end of the teeth to the other.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:46"
+    }
+  ],
+  "video_length": 287
+}

@@ -1,0 +1,57 @@
+{
+  "sample_id": 346,
+  "question": "How to increase neck range of motion with neck self-massages?",
+  "video_id": "0IKVfGywLCs",
+  "segment_start": "01:29",
+  "segment_end": "03:10",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place two fingers at the base of the neck where it meets the shoulder and palpate for tender, tight areas.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Tilt the neck to the opposite side, away from the tender spot, while palpating.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Hold sustained pressure on the tight spot for 30 to 60 seconds.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Move up or down to another spot, palpate, and hold pressure on the next tight area.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Switch to the other side and palpate with two fingers for a tight area.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Press down on the tight spot to apply pressure.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Look away from the spot to stretch the neck while holding pressure for 30 to 60 seconds.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Move to the next spot and find another tight area.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Turn the neck away from the new spot to increase the stretch while applying pressure.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:10"
+    }
+  ],
+  "video_length": 430
+}

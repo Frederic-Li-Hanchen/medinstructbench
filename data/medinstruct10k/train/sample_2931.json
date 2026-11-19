@@ -1,0 +1,30 @@
+{
+  "sample_id": 2931,
+  "video_id": "lJqdz7KEk3E",
+  "question": "how to apply a tourniquet?",
+  "segment_start": "00:50",
+  "segment_end": "01:38",
+  "steps_list": [
+    {
+      "step_caption": "Slide the tourniquet over the arm",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Pull the slack out of the strap",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Place the tourniquet high on the extremity",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Turn the windlass",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:38"
+    }
+  ],
+  "video_length": 155
+}

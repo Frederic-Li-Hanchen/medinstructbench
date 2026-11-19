@@ -1,0 +1,25 @@
+{
+  "sample_id": 58027,
+  "video_id": "wSraQyM8FPU",
+  "question": "how to remove earwax from the ear?",
+  "segment_start": "00:51",
+  "segment_end": "01:50",
+  "steps_list": [
+    {
+      "step_caption": "Remove the earplug slowly.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Get a small tub, fill it with water, and draw water into a syringe.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Place the tub beneath the ear, insert the syringe tip, and squeeze to rinse the ear.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:50"
+    }
+  ],
+  "video_length": 112
+}

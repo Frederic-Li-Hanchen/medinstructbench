@@ -1,0 +1,20 @@
+{
+  "sample_id": 42100,
+  "video_id": "9O0mjgUbEaQ",
+  "question": "how to add FertiliGreens supplement to a smoothie",
+  "segment_start": "05:19",
+  "segment_end": "06:00",
+  "steps_list": [
+    {
+      "step_caption": "Scoop out a teaspoon of FertiliGreens powder.",
+      "step_caption_start": "05:19",
+      "step_caption_end": "05:51"
+    },
+    {
+      "step_caption": "Add the powder to your smoothie.",
+      "step_caption_start": "05:51",
+      "step_caption_end": "06:00"
+    }
+  ],
+  "video_length": 582
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 52539,
+  "video_id": "u55OoE2p2c0",
+  "question": "how to perform rescue breaths and back blows on a choking infant?",
+  "segment_start": "08:50",
+  "segment_end": "09:34",
+  "steps_list": [
+    {
+      "step_caption": "Perform two rescue breaths and observe if the chest rises.",
+      "step_caption_start": "08:50",
+      "step_caption_end": "09:06"
+    },
+    {
+      "step_caption": "Clear the infant's airway to remove any obstruction.",
+      "step_caption_start": "09:06",
+      "step_caption_end": "09:13"
+    },
+    {
+      "step_caption": "Turn the infant over, support the head, and give five back blows.",
+      "step_caption_start": "09:13",
+      "step_caption_end": "09:22"
+    },
+    {
+      "step_caption": "Turn the infant face up and repeat the process if needed.",
+      "step_caption_start": "09:22",
+      "step_caption_end": "09:34"
+    }
+  ],
+  "video_length": 775
+}

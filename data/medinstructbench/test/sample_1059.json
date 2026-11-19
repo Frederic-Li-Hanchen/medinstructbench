@@ -1,0 +1,42 @@
+{
+  "sample_id": 1059,
+  "question": "How to do aquaphor dressing changes after burn?",
+  "video_id": "KCPa5uUpCZg",
+  "segment_start": "01:45",
+  "segment_end": "02:45",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands and wear gloves if available.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Gather and prepare all the supplies needed.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Soak the burn with a washcloth in warm soapy water for 5 to 10 minutes.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Wipe away all old Aquaphor, drainage and dead skin.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Let the burned area dry.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Gently apply the prepared Aquaphor to the burn until the skin looks slightly shiny.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:45"
+    }
+  ],
+  "video_length": 593
+}

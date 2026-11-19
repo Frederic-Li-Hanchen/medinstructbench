@@ -1,0 +1,45 @@
+{
+  "sample_id": 23998,
+  "video_id": "d81F6hXKXdo",
+  "question": "how to administer a subcutaneous injection in the abdomen?",
+  "segment_start": "01:07",
+  "segment_end": "02:53",
+  "steps_list": [
+    {
+      "step_caption": "Measure two fingers away from the belly button to locate the injection site.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Clean the injection site with an alcohol swab in a circular motion and let it dry.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Support the syringe and remove the needle cap.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Pinch the skin and insert the needle at a 90-degree angle.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Push the plunger to administer the medication slowly.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Release the pinched skin, remove the needle, and apply pressure with a swab.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Place a plaster over the injection site.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "02:53"
+    }
+  ],
+  "video_length": 178
+}

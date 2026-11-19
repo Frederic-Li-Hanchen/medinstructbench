@@ -1,0 +1,40 @@
+{
+  "sample_id": 4619,
+  "video_id": "0CGisNNq5sE",
+  "question": "how to use saline to clean the sinuses?",
+  "segment_start": "02:45",
+  "segment_end": "05:20",
+  "steps_list": [
+    {
+      "step_caption": "Mix the saline solution in the neti pot.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Place the tip of the neti pot in one nostril and keep your mouth open.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Tilt your head to let the saline solution flow in one nostril and out the other.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "04:19"
+    },
+    {
+      "step_caption": "Prepare more saline solution in the neti pot for the other nostril.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:29"
+    },
+    {
+      "step_caption": "Repeat the flushing process on the other nostril.",
+      "step_caption_start": "04:29",
+      "step_caption_end": "05:02"
+    },
+    {
+      "step_caption": "Blow your nose to clear out any remaining liquid.",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:20"
+    }
+  ],
+  "video_length": 368
+}

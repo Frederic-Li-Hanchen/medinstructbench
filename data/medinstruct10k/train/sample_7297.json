@@ -1,0 +1,30 @@
+{
+  "sample_id": 7297,
+  "video_id": "SEJWrRCUcMc",
+  "question": "how to properly brush and floss your teeth to prevent gum disease?",
+  "segment_start": "00:48",
+  "segment_end": "01:07",
+  "steps_list": [
+    {
+      "step_caption": "Brush and floss your teeth.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Chew a disclosing tablet, swish it around your mouth, and rinse with water.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Check your teeth for any signs of red dye using a dental mirror.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Brush and floss the missed areas until the red dye is gone.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:07"
+    }
+  ],
+  "video_length": 74
+}

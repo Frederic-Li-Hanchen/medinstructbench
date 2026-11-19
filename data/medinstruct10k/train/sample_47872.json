@@ -1,0 +1,50 @@
+{
+  "sample_id": 47872,
+  "video_id": "3hZuPxzQXww",
+  "question": "how to measure the range of motion of the lumbar spine?",
+  "segment_start": "05:28",
+  "segment_end": "08:27",
+  "steps_list": [
+    {
+      "step_caption": "Palpate the PSISs.",
+      "step_caption_start": "05:28",
+      "step_caption_end": "05:50"
+    },
+    {
+      "step_caption": "Palpate up one vertebra to locate S1.",
+      "step_caption_start": "05:50",
+      "step_caption_end": "06:19"
+    },
+    {
+      "step_caption": "Count up the vertebrae to locate T12.",
+      "step_caption_start": "06:19",
+      "step_caption_end": "06:51"
+    },
+    {
+      "step_caption": "Place the first inclinometer over T12.",
+      "step_caption_start": "06:51",
+      "step_caption_end": "07:02"
+    },
+    {
+      "step_caption": "Place the second inclinometer over S1.",
+      "step_caption_start": "07:02",
+      "step_caption_end": "07:14"
+    },
+    {
+      "step_caption": "Ask the patient to bend forward.",
+      "step_caption_start": "07:14",
+      "step_caption_end": "07:35"
+    },
+    {
+      "step_caption": "Zero out the inclinometers.",
+      "step_caption_start": "07:35",
+      "step_caption_end": "08:08"
+    },
+    {
+      "step_caption": "Ask the patient to rotate their shoulders.",
+      "step_caption_start": "08:08",
+      "step_caption_end": "08:27"
+    }
+  ],
+  "video_length": 619
+}

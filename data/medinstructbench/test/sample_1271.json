@@ -1,0 +1,22 @@
+{
+  "sample_id": 1271,
+  "question": "How to put polythene bag cling film on the injured person?",
+  "video_id": "S_TInkGhV4s",
+  "segment_start": "00:48",
+  "segment_end": "00:55",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Get a polythene bag or cling film.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Press the polythene bag over the wound to protect it.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "00:55"
+    }
+  ],
+  "video_length": 235
+}

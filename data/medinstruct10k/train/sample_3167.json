@@ -1,0 +1,35 @@
+{
+  "sample_id": 3167,
+  "video_id": "F49-ESmbCuY",
+  "question": "how to perform abdominal maneuvers to check for an inguinal hernia",
+  "segment_start": "02:53",
+  "segment_end": "03:24",
+  "steps_list": [
+    {
+      "step_caption": "Instruct the patient to lie flat on the examination table.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Ask the patient to breathe in and suck in their stomach.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Instruct the patient to blow out their stomach.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Place your hand on the lower abdomen and ask the patient to cough.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Ask the patient to turn their head to the left and cough again.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:24"
+    }
+  ],
+  "video_length": 584
+}

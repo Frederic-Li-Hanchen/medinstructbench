@@ -1,0 +1,25 @@
+{
+  "sample_id": 4696,
+  "video_id": "we3GK118V1c",
+  "question": "how to clean your sinuses?",
+  "segment_start": "03:27",
+  "segment_end": "04:20",
+  "steps_list": [
+    {
+      "step_caption": "Tilt your head and pour water from a bottle into one nostril.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Tilt your head the other way and pour water into your other nostril.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "04:01"
+    },
+    {
+      "step_caption": "Blow your nose into a tissue to clear out the water and mucus.",
+      "step_caption_start": "04:01",
+      "step_caption_end": "04:20"
+    }
+  ],
+  "video_length": 294
+}

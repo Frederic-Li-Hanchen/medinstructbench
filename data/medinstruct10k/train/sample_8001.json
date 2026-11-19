@@ -1,0 +1,30 @@
+{
+  "sample_id": 8001,
+  "video_id": "KtFiMMl6laU",
+  "question": "how to adjust crutches for a proper fit?",
+  "segment_start": "02:16",
+  "segment_end": "02:58",
+  "steps_list": [
+    {
+      "step_caption": "Ensure the weight capacity is appropriate and adjust the crutch to be one inch below the armpit.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Adjust the hand grip to be even with the top of the hip.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Ensure the elbows are slightly bent while holding the crutches.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Keep the crutches close to the sides of the body to absorb weight.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "02:58"
+    }
+  ],
+  "video_length": 407
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 55983,
+  "video_id": "FwOHPCd1bag",
+  "question": "how to apply topical anesthesia (L.E.T.) to a wound?",
+  "segment_start": "02:41",
+  "segment_end": "03:28",
+  "steps_list": [
+    {
+      "step_caption": "Wipe down the skin surrounding the laceration.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:49"
+    },
+    {
+      "step_caption": "Apply a topical anesthesia mixture to the wound using an applicator.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Apply a clear dressing to the wound to let it sit.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:28"
+    }
+  ],
+  "video_length": 415
+}

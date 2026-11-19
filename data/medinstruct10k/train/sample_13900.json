@@ -1,0 +1,30 @@
+{
+  "sample_id": 13900,
+  "video_id": "jkGRsgXs9mA",
+  "question": "how to irrigate the eye to remove foreign debris",
+  "segment_start": "00:12",
+  "segment_end": "00:53",
+  "steps_list": [
+    {
+      "step_caption": "Turn on the faucet and adjust the water temperature.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Fill the sink with a small amount of water.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Extract water from the sink using a syringe.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Hold the eye open and squirt the water from the syringe into the eye.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:53"
+    }
+  ],
+  "video_length": 100
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 60867,
+  "video_id": "TfQ5CCvpTRc",
+  "question": "how to put the dome back on a hearing aid receiver",
+  "segment_start": "02:18",
+  "segment_end": "03:00",
+  "steps_list": [
+    {
+      "step_caption": "Push the dome onto the hearing aid receiver.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Pull the skirt of the dome up to check if it is fully inserted.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Fold the skirt of the dome back down.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "03:00"
+    }
+  ],
+  "video_length": 179
+}

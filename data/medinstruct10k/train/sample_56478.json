@@ -1,0 +1,45 @@
+{
+  "sample_id": 56478,
+  "video_id": "SnxfV3iG9iQ",
+  "question": "how to check the scene for safety and signs of life?",
+  "segment_start": "00:01",
+  "segment_end": "01:32",
+  "steps_list": [
+    {
+      "step_caption": "Check the scene for safety.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Check the victim for consciousness.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Direct someone to call 911.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Open the airway and check for signs of life for no more than ten seconds.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Place a breathing barrier and give two rescue breaths.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Quickly scan the body to check for severe bleeding.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Position your hands in the center of the chest and begin CPR.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:32"
+    }
+  ],
+  "video_length": 91
+}

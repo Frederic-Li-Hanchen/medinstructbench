@@ -1,0 +1,32 @@
+{
+  "sample_id": 1121,
+  "question": "How to remove needle back from insulin pen?",
+  "video_id": "Pl28IILPDTU",
+  "segment_start": "05:09",
+  "segment_end": "05:44",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the larger outer plastic needle cap back over the needle instead of the small inner needle cover.",
+      "step_caption_start": "05:09",
+      "step_caption_end": "05:25"
+    },
+    {
+      "step_caption": "Twist off the capped needle to unscrew it from the pen.",
+      "step_caption_start": "05:25",
+      "step_caption_end": "05:30"
+    },
+    {
+      "step_caption": "Dispose of the removed needle in a sharps box.",
+      "step_caption_start": "05:30",
+      "step_caption_end": "05:35"
+    },
+    {
+      "step_caption": "Put the pen lid back on the insulin pen.",
+      "step_caption_start": "05:35",
+      "step_caption_end": "05:44"
+    }
+  ],
+  "video_length": 372
+}

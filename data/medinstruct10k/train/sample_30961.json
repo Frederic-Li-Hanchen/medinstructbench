@@ -1,0 +1,25 @@
+{
+  "sample_id": 30961,
+  "video_id": "GAOCDMbDvRQ",
+  "question": "how to check each instrument before putting it into the container?",
+  "segment_start": "03:35",
+  "segment_end": "03:45",
+  "steps_list": [
+    {
+      "step_caption": "Place the checked instruments into the sterilization pan.",
+      "step_caption_start": "03:35",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Locate the count sheet for the specific pan on the monitor.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:42"
+    },
+    {
+      "step_caption": "Match the instruments in the pan with the count sheet.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "03:45"
+    }
+  ],
+  "video_length": 733
+}

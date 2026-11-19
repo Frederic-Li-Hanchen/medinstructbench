@@ -1,0 +1,62 @@
+{
+  "sample_id": 2861,
+  "question": "How to open the lungs and chest by massage?",
+  "video_id": "M6UBlnV1Cyk",
+  "segment_start": "01:07",
+  "segment_end": "02:25",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Bring the hands together in front of the chest and press the palms together.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Curl forward and breathe deeply into the back, pressing the palms harder together on the exhale.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Clasp the hands behind the back and breathe deeply to open the chest.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Press the palms together in front, curl forward, and breathe into the back.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Clasp the hands behind the back and breathe deeply to open the chest.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Press the palms together in front, curl forward, and breathe into the rib cage at the back.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Clasp the hands behind the back to open the chest.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Press the palms together in front, curl forward, and breathe into the back.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Clasp the hands behind the back and try to bring the palms together.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Pinch the shoulder blades together and take a big breath in.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:25"
+    }
+  ],
+  "video_length": 406
+}

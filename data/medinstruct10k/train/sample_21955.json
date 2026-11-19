@@ -1,0 +1,50 @@
+{
+  "sample_id": 21955,
+  "video_id": "b8fNFBq7PSQ",
+  "question": "how to inject insulin into the body?",
+  "segment_start": "01:29",
+  "segment_end": "04:59",
+  "steps_list": [
+    {
+      "step_caption": "Pull back the plunger to fill the syringe with the required amount of air.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Insert the needle into the insulin vial and push the plunger to inject the air.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Flip the vial upside down and pull the plunger to draw the desired amount of insulin.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Flick the syringe to eliminate any air bubbles from the insulin.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Flip the vial upright, remove the needle, and safely recap the syringe.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Wipe the selected injection site on the abdomen with an alcohol pad.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Pinch a fold of skin, quickly insert the needle, release the skin, push the plunger to inject the insulin, and remove the needle.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "04:29"
+    },
+    {
+      "step_caption": "Dispose of the needle safely and press a cotton ball over the injection site.",
+      "step_caption_start": "04:29",
+      "step_caption_end": "04:59"
+    }
+  ],
+  "video_length": 353
+}

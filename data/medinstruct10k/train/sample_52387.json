@@ -1,0 +1,40 @@
+{
+  "sample_id": 52387,
+  "video_id": "hue_HkIpxKU",
+  "question": "how to inject insulin into the body?",
+  "segment_start": "07:38",
+  "segment_end": "09:15",
+  "steps_list": [
+    {
+      "step_caption": "Choose and clean the injection site",
+      "step_caption_start": "07:38",
+      "step_caption_end": "08:11"
+    },
+    {
+      "step_caption": "Pinch the area of skin",
+      "step_caption_start": "08:11",
+      "step_caption_end": "08:19"
+    },
+    {
+      "step_caption": "Insert the needle at a 45 to 90 degree angle",
+      "step_caption_start": "08:19",
+      "step_caption_end": "08:28"
+    },
+    {
+      "step_caption": "Push the injection button in all the way and hold for 10 seconds",
+      "step_caption_start": "08:28",
+      "step_caption_end": "08:45"
+    },
+    {
+      "step_caption": "Remove the needle and gently press on the site with a swab",
+      "step_caption_start": "08:45",
+      "step_caption_end": "08:58"
+    },
+    {
+      "step_caption": "Dispose of the needle safely",
+      "step_caption_start": "08:58",
+      "step_caption_end": "09:15"
+    }
+  ],
+  "video_length": 752
+}

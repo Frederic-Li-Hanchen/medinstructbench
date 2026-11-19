@@ -1,0 +1,27 @@
+{
+  "sample_id": 1699,
+  "question": "How to put chest strap around the body of injured person?",
+  "video_id": "wZbmTHJiUgQ",
+  "segment_start": "01:51",
+  "segment_end": "02:03",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Position the chest strap under the armpits and high over the thoracic cage.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Connect the buckle across the chest.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Tighten the chest strap.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:03"
+    }
+  ],
+  "video_length": 298
+}

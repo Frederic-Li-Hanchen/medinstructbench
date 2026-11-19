@@ -1,0 +1,45 @@
+{
+  "sample_id": 21983,
+  "video_id": "KP6Zm9vl3FM",
+  "question": "how to inject insulin into the body?",
+  "segment_start": "02:13",
+  "segment_end": "03:35",
+  "steps_list": [
+    {
+      "step_caption": "Push all the insulin back into the bottle to clear air bubbles.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Tap the top of the syringe to make any remaining air bubbles rise to the top.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Push the air bubbles into the bottle and pull the plunger to get the correct dosage.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Remove the needle from the bottle.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Have another person verify the drawn dosage.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Choose an appropriate injection site on the body with enough fat under the skin.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Clean the injection site with an alcohol swab.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:35"
+    }
+  ],
+  "video_length": 358
+}

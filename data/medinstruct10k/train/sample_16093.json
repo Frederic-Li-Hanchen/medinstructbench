@@ -1,0 +1,25 @@
+{
+  "sample_id": 16093,
+  "video_id": "RFVZJY0pgew",
+  "question": "how to measure hip extension range of motion using a goniometer?",
+  "segment_start": "00:12",
+  "segment_end": "01:23",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient prone with a pillow under the abdomen and ask them to demonstrate hip extension.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Palpate the greater trochanter and align the goniometer fulcrum and arms.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Instruct the patient to perform hip extension and take the measurement.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:23"
+    }
+  ],
+  "video_length": 83
+}

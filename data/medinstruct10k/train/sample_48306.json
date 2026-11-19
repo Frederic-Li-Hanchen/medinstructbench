@@ -1,0 +1,30 @@
+{
+  "sample_id": 48306,
+  "video_id": "ae1uuF5WtQI",
+  "question": "how to disconnect a feeding tube extension set from a gastrostomy button?",
+  "segment_start": "23:00",
+  "segment_end": "24:02",
+  "steps_list": [
+    {
+      "step_caption": "Close the extension set clamp when the liquid finishes flowing into the extension set.",
+      "step_caption_start": "23:00",
+      "step_caption_end": "23:22"
+    },
+    {
+      "step_caption": "Disconnect the syringe from the extension set.",
+      "step_caption_start": "23:22",
+      "step_caption_end": "23:36"
+    },
+    {
+      "step_caption": "Turn the extension set to the left until the black line aligns with the other black line, then remove the extension set.",
+      "step_caption_start": "23:36",
+      "step_caption_end": "23:54"
+    },
+    {
+      "step_caption": "Close the feeding port cap.",
+      "step_caption_start": "23:54",
+      "step_caption_end": "24:02"
+    }
+  ],
+  "video_length": 1478
+}

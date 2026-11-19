@@ -1,0 +1,35 @@
+{
+  "sample_id": 3132,
+  "video_id": "2xs2Q2-MySU",
+  "question": "how to perform digital rectal examination?",
+  "segment_start": "00:00",
+  "segment_end": "02:05",
+  "steps_list": [
+    {
+      "step_caption": "Instruct the patient to lie in the left lateral position and fold both legs to the chest.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:21"
+    },
+    {
+      "step_caption": "Apply lignocaine jelly to the anus and the examining finger.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Insert the index finger slowly into the anal canal.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Rotate your hand to palpate the prostate and assess its consistency.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Identify the prostate and seminal vesicles to check for any nodularity or abnormalities.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "02:05"
+    }
+  ],
+  "video_length": 124
+}

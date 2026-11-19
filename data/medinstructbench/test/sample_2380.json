@@ -1,0 +1,27 @@
+{
+  "sample_id": 2380,
+  "question": "How one can do towel stretch internal rotation exercises that help in shoulder injury recovery?",
+  "video_id": "7Vm1ioTcvls",
+  "segment_start": "03:30",
+  "segment_end": "04:00",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Drape a towel over the shoulder of the uninvolved arm so it hangs down the back.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:32"
+    },
+    {
+      "step_caption": "Hold the top of the towel behind the head with the uninvolved hand, and grasp the bottom end behind the back with the involved arm.",
+      "step_caption_start": "03:32",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Pull the towel upward with the opposite arm overhead to draw the involved arm up behind the back into an internal rotation stretch and hold.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "04:00"
+    }
+  ],
+  "video_length": 257
+}

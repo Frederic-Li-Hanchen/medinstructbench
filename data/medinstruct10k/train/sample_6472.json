@@ -1,0 +1,35 @@
+{
+  "sample_id": 6472,
+  "video_id": "whLdzy-2rzI",
+  "question": "how to use a towel to steam your face?",
+  "segment_start": "05:00",
+  "segment_end": "07:15",
+  "steps_list": [
+    {
+      "step_caption": "Prepare a towel and pull your hair back.",
+      "step_caption_start": "05:00",
+      "step_caption_end": "05:18"
+    },
+    {
+      "step_caption": "Drape the towel over your head to form a tent over the pot.",
+      "step_caption_start": "05:18",
+      "step_caption_end": "05:25"
+    },
+    {
+      "step_caption": "Sit quietly under the towel for at least fifteen minutes to keep the steam inside.",
+      "step_caption_start": "05:25",
+      "step_caption_end": "05:39"
+    },
+    {
+      "step_caption": "Lift the towel slightly to let in cool air if it gets too hot.",
+      "step_caption_start": "05:39",
+      "step_caption_end": "05:52"
+    },
+    {
+      "step_caption": "Remove the towel once you finish the steam treatment.",
+      "step_caption_start": "05:52",
+      "step_caption_end": "07:15"
+    }
+  ],
+  "video_length": 569
+}

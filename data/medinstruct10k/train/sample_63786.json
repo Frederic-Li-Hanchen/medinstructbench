@@ -1,0 +1,25 @@
+{
+  "sample_id": 63786,
+  "video_id": "7nkflApSi1o",
+  "question": "how to apply a compression bandage to the ankle",
+  "segment_start": "05:24",
+  "segment_end": "05:40",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the compression bandage around the foot.",
+      "step_caption_start": "05:24",
+      "step_caption_end": "05:32"
+    },
+    {
+      "step_caption": "Rest the foot on the bed.",
+      "step_caption_start": "05:32",
+      "step_caption_end": "05:35"
+    },
+    {
+      "step_caption": "Wrap the compression bandage around the ankle.",
+      "step_caption_start": "05:35",
+      "step_caption_end": "05:40"
+    }
+  ],
+  "video_length": 398
+}

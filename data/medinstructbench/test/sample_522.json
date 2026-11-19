@@ -1,0 +1,47 @@
+{
+  "sample_id": 522,
+  "question": "How do. I make an elevation sling for an injured arm?",
+  "video_id": "PwfBGkBXkFA",
+  "segment_start": "01:36",
+  "segment_end": "02:21",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Ask the casualty to support their injured arm with their fingertips touching the opposite shoulder.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Lay the triangular bandage over the injured arm.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Have the casualty hold the bandage in place.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Bring the lower end of the bandage underneath the arm and around the back.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Tie the ends at the shoulder using a reef knot.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Tuck the loose points of the knot under.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Twist the leftover corner of the bandage at the elbow until tight and tuck it in snugly.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:21"
+    }
+  ],
+  "video_length": 180
+}

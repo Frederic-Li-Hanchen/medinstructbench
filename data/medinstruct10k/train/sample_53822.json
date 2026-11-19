@@ -1,0 +1,35 @@
+{
+  "sample_id": 53822,
+  "video_id": "BrwFlbxtKpI",
+  "question": "how to clean and insert contact lenses?",
+  "segment_start": "00:51",
+  "segment_end": "04:12",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Take the contact lens out of the solution and clean it.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Insert the contact lens in your eye.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Repeat the cleaning process for the other contact lens.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Insert the contact lens in your other eye.",
+      "step_caption_start": "03:37",
+      "step_caption_end": "04:12"
+    }
+  ],
+  "video_length": 304
+}

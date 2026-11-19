@@ -1,0 +1,25 @@
+{
+  "sample_id": 7312,
+  "video_id": "FiPe1E48HcA",
+  "question": "how to brush your teeth with a manual toothbrush",
+  "segment_start": "00:04",
+  "segment_end": "01:13",
+  "steps_list": [
+    {
+      "step_caption": "Place the toothbrush against the chewing surfaces of the back teeth.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Angle the bristles at 45 degrees and gently brush the outer surfaces of the teeth using short, back-and-forth strokes.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Brush the inner surfaces of the teeth by angling the bristles at 45 degrees and using the same back-and-forth motion.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:13"
+    }
+  ],
+  "video_length": 76
+}

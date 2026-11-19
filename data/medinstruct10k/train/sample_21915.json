@@ -1,0 +1,45 @@
+{
+  "sample_id": 21915,
+  "video_id": "92U8T4k8L_c",
+  "question": "how to prepare and administer a subcutaneous injection",
+  "segment_start": "06:51",
+  "segment_end": "08:17",
+  "steps_list": [
+    {
+      "step_caption": "Draw air into the syringe equal to the prescribed dose of medication.",
+      "step_caption_start": "06:51",
+      "step_caption_end": "07:06"
+    },
+    {
+      "step_caption": "Inject the drawn air into the medication vial.",
+      "step_caption_start": "07:06",
+      "step_caption_end": "07:15"
+    },
+    {
+      "step_caption": "Draw the medication into the syringe and check for air bubbles.",
+      "step_caption_start": "07:15",
+      "step_caption_end": "07:27"
+    },
+    {
+      "step_caption": "Clean the injection site with an alcohol swab and let it air dry.",
+      "step_caption_start": "07:27",
+      "step_caption_end": "07:48"
+    },
+    {
+      "step_caption": "Insert the needle into the skin at a 45-degree angle.",
+      "step_caption_start": "07:48",
+      "step_caption_end": "07:55"
+    },
+    {
+      "step_caption": "Inject the medication, hold the needle in place for 10 seconds, and then withdraw it.",
+      "step_caption_start": "07:55",
+      "step_caption_end": "08:07"
+    },
+    {
+      "step_caption": "Dispose of the used syringe in a designated sharps container.",
+      "step_caption_start": "08:07",
+      "step_caption_end": "08:17"
+    }
+  ],
+  "video_length": 557
+}

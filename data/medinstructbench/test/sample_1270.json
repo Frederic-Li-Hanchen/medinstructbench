@@ -1,0 +1,42 @@
+{
+  "sample_id": 1270,
+  "question": "How to exfoliate dehydrated lips using sugar scrub?",
+  "video_id": "6de38y0_R5U",
+  "segment_start": "03:11",
+  "segment_end": "03:48",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Add sugar to a small bowl.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Add black castor oil (or any oil) to the sugar.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:26"
+    },
+    {
+      "step_caption": "Whisk the sugar and oil together.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Add a little vanilla and mint extract to the sugar and oil mixture.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Whisk the extracts into the scrub until fully combined.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Rub the sugar scrub onto the lips with a fingertip.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "03:48"
+    }
+  ],
+  "video_length": 257
+}

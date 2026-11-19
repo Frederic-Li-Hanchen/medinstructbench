@@ -1,0 +1,30 @@
+{
+  "sample_id": 63525,
+  "video_id": "4wbvBVcZ8TU",
+  "question": "how to use crutches to walk on level ground and navigate stairs?",
+  "segment_start": "01:00",
+  "segment_end": "03:23",
+  "steps_list": [
+    {
+      "step_caption": "Lean forward and extend your crutches 12 inches out in front of you.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Keep the crutches 6 inches away from your feet as you swing your body through.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Lead with your uninjured leg first, followed by your crutches and injured leg to walk up the stairs.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Lead with your crutches first, followed by your injured leg to walk down the stairs.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:23"
+    }
+  ],
+  "video_length": 208
+}

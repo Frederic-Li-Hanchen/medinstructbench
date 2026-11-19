@@ -1,0 +1,27 @@
+{
+  "sample_id": 236,
+  "question": "How to test the shoulder range of motion by standing against the wall?",
+  "video_id": "MKfwTY8zAe8",
+  "segment_start": "02:48",
+  "segment_end": "03:22",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand against the wall and bring your feet a short distance away from it.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Flatten your lower back and the rest of your back against the wall.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "02:57"
+    },
+    {
+      "step_caption": "Raise your arms overhead with elbows straight and try to touch your thumbs to the wall.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:22"
+    }
+  ],
+  "video_length": 887
+}

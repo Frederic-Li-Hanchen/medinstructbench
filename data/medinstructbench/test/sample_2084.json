@@ -1,0 +1,32 @@
+{
+  "sample_id": 2084,
+  "question": "How can I do strengthen the weak serratus anterior muscle using a hand-drying towel?",
+  "video_id": "wVw1QBIyYv8",
+  "segment_start": "04:17",
+  "segment_end": "05:17",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand next to a door or wall and place the hand towel flat against it.",
+      "step_caption_start": "04:17",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Place one palm flat on the towel and press firmly into the door to activate the serratus anterior.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:40"
+    },
+    {
+      "step_caption": "Slowly slide the towel up the door by straightening the arm, then slowly lower it, repeating 10 to 15 times.",
+      "step_caption_start": "04:40",
+      "step_caption_end": "05:15"
+    },
+    {
+      "step_caption": "Switch to the other arm and repeat the exercise.",
+      "step_caption_start": "05:15",
+      "step_caption_end": "05:17"
+    }
+  ],
+  "video_length": 677
+}

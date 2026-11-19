@@ -1,0 +1,57 @@
+{
+  "sample_id": 2005,
+  "question": "How to perform the McKenzie method to treat a bulging or herniated disc?",
+  "video_id": "l18hECSryX4",
+  "segment_start": "07:16",
+  "segment_end": "09:33",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie prone on your stomach with your back straightened out and rest in this position.",
+      "step_caption_start": "07:16",
+      "step_caption_end": "07:38"
+    },
+    {
+      "step_caption": "If lying flat is not tolerable, place a pillow under your waistline while lying prone.",
+      "step_caption_start": "07:38",
+      "step_caption_end": "07:55"
+    },
+    {
+      "step_caption": "Remove the pillow and prop yourself up on your elbows (prone on elbows).",
+      "step_caption_start": "07:55",
+      "step_caption_end": "08:02"
+    },
+    {
+      "step_caption": "Place your hands underneath your shoulders to get ready for press-ups.",
+      "step_caption_start": "08:02",
+      "step_caption_end": "08:05"
+    },
+    {
+      "step_caption": "Perform press-ups, pushing your upper body up with your arms while keeping your hips on the table, progressing toward full extension.",
+      "step_caption_start": "08:05",
+      "step_caption_end": "08:44"
+    },
+    {
+      "step_caption": "Get a sheet to use for overpressure.",
+      "step_caption_start": "08:44",
+      "step_caption_end": "08:50"
+    },
+    {
+      "step_caption": "Roll the sheet up lengthwise.",
+      "step_caption_start": "08:50",
+      "step_caption_end": "08:59"
+    },
+    {
+      "step_caption": "Wrap the rolled sheet across your low back.",
+      "step_caption_start": "08:59",
+      "step_caption_end": "09:03"
+    },
+    {
+      "step_caption": "Lie prone holding the sheet ends under your hands and press up so the sheet gives overpressure to the low back.",
+      "step_caption_start": "09:03",
+      "step_caption_end": "09:33"
+    }
+  ],
+  "video_length": 653
+}

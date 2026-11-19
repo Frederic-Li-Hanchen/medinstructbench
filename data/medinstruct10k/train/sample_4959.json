@@ -1,0 +1,20 @@
+{
+  "sample_id": 4959,
+  "video_id": "eB3eK6vf7CI",
+  "question": "how to open and prepare a bandage for use",
+  "segment_start": "00:07",
+  "segment_end": "00:40",
+  "steps_list": [
+    {
+      "step_caption": "Peel open the wrapper of the bandage.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Take off the two strips of paper from the bandage.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:40"
+    }
+  ],
+  "video_length": 249
+}

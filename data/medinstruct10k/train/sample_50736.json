@@ -1,0 +1,35 @@
+{
+  "sample_id": 50736,
+  "video_id": "Ds42wXRKztg",
+  "question": "how to fill a bulb syringe with medicated oil for therapeutic use?",
+  "segment_start": "03:02",
+  "segment_end": "03:41",
+  "steps_list": [
+    {
+      "step_caption": "Warm a quarter to half a cup of oil in a small container.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Insert the tip of the bulb syringe into the warmed oil.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Squeeze the bulb syringe to expel all the air.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Keep the tip submerged and release the bulb to draw in the oil.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:36"
+    },
+    {
+      "step_caption": "Turn the syringe over and hold it upright to prevent leakage.",
+      "step_caption_start": "03:36",
+      "step_caption_end": "03:41"
+    }
+  ],
+  "video_length": 623
+}

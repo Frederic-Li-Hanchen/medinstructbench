@@ -1,0 +1,30 @@
+{
+  "sample_id": 69352,
+  "video_id": "aO0xyXRPyCE",
+  "question": "how to use crutches?",
+  "segment_start": "00:32",
+  "segment_end": "01:19",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the crutch height.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Ensure a two- to three-finger gap below the armpit.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Position the handgrip at wrist level.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Stand with the crutches forming a triangle with your feet.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:19"
+    }
+  ],
+  "video_length": 430
+}

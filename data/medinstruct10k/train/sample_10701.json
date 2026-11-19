@@ -1,0 +1,20 @@
+{
+  "sample_id": 10701,
+  "video_id": "tLMFmKhb_uA",
+  "question": "how to remove a medical cast from an arm",
+  "segment_start": "01:40",
+  "segment_end": "02:10",
+  "steps_list": [
+    {
+      "step_caption": "Unwrap the bandage from around the cast.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Cut the cast material using a pair of scissors.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:10"
+    }
+  ],
+  "video_length": 236
+}

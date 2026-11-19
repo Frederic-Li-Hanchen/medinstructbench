@@ -1,0 +1,25 @@
+{
+  "sample_id": 53835,
+  "video_id": "tH9LCgvUNG8",
+  "question": "how to get salt water pumped through the sinuses?",
+  "segment_start": "01:03",
+  "segment_end": "02:10",
+  "steps_list": [
+    {
+      "step_caption": "Hold the machine to your nose to create a vacuum.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Let the salt water pump through your sinuses.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Remove the machine from your nose and wipe your nose with a tissue.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "02:10"
+    }
+  ],
+  "video_length": 141
+}

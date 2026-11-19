@@ -1,0 +1,30 @@
+{
+  "sample_id": 46657,
+  "video_id": "4NLOEK1_Bbs",
+  "question": "how to take a specimen?",
+  "segment_start": "13:54",
+  "segment_end": "15:05",
+  "steps_list": [
+    {
+      "step_caption": "Set up a clean area",
+      "step_caption_start": "13:54",
+      "step_caption_end": "14:17"
+    },
+    {
+      "step_caption": "Scrub the hub with alcohol wipe",
+      "step_caption_start": "14:17",
+      "step_caption_end": "14:36"
+    },
+    {
+      "step_caption": "Use syringe to take sample",
+      "step_caption_start": "14:36",
+      "step_caption_end": "14:48"
+    },
+    {
+      "step_caption": "Scrub the hub again",
+      "step_caption_start": "14:48",
+      "step_caption_end": "15:05"
+    }
+  ],
+  "video_length": 1259
+}

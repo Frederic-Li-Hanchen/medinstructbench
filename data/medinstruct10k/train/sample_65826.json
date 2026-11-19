@@ -1,0 +1,35 @@
+{
+  "sample_id": 65826,
+  "video_id": "HGahbLOFewM",
+  "question": "how to use an aerosol mask?",
+  "segment_start": "04:53",
+  "segment_end": "05:46",
+  "steps_list": [
+    {
+      "step_caption": "Connect the tubing to the nebulizer cup.",
+      "step_caption_start": "04:53",
+      "step_caption_end": "04:59"
+    },
+    {
+      "step_caption": "Sit in an upright position and turn on the power switch.",
+      "step_caption_start": "04:59",
+      "step_caption_end": "05:04"
+    },
+    {
+      "step_caption": "Place the mouthpiece in your mouth and take slow, deep breaths.",
+      "step_caption_start": "05:04",
+      "step_caption_end": "05:16"
+    },
+    {
+      "step_caption": "If using a mask, place it over your nose and mouth and breathe slowly.",
+      "step_caption_start": "05:16",
+      "step_caption_end": "05:29"
+    },
+    {
+      "step_caption": "Follow the same steps for pediatric or baby masks, ensuring the valve cap is closed.",
+      "step_caption_start": "05:29",
+      "step_caption_end": "05:46"
+    }
+  ],
+  "video_length": 430
+}

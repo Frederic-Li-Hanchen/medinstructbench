@@ -1,0 +1,40 @@
+{
+  "sample_id": 24344,
+  "video_id": "f1TDcs670hY",
+  "question": "how to insert the catheter into the bladder?",
+  "segment_start": "06:48",
+  "segment_end": "08:29",
+  "steps_list": [
+    {
+      "step_caption": "Place the sterile drape over the perineal area",
+      "step_caption_start": "06:48",
+      "step_caption_end": "06:57"
+    },
+    {
+      "step_caption": "Wipe down the outside of the labia",
+      "step_caption_start": "06:57",
+      "step_caption_end": "07:14"
+    },
+    {
+      "step_caption": "Wipe down the inside of the labia",
+      "step_caption_start": "07:14",
+      "step_caption_end": "07:25"
+    },
+    {
+      "step_caption": "Wipe down the middle over the urethra",
+      "step_caption_start": "07:25",
+      "step_caption_end": "07:38"
+    },
+    {
+      "step_caption": "Insert the catheter into the urethra",
+      "step_caption_start": "07:38",
+      "step_caption_end": "08:11"
+    },
+    {
+      "step_caption": "Inflate the balloon",
+      "step_caption_start": "08:11",
+      "step_caption_end": "08:29"
+    }
+  ],
+  "video_length": 599
+}

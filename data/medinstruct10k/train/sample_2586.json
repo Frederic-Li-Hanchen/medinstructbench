@@ -1,0 +1,40 @@
+{
+  "sample_id": 2586,
+  "video_id": "bAHs6z2hUqs",
+  "question": "how to apply a tourniquet?",
+  "segment_start": "00:28",
+  "segment_end": "02:06",
+  "steps_list": [
+    {
+      "step_caption": "Insert the injured limb through the loop of the tourniquet and place it proximal to the wound",
+      "step_caption_start": "00:28",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Pass the free running end of the band through the friction buckle",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Remove any bulky items from pockets before fastening the band",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Pull the band tight and fasten it back onto itself",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Twist the windlass rod until the bleeding stops",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Lock the windlass rod in the clip, secure the strap, and record the time of application",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:06"
+    }
+  ],
+  "video_length": 167
+}

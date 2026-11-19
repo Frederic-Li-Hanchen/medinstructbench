@@ -1,0 +1,20 @@
+{
+  "sample_id": 24109,
+  "video_id": "P29UJm33GKE",
+  "question": "how to prepare a sterile field?",
+  "segment_start": "01:20",
+  "segment_end": "01:47",
+  "steps_list": [
+    {
+      "step_caption": "Remove the sterile kit from the bag and set the bag aside.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Carefully unfold the wrapper to expose the sterile field, touching only the outer edges.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:47"
+    }
+  ],
+  "video_length": 643
+}

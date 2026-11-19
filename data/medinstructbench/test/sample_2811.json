@@ -1,0 +1,37 @@
+{
+  "sample_id": 2811,
+  "question": "How to self-diagnose shoulder pain as an injury from the rotator cuff?",
+  "video_id": "4h3V6F4Rl_k",
+  "segment_start": "03:01",
+  "segment_end": "04:18",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Straighten the arm forward at about 30 degrees with the thumb pointing toward the ground (empty can test position for the supraspinatus).",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "Apply light downward pressure on the arm with the other hand while resisting, and note any shoulder pain.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "03:53"
+    },
+    {
+      "step_caption": "Begin the infraspinatus test by bringing your elbow to your side.",
+      "step_caption_start": "03:53",
+      "step_caption_end": "04:03"
+    },
+    {
+      "step_caption": "Tuck the elbow into your side and rotate the forearm slightly outward.",
+      "step_caption_start": "04:03",
+      "step_caption_end": "04:07"
+    },
+    {
+      "step_caption": "Hold the position and pull against the forearm with the other hand to check for shoulder pain.",
+      "step_caption_start": "04:07",
+      "step_caption_end": "04:18"
+    }
+  ],
+  "video_length": 405
+}

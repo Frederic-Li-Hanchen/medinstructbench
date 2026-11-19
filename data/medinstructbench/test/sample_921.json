@@ -1,0 +1,32 @@
+{
+  "sample_id": 921,
+  "question": "How to perform wall slides to treat muscle knots?",
+  "video_id": "9PC9Mn0VO00",
+  "segment_start": "10:38",
+  "segment_end": "11:32",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Turn around to face the wall.",
+      "step_caption_start": "10:38",
+      "step_caption_end": "10:42"
+    },
+    {
+      "step_caption": "Place a towel against the wall in front of the patient.",
+      "step_caption_start": "10:42",
+      "step_caption_end": "10:46"
+    },
+    {
+      "step_caption": "Place the forearms against the towel on the wall.",
+      "step_caption_start": "10:46",
+      "step_caption_end": "10:50"
+    },
+    {
+      "step_caption": "Slide both arms up the wall as high as possible overhead, then slowly back down, leaning slightly into the wall.",
+      "step_caption_start": "10:50",
+      "step_caption_end": "11:32"
+    }
+  ],
+  "video_length": 922
+}

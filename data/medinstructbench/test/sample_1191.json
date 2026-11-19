@@ -1,0 +1,42 @@
+{
+  "sample_id": 1191,
+  "question": "How to fix rounded shoulders by performing a prayer pose?",
+  "video_id": "Lh6hm2sfAxA",
+  "segment_start": "08:49",
+  "segment_end": "10:02",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Start with your palms pressed together in a prayer position in front of your chest.",
+      "step_caption_start": "08:49",
+      "step_caption_end": "09:04"
+    },
+    {
+      "step_caption": "Raise your pressed-together arms overhead as high as you can reach.",
+      "step_caption_start": "09:04",
+      "step_caption_end": "09:11"
+    },
+    {
+      "step_caption": "Draw your elbows back as far as possible and hold for 5\u201310 seconds.",
+      "step_caption_start": "09:11",
+      "step_caption_end": "09:30"
+    },
+    {
+      "step_caption": "Lower your elbows to form a W shape and hold for about 15 seconds.",
+      "step_caption_start": "09:30",
+      "step_caption_end": "09:49"
+    },
+    {
+      "step_caption": "Relax briefly, then repeat the full sequence three to five times.",
+      "step_caption_start": "09:49",
+      "step_caption_end": "09:52"
+    },
+    {
+      "step_caption": "Repeat the prayer-pose sequence, raising the arms overhead and driving the elbows back down into a W to strengthen the upper back.",
+      "step_caption_start": "09:52",
+      "step_caption_end": "10:02"
+    }
+  ],
+  "video_length": 615
+}

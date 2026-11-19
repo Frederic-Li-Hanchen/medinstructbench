@@ -1,0 +1,52 @@
+{
+  "sample_id": 3022,
+  "question": "How to pack a wound?",
+  "video_id": "wkF8OwsyNNQ",
+  "segment_start": "00:29",
+  "segment_end": "01:44",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Place the entire palm of your hand on the wound and apply direct pressure with all your weight.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Get hemostatic gauze, plain gauze, or a shirt and unfold it to pack the wound.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Pack the gauze deep into the wound until no more can be packed.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Apply firm pressure over the packed wound.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Put the tourniquet on the limb.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Pull the Velcro strap as tight as possible.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Twist the windlass handle until the bleeding stops.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Lock the windlass handle into its clip.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 117
+}

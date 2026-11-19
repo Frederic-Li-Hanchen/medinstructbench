@@ -1,0 +1,25 @@
+{
+  "sample_id": 49229,
+  "video_id": "PBvuOfCgSLU",
+  "question": "how to mix the oil with the cough medicine?",
+  "segment_start": "01:48",
+  "segment_end": "02:20",
+  "steps_list": [
+    {
+      "step_caption": "Add four to five drops of eucalyptus oil into the cooled mixture.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Shake the bottle of cough medicine to thoroughly mix the oil.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Attach an oral medication adapter to the bottle for dispensing.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:20"
+    }
+  ],
+  "video_length": 474
+}

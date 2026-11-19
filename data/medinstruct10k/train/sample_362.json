@@ -1,0 +1,30 @@
+{
+  "sample_id": 362,
+  "video_id": "T27M_TaKKoE",
+  "question": "how to use a kitchen scale to calculate the points plus value of food?",
+  "segment_start": "00:20",
+  "segment_end": "01:12",
+  "steps_list": [
+    {
+      "step_caption": "Unlock the scale and remove the plastic covering.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Place food on the scale to weigh it.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "If using a bowl, place the empty bowl on the scale, press the ON/ZERO button to reset the weight, and then add your food.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Use the keypad to type the food's name to calculate its PointsPlus value.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:12"
+    }
+  ],
+  "video_length": 149
+}

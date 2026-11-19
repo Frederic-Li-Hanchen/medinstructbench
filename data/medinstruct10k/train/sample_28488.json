@@ -1,0 +1,20 @@
+{
+  "sample_id": 28488,
+  "video_id": "lKtfwiwHjLI",
+  "question": "how to read a manual blood pressure gauge",
+  "segment_start": "06:05",
+  "segment_end": "06:17",
+  "steps_list": [
+    {
+      "step_caption": "Observe the needle going slowly.",
+      "step_caption_start": "06:05",
+      "step_caption_end": "06:13"
+    },
+    {
+      "step_caption": "Listen for a \"boof\" sound.",
+      "step_caption_start": "06:13",
+      "step_caption_end": "06:17"
+    }
+  ],
+  "video_length": 792
+}

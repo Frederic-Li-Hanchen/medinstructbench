@@ -1,0 +1,30 @@
+{
+  "sample_id": 44190,
+  "video_id": "tUsZ-_Cssdc",
+  "question": "how to apply a plaster splint to the forearm?",
+  "segment_start": "00:12",
+  "segment_end": "02:22",
+  "steps_list": [
+    {
+      "step_caption": "Submerge the plaster in water and squeeze it to remove the excess",
+      "step_caption_start": "00:12",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Apply the plaster to the forearm and smooth it out",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Cut the excess plaster around the thumb using scissors",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Wrap the forearm with a bandage to secure the splint",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:22"
+    }
+  ],
+  "video_length": 655
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 2783,
+  "question": "How to treat a herniated disc with a bridge exercise?",
+  "video_id": "kyEF16tBBxo",
+  "segment_start": "01:45",
+  "segment_end": "02:29",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Roll over from lying on your stomach onto your back.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Bend your knees and plant your feet flat on the mat.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Perform slow bridges, lifting and lowering your back one segment at a time, starting with about 10 repetitions.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:29"
+    }
+  ],
+  "video_length": 207
+}

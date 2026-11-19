@@ -1,0 +1,22 @@
+{
+  "sample_id": 2149,
+  "question": "How should you strengthen your core muscles with dead bug exercise?",
+  "video_id": "17skP0jRy5U",
+  "segment_start": "01:23",
+  "segment_end": "01:42",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back holding a medicine ball with your arms extended toward the ceiling and your legs raised.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Rotate your arms to one side and your legs to the opposite side, alternating sides.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:42"
+    }
+  ],
+  "video_length": 120
+}

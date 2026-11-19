@@ -1,0 +1,30 @@
+{
+  "sample_id": 65060,
+  "video_id": "8MPdw-0HbTg",
+  "question": "how to perform a subcutaneous injection in the abdomen?",
+  "segment_start": "01:26",
+  "segment_end": "02:15",
+  "steps_list": [
+    {
+      "step_caption": "Clean the injection site with an alcohol prep pad in a circular motion",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Remove the cap from the syringe",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Pinch the fat of the skin on the abdomen",
+      "step_caption_start": "01:54",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Insert the needle at a 90-degree angle, administer the injection, and remove the needle",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:15"
+    }
+  ],
+  "video_length": 171
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 28020,
+  "video_id": "nU0rXcMgorw",
+  "question": "how to use a suction tool for earwax removal?",
+  "segment_start": "00:47",
+  "segment_end": "01:29",
+  "steps_list": [
+    {
+      "step_caption": "Examine the ear and position the suction tool",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Insert the suction tool",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Move the suction tool around to loosen the earwax",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:29"
+    }
+  ],
+  "video_length": 127
+}

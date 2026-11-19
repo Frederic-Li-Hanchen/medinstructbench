@@ -1,0 +1,35 @@
+{
+  "sample_id": 68495,
+  "video_id": "Kna_J0Fcqp8",
+  "question": "how to use the steripen journey?",
+  "segment_start": "00:42",
+  "segment_end": "01:34",
+  "steps_list": [
+    {
+      "step_caption": "First pre-filter the water.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Place the cup on the bottle, pull air vent and immerse in water.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Wipe out the cup and remove the filter screen.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Insert the Journey into the adapter and flip the assembly upside down.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Gently agitate the water.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:34"
+    }
+  ],
+  "video_length": 116
+}

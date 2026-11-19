@@ -1,0 +1,35 @@
+{
+  "sample_id": 16017,
+  "video_id": "3YWOLn8Af5I",
+  "question": "how to use an inclinometer to measure cervical range of motion?",
+  "segment_start": "00:00",
+  "segment_end": "04:04",
+  "steps_list": [
+    {
+      "step_caption": "Place the inclinometer on the patient's head in a neutral position and set it to zero.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Guide the patient into cervical flexion, ensure the inclinometer does not slide, and read the measurement.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Guide the patient into cervical extension and read the corresponding measurement.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Have the patient turn around, re-zero the inclinometer, and measure lateral flexion to both sides.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Have the patient lie in a supine position, place the inclinometer on their forehead, and measure cervical rotation.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "04:04"
+    }
+  ],
+  "video_length": 243
+}

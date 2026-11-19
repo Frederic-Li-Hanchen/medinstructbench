@@ -1,0 +1,52 @@
+{
+  "sample_id": 2091,
+  "question": "How to bandage an ankle sprain?",
+  "video_id": "0jps5SZlTdo",
+  "segment_start": "00:31",
+  "segment_end": "01:40",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Raise and support the injured ankle before bandaging it with a roller bandage.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Apply an ice pack and padding to the ankle.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Place the tail of the roller bandage on the inside of the foot.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Wrap the bandage around the foot one and a half times to anchor it.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Lift the casualty's leg slightly.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Wrap the bandage around and around the leg from the toes up to the knee, covering the joints above and below the injury.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Wrap the bandage around twice at the knee.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Pin the bandage in place.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:40"
+    }
+  ],
+  "video_length": 155
+}

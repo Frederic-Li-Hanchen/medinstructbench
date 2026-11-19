@@ -1,0 +1,20 @@
+{
+  "sample_id": 53403,
+  "video_id": "NvIPS5iBdbo",
+  "question": "how to apply electrodes to the bare skin?",
+  "segment_start": "00:55",
+  "segment_end": "01:59",
+  "steps_list": [
+    {
+      "step_caption": "Peel off the protective cover from the back of the electrodes and apply them to the bare skin.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Press the analyze button on the machine.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:59"
+    }
+  ],
+  "video_length": 212
+}

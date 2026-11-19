@@ -1,0 +1,27 @@
+{
+  "sample_id": 3120,
+  "question": "How to put blood drops on testing strips?",
+  "video_id": "eOsY84oYqKg",
+  "segment_start": "03:25",
+  "segment_end": "03:35",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Gently squeeze the fingertip area until a blood drop appears, without squeezing too hard.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Wipe away the first drop of blood with a clean cotton swab.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Touch the test strip to the second drop of blood without smearing it.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:35"
+    }
+  ],
+  "video_length": 295
+}

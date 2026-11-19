@@ -1,0 +1,32 @@
+{
+  "sample_id": 1454,
+  "question": "How to release muscle tension with a ball and a pillowcase?",
+  "video_id": "QBzwQRcTRIA",
+  "segment_start": "00:46",
+  "segment_end": "01:33",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the racquetball inside the pillowcase.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Throw the pillowcase over your shoulder so the ball hangs behind your back.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Raise and lower the pillowcase to position the ball over the most tender spot between the shoulder blades.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Lean back into the ball against a wall or door to apply pressure to the knot.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:33"
+    }
+  ],
+  "video_length": 652
+}

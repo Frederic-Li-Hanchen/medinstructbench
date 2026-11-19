@@ -1,0 +1,22 @@
+{
+  "sample_id": 1530,
+  "question": "Ho can i relieve TMJ pain using my fingers?",
+  "video_id": "SbJZXG4fsd4",
+  "segment_start": "01:42",
+  "segment_end": "02:00",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Place your fingers inside your mouth on your bottom teeth.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Push down gently on your bottom teeth without opening the jaw, holding about 5 seconds and repeating.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "02:00"
+    }
+  ],
+  "video_length": 184
+}

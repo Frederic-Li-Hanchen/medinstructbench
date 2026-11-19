@@ -1,0 +1,30 @@
+{
+  "sample_id": 34508,
+  "video_id": "FmyoRYB1cE8",
+  "question": "how to achieve the correct consistency for dental alginate impression material?",
+  "segment_start": "08:40",
+  "segment_end": "10:02",
+  "steps_list": [
+    {
+      "step_caption": "Stir the mixture.",
+      "step_caption_start": "08:40",
+      "step_caption_end": "09:00"
+    },
+    {
+      "step_caption": "Transfer the mixture into a deep container and stir well.",
+      "step_caption_start": "09:00",
+      "step_caption_end": "09:28"
+    },
+    {
+      "step_caption": "If the mixture is too thin, add more powder and stir.",
+      "step_caption_start": "09:28",
+      "step_caption_end": "09:53"
+    },
+    {
+      "step_caption": "Add more powder and mix if needed.",
+      "step_caption_start": "09:53",
+      "step_caption_end": "10:02"
+    }
+  ],
+  "video_length": 1916
+}

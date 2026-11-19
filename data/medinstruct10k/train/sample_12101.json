@@ -1,0 +1,25 @@
+{
+  "sample_id": 12101,
+  "video_id": "O0NXYDBwNdg",
+  "question": "how to change the pacemaker output?",
+  "segment_start": "01:06",
+  "segment_end": "01:39",
+  "steps_list": [
+    {
+      "step_caption": "Press the 'Pacer Output' button to select the output setting.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Press the up arrow button repeatedly to increase the pacer output.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Observe the monitor to confirm electrical capture.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:39"
+    }
+  ],
+  "video_length": 111
+}

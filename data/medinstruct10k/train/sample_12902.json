@@ -1,0 +1,30 @@
+{
+  "sample_id": 12902,
+  "video_id": "f2x_zdty8Uc",
+  "question": "how to assess the g-tube stoma?",
+  "segment_start": "01:34",
+  "segment_end": "02:36",
+  "steps_list": [
+    {
+      "step_caption": "Introduce yourself to the patient and explain the procedure.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Check the patient's identification band.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Expose the G-tube site on the patient's abdomen.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Assess the skin around the G-tube stoma for any signs of bleeding, infection, or edema.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:36"
+    }
+  ],
+  "video_length": 398
+}

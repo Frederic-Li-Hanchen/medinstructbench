@@ -1,0 +1,30 @@
+{
+  "sample_id": 5467,
+  "video_id": "zsrH2CJrCW8",
+  "question": "how to make and use a makeshift tarp stretcher for transporting a patient?",
+  "segment_start": "00:10",
+  "segment_end": "01:36",
+  "steps_list": [
+    {
+      "step_caption": "Fold one side of the tarp over the first pole and tuck it completely under itself.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Fold the opposite side of the tarp over the second pole.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Direct the patient to lie flat on the stretcher and slide down to ensure their head is supported.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Grab the poles with multiple people, lift the stretcher using your legs, and carry the patient.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:36"
+    }
+  ],
+  "video_length": 150
+}

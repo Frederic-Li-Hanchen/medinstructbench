@@ -1,0 +1,25 @@
+{
+  "sample_id": 46678,
+  "video_id": "4G5DG8XV_SE",
+  "question": "how to collect a sputum specimen?",
+  "segment_start": "00:05",
+  "segment_end": "00:46",
+  "steps_list": [
+    {
+      "step_caption": "Open the patient's chart to verify the doctor's orders for the type of sputum specimen.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Review the chart for any required isolation precautions or special collection instructions.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Gather the necessary equipment, including a specimen container, for the procedure.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:46"
+    }
+  ],
+  "video_length": 735
+}

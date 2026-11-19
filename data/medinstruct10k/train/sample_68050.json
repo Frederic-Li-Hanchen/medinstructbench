@@ -1,0 +1,30 @@
+{
+  "sample_id": 68050,
+  "video_id": "pXv_jhViUVo",
+  "question": "how to measure hip extension range of motion using a goniometer",
+  "segment_start": "02:36",
+  "segment_end": "03:13",
+  "steps_list": [
+    {
+      "step_caption": "Ask the patient to lie in a prone position",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Align the goniometer with the greater trochanter, trunk midline, and lateral epicondyle",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Ensure the patient's leg is straight to limit the effect of the rectus femoris",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Assist the patient in extending the hip while keeping the knee straight",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:13"
+    }
+  ],
+  "video_length": 264
+}

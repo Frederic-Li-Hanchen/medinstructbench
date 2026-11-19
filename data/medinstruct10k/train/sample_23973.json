@@ -1,0 +1,40 @@
+{
+  "sample_id": 23973,
+  "video_id": "6v_sSbIVlZ0",
+  "question": "how to dispose of a safety needle",
+  "segment_start": "04:10",
+  "segment_end": "04:31",
+  "steps_list": [
+    {
+      "step_caption": "Verify that the safety mechanism is locked",
+      "step_caption_start": "04:10",
+      "step_caption_end": "04:15"
+    },
+    {
+      "step_caption": "Unscrew the needle from the syringe",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:18"
+    },
+    {
+      "step_caption": "Dispose of the needle in a sharps container",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:21"
+    },
+    {
+      "step_caption": "Replace the cap on the syringe",
+      "step_caption_start": "04:21",
+      "step_caption_end": "04:25"
+    },
+    {
+      "step_caption": "Remove your gloves",
+      "step_caption_start": "04:25",
+      "step_caption_end": "04:28"
+    },
+    {
+      "step_caption": "Sign off on the medication record",
+      "step_caption_start": "04:28",
+      "step_caption_end": "04:31"
+    }
+  ],
+  "video_length": 275
+}

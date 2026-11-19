@@ -1,0 +1,30 @@
+{
+  "sample_id": 14722,
+  "video_id": "B3vBdt1GQng",
+  "question": "how to collect the stool sample?",
+  "segment_start": "00:48",
+  "segment_end": "01:31",
+  "steps_list": [
+    {
+      "step_caption": "Remove the bottle from the package and keep the bag.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Uncap the bottle to reveal the attached scoop.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Insert the scoop into the stool sample to collect a small amount.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Cap the bottle, place it back into the bag, and drop it into the collection box.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:31"
+    }
+  ],
+  "video_length": 108
+}

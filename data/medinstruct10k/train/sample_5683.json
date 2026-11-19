@@ -1,0 +1,20 @@
+{
+  "sample_id": 5683,
+  "video_id": "GmQuFoUkYIg",
+  "question": "how to remove an adhesive bandage using alcohol",
+  "segment_start": "01:07",
+  "segment_end": "01:40",
+  "steps_list": [
+    {
+      "step_caption": "Pour alcohol onto the adhesive bandage.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Peel the bandage off the skin.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:40"
+    }
+  ],
+  "video_length": 131
+}

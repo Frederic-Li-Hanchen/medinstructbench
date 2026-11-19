@@ -1,0 +1,10 @@
+# Scorer dependencies. These versions reproduce the paper's numbers exactly (checked on all
+# 15 reported runs, GPU, Python 3.11). Other torch versions or a CPU may change the 4th decimal
+# of rare clips.
+bert-score==0.3.13
+transformers==4.57.1
+torch>=2.1
+nltk==3.9.4
+rouge-score==0.1.2
+scipy==1.17.1
+numpy==2.2.2

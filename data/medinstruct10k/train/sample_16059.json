@@ -1,0 +1,30 @@
+{
+  "sample_id": 16059,
+  "video_id": "t9JalxTSPtA",
+  "question": "how to measure thoracic and lumbar lateral flexion?",
+  "segment_start": "00:05",
+  "segment_end": "01:17",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient standing and screen for difficulty with active range of motion by asking the patient to bend to the side.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Determine the end feel by applying overpressure while stabilizing the pelvis.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Align the goniometer axis with S1, keep the stationary arm vertical, and align the moving arm with C7 to record the measurement.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Alternatively, use a tape measure to measure the distance from the floor to the tip of the long finger at the end of passive range.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:17"
+    }
+  ],
+  "video_length": 79
+}

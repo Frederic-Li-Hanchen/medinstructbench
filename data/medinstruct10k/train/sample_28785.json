@@ -1,0 +1,30 @@
+{
+  "sample_id": 28785,
+  "video_id": "inv_L4YqZWE",
+  "question": "how to connect the streamer to the thinklabs?",
+  "segment_start": "01:33",
+  "segment_end": "02:02",
+  "steps_list": [
+    {
+      "step_caption": "Turn on the streamer at the side.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Put the streamer around the neck.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Attach one end of the headphone cable to the streamer.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Attach the other end of the headphone cable to the thinklabs.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:02"
+    }
+  ],
+  "video_length": 154
+}

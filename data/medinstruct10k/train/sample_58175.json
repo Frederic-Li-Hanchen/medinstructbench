@@ -1,0 +1,40 @@
+{
+  "sample_id": 58175,
+  "video_id": "0J9OM757qlo",
+  "question": "how to use a pen to inject insulin?",
+  "segment_start": "00:00",
+  "segment_end": "01:52",
+  "steps_list": [
+    {
+      "step_caption": "Turn on the pen.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Attach the needle.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Prime the pen.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Set your dose.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Inject your insulin dose.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Dispose of the needle.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:52"
+    }
+  ],
+  "video_length": 133
+}

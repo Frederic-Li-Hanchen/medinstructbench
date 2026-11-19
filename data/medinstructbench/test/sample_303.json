@@ -1,0 +1,62 @@
+{
+  "sample_id": 303,
+  "question": "How to relieve someone else's hip pain?",
+  "video_id": "tgG7q4jDJik",
+  "segment_start": "04:03",
+  "segment_end": "06:05",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Have the person lie relaxed on their back on a bed.",
+      "step_caption_start": "04:03",
+      "step_caption_end": "04:18"
+    },
+    {
+      "step_caption": "Grasp the ankle of the painful leg.",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:23"
+    },
+    {
+      "step_caption": "Wiggle the leg gently to make sure the person is relaxed.",
+      "step_caption_start": "04:23",
+      "step_caption_end": "04:27"
+    },
+    {
+      "step_caption": "Gently pull the leg to apply traction, increasing slightly only if it feels better.",
+      "step_caption_start": "04:27",
+      "step_caption_end": "05:08"
+    },
+    {
+      "step_caption": "Internally rotate the leg slightly at the foot until it stops.",
+      "step_caption_start": "05:08",
+      "step_caption_end": "05:16"
+    },
+    {
+      "step_caption": "Pull again with the leg internally rotated and check the response.",
+      "step_caption_start": "05:16",
+      "step_caption_end": "05:21"
+    },
+    {
+      "step_caption": "Rotate the leg in the other (outward) direction.",
+      "step_caption_start": "05:21",
+      "step_caption_end": "05:38"
+    },
+    {
+      "step_caption": "Abduct the leg slightly out to the side.",
+      "step_caption_start": "05:38",
+      "step_caption_end": "05:44"
+    },
+    {
+      "step_caption": "Apply gentle traction with the leg abducted.",
+      "step_caption_start": "05:44",
+      "step_caption_end": "05:47"
+    },
+    {
+      "step_caption": "Gently rotate the abducted leg while holding traction for 30 seconds.",
+      "step_caption_start": "05:47",
+      "step_caption_end": "06:05"
+    }
+  ],
+  "video_length": 638
+}

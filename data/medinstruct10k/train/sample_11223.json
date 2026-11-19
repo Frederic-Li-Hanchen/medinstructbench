@@ -1,0 +1,20 @@
+{
+  "sample_id": 11223,
+  "video_id": "DnZjAKNxXYk",
+  "question": "how to attach the heel strap to the foot?",
+  "segment_start": "00:47",
+  "segment_end": "01:36",
+  "steps_list": [
+    {
+      "step_caption": "Remove the second tab and apply the tape across the top of the foot.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Point your toe, pull back on the heel tabs, and wrap them around the heel bone.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:36"
+    }
+  ],
+  "video_length": 96
+}

@@ -1,0 +1,45 @@
+{
+  "sample_id": 55016,
+  "video_id": "IX82DVnwxhY",
+  "question": "how to recognize the symptoms of human rabies",
+  "segment_start": "00:10",
+  "segment_end": "03:06",
+  "steps_list": [
+    {
+      "step_caption": "Observe initial symptoms of restlessness and agitation.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Identify hydrophobia, difficulty swallowing, and throat spasms.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Look for copious salivation, excessive perspiration, and dilated pupils.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Note the occurrence of convulsions requiring patient restraint.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Observe increasing agitation and delirium.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Recognize the onset of paralysis, apathy, and stupor.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Identify the final stage of coma leading to death.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:06"
+    }
+  ],
+  "video_length": 211
+}

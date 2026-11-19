@@ -1,0 +1,40 @@
+{
+  "sample_id": 24242,
+  "video_id": "82s4rDiziyQ",
+  "question": "how to set up a sterile field",
+  "segment_start": "00:44",
+  "segment_end": "01:26",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the patient and inspect the kit for expiration and packaging integrity.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Remove the outer plastic wrapper from the kit.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Place the wrapped sterile kit on the bed.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Open the first flap of the sterile wrapper away from your body.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Open the side flaps of the sterile wrapper.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Open the final flap towards your body without reaching over the sterile field.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:26"
+    }
+  ],
+  "video_length": 352
+}

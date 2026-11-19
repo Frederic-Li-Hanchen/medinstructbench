@@ -1,0 +1,22 @@
+{
+  "sample_id": 1174,
+  "question": "How to measure the jaw opening?",
+  "video_id": "IDQEsVc0SdE",
+  "segment_start": "01:39",
+  "segment_end": "01:50",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Ask the patient to open the jaw as wide as possible.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Place the ruler against the incisors and measure the mouth opening.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:50"
+    }
+  ],
+  "video_length": 1105
+}

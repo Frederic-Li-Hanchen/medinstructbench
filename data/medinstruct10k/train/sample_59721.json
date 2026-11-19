@@ -1,0 +1,25 @@
+{
+  "sample_id": 59721,
+  "video_id": "zbXoSRov2Yc",
+  "question": "how to use an aed?",
+  "segment_start": "00:25",
+  "segment_end": "00:45",
+  "steps_list": [
+    {
+      "step_caption": "Turn the AED on.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Put the pads on the patient's chest.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Follow the AED prompts.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:45"
+    }
+  ],
+  "video_length": 129
+}

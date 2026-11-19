@@ -1,0 +1,62 @@
+{
+  "sample_id": 2525,
+  "question": "How to perform a primary survey to assess an unconscious person?",
+  "video_id": "Qu_PkCu3XRA",
+  "segment_start": "00:06",
+  "segment_end": "02:36",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Check the surroundings for danger before approaching the unconscious casualty.",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Approach the casualty from their feet to check for a response.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Talk to the casualty to check for a verbal response.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Press down on the collarbone or pinch the ear to check for a response to pain.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Shout for help if there is no response.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Open the airway with a head tilt and chin lift.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Look, listen and feel for normal breathing for up to 10 seconds.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Tell someone to call an ambulance.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Place the breathing casualty in the recovery position.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Tell the person calling the ambulance to come back and confirm the call.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:36"
+    }
+  ],
+  "video_length": 333
+}

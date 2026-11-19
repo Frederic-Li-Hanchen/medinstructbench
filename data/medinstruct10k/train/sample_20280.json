@@ -1,0 +1,25 @@
+{
+  "sample_id": 20280,
+  "video_id": "HHfqcB2-67E",
+  "question": "how to perform chest compressions?",
+  "segment_start": "01:38",
+  "segment_end": "02:26",
+  "steps_list": [
+    {
+      "step_caption": "Place the heel of your hand in the center of the chest, interlock your other hand on top, and position yourself directly over your hands.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Press down on the chest about 5 to 6 cm, release the pressure, and perform 30 continuous chest compressions.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Open the airway, pinch the nose, make a good seal over the mouth, and deliver two steady rescue breaths.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:26"
+    }
+  ],
+  "video_length": 207
+}

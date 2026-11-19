@@ -1,0 +1,27 @@
+{
+  "sample_id": 836,
+  "question": "How can I treat an infant who is having a seizure?",
+  "video_id": "CcQZRDcGZpE",
+  "segment_start": "00:55",
+  "segment_end": "01:04",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Do not hold down, restrain, or move the infant during the seizure.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Clear away any dangerous objects from around the infant.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Place pillows or soft padding around the infant.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:04"
+    }
+  ],
+  "video_length": 117
+}

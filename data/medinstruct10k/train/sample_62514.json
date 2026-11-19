@@ -1,0 +1,20 @@
+{
+  "sample_id": 62514,
+  "video_id": "mfKRHhMYpaM",
+  "question": "how to walk with elbow crutches?",
+  "segment_start": "00:13",
+  "segment_end": "00:40",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the elbow crutches to the correct height.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Place both crutches forward and hop the non-injured leg to lie between the crutches.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:40"
+    }
+  ],
+  "video_length": 169
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 67026,
+  "video_id": "4X6vEPWpJ0k",
+  "question": "how to use a sinus rinse?",
+  "segment_start": "00:06",
+  "segment_end": "02:14",
+  "steps_list": [
+    {
+      "step_caption": "Pour the sinus rinse into the neti pot.",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Fill the neti pot with warm water.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Put the top on the neti pot.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Squirt the sinus rinse up one nostril.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Squirt the sinus rinse up the other nostril.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:14"
+    }
+  ],
+  "video_length": 133
+}

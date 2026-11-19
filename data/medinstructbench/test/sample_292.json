@@ -1,0 +1,27 @@
+{
+  "sample_id": 292,
+  "question": "How to stretch while on your stomach to relieve lower back and sciatica pain?",
+  "video_id": "JyBw2EhRZ6U",
+  "segment_start": "03:24",
+  "segment_end": "04:32",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie flat on your stomach on the table.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:36"
+    },
+    {
+      "step_caption": "Lift your upper body into a half cobra pose, keeping your hips flat on the table, and hold for up to 30 seconds.",
+      "step_caption_start": "03:36",
+      "step_caption_end": "04:24"
+    },
+    {
+      "step_caption": "Prop yourself up on your elbows instead if the full stretch is too intense.",
+      "step_caption_start": "04:24",
+      "step_caption_end": "04:32"
+    }
+  ],
+  "video_length": 353
+}

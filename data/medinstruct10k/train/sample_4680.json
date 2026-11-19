@@ -1,0 +1,25 @@
+{
+  "sample_id": 4680,
+  "video_id": "9XRuzfLECjQ",
+  "question": "how to clean your nose?",
+  "segment_start": "01:30",
+  "segment_end": "02:37",
+  "steps_list": [
+    {
+      "step_caption": "Tilt your head to the side and insert the spout of the neti pot into your upper nostril.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Pour the saline solution into your nostril and allow it to drain out the other side.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Wipe away any drips, blow your nose gently to clear the remaining liquid, and prepare to repeat on the other side.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:37"
+    }
+  ],
+  "video_length": 172
+}

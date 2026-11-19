@@ -1,0 +1,30 @@
+{
+  "sample_id": 62171,
+  "video_id": "OTyHnhVL0cc",
+  "question": "how to clean the nebulizer?",
+  "segment_start": "03:15",
+  "segment_end": "04:35",
+  "steps_list": [
+    {
+      "step_caption": "Clean the nebulizer accessories under tap water.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:38"
+    },
+    {
+      "step_caption": "Clean the device with a moist cloth.",
+      "step_caption_start": "03:38",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Change the air filter.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "03:58"
+    },
+    {
+      "step_caption": "Keep the nebulizer in a dry and clean place.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:35"
+    }
+  ],
+  "video_length": 286
+}

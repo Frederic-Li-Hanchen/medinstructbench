@@ -1,0 +1,25 @@
+{
+  "sample_id": 26033,
+  "video_id": "sJOX6fWcwso",
+  "question": "how to disconnect the crutches from the harness?",
+  "segment_start": "01:14",
+  "segment_end": "01:27",
+  "steps_list": [
+    {
+      "step_caption": "Unclip the harness strap from the crutch to disconnect it.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Place the disconnected crutch aside inside the vehicle.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Enter the vehicle while remaining in the harness.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:27"
+    }
+  ],
+  "video_length": 89
+}

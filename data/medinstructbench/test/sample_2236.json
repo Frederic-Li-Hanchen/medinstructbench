@@ -1,0 +1,32 @@
+{
+  "sample_id": 2236,
+  "question": "How to use a venturi face mask to administer oxygen?",
+  "video_id": "Nc2zl2SeQNo",
+  "segment_start": "05:34",
+  "segment_end": "06:05",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Connect the oxygen tubing to the mask.",
+      "step_caption_start": "05:34",
+      "step_caption_end": "05:46"
+    },
+    {
+      "step_caption": "Adjust the oxygen flow rate to 12\u201315 litres per minute.",
+      "step_caption_start": "05:46",
+      "step_caption_end": "05:52"
+    },
+    {
+      "step_caption": "Press the valve between the mask and reservoir bag to fill the bag.",
+      "step_caption_start": "05:52",
+      "step_caption_end": "05:59"
+    },
+    {
+      "step_caption": "Fit the mask over the patient's nose and mouth.",
+      "step_caption_start": "05:59",
+      "step_caption_end": "06:05"
+    }
+  ],
+  "video_length": 434
+}

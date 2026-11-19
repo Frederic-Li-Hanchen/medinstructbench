@@ -1,0 +1,25 @@
+{
+  "sample_id": 24337,
+  "video_id": "d-kwJADWkFM",
+  "question": "how to attach the securing device to the catheter?",
+  "segment_start": "13:23",
+  "segment_end": "14:03",
+  "steps_list": [
+    {
+      "step_caption": "Attach the securing device to the catheter below the bifurcation.",
+      "step_caption_start": "13:23",
+      "step_caption_end": "13:51"
+    },
+    {
+      "step_caption": "Peel the backing off the securing device.",
+      "step_caption_start": "13:51",
+      "step_caption_end": "13:54"
+    },
+    {
+      "step_caption": "Ensure there is slack in the tubing and attach the device to the patient's leg.",
+      "step_caption_start": "13:54",
+      "step_caption_end": "14:03"
+    }
+  ],
+  "video_length": 868
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 2916,
+  "video_id": "mjqnFj8mFWo",
+  "question": "how to operate the Zimmer A.T.S. 3000 Automatic Tourniquet System?",
+  "segment_start": "01:59",
+  "segment_end": "02:51",
+  "steps_list": [
+    {
+      "step_caption": "Wait for the unit to run a self-test and calibration after turning it on.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Press and hold the pressure button and turn the shuttle knob to verify and change the default pressure.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Press and hold the time button and turn the shuttle knob to check and change the default time.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Press the pressure button and turn the shuttle knob to set the desired pressure.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:51"
+    }
+  ],
+  "video_length": 512
+}

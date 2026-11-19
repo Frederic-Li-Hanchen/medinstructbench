@@ -1,0 +1,30 @@
+{
+  "sample_id": 68571,
+  "video_id": "fCF7GtMPN5A",
+  "question": "how to perform cpr on an unconscious person?",
+  "segment_start": "02:06",
+  "segment_end": "03:01",
+  "steps_list": [
+    {
+      "step_caption": "Do 30 compressions",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Place a protective barrier over the person's face",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Tilt the head back and pinch the nose",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Seal your lips around the mouth and blow air",
+      "step_caption_start": "02:45",
+      "step_caption_end": "03:01"
+    }
+  ],
+  "video_length": 332
+}

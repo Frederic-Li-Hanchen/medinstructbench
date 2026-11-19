@@ -1,0 +1,30 @@
+{
+  "sample_id": 14236,
+  "video_id": "8ud8kCTD8ps",
+  "question": "how to take a dental impression using putty and a tray",
+  "segment_start": "04:15",
+  "segment_end": "05:22",
+  "steps_list": [
+    {
+      "step_caption": "Mix the catalyst and base putty together",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:41"
+    },
+    {
+      "step_caption": "Roll the mixed putty and place it into the dental tray",
+      "step_caption_start": "04:41",
+      "step_caption_end": "04:51"
+    },
+    {
+      "step_caption": "Insert the tray into your mouth and press it firmly against your upper teeth",
+      "step_caption_start": "04:51",
+      "step_caption_end": "05:16"
+    },
+    {
+      "step_caption": "Remove the tray from your mouth and inspect the impression",
+      "step_caption_start": "05:16",
+      "step_caption_end": "05:22"
+    }
+  ],
+  "video_length": 437
+}

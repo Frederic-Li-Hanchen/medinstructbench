@@ -1,0 +1,25 @@
+{
+  "sample_id": 2993,
+  "video_id": "Zi-T7pBrJbk",
+  "question": "how to clean a wound?",
+  "segment_start": "00:01",
+  "segment_end": "01:06",
+  "steps_list": [
+    {
+      "step_caption": "Control the bleeding of the wound.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Flush the wound with sterile water and dry it.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Cover the wound with gauze and wrap it.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:06"
+    }
+  ],
+  "video_length": 76
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 24365,
+  "video_id": "UZNwhN2ZQI4",
+  "question": "How to don sterile gloves?",
+  "segment_start": "02:11",
+  "segment_end": "03:07",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the sterile field by touching only the outer one-inch border to create space for donning the gloves.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Open the outer and inner wrappers by touching only the outside edges to prevent contamination of the sterile field.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Grasp the folded inner edge of the first glove's cuff with the bare hand and pull it onto the dominant hand.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Slide the fingers of the gloved hand under the cuff of the second glove, keeping the thumb pointed away to maintain sterility.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:07"
+    }
+  ],
+  "video_length": 598
+}

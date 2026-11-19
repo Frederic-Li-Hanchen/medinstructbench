@@ -1,0 +1,27 @@
+{
+  "sample_id": 804,
+  "question": "How can I do exercise with double leg bridges to strengthen my glute?",
+  "video_id": "bLoQdbjJims",
+  "segment_start": "11:45",
+  "segment_end": "12:44",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Perform double leg glute bridges, lifting the hips all the way up, squeezing the glutes and holding for one second before lowering slowly.",
+      "step_caption_start": "11:45",
+      "step_caption_end": "12:06"
+    },
+    {
+      "step_caption": "Progress to single leg glute bridges, extending one leg and lifting the hips with the other while using the arms for balance.",
+      "step_caption_start": "12:06",
+      "step_caption_end": "12:29"
+    },
+    {
+      "step_caption": "Switch legs and perform single leg glute bridges on the other leg.",
+      "step_caption_start": "12:29",
+      "step_caption_end": "12:44"
+    }
+  ],
+  "video_length": 815
+}

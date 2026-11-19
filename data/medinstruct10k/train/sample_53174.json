@@ -1,0 +1,30 @@
+{
+  "sample_id": 53174,
+  "video_id": "xTNoPgo5hr0",
+  "question": "how to check the blood flow to the toes with a nail bed?",
+  "segment_start": "04:05",
+  "segment_end": "04:47",
+  "steps_list": [
+    {
+      "step_caption": "Examine the taped foot and prepare to check the circulation to the toes.",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:23"
+    },
+    {
+      "step_caption": "Press down firmly on the nail bed of the big toe until it turns white.",
+      "step_caption_start": "04:23",
+      "step_caption_end": "04:26"
+    },
+    {
+      "step_caption": "Release the pressure on the nail bed and observe it turn pink to confirm active blood flow.",
+      "step_caption_start": "04:26",
+      "step_caption_end": "04:31"
+    },
+    {
+      "step_caption": "Monitor the toes for any coldness to verify that the tape is not restricting circulation.",
+      "step_caption_start": "04:31",
+      "step_caption_end": "04:47"
+    }
+  ],
+  "video_length": 298
+}

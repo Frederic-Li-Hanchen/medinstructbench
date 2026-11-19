@@ -1,0 +1,35 @@
+{
+  "sample_id": 67788,
+  "video_id": "_PbfNmZOgWE",
+  "question": "how to rinse and dry the emesis basin?",
+  "segment_start": "03:54",
+  "segment_end": "04:57",
+  "steps_list": [
+    {
+      "step_caption": "Rinse the emesis basin.",
+      "step_caption_start": "03:54",
+      "step_caption_end": "03:59"
+    },
+    {
+      "step_caption": "Dry the emesis basin and equipment with a paper towel.",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:24"
+    },
+    {
+      "step_caption": "Put away the equipment and dispose of the paper towel.",
+      "step_caption_start": "04:24",
+      "step_caption_end": "04:30"
+    },
+    {
+      "step_caption": "Rinse the soiled towel, squeeze out the excess water, and place it in the hamper.",
+      "step_caption_start": "04:30",
+      "step_caption_end": "04:52"
+    },
+    {
+      "step_caption": "Remove your gloves using the proper technique.",
+      "step_caption_start": "04:52",
+      "step_caption_end": "04:57"
+    }
+  ],
+  "video_length": 369
+}

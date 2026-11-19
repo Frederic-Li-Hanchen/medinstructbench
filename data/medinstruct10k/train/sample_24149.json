@@ -1,0 +1,20 @@
+{
+  "sample_id": 24149,
+  "video_id": "t9chmk8iFno",
+  "question": "how to identify the items in a catheterization kit?",
+  "segment_start": "04:10",
+  "segment_end": "04:33",
+  "steps_list": [
+    {
+      "step_caption": "Identify the cotton balls, iodine, and lubricating jelly in the top tray.",
+      "step_caption_start": "04:10",
+      "step_caption_end": "04:20"
+    },
+    {
+      "step_caption": "Place the tray down, open the rest of the box, and identify the catheter bag inside.",
+      "step_caption_start": "04:20",
+      "step_caption_end": "04:33"
+    }
+  ],
+  "video_length": 462
+}

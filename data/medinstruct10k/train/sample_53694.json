@@ -1,0 +1,25 @@
+{
+  "sample_id": 53694,
+  "video_id": "S7gUrEOK_CY",
+  "question": "how to maintain blood flow down the coronary arteries using chest compressions?",
+  "segment_start": "00:00",
+  "segment_end": "00:55",
+  "steps_list": [
+    {
+      "step_caption": "Perform chest compressions, ensuring complete recoil of the chest wall.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Pace your compressions using the rhythm of a song to guide the speed.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Change the person performing compressions every two minutes to prevent fatigue.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:55"
+    }
+  ],
+  "video_length": 63
+}

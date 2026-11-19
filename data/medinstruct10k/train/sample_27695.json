@@ -1,0 +1,40 @@
+{
+  "sample_id": 27695,
+  "video_id": "zmnSaWFnPEc",
+  "question": "how to perform CPR with chest compressions and rescue breaths",
+  "segment_start": "00:22",
+  "segment_end": "01:29",
+  "steps_list": [
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Give two rescue breaths.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Give two rescue breaths.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Give two rescue breaths.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:29"
+    }
+  ],
+  "video_length": 121
+}

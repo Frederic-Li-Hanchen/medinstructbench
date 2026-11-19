@@ -1,0 +1,30 @@
+{
+  "sample_id": 57649,
+  "video_id": "TEJf2VFo0M0",
+  "question": "how to measure shoulder extension range of motion with a goniometer",
+  "segment_start": "00:19",
+  "segment_end": "00:47",
+  "steps_list": [
+    {
+      "step_caption": "Have the patient lie prone and extend their arm backward off the bed.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Position the fulcrum on the greater tubercle of the humerus.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Line up the stationary arm with the lateral midline of the thorax.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Align the moving arm with the lateral epicondyle of the humerus.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:47"
+    }
+  ],
+  "video_length": 50
+}

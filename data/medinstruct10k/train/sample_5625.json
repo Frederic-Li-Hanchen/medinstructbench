@@ -1,0 +1,20 @@
+{
+  "sample_id": 5625,
+  "video_id": "3moQX3Y4KG4",
+  "question": "how to saturate a band-aid?",
+  "segment_start": "00:34",
+  "segment_end": "00:59",
+  "steps_list": [
+    {
+      "step_caption": "Open the unisolve packet.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Take out the wipe and saturate the band-aid completely.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:59"
+    }
+  ],
+  "video_length": 67
+}

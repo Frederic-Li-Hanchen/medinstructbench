@@ -1,0 +1,30 @@
+{
+  "sample_id": 28418,
+  "video_id": "Ww2uUXztuRA",
+  "question": "how to measure the blood pressure using a cuff?",
+  "segment_start": "02:10",
+  "segment_end": "02:28",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient and select the appropriate limb for the blood pressure cuff.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Place the center of the bladder over the brachial artery.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Palpate the radial artery to determine the baseline blood pressure.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Inflate the cuff while monitoring the pressure gauge.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:28"
+    }
+  ],
+  "video_length": 177
+}

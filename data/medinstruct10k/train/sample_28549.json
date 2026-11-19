@@ -1,0 +1,25 @@
+{
+  "sample_id": 28549,
+  "video_id": "VDaxj1pfsa4",
+  "question": "how to count respiratory rate of the chest?",
+  "segment_start": "00:45",
+  "segment_end": "01:05",
+  "steps_list": [
+    {
+      "step_caption": "Observe the chest for motions of respirations",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Count 1 breath every time the chest rises",
+      "step_caption_start": "00:51",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Continue counting for 1 minute",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:05"
+    }
+  ],
+  "video_length": 115
+}

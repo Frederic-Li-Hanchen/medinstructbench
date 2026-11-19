@@ -1,0 +1,30 @@
+{
+  "sample_id": 69527,
+  "video_id": "7oXFIteC9h0",
+  "question": "how to attach the d50 to the port?",
+  "segment_start": "01:35",
+  "segment_end": "03:43",
+  "steps_list": [
+    {
+      "step_caption": "Verify the medication's expiration date and concentration.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Clean the injection port with an alcohol pad and inquire about patient allergies.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Reconfirm the medication and connect the D50 syringe to the port.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Administer the D50 via slow push into the IV line.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "03:43"
+    }
+  ],
+  "video_length": 244
+}

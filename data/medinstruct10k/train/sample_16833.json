@@ -1,0 +1,25 @@
+{
+  "sample_id": 16833,
+  "video_id": "7LRm1K1rbHc",
+  "question": "how to clean teeth and braces using mouthwash and flossing tools",
+  "segment_start": "01:19",
+  "segment_end": "02:23",
+  "steps_list": [
+    {
+      "step_caption": "Rinse your mouth with mouthwash.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Floss your teeth using a water flosser.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Go over your teeth again with a regular flosser.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:23"
+    }
+  ],
+  "video_length": 161
+}

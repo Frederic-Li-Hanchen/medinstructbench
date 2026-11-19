@@ -1,0 +1,40 @@
+{
+  "sample_id": 71311,
+  "video_id": "ii8uALXIPSc",
+  "question": "how to prepare for a urine bag catheterization?",
+  "segment_start": "00:50",
+  "segment_end": "02:19",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands thoroughly with soap and water.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Make sure that you have all the necessary supplies ready before beginning catheterization.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Attach the package to a clean surface.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Open the upper end of the package by pulling the ring towards you.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Connect the urine bag to the colored funnel on the catheter.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Arrange your clothes.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:19"
+    }
+  ],
+  "video_length": 335
+}

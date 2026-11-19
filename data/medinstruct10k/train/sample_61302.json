@@ -1,0 +1,35 @@
+{
+  "sample_id": 61302,
+  "video_id": "uWWP0MCpH9w",
+  "question": "how to perform CPR including chest compressions and rescue breaths",
+  "segment_start": "01:44",
+  "segment_end": "03:04",
+  "steps_list": [
+    {
+      "step_caption": "Give 30 chest compressions at a rate of 100 to 120 compressions a minute",
+      "step_caption_start": "01:44",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Open the airway and give 2 rescue breaths",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "If the breaths do not go in, reposition the airway and give two more rescue breaths",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "If the breaths still do not go in, check the airway and sweep out any visible blockages",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Use a pocket mask to provide rescue breaths",
+      "step_caption_start": "02:54",
+      "step_caption_end": "03:04"
+    }
+  ],
+  "video_length": 420
+}

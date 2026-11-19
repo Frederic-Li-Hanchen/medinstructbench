@@ -1,0 +1,32 @@
+{
+  "sample_id": 254,
+  "question": "How to perform chin tucks with extension to relieve pain from a pinched nerve?",
+  "video_id": "q5SsM9PWWYc",
+  "segment_start": "06:15",
+  "segment_end": "07:32",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit upright in a chair to begin chin tucks with extension.",
+      "step_caption_start": "06:15",
+      "step_caption_end": "06:25"
+    },
+    {
+      "step_caption": "Tuck your chin straight backwards.",
+      "step_caption_start": "06:25",
+      "step_caption_end": "06:29"
+    },
+    {
+      "step_caption": "Extend your head backwards while maintaining the chin tuck position.",
+      "step_caption_start": "06:29",
+      "step_caption_end": "06:38"
+    },
+    {
+      "step_caption": "Extend back only as far as is comfortable, then return upright, holding each rep 3-5 seconds for about 10 repetitions.",
+      "step_caption_start": "06:38",
+      "step_caption_end": "07:32"
+    }
+  ],
+  "video_length": 797
+}

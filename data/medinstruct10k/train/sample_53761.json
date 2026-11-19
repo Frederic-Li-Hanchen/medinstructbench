@@ -1,0 +1,45 @@
+{
+  "sample_id": 53761,
+  "video_id": "ZzRHqNZV3nY",
+  "question": "how to perform a catheter irrigation?",
+  "segment_start": "04:02",
+  "segment_end": "07:23",
+  "steps_list": [
+    {
+      "step_caption": "Separate the catheter tube.",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:20"
+    },
+    {
+      "step_caption": "Put a sterile cap on the tube.",
+      "step_caption_start": "04:20",
+      "step_caption_end": "04:48"
+    },
+    {
+      "step_caption": "Squeeze the solution into the tube.",
+      "step_caption_start": "04:48",
+      "step_caption_end": "05:15"
+    },
+    {
+      "step_caption": "Drain the fluid out.",
+      "step_caption_start": "05:15",
+      "step_caption_end": "05:52"
+    },
+    {
+      "step_caption": "Alcohol swab the end of the catheter.",
+      "step_caption_start": "05:52",
+      "step_caption_end": "06:29"
+    },
+    {
+      "step_caption": "Reconnect the tube.",
+      "step_caption_start": "06:29",
+      "step_caption_end": "06:46"
+    },
+    {
+      "step_caption": "Measure the amount of solution and observe.",
+      "step_caption_start": "06:46",
+      "step_caption_end": "07:23"
+    }
+  ],
+  "video_length": 486
+}

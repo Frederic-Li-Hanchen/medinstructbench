@@ -1,0 +1,27 @@
+{
+  "sample_id": 3065,
+  "question": "How can I do four, seven, eight breathing exercise that helps in reducing anxiety? ",
+  "video_id": "2oXoiQfija4",
+  "segment_start": "04:58",
+  "segment_end": "05:12",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Breathe in through the nose for a count of four.",
+      "step_caption_start": "04:58",
+      "step_caption_end": "05:01"
+    },
+    {
+      "step_caption": "Hold the breath for a count of seven.",
+      "step_caption_start": "05:01",
+      "step_caption_end": "05:04"
+    },
+    {
+      "step_caption": "Breathe out for a count of eight.",
+      "step_caption_start": "05:04",
+      "step_caption_end": "05:12"
+    }
+  ],
+  "video_length": 407
+}

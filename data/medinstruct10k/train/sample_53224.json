@@ -1,0 +1,35 @@
+{
+  "sample_id": 53224,
+  "video_id": "NVD2wkNgE-o",
+  "question": "how to perform chest compressions?",
+  "segment_start": "00:38",
+  "segment_end": "01:35",
+  "steps_list": [
+    {
+      "step_caption": "Check the carotid pulse.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Place the heel of one hand on the lower half of the sternum.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Put the other hand on top of the first hand.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Straighten your arms and press straight down.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Stop pressing on the chest between each compression.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:35"
+    }
+  ],
+  "video_length": 159
+}

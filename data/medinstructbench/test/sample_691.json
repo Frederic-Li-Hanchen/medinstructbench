@@ -1,0 +1,37 @@
+{
+  "sample_id": 691,
+  "question": "How to prepare impression material for EarSplintz assembly?",
+  "video_id": "mbM-G6OJdwg",
+  "segment_start": "00:24",
+  "segment_end": "01:09",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Measure one and a half teaspoons of the blue catalyst impression material with the measuring spoon, leveling it off.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Measure one and a half teaspoons of the white base material, leveling off the spoon and avoiding cross-contamination.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Knead the catalyst and base together with clean hands until uniform in color.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Roll the mixed material into a rope about 3 to 4 inches long.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Lay out and press the rope of impression material into the splint tray.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:09"
+    }
+  ],
+  "video_length": 185
+}

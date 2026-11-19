@@ -1,0 +1,20 @@
+{
+  "sample_id": 63403,
+  "video_id": "Spoz3T5D_SU",
+  "question": "how to identify the landmarks and prepare the gluteus maximus for an intramuscular injection",
+  "segment_start": "01:53",
+  "segment_end": "03:14",
+  "steps_list": [
+    {
+      "step_caption": "Put on medical gloves.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Draw criss-cross landmarks to divide the gluteus maximus.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:14"
+    }
+  ],
+  "video_length": 299
+}

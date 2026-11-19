@@ -1,0 +1,30 @@
+{
+  "sample_id": 5895,
+  "video_id": "As3r-eVprDE",
+  "question": "how to use a triangular bandage as a sling?",
+  "segment_start": "00:02",
+  "segment_end": "01:08",
+  "steps_list": [
+    {
+      "step_caption": "Ask the casualty to put the arm in a comfortable position.",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:13"
+    },
+    {
+      "step_caption": "Hold the triangular bandage over the top of the casualty.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Pull the other end up over the broken arm and tie off at the neck.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Take the slack left at the apex, twist it around, and tuck it away.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:08"
+    }
+  ],
+  "video_length": 68
+}

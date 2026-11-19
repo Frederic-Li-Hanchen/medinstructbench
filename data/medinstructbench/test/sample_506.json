@@ -1,0 +1,42 @@
+{
+  "sample_id": 506,
+  "question": "How to strap the leg to cope with Osgood Schlatter disease or syndrome?",
+  "video_id": "fXFRuZz_qoI",
+  "segment_start": "07:03",
+  "segment_end": "08:15",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand up and place a chair in front of you.",
+      "step_caption_start": "07:03",
+      "step_caption_end": "07:10"
+    },
+    {
+      "step_caption": "Rest the foot on the chair seat to position the knee for strapping.",
+      "step_caption_start": "07:10",
+      "step_caption_end": "07:18"
+    },
+    {
+      "step_caption": "Unfasten the infrapatellar strap and open it up.",
+      "step_caption_start": "07:18",
+      "step_caption_end": "07:28"
+    },
+    {
+      "step_caption": "Position the strap's ridge just below the kneecap, over the patellar tendon above the tibial bump.",
+      "step_caption_start": "07:28",
+      "step_caption_end": "07:37"
+    },
+    {
+      "step_caption": "Wrap the strap around the knee and fasten it snugly.",
+      "step_caption_start": "07:37",
+      "step_caption_end": "08:06"
+    },
+    {
+      "step_caption": "Remove the strap from the knee.",
+      "step_caption_start": "08:06",
+      "step_caption_end": "08:15"
+    }
+  ],
+  "video_length": 597
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 63045,
+  "video_id": "wGoHiesVm5o",
+  "question": "how to drape for a foley catheterization procedure?",
+  "segment_start": "05:36",
+  "segment_end": "07:04",
+  "steps_list": [
+    {
+      "step_caption": "Unfold the first drape",
+      "step_caption_start": "05:36",
+      "step_caption_end": "05:55"
+    },
+    {
+      "step_caption": "Place the first drape under the patient",
+      "step_caption_start": "05:55",
+      "step_caption_end": "06:24"
+    },
+    {
+      "step_caption": "Place the fenestrated drape over the patient",
+      "step_caption_start": "06:24",
+      "step_caption_end": "06:44"
+    },
+    {
+      "step_caption": "Arrange the equipment on the sterile field",
+      "step_caption_start": "06:44",
+      "step_caption_end": "07:04"
+    }
+  ],
+  "video_length": 905
+}

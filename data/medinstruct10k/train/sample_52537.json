@@ -1,0 +1,30 @@
+{
+  "sample_id": 52537,
+  "video_id": "u55OoE2p2c0",
+  "question": "how to perform CPR on an adult or child",
+  "segment_start": "05:29",
+  "segment_end": "07:35",
+  "steps_list": [
+    {
+      "step_caption": "Perform thirty chest compressions.",
+      "step_caption_start": "05:29",
+      "step_caption_end": "06:01"
+    },
+    {
+      "step_caption": "Pinch the nose and lift the chin to clear the airway.",
+      "step_caption_start": "06:01",
+      "step_caption_end": "06:54"
+    },
+    {
+      "step_caption": "Deliver two rescue breaths.",
+      "step_caption_start": "06:54",
+      "step_caption_end": "07:15"
+    },
+    {
+      "step_caption": "Resume chest compressions.",
+      "step_caption_start": "07:15",
+      "step_caption_end": "07:35"
+    }
+  ],
+  "video_length": 775
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 4822,
+  "video_id": "NHhJOtgMzM0",
+  "question": "how to clear sinuses by tilting the head and blowing after a nasal irrigation",
+  "segment_start": "03:52",
+  "segment_end": "05:11",
+  "steps_list": [
+    {
+      "step_caption": "Blow your nose to clear out excess water.",
+      "step_caption_start": "03:52",
+      "step_caption_end": "04:02"
+    },
+    {
+      "step_caption": "Tilt your head up and slightly back to one side.",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:09"
+    },
+    {
+      "step_caption": "Place your hands on your thighs and twist your head to the opposite side.",
+      "step_caption_start": "04:09",
+      "step_caption_end": "04:20"
+    },
+    {
+      "step_caption": "Plug one nostril and blow out quickly, then repeat on the other side.",
+      "step_caption_start": "04:20",
+      "step_caption_end": "05:11"
+    }
+  ],
+  "video_length": 315
+}

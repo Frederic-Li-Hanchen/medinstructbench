@@ -1,0 +1,25 @@
+{
+  "sample_id": 15949,
+  "video_id": "P4xeyw_6P1c",
+  "question": "how to perform lateral trunk flexion for range of motion testing",
+  "segment_start": "00:12",
+  "segment_end": "00:50",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient with feet shoulder-width apart",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Have the patient slide their hand down their leg",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Watch for the lifting of the opposite foot",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:50"
+    }
+  ],
+  "video_length": 269
+}

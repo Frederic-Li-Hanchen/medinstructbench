@@ -1,0 +1,30 @@
+{
+  "sample_id": 10003,
+  "video_id": "cJXBQXn0RvM",
+  "question": "how to apply keratin cream to balding areas?",
+  "segment_start": "02:12",
+  "segment_end": "03:24",
+  "steps_list": [
+    {
+      "step_caption": "Shake the bottle and squeeze out a little cream into your hand.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Apply the cream to the balding area and rub it in.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Apply more cream and work it into the roots.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Apply a small amount of cream to the receding hairline.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:24"
+    }
+  ],
+  "video_length": 234
+}

@@ -1,0 +1,45 @@
+{
+  "sample_id": 24370,
+  "video_id": "nYLXd7FAR-g",
+  "question": "how to perform a urethral catheterization?",
+  "segment_start": "00:00",
+  "segment_end": "02:55",
+  "steps_list": [
+    {
+      "step_caption": "Open the outermost wrap to create a sterile field and place the underpad beneath the patient.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Put on sterile gloves.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Position the drape on the patient and prepare the catheter supplies.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Cleanse the patient using the prep balls.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Insert the lubricated catheter into the urethra.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Advance the catheter slightly further and inflate the balloon using the water-filled syringe.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Wash hands, apply clean gloves, and secure the catheter to the patient's leg.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:55"
+    }
+  ],
+  "video_length": 174
+}

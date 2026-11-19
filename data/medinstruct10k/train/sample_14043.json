@@ -1,0 +1,30 @@
+{
+  "sample_id": 14043,
+  "video_id": "AHL9K6f8veQ",
+  "question": "how to remove a foreign body from the cornea using a needle",
+  "segment_start": "01:16",
+  "segment_end": "02:39",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the needle.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Place your hand with the needle near the eye.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Use the needle to flick off the foreign body.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Examine the eye.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:39"
+    }
+  ],
+  "video_length": 192
+}

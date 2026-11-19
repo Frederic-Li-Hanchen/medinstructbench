@@ -1,0 +1,30 @@
+{
+  "sample_id": 24243,
+  "video_id": "82s4rDiziyQ",
+  "question": "how to place a sterile fenestrated drape for a medical procedure",
+  "segment_start": "01:27",
+  "segment_end": "02:21",
+  "steps_list": [
+    {
+      "step_caption": "Set aside sterile gloves.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Unfold the sterile drape by the edges, taking care not to touch the inside of the drape.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Place the sterile drape between the patient's legs, tucking it in without touching the inside of the drape.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Prepare to put on sterile gloves.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:21"
+    }
+  ],
+  "video_length": 352
+}

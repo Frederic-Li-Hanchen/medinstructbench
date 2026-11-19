@@ -1,0 +1,25 @@
+{
+  "sample_id": 23528,
+  "video_id": "V0Wg1-oCSSs",
+  "question": "how to irrigate the eye using cool running water?",
+  "segment_start": "04:54",
+  "segment_end": "05:30",
+  "steps_list": [
+    {
+      "step_caption": "Tilt the patient's head back.",
+      "step_caption_start": "04:54",
+      "step_caption_end": "05:17"
+    },
+    {
+      "step_caption": "Hold the patient's eye open with your fingers.",
+      "step_caption_start": "05:17",
+      "step_caption_end": "05:21"
+    },
+    {
+      "step_caption": "Pour water into the eyeball.",
+      "step_caption_start": "05:21",
+      "step_caption_end": "05:30"
+    }
+  ],
+  "video_length": 372
+}

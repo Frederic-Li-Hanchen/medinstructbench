@@ -1,0 +1,25 @@
+{
+  "sample_id": 9318,
+  "video_id": "VUWGZmsQesU",
+  "question": "how to apply an ice pack and compression wrap to an injured ankle",
+  "segment_start": "00:51",
+  "segment_end": "01:45",
+  "steps_list": [
+    {
+      "step_caption": "Place a towel over the ankle.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Place an ice pack on the towel.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Wrap the ankle using saran wrap.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:45"
+    }
+  ],
+  "video_length": 132
+}

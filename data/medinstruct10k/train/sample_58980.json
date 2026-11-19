@@ -1,0 +1,25 @@
+{
+  "sample_id": 58980,
+  "video_id": "L9xDKiakB4I",
+  "question": "how to remove chewing gum from hair?",
+  "segment_start": "00:01",
+  "segment_end": "00:38",
+  "steps_list": [
+    {
+      "step_caption": "Cover the gum completely with peanut butter or oil.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Wait a few minutes, then remove the gum from the hair.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Wash the hair as normal.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:38"
+    }
+  ],
+  "video_length": 68
+}

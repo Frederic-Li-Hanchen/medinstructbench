@@ -1,0 +1,27 @@
+{
+  "sample_id": 798,
+  "question": "How to sit on a pillow for tailbone pain relief?",
+  "video_id": "KMhkqk5xzWE",
+  "segment_start": "06:22",
+  "segment_end": "07:15",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get a regular bed pillow to use as a cushion.",
+      "step_caption_start": "06:22",
+      "step_caption_end": "06:31"
+    },
+    {
+      "step_caption": "Fold the pillow in half.",
+      "step_caption_start": "06:31",
+      "step_caption_end": "06:35"
+    },
+    {
+      "step_caption": "Sit on the folded pillow so that the tailbone (coccyx) hangs off its back edge.",
+      "step_caption_start": "06:35",
+      "step_caption_end": "07:15"
+    }
+  ],
+  "video_length": 675
+}

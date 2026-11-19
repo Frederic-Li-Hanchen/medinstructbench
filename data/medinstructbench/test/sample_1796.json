@@ -1,0 +1,27 @@
+{
+  "sample_id": 1796,
+  "question": "How to do exercise to stop the elbow pain?",
+  "video_id": "eIdYNJRa2Hk",
+  "segment_start": "05:02",
+  "segment_end": "06:05",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Rest the affected arm on a pillow in your lap so the whole arm can relax.",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:07"
+    },
+    {
+      "step_caption": "Extend the wrist and fingers.",
+      "step_caption_start": "05:07",
+      "step_caption_end": "05:28"
+    },
+    {
+      "step_caption": "Rotate the forearm so the thumb turns away from your body while keeping the wrist and fingers extended, then hold for 90 seconds.",
+      "step_caption_start": "05:28",
+      "step_caption_end": "06:05"
+    }
+  ],
+  "video_length": 552
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 28462,
+  "video_id": "NlKLVRsaKOs",
+  "question": "how to prepare to take blood pressure with a manual sphygmomanometer?",
+  "segment_start": "01:28",
+  "segment_end": "01:34",
+  "steps_list": [
+    {
+      "step_caption": "Untangle the stethoscope and approach the patient.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Ensure the patient is comfortably seated or lying down and prepare the sphygmomanometer.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:34"
+    }
+  ],
+  "video_length": 164
+}

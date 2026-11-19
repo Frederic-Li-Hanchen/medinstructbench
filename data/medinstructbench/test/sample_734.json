@@ -1,0 +1,37 @@
+{
+  "sample_id": 734,
+  "question": "How to perform bird dog exercises to help move your upper and lower body?",
+  "video_id": "7dEu7bAfkTw",
+  "segment_start": "08:53",
+  "segment_end": "10:35",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "From a four-point kneeling position, slowly extend one leg back while raising the opposite arm forward, then return under control with the core engaged.",
+      "step_caption_start": "08:53",
+      "step_caption_end": "09:31"
+    },
+    {
+      "step_caption": "Repeat the alternate arm and leg raise on the other side, returning slowly with control.",
+      "step_caption_start": "09:31",
+      "step_caption_end": "09:41"
+    },
+    {
+      "step_caption": "Start by lifting the arm and leg only slightly, then bring them back.",
+      "step_caption_start": "09:41",
+      "step_caption_end": "09:56"
+    },
+    {
+      "step_caption": "Progress gradually to the full movement at a slow, controlled tempo.",
+      "step_caption_start": "09:56",
+      "step_caption_end": "10:17"
+    },
+    {
+      "step_caption": "Perform four or five full-range repetitions on each side.",
+      "step_caption_start": "10:17",
+      "step_caption_end": "10:35"
+    }
+  ],
+  "video_length": 933
+}

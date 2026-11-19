@@ -1,0 +1,42 @@
+{
+  "sample_id": 1782,
+  "question": "How do I make a homemade arm sling?",
+  "video_id": "C63rt-fleGY",
+  "segment_start": "00:26",
+  "segment_end": "01:09",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Hold the triangular bandage with its longest edge vertical and the arrow point toward the injured side.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Lay the sling over the patient's body with the arrow tip level with the elbow.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Have the patient move the injured arm across their body.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Fold the bottom of the sling up over the opposite shoulder.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Tie the two ends of the sling together in a knot at the shoulder.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Secure the sling at the elbow with a safety pin or knot so the elbow is covered and supported.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:09"
+    }
+  ],
+  "video_length": 69
+}

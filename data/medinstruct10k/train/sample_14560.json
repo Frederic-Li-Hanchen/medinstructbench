@@ -1,0 +1,35 @@
+{
+  "sample_id": 14560,
+  "video_id": "7L3ToqiyGVI",
+  "question": "how to collect the urine sample?",
+  "segment_start": "00:57",
+  "segment_end": "01:31",
+  "steps_list": [
+    {
+      "step_caption": "Take the lid off the specimen container",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Urinate in the toilet first to flush away any microorganisms",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Collect the second part of the sample in the container",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Dry the area with a tissue and make sure the container is dry on the outside",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Put the lid on the container and set it on the counter",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:31"
+    }
+  ],
+  "video_length": 95
+}

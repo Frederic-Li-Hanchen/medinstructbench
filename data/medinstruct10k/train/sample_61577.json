@@ -1,0 +1,25 @@
+{
+  "sample_id": 61577,
+  "video_id": "7X-mOkiMS0A",
+  "question": "how to walk with crutches?",
+  "segment_start": "03:45",
+  "segment_end": "04:04",
+  "steps_list": [
+    {
+      "step_caption": "Hold the crutches underneath each arm and keep the injured leg in front.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Push down onto the crutches with the hands.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "03:53"
+    },
+    {
+      "step_caption": "Bring the crutches down to the next step and step down with the uninjured leg.",
+      "step_caption_start": "03:53",
+      "step_caption_end": "04:04"
+    }
+  ],
+  "video_length": 245
+}

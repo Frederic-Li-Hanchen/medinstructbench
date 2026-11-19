@@ -1,0 +1,32 @@
+{
+  "sample_id": 1106,
+  "question": "How to exercise and turn the hand over for stroke hand recovery?",
+  "video_id": "ZKR1nOtCNKU",
+  "segment_start": "04:56",
+  "segment_end": "06:19",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Start with the affected hand flat on the table or in a neutral position with the thumb toward the ceiling, ready to assist with the unaffected hand.",
+      "step_caption_start": "04:56",
+      "step_caption_end": "05:31"
+    },
+    {
+      "step_caption": "Use the unaffected hand to assist rotating the affected hand over so the palm faces up.",
+      "step_caption_start": "05:31",
+      "step_caption_end": "05:40"
+    },
+    {
+      "step_caption": "Help the affected hand rotate back up to the neutral thumb-up position.",
+      "step_caption_start": "05:40",
+      "step_caption_end": "05:45"
+    },
+    {
+      "step_caption": "Rotate the affected hand down to palm-down, applying gentle pressure on the forearm to assist.",
+      "step_caption_start": "05:45",
+      "step_caption_end": "06:19"
+    }
+  ],
+  "video_length": 520
+}

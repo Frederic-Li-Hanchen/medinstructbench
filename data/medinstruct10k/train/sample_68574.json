@@ -1,0 +1,40 @@
+{
+  "sample_id": 68574,
+  "video_id": "pC4gLStThaU",
+  "question": "how to prepare a sputum specimen?",
+  "segment_start": "03:25",
+  "segment_end": "04:15",
+  "steps_list": [
+    {
+      "step_caption": "Offer tissues to the patient and wash the outside of the specimen container with disinfectant if necessary.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:36"
+    },
+    {
+      "step_caption": "Attach an identification label to the specimen container.",
+      "step_caption_start": "03:36",
+      "step_caption_end": "03:48"
+    },
+    {
+      "step_caption": "Put the specimen container in a biohazard bag and seal the bag.",
+      "step_caption_start": "03:48",
+      "step_caption_end": "03:52"
+    },
+    {
+      "step_caption": "Place the biohazard bag in a second bag along with the laboratory requisition.",
+      "step_caption_start": "03:52",
+      "step_caption_end": "04:01"
+    },
+    {
+      "step_caption": "Ensure the specimen is transported to the lab or refrigerated immediately.",
+      "step_caption_start": "04:01",
+      "step_caption_end": "04:06"
+    },
+    {
+      "step_caption": "Offer oral hygiene to the patient.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:15"
+    }
+  ],
+  "video_length": 257
+}

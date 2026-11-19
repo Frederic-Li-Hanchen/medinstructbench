@@ -1,0 +1,35 @@
+{
+  "sample_id": 24299,
+  "video_id": "wGoHiesVm5o",
+  "question": "how to perform a urinary catheterization procedure",
+  "segment_start": "11:25",
+  "segment_end": "12:48",
+  "steps_list": [
+    {
+      "step_caption": "Push the catheter into the urethra up to the Y joint junction",
+      "step_caption_start": "11:25",
+      "step_caption_end": "11:36"
+    },
+    {
+      "step_caption": "Connect the syringe and instill 10cc of sterile saline to inflate the balloon",
+      "step_caption_start": "11:36",
+      "step_caption_end": "11:57"
+    },
+    {
+      "step_caption": "Pull back the catheter until resistance is met and disconnect the syringe",
+      "step_caption_start": "11:57",
+      "step_caption_end": "12:09"
+    },
+    {
+      "step_caption": "Secure the catheter to the patient's leg with tape to prevent tension",
+      "step_caption_start": "12:09",
+      "step_caption_end": "12:33"
+    },
+    {
+      "step_caption": "Hang the drainage bag on the bed frame and check the tubing for kinks",
+      "step_caption_start": "12:33",
+      "step_caption_end": "12:48"
+    }
+  ],
+  "video_length": 905
+}

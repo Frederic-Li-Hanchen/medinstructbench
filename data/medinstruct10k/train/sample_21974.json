@@ -1,0 +1,30 @@
+{
+  "sample_id": 21974,
+  "video_id": "6I5YaCsP3fo",
+  "question": "how to perform a subcutaneous self-injection in the abdomen",
+  "segment_start": "07:18",
+  "segment_end": "08:17",
+  "steps_list": [
+    {
+      "step_caption": "Pinch a fold of skin on your abdomen.",
+      "step_caption_start": "07:18",
+      "step_caption_end": "07:36"
+    },
+    {
+      "step_caption": "Insert the needle into the pinched skin and push the plunger.",
+      "step_caption_start": "07:36",
+      "step_caption_end": "07:49"
+    },
+    {
+      "step_caption": "Pull out the needle and press a cotton swab over the injection site.",
+      "step_caption_start": "07:49",
+      "step_caption_end": "07:59"
+    },
+    {
+      "step_caption": "Apply a bandage over the injection site.",
+      "step_caption_start": "07:59",
+      "step_caption_end": "08:17"
+    }
+  ],
+  "video_length": 545
+}

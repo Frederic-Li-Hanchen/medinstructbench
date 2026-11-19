@@ -1,0 +1,35 @@
+{
+  "sample_id": 2903,
+  "video_id": "2TFGsb5BKCA",
+  "question": "how to use a tourniquet?",
+  "segment_start": "01:19",
+  "segment_end": "02:39",
+  "steps_list": [
+    {
+      "step_caption": "Position the tourniquet on the limb above the bleeding site",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Pull the strap tight and secure the velcro",
+      "step_caption_start": "01:54",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Twist the windlass rod to tighten the tourniquet",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Lock the windlass rod into the clip",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Connect two tourniquets together for larger extremities",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:39"
+    }
+  ],
+  "video_length": 158
+}

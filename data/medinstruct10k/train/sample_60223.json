@@ -1,0 +1,45 @@
+{
+  "sample_id": 60223,
+  "video_id": "JzNDRVIZLcs",
+  "question": "how to perform a log roll and secure a patient to a long backboard?",
+  "segment_start": "05:22",
+  "segment_end": "09:04",
+  "steps_list": [
+    {
+      "step_caption": "Prepare to log roll the patient",
+      "step_caption_start": "05:22",
+      "step_caption_end": "06:01"
+    },
+    {
+      "step_caption": "Log roll the patient to assess the back",
+      "step_caption_start": "06:01",
+      "step_caption_end": "06:15"
+    },
+    {
+      "step_caption": "Position the backboard and roll the patient back onto it",
+      "step_caption_start": "06:15",
+      "step_caption_end": "06:36"
+    },
+    {
+      "step_caption": "Slide the patient into position on the board",
+      "step_caption_start": "06:36",
+      "step_caption_end": "06:51"
+    },
+    {
+      "step_caption": "Slide the patient down to center them on the backboard",
+      "step_caption_start": "06:51",
+      "step_caption_end": "07:57"
+    },
+    {
+      "step_caption": "Secure the patient to the backboard with straps",
+      "step_caption_start": "07:57",
+      "step_caption_end": "08:26"
+    },
+    {
+      "step_caption": "Place the patient's hands across their chest and secure",
+      "step_caption_start": "08:26",
+      "step_caption_end": "09:04"
+    }
+  ],
+  "video_length": 564
+}

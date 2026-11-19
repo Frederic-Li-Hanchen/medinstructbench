@@ -1,0 +1,20 @@
+{
+  "sample_id": 3582,
+  "video_id": "86fmHDXmmQo",
+  "question": "how to treat pain with capsaicin ointment?",
+  "segment_start": "00:44",
+  "segment_end": "01:21",
+  "steps_list": [
+    {
+      "step_caption": "Apply a 0.025% capsaicin ointment directly to the painful area.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Use the ointment as a spot treatment for localized pain, such as hand arthritis.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:21"
+    }
+  ],
+  "video_length": 449
+}

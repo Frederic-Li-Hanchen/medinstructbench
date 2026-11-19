@@ -1,0 +1,25 @@
+{
+  "sample_id": 5156,
+  "video_id": "7HrXuQx20ZE",
+  "question": "how to apply pressure on the wound to coagulate it?",
+  "segment_start": "05:20",
+  "segment_end": "06:19",
+  "steps_list": [
+    {
+      "step_caption": "Apply gentle pressure on the wound with a tissue to help it coagulate.",
+      "step_caption_start": "05:20",
+      "step_caption_end": "05:38"
+    },
+    {
+      "step_caption": "Apply a steri-strip to the wound to pull it closed.",
+      "step_caption_start": "05:38",
+      "step_caption_end": "06:01"
+    },
+    {
+      "step_caption": "Apply an additional steri-strip to further close the wound.",
+      "step_caption_start": "06:01",
+      "step_caption_end": "06:19"
+    }
+  ],
+  "video_length": 522
+}

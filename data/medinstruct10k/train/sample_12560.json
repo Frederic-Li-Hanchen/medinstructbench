@@ -1,0 +1,25 @@
+{
+  "sample_id": 12560,
+  "video_id": "sjlpXUa4VPE",
+  "question": "how to boil water for purification?",
+  "segment_start": "00:42",
+  "segment_end": "01:13",
+  "steps_list": [
+    {
+      "step_caption": "Pour water into a pot and place it on a heat source.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Bring the water to a rolling boil and boil it for 10 minutes.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Remove the pot from the heat source.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:13"
+    }
+  ],
+  "video_length": 157
+}

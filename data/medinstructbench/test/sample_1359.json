@@ -1,0 +1,32 @@
+{
+  "sample_id": 1359,
+  "question": "How should you do the Hawkins-Kennedy test to assess rotator cuff tear?",
+  "video_id": "dvcEKpJB4EA",
+  "segment_start": "02:17",
+  "segment_end": "02:44",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Raise the painful arm forward to shoulder height with the elbow bent.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Grasp the elbow of the raised arm with the opposite hand.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Position the opposite elbow over the hand of the raised arm.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Push down on the back of the hand with the opposite elbow to internally rotate the shoulder, checking whether this reproduces pain indicating impingement.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:44"
+    }
+  ],
+  "video_length": 535
+}

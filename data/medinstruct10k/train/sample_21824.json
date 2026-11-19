@@ -1,0 +1,35 @@
+{
+  "sample_id": 21824,
+  "video_id": "3B4J0aWJnPk",
+  "question": "how to inject insulin into the body?",
+  "segment_start": "02:46",
+  "segment_end": "04:00",
+  "steps_list": [
+    {
+      "step_caption": "Hold the pen firmly with the thumb free and identify the injection site.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "03:12"
+    },
+    {
+      "step_caption": "Insert the needle at 90 degrees to the skin and push the needle fully in.",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:20"
+    },
+    {
+      "step_caption": "Press the plunger down to deliver the insulin.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Count to 10 seconds before removing the needle from the skin.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Put the outer cap on the needle, unscrew it, and dispose of it safely.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "04:00"
+    }
+  ],
+  "video_length": 266
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 27649,
+  "video_id": "C2VPINb9MEg",
+  "question": "how to perform chest bares and start cpr?",
+  "segment_start": "02:33",
+  "segment_end": "03:00",
+  "steps_list": [
+    {
+      "step_caption": "Bare his chest.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Start CPR.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "03:00"
+    }
+  ],
+  "video_length": 450
+}

@@ -1,0 +1,50 @@
+{
+  "sample_id": 3658,
+  "video_id": "pNcQf-aDNP0",
+  "question": "how to put contact lenses in the eye?",
+  "segment_start": "00:22",
+  "segment_end": "01:29",
+  "steps_list": [
+    {
+      "step_caption": "Find a well-lit room with a sink and close the drain.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Wash your hands thoroughly with unscented soap.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Pick up one lens and moisturize it with contact lens solution.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Place the lens on the tip of your index finger and ensure it is bowl-shaped, not inside out.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Use one hand to hold your upper eyelid up and your lower eyelid down.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Look slightly up and gently place the lens on the white part of your eyeball.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Blink and look around to rotate the lens into place, then check the mirror.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Repeat the entire process to insert the contact lens into your other eye.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:29"
+    }
+  ],
+  "video_length": 144
+}

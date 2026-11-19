@@ -1,0 +1,50 @@
+{
+  "sample_id": 5882,
+  "video_id": "0d1SEdsQPmQ",
+  "question": "how to apply an elastic bandage shoulder sling for a suspected dislocation or fracture?",
+  "segment_start": "00:45",
+  "segment_end": "02:40",
+  "steps_list": [
+    {
+      "step_caption": "Check the patient's circulation.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Stabilize the athlete and secure the bandage distally on the forearm.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Wrap around the injured limb and support the arm in an elevated position.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Wrap around the elbow to increase support.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Once again bandage up and over the shoulder.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Add another layer of support at the elbow.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "At the end of the bandage, secure with clips or tuck the bandage.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Always check for comfort and circulation.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:40"
+    }
+  ],
+  "video_length": 181
+}

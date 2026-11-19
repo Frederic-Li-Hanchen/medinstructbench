@@ -1,0 +1,25 @@
+{
+  "sample_id": 67921,
+  "video_id": "5vKc6TCtuLU",
+  "question": "how to treat a burn on the finger?",
+  "segment_start": "00:32",
+  "segment_end": "01:58",
+  "steps_list": [
+    {
+      "step_caption": "Run the burnt finger under cold water",
+      "step_caption_start": "00:32",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Open a tube of emergency burn gel",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Apply the emergency burn gel to the burn",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:58"
+    }
+  ],
+  "video_length": 162
+}

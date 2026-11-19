@@ -1,0 +1,35 @@
+{
+  "sample_id": 24470,
+  "video_id": "wqDwMGkBGQs",
+  "question": "how to remove the catheter from the bladder?",
+  "segment_start": "10:02",
+  "segment_end": "11:08",
+  "steps_list": [
+    {
+      "step_caption": "Place a urine collection tray near the patient.",
+      "step_caption_start": "10:02",
+      "step_caption_end": "10:13"
+    },
+    {
+      "step_caption": "Unclamp the catheter to allow the urine to drain.",
+      "step_caption_start": "10:13",
+      "step_caption_end": "10:29"
+    },
+    {
+      "step_caption": "Ask the patient to take a deep breath and remove the catheter.",
+      "step_caption_start": "10:29",
+      "step_caption_end": "10:45"
+    },
+    {
+      "step_caption": "Clean the glans penis.",
+      "step_caption_start": "10:45",
+      "step_caption_end": "10:59"
+    },
+    {
+      "step_caption": "Dispose of the used equipment.",
+      "step_caption_start": "10:59",
+      "step_caption_end": "11:08"
+    }
+  ],
+  "video_length": 861
+}

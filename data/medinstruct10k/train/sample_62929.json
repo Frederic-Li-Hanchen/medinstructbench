@@ -1,0 +1,20 @@
+{
+  "sample_id": 62929,
+  "video_id": "f9OreW1n0qU",
+  "question": "how to take temperature with an oral thermometer?",
+  "segment_start": "00:33",
+  "segment_end": "00:57",
+  "steps_list": [
+    {
+      "step_caption": "Place the thermometer probe under the tongue and close the mouth.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Remove the thermometer when it beeps.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:57"
+    }
+  ],
+  "video_length": 200
+}

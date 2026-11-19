@@ -1,0 +1,25 @@
+{
+  "sample_id": 7805,
+  "video_id": "0P4P4C3hjA0",
+  "question": "how to treat a puncture wound?",
+  "segment_start": "00:00",
+  "segment_end": "01:19",
+  "steps_list": [
+    {
+      "step_caption": "Assess the injury",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Clean the area around the puncture site",
+      "step_caption_start": "00:32",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Squeeze the skin around the puncture site",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:19"
+    }
+  ],
+  "video_length": 118
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 48231,
+  "video_id": "f4AIBtKEDYA",
+  "question": "how to change a mic key feeding tube",
+  "segment_start": "11:15",
+  "segment_end": "12:31",
+  "steps_list": [
+    {
+      "step_caption": "Insert the mic key into the hole.",
+      "step_caption_start": "11:15",
+      "step_caption_end": "11:38"
+    },
+    {
+      "step_caption": "Inflate the balloon with water.",
+      "step_caption_start": "11:38",
+      "step_caption_end": "11:54"
+    },
+    {
+      "step_caption": "Tug on the mic key to make sure it doesn't pull out.",
+      "step_caption_start": "11:54",
+      "step_caption_end": "12:14"
+    },
+    {
+      "step_caption": "Wipe around the mic key.",
+      "step_caption_start": "12:14",
+      "step_caption_end": "12:31"
+    }
+  ],
+  "video_length": 829
+}

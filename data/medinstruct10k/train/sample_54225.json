@@ -1,0 +1,35 @@
+{
+  "sample_id": 54225,
+  "video_id": "r__ij5dmDpA",
+  "question": "how to perform chest compressions on a baby?",
+  "segment_start": "01:47",
+  "segment_end": "02:28",
+  "steps_list": [
+    {
+      "step_caption": "Check for responsiveness and call 911.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Check for breathing.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Give two rescue breaths.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Check for a pulse.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Perform chest compressions.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:28"
+    }
+  ],
+  "video_length": 157
+}

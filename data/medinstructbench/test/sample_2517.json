@@ -1,0 +1,37 @@
+{
+  "sample_id": 2517,
+  "question": "How can one fix their tennis elbow pain with massage?",
+  "video_id": "s4xCKEr0LkA",
+  "segment_start": "03:33",
+  "segment_end": "04:26",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Rest the arm on a pillow while sitting in a recliner or lying in bed.",
+      "step_caption_start": "03:33",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "Bend the elbow to bring the hand back toward you.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Use your other hand to push the hand back, extending the wrist while keeping the elbow bent.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "03:49"
+    },
+    {
+      "step_caption": "Rotate the forearm away and fine-tune it back and forth to find the most comfortable position.",
+      "step_caption_start": "03:49",
+      "step_caption_end": "04:11"
+    },
+    {
+      "step_caption": "Hold the position for 90 seconds while relaxed.",
+      "step_caption_start": "04:11",
+      "step_caption_end": "04:26"
+    }
+  ],
+  "video_length": 488
+}

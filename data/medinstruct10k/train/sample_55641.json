@@ -1,0 +1,30 @@
+{
+  "sample_id": 55641,
+  "video_id": "iCKanUv60yI",
+  "question": "how to inject insulin using a diabetic pen",
+  "segment_start": "00:12",
+  "segment_end": "01:17",
+  "steps_list": [
+    {
+      "step_caption": "Screw the needle tip onto the diabetic pen.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Remove the cap from the needle.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Spin the dial on the pen to set the dosage.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Pinch a chunk of skin, insert the needle, and push the plunger to inject the insulin.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:17"
+    }
+  ],
+  "video_length": 76
+}

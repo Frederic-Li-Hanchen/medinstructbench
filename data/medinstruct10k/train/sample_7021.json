@@ -1,0 +1,45 @@
+{
+  "sample_id": 7021,
+  "video_id": "TrFBgzha2QQ",
+  "question": "how to set up a nebulizer?",
+  "segment_start": "00:22",
+  "segment_end": "01:28",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands before setting up the nebulizer.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Place the nebulizer on a hard surface and plug it into an electrical outlet.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Make sure the vents on the nebulizer are not blocked.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Connect the tubing to the compressor and the medication cup.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Open the medication cup, add the medication, and replace the lid.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Attach a mouthpiece or mask to the medication cup.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Keep the medication cup upright to prevent spilling.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:28"
+    }
+  ],
+  "video_length": 217
+}

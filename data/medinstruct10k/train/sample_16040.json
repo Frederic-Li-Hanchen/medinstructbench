@@ -1,0 +1,30 @@
+{
+  "sample_id": 16040,
+  "video_id": "KQx9f6wGng4",
+  "question": "how to use vigo to measure leg angle?",
+  "segment_start": "00:45",
+  "segment_end": "01:44",
+  "steps_list": [
+    {
+      "step_caption": "Open the VGoniometer tool.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Record 5 seconds of the cyclist pedaling.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Scrub the video to position the foot at the bottom of the pedal stroke.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Select the leg angle finder and drag the goniometer markers to the correct positions.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 147
+}

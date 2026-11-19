@@ -1,0 +1,30 @@
+{
+  "sample_id": 68943,
+  "video_id": "L5PPi7hBgWQ",
+  "question": "how to perform systematic auscultation of the lungs, heart, and bowel sounds?",
+  "segment_start": "04:45",
+  "segment_end": "06:07",
+  "steps_list": [
+    {
+      "step_caption": "Auscultate posterior lungs in a zigzag pattern to compare sides.",
+      "step_caption_start": "04:45",
+      "step_caption_end": "05:25"
+    },
+    {
+      "step_caption": "Trace the triangular pattern of lung fields, starting narrow at the top and widening at the base.",
+      "step_caption_start": "05:25",
+      "step_caption_end": "05:45"
+    },
+    {
+      "step_caption": "Auscultate anterior lungs and the five heart landmarks.",
+      "step_caption_start": "05:45",
+      "step_caption_end": "05:52"
+    },
+    {
+      "step_caption": "Auscultate bowel sounds in a clockwise direction, starting from the right lower quadrant.",
+      "step_caption_start": "05:52",
+      "step_caption_end": "06:07"
+    }
+  ],
+  "video_length": 796
+}

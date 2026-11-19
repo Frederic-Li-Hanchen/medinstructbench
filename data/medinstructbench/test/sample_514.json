@@ -1,0 +1,52 @@
+{
+  "sample_id": 514,
+  "question": "How to collect a blood sample for an arterial blood gas sample?",
+  "video_id": "dqwGKyQSqdI",
+  "segment_start": "00:41",
+  "segment_end": "03:47",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Select an arterial puncture site such as the radial, brachial, or femoral artery, or an existing arterial line, not a vein.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Sterilize the puncture site with an antiseptic or antimicrobial solution.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Position the patient lying down or sitting with the arm well supported.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Place a rolled towel under the patient's wrist to hyperextend it.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Palpate to locate the radial artery.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Insert a sterile needle into the radial artery to draw blood.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Apply sterile gauze and a bandage over the puncture wound.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Send the blood sample immediately to the laboratory for analysis within 15 minutes.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "03:47"
+    }
+  ],
+  "video_length": 281
+}

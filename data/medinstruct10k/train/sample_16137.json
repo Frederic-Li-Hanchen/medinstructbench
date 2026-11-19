@@ -1,0 +1,30 @@
+{
+  "sample_id": 16137,
+  "video_id": "pXv_jhViUVo",
+  "question": "how to measure hip range of motion?",
+  "segment_start": "02:01",
+  "segment_end": "03:13",
+  "steps_list": [
+    {
+      "step_caption": "Place the goniometer to measure hip adduction",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Move the leg into adduction",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Place the goniometer to measure hip extension",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Lift the leg to measure hip extension",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:13"
+    }
+  ],
+  "video_length": 264
+}

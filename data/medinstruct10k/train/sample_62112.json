@@ -1,0 +1,40 @@
+{
+  "sample_id": 62112,
+  "video_id": "eLEy70T3plM",
+  "question": "how to use a spacer with a mask for asthma?",
+  "segment_start": "00:10",
+  "segment_end": "01:41",
+  "steps_list": [
+    {
+      "step_caption": "Place the inhaler into the spacer and shake for 5 seconds.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Place the mask over your child's nose and mouth making sure there is a tight seal.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Press down on the canister once to release one puff of the medication and allow your child to take 6 breaths.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Take apart the spacer and place the pieces in warm soapy water to let sit for 15 minutes.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Shake the pieces a couple of times while they are in the water.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Remove the pieces and rinse them off under warm water, letting them air dry.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:41"
+    }
+  ],
+  "video_length": 139
+}

@@ -1,0 +1,42 @@
+{
+  "sample_id": 1219,
+  "question": "How to treat neck spasms by performing levator scapulae stretches?",
+  "video_id": "wt1QQE3ZIN8",
+  "segment_start": "02:16",
+  "segment_end": "03:47",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Draw your shoulders down and away from your ears.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Bring your nose toward the opposite knee and hold the stretch for 30 seconds to two minutes.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Gently pull your head forward with your hand to deepen the stretch.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "03:03"
+    },
+    {
+      "step_caption": "Place the arm of the affected side behind your back, keeping the shoulder down.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "With the arm behind your back, bring your nose toward the opposite knee and hold.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Repeat the stretch on the left side, bringing your nose toward your right knee.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:47"
+    }
+  ],
+  "video_length": 263
+}

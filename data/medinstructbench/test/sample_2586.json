@@ -1,0 +1,52 @@
+{
+  "sample_id": 2586,
+  "question": "How can I test if I have piriformis syndrome?",
+  "video_id": "Mx0PPNwfdvE",
+  "segment_start": "03:57",
+  "segment_end": "05:35",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Have the patient lie flat on their back, completely relaxed.",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:01"
+    },
+    {
+      "step_caption": "Perform a passive straight leg raise, flexing the hip with the knee straight, and check for reproduction of piriformis symptoms.",
+      "step_caption_start": "04:01",
+      "step_caption_end": "04:27"
+    },
+    {
+      "step_caption": "Repeat the straight leg raise with the ankle dorsiflexed to add sciatic nerve tension.",
+      "step_caption_start": "04:27",
+      "step_caption_end": "04:34"
+    },
+    {
+      "step_caption": "For the FAIR test, position the patient side-lying with the pelvis stable and perpendicular to the table.",
+      "step_caption_start": "04:34",
+      "step_caption_end": "04:52"
+    },
+    {
+      "step_caption": "Flex the patient's top hip and knee.",
+      "step_caption_start": "04:52",
+      "step_caption_end": "04:55"
+    },
+    {
+      "step_caption": "Adduct the hip while keeping the pelvis from rotating.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "05:05"
+    },
+    {
+      "step_caption": "Internally rotate the hip by lifting the foot to put maximal tension on the piriformis.",
+      "step_caption_start": "05:05",
+      "step_caption_end": "05:19"
+    },
+    {
+      "step_caption": "Externally rotate the hip and check for reproduction of symptoms.",
+      "step_caption_start": "05:19",
+      "step_caption_end": "05:35"
+    }
+  ],
+  "video_length": 849
+}

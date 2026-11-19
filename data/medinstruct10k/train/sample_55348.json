@@ -1,0 +1,20 @@
+{
+  "sample_id": 55348,
+  "video_id": "6OXCKjCapqI",
+  "question": "how to check if an unconscious person is OK?",
+  "segment_start": "03:04",
+  "segment_end": "03:25",
+  "steps_list": [
+    {
+      "step_caption": "Grab the person by the shoulder and jostle them a little bit.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Ask the person if they are OK.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:25"
+    }
+  ],
+  "video_length": 547
+}

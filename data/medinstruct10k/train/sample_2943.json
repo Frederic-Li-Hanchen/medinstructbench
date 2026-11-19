@@ -1,0 +1,30 @@
+{
+  "sample_id": 2943,
+  "video_id": "p2ZAiA-iFIo",
+  "question": "how to apply a cat tourniquet?",
+  "segment_start": "03:01",
+  "segment_end": "04:07",
+  "steps_list": [
+    {
+      "step_caption": "Identify the features of the CAT tourniquet.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Place the tourniquet above the wound and pull the strap tight.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Turn the windlass rod to stop the bleeding.",
+      "step_caption_start": "03:37",
+      "step_caption_end": "03:55"
+    },
+    {
+      "step_caption": "Secure the remaining strap and the time stamp over the clip.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:07"
+    }
+  ],
+  "video_length": 325
+}

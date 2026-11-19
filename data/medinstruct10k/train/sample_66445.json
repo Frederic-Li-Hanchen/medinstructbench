@@ -1,0 +1,30 @@
+{
+  "sample_id": 66445,
+  "video_id": "XOefpxm38bc",
+  "question": "how to perform a clinical hand examination for signs of gastrointestinal disease?",
+  "segment_start": "00:52",
+  "segment_end": "01:33",
+  "steps_list": [
+    {
+      "step_caption": "Inspect the nails for leukonychia and koilonychia.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Check for nail clubbing by examining Schamroth's window.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Examine the palms for palmar erythema and Dupuytren's contracture.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Assess for a hepatic flap by having the patient extend their wrists and close their eyes.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:33"
+    }
+  ],
+  "video_length": 416
+}

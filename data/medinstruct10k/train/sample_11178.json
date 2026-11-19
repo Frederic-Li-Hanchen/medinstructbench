@@ -1,0 +1,25 @@
+{
+  "sample_id": 11178,
+  "video_id": "1QWiMeUXGjg",
+  "question": "how to tape a foot for pain relief?",
+  "segment_start": "01:48",
+  "segment_end": "03:13",
+  "steps_list": [
+    {
+      "step_caption": "Prepare to tape the foot.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Apply a base layer of tape around the edge of the foot.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "03:03"
+    },
+    {
+      "step_caption": "Wrap tape horizontally across the front of the foot.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:13"
+    }
+  ],
+  "video_length": 461
+}

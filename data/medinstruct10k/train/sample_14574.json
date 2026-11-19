@@ -1,0 +1,40 @@
+{
+  "sample_id": 14574,
+  "video_id": "QWeHy7W669A",
+  "question": "how to draw urine from a patient?",
+  "segment_start": "03:58",
+  "segment_end": "04:57",
+  "steps_list": [
+    {
+      "step_caption": "Explain the procedure to the patient and perform hand hygiene.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:06"
+    },
+    {
+      "step_caption": "Put on a pair of clean medical gloves.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:18"
+    },
+    {
+      "step_caption": "Uncover the patient's lower body to expose the catheter.",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:28"
+    },
+    {
+      "step_caption": "Place paper towels underneath the catheter port to catch any urine dribble.",
+      "step_caption_start": "04:28",
+      "step_caption_end": "04:39"
+    },
+    {
+      "step_caption": "Insert a 10 mL syringe into the catheter sampling port.",
+      "step_caption_start": "04:39",
+      "step_caption_end": "04:52"
+    },
+    {
+      "step_caption": "Pull back the syringe plunger to draw the urine into the syringe.",
+      "step_caption_start": "04:52",
+      "step_caption_end": "04:57"
+    }
+  ],
+  "video_length": 303
+}

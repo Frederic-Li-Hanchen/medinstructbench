@@ -1,0 +1,25 @@
+{
+  "sample_id": 58098,
+  "video_id": "bynR8PDf-Bk",
+  "question": "how to walk with the crutches?",
+  "segment_start": "01:08",
+  "segment_end": "01:35",
+  "steps_list": [
+    {
+      "step_caption": "Stand and hold the tops of the crutches tight against your body.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Take a step forward with the healthy leg without letting the injured leg touch the ground.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "With your body weight on the healthy leg, swing your crutches until they are about one step in front of you.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:35"
+    }
+  ],
+  "video_length": 99
+}

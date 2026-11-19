@@ -1,0 +1,30 @@
+{
+  "sample_id": 8349,
+  "video_id": "Uj1QtIM8500",
+  "question": "how to put contact lenses in the eye?",
+  "segment_start": "01:26",
+  "segment_end": "02:19",
+  "steps_list": [
+    {
+      "step_caption": "Place the contact lens on the index finger of the dominant hand.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Pull up the upper eyelid with the non-dominant hand.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Pull down the lower eyelid with the middle finger of the dominant hand.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Place the contact lens onto the eye.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:19"
+    }
+  ],
+  "video_length": 156
+}

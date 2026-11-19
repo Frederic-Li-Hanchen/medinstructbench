@@ -1,0 +1,27 @@
+{
+  "sample_id": 1814,
+  "question": "How to care for your skin during radiation therapy?",
+  "video_id": "5aq2c6-2ul0",
+  "segment_start": "02:03",
+  "segment_end": "02:55",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Clean the treated skin twice a day by gently wiping it with two of the provided cleansing wipes each time.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Allow the skin to dry completely.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Apply a thin layer of Aquaphor to the treated area.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:55"
+    }
+  ],
+  "video_length": 185
+}

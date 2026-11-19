@@ -1,0 +1,27 @@
+{
+  "sample_id": 1912,
+  "question": "How to perform hip flexion to stretch the hip muscles and treat hip arthritis?",
+  "video_id": "lZrZGmMsAMw",
+  "segment_start": "03:52",
+  "segment_end": "04:51",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back and pull one knee toward your chest to flex the hip.",
+      "step_caption_start": "03:52",
+      "step_caption_end": "04:04"
+    },
+    {
+      "step_caption": "Pull the other knee toward your chest and gently stretch the tight hip, holding the stretch.",
+      "step_caption_start": "04:04",
+      "step_caption_end": "04:20"
+    },
+    {
+      "step_caption": "Wrap a rolled towel, belt or sheet around the knee and use it to pull the knee toward your chest, holding and relaxing for 5\u201310 repetitions.",
+      "step_caption_start": "04:20",
+      "step_caption_end": "04:51"
+    }
+  ],
+  "video_length": 630
+}

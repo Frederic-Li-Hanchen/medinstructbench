@@ -1,0 +1,30 @@
+{
+  "sample_id": 61095,
+  "video_id": "KRlUAW1s8QE",
+  "question": "how to perform infant CPR",
+  "segment_start": "00:46",
+  "segment_end": "01:31",
+  "steps_list": [
+    {
+      "step_caption": "Open the infant's airway and check for breathing.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Give the infant two rescue breaths.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions using two fingers.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Give two more breaths and continue the cycle of 30 compressions and 2 breaths.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:31"
+    }
+  ],
+  "video_length": 128
+}

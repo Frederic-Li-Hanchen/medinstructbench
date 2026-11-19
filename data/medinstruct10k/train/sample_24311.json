@@ -1,0 +1,45 @@
+{
+  "sample_id": 24311,
+  "video_id": "lHz5OaPyqS0",
+  "question": "how to attach the catheter to the leg?",
+  "segment_start": "02:39",
+  "segment_end": "03:46",
+  "steps_list": [
+    {
+      "step_caption": "Advance the catheter to overcome any resistance.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Inflate the catheter balloon using the attached syringe.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Gently pull back the catheter to confirm it is secure.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Prepare the statlock stabilization device.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Prep the patient's leg where the statlock will be applied.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Attach the statlock to the prepped area on the leg.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Ensure the catheter tubing has one inch of slack.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:46"
+    }
+  ],
+  "video_length": 259
+}

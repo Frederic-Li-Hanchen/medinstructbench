@@ -1,0 +1,52 @@
+{
+  "sample_id": 1002,
+  "question": "How to use an epi-pen?",
+  "video_id": "VfQjuiZf5DI",
+  "segment_start": "00:40",
+  "segment_end": "01:48",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Confirm that the auto-injector is prescribed for this person.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Check the expiration date of the auto-injector and do not use it if expired.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Confirm that the medication in the viewing window is clear, not cloudy.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Remove the safety cap.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Grip the EpiPen in your fist with the tip pointing downward, keeping fingers off the tip.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Firmly push the tip into the outer thigh at 90 degrees until it clicks and hold it there for 10 seconds.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Pull the EpiPen straight out of the thigh, avoiding any angle to prevent pain and bleeding.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Rub the injection site for about 10 seconds to help circulate the drug into the thigh muscle.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:48"
+    }
+  ],
+  "video_length": 164
+}

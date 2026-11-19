@@ -1,0 +1,45 @@
+{
+  "sample_id": 60275,
+  "video_id": "GDuhatOr3go",
+  "question": "how to set the pacing rate and output on a medical monitor",
+  "segment_start": "02:21",
+  "segment_end": "04:07",
+  "steps_list": [
+    {
+      "step_caption": "Press the sync button to take the monitor off sync mode.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Select the pacer rate button, adjust the rate using the arrows, and confirm.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Select the pacer output button, adjust the milliamperes using the arrows, and confirm.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:09"
+    },
+    {
+      "step_caption": "Press the start pacing button to initiate the pacing.",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Observe the ECG rhythm for a pacer spike followed by a QRS complex to confirm capture.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:35"
+    },
+    {
+      "step_caption": "Increase the pacer output using the arrow buttons if electrical capture is not observed.",
+      "step_caption_start": "03:35",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Verify that the displayed heart rate matches the selected pacing rate.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "04:07"
+    }
+  ],
+  "video_length": 250
+}

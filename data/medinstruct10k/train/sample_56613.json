@@ -1,0 +1,25 @@
+{
+  "sample_id": 56613,
+  "video_id": "SeBn93mByDc",
+  "question": "how to identify bony landmarks in the hip?",
+  "segment_start": "01:12",
+  "segment_end": "01:35",
+  "steps_list": [
+    {
+      "step_caption": "Start with bony landmarks.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Locate the iliac crest.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Identify the borderline between the abdominal region and the hip.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:35"
+    }
+  ],
+  "video_length": 230
+}

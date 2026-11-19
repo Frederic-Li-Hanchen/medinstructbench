@@ -1,0 +1,50 @@
+{
+  "sample_id": 7075,
+  "video_id": "WXaN4Niz9V0",
+  "question": "how to use a nebulizer?",
+  "segment_start": "05:40",
+  "segment_end": "08:02",
+  "steps_list": [
+    {
+      "step_caption": "Unscrew the mask from the medicine cup.",
+      "step_caption_start": "05:40",
+      "step_caption_end": "05:46"
+    },
+    {
+      "step_caption": "Twist off the top of the medication vial.",
+      "step_caption_start": "05:46",
+      "step_caption_end": "05:54"
+    },
+    {
+      "step_caption": "Squeeze the medication into the cup.",
+      "step_caption_start": "05:54",
+      "step_caption_end": "06:07"
+    },
+    {
+      "step_caption": "Screw the mask back onto the medicine cup.",
+      "step_caption_start": "06:07",
+      "step_caption_end": "06:13"
+    },
+    {
+      "step_caption": "Plug the nebulizer machine into a power outlet.",
+      "step_caption_start": "06:13",
+      "step_caption_end": "06:17"
+    },
+    {
+      "step_caption": "Place the mask over the patient's nose and mouth.",
+      "step_caption_start": "06:17",
+      "step_caption_end": "06:24"
+    },
+    {
+      "step_caption": "Turn on the nebulizer machine and have the patient inhale the mist.",
+      "step_caption_start": "06:24",
+      "step_caption_end": "07:39"
+    },
+    {
+      "step_caption": "Continue running the machine until the medication is completely evaporated from the cup.",
+      "step_caption_start": "07:39",
+      "step_caption_end": "08:02"
+    }
+  ],
+  "video_length": 500
+}

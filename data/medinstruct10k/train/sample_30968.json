@@ -1,0 +1,35 @@
+{
+  "sample_id": 30968,
+  "video_id": "7tNJMUOBRzw",
+  "question": "how to open a sterile barrier system?",
+  "segment_start": "05:45",
+  "segment_end": "09:08",
+  "steps_list": [
+    {
+      "step_caption": "Inspect the sterile barrier system",
+      "step_caption_start": "05:45",
+      "step_caption_end": "06:52"
+    },
+    {
+      "step_caption": "Read the packaging label",
+      "step_caption_start": "06:52",
+      "step_caption_end": "07:15"
+    },
+    {
+      "step_caption": "Position the sterile barrier system",
+      "step_caption_start": "07:15",
+      "step_caption_end": "07:54"
+    },
+    {
+      "step_caption": "Open the sterile barrier system",
+      "step_caption_start": "07:54",
+      "step_caption_end": "08:39"
+    },
+    {
+      "step_caption": "Present and transfer the sterile product",
+      "step_caption_start": "08:39",
+      "step_caption_end": "09:08"
+    }
+  ],
+  "video_length": 695
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 60612,
+  "video_id": "Fs5-EF9PQb4",
+  "question": "how to perform chest compressions?",
+  "segment_start": "01:53",
+  "segment_end": "02:52",
+  "steps_list": [
+    {
+      "step_caption": "Press the flashing blue button on the device",
+      "step_caption_start": "01:53",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Place your hands in the center of the chest to prepare for compressions",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Perform chest compressions in time with the device's beat",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Provide two full rescue breaths after the compressions",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Resume chest compressions as directed by the device",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:52"
+    }
+  ],
+  "video_length": 199
+}

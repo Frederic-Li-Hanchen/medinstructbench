@@ -1,0 +1,32 @@
+{
+  "sample_id": 2540,
+  "question": "How to stretch this hip for arthritic knee pain relief?",
+  "video_id": "F_oVq75vL1s",
+  "segment_start": "05:06",
+  "segment_end": "05:40",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get into a standing staggered stance with the affected hip's leg back to prepare for a hip flexor stretch.",
+      "step_caption_start": "05:06",
+      "step_caption_end": "05:16"
+    },
+    {
+      "step_caption": "Bend the front knee, tilt the pelvis, and push the back hip forward to stretch the hip flexor.",
+      "step_caption_start": "05:16",
+      "step_caption_end": "05:26"
+    },
+    {
+      "step_caption": "Place the front foot up on a chair if you have enough flexibility and mobility.",
+      "step_caption_start": "05:26",
+      "step_caption_end": "05:30"
+    },
+    {
+      "step_caption": "Add a pelvic tilt and hold the stretch balanced for 30 seconds to a minute, a few times a day.",
+      "step_caption_start": "05:30",
+      "step_caption_end": "05:40"
+    }
+  ],
+  "video_length": 386
+}

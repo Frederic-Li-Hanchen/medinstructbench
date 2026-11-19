@@ -1,0 +1,40 @@
+{
+  "sample_id": 24401,
+  "video_id": "4YjFZoQ47do",
+  "question": "how to place a catheter in a patient?",
+  "segment_start": "01:12",
+  "segment_end": "01:51",
+  "steps_list": [
+    {
+      "step_caption": "Palpate the patient's bladder.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Adjust the patient's blanket.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Ask the patient's family to leave the room.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Pull the curtain for privacy.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Raise the bed to a comfortable working height.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Lower the bed rail.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:51"
+    }
+  ],
+  "video_length": 819
+}

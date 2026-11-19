@@ -1,0 +1,25 @@
+{
+  "sample_id": 65788,
+  "video_id": "0U9GiNJ6k64",
+  "question": "how to rinse the disassembled parts in clean water?",
+  "segment_start": "04:23",
+  "segment_end": "04:40",
+  "steps_list": [
+    {
+      "step_caption": "Wash the parts in warm, soapy water.",
+      "step_caption_start": "04:23",
+      "step_caption_end": "04:26"
+    },
+    {
+      "step_caption": "Rinse the parts in clean water.",
+      "step_caption_start": "04:26",
+      "step_caption_end": "04:32"
+    },
+    {
+      "step_caption": "Let the parts air dry.",
+      "step_caption_start": "04:32",
+      "step_caption_end": "04:40"
+    }
+  ],
+  "video_length": 323
+}

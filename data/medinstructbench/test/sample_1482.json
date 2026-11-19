@@ -1,0 +1,27 @@
+{
+  "sample_id": 1482,
+  "question": "How one can exercise the teres major muscles to prevent shoulder impingement?",
+  "video_id": "hbFm9z_bvhM",
+  "segment_start": "08:28",
+  "segment_end": "09:00",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Grab the theraband anchored at the door with the palm facing away from you.",
+      "step_caption_start": "08:28",
+      "step_caption_end": "08:36"
+    },
+    {
+      "step_caption": "Turn the hand so the thumb faces you and hold it slightly in front of you with the elbow straight.",
+      "step_caption_start": "08:36",
+      "step_caption_end": "08:44"
+    },
+    {
+      "step_caption": "Pull the band from in front to behind you with a straight elbow and upright posture, repeating 10\u201315 times for 3 sets.",
+      "step_caption_start": "08:44",
+      "step_caption_end": "09:00"
+    }
+  ],
+  "video_length": 569
+}

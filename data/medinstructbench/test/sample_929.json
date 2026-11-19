@@ -1,0 +1,32 @@
+{
+  "sample_id": 929,
+  "question": "How to cleanse the granulation tissue?",
+  "video_id": "mgI6pRA_qKA",
+  "segment_start": "00:48",
+  "segment_end": "01:11",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Pick up two sterile forceps and position them over a gauze square using aseptic non-touch technique.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Fold the gauze with the forceps using an aseptic non-touch technique.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Moisten the folded gauze with saline.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Gently clean the granulation tissue with the moistened gauze.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:11"
+    }
+  ],
+  "video_length": 106
+}

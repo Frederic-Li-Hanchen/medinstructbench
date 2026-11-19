@@ -1,0 +1,37 @@
+{
+  "sample_id": 302,
+  "question": "How to exercise the back to achieve proper posture? ",
+  "video_id": "GCwtiDEyty0",
+  "segment_start": "08:27",
+  "segment_end": "09:42",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Come up onto your hands and knees into a quadruped position.",
+      "step_caption_start": "08:27",
+      "step_caption_end": "08:44"
+    },
+    {
+      "step_caption": "Brace your abs to lock the pelvis and prevent excessive extension.",
+      "step_caption_start": "08:44",
+      "step_caption_end": "08:49"
+    },
+    {
+      "step_caption": "Push your sternum and neck up toward the ceiling.",
+      "step_caption_start": "08:49",
+      "step_caption_end": "08:57"
+    },
+    {
+      "step_caption": "Keep your chin tucked.",
+      "step_caption_start": "08:57",
+      "step_caption_end": "09:04"
+    },
+    {
+      "step_caption": "Breathe while holding the quadruped position for one to five minutes.",
+      "step_caption_start": "09:04",
+      "step_caption_end": "09:42"
+    }
+  ],
+  "video_length": 654
+}

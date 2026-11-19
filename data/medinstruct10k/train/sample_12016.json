@@ -1,0 +1,25 @@
+{
+  "sample_id": 12016,
+  "video_id": "rOfZ_IUpvns",
+  "question": "how to place the heart between the paddles?",
+  "segment_start": "00:04",
+  "segment_end": "00:24",
+  "steps_list": [
+    {
+      "step_caption": "Ensure the heart is positioned between the paddles.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Place the paddles in the anterior lateral position.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:20"
+    },
+    {
+      "step_caption": "Place the paddles in the anterior posterior position.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:24"
+    }
+  ],
+  "video_length": 99
+}

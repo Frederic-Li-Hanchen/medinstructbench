@@ -1,0 +1,30 @@
+{
+  "sample_id": 55135,
+  "video_id": "p2ZAiA-iFIo",
+  "question": "how to use a single-loop buckle tourniquet",
+  "segment_start": "00:03",
+  "segment_end": "02:07",
+  "steps_list": [
+    {
+      "step_caption": "Weave the strap through the single-loop buckle.",
+      "step_caption_start": "00:03",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Notice the difference between a single-loop buckle and a dual-loop buckle.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Wrap the strap tight around the extremity.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Use the textured windlass for a quick and effective restriction.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:07"
+    }
+  ],
+  "video_length": 325
+}

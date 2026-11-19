@@ -1,0 +1,35 @@
+{
+  "sample_id": 71437,
+  "video_id": "28LFcJCdlGU",
+  "question": "how to put a wrist brace on the wrist?",
+  "segment_start": "03:04",
+  "segment_end": "04:07",
+  "steps_list": [
+    {
+      "step_caption": "Put the thumb in the thumb hole.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Put the middle finger piece on.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Wrap the piece around the wrist.",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Tighten the straps.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "04:00"
+    },
+    {
+      "step_caption": "Take off the wrist brace by doing the reverse.",
+      "step_caption_start": "04:00",
+      "step_caption_end": "04:07"
+    }
+  ],
+  "video_length": 277
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 30935,
+  "video_id": "CO-CTNmpLc8",
+  "question": "how to clean instruments before sterilizing them?",
+  "segment_start": "00:40",
+  "segment_end": "01:44",
+  "steps_list": [
+    {
+      "step_caption": "Remove and discard all disposable items from the tray.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Remove the basket from the ultrasonic cleaner and place it in the sink.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Place the mirrors on one side of the basket, facing the same direction.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Place all other hand instruments on the other side of the basket in the grooves.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Place the basket back into the ultrasonic cleaner.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 212
+}

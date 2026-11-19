@@ -1,0 +1,25 @@
+{
+  "sample_id": 58219,
+  "video_id": "z3O3PCUWCk0",
+  "question": "how to use a hand evaluation kit?",
+  "segment_start": "00:03",
+  "segment_end": "01:41",
+  "steps_list": [
+    {
+      "step_caption": "showcase hand dynamometer",
+      "step_caption_start": "00:03",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "adjust grip",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "squeeze grip",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:41"
+    }
+  ],
+  "video_length": 156
+}

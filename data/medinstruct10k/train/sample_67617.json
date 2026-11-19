@@ -1,0 +1,40 @@
+{
+  "sample_id": 67617,
+  "video_id": "xbFzzhd5F-g",
+  "question": "how to make an Essix orthodontic retainer",
+  "segment_start": "00:00",
+  "segment_end": "01:35",
+  "steps_list": [
+    {
+      "step_caption": "Pick up the poured model",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:09"
+    },
+    {
+      "step_caption": "Trim the base of the model on a model trimmer",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Trim the edges carefully around the teeth",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Inspect the trimmed model",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Scrape off bubbles in the gingival margin using a Le Cron carver",
+      "step_caption_start": "00:43",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Trim the remaining excess material using plaster shears",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:35"
+    }
+  ],
+  "video_length": 402
+}

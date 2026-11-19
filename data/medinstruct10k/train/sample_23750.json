@@ -1,0 +1,35 @@
+{
+  "sample_id": 23750,
+  "video_id": "mGuDddQbULg",
+  "question": "how to apply makeup after a burn?",
+  "segment_start": "00:58",
+  "segment_end": "04:08",
+  "steps_list": [
+    {
+      "step_caption": "Apply a thin layer of Vaseline to the burn.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Dab concealer onto the burn and blend it out.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Apply foundation over your face, carefully dabbing it over the burn.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Stipple a matte powder over the area to set the makeup.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "03:27"
+    },
+    {
+      "step_caption": "Apply a second thin layer of powder over the burn once the first layer dries.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "04:08"
+    }
+  ],
+  "video_length": 361
+}

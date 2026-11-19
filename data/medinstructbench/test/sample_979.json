@@ -1,0 +1,22 @@
+{
+  "sample_id": 979,
+  "question": "How to do the sides plank exercise?",
+  "video_id": "GFus5TyIlCM",
+  "segment_start": "04:06",
+  "segment_end": "04:28",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Get into a side plank on the outside of your right foot and your right elbow.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:11"
+    },
+    {
+      "step_caption": "Hold the side plank with your body in a straight line from nose through belly button to feet, keeping hips neither too high nor too low.",
+      "step_caption_start": "04:11",
+      "step_caption_end": "04:28"
+    }
+  ],
+  "video_length": 581
+}

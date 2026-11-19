@@ -1,0 +1,25 @@
+{
+  "sample_id": 14327,
+  "video_id": "vRmSRr2T9Es",
+  "question": "how to detect oral cancer using a light?",
+  "segment_start": "05:30",
+  "segment_end": "06:10",
+  "steps_list": [
+    {
+      "step_caption": "Place the specialized light into the mouth.",
+      "step_caption_start": "05:30",
+      "step_caption_end": "05:37"
+    },
+    {
+      "step_caption": "Move the tongue aside to examine its base.",
+      "step_caption_start": "05:37",
+      "step_caption_end": "05:41"
+    },
+    {
+      "step_caption": "Look through the light to check for abnormalities.",
+      "step_caption_start": "05:41",
+      "step_caption_end": "06:10"
+    }
+  ],
+  "video_length": 597
+}

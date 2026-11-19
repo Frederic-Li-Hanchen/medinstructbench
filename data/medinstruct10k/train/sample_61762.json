@@ -1,0 +1,25 @@
+{
+  "sample_id": 61762,
+  "video_id": "cd3rC4_BrxY",
+  "question": "how to remove a band-aid with rubbing alcohol?",
+  "segment_start": "00:32",
+  "segment_end": "03:22",
+  "steps_list": [
+    {
+      "step_caption": "Apply an adhesive bandage to the skin.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Prepare and pour isopropyl alcohol over the adhesive bandage to saturate it.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Allow the alcohol to loosen the adhesive and carefully peel off the bandage.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "03:22"
+    }
+  ],
+  "video_length": 201
+}

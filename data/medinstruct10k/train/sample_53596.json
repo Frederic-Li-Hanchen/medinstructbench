@@ -1,0 +1,40 @@
+{
+  "sample_id": 53596,
+  "video_id": "UZNwhN2ZQI4",
+  "question": "how to prepare and test a Foley catheter kit?",
+  "segment_start": "03:16",
+  "segment_end": "04:43",
+  "steps_list": [
+    {
+      "step_caption": "Remove the fenestrated drape from the kit and set the tray aside.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Verify that the Foley bag is locked.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Take the Foley catheter out of the packaging and remove its plastic sheath.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:57"
+    },
+    {
+      "step_caption": "Inject fluid to test the balloon for leaks, then withdraw the fluid.",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:11"
+    },
+    {
+      "step_caption": "Place the catheter back in the box and put the top back on.",
+      "step_caption_start": "04:11",
+      "step_caption_end": "04:19"
+    },
+    {
+      "step_caption": "Separate the cotton balls and pour betadine over them.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:43"
+    }
+  ],
+  "video_length": 598
+}

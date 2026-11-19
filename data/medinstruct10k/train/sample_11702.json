@@ -1,0 +1,25 @@
+{
+  "sample_id": 11702,
+  "video_id": "MvG5oVW6FCo",
+  "question": "how to insert foam earplugs correctly?",
+  "segment_start": "02:14",
+  "segment_end": "02:44",
+  "steps_list": [
+    {
+      "step_caption": "Pull the ear back to open the ear canal",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Roll the plug down until it is well compressed",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Insert the plug into the ear canal while holding the pinna",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:44"
+    }
+  ],
+  "video_length": 322
+}

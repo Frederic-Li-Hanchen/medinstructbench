@@ -1,0 +1,30 @@
+{
+  "sample_id": 14395,
+  "video_id": "zrXXkl3oMxU",
+  "question": "how to perform chest compressions?",
+  "segment_start": "01:29",
+  "segment_end": "02:04",
+  "steps_list": [
+    {
+      "step_caption": "Call 911",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Interlock your fingers and hands",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Place your hands mid-sternum",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Perform 100 compressions per minute",
+      "step_caption_start": "01:42",
+      "step_caption_end": "02:04"
+    }
+  ],
+  "video_length": 215
+}

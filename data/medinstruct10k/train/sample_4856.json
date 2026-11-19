@@ -1,0 +1,25 @@
+{
+  "sample_id": 4856,
+  "video_id": "BVtTEVFH1Zk",
+  "question": "how to empty the saline solution into the neti pot?",
+  "segment_start": "00:44",
+  "segment_end": "01:34",
+  "steps_list": [
+    {
+      "step_caption": "Open the saline solution packet.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Empty the saline solution into the neti pot.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Add water to the neti pot.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:34"
+    }
+  ],
+  "video_length": 278
+}

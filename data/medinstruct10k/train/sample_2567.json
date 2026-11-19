@@ -1,0 +1,40 @@
+{
+  "sample_id": 2567,
+  "video_id": "PpLysF4KTF8",
+  "question": "how to apply a Combat Application Tourniquet (CAT)",
+  "segment_start": "00:03",
+  "segment_end": "00:50",
+  "steps_list": [
+    {
+      "step_caption": "Place the wounded extremity through the loop of the self-adhering band.",
+      "step_caption_start": "00:03",
+      "step_caption_end": "00:11"
+    },
+    {
+      "step_caption": "Pull the free-running end of the self-adhering band tight and fasten it back on itself.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Twist the windlass rod until bright red bleeding has stopped.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Lock the rod in place with the windlass clip.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Continue to adhere the self-adhering band around the extremity.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Grasp the windlass strap, pull it tight, and adhere it to the hook on the windlass clip.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:50"
+    }
+  ],
+  "video_length": 51
+}

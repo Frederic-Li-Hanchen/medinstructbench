@@ -1,0 +1,25 @@
+{
+  "sample_id": 69485,
+  "video_id": "uDYVIfvKIK4",
+  "question": "how to position the hand for goniometric measurement of the MP and IP joints",
+  "segment_start": "05:47",
+  "segment_end": "06:16",
+  "steps_list": [
+    {
+      "step_caption": "Isolate the MP joint for measurement by flexing it while keeping the IP joints extended.",
+      "step_caption_start": "05:47",
+      "step_caption_end": "05:57"
+    },
+    {
+      "step_caption": "Position the hand in an intrinsic minus or claw position to measure the IP joints.",
+      "step_caption_start": "05:57",
+      "step_caption_end": "06:04"
+    },
+    {
+      "step_caption": "Use a composite fist position as an alternative, noting that goniometer placement may be more difficult, and maintain a consistent measuring method.",
+      "step_caption_start": "06:04",
+      "step_caption_end": "06:16"
+    }
+  ],
+  "video_length": 377
+}

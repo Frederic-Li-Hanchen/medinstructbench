@@ -1,0 +1,40 @@
+{
+  "sample_id": 65700,
+  "video_id": "jZrqIHjXnpU",
+  "question": "how to use a Humipak to store and transport contaminated medical instruments for cleaning",
+  "segment_start": "01:51",
+  "segment_end": "04:44",
+  "steps_list": [
+    {
+      "step_caption": "Place contaminated medical instruments into a Humipak.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Add the required volume of water based on the size of the Humipak.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Remove the adhesive strip, fold the edge, and press firmly to seal the bag.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Transport the sealed Humipak to the designated cleaning facility.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Use scissors to cut open the bag, take out the instruments, and discard the empty Humipak.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:53"
+    },
+    {
+      "step_caption": "Wash the instruments, benefiting from the moisture retained during transport to easily remove contaminants.",
+      "step_caption_start": "03:53",
+      "step_caption_end": "04:44"
+    }
+  ],
+  "video_length": 328
+}

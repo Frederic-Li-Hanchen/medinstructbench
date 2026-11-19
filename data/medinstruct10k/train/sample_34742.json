@@ -1,0 +1,20 @@
+{
+  "sample_id": 34742,
+  "video_id": "__exjqopG44",
+  "question": "how to check if a baby's nappy is wet?",
+  "segment_start": "02:33",
+  "segment_end": "03:05",
+  "steps_list": [
+    {
+      "step_caption": "Open the nappy and wipe a baby wipe across the baby's abdomen to stimulate urination.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Inspect the wetness indicator on the outside of the nappy for a color change to blue to confirm if it is wet.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "03:05"
+    }
+  ],
+  "video_length": 428
+}

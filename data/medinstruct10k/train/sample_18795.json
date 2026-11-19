@@ -1,0 +1,30 @@
+{
+  "sample_id": 18795,
+  "video_id": "P9brgnEDFs4",
+  "question": "how to soak onions in honey?",
+  "segment_start": "00:27",
+  "segment_end": "01:04",
+  "steps_list": [
+    {
+      "step_caption": "Get a jar or a bowl.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Put chopped onion slices into the jar.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Cover the onions with honey.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Cover the jar with a lid.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:04"
+    }
+  ],
+  "video_length": 111
+}

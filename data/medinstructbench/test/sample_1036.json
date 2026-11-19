@@ -1,0 +1,22 @@
+{
+  "sample_id": 1036,
+  "question": "How should you stretch your arm using a pull-up bar that helps to reduce rotator cuff pain? ",
+  "video_id": "hRJ8FomWC1g",
+  "segment_start": "03:06",
+  "segment_end": "04:31",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Grab the pull-up bar with both hands and hang for 10 to 30 seconds.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Perform a partial hang, keeping some of your weight on your feet, for up to 30 seconds.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "04:31"
+    }
+  ],
+  "video_length": 626
+}

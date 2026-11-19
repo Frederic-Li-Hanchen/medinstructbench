@@ -1,0 +1,22 @@
+{
+  "sample_id": 1521,
+  "question": "How to treat patellofemoral pain by performing reverse lunges?",
+  "video_id": "UTEJd55VfIU",
+  "segment_start": "03:49",
+  "segment_end": "04:51",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Step the right leg backward into a reverse lunge, keeping the left knee forward and the shin upright, then return to standing.",
+      "step_caption_start": "03:49",
+      "step_caption_end": "04:31"
+    },
+    {
+      "step_caption": "Alternate reverse lunges between the left and right legs.",
+      "step_caption_start": "04:31",
+      "step_caption_end": "04:51"
+    }
+  ],
+  "video_length": 325
+}

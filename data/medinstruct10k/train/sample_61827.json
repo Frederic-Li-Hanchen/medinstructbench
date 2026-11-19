@@ -1,0 +1,30 @@
+{
+  "sample_id": 61827,
+  "video_id": "DA1-eto2SlM",
+  "question": "how to clean your nose with a salt water solution?",
+  "segment_start": "00:51",
+  "segment_end": "02:12",
+  "steps_list": [
+    {
+      "step_caption": "Clean the neti pot with a tube brush and boiling water.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Mix salt and baking soda into lukewarm water inside the neti pot.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Lean over the sink, insert the spout into one nostril, and pour the solution so it flows out the other.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Wipe your nose with a towel and repeat the process on the other side.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:12"
+    }
+  ],
+  "video_length": 140
+}

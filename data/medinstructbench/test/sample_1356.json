@@ -1,0 +1,32 @@
+{
+  "sample_id": 1356,
+  "question": "How to stabilize a vein that may roll?",
+  "video_id": "MbG_1-_mnoo",
+  "segment_start": "03:14",
+  "segment_end": "05:16",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stabilize the vein by holding just above the insertion point, pressing down slightly and pulling the skin back.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:43"
+    },
+    {
+      "step_caption": "Hold the skin taut to anchor the vein, without pulling so hard that the vein flattens.",
+      "step_caption_start": "03:43",
+      "step_caption_end": "04:10"
+    },
+    {
+      "step_caption": "Have the patient make a fist so the muscle contraction holds the hand vein steady and straight.",
+      "step_caption_start": "04:10",
+      "step_caption_end": "04:52"
+    },
+    {
+      "step_caption": "For an antecubital vein, have the patient fully extend the arm at the elbow to keep the vein straight and prevent rolling.",
+      "step_caption_start": "04:52",
+      "step_caption_end": "05:16"
+    }
+  ],
+  "video_length": 334
+}

@@ -1,0 +1,47 @@
+{
+  "sample_id": 569,
+  "question": "How to use a towel to treat a pinched nerve or neck pain?",
+  "video_id": "i3Pvv1FbD7o",
+  "segment_start": "08:27",
+  "segment_end": "10:34",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit upright with good posture and perform a chin tuck.",
+      "step_caption_start": "08:27",
+      "step_caption_end": "08:33"
+    },
+    {
+      "step_caption": "Tuck the chin and bring the head back without a towel to test whether it worsens arm symptoms, indicating a pinched nerve.",
+      "step_caption_start": "08:33",
+      "step_caption_end": "08:44"
+    },
+    {
+      "step_caption": "Roll up a towel and secure it with tape or rubber bands.",
+      "step_caption_start": "08:44",
+      "step_caption_end": "08:54"
+    },
+    {
+      "step_caption": "Place the towel roll low on the back of the neck and hold both ends in front.",
+      "step_caption_start": "08:54",
+      "step_caption_end": "08:57"
+    },
+    {
+      "step_caption": "Sit back against a supportive chair.",
+      "step_caption_start": "08:57",
+      "step_caption_end": "09:08"
+    },
+    {
+      "step_caption": "Tuck the chin and gently extend the head back over the towel, returning forward when discomfort starts, and repeat.",
+      "step_caption_start": "09:08",
+      "step_caption_end": "09:30"
+    },
+    {
+      "step_caption": "Hold the towel with the non-painful arm only and repeat the extension, watching for symptoms to centralize from the hand toward the neck.",
+      "step_caption_start": "09:30",
+      "step_caption_end": "10:34"
+    }
+  ],
+  "video_length": 798
+}

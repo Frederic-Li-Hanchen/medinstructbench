@@ -1,0 +1,22 @@
+{
+  "sample_id": 498,
+  "question": "How to test a sign of arthritis in the hip?",
+  "video_id": "bdsc241YuFc",
+  "segment_start": "03:32",
+  "segment_end": "04:27",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit on a high surface so your feet dangle freely.",
+      "step_caption_start": "03:32",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "With knees bent at a right angle, rotate the lower legs outward to test hip internal rotation and compare sides.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "04:27"
+    }
+  ],
+  "video_length": 672
+}

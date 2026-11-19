@@ -1,0 +1,25 @@
+{
+  "sample_id": 11820,
+  "video_id": "Kih6922gd5c",
+  "question": "how to apply defibrillator paddles?",
+  "segment_start": "03:22",
+  "segment_end": "03:46",
+  "steps_list": [
+    {
+      "step_caption": "Apply electroconductive jelly over the apex and right clavicle.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Charge the defibrillator.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Place one paddle at the apex and the other below the right clavicle.",
+      "step_caption_start": "03:37",
+      "step_caption_end": "03:46"
+    }
+  ],
+  "video_length": 356
+}

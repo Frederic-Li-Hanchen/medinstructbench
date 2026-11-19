@@ -1,0 +1,25 @@
+{
+  "sample_id": 8009,
+  "video_id": "vPsA7SyuKZo",
+  "question": "how to stand with a crutch?",
+  "segment_start": "03:04",
+  "segment_end": "03:18",
+  "steps_list": [
+    {
+      "step_caption": "Push down on the crutches to stand up.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Keep weight off your injured leg to maintain balance.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:09"
+    },
+    {
+      "step_caption": "Place a crutch under each arm.",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:18"
+    }
+  ],
+  "video_length": 412
+}

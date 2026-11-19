@@ -1,0 +1,35 @@
+{
+  "sample_id": 58754,
+  "video_id": "n6OGPCyaTDI",
+  "question": "how to determine if a patient is suited for soft toric lenses?",
+  "segment_start": "00:39",
+  "segment_end": "02:30",
+  "steps_list": [
+    {
+      "step_caption": "Instruct the patient that you are going to determine if they are suited for soft toric contact lenses.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Display the full acuity chart.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Keep the final prescription in the phoropter and tell the patient to indicate when they notice blur.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Slowly twist the axis dial clockwise and stop when the patient indicates blur.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Rotate the cylinder axis counterclockwise and stop when the patient indicates blur to evaluate the amount of rotation tolerated.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "02:30"
+    }
+  ],
+  "video_length": 158
+}

@@ -1,0 +1,32 @@
+{
+  "sample_id": 1481,
+  "question": "How one can exercise the infraspinatus muscles to prevent shoulder impingement?",
+  "video_id": "hbFm9z_bvhM",
+  "segment_start": "07:38",
+  "segment_end": "08:09",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Hold a TheraBand anchored at the door handle to exercise the infraspinatus muscle.",
+      "step_caption_start": "07:38",
+      "step_caption_end": "07:45"
+    },
+    {
+      "step_caption": "Stand upright without slouching.",
+      "step_caption_start": "07:45",
+      "step_caption_end": "07:50"
+    },
+    {
+      "step_caption": "Point the thumb toward the ceiling and keep the elbow touching your side.",
+      "step_caption_start": "07:50",
+      "step_caption_end": "07:55"
+    },
+    {
+      "step_caption": "Rotate the arm outward against the band for 10-15 repetitions, 3 sets daily.",
+      "step_caption_start": "07:55",
+      "step_caption_end": "08:09"
+    }
+  ],
+  "video_length": 569
+}

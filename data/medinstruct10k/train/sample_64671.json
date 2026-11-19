@@ -1,0 +1,20 @@
+{
+  "sample_id": 64671,
+  "video_id": "1P9UW7LvYlI",
+  "question": "how to perform an autopsy",
+  "segment_start": "03:55",
+  "segment_end": "05:40",
+  "steps_list": [
+    {
+      "step_caption": "Make an incision on the head.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "05:06"
+    },
+    {
+      "step_caption": "Make a Y-shaped incision on the torso.",
+      "step_caption_start": "05:06",
+      "step_caption_end": "05:40"
+    }
+  ],
+  "video_length": 473
+}

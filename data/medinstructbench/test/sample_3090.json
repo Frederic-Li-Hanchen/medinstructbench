@@ -1,0 +1,27 @@
+{
+  "sample_id": 3090,
+  "question": "How to do chin tucks to relax the neck? ",
+  "video_id": "NLlb2KdLbVc",
+  "segment_start": "00:12",
+  "segment_end": "01:15",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Stand with your hands turned to face forward.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Push your head straight back into a chin tuck, relaxing briefly between repetitions.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Keep your head pushed back and tilt it from side to side.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "01:15"
+    }
+  ],
+  "video_length": 1062
+}

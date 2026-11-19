@@ -1,0 +1,27 @@
+{
+  "sample_id": 1842,
+  "question": "How to use coconut oil to get rid of tartar and bad breath?",
+  "video_id": "CChuqOX449w",
+  "segment_start": "05:52",
+  "segment_end": "06:02",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Swish two tablespoons of coconut oil around in your mouth for 10 to 15 minutes.",
+      "step_caption_start": "05:52",
+      "step_caption_end": "05:58"
+    },
+    {
+      "step_caption": "Spit it out.",
+      "step_caption_start": "05:58",
+      "step_caption_end": "05:59"
+    },
+    {
+      "step_caption": "Rinse well with warm water.",
+      "step_caption_start": "05:59",
+      "step_caption_end": "06:02"
+    }
+  ],
+  "video_length": 535
+}

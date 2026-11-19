@@ -1,0 +1,35 @@
+{
+  "sample_id": 13537,
+  "video_id": "TVoVT9_-F7c",
+  "question": "how to clean your retainer?",
+  "segment_start": "00:19",
+  "segment_end": "01:59",
+  "steps_list": [
+    {
+      "step_caption": "Run the retainer under water.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Apply toothpaste to a toothbrush.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Brush the retainer with the toothbrush.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Rinse the retainer to remove the toothpaste.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Use a denture cleanser to remove odors.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:59"
+    }
+  ],
+  "video_length": 394
+}

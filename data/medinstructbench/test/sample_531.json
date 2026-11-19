@@ -1,0 +1,62 @@
+{
+  "sample_id": 531,
+  "question": "How to use an epi pen?",
+  "video_id": "LyRVxDj8u5s",
+  "segment_start": "00:00",
+  "segment_end": "01:11",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get the prescribed EpiPen.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Remove the blue safety cap and follow the instructions printed on the pen.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Hold the EpiPen in your fist without touching either end.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Push the needle end firmly against the outer thigh.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Hold the EpiPen in place for 10 seconds.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Remove the EpiPen by pulling it straight out.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Rub the injection site for about 15 seconds.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Note the time of the injection.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Dispose of the used EpiPen in a sharps container.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Call for emergency help.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:11"
+    }
+  ],
+  "video_length": 71
+}

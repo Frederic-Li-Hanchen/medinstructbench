@@ -1,0 +1,45 @@
+{
+  "sample_id": 68142,
+  "video_id": "eeS2JNLNkzU",
+  "question": "how to inject glucagon?",
+  "segment_start": "00:00",
+  "segment_end": "01:46",
+  "steps_list": [
+    {
+      "step_caption": "Check the expiration date on the kit.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:16"
+    },
+    {
+      "step_caption": "Remove the flip-off seal from the bottle of glucagon and the needle protector from the syringe.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Insert the needle into the bottle, and push the liquid in.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Without removing the needle from the vial, gently shake the vial to mix it.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Gently withdraw all of the liquid from the bottle.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "If possible, check the blood sugar level to make sure it is low.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Turn the patient on their side to keep them from choking.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:46"
+    }
+  ],
+  "video_length": 156
+}

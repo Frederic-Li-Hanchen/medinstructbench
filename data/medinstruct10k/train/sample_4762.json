@@ -1,0 +1,30 @@
+{
+  "sample_id": 4762,
+  "video_id": "BVTWvHiSSR4",
+  "question": "how to use a Neti pot for nasal irrigation",
+  "segment_start": "03:00",
+  "segment_end": "03:38",
+  "steps_list": [
+    {
+      "step_caption": "Tilt your head and pour water from the Neti pot into your nostril.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Gently blow your nose to clear the water.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Bend your head forward to let any remaining water drain out.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Stand upright and wipe your nose to finish.",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:38"
+    }
+  ],
+  "video_length": 226
+}

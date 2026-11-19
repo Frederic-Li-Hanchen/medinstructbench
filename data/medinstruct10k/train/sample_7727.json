@@ -1,0 +1,25 @@
+{
+  "sample_id": 7727,
+  "video_id": "xCWL1dvvesk",
+  "question": "how to draw up saline in a syringe",
+  "segment_start": "06:45",
+  "segment_end": "07:08",
+  "steps_list": [
+    {
+      "step_caption": "Put on a pair of medical gloves.",
+      "step_caption_start": "06:45",
+      "step_caption_end": "06:51"
+    },
+    {
+      "step_caption": "Uncap the saline bottle and draw the saline into the syringe.",
+      "step_caption_start": "06:51",
+      "step_caption_end": "06:58"
+    },
+    {
+      "step_caption": "Position the basin near the wound to prepare for irrigation.",
+      "step_caption_start": "06:58",
+      "step_caption_end": "07:08"
+    }
+  ],
+  "video_length": 513
+}

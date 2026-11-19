@@ -1,0 +1,30 @@
+{
+  "sample_id": 46670,
+  "video_id": "OEwSHkwwFno",
+  "question": "how to perform a urinalysis dipstick test and collect a sample into a vacuum tube",
+  "segment_start": "03:59",
+  "segment_end": "05:07",
+  "steps_list": [
+    {
+      "step_caption": "Unscrew the lid from the specimen cup containing the urine sample.",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:29"
+    },
+    {
+      "step_caption": "Remove a test strip from the bottle and quickly replace the cap.",
+      "step_caption_start": "04:29",
+      "step_caption_end": "04:39"
+    },
+    {
+      "step_caption": "Dip the test strip into the urine sample, tap off the excess liquid, and set it down.",
+      "step_caption_start": "04:39",
+      "step_caption_end": "04:51"
+    },
+    {
+      "step_caption": "Screw the lid back onto the specimen cup, pull back the sticker, and insert the vacuum tube.",
+      "step_caption_start": "04:51",
+      "step_caption_end": "05:07"
+    }
+  ],
+  "video_length": 630
+}

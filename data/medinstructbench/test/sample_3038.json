@@ -1,0 +1,42 @@
+{
+  "sample_id": 3038,
+  "question": "How to fix neck stiffness by performing levator scapular stretches?",
+  "video_id": "AtKU8zw2Jxg",
+  "segment_start": "06:26",
+  "segment_end": "08:31",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Raise the arm on the side to be stretched, placing the hand behind the neck with the elbow pointing up to stabilize the shoulder blade.",
+      "step_caption_start": "06:26",
+      "step_caption_end": "07:30"
+    },
+    {
+      "step_caption": "Place the other hand behind your head.",
+      "step_caption_start": "07:30",
+      "step_caption_end": "07:34"
+    },
+    {
+      "step_caption": "Pull the head down and toward the opposite knee, and hold the stretch for 30 seconds.",
+      "step_caption_start": "07:34",
+      "step_caption_end": "08:10"
+    },
+    {
+      "step_caption": "Raise the opposite arm with the elbow up and the hand behind the neck.",
+      "step_caption_start": "08:10",
+      "step_caption_end": "08:15"
+    },
+    {
+      "step_caption": "Place the other hand behind your head.",
+      "step_caption_start": "08:15",
+      "step_caption_end": "08:16"
+    },
+    {
+      "step_caption": "Pull the head down toward the opposite knee and hold the stretch for 30 seconds, alternating sides.",
+      "step_caption_start": "08:16",
+      "step_caption_end": "08:31"
+    }
+  ],
+  "video_length": 595
+}

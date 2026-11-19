@@ -1,0 +1,35 @@
+{
+  "sample_id": 53933,
+  "video_id": "6kVpsarHscE",
+  "question": "how to put a contact lens in a child's eye?",
+  "segment_start": "02:03",
+  "segment_end": "04:02",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the correct contact lens on a lens applicator.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Secure the child's arms with a strap to prevent movement.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Hold the eye open by pulling the lower eyelid down with your pinky and the upper eyelid up with your opposite thumb.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:35"
+    },
+    {
+      "step_caption": "Apply the contact lens to the eye using the applicator and gently flatten the edges with your finger.",
+      "step_caption_start": "03:35",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Unbuckle the strap to release the child.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "04:02"
+    }
+  ],
+  "video_length": 253
+}

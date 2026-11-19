@@ -1,0 +1,57 @@
+{
+  "sample_id": 2057,
+  "question": "How to know if you have a rotator cuff tear in your shoulder?",
+  "video_id": "ZI5MA0VHRRs",
+  "segment_start": "01:36",
+  "segment_end": "04:00",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Raise the arm to 90 degrees, angled about 30 degrees forward from the side.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Point the thumb up toward the ceiling.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Have a partner push the raised arm down while you resist.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Alternatively, push the arm down with your other hand and note any pain at the top of the shoulder (supraspinatus).",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "For the next test, keep your arm at your side with the elbow bent at 90 degrees and the thumb pointing up.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Push the arm outward against a partner's resistance and note any pain at the back and side of the shoulder to test the infraspinatus.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "In the same position, pull the hand toward the belly button against a partner's resistance to test the subscapularis.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Bring the arm up to 90 degrees, about 30 degrees forward, with the forearm across the front.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "Rotate the arm outward against a partner's pressure on the forearm to test the teres minor.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "04:00"
+    }
+  ],
+  "video_length": 290
+}

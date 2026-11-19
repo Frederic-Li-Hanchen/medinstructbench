@@ -1,0 +1,40 @@
+{
+  "sample_id": 46660,
+  "video_id": "4NLOEK1_Bbs",
+  "question": "how to remove the catheter from the body?",
+  "segment_start": "17:46",
+  "segment_end": "18:48",
+  "steps_list": [
+    {
+      "step_caption": "Remove the pad from the patient's leg.",
+      "step_caption_start": "17:46",
+      "step_caption_end": "17:53"
+    },
+    {
+      "step_caption": "Deflate the catheter balloon by withdrawing the fluid using a syringe.",
+      "step_caption_start": "17:53",
+      "step_caption_end": "18:20"
+    },
+    {
+      "step_caption": "Gently withdraw the catheter from the patient.",
+      "step_caption_start": "18:20",
+      "step_caption_end": "18:24"
+    },
+    {
+      "step_caption": "Wrap the extracted catheter tubing around your hand.",
+      "step_caption_start": "18:24",
+      "step_caption_end": "18:29"
+    },
+    {
+      "step_caption": "Disconnect the syringe and discard it into a sharps container.",
+      "step_caption_start": "18:29",
+      "step_caption_end": "18:35"
+    },
+    {
+      "step_caption": "Gather the remaining tubing and the drainage bag, then remove your gloves.",
+      "step_caption_start": "18:35",
+      "step_caption_end": "18:48"
+    }
+  ],
+  "video_length": 1259
+}

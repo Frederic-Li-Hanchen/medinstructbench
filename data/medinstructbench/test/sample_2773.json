@@ -1,0 +1,27 @@
+{
+  "sample_id": 2773,
+  "question": "How to measure a depth of insertion  while Collecting Nasopharyngeal Samples for Flu Testing? ",
+  "video_id": "kSpggqOLgaU",
+  "segment_start": "04:49",
+  "segment_end": "05:24",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Use the measuring guide to measure the distance from the patient's earlobe to the base of the nose.",
+      "step_caption_start": "04:49",
+      "step_caption_end": "05:04"
+    },
+    {
+      "step_caption": "Divide the earlobe-to-nose measurement in half.",
+      "step_caption_start": "05:04",
+      "step_caption_end": "05:12"
+    },
+    {
+      "step_caption": "Mark the halved distance on the swab shaft as the insertion depth.",
+      "step_caption_start": "05:12",
+      "step_caption_end": "05:24"
+    }
+  ],
+  "video_length": 450
+}

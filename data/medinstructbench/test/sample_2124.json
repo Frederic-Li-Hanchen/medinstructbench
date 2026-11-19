@@ -1,0 +1,47 @@
+{
+  "sample_id": 2124,
+  "question": "How to stretch the inner thigh to correct the rotated pelvis",
+  "video_id": "5DTwZztVnoY",
+  "segment_start": "06:47",
+  "segment_end": "07:45",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit down on the mat to begin stretching the right groin for a right rotated pelvis.",
+      "step_caption_start": "06:47",
+      "step_caption_end": "07:01"
+    },
+    {
+      "step_caption": "Bring the soles of your feet together as close to your buttocks as possible.",
+      "step_caption_start": "07:01",
+      "step_caption_end": "07:07"
+    },
+    {
+      "step_caption": "Grab the front of your feet and pull them back toward your buttocks.",
+      "step_caption_start": "07:07",
+      "step_caption_end": "07:11"
+    },
+    {
+      "step_caption": "Drop your knees toward the floor as far as you can.",
+      "step_caption_start": "07:11",
+      "step_caption_end": "07:15"
+    },
+    {
+      "step_caption": "Press your right knee further down with your right elbow while sitting upright.",
+      "step_caption_start": "07:15",
+      "step_caption_end": "07:25"
+    },
+    {
+      "step_caption": "Lean slightly forward for about 10 seconds.",
+      "step_caption_start": "07:25",
+      "step_caption_end": "07:39"
+    },
+    {
+      "step_caption": "For a left rotated pelvis, press the left knee down with your left elbow instead.",
+      "step_caption_start": "07:39",
+      "step_caption_end": "07:45"
+    }
+  ],
+  "video_length": 728
+}

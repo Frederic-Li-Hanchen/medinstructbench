@@ -1,0 +1,30 @@
+{
+  "sample_id": 27669,
+  "video_id": "OwrqRXfSZoc",
+  "question": "How to switch rescuer roles during two-person CPR when one rescuer is exhausted.",
+  "segment_start": "02:51",
+  "segment_end": "03:21",
+  "steps_list": [
+    {
+      "step_caption": "Indicate to your partner that you are exhausted and need to switch roles.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Count out loud during the final compressions of your cycle.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Have the second rescuer provide two ventilations.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Switch positions carefully so the new rescuer can begin compressions.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:21"
+    }
+  ],
+  "video_length": 371
+}

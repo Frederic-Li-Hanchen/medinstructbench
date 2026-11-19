@@ -1,0 +1,27 @@
+{
+  "sample_id": 1316,
+  "question": "How to set the range of motion of the brace of T Scope post-op knee braces? ",
+  "video_id": "_1NofulQlHs",
+  "segment_start": "01:11",
+  "segment_end": "01:42",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Pull out the triangular tab on the hinge dial to release it.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Slide the tab over to the 90-degree mark.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Push the tab back in at 90 degrees to lock the brace's flexion limit.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:42"
+    }
+  ],
+  "video_length": 418
+}

@@ -1,0 +1,42 @@
+{
+  "sample_id": 876,
+  "question": "How to do chest stretching to stretch out pec muscle?",
+  "video_id": "DmyeOteYnys",
+  "segment_start": "18:38",
+  "segment_end": "20:05",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Clasp your hands together behind your back.",
+      "step_caption_start": "18:38",
+      "step_caption_end": "18:58"
+    },
+    {
+      "step_caption": "Push your clasped hands down and out and press your chest forward, holding the stretch for 30 seconds.",
+      "step_caption_start": "18:58",
+      "step_caption_end": "19:06"
+    },
+    {
+      "step_caption": "If you cannot clasp your hands, hold a towel behind you with your hands apart and draw your shoulders back.",
+      "step_caption_start": "19:06",
+      "step_caption_end": "19:19"
+    },
+    {
+      "step_caption": "Clasp your hands together again and push out to continue the chest stretch.",
+      "step_caption_start": "19:19",
+      "step_caption_end": "19:37"
+    },
+    {
+      "step_caption": "Clasp your hands behind your back again.",
+      "step_caption_start": "19:37",
+      "step_caption_end": "19:40"
+    },
+    {
+      "step_caption": "Push your clasped hands down and out and press your chest forward to repeat the chest stretch.",
+      "step_caption_start": "19:40",
+      "step_caption_end": "20:05"
+    }
+  ],
+  "video_length": 1225
+}

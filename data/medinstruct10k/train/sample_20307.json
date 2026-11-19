@@ -1,0 +1,35 @@
+{
+  "sample_id": 20307,
+  "video_id": "o0RwzgZ-B4o",
+  "question": "how to give rescue breaths to an unconscious choking adult?",
+  "segment_start": "02:33",
+  "segment_end": "03:46",
+  "steps_list": [
+    {
+      "step_caption": "Look into the mouth to check for any foreign objects.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Try giving two rescue breaths.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "If the breaths do not go in, give 30 chest compressions.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Check the mouth again for the object and pull it out.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:27"
+    },
+    {
+      "step_caption": "Try giving two breaths again to ensure the airway is clear.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:46"
+    }
+  ],
+  "video_length": 446
+}

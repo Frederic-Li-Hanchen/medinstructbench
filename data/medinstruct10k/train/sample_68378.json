@@ -1,0 +1,25 @@
+{
+  "sample_id": 68378,
+  "video_id": "Qb8YtgKrWzs",
+  "question": "how to perform CPR chest compressions",
+  "segment_start": "01:25",
+  "segment_end": "01:46",
+  "steps_list": [
+    {
+      "step_caption": "Check the mouth for obstructions.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Begin chest compressions.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Locate the sternum.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:46"
+    }
+  ],
+  "video_length": 285
+}

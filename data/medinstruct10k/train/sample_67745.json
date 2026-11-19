@@ -1,0 +1,30 @@
+{
+  "sample_id": 67745,
+  "video_id": "hjZ6fm_gqSI",
+  "question": "how to use an ENFit connector system for a feeding tube?",
+  "segment_start": "04:56",
+  "segment_end": "06:14",
+  "steps_list": [
+    {
+      "step_caption": "Identify an ENFit connector system.",
+      "step_caption_start": "04:56",
+      "step_caption_end": "05:23"
+    },
+    {
+      "step_caption": "Attach a specific syringe to the ENFit connector system.",
+      "step_caption_start": "05:23",
+      "step_caption_end": "05:47"
+    },
+    {
+      "step_caption": "Compare the ENFit connector system to a regular syringe.",
+      "step_caption_start": "05:47",
+      "step_caption_end": "06:02"
+    },
+    {
+      "step_caption": "Connect the ENFit connector system to a feeding pump.",
+      "step_caption_start": "06:02",
+      "step_caption_end": "06:14"
+    }
+  ],
+  "video_length": 895
+}

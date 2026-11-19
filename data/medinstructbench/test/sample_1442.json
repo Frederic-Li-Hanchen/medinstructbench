@@ -1,0 +1,37 @@
+{
+  "sample_id": 1442,
+  "question": "How to do shoulder exercise on the floor to strengthen the shoulder?",
+  "video_id": "ldUwIBccnuw",
+  "segment_start": "09:27",
+  "segment_end": "10:41",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get down on your hands and knees on the mat.",
+      "step_caption_start": "09:27",
+      "step_caption_end": "09:35"
+    },
+    {
+      "step_caption": "Press your fingers into the mat and lock your elbows out straight.",
+      "step_caption_start": "09:35",
+      "step_caption_end": "09:42"
+    },
+    {
+      "step_caption": "With your abs engaged, repeatedly pinch your shoulder blades together and then push them forward.",
+      "step_caption_start": "09:42",
+      "step_caption_end": "09:52"
+    },
+    {
+      "step_caption": "Progress to a kneeling push-up position with your feet lifted and continue pinching and protracting your shoulder blades.",
+      "step_caption_start": "09:52",
+      "step_caption_end": "10:02"
+    },
+    {
+      "step_caption": "For the advanced version, move into a full plank and continue pinching and protracting your shoulder blades, keeping them down away from your ears.",
+      "step_caption_start": "10:02",
+      "step_caption_end": "10:41"
+    }
+  ],
+  "video_length": 1063
+}

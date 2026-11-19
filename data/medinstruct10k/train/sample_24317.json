@@ -1,0 +1,30 @@
+{
+  "sample_id": 24317,
+  "video_id": "ZBMhi5HrS2s",
+  "question": "how to test and flush the ports of a pulmonary artery catheter?",
+  "segment_start": "04:18",
+  "segment_end": "04:54",
+  "steps_list": [
+    {
+      "step_caption": "Test the balloon",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:26"
+    },
+    {
+      "step_caption": "Begin flushing all ports",
+      "step_caption_start": "04:26",
+      "step_caption_end": "04:32"
+    },
+    {
+      "step_caption": "Replace the N/S syringe on the white port with tubing for infusions",
+      "step_caption_start": "04:32",
+      "step_caption_end": "04:44"
+    },
+    {
+      "step_caption": "Flush the CVP and PA ports",
+      "step_caption_start": "04:44",
+      "step_caption_end": "04:54"
+    }
+  ],
+  "video_length": 358
+}

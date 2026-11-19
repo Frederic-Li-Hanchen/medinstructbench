@@ -1,0 +1,25 @@
+{
+  "sample_id": 14705,
+  "video_id": "VbSZin0P1go",
+  "question": "how to remove a Foley catheter?",
+  "segment_start": "01:57",
+  "segment_end": "02:42",
+  "steps_list": [
+    {
+      "step_caption": "Attach a syringe to the balloon port and allow the fluid to drain.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Instruct the patient to take a deep breath and gently pull the catheter out.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Gather the catheter and drainage bag to dispose of them in a biohazard bag.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:42"
+    }
+  ],
+  "video_length": 161
+}

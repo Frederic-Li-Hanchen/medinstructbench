@@ -1,0 +1,30 @@
+{
+  "sample_id": 64107,
+  "video_id": "t5ug2F9vcOQ",
+  "question": "how to treat a muscle injury with ice and an infrared heat lamp?",
+  "segment_start": "01:07",
+  "segment_end": "02:06",
+  "steps_list": [
+    {
+      "step_caption": "Put ice in a bag.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Put the ice bag onto the sore area.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Wrap the bag in a tea towel to cool it down.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Turn on a heat lamp.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:06"
+    }
+  ],
+  "video_length": 294
+}

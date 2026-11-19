@@ -1,0 +1,35 @@
+{
+  "sample_id": 63737,
+  "video_id": "3mDuvoCAEbg",
+  "question": "how to check blood glucose and prepare an insulin pen",
+  "segment_start": "00:36",
+  "segment_end": "03:34",
+  "steps_list": [
+    {
+      "step_caption": "Insert a new lancet into the lancing device",
+      "step_caption_start": "00:36",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Insert a test strip into the meter",
+      "step_caption_start": "01:35",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Prick your finger to get a blood drop",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Apply blood to the test strip and check the result",
+      "step_caption_start": "02:31",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Dial the required insulin dose and remove the pen cap",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:34"
+    }
+  ],
+  "video_length": 350
+}

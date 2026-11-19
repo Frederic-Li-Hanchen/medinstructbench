@@ -1,0 +1,22 @@
+{
+  "sample_id": 2544,
+  "question": "How to add hamstring stretch with chair for arthritic knee pain relief?",
+  "video_id": "F_oVq75vL1s",
+  "segment_start": "05:50",
+  "segment_end": "06:05",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lift one leg and rest the heel on the chair seat with the knee straight.",
+      "step_caption_start": "05:50",
+      "step_caption_end": "06:00"
+    },
+    {
+      "step_caption": "Lean your chest forward over the straight leg to stretch the hamstring.",
+      "step_caption_start": "06:00",
+      "step_caption_end": "06:05"
+    }
+  ],
+  "video_length": 386
+}

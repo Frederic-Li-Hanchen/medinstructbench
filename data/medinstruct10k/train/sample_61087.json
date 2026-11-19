@@ -1,0 +1,30 @@
+{
+  "sample_id": 61087,
+  "video_id": "OQ3_IXuhZxQ",
+  "question": "how to perform an awake craniotomy?",
+  "segment_start": "02:14",
+  "segment_end": "04:15",
+  "steps_list": [
+    {
+      "step_caption": "Maintain the patient's wakefulness and basic communication",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Ask the patient to perform specific physical movements to test motor skills",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Converse with the patient to monitor their cognitive and language functions",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Reassure the patient and provide updates on the procedure's progress",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:15"
+    }
+  ],
+  "video_length": 766
+}

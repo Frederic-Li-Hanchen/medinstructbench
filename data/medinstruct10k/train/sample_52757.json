@@ -1,0 +1,35 @@
+{
+  "sample_id": 52757,
+  "video_id": "kC5GWSVcQ08",
+  "question": "how to tie a turn knot to stop bleeding from an amputated leg?",
+  "segment_start": "02:53",
+  "segment_end": "04:25",
+  "steps_list": [
+    {
+      "step_caption": "Identify the location to tie the tourniquet above the injury",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Wrap the material around the leg and tie a simple overhand knot",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:16"
+    },
+    {
+      "step_caption": "Place a windlass over the knot and tie a second knot to secure it",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:33"
+    },
+    {
+      "step_caption": "Turn the windlass to tighten the tourniquet until bleeding stops",
+      "step_caption_start": "03:33",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Secure the windlass in place by tying the remaining ends around it",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:25"
+    }
+  ],
+  "video_length": 313
+}

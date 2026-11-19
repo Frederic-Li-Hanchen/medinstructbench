@@ -1,0 +1,20 @@
+{
+  "sample_id": 14398,
+  "video_id": "EcbgpiKyUbs",
+  "question": "how to perform chest compressions in cardiac arrest?",
+  "segment_start": "02:22",
+  "segment_end": "02:45",
+  "steps_list": [
+    {
+      "step_caption": "Pump on the chest continuously without checking for a pulse, clearing the airway, or performing mouth-to-mouth breathing.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Press on the chest to squeeze the heart and pump blood forward.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:45"
+    }
+  ],
+  "video_length": 359
+}

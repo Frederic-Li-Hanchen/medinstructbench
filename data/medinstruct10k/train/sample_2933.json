@@ -1,0 +1,30 @@
+{
+  "sample_id": 2933,
+  "video_id": "1RtS-wqglQM",
+  "question": "how to apply a pneumatic ankle tourniquet?",
+  "segment_start": "00:00",
+  "segment_end": "01:37",
+  "steps_list": [
+    {
+      "step_caption": "Wrap seven layers of webril around the supramalleolar region of the ankle, ensuring there are no wrinkles.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Apply the tourniquet tightly over the webril, making sure the valves face towards the patient's head.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Wrap a drape around the tourniquet to prevent surgical prep from getting on the webril.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Plug in the tourniquet.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:37"
+    }
+  ],
+  "video_length": 102
+}

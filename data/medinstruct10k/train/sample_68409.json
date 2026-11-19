@@ -1,0 +1,30 @@
+{
+  "sample_id": 68409,
+  "video_id": "cZxui-KQQZc",
+  "question": "how to treat an unconscious person?",
+  "segment_start": "01:13",
+  "segment_end": "02:41",
+  "steps_list": [
+    {
+      "step_caption": "Call 911 if the victim is unconscious.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Care for the condition using the ABCs method.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Open the airway and check for breathing.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Give the victim two rescue breaths.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:41"
+    }
+  ],
+  "video_length": 333
+}

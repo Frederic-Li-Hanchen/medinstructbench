@@ -1,0 +1,30 @@
+{
+  "sample_id": 13399,
+  "video_id": "nLNZPK0H2as",
+  "question": "how to clean an orthodontic retainer with a toothbrush?",
+  "segment_start": "05:56",
+  "segment_end": "06:46",
+  "steps_list": [
+    {
+      "step_caption": "Scrub the retainer with a wet toothbrush.",
+      "step_caption_start": "05:56",
+      "step_caption_end": "06:06"
+    },
+    {
+      "step_caption": "Rinse the retainer under running water.",
+      "step_caption_start": "06:06",
+      "step_caption_end": "06:14"
+    },
+    {
+      "step_caption": "Scrub the retainer with the toothbrush again.",
+      "step_caption_start": "06:14",
+      "step_caption_end": "06:26"
+    },
+    {
+      "step_caption": "Rinse the retainer thoroughly under running water.",
+      "step_caption_start": "06:26",
+      "step_caption_end": "06:46"
+    }
+  ],
+  "video_length": 625
+}

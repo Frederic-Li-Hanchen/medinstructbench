@@ -1,0 +1,25 @@
+{
+  "sample_id": 2862,
+  "video_id": "QP2XjUegmoA",
+  "question": "how to check if the tourniquet is working?",
+  "segment_start": "04:16",
+  "segment_end": "04:48",
+  "steps_list": [
+    {
+      "step_caption": "Press the finger to check for delayed capillary refill",
+      "step_caption_start": "04:16",
+      "step_caption_end": "04:39"
+    },
+    {
+      "step_caption": "Finish the bandage and tie it off",
+      "step_caption_start": "04:39",
+      "step_caption_end": "04:43"
+    },
+    {
+      "step_caption": "Mark the time the tourniquet was applied",
+      "step_caption_start": "04:43",
+      "step_caption_end": "04:48"
+    }
+  ],
+  "video_length": 337
+}

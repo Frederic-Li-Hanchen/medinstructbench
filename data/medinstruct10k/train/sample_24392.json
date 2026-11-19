@@ -1,0 +1,40 @@
+{
+  "sample_id": 24392,
+  "video_id": "jfSRoP5m5Wg",
+  "question": "how to perform an ultrasound to check for veins?",
+  "segment_start": "01:07",
+  "segment_end": "02:27",
+  "steps_list": [
+    {
+      "step_caption": "Gather all necessary equipment for the procedure.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Position the patient's arm outwards and place a support underneath the upper arm.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Apply a tourniquet to the patient's upper arm.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Turn on the ultrasound machine and retrieve the probe.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Apply gel to the ultrasound probe and scan the arm to find a suitable vein.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Remove the tourniquet from the patient's arm and put the ultrasound probe away.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:27"
+    }
+  ],
+  "video_length": 626
+}

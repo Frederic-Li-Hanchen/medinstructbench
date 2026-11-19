@@ -1,0 +1,25 @@
+{
+  "sample_id": 67485,
+  "video_id": "7LRP1zbsdO0",
+  "question": "how to prepare a patient's chest for resuscitation",
+  "segment_start": "08:32",
+  "segment_end": "08:54",
+  "steps_list": [
+    {
+      "step_caption": "Put on disposable non-latex gloves and use blunt-end scissors to cut away clothing to expose the bare chest.",
+      "step_caption_start": "08:32",
+      "step_caption_end": "08:43"
+    },
+    {
+      "step_caption": "Pat down the patient's chest with a towel to remove water or perspiration.",
+      "step_caption_start": "08:43",
+      "step_caption_end": "08:48"
+    },
+    {
+      "step_caption": "Place a mouth barrier over the patient's mouth to protect the rescuer during mouth-to-mouth resuscitation.",
+      "step_caption_start": "08:48",
+      "step_caption_end": "08:54"
+    }
+  ],
+  "video_length": 805
+}

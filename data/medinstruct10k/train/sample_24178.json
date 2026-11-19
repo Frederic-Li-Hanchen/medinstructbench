@@ -1,0 +1,25 @@
+{
+  "sample_id": 24178,
+  "video_id": "RDtgzNWmYBw",
+  "question": "how to cannulate the subclavian vein?",
+  "segment_start": "06:18",
+  "segment_end": "08:03",
+  "steps_list": [
+    {
+      "step_caption": "Identify the landmarks and insert the needle using the infraclavicular approach.",
+      "step_caption_start": "06:18",
+      "step_caption_end": "07:04"
+    },
+    {
+      "step_caption": "Identify the landmarks and insert the needle using the supraclavicular approach.",
+      "step_caption_start": "07:04",
+      "step_caption_end": "07:33"
+    },
+    {
+      "step_caption": "Position the patient in the Trendelenburg position and open the central line kit.",
+      "step_caption_start": "07:33",
+      "step_caption_end": "08:03"
+    }
+  ],
+  "video_length": 862
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 16120,
+  "video_id": "dbwhZQbLuK0",
+  "question": "how to measure wrist motion using a goniometer?",
+  "segment_start": "02:41",
+  "segment_end": "03:02",
+  "steps_list": [
+    {
+      "step_caption": "Hold the forearm vertically and line up the goniometer along the ulna and the fifth metacarpal.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:49"
+    },
+    {
+      "step_caption": "Ask the patient to flex or extend the wrist, providing verbal encouragement.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "02:57"
+    },
+    {
+      "step_caption": "Read the range of motion from the scale on the tool.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:02"
+    }
+  ],
+  "video_length": 250
+}

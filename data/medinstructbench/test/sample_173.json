@@ -1,0 +1,22 @@
+{
+  "sample_id": 173,
+  "question": "How one can perform a scapular-tabletop protraction exercise that helps to get shoulder motion after shoulder replacement surgery?",
+  "video_id": "7asp5IGATWI",
+  "segment_start": "05:19",
+  "segment_end": "06:02",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "With the hand stabilized on a towel on the table, rotate the torso forward to protract the shoulder blade and hold for a two count.",
+      "step_caption_start": "05:19",
+      "step_caption_end": "05:41"
+    },
+    {
+      "step_caption": "With the hand stable on the towel, slowly pull the shoulder girdle back to retract the shoulder blade and hold for a one to two count.",
+      "step_caption_start": "05:41",
+      "step_caption_end": "06:02"
+    }
+  ],
+  "video_length": 379
+}

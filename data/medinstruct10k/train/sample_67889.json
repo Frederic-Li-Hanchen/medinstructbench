@@ -1,0 +1,25 @@
+{
+  "sample_id": 67889,
+  "video_id": "Q-CUGUKzDgQ",
+  "question": "how to use a waterpik to treat sensitive gums?",
+  "segment_start": "02:00",
+  "segment_end": "02:54",
+  "steps_list": [
+    {
+      "step_caption": "Turn on the waterpik.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Point the waterpik at a 90-degree angle and trace the gum line.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Start the device at the lowest power setting for sensitive gums.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:54"
+    }
+  ],
+  "video_length": 321
+}

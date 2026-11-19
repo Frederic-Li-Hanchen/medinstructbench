@@ -1,0 +1,22 @@
+{
+  "sample_id": 2346,
+  "question": "How to do hamstring stretch to treat pain?",
+  "video_id": "XMfZT9Hysnc",
+  "segment_start": "03:08",
+  "segment_end": "03:41",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "From a standing position, place the foot of the affected leg on top of a stool.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Slowly lean forward with a straight back until a gentle stretch is felt in the back of the thigh, and hold for 30 seconds, repeating three times.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:41"
+    }
+  ],
+  "video_length": 562
+}

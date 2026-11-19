@@ -1,0 +1,20 @@
+{
+  "sample_id": 49357,
+  "video_id": "iOLgJCJIbZ8",
+  "question": "how to do stepwise unracking of the bar?",
+  "segment_start": "03:07",
+  "segment_end": "03:20",
+  "steps_list": [
+    {
+      "step_caption": "Unrack the bar straight up.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Take two steps back.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:20"
+    }
+  ],
+  "video_length": 681
+}

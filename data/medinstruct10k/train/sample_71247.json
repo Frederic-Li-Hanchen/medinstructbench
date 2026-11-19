@@ -1,0 +1,30 @@
+{
+  "sample_id": 71247,
+  "video_id": "DFf-RFaJg2s",
+  "question": "how to use heat and ice to treat muscle spasms and pain?",
+  "segment_start": "00:47",
+  "segment_end": "01:27",
+  "steps_list": [
+    {
+      "step_caption": "Apply ice immediately following an injury to reduce inflammation.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Apply heat for sub-acute and chronic pain to alleviate muscle pains and spasms.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Avoid applying heat to a new injury to prevent worsening inflammation and swelling.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Avoid applying ice to a sub-acute or chronic injury to prevent exacerbating muscle tension and spasms.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:27"
+    }
+  ],
+  "video_length": 104
+}

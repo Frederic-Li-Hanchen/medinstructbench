@@ -1,0 +1,20 @@
+{
+  "sample_id": 51799,
+  "video_id": "Nk5azpof60Q",
+  "question": "how to assist a patient to stand and walk to a scale",
+  "segment_start": "09:02",
+  "segment_end": "09:13",
+  "steps_list": [
+    {
+      "step_caption": "Help the patient up from the chair.",
+      "step_caption_start": "09:02",
+      "step_caption_end": "09:06"
+    },
+    {
+      "step_caption": "Walk with the patient to the scale.",
+      "step_caption_start": "09:06",
+      "step_caption_end": "09:13"
+    }
+  ],
+  "video_length": 1516
+}

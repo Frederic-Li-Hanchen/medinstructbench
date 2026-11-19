@@ -1,0 +1,20 @@
+{
+  "sample_id": 68908,
+  "video_id": "skVfeipcXps",
+  "question": "how to handle chest hair or implanted devices when using an AED?",
+  "segment_start": "01:40",
+  "segment_end": "01:54",
+  "steps_list": [
+    {
+      "step_caption": "Shave excess chest hair with a razor and use new pads",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Place AED pads at least one inch away from any implanted devices",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:54"
+    }
+  ],
+  "video_length": 116
+}

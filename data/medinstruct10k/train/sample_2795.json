@@ -1,0 +1,40 @@
+{
+  "sample_id": 2795,
+  "video_id": "4aov64HrR5I",
+  "question": "how to use an inflatable tourniquet?",
+  "segment_start": "08:09",
+  "segment_end": "09:37",
+  "steps_list": [
+    {
+      "step_caption": "Place a protective barrier over the area where the tourniquet will go.",
+      "step_caption_start": "08:09",
+      "step_caption_end": "08:16"
+    },
+    {
+      "step_caption": "Wrap the inflatable tourniquet cuff securely around the protective barrier.",
+      "step_caption_start": "08:16",
+      "step_caption_end": "08:38"
+    },
+    {
+      "step_caption": "Connect the connective tubing from the tourniquet to the pressure device.",
+      "step_caption_start": "08:38",
+      "step_caption_end": "08:55"
+    },
+    {
+      "step_caption": "Exsanguinate the extremity by tightly wrapping an Esmarch bandage around it.",
+      "step_caption_start": "08:55",
+      "step_caption_end": "09:12"
+    },
+    {
+      "step_caption": "Turn on the pressure device to inflate the tourniquet cuff.",
+      "step_caption_start": "09:12",
+      "step_caption_end": "09:17"
+    },
+    {
+      "step_caption": "Unwrap and remove the Esmarch bandage from the extremity.",
+      "step_caption_start": "09:17",
+      "step_caption_end": "09:37"
+    }
+  ],
+  "video_length": 576
+}

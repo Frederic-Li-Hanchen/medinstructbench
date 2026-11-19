@@ -1,0 +1,40 @@
+{
+  "sample_id": 58204,
+  "video_id": "gUfhPgJ-kWQ",
+  "question": "how to perform cardiopulmonary resuscitation?",
+  "segment_start": "00:12",
+  "segment_end": "02:19",
+  "steps_list": [
+    {
+      "step_caption": "Call emergency service.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Open the airway and check for breathing.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Check pulse.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Provide two rescue breaths.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Repeat cycles of 30 compressions and 2 breaths.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "02:19"
+    }
+  ],
+  "video_length": 167
+}

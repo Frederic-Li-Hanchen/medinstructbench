@@ -1,0 +1,25 @@
+{
+  "sample_id": 20275,
+  "video_id": "EGMSH7uz8kM",
+  "question": "how to do chest compressions?",
+  "segment_start": "00:12",
+  "segment_end": "00:55",
+  "steps_list": [
+    {
+      "step_caption": "Place your hands in the center of the chest.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Compress the chest four to five centimeters.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Perform compressions at a rate of 120 per minute.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:55"
+    }
+  ],
+  "video_length": 79
+}

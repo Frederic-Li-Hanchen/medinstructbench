@@ -1,0 +1,35 @@
+{
+  "sample_id": 60335,
+  "video_id": "YUz1HHkVvhk",
+  "question": "how to apply contact lenses to the eye?",
+  "segment_start": "03:55",
+  "segment_end": "06:17",
+  "steps_list": [
+    {
+      "step_caption": "Position the contact lens on your finger.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:07"
+    },
+    {
+      "step_caption": "Open your eye wide and insert the contact lens.",
+      "step_caption_start": "04:07",
+      "step_caption_end": "04:56"
+    },
+    {
+      "step_caption": "Apply eye drops to hydrate your eye.",
+      "step_caption_start": "04:56",
+      "step_caption_end": "05:21"
+    },
+    {
+      "step_caption": "Apply eye drops to hydrate the contact lens before removal.",
+      "step_caption_start": "05:21",
+      "step_caption_end": "05:53"
+    },
+    {
+      "step_caption": "Open your eye and pinch the contact lens to remove it.",
+      "step_caption_start": "05:53",
+      "step_caption_end": "06:17"
+    }
+  ],
+  "video_length": 441
+}

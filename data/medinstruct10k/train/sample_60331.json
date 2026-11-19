@@ -1,0 +1,30 @@
+{
+  "sample_id": 60331,
+  "video_id": "eT5_YuHPNR4",
+  "question": "how to measure ankle range of motion using a goniometer?",
+  "segment_start": "02:19",
+  "segment_end": "06:41",
+  "steps_list": [
+    {
+      "step_caption": "Identify the position of the fibular head on the lateral aspect of the leg.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Align the goniometer for ankle dorsiflexion measurement.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "04:08"
+    },
+    {
+      "step_caption": "Measure the range of motion for ankle dorsiflexion.",
+      "step_caption_start": "04:08",
+      "step_caption_end": "05:23"
+    },
+    {
+      "step_caption": "Measure the range of motion for ankle plantar flexion.",
+      "step_caption_start": "05:23",
+      "step_caption_end": "06:41"
+    }
+  ],
+  "video_length": 404
+}

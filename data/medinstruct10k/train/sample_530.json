@@ -1,0 +1,25 @@
+{
+  "sample_id": 530,
+  "video_id": "q0mAT3BAr6Y",
+  "question": "how to assess lateral pterygoid muscle function through jaw protrusion and lateral movements",
+  "segment_start": "03:10",
+  "segment_end": "04:05",
+  "steps_list": [
+    {
+      "step_caption": "Perform precise bite adjustments using a dental instrument and suction",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Record muscle output with a bite analysis device",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Assess lateral pterygoid muscle function by guiding the patient to move the jaw forward and laterally",
+      "step_caption_start": "03:23",
+      "step_caption_end": "04:05"
+    }
+  ],
+  "video_length": 388
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 14380,
+  "video_id": "cCEtTjlR-GM",
+  "question": "how to perform manual artificial respiration?",
+  "segment_start": "07:15",
+  "segment_end": "07:35",
+  "steps_list": [
+    {
+      "step_caption": "Hold the patient's hands and stretch them upwards to perform inspiration.",
+      "step_caption_start": "07:15",
+      "step_caption_end": "07:23"
+    },
+    {
+      "step_caption": "Place the patient's hands on the chest and press down to perform expiration.",
+      "step_caption_start": "07:23",
+      "step_caption_end": "07:28"
+    },
+    {
+      "step_caption": "Return the patient's hands to their sides.",
+      "step_caption_start": "07:28",
+      "step_caption_end": "07:32"
+    },
+    {
+      "step_caption": "Repeat the process by stretching the patient's hands upwards again.",
+      "step_caption_start": "07:32",
+      "step_caption_end": "07:35"
+    }
+  ],
+  "video_length": 769
+}

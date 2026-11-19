@@ -1,0 +1,35 @@
+{
+  "sample_id": 15760,
+  "video_id": "e90_BjHm81M",
+  "question": "how to calibrate a goniometer?",
+  "segment_start": "01:01",
+  "segment_end": "02:17",
+  "steps_list": [
+    {
+      "step_caption": "Plug the goniometer into the LabQuest 2 device.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Straighten the goniometer to 180 degrees and align the pins.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Tap the angle reading on the screen and choose Calibrate.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Select One point calibration and tap Calibrate Now.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Enter 180 as the known value, tap Keep, and select OK to complete.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:17"
+    }
+  ],
+  "video_length": 443
+}

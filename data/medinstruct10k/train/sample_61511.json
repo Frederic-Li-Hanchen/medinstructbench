@@ -1,0 +1,40 @@
+{
+  "sample_id": 61511,
+  "video_id": "E-jHTJSrg9g",
+  "question": "how to inject insulin using an insulin pen?",
+  "segment_start": "01:11",
+  "segment_end": "02:35",
+  "steps_list": [
+    {
+      "step_caption": "Wipe the injection site with an alcohol swab.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Dial the correct dose of insulin on the pen.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Remove the needle cap.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Insert the needle into the injection site.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Push the button on the pen to inject the insulin.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Hold the pen in place for 10 seconds before removing the needle.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:35"
+    }
+  ],
+  "video_length": 159
+}

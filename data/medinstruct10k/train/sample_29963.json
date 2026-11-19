@@ -1,0 +1,30 @@
+{
+  "sample_id": 29963,
+  "video_id": "tQb2__t_lOo",
+  "question": "how to make a salt water rinse?",
+  "segment_start": "00:58",
+  "segment_end": "01:22",
+  "steps_list": [
+    {
+      "step_caption": "Fill a container with warm water.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Add sea salt to the warm water.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Mix the salt thoroughly into the water.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Submerge your face into the salt water rinse.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:22"
+    }
+  ],
+  "video_length": 130
+}

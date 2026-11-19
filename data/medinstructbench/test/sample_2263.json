@@ -1,0 +1,42 @@
+{
+  "sample_id": 2263,
+  "question": "How does spirometry examination test for lung function?",
+  "video_id": "UyS6ByEgJws",
+  "segment_start": "03:05",
+  "segment_end": "03:44",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Ensure the nose clip is fitted securely on the patient's nose.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Sit up straight.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Take a deep breath in.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:12"
+    },
+    {
+      "step_caption": "Seal the lips around the mouthpiece and blow out as hard and fast as possible.",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Repeat the forced expiration for a second attempt.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:33"
+    },
+    {
+      "step_caption": "Perform the third and final forced expiration.",
+      "step_caption_start": "03:33",
+      "step_caption_end": "03:44"
+    }
+  ],
+  "video_length": 301
+}

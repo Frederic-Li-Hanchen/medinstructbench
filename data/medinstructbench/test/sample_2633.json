@@ -1,0 +1,32 @@
+{
+  "sample_id": 2633,
+  "question": "How can I do a cervical rotation with the towel?",
+  "video_id": "4UTd2Ev8eYg",
+  "segment_start": "03:51",
+  "segment_end": "06:04",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the selvage edge of a towel high on the back of the neck at the base of the skull.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "04:33"
+    },
+    {
+      "step_caption": "Cross your hands to grasp opposite ends of the towel, pulling one end down.",
+      "step_caption_start": "04:33",
+      "step_caption_end": "04:51"
+    },
+    {
+      "step_caption": "Rotate your head while pulling the towel across the cheek toward the eyes, keeping the shoulders still.",
+      "step_caption_start": "04:51",
+      "step_caption_end": "05:44"
+    },
+    {
+      "step_caption": "Switch hands and rotate your head in the opposite direction.",
+      "step_caption_start": "05:44",
+      "step_caption_end": "06:04"
+    }
+  ],
+  "video_length": 675
+}

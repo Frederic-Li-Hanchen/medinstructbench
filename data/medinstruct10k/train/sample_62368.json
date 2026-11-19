@@ -1,0 +1,45 @@
+{
+  "sample_id": 62368,
+  "video_id": "goQXWvEoDec",
+  "question": "how to measure hip internal rotation range of motion with a goniometer",
+  "segment_start": "06:01",
+  "segment_end": "07:43",
+  "steps_list": [
+    {
+      "step_caption": "Perform passive range of motion first to check for pain or tightness",
+      "step_caption_start": "06:01",
+      "step_caption_end": "06:17"
+    },
+    {
+      "step_caption": "Instruct the patient on proper form before taking the measurement",
+      "step_caption_start": "06:17",
+      "step_caption_end": "06:36"
+    },
+    {
+      "step_caption": "Align the goniometer and have the patient perform active internal rotation",
+      "step_caption_start": "06:36",
+      "step_caption_end": "06:49"
+    },
+    {
+      "step_caption": "Read the measurement for the active range of motion",
+      "step_caption_start": "06:49",
+      "step_caption_end": "07:01"
+    },
+    {
+      "step_caption": "Realign the goniometer to measure the passive range of motion",
+      "step_caption_start": "07:01",
+      "step_caption_end": "07:14"
+    },
+    {
+      "step_caption": "Move the leg passively into internal rotation and take the measurement",
+      "step_caption_start": "07:14",
+      "step_caption_end": "07:26"
+    },
+    {
+      "step_caption": "Explain the results of the measurements to the patient",
+      "step_caption_start": "07:26",
+      "step_caption_end": "07:43"
+    }
+  ],
+  "video_length": 466
+}

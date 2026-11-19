@@ -1,0 +1,27 @@
+{
+  "sample_id": 2376,
+  "question": "How do I do wall slides exercises that help in shoulder injury recovery?",
+  "video_id": "7Vm1ioTcvls",
+  "segment_start": "01:27",
+  "segment_end": "02:05",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand facing the wall with the hand of the affected arm flat against it at shoulder level.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Slide the arm up the wall, using the opposite hand to push it up or walking the fingers up, keeping the shoulders level, and hold where you feel a stretch.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Bend your knees and lean into the wall to reach full overhead elevation.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:05"
+    }
+  ],
+  "video_length": 257
+}

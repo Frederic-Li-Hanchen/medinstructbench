@@ -1,0 +1,40 @@
+{
+  "sample_id": 66589,
+  "video_id": "ArmYrjPgMUc",
+  "question": "how to insert a nasogastric tube?",
+  "segment_start": "01:26",
+  "segment_end": "03:19",
+  "steps_list": [
+    {
+      "step_caption": "Attempt to insert the nasogastric tube into a nostril and pull it out if unsuccessful.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Hand over a medical glove to the patient for self-insertion.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Wear the glove and wipe the nose.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Try inserting the nasogastric tube again.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Clean the nasogastric tube with a wipe.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Insert the nasogastric tube into the other nostril and swallow it down.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:19"
+    }
+  ],
+  "video_length": 251
+}

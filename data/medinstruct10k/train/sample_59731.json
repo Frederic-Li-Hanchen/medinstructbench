@@ -1,0 +1,35 @@
+{
+  "sample_id": 59731,
+  "video_id": "bQNO6G-o7d4",
+  "question": "how to perform chest compressions?",
+  "segment_start": "02:49",
+  "segment_end": "05:04",
+  "steps_list": [
+    {
+      "step_caption": "Place hands on the chest, straighten elbows, and position shoulders directly over the chest.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions at a rate of 100 per minute.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Tilt the head, lift the chin, and pinch the casualty's nose.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "04:11"
+    },
+    {
+      "step_caption": "Seal your lips around the casualty's mouth and give 2 breaths.",
+      "step_caption_start": "04:11",
+      "step_caption_end": "04:37"
+    },
+    {
+      "step_caption": "Repeat the cycle of 30 compressions and 2 ventilations until help arrives or the casualty recovers.",
+      "step_caption_start": "04:37",
+      "step_caption_end": "05:04"
+    }
+  ],
+  "video_length": 479
+}

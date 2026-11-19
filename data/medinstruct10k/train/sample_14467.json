@@ -1,0 +1,35 @@
+{
+  "sample_id": 14467,
+  "video_id": "7jmmnJ3GsE0",
+  "question": "how to perform emergency airway assessment and rescue breathing",
+  "segment_start": "00:00",
+  "segment_end": "00:54",
+  "steps_list": [
+    {
+      "step_caption": "Lift the patient's chin to open the airway.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Place your ear near the patient's mouth to check for breathing and feel for a pulse.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Look inside the patient's mouth to check for foreign bodies.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Turn the patient's head to the side and perform a finger sweep.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Return the head to the center, pinch the nostrils, and perform rescue breathing.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:54"
+    }
+  ],
+  "video_length": 64
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 14369,
+  "video_id": "l7GCh64pE8I",
+  "question": "how is a teeth whitening procedure done?",
+  "segment_start": "01:57",
+  "segment_end": "03:57",
+  "steps_list": [
+    {
+      "step_caption": "Apply the whitening gel to the outside surface of the teeth.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Add a light source to activate the gel.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:57"
+    }
+  ],
+  "video_length": 491
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 56079,
+  "video_id": "E_P8NEHR0hE",
+  "question": "how to change a baby's diaper?",
+  "segment_start": "00:08",
+  "segment_end": "02:03",
+  "steps_list": [
+    {
+      "step_caption": "Pull up the baby's clothes.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Put the new diaper under the old diaper.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Take off the old diaper and pull the new diaper upwards.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Strap on the new diaper securely.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "02:03"
+    }
+  ],
+  "video_length": 128
+}

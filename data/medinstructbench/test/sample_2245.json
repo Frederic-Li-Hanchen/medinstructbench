@@ -1,0 +1,27 @@
+{
+  "sample_id": 2245,
+  "question": "How to trace the pattern onto the wafer?",
+  "video_id": "nzUN7K6l0jY",
+  "segment_start": "02:31",
+  "segment_end": "02:44",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Position the stoma measuring pattern over the paper backing of the skin barrier wafer.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Trace the pattern onto the paper backing of the wafer.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Lift the pattern off the wafer and set it aside.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:44"
+    }
+  ],
+  "video_length": 247
+}

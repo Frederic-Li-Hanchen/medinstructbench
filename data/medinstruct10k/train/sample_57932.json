@@ -1,0 +1,30 @@
+{
+  "sample_id": 57932,
+  "video_id": "fz2WCNbBDBM",
+  "question": "how to clean and disinfect the nebulizer?",
+  "segment_start": "02:48",
+  "segment_end": "03:03",
+  "steps_list": [
+    {
+      "step_caption": "Rinse the nebulizer parts with sterile water after each treatment.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Let the parts air dry.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Boil tap water for 5 to 10 minutes to make sterile water.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Clean and disinfect the nebulizer once a week.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:03"
+    }
+  ],
+  "video_length": 214
+}

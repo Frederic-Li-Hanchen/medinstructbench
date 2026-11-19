@@ -1,0 +1,30 @@
+{
+  "sample_id": 59958,
+  "video_id": "f1TDcs670hY",
+  "question": "how to prepare a sterile field and drape a patient for female urinary catheterization",
+  "segment_start": "01:33",
+  "segment_end": "04:19",
+  "steps_list": [
+    {
+      "step_caption": "Open the catheterization kit and prepare the sterile field",
+      "step_caption_start": "01:33",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Put on sterile gloves",
+      "step_caption_start": "02:32",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Place the sterile drape under the patient's buttocks",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Place the fenestrated drape over the patient's perineal area",
+      "step_caption_start": "03:37",
+      "step_caption_end": "04:19"
+    }
+  ],
+  "video_length": 599
+}

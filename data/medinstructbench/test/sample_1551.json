@@ -1,0 +1,42 @@
+{
+  "sample_id": 1551,
+  "question": "How to perform chin tucks to treat neck pain from a pinched nerve?",
+  "video_id": "_WrqTD33nDM",
+  "segment_start": "03:15",
+  "segment_end": "05:19",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Perform seated chin tucks by drawing the chin straight back, as if avoiding a pie coming at your face.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Lie down on your back on a firm surface if seated chin tucks are painful.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Rest the back of your head on the surface to perform the chin tucks lying down.",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:00"
+    },
+    {
+      "step_caption": "Place a small rolled towel under the neck.",
+      "step_caption_start": "04:00",
+      "step_caption_end": "04:18"
+    },
+    {
+      "step_caption": "Perform chin tucks lying down, drawing the chin back into the surface.",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:25"
+    },
+    {
+      "step_caption": "Place your hand behind your neck instead of a towel roll while doing the chin tucks.",
+      "step_caption_start": "04:25",
+      "step_caption_end": "05:19"
+    }
+  ],
+  "video_length": 600
+}

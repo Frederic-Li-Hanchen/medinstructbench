@@ -1,0 +1,25 @@
+{
+  "sample_id": 60897,
+  "video_id": "z_Y0dvMmN6M",
+  "question": "how to douse a towel with cider vinegar to clear congestion?",
+  "segment_start": "00:57",
+  "segment_end": "02:07",
+  "steps_list": [
+    {
+      "step_caption": "Open the bottle of apple cider vinegar.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Douse a paper towel with the apple cider vinegar.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Sniff the saturated paper towel.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "02:07"
+    }
+  ],
+  "video_length": 171
+}

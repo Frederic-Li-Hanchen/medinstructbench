@@ -1,0 +1,35 @@
+{
+  "sample_id": 1283,
+  "video_id": "Eh7nILYH0ng",
+  "question": "how to make and apply a warm compress",
+  "segment_start": "02:00",
+  "segment_end": "02:44",
+  "steps_list": [
+    {
+      "step_caption": "Mix essential oil into warm water.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Soak a piece of material in the mixture.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Wring out excess water and apply to the affected area.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Wrap the compress with cling film and a towel.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Replace the compress once it cools down.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:44"
+    }
+  ],
+  "video_length": 292
+}

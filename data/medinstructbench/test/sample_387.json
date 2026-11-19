@@ -1,0 +1,22 @@
+{
+  "sample_id": 387,
+  "question": "How to fix your curvature of the spine (scoliosis) using a foam roller?",
+  "video_id": "lWGY0fFxmTY",
+  "segment_start": "00:25",
+  "segment_end": "01:19",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your side on top of the foam roller, placing it at the apex of the scoliosis curve on the convex side, and take long, deep breaths.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Raise your top arm over your head to add more weight onto the foam roller while keeping your body aligned.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:19"
+    }
+  ],
+  "video_length": 228
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 71914,
+  "video_id": "HHfqcB2-67E",
+  "question": "how to check if someone is unconscious?",
+  "segment_start": "00:29",
+  "segment_end": "01:18",
+  "steps_list": [
+    {
+      "step_caption": "Assess the surroundings for danger, then check the victim's responsiveness by shouting at them and pinching their ear.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Open the victim's airway by placing one hand on their forehead to tilt the head back and using the fingertips of the other hand to lift their chin.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Check for breathing for 10 seconds by placing your ear near the victim's mouth to listen and feel for breath while watching their chest for movement.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:18"
+    }
+  ],
+  "video_length": 207
+}

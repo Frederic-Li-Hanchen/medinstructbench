@@ -1,0 +1,40 @@
+{
+  "sample_id": 2607,
+  "video_id": "aaz63UZP7gs",
+  "question": "how to apply a tourniquet?",
+  "segment_start": "00:00",
+  "segment_end": "01:06",
+  "steps_list": [
+    {
+      "step_caption": "Insert the wounded limb through the loop formed by the band and apply the tourniquet proximal to the bleeding site.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Pull the band tight and securely fasten the band back on itself.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Adhere the band around the limb, ensuring you do not adhere the band past the rod clip.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Twist the rod until bright red bleeding has stopped and the distal pulse is eliminated.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Place the rod inside the clip to lock it in place, then check for bleeding and the absence of a distal pulse.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Adhere the band over the rod, inside the clip, and fully around the limb.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:06"
+    }
+  ],
+  "video_length": 507
+}

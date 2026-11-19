@@ -1,0 +1,30 @@
+{
+  "sample_id": 20225,
+  "video_id": "E0lD49Qv0wM",
+  "question": "how to perform chest compressions?",
+  "segment_start": "00:22",
+  "segment_end": "01:14",
+  "steps_list": [
+    {
+      "step_caption": "Interlock the hands",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Find the center point on the chest above the xiphoid process",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Place the center of gravity over the chest",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Push down hard and fast 30 times",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:14"
+    }
+  ],
+  "video_length": 151
+}

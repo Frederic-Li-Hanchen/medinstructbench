@@ -1,0 +1,20 @@
+{
+  "sample_id": 21322,
+  "video_id": "sl3Dc1kERto",
+  "question": "how to assist an elderly person with a shower",
+  "segment_start": "02:38",
+  "segment_end": "02:48",
+  "steps_list": [
+    {
+      "step_caption": "Fill a cup with water.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Stand up.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:48"
+    }
+  ],
+  "video_length": 269
+}

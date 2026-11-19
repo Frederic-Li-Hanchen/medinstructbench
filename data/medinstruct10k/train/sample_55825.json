@@ -1,0 +1,30 @@
+{
+  "sample_id": 55825,
+  "video_id": "vGQAh32rU5c",
+  "question": "how to use an Evacue-Splint as a pediatric immobilizer?",
+  "segment_start": "08:36",
+  "segment_end": "09:08",
+  "steps_list": [
+    {
+      "step_caption": "Use the Evacue-splint in conjunction with a standard backboard.",
+      "step_caption_start": "08:36",
+      "step_caption_end": "08:47"
+    },
+    {
+      "step_caption": "Lay the Evacue-splint on the backboard.",
+      "step_caption_start": "08:47",
+      "step_caption_end": "08:55"
+    },
+    {
+      "step_caption": "Adjust the padding under the torso and head based on the patient's age.",
+      "step_caption_start": "08:55",
+      "step_caption_end": "09:02"
+    },
+    {
+      "step_caption": "Spread out the beads to meet the needs of the pediatric patient.",
+      "step_caption_start": "09:02",
+      "step_caption_end": "09:08"
+    }
+  ],
+  "video_length": 586
+}

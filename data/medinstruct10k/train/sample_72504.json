@@ -1,0 +1,30 @@
+{
+  "sample_id": 72504,
+  "video_id": "P9-tq8tpj_g",
+  "question": "how to clean surgical instruments?",
+  "segment_start": "01:14",
+  "segment_end": "01:56",
+  "steps_list": [
+    {
+      "step_caption": "Cover bloody instruments with a wet towel or spray them with a moisturizer to prevent blood from drying.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Select an enzymatic detergent to help remove biological contamination from the instruments.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Thoroughly wash the instruments manually under running water to remove any remaining debris.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Proceed to the disinfecting stage using an ultrasonic cleaner.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "01:56"
+    }
+  ],
+  "video_length": 196
+}

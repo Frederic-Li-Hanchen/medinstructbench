@@ -1,0 +1,25 @@
+{
+  "sample_id": 16150,
+  "video_id": "784-9G9cdNQ",
+  "question": "how to measure cervical rotation with a goniometer?",
+  "segment_start": "02:31",
+  "segment_end": "03:22",
+  "steps_list": [
+    {
+      "step_caption": "Position the fulcrum of the goniometer over the center of the cranial aspect of the head.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Align the stationary arm parallel to an imaginary line between the acromial processes.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Align the movable arm with the tip of the nose.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:22"
+    }
+  ],
+  "video_length": 366
+}

@@ -1,0 +1,45 @@
+{
+  "sample_id": 6013,
+  "video_id": "58O3HYapirU",
+  "question": "how to remove head lice with a lice removal comb?",
+  "segment_start": "00:05",
+  "segment_end": "01:31",
+  "steps_list": [
+    {
+      "step_caption": "Apply conditioner to the hair.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:10"
+    },
+    {
+      "step_caption": "Comb through the hair with a lice removal comb to graze the scalp.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Wipe the comb on a clean towel to check for lice.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Section the hair with a regular comb.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Spray water and apply conditioner to the newly sectioned hair.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Comb through the sectioned hair with the lice comb.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Wipe the lice comb on the towel again to remove the lice.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:31"
+    }
+  ],
+  "video_length": 118
+}

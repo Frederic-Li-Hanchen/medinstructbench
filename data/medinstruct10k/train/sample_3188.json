@@ -1,0 +1,35 @@
+{
+  "sample_id": 3188,
+  "video_id": "_8NCnMSkCsY",
+  "question": "how to position a patient for a high resolution anoscopy (HRA)?",
+  "segment_start": "01:32",
+  "segment_end": "02:30",
+  "steps_list": [
+    {
+      "step_caption": "Place a pillow between the patient's legs for comfort.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Adjust the pillow under the patient's head.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Move the patient closer to the edge of the bed.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Align the patient's upper body forward.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Raise the bed to a comfortable working height for the procedure.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:30"
+    }
+  ],
+  "video_length": 170
+}

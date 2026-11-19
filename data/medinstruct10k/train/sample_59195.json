@@ -1,0 +1,30 @@
+{
+  "sample_id": 59195,
+  "video_id": "GbzUSFjfWuA",
+  "question": "how to treat avulsions and abrasions?",
+  "segment_start": "00:58",
+  "segment_end": "01:26",
+  "steps_list": [
+    {
+      "step_caption": "Clean the site with mild soap and water.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Blot the site dry.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Apply a sterile pad over the wound.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Apply antibiotic ointment and monitor for infection.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:26"
+    }
+  ],
+  "video_length": 86
+}

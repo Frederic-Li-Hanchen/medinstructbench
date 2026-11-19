@@ -1,0 +1,30 @@
+{
+  "sample_id": 4816,
+  "video_id": "bE6AGGKjTFc",
+  "question": "how to rinse your nose with salt water?",
+  "segment_start": "00:45",
+  "segment_end": "01:46",
+  "steps_list": [
+    {
+      "step_caption": "Make a saline solution with salt and warm filtered water.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Position yourself over a sink and insert the spout into one nostril.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Raise the pot to let the water flow through one nostril and out the other.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Blow your nose gently over the sink to remove any extra water.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:46"
+    }
+  ],
+  "video_length": 132
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 65881,
+  "video_id": "5Rt8ER62wxQ",
+  "question": "how to store insulin?",
+  "segment_start": "00:00",
+  "segment_end": "00:56",
+  "steps_list": [
+    {
+      "step_caption": "Store insulin in the refrigerator.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:08"
+    },
+    {
+      "step_caption": "Store the bottle you are using at room temperature.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:16"
+    },
+    {
+      "step_caption": "Store multiple bottles in the refrigerator.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Follow other tips on insulin storage.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:56"
+    }
+  ],
+  "video_length": 89
+}

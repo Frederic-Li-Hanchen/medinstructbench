@@ -1,0 +1,30 @@
+{
+  "sample_id": 24240,
+  "video_id": "ArmYrjPgMUc",
+  "question": "how to insert a nasogastric tube",
+  "segment_start": "01:58",
+  "segment_end": "02:58",
+  "steps_list": [
+    {
+      "step_caption": "Have the patient blow their nose to clear the nasal passages",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Apply anesthetic or lubricant to the selected nostril using a swab",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Insert the nasogastric tube into the nostril while instructing the patient to swallow water",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Continue advancing the nasogastric tube to the desired depth",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:58"
+    }
+  ],
+  "video_length": 251
+}

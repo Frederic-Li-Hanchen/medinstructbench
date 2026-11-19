@@ -1,0 +1,25 @@
+{
+  "sample_id": 58498,
+  "video_id": "mPBZmbKnfdg",
+  "question": "how to use crutches for partial weight bearing?",
+  "segment_start": "00:01",
+  "segment_end": "00:29",
+  "steps_list": [
+    {
+      "step_caption": "Step both crutches forward a normal distance.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:16"
+    },
+    {
+      "step_caption": "Step your bad leg forward to an imaginary line between the crutches.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Step your good leg forward.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:29"
+    }
+  ],
+  "video_length": 40
+}

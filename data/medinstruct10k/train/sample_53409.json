@@ -1,0 +1,30 @@
+{
+  "sample_id": 53409,
+  "video_id": "BkpDxB3c51E",
+  "question": "how to attach new acrylic to an old acrylic?",
+  "segment_start": "03:44",
+  "segment_end": "05:42",
+  "steps_list": [
+    {
+      "step_caption": "Open up a gap of at least a millimeter to get some acrylic in there.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "04:24"
+    },
+    {
+      "step_caption": "Bevel the edge so that the new acrylic will blend into the old acrylic better.",
+      "step_caption_start": "04:24",
+      "step_caption_end": "05:05"
+    },
+    {
+      "step_caption": "Scuff the glossy part for mechanical retention.",
+      "step_caption_start": "05:05",
+      "step_caption_end": "05:24"
+    },
+    {
+      "step_caption": "Place the retainer on the mold to verify the gap.",
+      "step_caption_start": "05:24",
+      "step_caption_end": "05:42"
+    }
+  ],
+  "video_length": 727
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 36759,
+  "video_id": "USd7OxOPhuI",
+  "question": "how to prepare a coffee solution for a coffee enema?",
+  "segment_start": "02:24",
+  "segment_end": "03:54",
+  "steps_list": [
+    {
+      "step_caption": "Take the cooked coffee to the sink.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Put a tea strainer into a mason jar.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Pour the coffee solution through the filter.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Add filtered water to the mason jar.",
+      "step_caption_start": "03:37",
+      "step_caption_end": "03:54"
+    }
+  ],
+  "video_length": 293
+}

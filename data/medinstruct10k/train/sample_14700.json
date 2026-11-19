@@ -1,0 +1,25 @@
+{
+  "sample_id": 14700,
+  "video_id": "paL7IDBmlGw",
+  "question": "how to clean an extraction port on a needle system?",
+  "segment_start": "03:51",
+  "segment_end": "04:15",
+  "steps_list": [
+    {
+      "step_caption": "Open an alcohol wipe.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "03:57"
+    },
+    {
+      "step_caption": "Clean the extraction port with the wipe.",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:04"
+    },
+    {
+      "step_caption": "Insert the needle into the port.",
+      "step_caption_start": "04:04",
+      "step_caption_end": "04:15"
+    }
+  ],
+  "video_length": 350
+}

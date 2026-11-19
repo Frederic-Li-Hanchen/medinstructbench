@@ -1,0 +1,20 @@
+{
+  "sample_id": 71222,
+  "video_id": "7IKk3JYXBGA",
+  "question": "how to flush the eye?",
+  "segment_start": "01:45",
+  "segment_end": "02:02",
+  "steps_list": [
+    {
+      "step_caption": "Evaluate the eye.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Flush with an isotonic solution.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:02"
+    }
+  ],
+  "video_length": 124
+}

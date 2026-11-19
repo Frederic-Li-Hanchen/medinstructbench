@@ -1,0 +1,20 @@
+{
+  "sample_id": 44196,
+  "video_id": "tUsZ-_Cssdc",
+  "question": "how to tell if a splint is broken?",
+  "segment_start": "09:20",
+  "segment_end": "09:48",
+  "steps_list": [
+    {
+      "step_caption": "Inspect the splint.",
+      "step_caption_start": "09:20",
+      "step_caption_end": "09:33"
+    },
+    {
+      "step_caption": "Check the splint for motion.",
+      "step_caption_start": "09:33",
+      "step_caption_end": "09:48"
+    }
+  ],
+  "video_length": 655
+}

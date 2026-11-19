@@ -1,0 +1,30 @@
+{
+  "sample_id": 21989,
+  "video_id": "yuu9PJ3sJAA",
+  "question": "how to prepare a syringe for injection and recap the needle safely",
+  "segment_start": "03:56",
+  "segment_end": "04:29",
+  "steps_list": [
+    {
+      "step_caption": "Pull the plunger down to draw medication from the vial.",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:02"
+    },
+    {
+      "step_caption": "Flick the syringe to remove any air bubbles.",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:09"
+    },
+    {
+      "step_caption": "Push the plunger straight up to the appropriate line to expel air.",
+      "step_caption_start": "04:09",
+      "step_caption_end": "04:16"
+    },
+    {
+      "step_caption": "Use the scoop method to recap the needle safely.",
+      "step_caption_start": "04:16",
+      "step_caption_end": "04:29"
+    }
+  ],
+  "video_length": 498
+}

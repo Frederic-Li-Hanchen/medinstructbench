@@ -1,0 +1,35 @@
+{
+  "sample_id": 56337,
+  "video_id": "F49-ESmbCuY",
+  "question": "how to examine the hands and arms for clinical signs during a physical exam",
+  "segment_start": "00:31",
+  "segment_end": "01:44",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient and wash your hands.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Perform a general inspection of the patient from the end of the bed.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Examine the palmer and dorsal aspects of the patient's hands.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Check the patient's fingernails for clubbing.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Assess the patient for a flapping tremor and check his radial pulse.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 584
+}

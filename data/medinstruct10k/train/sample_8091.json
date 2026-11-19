@@ -1,0 +1,45 @@
+{
+  "sample_id": 8091,
+  "video_id": "WWmaWRW34nQ",
+  "question": "how to get up using the crutches?",
+  "segment_start": "01:12",
+  "segment_end": "03:51",
+  "steps_list": [
+    {
+      "step_caption": "Hold both crutches together with one hand and grasp the chair's armrest.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Scoot to the edge of the chair, lean forward, and push up to stand.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Separate the crutches and position them under your arms to balance.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Turn a chair without armrests to use its backrest for support.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Hold the crutches together and push up from the backrest to stand.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Hold the crutches together and use the backrest to safely sit down.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:26"
+    },
+    {
+      "step_caption": "As an alternative, push down on a crutch in each hand to stand up.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:51"
+    }
+  ],
+  "video_length": 276
+}

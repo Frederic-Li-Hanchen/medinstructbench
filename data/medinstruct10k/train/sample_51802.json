@@ -1,0 +1,25 @@
+{
+  "sample_id": 51802,
+  "video_id": "Nk5azpof60Q",
+  "question": "how to feed a resident in a healthcare setting",
+  "segment_start": "14:21",
+  "segment_end": "14:44",
+  "steps_list": [
+    {
+      "step_caption": "Wipe the resident's mouth.",
+      "step_caption_start": "14:21",
+      "step_caption_end": "14:26"
+    },
+    {
+      "step_caption": "Ask the resident if they want more food.",
+      "step_caption_start": "14:26",
+      "step_caption_end": "14:30"
+    },
+    {
+      "step_caption": "Feed the resident.",
+      "step_caption_start": "14:30",
+      "step_caption_end": "14:44"
+    }
+  ],
+  "video_length": 1516
+}

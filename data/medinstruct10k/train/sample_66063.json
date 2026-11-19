@@ -1,0 +1,30 @@
+{
+  "sample_id": 66063,
+  "video_id": "srLSJb3KCbo",
+  "question": "how to treat a pinched nerve in the leg with a pull apart technique?",
+  "segment_start": "00:40",
+  "segment_end": "03:40",
+  "steps_list": [
+    {
+      "step_caption": "Mark the leg to indicate the direction of pulling the skin.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Tear the paper backing of the tape in the center.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Apply the tape to the leg by pulling the skin apart.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Review the applied tape and conclude the treatment.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:40"
+    }
+  ],
+  "video_length": 220
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 8626,
+  "video_id": "TjDkV0wHZX0",
+  "question": "how to clean contact lenses after removal?",
+  "segment_start": "01:00",
+  "segment_end": "01:27",
+  "steps_list": [
+    {
+      "step_caption": "Place the contact lens in the palm of your hand.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Add a couple of drops of solution onto the lens.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Rub the lens with a flat finger for five to ten seconds.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:27"
+    }
+  ],
+  "video_length": 201
+}

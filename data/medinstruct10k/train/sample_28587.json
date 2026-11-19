@@ -1,0 +1,25 @@
+{
+  "sample_id": 28587,
+  "video_id": "SbrwMm6UF0E",
+  "question": "how to ask for a patient's name during a medical intake",
+  "segment_start": "00:33",
+  "segment_end": "00:39",
+  "steps_list": [
+    {
+      "step_caption": "Ask the patient to state their full name.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Listen to the patient provide their full name.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Document the provided name.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:39"
+    }
+  ],
+  "video_length": 493
+}

@@ -1,0 +1,32 @@
+{
+  "sample_id": 1585,
+  "question": "How to treat burns at home?",
+  "video_id": "XGnLkUty69g",
+  "segment_start": "00:32",
+  "segment_end": "01:16",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Hold the burnt area under cool running water for 10 to 15 minutes or until the pain eases.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Remove rings or tight jewellery from the affected area before swelling starts.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Apply a thin layer of aloe vera lotion on the burnt area and keep it clean and dry.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Clean and dress any open wound as you would a small cut, without applying butter or ice.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:16"
+    }
+  ],
+  "video_length": 90
+}

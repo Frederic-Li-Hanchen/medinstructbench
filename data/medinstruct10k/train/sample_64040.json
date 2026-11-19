@@ -1,0 +1,35 @@
+{
+  "sample_id": 64040,
+  "video_id": "vllaT2_LDdk",
+  "question": "how to measure blood pressure using a sphygmomanometer?",
+  "segment_start": "01:30",
+  "segment_end": "02:53",
+  "steps_list": [
+    {
+      "step_caption": "Place the blood pressure cuff on the arm.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Put on the stethoscope and place the diaphragm on the brachial artery.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Make sure you have a clear view of the sphygmomanometer gauge.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Pump up the sphygmomanometer to about 160.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Slowly release the pressure to listen for the heartbeat.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:53"
+    }
+  ],
+  "video_length": 267
+}

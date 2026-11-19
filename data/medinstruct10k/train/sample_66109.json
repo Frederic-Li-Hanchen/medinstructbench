@@ -1,0 +1,30 @@
+{
+  "sample_id": 66109,
+  "video_id": "1tYIpX7say0",
+  "question": "how to prepare for a 24-hour urine collection?",
+  "segment_start": "14:48",
+  "segment_end": "15:48",
+  "steps_list": [
+    {
+      "step_caption": "Place the container in a pan of ice or a designated refrigerator.",
+      "step_caption_start": "14:48",
+      "step_caption_end": "15:04"
+    },
+    {
+      "step_caption": "Clean your equipment, remove your gloves, and wash your hands.",
+      "step_caption_start": "15:04",
+      "step_caption_end": "15:08"
+    },
+    {
+      "step_caption": "Place a sign indicating the 24-hour urine collection and remind the patient to save all urine.",
+      "step_caption_start": "15:08",
+      "step_caption_end": "15:24"
+    },
+    {
+      "step_caption": "Complete the routine urine collection steps.",
+      "step_caption_start": "15:24",
+      "step_caption_end": "15:48"
+    }
+  ],
+  "video_length": 1543
+}

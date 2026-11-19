@@ -1,0 +1,25 @@
+{
+  "sample_id": 11325,
+  "video_id": "5NJ6CsDwZ2U",
+  "question": "how to prepare and cut KT tape for application",
+  "segment_start": "00:31",
+  "segment_end": "00:56",
+  "steps_list": [
+    {
+      "step_caption": "Cross the leg to prepare for application.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Fold a piece of tape in half.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Cut rounded corners on the folded end to create two smaller pieces.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:56"
+    }
+  ],
+  "video_length": 256
+}

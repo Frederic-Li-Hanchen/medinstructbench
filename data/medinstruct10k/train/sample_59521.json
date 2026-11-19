@@ -1,0 +1,25 @@
+{
+  "sample_id": 59521,
+  "video_id": "kgJJzSXHVDI",
+  "question": "how to walk with a hands-free crutch",
+  "segment_start": "02:50",
+  "segment_end": "03:25",
+  "steps_list": [
+    {
+      "step_caption": "Stand straight with your feet shoulder-width apart",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:03"
+    },
+    {
+      "step_caption": "Push the handle to tilt the crutch forward and step with your good leg",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:16"
+    },
+    {
+      "step_caption": "Continue walking with small steps",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:25"
+    }
+  ],
+  "video_length": 345
+}

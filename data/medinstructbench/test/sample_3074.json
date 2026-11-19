@@ -1,0 +1,22 @@
+{
+  "sample_id": 3074,
+  "question": "How to strengthen the rotator cuff with a standing cable internal rotation exercise?",
+  "video_id": "s4wUKmr2xtA",
+  "segment_start": "11:21",
+  "segment_end": "12:48",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Hold the cable handle in your left hand with the left elbow bent to 90 degrees and tucked against your side.",
+      "step_caption_start": "11:21",
+      "step_caption_end": "12:14"
+    },
+    {
+      "step_caption": "Rotate the forearm inward across the body from hand high on the outside to low on the inside, then return, keeping the chest high and shoulders back.",
+      "step_caption_start": "12:14",
+      "step_caption_end": "12:48"
+    }
+  ],
+  "video_length": 826
+}

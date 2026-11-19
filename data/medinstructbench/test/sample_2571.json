@@ -1,0 +1,32 @@
+{
+  "sample_id": 2571,
+  "question": "How to warm up the neck muscles?",
+  "video_id": "u3Ocw5UIpYs",
+  "segment_start": "00:18",
+  "segment_end": "03:32",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Rotate your head side to side with your chin kept up in neutral, about five times each way.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Side bend your neck by bringing your ear down toward your shoulder, alternating sides about five times.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Move your head up and down, looking up and then bringing your chin toward your chest, about five times.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Perform chin tucks by drawing your chin straight back from a finger placed on it, holding about 3 to 5 seconds each.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "03:32"
+    }
+  ],
+  "video_length": 782
+}

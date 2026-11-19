@@ -1,0 +1,57 @@
+{
+  "sample_id": 1517,
+  "question": "How should you stretch the Ulnar nerve to fix the arm pain?",
+  "video_id": "yBxMyhPYNzo",
+  "segment_start": "05:33",
+  "segment_end": "07:05",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Make an OK sign by placing the index finger on top of the thumb.",
+      "step_caption_start": "05:33",
+      "step_caption_end": "06:06"
+    },
+    {
+      "step_caption": "Raise the arm out to the side.",
+      "step_caption_start": "06:06",
+      "step_caption_end": "06:10"
+    },
+    {
+      "step_caption": "Move the elbow back.",
+      "step_caption_start": "06:10",
+      "step_caption_end": "06:11"
+    },
+    {
+      "step_caption": "Turn the hand around so the fingers point toward the floor.",
+      "step_caption_start": "06:11",
+      "step_caption_end": "06:16"
+    },
+    {
+      "step_caption": "Place the little finger just behind the ear.",
+      "step_caption_start": "06:16",
+      "step_caption_end": "06:25"
+    },
+    {
+      "step_caption": "Push the elbow back slightly to feel the stretch.",
+      "step_caption_start": "06:25",
+      "step_caption_end": "06:30"
+    },
+    {
+      "step_caption": "Tilt the head toward the opposite shoulder, bringing the left ear to the left shoulder, to deepen the ulnar nerve stretch.",
+      "step_caption_start": "06:30",
+      "step_caption_end": "06:40"
+    },
+    {
+      "step_caption": "Floss the ulnar nerve by moving the head back and forth.",
+      "step_caption_start": "06:40",
+      "step_caption_end": "06:47"
+    },
+    {
+      "step_caption": "Keep the head tilted and push the elbow backward and forward to floss the nerve, repeating about 10 times daily.",
+      "step_caption_start": "06:47",
+      "step_caption_end": "07:05"
+    }
+  ],
+  "video_length": 574
+}

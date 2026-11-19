@@ -1,0 +1,62 @@
+{
+  "sample_id": 1805,
+  "question": "How to stretch the lower back for pain relief while on the floor?",
+  "video_id": "VhLEmrt1tjA",
+  "segment_start": "08:02",
+  "segment_end": "09:48",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit on the floor in a figure-four position, with one knee bent, the other leg as flat as possible, and the foot firmly against the straight leg.",
+      "step_caption_start": "08:02",
+      "step_caption_end": "08:29"
+    },
+    {
+      "step_caption": "Place the hand opposite the bent knee on top of that knee.",
+      "step_caption_start": "08:29",
+      "step_caption_end": "08:35"
+    },
+    {
+      "step_caption": "Rest the other hand on the floor behind you for support.",
+      "step_caption_start": "08:35",
+      "step_caption_end": "08:38"
+    },
+    {
+      "step_caption": "Sit upright in good posture, keeping the knee flat.",
+      "step_caption_start": "08:38",
+      "step_caption_end": "08:41"
+    },
+    {
+      "step_caption": "Rotate your trunk toward the opposite side, toward the supporting hand, and hold for 10\u201315 seconds, repeating up to five times.",
+      "step_caption_start": "08:41",
+      "step_caption_end": "09:14"
+    },
+    {
+      "step_caption": "Lift the supporting hand off the floor and raise that arm overhead.",
+      "step_caption_start": "09:14",
+      "step_caption_end": "09:17"
+    },
+    {
+      "step_caption": "Side-bend toward the opposite direction to stretch the quadratus lumborum, holding for 10\u201315 seconds.",
+      "step_caption_start": "09:17",
+      "step_caption_end": "09:32"
+    },
+    {
+      "step_caption": "Relax, then rotate a little further.",
+      "step_caption_start": "09:32",
+      "step_caption_end": "09:35"
+    },
+    {
+      "step_caption": "Side-bend toward the opposite direction again, holding 10\u201315 seconds for four to five repetitions.",
+      "step_caption_start": "09:35",
+      "step_caption_end": "09:44"
+    },
+    {
+      "step_caption": "Switch legs and repeat the stretch on the other side.",
+      "step_caption_start": "09:44",
+      "step_caption_end": "09:48"
+    }
+  ],
+  "video_length": 724
+}

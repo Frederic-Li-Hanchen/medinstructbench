@@ -1,0 +1,30 @@
+{
+  "sample_id": 3443,
+  "video_id": "tH1CBkjgKdM",
+  "question": "how to use a hanky and cayenne pepper for pain relief?",
+  "segment_start": "00:19",
+  "segment_end": "02:38",
+  "steps_list": [
+    {
+      "step_caption": "Gather the necessary materials",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Wet the hanky under the tap and wring it out",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Lay the hanky flat and fold it in half",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Sprinkle cayenne pepper over the folded hanky",
+      "step_caption_start": "01:38",
+      "step_caption_end": "02:38"
+    }
+  ],
+  "video_length": 360
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 13468,
+  "video_id": "ulFQId2Ip80",
+  "question": "how to clean your retainer with a denture cleaner?",
+  "segment_start": "01:43",
+  "segment_end": "03:34",
+  "steps_list": [
+    {
+      "step_caption": "Use a Q-tip to scrub inside the retainer.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Put a denture tablet in warm water in the retainer case.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Soak the retainer in the solution for 20 minutes.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Rinse the retainer under warm water.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Dip a toothbrush in the solution and brush the retainer.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Rinse the retainer again.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:34"
+    }
+  ],
+  "video_length": 239
+}

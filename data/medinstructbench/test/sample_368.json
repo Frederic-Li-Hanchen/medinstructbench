@@ -1,0 +1,37 @@
+{
+  "sample_id": 368,
+  "question": "How to perform heel toe raises for peripheral neuropathy in the legs?",
+  "video_id": "loUuq7rPTH0",
+  "segment_start": "04:54",
+  "segment_end": "05:54",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand beside a sturdy chair or countertop and hold on to it for balance.",
+      "step_caption_start": "04:54",
+      "step_caption_end": "05:13"
+    },
+    {
+      "step_caption": "Rise slowly onto your toes, then lower your heels back down with control.",
+      "step_caption_start": "05:13",
+      "step_caption_end": "05:24"
+    },
+    {
+      "step_caption": "Pull your toes up after lowering your heels, starting with about 10 repetitions and progressing to 15 to 20.",
+      "step_caption_start": "05:24",
+      "step_caption_end": "05:40"
+    },
+    {
+      "step_caption": "Progress to a single-leg heel raise, rising slowly and lowering with control on one foot.",
+      "step_caption_start": "05:40",
+      "step_caption_end": "05:48"
+    },
+    {
+      "step_caption": "Pull the toes up on the standing foot after lowering, alternating heel and toe raises back and forth.",
+      "step_caption_start": "05:48",
+      "step_caption_end": "05:54"
+    }
+  ],
+  "video_length": 423
+}

@@ -1,0 +1,50 @@
+{
+  "sample_id": 58325,
+  "video_id": "F-pNugnGzmY",
+  "question": "how to insert an angio cath?",
+  "segment_start": "04:08",
+  "segment_end": "07:17",
+  "steps_list": [
+    {
+      "step_caption": "Apply the tourniquet above the desired site.",
+      "step_caption_start": "04:08",
+      "step_caption_end": "04:50"
+    },
+    {
+      "step_caption": "Put on non-sterile gloves.",
+      "step_caption_start": "04:50",
+      "step_caption_end": "04:57"
+    },
+    {
+      "step_caption": "Activate cleaning solution and cleanse the site.",
+      "step_caption_start": "04:57",
+      "step_caption_end": "05:27"
+    },
+    {
+      "step_caption": "Insert the needle into the skin at a 10-15 degree angle.",
+      "step_caption_start": "05:27",
+      "step_caption_end": "05:46"
+    },
+    {
+      "step_caption": "Separate the angiocath and the needle, apply pressure, and release the tourniquet.",
+      "step_caption_start": "05:46",
+      "step_caption_end": "05:58"
+    },
+    {
+      "step_caption": "Apply the saline lock and flush with saline.",
+      "step_caption_start": "05:58",
+      "step_caption_end": "06:21"
+    },
+    {
+      "step_caption": "Secure the angiocath with a transparent dressing.",
+      "step_caption_start": "06:21",
+      "step_caption_end": "06:38"
+    },
+    {
+      "step_caption": "Fill out the date and time sticker and affix it to the dressing.",
+      "step_caption_start": "06:38",
+      "step_caption_end": "07:17"
+    }
+  ],
+  "video_length": 463
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 7692,
+  "video_id": "cD7QlyQ_jTs",
+  "question": "how to use cell ox in severed femoral artery wounds",
+  "segment_start": "00:10",
+  "segment_end": "00:52",
+  "steps_list": [
+    {
+      "step_caption": "Let the wound bleed to drop blood pressure.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Mop away the pooled blood.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Pour the contents of the Celox packet directly into the wound.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Apply compression for five minutes.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:52"
+    }
+  ],
+  "video_length": 173
+}

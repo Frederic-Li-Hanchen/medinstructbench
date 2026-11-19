@@ -1,0 +1,25 @@
+{
+  "sample_id": 1208,
+  "video_id": "GCBTqFG2_LA",
+  "question": "how to apply cold packs on the skin?",
+  "segment_start": "00:09",
+  "segment_end": "00:29",
+  "steps_list": [
+    {
+      "step_caption": "Pick up the cold pack.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:17"
+    },
+    {
+      "step_caption": "Snap the cold pack to break it.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Apply the cold pack on the desired area.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:29"
+    }
+  ],
+  "video_length": 335
+}

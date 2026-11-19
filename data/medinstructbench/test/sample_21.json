@@ -1,0 +1,37 @@
+{
+  "sample_id": 21,
+  "question": "How to fix a crooked lower back with a wall?",
+  "video_id": "EKQCj8LeO_I",
+  "segment_start": "05:28",
+  "segment_end": "06:36",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand with your feet together about 12 inches away from a door or wall.",
+      "step_caption_start": "05:28",
+      "step_caption_end": "05:42"
+    },
+    {
+      "step_caption": "Turn so your non-painful (good) side faces the door.",
+      "step_caption_start": "05:42",
+      "step_caption_end": "05:48"
+    },
+    {
+      "step_caption": "Lean the good-side shoulder and arm flush against the door so your upper body is at an angle.",
+      "step_caption_start": "05:48",
+      "step_caption_end": "06:00"
+    },
+    {
+      "step_caption": "Place the opposite hand on your hip.",
+      "step_caption_start": "06:00",
+      "step_caption_end": "06:04"
+    },
+    {
+      "step_caption": "Slowly push your hips toward the door until you feel a stretch, hold 15 to 30 seconds, relax, and repeat 3 to 5 times.",
+      "step_caption_start": "06:04",
+      "step_caption_end": "06:36"
+    }
+  ],
+  "video_length": 408
+}

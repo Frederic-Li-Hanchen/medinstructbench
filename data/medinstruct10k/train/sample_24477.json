@@ -1,0 +1,30 @@
+{
+  "sample_id": 24477,
+  "video_id": "ZOwAHjzH4_Y",
+  "question": "how to place a sterile drape on a patient?",
+  "segment_start": "05:33",
+  "segment_end": "06:23",
+  "steps_list": [
+    {
+      "step_caption": "Discard the wipes.",
+      "step_caption_start": "05:33",
+      "step_caption_end": "05:44"
+    },
+    {
+      "step_caption": "Pick up the first drape and open it.",
+      "step_caption_start": "05:44",
+      "step_caption_end": "06:03"
+    },
+    {
+      "step_caption": "Place the drape on the patient's thigh area.",
+      "step_caption_start": "06:03",
+      "step_caption_end": "06:13"
+    },
+    {
+      "step_caption": "Go back to the tray and open the last flap to create a sterile field.",
+      "step_caption_start": "06:13",
+      "step_caption_end": "06:23"
+    }
+  ],
+  "video_length": 1190
+}

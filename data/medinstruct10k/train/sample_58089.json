@@ -1,0 +1,30 @@
+{
+  "sample_id": 58089,
+  "video_id": "LK_B7d46STo",
+  "question": "how to treat a grinding jaw with a multi fluted finishing bur?",
+  "segment_start": "00:48",
+  "segment_end": "04:04",
+  "steps_list": [
+    {
+      "step_caption": "Eliminate the forces when the patient grinds from side to side.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Check the patient's teeth.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Observe the movement of the teeth when grinding from side to side.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Eliminate any major forces on that tooth.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "04:04"
+    }
+  ],
+  "video_length": 242
+}

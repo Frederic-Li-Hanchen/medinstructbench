@@ -1,0 +1,25 @@
+{
+  "sample_id": 70615,
+  "video_id": "HGZSCe98CWU",
+  "question": "how to use a metered-dose inhaler with a spacer and a breath-actuated nebulizer?",
+  "segment_start": "02:49",
+  "segment_end": "03:46",
+  "steps_list": [
+    {
+      "step_caption": "Avoid the risk of infection entirely by using an MDI with a spacer.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Use a breath-actuated nebulizer that provides output when the patient inspires.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:38"
+    },
+    {
+      "step_caption": "Clean the nebulizer by taking apart the tubing, mask, and chamber.",
+      "step_caption_start": "03:38",
+      "step_caption_end": "03:46"
+    }
+  ],
+  "video_length": 292
+}

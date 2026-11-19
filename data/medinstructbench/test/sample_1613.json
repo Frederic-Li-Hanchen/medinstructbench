@@ -1,0 +1,32 @@
+{
+  "sample_id": 1613,
+  "question": "How to massage and move the neck to treat muscle knots?",
+  "video_id": "jVnpRX2Rywo",
+  "segment_start": "02:23",
+  "segment_end": "03:48",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place two fingers directly over the neck muscle knot and self-massage it for about 10 to 15 seconds.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "While pressing on the knot, slowly turn your head to look toward the opposite shoulder and hold for 10 to 15 seconds.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Keeping pressure on the knot, look down toward the floor and hold for 10 to 15 seconds.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Relax briefly, then repeat the three-part process three to five times.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:48"
+    }
+  ],
+  "video_length": 565
+}

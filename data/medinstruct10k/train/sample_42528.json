@@ -1,0 +1,15 @@
+{
+  "sample_id": 42528,
+  "video_id": "cvBYWa3nsd4",
+  "question": "how to perform a colonoscopy to detect colon cancer?",
+  "segment_start": "01:26",
+  "segment_end": "01:34",
+  "steps_list": [
+    {
+      "step_caption": "Place a flexible tube with a light and camera through the rectum into the colon.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:34"
+    }
+  ],
+  "video_length": 166
+}

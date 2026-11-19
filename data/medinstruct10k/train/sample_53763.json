@@ -1,0 +1,25 @@
+{
+  "sample_id": 53763,
+  "video_id": "L5K4RfsVNKs",
+  "question": "how to perform trach tube resuscitation?",
+  "segment_start": "01:26",
+  "segment_end": "02:23",
+  "steps_list": [
+    {
+      "step_caption": "Give breaths to the trach using the resuscitation bag.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Give 2 breaths to the trach and follow troubleshooting steps if the chest does not rise.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:23"
+    }
+  ],
+  "video_length": 150
+}

@@ -1,0 +1,50 @@
+{
+  "sample_id": 65738,
+  "video_id": "N_b9CKZE2Yo",
+  "question": "how to administer medications via a nasogastric (NG) tube?",
+  "segment_start": "03:42",
+  "segment_end": "06:31",
+  "steps_list": [
+    {
+      "step_caption": "Confirm the placement of the nasogastric tube.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "04:28"
+    },
+    {
+      "step_caption": "Connect the syringe to the tubing and clamp the NG tube.",
+      "step_caption_start": "04:28",
+      "step_caption_end": "04:44"
+    },
+    {
+      "step_caption": "Remove the plunger from the 60 mL syringe and pour 60 mL of water into the syringe.",
+      "step_caption_start": "04:44",
+      "step_caption_end": "05:01"
+    },
+    {
+      "step_caption": "Unclamp the tube and allow the water to enter the stomach via gravity infusion.",
+      "step_caption_start": "05:01",
+      "step_caption_end": "05:16"
+    },
+    {
+      "step_caption": "Administer the first dose of medication by pouring it into the syringe.",
+      "step_caption_start": "05:16",
+      "step_caption_end": "05:32"
+    },
+    {
+      "step_caption": "Follow the medication with a 5 to 15 mL water flush.",
+      "step_caption_start": "05:32",
+      "step_caption_end": "05:49"
+    },
+    {
+      "step_caption": "Continue administering medications one at a time, flushing between each dose.",
+      "step_caption_start": "05:49",
+      "step_caption_end": "06:08"
+    },
+    {
+      "step_caption": "Follow the last dose of medication with a 60 mL water flush and reclamp the tube.",
+      "step_caption_start": "06:08",
+      "step_caption_end": "06:31"
+    }
+  ],
+  "video_length": 454
+}

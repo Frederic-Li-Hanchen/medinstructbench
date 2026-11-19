@@ -1,0 +1,47 @@
+{
+  "sample_id": 1005,
+  "question": "How to self-massage the foot with a tennis ball for pain relief?",
+  "video_id": "JVeNUGCXDV0",
+  "segment_start": "04:36",
+  "segment_end": "05:59",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get a tennis ball (or a water bottle or rolled-up towel) for the exercise.",
+      "step_caption_start": "04:36",
+      "step_caption_end": "04:50"
+    },
+    {
+      "step_caption": "Stand next to a door frame.",
+      "step_caption_start": "04:50",
+      "step_caption_end": "04:54"
+    },
+    {
+      "step_caption": "Place the tennis ball under a tender, achy spot on the sole of the foot.",
+      "step_caption_start": "04:54",
+      "step_caption_end": "05:01"
+    },
+    {
+      "step_caption": "Press down into the tennis ball with your body weight until you feel comfortable pressure.",
+      "step_caption_start": "05:01",
+      "step_caption_end": "05:08"
+    },
+    {
+      "step_caption": "Place your big toe against the door frame.",
+      "step_caption_start": "05:08",
+      "step_caption_end": "05:12"
+    },
+    {
+      "step_caption": "Lean your knee forward into the door frame while pressing into the ball, hold 20 seconds, and repeat up to five times.",
+      "step_caption_start": "05:12",
+      "step_caption_end": "05:46"
+    },
+    {
+      "step_caption": "Move the tennis ball to different spots to cover the whole sole of the foot.",
+      "step_caption_start": "05:46",
+      "step_caption_end": "05:59"
+    }
+  ],
+  "video_length": 789
+}

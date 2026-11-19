@@ -1,0 +1,20 @@
+{
+  "sample_id": 9297,
+  "video_id": "mA5WoGtPEVs",
+  "question": "how to apply a bandage on the injured side?",
+  "segment_start": "03:05",
+  "segment_end": "03:30",
+  "steps_list": [
+    {
+      "step_caption": "Put the tan bandage on the point of the injury.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:12"
+    },
+    {
+      "step_caption": "Put the white bandage on the opposite side or at a 90 degree angle.",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:30"
+    }
+  ],
+  "video_length": 244
+}

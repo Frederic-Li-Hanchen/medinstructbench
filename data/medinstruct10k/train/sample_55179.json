@@ -1,0 +1,25 @@
+{
+  "sample_id": 55179,
+  "video_id": "9L7eMYz4FGw",
+  "question": "how to collect a urine sample from a drainage bag?",
+  "segment_start": "00:43",
+  "segment_end": "01:38",
+  "steps_list": [
+    {
+      "step_caption": "Pour the urine sample into the collection cup.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Pour the remaining fluid into the toilet.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Dispose of the catheter bag and gloves.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:38"
+    }
+  ],
+  "video_length": 98
+}

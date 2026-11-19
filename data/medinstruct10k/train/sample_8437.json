@@ -1,0 +1,30 @@
+{
+  "sample_id": 8437,
+  "video_id": "yvgbxMydcPA",
+  "question": "how to prepare and check contact lenses for insertion",
+  "segment_start": "00:45",
+  "segment_end": "01:37",
+  "steps_list": [
+    {
+      "step_caption": "Wash hands and find a well-lit flat surface with a mirror.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Remove the lens from its packaging or case.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Make sure the lens is not inside out.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Place the lens on your index finger.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:37"
+    }
+  ],
+  "video_length": 484
+}

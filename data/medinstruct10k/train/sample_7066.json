@@ -1,0 +1,35 @@
+{
+  "sample_id": 7066,
+  "video_id": "IVBZVQGD9GE",
+  "question": "how to check the nozzle inside the chamber if it is clogged?",
+  "segment_start": "05:59",
+  "segment_end": "06:28",
+  "steps_list": [
+    {
+      "step_caption": "Check that the nozzle cap inside the chamber is in good condition.",
+      "step_caption_start": "05:59",
+      "step_caption_end": "06:03"
+    },
+    {
+      "step_caption": "Inspect the nozzle inside the chamber to ensure it is not clogged.",
+      "step_caption_start": "06:03",
+      "step_caption_end": "06:06"
+    },
+    {
+      "step_caption": "Observe the mist output to determine if the nozzle is clogged.",
+      "step_caption_start": "06:06",
+      "step_caption_end": "06:15"
+    },
+    {
+      "step_caption": "Replace the nebulizer kit if clogging occurs in the chamber.",
+      "step_caption_start": "06:15",
+      "step_caption_end": "06:21"
+    },
+    {
+      "step_caption": "Keep the air openings unblocked to prevent the nebulizer from overheating.",
+      "step_caption_start": "06:21",
+      "step_caption_end": "06:28"
+    }
+  ],
+  "video_length": 400
+}

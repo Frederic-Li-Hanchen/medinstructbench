@@ -1,0 +1,62 @@
+{
+  "sample_id": 963,
+  "question": "How to do massage your head with fingertips to relieve headaches? ",
+  "video_id": "2J8Ue5i5wDI",
+  "segment_start": "00:14",
+  "segment_end": "01:51",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Massage your forehead with your fingertips in small circles, working out to the edges.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Massage up over your scalp with your fingertips to the base of your skull.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Massage around the sides of your head toward your temples.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Rest your head on your thumbs placed at the inner corners of your eyes where they meet your nose.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Move your thumbs in small circles and slowly work them outward along the brow, focusing on sensitive spots.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Pinch your eyebrows between thumbs and index fingers and pull along them.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Massage your temples with your fingertips in circles.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Massage down past your ears and back and forth along your jawline.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Massage around your nose and cheeks with your fingertips in small circles.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Place your thumbs on your jaw and look upward to stretch.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:51"
+    }
+  ],
+  "video_length": 119
+}

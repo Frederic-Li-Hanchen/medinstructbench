@@ -1,0 +1,30 @@
+{
+  "sample_id": 48327,
+  "video_id": "92Co-O6Wnr0",
+  "question": "how to prepare crushed medication for administration via a feeding tube",
+  "segment_start": "06:56",
+  "segment_end": "07:31",
+  "steps_list": [
+    {
+      "step_caption": "Transfer the crushed medication into a cup.",
+      "step_caption_start": "06:56",
+      "step_caption_end": "07:05"
+    },
+    {
+      "step_caption": "Pour water into the cup to dissolve the crushed medication.",
+      "step_caption_start": "07:05",
+      "step_caption_end": "07:16"
+    },
+    {
+      "step_caption": "Pause the enteral feeding pump.",
+      "step_caption_start": "07:16",
+      "step_caption_end": "07:23"
+    },
+    {
+      "step_caption": "Disconnect the feeding tube.",
+      "step_caption_start": "07:23",
+      "step_caption_end": "07:31"
+    }
+  ],
+  "video_length": 607
+}

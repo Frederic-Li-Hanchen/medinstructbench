@@ -1,0 +1,30 @@
+{
+  "sample_id": 14368,
+  "video_id": "l7GCh64pE8I",
+  "question": "how to apply a retractor on the lips?",
+  "segment_start": "00:44",
+  "segment_end": "01:20",
+  "steps_list": [
+    {
+      "step_caption": "Place a dental bib on the patient",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Moisturize the patient's lips with a swab",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Place protective eyewear on the patient",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Insert a lip retractor into the patient's mouth",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:20"
+    }
+  ],
+  "video_length": 491
+}

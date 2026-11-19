@@ -1,0 +1,47 @@
+{
+  "sample_id": 2426,
+  "question": "How to self-massage and bend the neck to treat neck muscle spasms?",
+  "video_id": "ZFxeWUdq4ug",
+  "segment_start": "04:19",
+  "segment_end": "05:13",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place a couple of fingers on the trapezius muscle spasm and massage it lightly for about five seconds.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:29"
+    },
+    {
+      "step_caption": "Bend the neck laterally, bringing the ear toward the same-side shoulder, while massaging the muscle for about ten seconds.",
+      "step_caption_start": "04:29",
+      "step_caption_end": "04:41"
+    },
+    {
+      "step_caption": "Bend the neck toward the opposite shoulder while maintaining pressure on the muscle for 15 to 30 seconds.",
+      "step_caption_start": "04:41",
+      "step_caption_end": "05:00"
+    },
+    {
+      "step_caption": "Release the pressure and return the head to neutral.",
+      "step_caption_start": "05:00",
+      "step_caption_end": "05:02"
+    },
+    {
+      "step_caption": "Place the fingers on the muscle again and massage it.",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:04"
+    },
+    {
+      "step_caption": "Bend the neck toward the same-side shoulder while massaging the muscle.",
+      "step_caption_start": "05:04",
+      "step_caption_end": "05:07"
+    },
+    {
+      "step_caption": "Bend the neck toward the opposite shoulder while keeping pressure, repeating until the muscle knots release.",
+      "step_caption_start": "05:07",
+      "step_caption_end": "05:13"
+    }
+  ],
+  "video_length": 344
+}

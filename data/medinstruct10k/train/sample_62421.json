@@ -1,0 +1,25 @@
+{
+  "sample_id": 62421,
+  "video_id": "uWWP0MCpH9w",
+  "question": "how to apply a resuscitation mask to a patient's face?",
+  "segment_start": "03:14",
+  "segment_end": "03:22",
+  "steps_list": [
+    {
+      "step_caption": "Attach the one-way valve to the resuscitation mask.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Position the mask over the patient's face.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Secure the mask using a C-E grip and tilt the patient's head back.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:22"
+    }
+  ],
+  "video_length": 420
+}

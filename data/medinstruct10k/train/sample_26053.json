@@ -1,0 +1,40 @@
+{
+  "sample_id": 26053,
+  "video_id": "lQp-nDbE864",
+  "question": "how to assemble the crutches?",
+  "segment_start": "00:04",
+  "segment_end": "01:15",
+  "steps_list": [
+    {
+      "step_caption": "Remove the crutch components from the packaging.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:17"
+    },
+    {
+      "step_caption": "Tighten the screws on the front of the handle.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Compress the silver tabs and slide the middle post into the upper post.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Attach the lower post to the middle post to set the initial crutch height.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Check the fit of the assembled crutch to ensure it is at the appropriate height.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Adjust the handle to the proper height.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:15"
+    }
+  ],
+  "video_length": 93
+}

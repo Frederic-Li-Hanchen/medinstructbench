@@ -1,0 +1,35 @@
+{
+  "sample_id": 7174,
+  "video_id": "YbCZ-9unDQg",
+  "question": "how to use a nebulizer?",
+  "segment_start": "09:27",
+  "segment_end": "10:31",
+  "steps_list": [
+    {
+      "step_caption": "Open the lid of the liquid chamber.",
+      "step_caption_start": "09:27",
+      "step_caption_end": "09:36"
+    },
+    {
+      "step_caption": "Pour liquid into the liquid chamber.",
+      "step_caption_start": "09:36",
+      "step_caption_end": "09:51"
+    },
+    {
+      "step_caption": "Close the lid of the liquid chamber securely.",
+      "step_caption_start": "09:51",
+      "step_caption_end": "10:06"
+    },
+    {
+      "step_caption": "Attach the mouthpiece to the nebulizer.",
+      "step_caption_start": "10:06",
+      "step_caption_end": "10:10"
+    },
+    {
+      "step_caption": "Turn on the nebulizer to release the mist.",
+      "step_caption_start": "10:10",
+      "step_caption_end": "10:31"
+    }
+  ],
+  "video_length": 1328
+}

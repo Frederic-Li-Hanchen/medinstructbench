@@ -1,0 +1,25 @@
+{
+  "sample_id": 21981,
+  "video_id": "OFSaRF8KUmw",
+  "question": "how to perform a sub-q injection?",
+  "segment_start": "01:24",
+  "segment_end": "02:02",
+  "steps_list": [
+    {
+      "step_caption": "Pinch the back of the arm to locate the sub-q tissue.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Relax the arm and position the syringe over the injection site.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Breathe in, slowly inject the medication, breathe out, and remove the syringe.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:02"
+    }
+  ],
+  "video_length": 121
+}

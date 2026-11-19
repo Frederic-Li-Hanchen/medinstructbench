@@ -1,0 +1,40 @@
+{
+  "sample_id": 2642,
+  "video_id": "jjlkZKAXlQ8",
+  "question": "how to apply a tourniquet to a child?",
+  "segment_start": "02:08",
+  "segment_end": "04:03",
+  "steps_list": [
+    {
+      "step_caption": "Determine the proper placement of the tourniquet on the child's limb",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Identify the first loop of the buckle for routing on a child",
+      "step_caption_start": "02:35",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Wrap the strap around the limb, accounting for the hard plastic base",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Route the strap through the first loop, pull tightly, and secure it with the velcro",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Twist the windlass rod to stop the blood flow",
+      "step_caption_start": "03:46",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Secure the windlass rod and record the application time",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:03"
+    }
+  ],
+  "video_length": 296
+}

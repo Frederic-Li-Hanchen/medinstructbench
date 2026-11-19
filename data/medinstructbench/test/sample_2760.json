@@ -1,0 +1,52 @@
+{
+  "sample_id": 2760,
+  "question": "How can I do 3d hip flexor stretch to help with back tightness stiffness?",
+  "video_id": "44eYerscDWk",
+  "segment_start": "08:27",
+  "segment_end": "10:07",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Place one foot on a sturdy chair with the knee bent at 90 degrees, keeping the other leg straight.",
+      "step_caption_start": "08:27",
+      "step_caption_end": "08:48"
+    },
+    {
+      "step_caption": "Place your hands on the sides of your hips.",
+      "step_caption_start": "08:48",
+      "step_caption_end": "08:51"
+    },
+    {
+      "step_caption": "Keep an upright posture with no pelvic tilt.",
+      "step_caption_start": "08:51",
+      "step_caption_end": "08:56"
+    },
+    {
+      "step_caption": "Lunge forward into the stretch, holding 10 to 15 seconds and repeating up to five times.",
+      "step_caption_start": "08:56",
+      "step_caption_end": "09:30"
+    },
+    {
+      "step_caption": "Cross your arms over your chest.",
+      "step_caption_start": "09:30",
+      "step_caption_end": "09:34"
+    },
+    {
+      "step_caption": "Return to the lunging position with your arms crossed.",
+      "step_caption_start": "09:34",
+      "step_caption_end": "09:36"
+    },
+    {
+      "step_caption": "Rotate your trunk to the right while in the lunge, holding 15 seconds and repeating up to five times.",
+      "step_caption_start": "09:36",
+      "step_caption_end": "09:56"
+    },
+    {
+      "step_caption": "Lunge and rotate your trunk to the left, holding 15 seconds for five repetitions.",
+      "step_caption_start": "09:56",
+      "step_caption_end": "10:07"
+    }
+  ],
+  "video_length": 677
+}

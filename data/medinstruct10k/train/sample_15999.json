@@ -1,0 +1,50 @@
+{
+  "sample_id": 15999,
+  "video_id": "rkluTQeC9o0",
+  "question": "how to measure wrist flexion and extension using a goniometer?",
+  "segment_start": "00:02",
+  "segment_end": "01:44",
+  "steps_list": [
+    {
+      "step_caption": "Position the subject's arm on the table with the forearm resting on its ulnar border.",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:12"
+    },
+    {
+      "step_caption": "Align the goniometer on the lateral aspect of the wrist.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Flex the hand downwards to measure wrist flexion.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Position the subject and goniometer in the neutral starting position for wrist extension.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Extend the hand upwards to measure wrist extension.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Position the subject's arm flat on the table with the palm facing down.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Align the goniometer on the dorsum of the wrist.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Deviate the hand laterally to measure ulnar deviation.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 506
+}

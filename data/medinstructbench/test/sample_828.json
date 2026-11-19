@@ -1,0 +1,22 @@
+{
+  "sample_id": 828,
+  "question": "How to teach kids to do hand-eye coordination?",
+  "video_id": "yuVkkhpiHTA",
+  "segment_start": "02:12",
+  "segment_end": "02:42",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Make balloon tennis rackets from a spatula or a paper plate taped to a paint stirrer.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Hit the balloon back and forth with the rackets, counting hits without letting it touch the floor.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:42"
+    }
+  ],
+  "video_length": 230
+}

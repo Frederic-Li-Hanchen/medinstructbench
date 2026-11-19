@@ -1,0 +1,30 @@
+{
+  "sample_id": 24078,
+  "video_id": "u9QPorRPVps",
+  "question": "how to prepare a glucagon emergency kit for injection",
+  "segment_start": "01:02",
+  "segment_end": "01:31",
+  "steps_list": [
+    {
+      "step_caption": "Take the vial of glucagon powder out of the kit.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Remove the cap from the vial.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Wipe the top of the vial with an alcohol wipe.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Take the syringe filled with sterile water out of the kit.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:31"
+    }
+  ],
+  "video_length": 178
+}

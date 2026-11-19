@@ -1,0 +1,20 @@
+{
+  "sample_id": 67578,
+  "video_id": "ZL3m5ExD4Ww",
+  "question": "how to apply a heated towel for neck pain relief?",
+  "segment_start": "00:45",
+  "segment_end": "01:03",
+  "steps_list": [
+    {
+      "step_caption": "Let the towel cool in the microwave for 30 to 45 seconds.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Place the heated towel on the neck for 15 to 20 minutes or until it begins to lose heat.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:03"
+    }
+  ],
+  "video_length": 65
+}

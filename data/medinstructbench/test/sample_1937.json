@@ -1,0 +1,27 @@
+{
+  "sample_id": 1937,
+  "question": "How to strengthen the rotator cuff by performing bear hugs?",
+  "video_id": "6u8QpNmQy_g",
+  "segment_start": "08:45",
+  "segment_end": "09:27",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit on the mat and wrap the resistance band around behind your back.",
+      "step_caption_start": "08:45",
+      "step_caption_end": "09:09"
+    },
+    {
+      "step_caption": "Hold the ends of the band at your sides with your thumbs pointing upward.",
+      "step_caption_start": "09:09",
+      "step_caption_end": "09:10"
+    },
+    {
+      "step_caption": "Bring both arms out and around to the front in a hugging motion against the band, repeating the movement.",
+      "step_caption_start": "09:10",
+      "step_caption_end": "09:27"
+    }
+  ],
+  "video_length": 690
+}

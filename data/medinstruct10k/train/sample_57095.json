@@ -1,0 +1,30 @@
+{
+  "sample_id": 57095,
+  "video_id": "pETI3kPjzU8",
+  "question": "how to clean the nebulizer?",
+  "segment_start": "00:00",
+  "segment_end": "01:19",
+  "steps_list": [
+    {
+      "step_caption": "Add one cup of white vinegar into a bowl.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Add two cups of water into the bowl.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Submerge the nebulizer equipment in the water and let it sit for 30 minutes.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Take the nebulizer equipment out and let it air dry.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:19"
+    }
+  ],
+  "video_length": 79
+}

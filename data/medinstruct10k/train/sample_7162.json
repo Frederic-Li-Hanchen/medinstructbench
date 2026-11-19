@@ -1,0 +1,25 @@
+{
+  "sample_id": 7162,
+  "video_id": "4cFDTzxzQYo",
+  "question": "how to adjust albuterol and saline levels for a nebulizer treatment",
+  "segment_start": "07:37",
+  "segment_end": "08:10",
+  "steps_list": [
+    {
+      "step_caption": "Reduce the albuterol dosage and observe the reaction.",
+      "step_caption_start": "07:37",
+      "step_caption_end": "07:45"
+    },
+    {
+      "step_caption": "Increase saline and decrease albuterol if the condition improves.",
+      "step_caption_start": "07:45",
+      "step_caption_end": "07:53"
+    },
+    {
+      "step_caption": "Revert to the previous dosage if the condition worsens.",
+      "step_caption_start": "07:53",
+      "step_caption_end": "08:10"
+    }
+  ],
+  "video_length": 701
+}

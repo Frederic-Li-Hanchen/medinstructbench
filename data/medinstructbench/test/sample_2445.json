@@ -1,0 +1,27 @@
+{
+  "sample_id": 2445,
+  "question": "How should you perform the runners forward march exercise to improve running form?",
+  "video_id": "Km9Q-fEf-NM",
+  "segment_start": "03:39",
+  "segment_end": "04:39",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Extend both hands out in front of you to correct a crossover (scissoring) running gait.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:53"
+    },
+    {
+      "step_caption": "Find a straight line on the ground to walk along.",
+      "step_caption_start": "03:53",
+      "step_caption_end": "03:57"
+    },
+    {
+      "step_caption": "With hands held over the line, march forward for 15 to 20 feet, placing each foot under the hip without letting the legs cross over.",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:39"
+    }
+  ],
+  "video_length": 313
+}

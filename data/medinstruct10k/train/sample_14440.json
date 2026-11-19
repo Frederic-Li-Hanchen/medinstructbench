@@ -1,0 +1,20 @@
+{
+  "sample_id": 14440,
+  "video_id": "rMugXYWeTv8",
+  "question": "how to check if an unconscious person is breathing?",
+  "segment_start": "01:54",
+  "segment_end": "02:06",
+  "steps_list": [
+    {
+      "step_caption": "Clear the person's airway.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Check for breathing.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:06"
+    }
+  ],
+  "video_length": 313
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 55590,
+  "video_id": "TyraK2yphlw",
+  "question": "how to hold a surgical needle with a needle holder?",
+  "segment_start": "03:38",
+  "segment_end": "05:37",
+  "steps_list": [
+    {
+      "step_caption": "Identify the correct position on the needle to grasp with the needle holder.",
+      "step_caption_start": "03:38",
+      "step_caption_end": "04:14"
+    },
+    {
+      "step_caption": "Test the ratchet mechanism of the needle holder to understand the clicking levels.",
+      "step_caption_start": "04:14",
+      "step_caption_end": "04:34"
+    },
+    {
+      "step_caption": "Grasp the needle and secure it in the needle holder with two clicks.",
+      "step_caption_start": "04:34",
+      "step_caption_end": "04:42"
+    },
+    {
+      "step_caption": "Align the needle to form a 90-degree angle with the needle holder.",
+      "step_caption_start": "04:42",
+      "step_caption_end": "05:05"
+    },
+    {
+      "step_caption": "Apply the appropriate number of clicks to ensure needle stability and easy unhooking.",
+      "step_caption_start": "05:05",
+      "step_caption_end": "05:37"
+    }
+  ],
+  "video_length": 530
+}

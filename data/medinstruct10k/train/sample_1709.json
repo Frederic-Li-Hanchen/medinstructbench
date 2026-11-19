@@ -1,0 +1,30 @@
+{
+  "sample_id": 1709,
+  "video_id": "tnEre7FHUAQ",
+  "question": "how to properly spray a nasal spray?",
+  "segment_start": "02:34",
+  "segment_end": "02:55",
+  "steps_list": [
+    {
+      "step_caption": "Point head downwards",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Pull the right nostril with the right finger",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Hold the spray bottle in the left hand and spray into the right nostril",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:49"
+    },
+    {
+      "step_caption": "Sniff slightly after putting the spray in",
+      "step_caption_start": "02:49",
+      "step_caption_end": "02:55"
+    }
+  ],
+  "video_length": 188
+}

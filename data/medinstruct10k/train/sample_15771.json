@@ -1,0 +1,30 @@
+{
+  "sample_id": 15771,
+  "video_id": "aFLbSbXdJV4",
+  "question": "how to measure the thoracic and lumbar range of motion?",
+  "segment_start": "00:05",
+  "segment_end": "01:27",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient standing and screen for active range of motion.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Determine and record the end feels by applying overpressure while stabilizing the pelvis.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Identify the spinous processes of S1 and C7 and measure the distance between them.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Measure the distance between S1 and C7 with the spine positioned at the end of passive range, then calculate the difference.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:27"
+    }
+  ],
+  "video_length": 120
+}

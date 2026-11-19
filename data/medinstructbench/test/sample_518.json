@@ -1,0 +1,22 @@
+{
+  "sample_id": 518,
+  "question": "How to perform chest physical therapy to treat huff coughs?",
+  "video_id": "1Ufj3oU_M2w",
+  "segment_start": "02:37",
+  "segment_end": "02:54",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Have another person percuss your back with cupped hands while you lie in a postural drainage position to loosen mucus from your airways.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Huff or cough the mucus out of your lungs.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "02:54"
+    }
+  ],
+  "video_length": 265
+}

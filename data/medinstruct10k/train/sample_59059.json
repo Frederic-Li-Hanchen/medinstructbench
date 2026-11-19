@@ -1,0 +1,40 @@
+{
+  "sample_id": 59059,
+  "video_id": "x7CwySOI3c4",
+  "question": "how to clean a contact lens with a green pad?",
+  "segment_start": "01:33",
+  "segment_end": "02:33",
+  "steps_list": [
+    {
+      "step_caption": "Put drops onto the lens.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Rub the lens on the green pad.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Turn the lens over and rub the other side.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Take out the contact lens.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Wash out the green pad with water.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Pat the green pad dry.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:33"
+    }
+  ],
+  "video_length": 152
+}

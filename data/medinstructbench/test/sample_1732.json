@@ -1,0 +1,37 @@
+{
+  "sample_id": 1732,
+  "question": "How to use tissue to remove wetness from ears?",
+  "video_id": "joymXXYoOZw",
+  "segment_start": "00:01",
+  "segment_end": "00:50",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Twist a square of tissue or toilet paper spirally into a tight rat's tail using the thumb and forefinger of both hands.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:20"
+    },
+    {
+      "step_caption": "Break off the floppy tip of the tissue spear.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Break off the remaining tissue from the other end of the spear.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Gently push the tissue spear into the ear canal while pulling the ear back.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Carefully rotate the tissue spear while inserting it about 2-3 cm into the ear canal.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:50"
+    }
+  ],
+  "video_length": 92
+}

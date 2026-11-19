@@ -1,0 +1,35 @@
+{
+  "sample_id": 71831,
+  "video_id": "bCWrRMIDJNU",
+  "question": "how to insert an orogastric (OG) tube",
+  "segment_start": "02:54",
+  "segment_end": "03:43",
+  "steps_list": [
+    {
+      "step_caption": "Measure out the length of the OG tube and lubricate it",
+      "step_caption_start": "02:54",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Position the patient",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Gently insert the OG tube",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:33"
+    },
+    {
+      "step_caption": "Verify tube placement",
+      "step_caption_start": "03:33",
+      "step_caption_end": "03:40"
+    },
+    {
+      "step_caption": "Aspirate the gastric contents",
+      "step_caption_start": "03:40",
+      "step_caption_end": "03:43"
+    }
+  ],
+  "video_length": 326
+}

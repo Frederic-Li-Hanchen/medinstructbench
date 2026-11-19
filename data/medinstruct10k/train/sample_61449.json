@@ -1,0 +1,35 @@
+{
+  "sample_id": 61449,
+  "video_id": "KQx9f6wGng4",
+  "question": "how to use the vigo any however tool to get a bike fit?",
+  "segment_start": "00:19",
+  "segment_end": "02:23",
+  "steps_list": [
+    {
+      "step_caption": "Open the goniometer tool.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Pedal the bike and hit the record 5 seconds button.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Scrub back and forth between the pedal stroke to find the correct spot.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Tap the leg angle finder option and drag the marks to the correct spots to find the angle.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "View the notes page to see all the measurements you took.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:23"
+    }
+  ],
+  "video_length": 147
+}

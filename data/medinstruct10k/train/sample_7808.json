@@ -1,0 +1,40 @@
+{
+  "sample_id": 7808,
+  "video_id": "nl0m5tVvbB0",
+  "question": "how to treat an avulsion wound?",
+  "segment_start": "00:16",
+  "segment_end": "01:40",
+  "steps_list": [
+    {
+      "step_caption": "Put on protective gloves while direct pressure is applied to the wound.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Locate and retrieve the amputated body part.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Wrap the amputated body part in sterile gauze.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Place the wrapped body part in a plastic bag and label it with the victim's name and the time of injury.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Place the sealed plastic bag containing the body part into a bag of ice.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Wrap the victim's wound with a bandage without removing the original gauze to maintain direct pressure.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:40"
+    }
+  ],
+  "video_length": 142
+}

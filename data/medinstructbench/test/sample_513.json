@@ -1,0 +1,37 @@
+{
+  "sample_id": 513,
+  "question": "How to get neck pain relief with a towel stretch?",
+  "video_id": "was4RtzpfJs",
+  "segment_start": "06:47",
+  "segment_end": "07:53",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Drape a towel around the back of your neck.",
+      "step_caption_start": "06:47",
+      "step_caption_end": "06:53"
+    },
+    {
+      "step_caption": "Cross your opposite hand over to grab the towel end at the base of your neck.",
+      "step_caption_start": "06:53",
+      "step_caption_end": "06:58"
+    },
+    {
+      "step_caption": "Pull the other towel end up over your ear toward the ceiling while holding the lower end down, rotating your head to stretch the neck.",
+      "step_caption_start": "06:58",
+      "step_caption_end": "07:27"
+    },
+    {
+      "step_caption": "Switch sides and grab the towel end on the other side with your opposite hand.",
+      "step_caption_start": "07:27",
+      "step_caption_end": "07:28"
+    },
+    {
+      "step_caption": "Pull the towel up over your ear toward the ceiling while anchoring the lower end down to stretch the other side of your neck.",
+      "step_caption_start": "07:28",
+      "step_caption_end": "07:53"
+    }
+  ],
+  "video_length": 488
+}

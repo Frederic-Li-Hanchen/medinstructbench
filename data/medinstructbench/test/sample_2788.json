@@ -1,0 +1,37 @@
+{
+  "sample_id": 2788,
+  "question": "How can I do exercise that can help my S.I. joints?",
+  "video_id": "CEgMHaXGhmQ",
+  "segment_start": "06:43",
+  "segment_end": "07:08",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Clasp your hands together into a fist.",
+      "step_caption_start": "06:43",
+      "step_caption_end": "06:48"
+    },
+    {
+      "step_caption": "Lift your legs up with knees bent.",
+      "step_caption_start": "06:48",
+      "step_caption_end": "06:49"
+    },
+    {
+      "step_caption": "Place your clasped fists between your knees.",
+      "step_caption_start": "06:49",
+      "step_caption_end": "06:51"
+    },
+    {
+      "step_caption": "Drive your knees together into your hands.",
+      "step_caption_start": "06:51",
+      "step_caption_end": "07:03"
+    },
+    {
+      "step_caption": "Recheck leg length and pelvic tilt afterwards.",
+      "step_caption_start": "07:03",
+      "step_caption_end": "07:08"
+    }
+  ],
+  "video_length": 629
+}

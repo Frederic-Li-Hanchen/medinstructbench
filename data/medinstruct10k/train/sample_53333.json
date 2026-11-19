@@ -1,0 +1,20 @@
+{
+  "sample_id": 53333,
+  "video_id": "avYRvVHAvfM",
+  "question": "how to open an infant's airway during first aid",
+  "segment_start": "00:32",
+  "segment_end": "00:50",
+  "steps_list": [
+    {
+      "step_caption": "Place the infant on a firm surface.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Tilt the infant's head back with one hand on the forehead and lift the chin with a fingertip to open the airway.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:50"
+    }
+  ],
+  "video_length": 184
+}

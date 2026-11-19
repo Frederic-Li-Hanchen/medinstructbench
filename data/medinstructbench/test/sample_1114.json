@@ -1,0 +1,22 @@
+{
+  "sample_id": 1114,
+  "question": "How to combat your addiction to cracking your neck with neck rolls?",
+  "video_id": "yPm8Fftp4Dk",
+  "segment_start": "02:47",
+  "segment_end": "03:25",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Perform about 10 to 12 gentle clockwise neck rolls.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Reverse direction and perform gentle counterclockwise neck rolls.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:25"
+    }
+  ],
+  "video_length": 468
+}

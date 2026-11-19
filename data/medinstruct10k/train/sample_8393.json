@@ -1,0 +1,45 @@
+{
+  "sample_id": 8393,
+  "video_id": "tYqzUYIJgAo",
+  "question": "how to wash your hands before applying contact lenses",
+  "segment_start": "00:50",
+  "segment_end": "01:42",
+  "steps_list": [
+    {
+      "step_caption": "Apply soap and rub your palms.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Rub in between your fingers above and below.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Interlock your fingers and rub the back of your fingers.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Rub your thumbs in a rotational manner.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Rub your fingertips on your palms.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Rinse your hands with water.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Dry your hands completely with a towel.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:42"
+    }
+  ],
+  "video_length": 365
+}

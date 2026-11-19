@@ -1,0 +1,35 @@
+{
+  "sample_id": 14729,
+  "video_id": "ZzRHqNZV3nY",
+  "question": "how to prepare an irrigation tray for a bulb syringe?",
+  "segment_start": "01:19",
+  "segment_end": "02:43",
+  "steps_list": [
+    {
+      "step_caption": "Remove the cap from the solution bottle, palm the label, and lip the bottle.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Open the irrigation kit and remove the sterile drape.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Remove the sterile tray from the packaging without touching its rim.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Pour the sterile solution into the irrigation tray.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Place the bulb syringe into the solution and squeeze the bulb.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:43"
+    }
+  ],
+  "video_length": 486
+}

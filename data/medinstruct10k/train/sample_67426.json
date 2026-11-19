@@ -1,0 +1,25 @@
+{
+  "sample_id": 67426,
+  "video_id": "sXbQ3uYXHkU",
+  "question": "how to prepare a patient and test sensation before applying a cold gel pack?",
+  "segment_start": "01:43",
+  "segment_end": "03:06",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient properly and introduce the gel pack.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Explain to the patient what sensations to expect from the cold pack.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Test the patient's sensation in the area to be treated.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "03:06"
+    }
+  ],
+  "video_length": 275
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 16004,
+  "video_id": "rkluTQeC9o0",
+  "question": "how to measure thumb interphalangeal flexion?",
+  "segment_start": "05:44",
+  "segment_end": "06:16",
+  "steps_list": [
+    {
+      "step_caption": "Flex the client's thumb down distal to the MP joint and record the measurement.",
+      "step_caption_start": "05:44",
+      "step_caption_end": "05:57"
+    },
+    {
+      "step_caption": "Position the subject to prepare for the thumb interphalangeal flexion.",
+      "step_caption_start": "05:57",
+      "step_caption_end": "06:08"
+    },
+    {
+      "step_caption": "Position the goniometer axis on the dorsal surface of the IP joint with the stationary bar over the proximal phalanx.",
+      "step_caption_start": "06:08",
+      "step_caption_end": "06:16"
+    }
+  ],
+  "video_length": 506
+}

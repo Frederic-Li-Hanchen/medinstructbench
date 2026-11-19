@@ -1,0 +1,20 @@
+{
+  "sample_id": 72506,
+  "video_id": "P9-tq8tpj_g",
+  "question": "how to sterilize surgical instruments?",
+  "segment_start": "02:39",
+  "segment_end": "02:58",
+  "steps_list": [
+    {
+      "step_caption": "Soak the instruments in cidex plus",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:49"
+    },
+    {
+      "step_caption": "Autoclave the instruments",
+      "step_caption_start": "02:49",
+      "step_caption_end": "02:58"
+    }
+  ],
+  "video_length": 196
+}

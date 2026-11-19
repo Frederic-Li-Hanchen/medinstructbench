@@ -1,0 +1,20 @@
+{
+  "sample_id": 44023,
+  "video_id": "4zzrjioX5v4",
+  "question": "how to don gloves and clean a patient's finger for a blood glucose test",
+  "segment_start": "00:52",
+  "segment_end": "01:16",
+  "steps_list": [
+    {
+      "step_caption": "Put on your gloves.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Wipe the side of the patient's finger clean with an alcohol pad.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:16"
+    }
+  ],
+  "video_length": 593
+}

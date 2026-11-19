@@ -1,0 +1,32 @@
+{
+  "sample_id": 1779,
+  "question": "How to treat medial epicondylitis by stretching the muscle using a tear tubing?",
+  "video_id": "xCZoFTVKJQk",
+  "segment_start": "12:19",
+  "segment_end": "12:43",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit on a low chair and rest the forearm on the thigh for support while holding the tubing palm up.",
+      "step_caption_start": "12:19",
+      "step_caption_end": "12:29"
+    },
+    {
+      "step_caption": "Anchor the tubing under the foot and position the forearm on the thigh to begin the wrist curl.",
+      "step_caption_start": "12:29",
+      "step_caption_end": "12:32"
+    },
+    {
+      "step_caption": "Perform eccentrics by lifting the hand with the other hand and lowering it slowly against the tubing.",
+      "step_caption_start": "12:32",
+      "step_caption_end": "12:41"
+    },
+    {
+      "step_caption": "Shorten the tubing to increase the resistance.",
+      "step_caption_start": "12:41",
+      "step_caption_end": "12:43"
+    }
+  ],
+  "video_length": 840
+}

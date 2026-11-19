@@ -1,0 +1,32 @@
+{
+  "sample_id": 2280,
+  "question": "How to relieve tension in the neck and shoulders by performing stir the pot exercises?",
+  "video_id": "faf_CS4Z0yc",
+  "segment_start": "03:12",
+  "segment_end": "03:43",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit on the chair with your legs spread wide apart.",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Rest one elbow on your thigh and let the other arm hang down.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Slowly circle the hanging arm to stir the pot.",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:38"
+    },
+    {
+      "step_caption": "Repeat the stir the pot on the other side.",
+      "step_caption_start": "03:38",
+      "step_caption_end": "03:43"
+    }
+  ],
+  "video_length": 245
+}

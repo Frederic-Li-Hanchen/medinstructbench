@@ -1,0 +1,20 @@
+{
+  "sample_id": 27718,
+  "video_id": "SnxfV3iG9iQ",
+  "question": "how to perform cpr on an unconscious person?",
+  "segment_start": "00:01",
+  "segment_end": "00:20",
+  "steps_list": [
+    {
+      "step_caption": "Listen to the instructor's directions and remove the breathing barrier from the mannequin.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:13"
+    },
+    {
+      "step_caption": "Stand up and take a few steps away from the mannequin to prepare for the scenario.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:20"
+    }
+  ],
+  "video_length": 91
+}

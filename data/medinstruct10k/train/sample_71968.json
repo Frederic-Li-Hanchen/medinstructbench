@@ -1,0 +1,30 @@
+{
+  "sample_id": 71968,
+  "video_id": "DzpRjE5ekVk",
+  "question": "how to treat minor burns?",
+  "segment_start": "00:00",
+  "segment_end": "00:51",
+  "steps_list": [
+    {
+      "step_caption": "Soothe the burn with water.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Cool the burn under running water for at least 10 minutes.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Loosely cover the burn with a sterile bandage.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Soak the bandaged burn in cool water and seek medical attention if necessary.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:51"
+    }
+  ],
+  "video_length": 71
+}

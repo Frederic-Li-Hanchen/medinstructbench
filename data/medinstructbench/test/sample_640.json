@@ -1,0 +1,62 @@
+{
+  "sample_id": 640,
+  "question": "How to do stretching to loosen up neck muscles?",
+  "video_id": "nWNf6Khc9go",
+  "segment_start": "00:29",
+  "segment_end": "02:02",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Turn your head to look behind you over one shoulder and hold for 2-3 seconds.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Turn your head the other way to look behind you over the opposite shoulder and hold for 2-3 seconds, repeating 5-10 times.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Tilt your ear toward one shoulder, keeping the shoulder down, and hold for 3-5 seconds.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Tilt your ear toward the opposite shoulder and hold for 3-5 seconds, repeating 5-10 times.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Tuck your chin in toward your chest.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Look up toward the ceiling, holding a couple of seconds and alternating back and forth with the chin tuck.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Place your hand on your head to apply gentle pressure into the side bend and hold for 10-15 seconds.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Switch hands and apply pressure to side-bend your head the other way, holding for 10-15 seconds.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Use your hand on your chin or the side of your head to push the rotation further to one side and hold.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Repeat the hand-assisted rotation to the other side and hold.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:02"
+    }
+  ],
+  "video_length": 280
+}

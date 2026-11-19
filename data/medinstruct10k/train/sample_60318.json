@@ -1,0 +1,30 @@
+{
+  "sample_id": 60318,
+  "video_id": "hl0hKYMk618",
+  "question": "how to use an automated external defibrillator?",
+  "segment_start": "01:10",
+  "segment_end": "02:05",
+  "steps_list": [
+    {
+      "step_caption": "Expose the patient's chest",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Take the AED pads out of the machine",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Place the AED pads on the patient's chest",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Stop CPR while the AED analyzes the patient's heart",
+      "step_caption_start": "01:46",
+      "step_caption_end": "02:05"
+    }
+  ],
+  "video_length": 303
+}

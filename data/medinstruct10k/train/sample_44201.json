@@ -1,0 +1,30 @@
+{
+  "sample_id": 44201,
+  "video_id": "54BQkN2GGT0",
+  "question": "how to use a dental scaler and a water flosser (jet pick) to clean teeth",
+  "segment_start": "03:25",
+  "segment_end": "04:33",
+  "steps_list": [
+    {
+      "step_caption": "Show the dental kit and scaler.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Use the scaler to scale away plaque from the teeth.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "04:09"
+    },
+    {
+      "step_caption": "Fill the water flosser with water and show how it works.",
+      "step_caption_start": "04:09",
+      "step_caption_end": "04:19"
+    },
+    {
+      "step_caption": "Use the water flosser to floss between the teeth.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:33"
+    }
+  ],
+  "video_length": 548
+}

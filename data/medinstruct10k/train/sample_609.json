@@ -1,0 +1,25 @@
+{
+  "sample_id": 609,
+  "video_id": "3R8vdyFR-mE",
+  "question": "how to check for protrusion in the mouth?",
+  "segment_start": "01:02",
+  "segment_end": "01:29",
+  "steps_list": [
+    {
+      "step_caption": "Instruct the client to open their mouth.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Observe the mouth as it opens.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Observe the mandibular condyle for popping.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:29"
+    }
+  ],
+  "video_length": 191
+}

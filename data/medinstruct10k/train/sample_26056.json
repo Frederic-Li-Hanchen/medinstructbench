@@ -1,0 +1,40 @@
+{
+  "sample_id": 26056,
+  "video_id": "1QvHle9LQGs",
+  "question": "how to walk with an injured foot?",
+  "segment_start": "02:24",
+  "segment_end": "03:48",
+  "steps_list": [
+    {
+      "step_caption": "Walk forward with crutches while being guarded loosely by a caregiver to maintain balance.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Avoid holding the patient too tightly while guarding to prevent them from losing their balance.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Avoid walking with the crutches placed too close together.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Avoid walking with the crutches placed too far apart.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Ascend stairs by stepping up with the non-injured foot first.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Descend stairs by leading with the crutches first.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "03:48"
+    }
+  ],
+  "video_length": 269
+}

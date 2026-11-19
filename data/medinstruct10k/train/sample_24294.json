@@ -1,0 +1,40 @@
+{
+  "sample_id": 24294,
+  "video_id": "wGoHiesVm5o",
+  "question": "how to perform perineal care on a male patient",
+  "segment_start": "02:25",
+  "segment_end": "03:33",
+  "steps_list": [
+    {
+      "step_caption": "Cover the patient with a bath blanket to provide privacy.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Separate the patient's legs.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Place a chux pad underneath the patient.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Remove and discard your gloves.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Sanitize your hands.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Place the Foley kit on the bed.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:33"
+    }
+  ],
+  "video_length": 905
+}

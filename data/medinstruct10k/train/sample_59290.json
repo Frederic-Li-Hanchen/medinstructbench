@@ -1,0 +1,25 @@
+{
+  "sample_id": 59290,
+  "video_id": "XGRzcpMSGKU",
+  "question": "how to perform a head tilt-chin lift and deliver rescue breaths?",
+  "segment_start": "01:14",
+  "segment_end": "01:33",
+  "steps_list": [
+    {
+      "step_caption": "Place one hand on the forehead and the other on the chin.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Tilt the head back to open the airway.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Deliver two rescue breaths while watching for chest rise.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:33"
+    }
+  ],
+  "video_length": 148
+}

@@ -1,0 +1,47 @@
+{
+  "sample_id": 2835,
+  "question": "How to fix the foot pain by weighted dorsiflexion exercise with a weightlifting plate?",
+  "video_id": "dqtqS_OVDGw",
+  "segment_start": "02:45",
+  "segment_end": "04:00",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Sit on a small stool with a weightlifting plate resting on your knees.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Lean forward and press gently on the plate to drive your knees forward past your toes, keeping your heels on the ground.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Shift slowly side to side to find the areas of the calf and ankle that need more work.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Hold the stretch for about 30 seconds or 10 deep breaths.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:26"
+    },
+    {
+      "step_caption": "Rest for about 30 seconds.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Repeat the exercise 4 to 5 times.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:33"
+    },
+    {
+      "step_caption": "Perform the stretch in a squat without the stool, leaning most of your weight over one leg.",
+      "step_caption_start": "03:33",
+      "step_caption_end": "04:00"
+    }
+  ],
+  "video_length": 475
+}

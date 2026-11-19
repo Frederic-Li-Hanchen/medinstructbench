@@ -1,0 +1,22 @@
+{
+  "sample_id": 1016,
+  "question": "How to wrap a compression bandage to treat elbow bursitis?",
+  "video_id": "rWNQIt5_0KY",
+  "segment_start": "00:19",
+  "segment_end": "00:36",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Wrap the compression bandage around the arm starting below the elbow, pulling tighter at the bottom and looser as you progress up the arm.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Secure the end of the bandage with a clip at the upper arm.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:36"
+    }
+  ],
+  "video_length": 79
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 55513,
+  "video_id": "w-kPdvCWRfU",
+  "question": "how to clean a dental retainer with a toothbrush",
+  "segment_start": "00:26",
+  "segment_end": "01:51",
+  "steps_list": [
+    {
+      "step_caption": "Rinse the retainer under water.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Put toothpaste on the toothbrush.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Scrub the retainer with the toothbrush.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Rinse off the retainer and store it in a case.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:51"
+    }
+  ],
+  "video_length": 250
+}

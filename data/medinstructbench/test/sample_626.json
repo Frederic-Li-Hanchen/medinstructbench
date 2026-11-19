@@ -1,0 +1,52 @@
+{
+  "sample_id": 626,
+  "question": "How to treat someone who may have a spinal injury?",
+  "video_id": "Uqy2IUhYkVA",
+  "segment_start": "01:28",
+  "segment_end": "02:29",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Reassure the casualty and advise them not to move.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Call 999 or 112 for emergency help.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Kneel or lie behind the casualty's head.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Rest your elbows on the ground or on your knees to steady your arms.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Hold each side of the casualty's head with fingers spread, keeping the ears uncovered, to keep head, neck and spine aligned.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Have a helper place rolled-up blankets, towels or clothes on either side of the casualty's head while you keep holding it steady until help arrives.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Do not move the casualty unless they are in immediate danger and it is safe to do so.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Monitor the casualty's level of response until help arrives.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:29"
+    }
+  ],
+  "video_length": 190
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 614,
+  "question": "How to help drain a bacterial infection in the ear with a massage?",
+  "video_id": "rb6Hz16fBxY",
+  "segment_start": "04:06",
+  "segment_end": "07:02",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Gently massage the child's earlobe downward, from top to bottom, to help drain the eustachian tube.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "05:49"
+    },
+    {
+      "step_caption": "Massage both earlobes downward at the same time.",
+      "step_caption_start": "05:49",
+      "step_caption_end": "07:02"
+    }
+  ],
+  "video_length": 499
+}

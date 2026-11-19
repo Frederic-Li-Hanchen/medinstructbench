@@ -1,0 +1,20 @@
+{
+  "sample_id": 24230,
+  "video_id": "OsOiTf2A36E",
+  "question": "how to drape a patient for a sterile medical procedure?",
+  "segment_start": "06:04",
+  "segment_end": "06:26",
+  "steps_list": [
+    {
+      "step_caption": "Unfold the sterile drape and place it between the patient's legs.",
+      "step_caption_start": "06:04",
+      "step_caption_end": "06:20"
+    },
+    {
+      "step_caption": "Prepare the betadine and forceps for the procedure.",
+      "step_caption_start": "06:20",
+      "step_caption_end": "06:26"
+    }
+  ],
+  "video_length": 915
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 14635,
+  "video_id": "BLm4fCyj1CY",
+  "question": "how to use a swab to collect stool samples?",
+  "segment_start": "01:47",
+  "segment_end": "02:14",
+  "steps_list": [
+    {
+      "step_caption": "Remove the clear cap from the top of the tube and discard.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Insert the swab into the collected stool, completely coat, then insert the swab into the transport media in the tube.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Close the tube tightly.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:14"
+    }
+  ],
+  "video_length": 288
+}

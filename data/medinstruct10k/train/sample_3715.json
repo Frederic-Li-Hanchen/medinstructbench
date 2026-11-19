@@ -1,0 +1,35 @@
+{
+  "sample_id": 3715,
+  "video_id": "_jIHEYYERdQ",
+  "question": "how to insert contact lenses",
+  "segment_start": "00:30",
+  "segment_end": "01:37",
+  "steps_list": [
+    {
+      "step_caption": "Peel open the contact lens container.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Take the contact lens out of the container.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Dry the hand from the contact lens solution.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Place the contact lens onto the tip of the finger.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Open the eyelids to put the contact lens into the eyes.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:37"
+    }
+  ],
+  "video_length": 504
+}

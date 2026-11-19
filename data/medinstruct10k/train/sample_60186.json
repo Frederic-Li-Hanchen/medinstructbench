@@ -1,0 +1,30 @@
+{
+  "sample_id": 60186,
+  "video_id": "xk9OaXUDjo8",
+  "question": "how to apply a pressure bandage to the forearm to stop bleeding?",
+  "segment_start": "01:14",
+  "segment_end": "02:33",
+  "steps_list": [
+    {
+      "step_caption": "Place the bandage pad over the wound and have the casualty hold the short end",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Wrap the bandage around the edges of the pad",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Apply pressure by wrapping the bandage in a criss-cross diagonal pattern",
+      "step_caption_start": "01:44",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Tie the short end and the remaining bandage together to secure it",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:33"
+    }
+  ],
+  "video_length": 169
+}

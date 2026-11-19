@@ -1,0 +1,20 @@
+{
+  "sample_id": 64848,
+  "video_id": "cCEtTjlR-GM",
+  "question": "how to perform manual artificial respiration?",
+  "segment_start": "07:15",
+  "segment_end": "07:32",
+  "steps_list": [
+    {
+      "step_caption": "Raise the patient's arms upward and backward to expand the chest and induce inspiration.",
+      "step_caption_start": "07:15",
+      "step_caption_end": "07:23"
+    },
+    {
+      "step_caption": "Fold the patient's arms onto their chest and apply downward pressure to induce expiration.",
+      "step_caption_start": "07:23",
+      "step_caption_end": "07:32"
+    }
+  ],
+  "video_length": 769
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 13937,
+  "video_id": "HcC37Fc442o",
+  "question": "how to apply eye pads and tape to secure an eye patch?",
+  "segment_start": "00:43",
+  "segment_end": "02:00",
+  "steps_list": [
+    {
+      "step_caption": "Take two eye pads from their package and fold them.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Instruct the patient to close their eyes and place the eye pads over the eye.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Apply tape diagonally across the eye pad, starting from the eyebrow and extending down to the cheek, using several pieces to secure it.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "02:00"
+    }
+  ],
+  "video_length": 148
+}

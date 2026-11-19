@@ -1,0 +1,25 @@
+{
+  "sample_id": 71277,
+  "video_id": "DhHUJYN8fzY",
+  "question": "how to lift the weight on the crutches?",
+  "segment_start": "00:53",
+  "segment_end": "01:42",
+  "steps_list": [
+    {
+      "step_caption": "Lift the weight on the crutch.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Lift your weight.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Plant the crutch in a good position and lift your leg up.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:42"
+    }
+  ],
+  "video_length": 262
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 11219,
+  "video_id": "fSvLRrXQ3t0",
+  "question": "how to perform bfst after surgery to speed up the healing time?",
+  "segment_start": "01:31",
+  "segment_end": "02:06",
+  "steps_list": [
+    {
+      "step_caption": "Place the BFST wrap on the injured foot.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Turn on the device and rest to stimulate blood flow.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Ensure the wrap is securely fastened around the foot.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Increase the power level as your circulation improves.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:06"
+    }
+  ],
+  "video_length": 174
+}

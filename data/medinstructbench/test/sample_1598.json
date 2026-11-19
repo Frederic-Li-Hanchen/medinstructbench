@@ -1,0 +1,22 @@
+{
+  "sample_id": 1598,
+  "question": "How to check for midline and varying angles of shoulder abduction strength?",
+  "video_id": "t4vkWn8eKZM",
+  "segment_start": "05:15",
+  "segment_end": "05:37",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Position the patient's arms about 30 degrees out in front (scapular plane) with thumbs up and arms externally rotated.",
+      "step_caption_start": "05:15",
+      "step_caption_end": "05:24"
+    },
+    {
+      "step_caption": "Apply downward pressure on the arms while the patient holds strongly against the resistance.",
+      "step_caption_start": "05:24",
+      "step_caption_end": "05:37"
+    }
+  ],
+  "video_length": 610
+}

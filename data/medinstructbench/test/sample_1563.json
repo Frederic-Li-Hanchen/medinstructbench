@@ -1,0 +1,47 @@
+{
+  "sample_id": 1563,
+  "question": "How to quickly relieve neck pain with a towel?",
+  "video_id": "dq4XDpC2jsA",
+  "segment_start": "05:06",
+  "segment_end": "07:37",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place an everyday hand towel across the back of the neck at the level that needs the most attention.",
+      "step_caption_start": "05:06",
+      "step_caption_end": "05:35"
+    },
+    {
+      "step_caption": "Grab both ends of the towel and pull them forward so the towel is very tight against the back of your neck.",
+      "step_caption_start": "05:35",
+      "step_caption_end": "05:48"
+    },
+    {
+      "step_caption": "Take the towel end opposite the stiff side and turn your head with it while holding the other end locked; hold up to 10 seconds and repeat five times.",
+      "step_caption_start": "05:48",
+      "step_caption_end": "06:31"
+    },
+    {
+      "step_caption": "Repeat the towel rotation stretch on the other side, raising or lowering the towel to target other areas of the neck.",
+      "step_caption_start": "06:31",
+      "step_caption_end": "06:52"
+    },
+    {
+      "step_caption": "Cross your arms in front of you while holding the towel ends.",
+      "step_caption_start": "06:52",
+      "step_caption_end": "06:56"
+    },
+    {
+      "step_caption": "Lift the towel end on the side that needs stretching up toward the ceiling.",
+      "step_caption_start": "06:56",
+      "step_caption_end": "07:02"
+    },
+    {
+      "step_caption": "Angle the lifted end 45 degrees toward your eye and pull up for traction while the other end stays locked; hold 10 seconds and repeat up to five times.",
+      "step_caption_start": "07:02",
+      "step_caption_end": "07:37"
+    }
+  ],
+  "video_length": 563
+}

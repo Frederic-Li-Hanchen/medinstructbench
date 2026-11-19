@@ -1,0 +1,37 @@
+{
+  "sample_id": 1983,
+  "question": "How to do static stretching for a groin pull?",
+  "video_id": "H29Th36wzfs",
+  "segment_start": "09:25",
+  "segment_end": "10:11",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place a pillow on the floor in front of the table for kneeling.",
+      "step_caption_start": "09:25",
+      "step_caption_end": "09:26"
+    },
+    {
+      "step_caption": "Kneel on the pillow with the knee opposite the side to be stretched.",
+      "step_caption_start": "09:26",
+      "step_caption_end": "09:31"
+    },
+    {
+      "step_caption": "Extend and stretch the leg out to the side with toe pointing forward for 30 seconds.",
+      "step_caption_start": "09:31",
+      "step_caption_end": "09:50"
+    },
+    {
+      "step_caption": "Turn the toe out to a 45-degree angle and hold the stretch.",
+      "step_caption_start": "09:50",
+      "step_caption_end": "09:58"
+    },
+    {
+      "step_caption": "Turn the toe up to 90 degrees and hold the stretch for the last 30 seconds.",
+      "step_caption_start": "09:58",
+      "step_caption_end": "10:11"
+    }
+  ],
+  "video_length": 696
+}

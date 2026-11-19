@@ -1,0 +1,35 @@
+{
+  "sample_id": 68546,
+  "video_id": "Ccj8-giShS0",
+  "question": "how to maintain proper posture to prevent tmj?",
+  "segment_start": "00:34",
+  "segment_end": "01:19",
+  "steps_list": [
+    {
+      "step_caption": "Keep a good posture.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Keep heavy things balanced while carrying.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Avoid hanging your head forward at the computer.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Maintain proper positioning while reading in bed.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Avoid holding the phone between your head and shoulder.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:19"
+    }
+  ],
+  "video_length": 88
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 67003,
+  "video_id": "ydeKunqP8aU",
+  "question": "how to treat a bleeding wound?",
+  "segment_start": "00:36",
+  "segment_end": "01:54",
+  "steps_list": [
+    {
+      "step_caption": "Take out the antiseptic wipes",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Clean up the bleeding wound",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Put neosporin on it",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:54"
+    }
+  ],
+  "video_length": 283
+}

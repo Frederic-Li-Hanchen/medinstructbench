@@ -1,0 +1,30 @@
+{
+  "sample_id": 63128,
+  "video_id": "9S1lrliT9w0",
+  "question": "how to tell if a piece of skin is an egg or dandruff",
+  "segment_start": "02:00",
+  "segment_end": "03:07",
+  "steps_list": [
+    {
+      "step_caption": "Locate a white speck on the hair and attempt to move it to check for lice eggs.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Test another white speck by trying to slide it along the hair strand.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Note that easily movable particles are dandruff, as lice eggs are firmly glued to the hair.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Identify any live lice crawling through the hair.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:07"
+    }
+  ],
+  "video_length": 200
+}

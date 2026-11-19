@@ -1,0 +1,45 @@
+{
+  "sample_id": 65125,
+  "video_id": "2LccuhdM4qM",
+  "question": "how to perform coronal polishing?",
+  "segment_start": "00:38",
+  "segment_end": "04:53",
+  "steps_list": [
+    {
+      "step_caption": "Apply vaseline to the patient's lips and disclose their dentition to make plaque visible.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Select the appropriate paste based on the amount of stain and plaque, and fill the rubber cup with it.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Hold the handpiece with a modified pen grasp, establish a stable fulcrum, and polish all tooth surfaces while slightly flaring the rubber cup.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "03:12"
+    },
+    {
+      "step_caption": "Switch to a brush attachment to polish deep grooves, fossae, or around orthodontic appliances.",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Floss all interproximal surfaces to remove plaque and paste, and rinse the teeth thoroughly.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:58"
+    },
+    {
+      "step_caption": "Redisclose the teeth to check for any remaining plaque.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:12"
+    },
+    {
+      "step_caption": "Selectively polish any missed areas identified by the redisclosing.",
+      "step_caption_start": "04:12",
+      "step_caption_end": "04:53"
+    }
+  ],
+  "video_length": 293
+}

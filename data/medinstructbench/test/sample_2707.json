@@ -1,0 +1,47 @@
+{
+  "sample_id": 2707,
+  "question": "What to do when the victim becomes unconscious during choking?",
+  "video_id": "-9lL22o4DZg",
+  "segment_start": "03:27",
+  "segment_end": "04:10",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Call for professional emergency help.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Open the victim's mouth.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Look inside the mouth and remove the obstruction only if you can see it, without blind finger sweeps.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:40"
+    },
+    {
+      "step_caption": "Begin standard CPR chest compressions at a 30:2 ratio.",
+      "step_caption_start": "03:40",
+      "step_caption_end": "03:53"
+    },
+    {
+      "step_caption": "Before each set of rescue breaths, open the victim's mouth and look for the obstruction.",
+      "step_caption_start": "03:53",
+      "step_caption_end": "04:00"
+    },
+    {
+      "step_caption": "Remove the obstruction if it is visible.",
+      "step_caption_start": "04:00",
+      "step_caption_end": "04:02"
+    },
+    {
+      "step_caption": "Give rescue breaths to the victim.",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:10"
+    }
+  ],
+  "video_length": 266
+}

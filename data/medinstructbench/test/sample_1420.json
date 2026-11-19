@@ -1,0 +1,37 @@
+{
+  "sample_id": 1420,
+  "question": "How to lie on a foam roller to fix kyphosis or hunchback posture?",
+  "video_id": "DQ4Quue_Gns",
+  "segment_start": "01:40",
+  "segment_end": "05:00",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Massage along the rectus abdominis to relax it and open up the front of the trunk.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Lie back on a foam roller placed under the upper back, keeping the lower back flat or in neutral.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Support your head in your hands.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:20"
+    },
+    {
+      "step_caption": "Let the mid and upper back extend over the foam roller.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "04:19"
+    },
+    {
+      "step_caption": "Find the stiffest, most curved spots and relax over each for about a minute.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "05:00"
+    }
+  ],
+  "video_length": 491
+}

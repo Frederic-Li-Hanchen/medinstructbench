@@ -1,0 +1,25 @@
+{
+  "sample_id": 10849,
+  "video_id": "NegLXDpTKCY",
+  "question": "how to make a cold pack at home?",
+  "segment_start": "00:33",
+  "segment_end": "00:57",
+  "steps_list": [
+    {
+      "step_caption": "Prepare a sealable plastic bag.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Fill the bag with two cups of water.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Hold the top edges together to seal the bag.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:57"
+    }
+  ],
+  "video_length": 252
+}

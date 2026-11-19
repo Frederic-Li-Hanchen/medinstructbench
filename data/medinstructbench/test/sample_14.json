@@ -1,0 +1,52 @@
+{
+  "sample_id": 14,
+  "question": "How to do log roll technique from prone position?",
+  "video_id": "tR4O9pvnFuw",
+  "segment_start": "01:56",
+  "segment_end": "03:07",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Approach the injured athlete as the first responder and take the leader role, kneeling at the head.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Check the athlete's responsiveness by asking if he can hear you.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Send a bystander to get help and call 911.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Stabilize the injured person's head firmly with both hands, allowing no motion.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Position one rescuer each at the shoulders, hips, and feet.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Have rescuers reach across and grasp the upper arm and shoulder, the pelvis, and the legs.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Roll the injured person onto the side toward the rescuers on the leader's count of three.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Lower the person down onto the back on the leader's count of three.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:07"
+    }
+  ],
+  "video_length": 742
+}

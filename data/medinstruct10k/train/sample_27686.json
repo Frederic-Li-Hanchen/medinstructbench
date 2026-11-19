@@ -1,0 +1,50 @@
+{
+  "sample_id": 27686,
+  "video_id": "Qb8YtgKrWzs",
+  "question": "how to perform chest compressions?",
+  "segment_start": "01:25",
+  "segment_end": "03:43",
+  "steps_list": [
+    {
+      "step_caption": "Check the person's mouth for obstructions and remove them.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Locate the lower part of the sternum.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Place both hands on the sternum and push down hard and fast.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Keep your arms straight and position your shoulders over the chest to compress it down.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions followed by 2 rescue breaths.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Tilt the person's head back and pinch their nose closed.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Place your mouth over theirs and blow 2 strong rescue breaths.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:03"
+    },
+    {
+      "step_caption": "Repeat the pattern of 30 compressions and 2 breaths until help arrives or the person revives.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:43"
+    }
+  ],
+  "video_length": 285
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 12105,
+  "video_id": "CTa9rz2T5v4",
+  "question": "how to perform transcutaneous pacing?",
+  "segment_start": "02:17",
+  "segment_end": "02:40",
+  "steps_list": [
+    {
+      "step_caption": "Increase the current by 10 mA above the capture threshold.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Maintain transcutaneous pacing and prepare the patient for transvenous pacer placement.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:40"
+    }
+  ],
+  "video_length": 175
+}

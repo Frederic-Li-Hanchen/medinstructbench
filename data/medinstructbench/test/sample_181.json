@@ -1,0 +1,27 @@
+{
+  "sample_id": 181,
+  "question": "How to perform wrist distraction and traction exercises to fix wrist pain?",
+  "video_id": "OLV03UgOLRE",
+  "segment_start": "03:24",
+  "segment_end": "04:45",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Grip the affected hand with the opposite hand, thumb on top and fingers underneath.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Relax the forearm, hold the elbow still, and pull the hand outward to distract the wrist joint.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Gently distract at the distal radius and ulna while stabilizing the hand and rotating the wrist 5 to 10 times.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:45"
+    }
+  ],
+  "video_length": 432
+}

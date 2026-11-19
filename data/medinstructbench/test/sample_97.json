@@ -1,0 +1,37 @@
+{
+  "sample_id": 97,
+  "question": "How to do hip adductors ad exercises?",
+  "video_id": "YANA2VJeJRY",
+  "segment_start": "03:18",
+  "segment_end": "04:18",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your side with your hips stacked perpendicular to the floor.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:35"
+    },
+    {
+      "step_caption": "Bend the top leg and place its foot either behind or in front of the bottom leg.",
+      "step_caption_start": "03:35",
+      "step_caption_end": "03:47"
+    },
+    {
+      "step_caption": "Keep the bottom leg straight.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "03:49"
+    },
+    {
+      "step_caption": "Pull the toes of the bottom foot up toward you to lock the leg.",
+      "step_caption_start": "03:49",
+      "step_caption_end": "03:53"
+    },
+    {
+      "step_caption": "Lift the bottom leg a short distance off the floor, then slowly lower it, repeating 5 to 10 times.",
+      "step_caption_start": "03:53",
+      "step_caption_end": "04:18"
+    }
+  ],
+  "video_length": 476
+}

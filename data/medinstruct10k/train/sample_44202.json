@@ -1,0 +1,25 @@
+{
+  "sample_id": 44202,
+  "video_id": "54BQkN2GGT0",
+  "question": "how to properly brush and floss your teeth?",
+  "segment_start": "05:22",
+  "segment_end": "08:05",
+  "steps_list": [
+    {
+      "step_caption": "Apply toothpaste on your toothbrush and brush your teeth.",
+      "step_caption_start": "05:22",
+      "step_caption_end": "06:05"
+    },
+    {
+      "step_caption": "Apply toothpaste on your interdental brush and clean between the brackets.",
+      "step_caption_start": "06:05",
+      "step_caption_end": "07:08"
+    },
+    {
+      "step_caption": "Thread the floss between your teeth and floss.",
+      "step_caption_start": "07:08",
+      "step_caption_end": "08:05"
+    }
+  ],
+  "video_length": 548
+}

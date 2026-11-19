@@ -1,0 +1,35 @@
+{
+  "sample_id": 58839,
+  "video_id": "gHKFQ1CsHEU",
+  "question": "how to use a nebulizer?",
+  "segment_start": "00:43",
+  "segment_end": "01:47",
+  "steps_list": [
+    {
+      "step_caption": "Put one end of the tube onto the compressor.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Put the other end of the tube into the bottom of the medication cup.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Put a mouthpiece on top of the medication cup.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Pour the liquid medication into the medication cup and turn the unit on.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Breathe the vapor until it is no longer coming out and turn the unit off.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:47"
+    }
+  ],
+  "video_length": 267
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 2778,
+  "video_id": "mKb_icThXMU",
+  "question": "how to apply a tourniquet for venipuncture",
+  "segment_start": "00:03",
+  "segment_end": "01:00",
+  "steps_list": [
+    {
+      "step_caption": "Cross the tourniquet under and over the patient's arm.",
+      "step_caption_start": "00:03",
+      "step_caption_end": "00:13"
+    },
+    {
+      "step_caption": "Stretch both ends of the tourniquet taut.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Cross the bottom end over the top, tuck a flap underneath, and ensure the ends face upward.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Watch a second demonstration of the tourniquet application.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "View a third demonstration of the procedure from an alternate angle.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "01:00"
+    }
+  ],
+  "video_length": 59
+}

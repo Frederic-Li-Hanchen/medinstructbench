@@ -1,0 +1,20 @@
+{
+  "sample_id": 48509,
+  "video_id": "4yw3BX_Pg6s",
+  "question": "how to perform ozone inhalation therapy?",
+  "segment_start": "04:17",
+  "segment_end": "05:16",
+  "steps_list": [
+    {
+      "step_caption": "Consult the dosing chart to determine the target gamma and select the corresponding ozone concentration setting",
+      "step_caption_start": "04:17",
+      "step_caption_end": "04:34"
+    },
+    {
+      "step_caption": "Set the oxygen regulator to the appropriate flow rate to achieve the desired ozone concentration",
+      "step_caption_start": "04:34",
+      "step_caption_end": "05:16"
+    }
+  ],
+  "video_length": 657
+}

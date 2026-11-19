@@ -1,0 +1,27 @@
+{
+  "sample_id": 2069,
+  "question": "How to stretch the lower back for pain relief?",
+  "video_id": "QbFcwpVo2yE",
+  "segment_start": "04:28",
+  "segment_end": "05:54",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie prone on your belly, propped up on your forearms, in a relaxed book-reading position.",
+      "step_caption_start": "04:28",
+      "step_caption_end": "04:40"
+    },
+    {
+      "step_caption": "Breathe deeply, in through the nose and out through pursed lips, while holding the position.",
+      "step_caption_start": "04:40",
+      "step_caption_end": "05:09"
+    },
+    {
+      "step_caption": "Press up with your arms to lift your chest, keeping your back relaxed, then lower back onto your forearms, repeating 10 to 20 times.",
+      "step_caption_start": "05:09",
+      "step_caption_end": "05:54"
+    }
+  ],
+  "video_length": 546
+}

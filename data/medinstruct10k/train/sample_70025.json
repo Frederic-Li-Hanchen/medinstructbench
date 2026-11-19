@@ -1,0 +1,30 @@
+{
+  "sample_id": 70025,
+  "video_id": "1gelaCAiFHE",
+  "question": "how to administer activated charcoal per hour protocol?",
+  "segment_start": "01:37",
+  "segment_end": "02:14",
+  "steps_list": [
+    {
+      "step_caption": "Receive permission to administer activated charcoal per our protocol",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Prepare the suction in case it is needed",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Shake the activated charcoal to make sure it is mixed well",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Explain to the patient how to drink the activated charcoal",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:14"
+    }
+  ],
+  "video_length": 180
+}

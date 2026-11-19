@@ -1,0 +1,30 @@
+{
+  "sample_id": 23590,
+  "video_id": "SwJlZnu05Cw",
+  "question": "how to treat someone who is choking?",
+  "segment_start": "00:57",
+  "segment_end": "02:09",
+  "steps_list": [
+    {
+      "step_caption": "Calm and reassure the casualty and encourage them to cough.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Stand behind the casualty, lean them forward, support their upper chest, give 5 sharp back blows, and check the mouth to remove any obstructions.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Stand behind the casualty, lean them forward, place one fist below the breastbone, cup it with the other hand, and give up to 5 abdominal thrusts.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Repeat the cycle of back blows and abdominal thrusts, and call for an ambulance if the obstruction is not cleared.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:09"
+    }
+  ],
+  "video_length": 199
+}

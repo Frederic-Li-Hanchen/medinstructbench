@@ -1,0 +1,25 @@
+{
+  "sample_id": 65647,
+  "video_id": "iAxQ2VrrGUY",
+  "question": "how to adjust the height of the crutches?",
+  "segment_start": "00:17",
+  "segment_end": "02:08",
+  "steps_list": [
+    {
+      "step_caption": "Ask someone to help you measure the correct height.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Alternatively, stand straight and measure up to where the wrist starts.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Use the pins and the holes along the inferior column of the crutches to adjust the height.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:08"
+    }
+  ],
+  "video_length": 227
+}

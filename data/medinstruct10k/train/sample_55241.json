@@ -1,0 +1,30 @@
+{
+  "sample_id": 55241,
+  "video_id": "XDTWRMs07XU",
+  "question": "how to use basic surgical instruments",
+  "segment_start": "00:28",
+  "segment_end": "02:50",
+  "steps_list": [
+    {
+      "step_caption": "Examine the Rampley sponge holder from the basic surgical tray.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Secure a swab onto the Rampley sponge holder to create a swab on a stick.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Hold the Bard Parker scalpel handle correctly to execute a cutting motion.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Inspect the sharp teeth of the Littlewood tissue forceps.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:50"
+    }
+  ],
+  "video_length": 1022
+}

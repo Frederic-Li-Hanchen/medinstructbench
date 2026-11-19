@@ -1,0 +1,40 @@
+{
+  "sample_id": 64529,
+  "video_id": "MBINXunrse8",
+  "question": "how to apply AED electrode pads to a patient?",
+  "segment_start": "02:13",
+  "segment_end": "02:50",
+  "steps_list": [
+    {
+      "step_caption": "Place the placement landmark in the middle of the chest between the victim's nipples.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Allow the two electrode pads to fall into place naturally on the chest.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Pull the first tab to uncover the gel and adhere the pad to the victim's skin.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Pull the second tab to attach the other electrode pad to the victim.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Place your hands on the red crosshair to prepare for chest compressions.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Transition to observe a full rescue demonstration using the AED on a training dummy.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "02:50"
+    }
+  ],
+  "video_length": 896
+}

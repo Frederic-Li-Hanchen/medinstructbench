@@ -1,0 +1,30 @@
+{
+  "sample_id": 28493,
+  "video_id": "lKtfwiwHjLI",
+  "question": "how to position a blood pressure cuff",
+  "segment_start": "09:03",
+  "segment_end": "09:40",
+  "steps_list": [
+    {
+      "step_caption": "Locate the left and right arrows on the blood pressure cuff.",
+      "step_caption_start": "09:03",
+      "step_caption_end": "09:10"
+    },
+    {
+      "step_caption": "Slide the blood pressure cuff onto the patient's arm.",
+      "step_caption_start": "09:10",
+      "step_caption_end": "09:14"
+    },
+    {
+      "step_caption": "Palpate the brachial artery on the inside of the elbow to locate the pulse.",
+      "step_caption_start": "09:14",
+      "step_caption_end": "09:28"
+    },
+    {
+      "step_caption": "Align the appropriate arrow on the cuff about two inches above the artery.",
+      "step_caption_start": "09:28",
+      "step_caption_end": "09:40"
+    }
+  ],
+  "video_length": 792
+}

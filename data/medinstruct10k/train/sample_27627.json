@@ -1,0 +1,25 @@
+{
+  "sample_id": 27627,
+  "video_id": "mKfqZU_V-3o",
+  "question": "how to perform chest compressions during two-rescuer CPR on an adult?",
+  "segment_start": "01:23",
+  "segment_end": "01:53",
+  "steps_list": [
+    {
+      "step_caption": "Deliver two rescue breaths.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Position hands and perform thirty chest compressions.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Deliver two more rescue breaths.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "01:53"
+    }
+  ],
+  "video_length": 145
+}

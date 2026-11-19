@@ -1,0 +1,22 @@
+{
+  "sample_id": 2808,
+  "question": "How to effectively treat AC joint pain?",
+  "video_id": "-Zx3pWhMBjw",
+  "segment_start": "01:53",
+  "segment_end": "03:17",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Place a finger on the AC joint and stack the other finger on top of it.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Rub the AC joint firmly with the stacked fingers for about 30 seconds to a few minutes.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "03:17"
+    }
+  ],
+  "video_length": 233
+}

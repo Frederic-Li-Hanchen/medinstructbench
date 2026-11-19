@@ -1,0 +1,45 @@
+{
+  "sample_id": 2725,
+  "video_id": "sjOStXVvsGU",
+  "question": "how to put on a tourniquet?",
+  "segment_start": "02:16",
+  "segment_end": "03:56",
+  "steps_list": [
+    {
+      "step_caption": "Thread the strap through both loops on the buckle",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Pull the strap tightly and fasten it around the leg using the velcro",
+      "step_caption_start": "02:24",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Open the time strap to expose the windlass",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Turn the windlass rod to tighten the tourniquet",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:32"
+    },
+    {
+      "step_caption": "Secure the windlass rod inside the brackets",
+      "step_caption_start": "03:32",
+      "step_caption_end": "03:35"
+    },
+    {
+      "step_caption": "Fasten the time strap over the brackets",
+      "step_caption_start": "03:35",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Check the wound for bleeding to ensure the tourniquet is effective",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:56"
+    }
+  ],
+  "video_length": 467
+}

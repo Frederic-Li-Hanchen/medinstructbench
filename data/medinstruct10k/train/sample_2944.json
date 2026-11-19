@@ -1,0 +1,25 @@
+{
+  "sample_id": 2944,
+  "video_id": "p2ZAiA-iFIo",
+  "question": "how to apply a tourniquet?",
+  "segment_start": "04:05",
+  "segment_end": "04:31",
+  "steps_list": [
+    {
+      "step_caption": "Put the tourniquet several inches above the wound and get the strap as tight as possible.",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:12"
+    },
+    {
+      "step_caption": "Tighten the windlass until bleeding is controlled.",
+      "step_caption_start": "04:12",
+      "step_caption_end": "04:20"
+    },
+    {
+      "step_caption": "Put the strap over the windlass and secure the time stamp.",
+      "step_caption_start": "04:20",
+      "step_caption_end": "04:31"
+    }
+  ],
+  "video_length": 325
+}

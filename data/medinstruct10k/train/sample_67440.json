@@ -1,0 +1,25 @@
+{
+  "sample_id": 67440,
+  "video_id": "k_7-DlaMloA",
+  "question": "how to put in retainers?",
+  "segment_start": "00:09",
+  "segment_end": "01:52",
+  "steps_list": [
+    {
+      "step_caption": "Take the bottom retainer and push it down into the bottom teeth.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Use hands to adjust the bottom retainer.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Take the top retainer and push it up into the top teeth.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:52"
+    }
+  ],
+  "video_length": 118
+}

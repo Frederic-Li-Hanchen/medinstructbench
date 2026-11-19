@@ -1,0 +1,25 @@
+{
+  "sample_id": 36963,
+  "video_id": "vxNtDF8ucDE",
+  "question": "how to prepare a filtered liquid infusion for a health treatment",
+  "segment_start": "00:46",
+  "segment_end": "01:25",
+  "steps_list": [
+    {
+      "step_caption": "Add purified water to the mixture in the pot.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Pour the mixture from the pot into a glass jar through a funnel.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Remove the funnel and prepare the glass jars for use.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:25"
+    }
+  ],
+  "video_length": 84
+}

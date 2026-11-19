@@ -1,0 +1,27 @@
+{
+  "sample_id": 982,
+  "question": "How can I do bird dog exercise with an elbow tap?",
+  "video_id": "GFus5TyIlCM",
+  "segment_start": "06:10",
+  "segment_end": "06:36",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Get down on all fours in the starting position.",
+      "step_caption_start": "06:10",
+      "step_caption_end": "06:13"
+    },
+    {
+      "step_caption": "Reach the right arm forward and extend the left leg straight back into the bird dog position.",
+      "step_caption_start": "06:13",
+      "step_caption_end": "06:14"
+    },
+    {
+      "step_caption": "Draw the right elbow in to tap the left knee, then extend back out into bird dog, repeating about 10 times on the same side.",
+      "step_caption_start": "06:14",
+      "step_caption_end": "06:36"
+    }
+  ],
+  "video_length": 581
+}

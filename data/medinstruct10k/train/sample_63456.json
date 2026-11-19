@@ -1,0 +1,35 @@
+{
+  "sample_id": 63456,
+  "video_id": "UBiwtgS8tZk",
+  "question": "how to apply minoxidil on the face?",
+  "segment_start": "01:25",
+  "segment_end": "05:32",
+  "steps_list": [
+    {
+      "step_caption": "Get 1ml of minoxidil in the dropper.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Apply minoxidil to one side of the face and spread.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Apply minoxidil to the other side of the face and spread.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Apply minoxidil to the chin and neck and spread.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "04:15"
+    },
+    {
+      "step_caption": "Apply minoxidil to the mustache and spread.",
+      "step_caption_start": "04:15",
+      "step_caption_end": "05:32"
+    }
+  ],
+  "video_length": 404
+}

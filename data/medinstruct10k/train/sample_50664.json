@@ -1,0 +1,25 @@
+{
+  "sample_id": 50664,
+  "video_id": "WEMnRC22oOs",
+  "question": "how to put on rubber gloves for a fecal transplant treatment",
+  "segment_start": "12:23",
+  "segment_end": "13:12",
+  "steps_list": [
+    {
+      "step_caption": "Prepare a vapor rub.",
+      "step_caption_start": "12:23",
+      "step_caption_end": "12:35"
+    },
+    {
+      "step_caption": "Put a latex glove on your left hand.",
+      "step_caption_start": "12:35",
+      "step_caption_end": "12:55"
+    },
+    {
+      "step_caption": "Put a latex glove on your right hand.",
+      "step_caption_start": "12:55",
+      "step_caption_end": "13:12"
+    }
+  ],
+  "video_length": 1780
+}

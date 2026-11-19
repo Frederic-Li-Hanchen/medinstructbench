@@ -1,0 +1,30 @@
+{
+  "sample_id": 19787,
+  "video_id": "QA53VLshmso",
+  "question": "how to fit and mold dental mouth guards using heated distilled water",
+  "segment_start": "00:59",
+  "segment_end": "01:57",
+  "steps_list": [
+    {
+      "step_caption": "Fill a bowl with distilled water.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Heat the bowl of water in the microwave.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Submerge the mouth guard in the heated water.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Remove the heated mouth guard, test its temperature, and mold it against your teeth.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:57"
+    }
+  ],
+  "video_length": 158
+}

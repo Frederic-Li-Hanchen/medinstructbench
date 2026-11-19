@@ -1,0 +1,25 @@
+{
+  "sample_id": 23986,
+  "video_id": "YheJhyQ168Y",
+  "question": "how to use an EpiPen?",
+  "segment_start": "00:40",
+  "segment_end": "01:02",
+  "steps_list": [
+    {
+      "step_caption": "Open the cap of the hard plastic case.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Slide the EpiPen out of the case.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Check the viewing window on the EpiPen.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:02"
+    }
+  ],
+  "video_length": 502
+}

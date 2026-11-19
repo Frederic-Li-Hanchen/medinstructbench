@@ -1,0 +1,25 @@
+{
+  "sample_id": 20229,
+  "video_id": "9bJLK3LK5OA",
+  "question": "how to check for circulation and perform cpr",
+  "segment_start": "02:36",
+  "segment_end": "03:18",
+  "steps_list": [
+    {
+      "step_caption": "Check the victim for bleeding and clear any airway obstruction.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Watch for signs of circulation such as coughing, movement, or normal breathing.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:12"
+    },
+    {
+      "step_caption": "Begin CPR compressions if there are no visible signs of circulation.",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:18"
+    }
+  ],
+  "video_length": 306
+}

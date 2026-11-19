@@ -1,0 +1,25 @@
+{
+  "sample_id": 62726,
+  "video_id": "1ltdyW8Fsfs",
+  "question": "how to replace a MIC-KEY button?",
+  "segment_start": "00:20",
+  "segment_end": "01:16",
+  "steps_list": [
+    {
+      "step_caption": "Inflate the balloon of the new MIC-KEY button with sterile water to test for leaks and proper symmetry.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Deflate the balloon of the new MIC-KEY button by drawing the sterile water back into the syringe.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Insert an empty syringe into the balloon port of the existing MIC-KEY button to prepare for its removal.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:16"
+    }
+  ],
+  "video_length": 199
+}

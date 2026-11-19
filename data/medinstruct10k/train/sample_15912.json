@@ -1,0 +1,45 @@
+{
+  "sample_id": 15912,
+  "video_id": "Dvl9-BuDXCQ",
+  "question": "how to lay a goniometer flat across the forearm?",
+  "segment_start": "00:29",
+  "segment_end": "01:49",
+  "steps_list": [
+    {
+      "step_caption": "Instruct the patient to turn their hand palm up and lay the goniometer flat across the forearm.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Avoid incorrect placements by ensuring the goniometer does not stick up or leave a gap.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Maintain one arm of the goniometer perpendicular to the floor and the other flat across the palmar surface.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Place the goniometer on the anterior side of the forearm to measure supination.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Place the goniometer on the dorsal side of the forearm, proximal to the styloid, to measure pronation.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Instruct the patient to turn their palm down and lay the goniometer flat across the dorsal side of the forearm.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Ensure the measurement is based strictly on the forearm and keep the stationary arm perpendicular to the floor.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:49"
+    }
+  ],
+  "video_length": 157
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 15788,
+  "video_id": "Llae42gRjDA",
+  "question": "how to measure jaw opening range of motion",
+  "segment_start": "00:48",
+  "segment_end": "01:36",
+  "steps_list": [
+    {
+      "step_caption": "Assess the patient's TMJ movement by having them open and close their mouth.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Hold the ruler away from the patient's lips to eye the measurement.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Measure the distance from the bottom of the top teeth to the top of the bottom teeth.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:36"
+    }
+  ],
+  "video_length": 265
+}

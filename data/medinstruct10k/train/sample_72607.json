@@ -1,0 +1,35 @@
+{
+  "sample_id": 72607,
+  "video_id": "bw__wWpHg-E",
+  "question": "how to apply a mallet splint to the finger?",
+  "segment_start": "02:19",
+  "segment_end": "03:51",
+  "steps_list": [
+    {
+      "step_caption": "Place the mallet splint over the distal end of the finger to check the size.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "If the splint covers the PIP joint, remove it for modification.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Cut the splint with scissors to shorten it.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Apply tape around the cut edges to make them smooth.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:42"
+    },
+    {
+      "step_caption": "Place the adjusted splint back onto the finger.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "03:51"
+    }
+  ],
+  "video_length": 627
+}

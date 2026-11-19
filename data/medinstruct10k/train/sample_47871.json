@@ -1,0 +1,20 @@
+{
+  "sample_id": 47871,
+  "video_id": "3hZuPxzQXww",
+  "question": "how to perform a clinical postural and shoulder assessment?",
+  "segment_start": "05:18",
+  "segment_end": "05:32",
+  "steps_list": [
+    {
+      "step_caption": "Instruct the patient to stand up.",
+      "step_caption_start": "05:18",
+      "step_caption_end": "05:27"
+    },
+    {
+      "step_caption": "Have the patient face the wall.",
+      "step_caption_start": "05:27",
+      "step_caption_end": "05:32"
+    }
+  ],
+  "video_length": 619
+}

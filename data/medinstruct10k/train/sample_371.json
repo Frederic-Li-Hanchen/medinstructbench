@@ -1,0 +1,25 @@
+{
+  "sample_id": 371,
+  "video_id": "2W1j5VFLQ7s",
+  "question": "how to place the empty container on the scale?",
+  "segment_start": "01:00",
+  "segment_end": "01:30",
+  "steps_list": [
+    {
+      "step_caption": "Check that the scale is turned on and zeroed.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Place the empty container on the scale.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Tare the scale to remove the weight of the container.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:30"
+    }
+  ],
+  "video_length": 168
+}

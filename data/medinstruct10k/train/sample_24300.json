@@ -1,0 +1,25 @@
+{
+  "sample_id": 24300,
+  "video_id": "wGoHiesVm5o",
+  "question": "how to remove the catheter from the body?",
+  "segment_start": "13:27",
+  "segment_end": "14:26",
+  "steps_list": [
+    {
+      "step_caption": "Remove the tape securing the catheter tubing to the patient's leg.",
+      "step_caption_start": "13:27",
+      "step_caption_end": "13:46"
+    },
+    {
+      "step_caption": "Vigorously swab the balloon port with an alcohol prep pad for 15 to 20 seconds.",
+      "step_caption_start": "13:46",
+      "step_caption_end": "14:05"
+    },
+    {
+      "step_caption": "Attach an empty syringe to the balloon port and withdraw the fluid to deflate the balloon.",
+      "step_caption_start": "14:05",
+      "step_caption_end": "14:26"
+    }
+  ],
+  "video_length": 905
+}

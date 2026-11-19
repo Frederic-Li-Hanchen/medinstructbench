@@ -1,0 +1,25 @@
+{
+  "sample_id": 10864,
+  "video_id": "RXSbKNYtY7w",
+  "question": "how to remove the air from a homemade cold pack?",
+  "segment_start": "01:57",
+  "segment_end": "02:23",
+  "steps_list": [
+    {
+      "step_caption": "Open the sealed bag slightly to release the trapped air.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Fold the top of the bag down to the liquid level to push out the remaining air and seal the bag completely.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Lay the bag flat on the table and press down to distribute the liquid evenly.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:23"
+    }
+  ],
+  "video_length": 230
+}

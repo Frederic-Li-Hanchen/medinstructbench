@@ -1,0 +1,40 @@
+{
+  "sample_id": 69194,
+  "video_id": "twHqPzSDEsk",
+  "question": "how to perform adult CPR",
+  "segment_start": "00:17",
+  "segment_end": "01:51",
+  "steps_list": [
+    {
+      "step_caption": "Call 911 to get emergency medical services.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Open the airway by lifting the chin.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Check for breathing for 5 seconds.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Give two breaths to the person.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Check for the pulse for 10 seconds.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Place the hands in the middle of the chest and start compressions.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:51"
+    }
+  ],
+  "video_length": 206
+}

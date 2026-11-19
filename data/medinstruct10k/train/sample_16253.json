@@ -1,0 +1,25 @@
+{
+  "sample_id": 16253,
+  "video_id": "91O0z6XaUCA",
+  "question": "how to alleviate the burning sensation from hot peppers",
+  "segment_start": "00:16",
+  "segment_end": "01:05",
+  "steps_list": [
+    {
+      "step_caption": "Avoid drinking water, as it has no effect on the burning sensation caused by the lipo-soluble capsaicin.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Drink a glass of milk to utilize its casein content, which destroys the capsaicin and relieves the pain.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Remove the membrane of the hot pepper while retaining the pulp and seeds to lessen the burn when cooking.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:05"
+    }
+  ],
+  "video_length": 75
+}

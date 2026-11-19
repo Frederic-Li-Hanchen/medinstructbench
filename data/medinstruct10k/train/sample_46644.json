@@ -1,0 +1,85 @@
+{
+  "sample_id": 46644,
+  "video_id": "1tYIpX7say0",
+  "question": "how to perform a fecal occult blood test",
+  "segment_start": "23:24",
+  "segment_end": "25:41",
+  "steps_list": [
+    {
+      "step_caption": "Explain the procedure to the patient.",
+      "step_caption_start": "23:24",
+      "step_caption_end": "23:28"
+    },
+    {
+      "step_caption": "Wash your hands and put on gloves.",
+      "step_caption_start": "23:28",
+      "step_caption_end": "23:32"
+    },
+    {
+      "step_caption": "Offer a bedpan or assist the patient to a commode to collect a stool specimen.",
+      "step_caption_start": "23:32",
+      "step_caption_end": "23:38"
+    },
+    {
+      "step_caption": "Transport the collected stool specimen to the bathroom.",
+      "step_caption_start": "23:38",
+      "step_caption_end": "23:44"
+    },
+    {
+      "step_caption": "Open the fecal occult blood test packet.",
+      "step_caption_start": "23:44",
+      "step_caption_end": "23:47"
+    },
+    {
+      "step_caption": "Use a tongue blade to apply a smear of stool to box A, then use the other end to apply stool from a different area of the specimen to box B.",
+      "step_caption_start": "23:47",
+      "step_caption_end": "24:05"
+    },
+    {
+      "step_caption": "Close the front flap of the test packet.",
+      "step_caption_start": "24:05",
+      "step_caption_end": "24:08"
+    },
+    {
+      "step_caption": "Turn the test packet over and open the back flap.",
+      "step_caption_start": "24:08",
+      "step_caption_end": "24:13"
+    },
+    {
+      "step_caption": "Apply developing solution to boxes A and B.",
+      "step_caption_start": "24:13",
+      "step_caption_end": "24:20"
+    },
+    {
+      "step_caption": "Wait the specified amount of time for the test to develop.",
+      "step_caption_start": "24:20",
+      "step_caption_end": "24:30"
+    },
+    {
+      "step_caption": "Observe the test paper for any color changes to interpret the results.",
+      "step_caption_start": "24:30",
+      "step_caption_end": "24:44"
+    },
+    {
+      "step_caption": "Dispose of the test packet and tongue blade in a biohazard bag.",
+      "step_caption_start": "24:44",
+      "step_caption_end": "24:49"
+    },
+    {
+      "step_caption": "Empty the remaining stool specimen into the toilet.",
+      "step_caption_start": "24:49",
+      "step_caption_end": "24:54"
+    },
+    {
+      "step_caption": "Send the undeveloped sample to the laboratory if the test is not developed on the unit.",
+      "step_caption_start": "24:54",
+      "step_caption_end": "25:09"
+    },
+    {
+      "step_caption": "Rinse the collection equipment and conclude the procedure.",
+      "step_caption_start": "25:09",
+      "step_caption_end": "25:41"
+    }
+  ],
+  "video_length": 1543
+}

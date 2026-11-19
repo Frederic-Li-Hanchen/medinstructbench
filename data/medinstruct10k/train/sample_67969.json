@@ -1,0 +1,30 @@
+{
+  "sample_id": 67969,
+  "video_id": "QQuyzOlG3Bk",
+  "question": "how to perform a monofilament sensory test on the feet?",
+  "segment_start": "21:17",
+  "segment_end": "25:04",
+  "steps_list": [
+    {
+      "step_caption": "Test the monofilament on the patient's chest to establish a baseline sensation.",
+      "step_caption_start": "21:17",
+      "step_caption_end": "21:51"
+    },
+    {
+      "step_caption": "Perform the test on the plantar surface of the foot, avoiding calluses.",
+      "step_caption_start": "21:51",
+      "step_caption_end": "22:58"
+    },
+    {
+      "step_caption": "Perform the test on the dorsal aspect of the distal phalanx of the great toe.",
+      "step_caption_start": "22:58",
+      "step_caption_end": "24:03"
+    },
+    {
+      "step_caption": "Determine the score based on the patient's responses.",
+      "step_caption_start": "24:03",
+      "step_caption_end": "25:04"
+    }
+  ],
+  "video_length": 1626
+}

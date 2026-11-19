@@ -1,0 +1,30 @@
+{
+  "sample_id": 51867,
+  "video_id": "37xc1SbdlfI",
+  "question": "how to treat a finger cut using superglue and bandages",
+  "segment_start": "09:02",
+  "segment_end": "10:02",
+  "steps_list": [
+    {
+      "step_caption": "Apply superglue into the cut using a toothpick and pinch the skin closed.",
+      "step_caption_start": "09:02",
+      "step_caption_end": "09:11"
+    },
+    {
+      "step_caption": "Apply an adhesive bandage or self-adherent wrap to keep the cut stabilized and protected.",
+      "step_caption_start": "09:11",
+      "step_caption_end": "09:35"
+    },
+    {
+      "step_caption": "Scrape away any remaining superglue once it begins to flake off.",
+      "step_caption_start": "09:35",
+      "step_caption_end": "09:48"
+    },
+    {
+      "step_caption": "Continue covering the cut with a bandage until the skin is fully healed.",
+      "step_caption_start": "09:48",
+      "step_caption_end": "10:02"
+    }
+  ],
+  "video_length": 733
+}

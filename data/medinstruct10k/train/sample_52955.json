@@ -1,0 +1,25 @@
+{
+  "sample_id": 52955,
+  "video_id": "D5uywZB79HY",
+  "question": "how to measure shoulder external rotation using a goniometer?",
+  "segment_start": "04:06",
+  "segment_end": "04:58",
+  "steps_list": [
+    {
+      "step_caption": "Position the subject seated with the humerus adducted, the elbow at 90 degrees, and the forearm in mid-position perpendicular to the body.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:39"
+    },
+    {
+      "step_caption": "Place the axis of the goniometer on the olecranon of the elbow, aligning the stationary and movable bars parallel to the forearm.",
+      "step_caption_start": "04:39",
+      "step_caption_end": "04:50"
+    },
+    {
+      "step_caption": "Swing the client's forearm out from the body through a horizontal plane of movement while keeping the humerus adducted.",
+      "step_caption_start": "04:50",
+      "step_caption_end": "04:58"
+    }
+  ],
+  "video_length": 463
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 8348,
+  "video_id": "Uj1QtIM8500",
+  "question": "how to check if a contact lens is right side in or inside out?",
+  "segment_start": "00:14",
+  "segment_end": "01:31",
+  "steps_list": [
+    {
+      "step_caption": "Inspect the lens for any defects.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Look at the lens from the side to see if the edges curve up like a bowl or curve outward.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Perform the taco test by pinching the lens from the sides to see if it curls in or out.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Put the lens in your eye; if it's uncomfortable, it might be inside out.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:31"
+    }
+  ],
+  "video_length": 156
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 54912,
+  "video_id": "vEP8dPh11m8",
+  "question": "how to tape the plantar surface of the foot",
+  "segment_start": "02:37",
+  "segment_end": "02:54",
+  "steps_list": [
+    {
+      "step_caption": "Pull the big toe up.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Ask the patient to point their toes toward the ceiling.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Squeeze the sides of the midfoot and push down on the plantar surface.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "02:54"
+    }
+  ],
+  "video_length": 401
+}

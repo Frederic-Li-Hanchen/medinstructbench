@@ -1,0 +1,25 @@
+{
+  "sample_id": 50672,
+  "video_id": "WEMnRC22oOs",
+  "question": "how to clean up after a fecal transplant",
+  "segment_start": "25:43",
+  "segment_end": "26:29",
+  "steps_list": [
+    {
+      "step_caption": "Place used supplies in a garbage bag.",
+      "step_caption_start": "25:43",
+      "step_caption_end": "25:54"
+    },
+    {
+      "step_caption": "Squeeze the leftover slurry into the toilet.",
+      "step_caption_start": "25:54",
+      "step_caption_end": "26:19"
+    },
+    {
+      "step_caption": "Clean the bulb with soap and water.",
+      "step_caption_start": "26:19",
+      "step_caption_end": "26:29"
+    }
+  ],
+  "video_length": 1780
+}

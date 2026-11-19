@@ -1,0 +1,25 @@
+{
+  "sample_id": 58311,
+  "video_id": "EYd7OnCt7ug",
+  "question": "how to take a bone marrow smear?",
+  "segment_start": "01:35",
+  "segment_end": "03:05",
+  "steps_list": [
+    {
+      "step_caption": "Aspirate 0.2-2 ml of bone marrow using a syringe.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Place drops of the aspirated blood on glass slides, make smears, and dry them with a fan.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Use a new needle to aspirate 4-5 ml of bone marrow with heparin for flow cytometry.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "03:05"
+    }
+  ],
+  "video_length": 276
+}

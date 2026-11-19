@@ -1,0 +1,32 @@
+{
+  "sample_id": 1798,
+  "question": "How to use ear thermometer to take the temperature?",
+  "video_id": "70dA8B8u6Bw",
+  "segment_start": "02:41",
+  "segment_end": "03:02",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the probe snugly into the ear canal and direct it towards the opposite temple.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Keep the thermometer steady and press the start button.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Hold the thermometer in place until the long beep sounds and the green ExacTemp light illuminates.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Remove the thermometer from the ear.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:02"
+    }
+  ],
+  "video_length": 271
+}

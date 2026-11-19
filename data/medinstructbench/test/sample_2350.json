@@ -1,0 +1,32 @@
+{
+  "sample_id": 2350,
+  "question": "How to do a side steps up with the band?",
+  "video_id": "XMfZT9Hysnc",
+  "segment_start": "06:29",
+  "segment_end": "07:05",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand with feet together and tie the resistance band around your knees.",
+      "step_caption_start": "06:29",
+      "step_caption_end": "06:37"
+    },
+    {
+      "step_caption": "Sit back into a slight squat position with hands on your hips.",
+      "step_caption_start": "06:37",
+      "step_caption_end": "06:40"
+    },
+    {
+      "step_caption": "Step out to the side against the band without letting your feet touch, keeping knees aligned over toes, for 15 steps, repeated 3 times.",
+      "step_caption_start": "06:40",
+      "step_caption_end": "06:57"
+    },
+    {
+      "step_caption": "Side-step back in the opposite direction against the band, taking 15 steps for 3 sets.",
+      "step_caption_start": "06:57",
+      "step_caption_end": "07:05"
+    }
+  ],
+  "video_length": 562
+}

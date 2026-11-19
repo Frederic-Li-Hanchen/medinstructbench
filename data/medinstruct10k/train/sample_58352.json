@@ -1,0 +1,30 @@
+{
+  "sample_id": 58352,
+  "video_id": "x6beq7kGZIw",
+  "question": "how to treat an ankle sprain with a cold pack?",
+  "segment_start": "05:02",
+  "segment_end": "06:36",
+  "steps_list": [
+    {
+      "step_caption": "Set up a leg wedge and pillow to prepare for ankle elevation.",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:52"
+    },
+    {
+      "step_caption": "Lie back and elevate your legs on the wedge.",
+      "step_caption_start": "05:52",
+      "step_caption_end": "06:00"
+    },
+    {
+      "step_caption": "Apply a cold pack to the injured side of the ankle.",
+      "step_caption_start": "06:00",
+      "step_caption_end": "06:05"
+    },
+    {
+      "step_caption": "Wrap an elastic bandage securely around the ankle to hold the cold pack in place.",
+      "step_caption_start": "06:05",
+      "step_caption_end": "06:36"
+    }
+  ],
+  "video_length": 832
+}

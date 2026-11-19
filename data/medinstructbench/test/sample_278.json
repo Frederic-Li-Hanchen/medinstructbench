@@ -1,0 +1,32 @@
+{
+  "sample_id": 278,
+  "question": "How to give rescue breath to a child in case of emergency?",
+  "video_id": "wtJwYwJP_cQ",
+  "segment_start": "01:23",
+  "segment_end": "01:40",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the rescue mask over the child's mouth and nose.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Open the airway with a head tilt, chin lift.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Give two rescue breaths through the mask.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Resume chest compressions, giving 30 compressions.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:40"
+    }
+  ],
+  "video_length": 114
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 8064,
+  "video_id": "1sPvcTfyb1I",
+  "question": "how to use crutches for a non-weight bearing limp?",
+  "segment_start": "00:03",
+  "segment_end": "01:36",
+  "steps_list": [
+    {
+      "step_caption": "Shuffle to the edge of the chair, hold both crutches in one hand, push up from the chair, and stand on your good leg.",
+      "step_caption_start": "00:03",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Place one crutch in each hand, move the crutches forward, and hop to them with your good leg to walk.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Hold both crutches in one hand, grasp the banister with your other hand, and hop up the stairs using your good leg.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Place the crutch on the step below, support your weight on the banister and crutch, and hop down with your good leg.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Back up to the chair, transfer both crutches to one hand, reach back for the armrest, and lower yourself down.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:36"
+    }
+  ],
+  "video_length": 106
+}

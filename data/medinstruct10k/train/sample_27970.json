@@ -1,0 +1,20 @@
+{
+  "sample_id": 27970,
+  "video_id": "dw6OInGsrGc",
+  "question": "how to clean the hearing aid?",
+  "segment_start": "00:37",
+  "segment_end": "00:53",
+  "steps_list": [
+    {
+      "step_caption": "Brush the hearing aid.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Brush the ear mold.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:53"
+    }
+  ],
+  "video_length": 167
+}

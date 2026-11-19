@@ -1,0 +1,27 @@
+{
+  "sample_id": 282,
+  "question": "How to heal a tennis elbow using a stick?",
+  "video_id": "OfMZ3mm-334",
+  "segment_start": "07:26",
+  "segment_end": "09:10",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Hold the stick behind your back with the painful arm low, back of your hand against your buttock, and the other hand gripping the top with the palm facing your head.",
+      "step_caption_start": "07:26",
+      "step_caption_end": "08:07"
+    },
+    {
+      "step_caption": "Pull the stick upward with the top hand to stretch the painful shoulder into internal rotation.",
+      "step_caption_start": "08:07",
+      "step_caption_end": "08:32"
+    },
+    {
+      "step_caption": "Perform the chicken-wing stretch by keeping the stick low at your side and levering it back to increase internal rotation.",
+      "step_caption_start": "08:32",
+      "step_caption_end": "09:10"
+    }
+  ],
+  "video_length": 747
+}

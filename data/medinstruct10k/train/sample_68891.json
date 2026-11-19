@@ -1,0 +1,35 @@
+{
+  "sample_id": 68891,
+  "video_id": "A5TLBEzulcE",
+  "question": "how to vent a gastrostomy button",
+  "segment_start": "09:31",
+  "segment_end": "10:52",
+  "steps_list": [
+    {
+      "step_caption": "Attach the feeding extension tube to the Mic-Key button.",
+      "step_caption_start": "09:31",
+      "step_caption_end": "09:55"
+    },
+    {
+      "step_caption": "Place a syringe without a plunger into the feeding port, unclamp the tube, and release air.",
+      "step_caption_start": "09:55",
+      "step_caption_end": "10:06"
+    },
+    {
+      "step_caption": "Disconnect the extension tube and close the flap on the Mic-Key button.",
+      "step_caption_start": "10:06",
+      "step_caption_end": "10:12"
+    },
+    {
+      "step_caption": "Insert a decompression tube into the Bard button.",
+      "step_caption_start": "10:12",
+      "step_caption_end": "10:27"
+    },
+    {
+      "step_caption": "Insert a syringe without a plunger into the decompression tube to release air, then disconnect.",
+      "step_caption_start": "10:27",
+      "step_caption_end": "10:52"
+    }
+  ],
+  "video_length": 834
+}

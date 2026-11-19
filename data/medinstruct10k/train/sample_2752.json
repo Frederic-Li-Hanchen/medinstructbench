@@ -1,0 +1,40 @@
+{
+  "sample_id": 2752,
+  "video_id": "PYDuGbytqlo",
+  "question": "how to apply an improvised tourniquet to stop bleeding?",
+  "segment_start": "00:07",
+  "segment_end": "02:27",
+  "steps_list": [
+    {
+      "step_caption": "Select an improvised tourniquet material that is one to two inches wide.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Determine the proper placement for the tourniquet above the wound on soft tissue.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Wrap the tourniquet material securely around the injured limb.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Tie a half square knot with the ends of the tourniquet material.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Place a windlass directly over the half knot.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Tie the second half of the square knot over the windlass to secure it.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:27"
+    }
+  ],
+  "video_length": 274
+}

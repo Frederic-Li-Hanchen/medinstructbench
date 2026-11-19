@@ -1,0 +1,32 @@
+{
+  "sample_id": 1997,
+  "question": "How to conduct a modified Allen test to find out if the blood flow to your hand is normal.",
+  "video_id": "MTqUG4TUeIo",
+  "segment_start": "00:21",
+  "segment_end": "01:10",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Compress both the radial and ulnar arteries at the wrist until the palm appears blanched.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Elevate the patient's hand to speed up blanching of the palm.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Have the patient repeatedly open and clench the fist while the arteries remain compressed.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Release the ulnar artery while maintaining radial compression and watch for the hand to flush within 5\u201315 seconds.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "01:10"
+    }
+  ],
+  "video_length": 112
+}

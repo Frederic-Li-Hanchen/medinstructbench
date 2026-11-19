@@ -1,0 +1,20 @@
+{
+  "sample_id": 14597,
+  "video_id": "UAlcTAuK42s",
+  "question": "how to perform a blood draw",
+  "segment_start": "01:40",
+  "segment_end": "03:06",
+  "steps_list": [
+    {
+      "step_caption": "Verify the patient's identity using two identifiers and review the laboratory labels and order of draw.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Dispose of the needle immediately in a sharps container and label the collected specimen tubes.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "03:06"
+    }
+  ],
+  "video_length": 476
+}

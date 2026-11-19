@@ -1,0 +1,45 @@
+{
+  "sample_id": 72118,
+  "video_id": "y37ai6So-oc",
+  "question": "how to perform infant CPR",
+  "segment_start": "06:41",
+  "segment_end": "08:26",
+  "steps_list": [
+    {
+      "step_caption": "Check the baby's airways for any clear objects",
+      "step_caption_start": "06:41",
+      "step_caption_end": "06:54"
+    },
+    {
+      "step_caption": "Listen and observe to check if the baby is breathing",
+      "step_caption_start": "06:54",
+      "step_caption_end": "07:04"
+    },
+    {
+      "step_caption": "Tilt the baby's head back to open the airway",
+      "step_caption_start": "07:04",
+      "step_caption_end": "07:08"
+    },
+    {
+      "step_caption": "Give five rescue breaths covering the baby's nose and mouth",
+      "step_caption_start": "07:08",
+      "step_caption_end": "07:21"
+    },
+    {
+      "step_caption": "Position two fingers between the baby's nipples for chest compressions",
+      "step_caption_start": "07:21",
+      "step_caption_end": "07:28"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions using two fingers at a steady rhythm",
+      "step_caption_start": "07:28",
+      "step_caption_end": "08:06"
+    },
+    {
+      "step_caption": "Continue with cycles of two rescue breaths and 30 chest compressions until help arrives",
+      "step_caption_start": "08:06",
+      "step_caption_end": "08:26"
+    }
+  ],
+  "video_length": 543
+}

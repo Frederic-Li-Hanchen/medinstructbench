@@ -1,0 +1,30 @@
+{
+  "sample_id": 65215,
+  "video_id": "J1Js0-1Vr6I",
+  "question": "how to measure lumbar extension range of motion using a goniometer?",
+  "segment_start": "02:27",
+  "segment_end": "04:47",
+  "steps_list": [
+    {
+      "step_caption": "Familiarize yourself with the anatomical landmarks, proper goniometer alignment, and expected normal range of motion.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "03:36"
+    },
+    {
+      "step_caption": "Prepare the patient in a standing position and palpate the pelvis to locate the required anatomical landmarks.",
+      "step_caption_start": "03:36",
+      "step_caption_end": "04:12"
+    },
+    {
+      "step_caption": "Instruct the patient to actively extend their lower back, stopping them when the pelvis begins to move.",
+      "step_caption_start": "04:12",
+      "step_caption_end": "04:31"
+    },
+    {
+      "step_caption": "Align the goniometer along the established landmarks while the patient holds the position to measure the angle of extension.",
+      "step_caption_start": "04:31",
+      "step_caption_end": "04:47"
+    }
+  ],
+  "video_length": 293
+}

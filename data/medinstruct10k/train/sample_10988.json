@@ -1,0 +1,25 @@
+{
+  "sample_id": 10988,
+  "video_id": "DwI8W2qEp0s",
+  "question": "how to reduce eye puffiness with frozen peas and paper towels?",
+  "segment_start": "00:31",
+  "segment_end": "01:45",
+  "steps_list": [
+    {
+      "step_caption": "Put a small amount of frozen peas in a ziplock bag and place it directly over your eyes.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Fold a paper towel into a square, wet it, and place it in the freezer.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Remove the frozen paper towel from the freezer and apply it to your eye until it melts.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:45"
+    }
+  ],
+  "video_length": 124
+}

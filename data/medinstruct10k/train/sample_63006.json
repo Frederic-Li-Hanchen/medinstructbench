@@ -1,0 +1,40 @@
+{
+  "sample_id": 63006,
+  "video_id": "et8PMDD9IDg",
+  "question": "how to use a gastrostomy extension set for feeding and winding (venting)",
+  "segment_start": "06:16",
+  "segment_end": "07:41",
+  "steps_list": [
+    {
+      "step_caption": "Secure the extension set to the patient using medical tape.",
+      "step_caption_start": "06:16",
+      "step_caption_end": "06:46"
+    },
+    {
+      "step_caption": "Attach a syringe without a plunger to the extension set to prepare for winding.",
+      "step_caption_start": "06:46",
+      "step_caption_end": "06:56"
+    },
+    {
+      "step_caption": "Open the extension set clamp to allow wind and gastric juice to bubble into the syringe.",
+      "step_caption_start": "06:56",
+      "step_caption_end": "07:01"
+    },
+    {
+      "step_caption": "Close the extension set clamp and insert the plunger into the syringe to prevent stomach juices from spilling.",
+      "step_caption_start": "07:01",
+      "step_caption_end": "07:22"
+    },
+    {
+      "step_caption": "Close the tubing clamp and remove the syringe from the extension set.",
+      "step_caption_start": "07:22",
+      "step_caption_end": "07:25"
+    },
+    {
+      "step_caption": "Detach the extension set from the mini button when the patient is not feeding.",
+      "step_caption_start": "07:25",
+      "step_caption_end": "07:41"
+    }
+  ],
+  "video_length": 499
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 66379,
+  "video_id": "cj1p5ITOdmc",
+  "question": "how to dress the catheter?",
+  "segment_start": "03:24",
+  "segment_end": "03:37",
+  "steps_list": [
+    {
+      "step_caption": "Wipe the area under the catheter.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Apply a tegaderm to the site.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:37"
+    }
+  ],
+  "video_length": 244
+}

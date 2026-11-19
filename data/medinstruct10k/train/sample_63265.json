@@ -1,0 +1,40 @@
+{
+  "sample_id": 63265,
+  "video_id": "BS39qXij-Jg",
+  "question": "how to use a victoza pen?",
+  "segment_start": "00:00",
+  "segment_end": "02:09",
+  "steps_list": [
+    {
+      "step_caption": "Check the pen label.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:17"
+    },
+    {
+      "step_caption": "Twist or screw on a new needle.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Check the flow in the pen.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Select the dose.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Inject the dose.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Remove the needle and put the pen cap back on.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "02:09"
+    }
+  ],
+  "video_length": 140
+}

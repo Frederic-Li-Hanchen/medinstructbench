@@ -1,0 +1,27 @@
+{
+  "sample_id": 1113,
+  "question": "How to immediately combat your addiction to cracking your neck?",
+  "video_id": "yPm8Fftp4Dk",
+  "segment_start": "02:01",
+  "segment_end": "02:46",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "When the urge to crack your neck comes, lower your chin to your chest and let your head fall forward to stretch the back of the neck.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Lean your head to the right as you let it fall forward.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Lean your head to the other side while letting it fall forward.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:46"
+    }
+  ],
+  "video_length": 468
+}

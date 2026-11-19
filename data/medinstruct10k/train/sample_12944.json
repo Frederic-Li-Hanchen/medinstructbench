@@ -1,0 +1,20 @@
+{
+  "sample_id": 12944,
+  "video_id": "EWFNJdQixTg",
+  "question": "how to assess for patency after withdrawing a syringe?",
+  "segment_start": "05:16",
+  "segment_end": "05:38",
+  "steps_list": [
+    {
+      "step_caption": "Withdraw the syringe.",
+      "step_caption_start": "05:16",
+      "step_caption_end": "05:21"
+    },
+    {
+      "step_caption": "Flush the tube with 30 milliliters of water.",
+      "step_caption_start": "05:21",
+      "step_caption_end": "05:38"
+    }
+  ],
+  "video_length": 541
+}

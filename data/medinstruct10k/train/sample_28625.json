@@ -1,0 +1,30 @@
+{
+  "sample_id": 28625,
+  "video_id": "JzNDRVIZLcs",
+  "question": "how to position a patient for a log roll",
+  "segment_start": "05:17",
+  "segment_end": "05:49",
+  "steps_list": [
+    {
+      "step_caption": "Kneel down next to the patient.",
+      "step_caption_start": "05:17",
+      "step_caption_end": "05:32"
+    },
+    {
+      "step_caption": "Place the patient's right arm above the head.",
+      "step_caption_start": "05:32",
+      "step_caption_end": "05:38"
+    },
+    {
+      "step_caption": "Place the patient's left arm across the chest.",
+      "step_caption_start": "05:38",
+      "step_caption_end": "05:43"
+    },
+    {
+      "step_caption": "Position hands on the patient's shoulder, hips, and legs.",
+      "step_caption_start": "05:43",
+      "step_caption_end": "05:49"
+    }
+  ],
+  "video_length": 564
+}

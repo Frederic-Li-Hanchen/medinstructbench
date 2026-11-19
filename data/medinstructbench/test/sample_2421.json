@@ -1,0 +1,37 @@
+{
+  "sample_id": 2421,
+  "question": "How to massage the golfer's elbow area using a lacrosse ball for wrist pain?",
+  "video_id": "T1k2Sy1k8xc",
+  "segment_start": "01:59",
+  "segment_end": "02:33",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Locate the golfer's elbow area on the inner forearm near the medial epicondyle where the flexor muscle bulk lies.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Turn the elbow in and tense the forearm to find the muscle, then squeeze the area.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Place the lacrosse ball under the inner forearm on the tensed muscle area.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Roll the forearm longitudinally over the ball with 8-10 slow, heavy strokes.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Rest for about a minute.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:33"
+    }
+  ],
+  "video_length": 254
+}

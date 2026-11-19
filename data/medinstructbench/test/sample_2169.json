@@ -1,0 +1,57 @@
+{
+  "sample_id": 2169,
+  "question": "How to put on a dorsal night split for foot pain relief?",
+  "video_id": "d-ZV_zxc5Ek",
+  "segment_start": "00:10",
+  "segment_end": "00:54",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Slide the toes through the top of the splint sleeve.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:13"
+    },
+    {
+      "step_caption": "Secure the Velcro straps on top of the foot.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Bring the heel strap up around the heel and secure the Velcro under the dorsal strap.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:21"
+    },
+    {
+      "step_caption": "Wrap the largest strap around the calf and secure it at the top.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Slide the patient's toes into the splint sleeve.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Secure both sides of the forefoot Velcro strap.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Position the patient's heel into the heel opening of the splint.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Bring the heel strap up and secure it with Velcro on top of the ankle.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Wrap the largest strap around the calf and secure it with Velcro.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:54"
+    }
+  ],
+  "video_length": 58
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 24406,
+  "video_id": "4YjFZoQ47do",
+  "question": "how to clean up after a catheter insertion?",
+  "segment_start": "10:25",
+  "segment_end": "11:39",
+  "steps_list": [
+    {
+      "step_caption": "Dispose of the syringe used for the catheter balloon.",
+      "step_caption_start": "10:25",
+      "step_caption_end": "10:33"
+    },
+    {
+      "step_caption": "Place the collection bag at the end of the bed.",
+      "step_caption_start": "10:33",
+      "step_caption_end": "10:48"
+    },
+    {
+      "step_caption": "Tape the catheter to the patient's thigh.",
+      "step_caption_start": "10:48",
+      "step_caption_end": "11:01"
+    },
+    {
+      "step_caption": "Remove the surgical drapes and discard the garbage.",
+      "step_caption_start": "11:01",
+      "step_caption_end": "11:24"
+    },
+    {
+      "step_caption": "Wipe off the betadine with a wet washcloth.",
+      "step_caption_start": "11:24",
+      "step_caption_end": "11:39"
+    }
+  ],
+  "video_length": 819
+}

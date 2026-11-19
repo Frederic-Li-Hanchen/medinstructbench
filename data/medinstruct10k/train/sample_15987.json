@@ -1,0 +1,25 @@
+{
+  "sample_id": 15987,
+  "video_id": "b79_Imrc_7M",
+  "question": "how to use a goniometer app to measure joint range of motion?",
+  "segment_start": "00:18",
+  "segment_end": "00:43",
+  "steps_list": [
+    {
+      "step_caption": "Open the app and observe the initial true vertical reference point.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Tap the 'Start' button to activate measurement mode.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Identify the physical angle or joint to be measured.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:43"
+    }
+  ],
+  "video_length": 210
+}

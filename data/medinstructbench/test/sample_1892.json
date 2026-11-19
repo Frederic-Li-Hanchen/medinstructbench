@@ -1,0 +1,27 @@
+{
+  "sample_id": 1892,
+  "question": "How to measure the stomas using the measuring card?",
+  "video_id": "h8CtsPAaa5Y",
+  "segment_start": "06:28",
+  "segment_end": "07:18",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Place the measuring card flush against the skin and try openings until one leaves about a 1/8-inch gap around the stoma.",
+      "step_caption_start": "06:28",
+      "step_caption_end": "07:10"
+    },
+    {
+      "step_caption": "Read the diameter printed under the correctly fitting opening.",
+      "step_caption_start": "07:10",
+      "step_caption_end": "07:14"
+    },
+    {
+      "step_caption": "Match the measured size to the opening on the skin barrier of the pouch.",
+      "step_caption_start": "07:14",
+      "step_caption_end": "07:18"
+    }
+  ],
+  "video_length": 671
+}

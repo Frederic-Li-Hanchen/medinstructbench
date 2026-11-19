@@ -1,0 +1,30 @@
+{
+  "sample_id": 50667,
+  "video_id": "WEMnRC22oOs",
+  "question": "How to prepare a stool mixture for a fecal transplant?",
+  "segment_start": "16:39",
+  "segment_end": "19:11",
+  "steps_list": [
+    {
+      "step_caption": "Put on gloves.",
+      "step_caption_start": "16:39",
+      "step_caption_end": "16:43"
+    },
+    {
+      "step_caption": "Secure the blender firmly to its base.",
+      "step_caption_start": "16:43",
+      "step_caption_end": "17:25"
+    },
+    {
+      "step_caption": "Blend the mixture.",
+      "step_caption_start": "17:25",
+      "step_caption_end": "17:48"
+    },
+    {
+      "step_caption": "Pour the blended mixture into a container.",
+      "step_caption_start": "17:48",
+      "step_caption_end": "19:11"
+    }
+  ],
+  "video_length": 1780
+}

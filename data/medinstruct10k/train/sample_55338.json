@@ -1,0 +1,25 @@
+{
+  "sample_id": 55338,
+  "video_id": "i5GUujKhTNA",
+  "question": "how to treat a wart with duct tape?",
+  "segment_start": "00:50",
+  "segment_end": "01:37",
+  "steps_list": [
+    {
+      "step_caption": "Locate the wart on your finger.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Take a roll of duct tape.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Apply the duct tape on the wart and let it stay for a while.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:37"
+    }
+  ],
+  "video_length": 221
+}

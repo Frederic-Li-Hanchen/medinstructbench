@@ -1,0 +1,40 @@
+{
+  "sample_id": 5750,
+  "video_id": "kpj0N4e_aTc",
+  "question": "how to put on an arm sling?",
+  "segment_start": "00:08",
+  "segment_end": "01:01",
+  "steps_list": [
+    {
+      "step_caption": "Place the affected arm in the fold of the sling.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:13"
+    },
+    {
+      "step_caption": "Place the patient's thumb in the thumb loop to prevent wrist drop.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Wrap the strap around the back and over the opposite shoulder, securing it with the hook and loop closure.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Verify that the sling extends to the first joint line on the pinky finger for a proper fit.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Slide the strap through the buckle and adjust to the proper height if using a buckle closure model.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Adjust the straps on the back for a precise fit and position the shoulder pad if included.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:01"
+    }
+  ],
+  "video_length": 93
+}

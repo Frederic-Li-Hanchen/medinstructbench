@@ -1,0 +1,35 @@
+{
+  "sample_id": 65017,
+  "video_id": "3aGg_PMGwws",
+  "question": "how to get your contacts out of the eye?",
+  "segment_start": "00:32",
+  "segment_end": "02:35",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Put eye solution in your eye contact case",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Take the contact out of your right eye",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Learn about an alternative method",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Take the contact out of your left eye",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:35"
+    }
+  ],
+  "video_length": 189
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 70306,
+  "video_id": "4ghUnaXgSXE",
+  "question": "how to prepare for and insert contact lenses",
+  "segment_start": "00:34",
+  "segment_end": "01:00",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands with an antibacterial wash.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Place a towel over the sink to prevent losing the contact lens.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Position the contact lens on the tip of your dry finger with the edges facing up.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Use your index or middle finger to lift your upper eyelid.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:00"
+    }
+  ],
+  "video_length": 254
+}

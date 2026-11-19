@@ -1,0 +1,30 @@
+{
+  "sample_id": 16835,
+  "video_id": "Dfz8Ga1vtQo",
+  "question": "how to repair a water flosser handle by replacing the internal tubing",
+  "segment_start": "02:10",
+  "segment_end": "03:52",
+  "steps_list": [
+    {
+      "step_caption": "Slide the replacement tubing onto the internal connection points.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Use a soldering iron to widen the hole in the handle casing to accommodate the thicker tubing.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Place the top casing back onto the handle, secure it with super glue, and reattach the cap.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Wedge the internal mechanism back into the bottom casing, ensuring the small spring remains in place, and snap the button back on.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:52"
+    }
+  ],
+  "video_length": 232
+}

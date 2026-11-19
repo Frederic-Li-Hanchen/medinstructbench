@@ -1,0 +1,20 @@
+{
+  "sample_id": 21958,
+  "video_id": "CQVg8Tv5yQ0",
+  "question": "how to prepare and check an insulin dose for injection",
+  "segment_start": "02:03",
+  "segment_end": "02:17",
+  "steps_list": [
+    {
+      "step_caption": "Remove the needle from the bottle.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Double-check the dose to ensure you have the prescribed amount of insulin.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:17"
+    }
+  ],
+  "video_length": 206
+}

@@ -1,0 +1,37 @@
+{
+  "sample_id": 1774,
+  "question": "How to treat medial epicondylitis with a cup?",
+  "video_id": "xCZoFTVKJQk",
+  "segment_start": "04:58",
+  "segment_end": "05:40",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Fill a paper cup with water and freeze it.",
+      "step_caption_start": "04:58",
+      "step_caption_end": "05:02"
+    },
+    {
+      "step_caption": "Tear off the top of the cup to expose the ice.",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:07"
+    },
+    {
+      "step_caption": "Warm the exposed ice with your palm to smooth it.",
+      "step_caption_start": "05:07",
+      "step_caption_end": "05:14"
+    },
+    {
+      "step_caption": "Rub the ice cup over the inner elbow for a couple of minutes to cool it down.",
+      "step_caption_start": "05:14",
+      "step_caption_end": "05:20"
+    },
+    {
+      "step_caption": "Alternatively, apply a gel pack to the inner elbow for about 15 minutes.",
+      "step_caption_start": "05:20",
+      "step_caption_end": "05:40"
+    }
+  ],
+  "video_length": 840
+}

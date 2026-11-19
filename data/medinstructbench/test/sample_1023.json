@@ -1,0 +1,57 @@
+{
+  "sample_id": 1023,
+  "question": "How can i  relieve leg pain with mini press-ups?",
+  "video_id": "FoKI5iMco-Q",
+  "segment_start": "04:40",
+  "segment_end": "07:32",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place a pillow under your stomach and hip area.",
+      "step_caption_start": "04:40",
+      "step_caption_end": "04:58"
+    },
+    {
+      "step_caption": "Lie face down over the pillow and rest while monitoring the leg pain.",
+      "step_caption_start": "04:58",
+      "step_caption_end": "05:21"
+    },
+    {
+      "step_caption": "Prop up on your elbows with the pillow still under your hips.",
+      "step_caption_start": "05:21",
+      "step_caption_end": "05:46"
+    },
+    {
+      "step_caption": "Perform about 10 mini press-ups, keeping the waist and pelvis on the pillow.",
+      "step_caption_start": "05:46",
+      "step_caption_end": "06:00"
+    },
+    {
+      "step_caption": "Remove the pillow from under your hips.",
+      "step_caption_start": "06:00",
+      "step_caption_end": "06:05"
+    },
+    {
+      "step_caption": "Lie flat face down for about 30 seconds.",
+      "step_caption_start": "06:05",
+      "step_caption_end": "06:25"
+    },
+    {
+      "step_caption": "Prop up on your elbows without the pillow.",
+      "step_caption_start": "06:25",
+      "step_caption_end": "06:30"
+    },
+    {
+      "step_caption": "Rest on your elbows and gently wiggle your hips side to side, favoring the direction that eases the leg pain.",
+      "step_caption_start": "06:30",
+      "step_caption_end": "07:02"
+    },
+    {
+      "step_caption": "Perform mini press-ups without the pillow.",
+      "step_caption_start": "07:02",
+      "step_caption_end": "07:32"
+    }
+  ],
+  "video_length": 637
+}

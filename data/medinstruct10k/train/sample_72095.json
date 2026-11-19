@@ -1,0 +1,45 @@
+{
+  "sample_id": 72095,
+  "video_id": "WR-0LLvFTsA",
+  "question": "how to insert and secure a MIC-KEY gastrostomy feeding tube?",
+  "segment_start": "03:00",
+  "segment_end": "04:21",
+  "steps_list": [
+    {
+      "step_caption": "Clean the stoma site with a wet cotton pad.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Lubricate the stoma using a syringe.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Insert the MIC-KEY button into the stoma with a twisting motion.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:26"
+    },
+    {
+      "step_caption": "Wipe around the button to ensure it sits flush with the skin.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Insert a syringe filled with 5 milliliters of water into the balloon port.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:54"
+    },
+    {
+      "step_caption": "Inject the water to expand the balloon and secure the button.",
+      "step_caption_start": "03:54",
+      "step_caption_end": "04:05"
+    },
+    {
+      "step_caption": "Remove the syringe and wipe the button.",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:21"
+    }
+  ],
+  "video_length": 339
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 66896,
+  "video_id": "vPsA7SyuKZo",
+  "question": "how to walk with the crutches?",
+  "segment_start": "02:15",
+  "segment_end": "02:42",
+  "steps_list": [
+    {
+      "step_caption": "Place your crutches a normal step size ahead of your body.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Place all the weight on your hands and step forward with your good foot moving past the crutches.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Approach the chair and turn around to prepare for sitting down.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:42"
+    }
+  ],
+  "video_length": 412
+}

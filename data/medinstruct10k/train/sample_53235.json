@@ -1,0 +1,35 @@
+{
+  "sample_id": 53235,
+  "video_id": "aUNO5Ug-2L0",
+  "question": "how to collect a clean catch midstream urine specimen",
+  "segment_start": "00:27",
+  "segment_end": "01:43",
+  "steps_list": [
+    {
+      "step_caption": "Provide antiseptic towelettes to the patient",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Instruct the patient to wipe the labia from front to back",
+      "step_caption_start": "00:40",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Instruct the patient to open the specimen cup and place the lid face up",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Explain how to collect the urine midstream",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Secure, label, and send the specimen to the lab",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:43"
+    }
+  ],
+  "video_length": 103
+}

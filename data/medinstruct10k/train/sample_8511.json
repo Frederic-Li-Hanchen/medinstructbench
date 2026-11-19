@@ -1,0 +1,30 @@
+{
+  "sample_id": 8511,
+  "video_id": "x7CwySOI3c4",
+  "question": "how to use a contact lens cleaning pad?",
+  "segment_start": "01:11",
+  "segment_end": "02:33",
+  "steps_list": [
+    {
+      "step_caption": "Wet the cleaning pad.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Apply contact lens solution and rub the contact lens on the pad.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Turn the contact lens over, rub the other side, and remove the lens from the pad.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Wash the cleaning pad with water and pat it dry.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:33"
+    }
+  ],
+  "video_length": 152
+}

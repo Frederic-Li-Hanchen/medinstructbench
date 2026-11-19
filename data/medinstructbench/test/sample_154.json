@@ -1,0 +1,42 @@
+{
+  "sample_id": 154,
+  "question": "How to use a belt for shoulder arthritic pain relief?",
+  "video_id": "ZomUZSREvz4",
+  "segment_start": "08:00",
+  "segment_end": "08:38",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Choose a smooth leather belt to use in place of the stick for the shoulder stretch.",
+      "step_caption_start": "08:00",
+      "step_caption_end": "08:08"
+    },
+    {
+      "step_caption": "Fasten the belt buckle to form a loop.",
+      "step_caption_start": "08:08",
+      "step_caption_end": "08:11"
+    },
+    {
+      "step_caption": "Slip the belt loop over the wrist of the arm to be stretched.",
+      "step_caption_start": "08:11",
+      "step_caption_end": "08:14"
+    },
+    {
+      "step_caption": "Place the looped hand behind the lower back.",
+      "step_caption_start": "08:14",
+      "step_caption_end": "08:17"
+    },
+    {
+      "step_caption": "Toss the free end of the belt over the opposite shoulder and grasp it in front.",
+      "step_caption_start": "08:17",
+      "step_caption_end": "08:23"
+    },
+    {
+      "step_caption": "Keeping the stretched arm relaxed, pull the belt down and release it repeatedly to slide the hand up and down the back like a pulley.",
+      "step_caption_start": "08:23",
+      "step_caption_end": "08:38"
+    }
+  ],
+  "video_length": 695
+}

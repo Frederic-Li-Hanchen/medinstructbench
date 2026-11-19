@@ -1,0 +1,62 @@
+{
+  "sample_id": 1062,
+  "question": "How to do Silvadene dressing changes after burn?",
+  "video_id": "KCPa5uUpCZg",
+  "segment_start": "07:26",
+  "segment_end": "09:32",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Gather and prepare all of the supplies needed for the dressing change.",
+      "step_caption_start": "07:26",
+      "step_caption_end": "07:29"
+    },
+    {
+      "step_caption": "Scoop out a small amount of Silvadene with a clean tongue depressor, without putting your fingers into the jar.",
+      "step_caption_start": "07:29",
+      "step_caption_end": "07:40"
+    },
+    {
+      "step_caption": "Paint a thin layer of Silvadene onto enough pieces of gauze to cover the burn.",
+      "step_caption_start": "07:40",
+      "step_caption_end": "08:02"
+    },
+    {
+      "step_caption": "Soak the burn in the bathtub and remove the old dressing.",
+      "step_caption_start": "08:02",
+      "step_caption_end": "08:22"
+    },
+    {
+      "step_caption": "Wipe away all old Silvadene, drainage and dead skin from the burn.",
+      "step_caption_start": "08:22",
+      "step_caption_end": "08:29"
+    },
+    {
+      "step_caption": "Let the burned area dry.",
+      "step_caption_start": "08:29",
+      "step_caption_end": "08:34"
+    },
+    {
+      "step_caption": "Place the Silvadene-covered gauze over the burn.",
+      "step_caption_start": "08:34",
+      "step_caption_end": "08:42"
+    },
+    {
+      "step_caption": "Wrap the burned area from bottom to top, not too tightly, to hold the dressing in place.",
+      "step_caption_start": "08:42",
+      "step_caption_end": "09:13"
+    },
+    {
+      "step_caption": "Pull Tubifast over the dressing if your provider has given it.",
+      "step_caption_start": "09:13",
+      "step_caption_end": "09:28"
+    },
+    {
+      "step_caption": "Reward your child and yourself for completing the dressing change.",
+      "step_caption_start": "09:28",
+      "step_caption_end": "09:32"
+    }
+  ],
+  "video_length": 593
+}

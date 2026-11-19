@@ -1,0 +1,20 @@
+{
+  "sample_id": 58884,
+  "video_id": "kgJJzSXHVDI",
+  "question": "how to climb stairs using a hands-free crutch",
+  "segment_start": "04:44",
+  "segment_end": "05:07",
+  "steps_list": [
+    {
+      "step_caption": "Hold onto the handrails while climbing stairs.",
+      "step_caption_start": "04:44",
+      "step_caption_end": "05:01"
+    },
+    {
+      "step_caption": "Lead with your good leg, followed by the leg with the crutch, to go up the stairs.",
+      "step_caption_start": "05:01",
+      "step_caption_end": "05:07"
+    }
+  ],
+  "video_length": 345
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 1744,
+  "question": "How can i relieve tension in the bottom of my foot and ankle?",
+  "video_id": "Br8bPmeP5HM",
+  "segment_start": "06:19",
+  "segment_end": "07:27",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place a cut pool noodle under the foot.",
+      "step_caption_start": "06:19",
+      "step_caption_end": "06:28"
+    },
+    {
+      "step_caption": "Roll the bottom of the foot back and forth over the noodle to massage the plantar fascia.",
+      "step_caption_start": "06:28",
+      "step_caption_end": "06:59"
+    },
+    {
+      "step_caption": "Press the arch of the foot down into the roller and hold to stretch the plantar fascia.",
+      "step_caption_start": "06:59",
+      "step_caption_end": "07:27"
+    }
+  ],
+  "video_length": 462
+}

@@ -1,0 +1,82 @@
+{
+  "sample_id": 2807,
+  "question": "How to use an inhaler with a spacer and mouthpiece?",
+  "video_id": "ma_cmlU9DxU",
+  "segment_start": "00:51",
+  "segment_end": "02:11",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Remove the cap from the bottom of the inhaler.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Prime a new inhaler by spraying it into the air four times.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Fit the inhaler into the opening at the end of the spacer.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Shake the inhaler well for 10 seconds.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Turn your head to the side.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Breathe out.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Close your mouth around the spacer mouthpiece.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Press down on the inhaler once to release the medicine into the spacer.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Immediately take a slow, deep breath without making a whistling sound.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Hold your breath for a count of 10.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Slowly breathe out.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Rinse your mouth with water after using inhaled controller medicines.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "If two puffs are prescribed, wait one minute after the first puff.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Repeat all the steps for the second puff.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:11"
+    }
+  ],
+  "video_length": 144
+}

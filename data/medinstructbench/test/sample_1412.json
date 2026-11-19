@@ -1,0 +1,22 @@
+{
+  "sample_id": 1412,
+  "question": "How to treat upper body pain from tight muscles by changing posture?",
+  "video_id": "bKnMOaeQ3ZY",
+  "segment_start": "08:56",
+  "segment_end": "09:22",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Correct the forward-head posture by lifting the patient's upper body into an upright seated position.",
+      "step_caption_start": "08:56",
+      "step_caption_end": "09:08"
+    },
+    {
+      "step_caption": "Tuck the patient's chin in to align the ears over the shoulders, reducing the strain on the neck and shoulder muscles.",
+      "step_caption_start": "09:08",
+      "step_caption_end": "09:22"
+    }
+  ],
+  "video_length": 719
+}

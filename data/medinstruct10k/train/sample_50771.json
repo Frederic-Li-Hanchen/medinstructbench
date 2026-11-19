@@ -1,0 +1,25 @@
+{
+  "sample_id": 50771,
+  "video_id": "z8uIHyCGils",
+  "question": "how to draw medication into a syringe and connect it to a feeding tube?",
+  "segment_start": "07:22",
+  "segment_end": "08:07",
+  "steps_list": [
+    {
+      "step_caption": "Pull the plunger until the syringe fills to 10 milliliters.",
+      "step_caption_start": "07:22",
+      "step_caption_end": "07:37"
+    },
+    {
+      "step_caption": "Remove the syringe and place the cap on the medication bottle.",
+      "step_caption_start": "07:37",
+      "step_caption_end": "07:48"
+    },
+    {
+      "step_caption": "Connect the syringe to the feeding tube.",
+      "step_caption_start": "07:48",
+      "step_caption_end": "08:07"
+    }
+  ],
+  "video_length": 691
+}

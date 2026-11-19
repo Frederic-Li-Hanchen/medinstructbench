@@ -1,0 +1,40 @@
+{
+  "sample_id": 60352,
+  "video_id": "BzvzCOu_l5c",
+  "question": "how to assist a patient with a bedpan",
+  "segment_start": "00:07",
+  "segment_end": "02:39",
+  "steps_list": [
+    {
+      "step_caption": "Lower the head of the bed.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Put on gloves and raise the bed.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Lower the side rail.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Lower the blankets and raise the gown.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Roll the patient onto their side.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Place an absorbent pad and the bedpan under the patient.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:39"
+    }
+  ],
+  "video_length": 384
+}

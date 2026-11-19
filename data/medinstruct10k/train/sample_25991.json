@@ -1,0 +1,30 @@
+{
+  "sample_id": 25991,
+  "video_id": "DzfMRr7Wpys",
+  "question": "how to stand and balance using a robotic exoskeleton and forearm crutches?",
+  "segment_start": "00:00",
+  "segment_end": "01:13",
+  "steps_list": [
+    {
+      "step_caption": "Walk arms in and prepare to stand up.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:20"
+    },
+    {
+      "step_caption": "Stand up using the exoskeleton and crutches.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Have a therapist adjust the crutches' height for stability.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Find a comfortable balance with the adjusted crutches.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:13"
+    }
+  ],
+  "video_length": 395
+}

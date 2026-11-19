@@ -1,0 +1,22 @@
+{
+  "sample_id": 1338,
+  "question": "How to sleep on your side position with sciatica pain?",
+  "video_id": "w4EUi7XcVmA",
+  "segment_start": "01:01",
+  "segment_end": "01:16",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your side with your knees drawn slightly toward your chest and a pillow between your knees.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Place a pillow underneath your side at the waist for extra support.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:16"
+    }
+  ],
+  "video_length": 131
+}

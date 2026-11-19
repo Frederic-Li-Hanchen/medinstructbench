@@ -1,0 +1,35 @@
+{
+  "sample_id": 14601,
+  "video_id": "dWE2jGv8-8E",
+  "question": "how to transfer feces from a bedpan to a container?",
+  "segment_start": "02:35",
+  "segment_end": "03:11",
+  "steps_list": [
+    {
+      "step_caption": "Transfer fecal material from the bedpan to the container using a tongue depressor.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Cover the specimen container immediately and check the label.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Wrap the soiled tongue depressor in a paper towel and place it in a plastic bag.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Empty and clean the bedpan, then return it to its proper place.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Remove the gloves, place them in the plastic bag, and discard the bag.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:11"
+    }
+  ],
+  "video_length": 213
+}

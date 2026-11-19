@@ -1,0 +1,50 @@
+{
+  "sample_id": 60495,
+  "video_id": "02SJ_JpqoVE",
+  "question": "how to take up to six trials using the Acumar digital inclinometer?",
+  "segment_start": "00:12",
+  "segment_end": "01:33",
+  "steps_list": [
+    {
+      "step_caption": "Establish a neutral zero position",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Perform the first trial",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Perform the second trial",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Perform the third trial",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Perform the fourth trial",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Perform the fifth trial",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Perform the sixth trial",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "View the saved trials",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:33"
+    }
+  ],
+  "video_length": 146
+}

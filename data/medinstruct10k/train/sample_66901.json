@@ -1,0 +1,35 @@
+{
+  "sample_id": 66901,
+  "video_id": "37xc1SbdlfI",
+  "question": "how to fix a cut with superglue?",
+  "segment_start": "03:34",
+  "segment_end": "04:30",
+  "steps_list": [
+    {
+      "step_caption": "Stop the bleeding.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Wash the cut with water.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "03:52"
+    },
+    {
+      "step_caption": "Dry the cut and apply antiseptic spray.",
+      "step_caption_start": "03:52",
+      "step_caption_end": "04:02"
+    },
+    {
+      "step_caption": "Apply superglue to the cut.",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:08"
+    },
+    {
+      "step_caption": "Pinch the cut together to seal it.",
+      "step_caption_start": "04:08",
+      "step_caption_end": "04:30"
+    }
+  ],
+  "video_length": 733
+}

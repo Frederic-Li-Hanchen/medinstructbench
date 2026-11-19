@@ -1,0 +1,25 @@
+{
+  "sample_id": 5265,
+  "video_id": "HvaU7W635to",
+  "question": "how to apply a mesh bandage to the hand and thumb?",
+  "segment_start": "09:33",
+  "segment_end": "09:52",
+  "steps_list": [
+    {
+      "step_caption": "Layer the mesh bandage onto the hand and thumb.",
+      "step_caption_start": "09:33",
+      "step_caption_end": "09:38"
+    },
+    {
+      "step_caption": "Press down on the edges of the bandage to form it to the hand.",
+      "step_caption_start": "09:38",
+      "step_caption_end": "09:44"
+    },
+    {
+      "step_caption": "Stretch the hand and fingers out to check the fit of the bandage.",
+      "step_caption_start": "09:44",
+      "step_caption_end": "09:52"
+    }
+  ],
+  "video_length": 890
+}

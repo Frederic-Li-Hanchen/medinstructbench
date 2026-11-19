@@ -1,0 +1,25 @@
+{
+  "sample_id": 18933,
+  "video_id": "eVPC0xui4aU",
+  "question": "how to inject needles into the achilles tendon?",
+  "segment_start": "01:41",
+  "segment_end": "02:33",
+  "steps_list": [
+    {
+      "step_caption": "Insert the first needle into the Achilles tendon.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Insert a second needle near the attachment of the Achilles tendon.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Assess the calf for areas of tightness.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:33"
+    }
+  ],
+  "video_length": 346
+}

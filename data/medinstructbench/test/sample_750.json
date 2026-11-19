@@ -1,0 +1,57 @@
+{
+  "sample_id": 750,
+  "question": "How to fix neck and upper back pain by stretching the back area while seated?",
+  "video_id": "mH6s-tvD_JA",
+  "segment_start": "06:41",
+  "segment_end": "08:18",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Set up a chair to perform the seated stretch.",
+      "step_caption_start": "06:41",
+      "step_caption_end": "06:56"
+    },
+    {
+      "step_caption": "Sit in the chair holding a soft, slightly deflated air-filled ball.",
+      "step_caption_start": "06:56",
+      "step_caption_end": "07:15"
+    },
+    {
+      "step_caption": "Place the ball behind your mid-back against the chair backrest.",
+      "step_caption_start": "07:15",
+      "step_caption_end": "07:19"
+    },
+    {
+      "step_caption": "Raise your arms overhead and lean back over the ball in a hallelujah stretch.",
+      "step_caption_start": "07:19",
+      "step_caption_end": "07:33"
+    },
+    {
+      "step_caption": "Move the ball up or down the back to stretch a different level.",
+      "step_caption_start": "07:33",
+      "step_caption_end": "07:44"
+    },
+    {
+      "step_caption": "Have a partner hold the ball higher on the back and repeat the stretch.",
+      "step_caption_start": "07:44",
+      "step_caption_end": "07:51"
+    },
+    {
+      "step_caption": "Have the partner move the ball lower on the back to target a different area.",
+      "step_caption_start": "07:51",
+      "step_caption_end": "07:53"
+    },
+    {
+      "step_caption": "Lean back over the ball with your arms raised to stretch this lower area.",
+      "step_caption_start": "07:53",
+      "step_caption_end": "07:56"
+    },
+    {
+      "step_caption": "Place your hands behind your neck and lean back over the ball, relaxing and breathing deeply throughout.",
+      "step_caption_start": "07:56",
+      "step_caption_end": "08:18"
+    }
+  ],
+  "video_length": 748
+}

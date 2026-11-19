@@ -1,0 +1,22 @@
+{
+  "sample_id": 2531,
+  "question": "How to pull foot with towel?",
+  "video_id": "F_oVq75vL1s",
+  "segment_start": "03:38",
+  "segment_end": "04:08",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Loop a sheet around the foot of the straightened leg and hold both ends.",
+      "step_caption_start": "03:38",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Pull up on the foot with the sheet while pressing down just above the kneecap to straighten the knee, then release.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "04:08"
+    }
+  ],
+  "video_length": 386
+}

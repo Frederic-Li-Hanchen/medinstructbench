@@ -1,0 +1,20 @@
+{
+  "sample_id": 62862,
+  "video_id": "JzNDRVIZLcs",
+  "question": "how do i know if i have to roll over the injured leg?",
+  "segment_start": "03:56",
+  "segment_end": "04:13",
+  "steps_list": [
+    {
+      "step_caption": "Observe the injured leg and ask someone if they roll over the uninjured leg.",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:04"
+    },
+    {
+      "step_caption": "Observe the injured leg again and ask if they roll over the injured leg to stabilize it.",
+      "step_caption_start": "04:04",
+      "step_caption_end": "04:13"
+    }
+  ],
+  "video_length": 564
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 11818,
+  "video_id": "Kih6922gd5c",
+  "question": "how to adjust the ECG waveform scale on a defibrillator?",
+  "segment_start": "02:20",
+  "segment_end": "02:45",
+  "steps_list": [
+    {
+      "step_caption": "Observe the monitor to identify a weak ECG signal and locate the scale indicator.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Press the scale button to achieve the optimal waveform size while keeping the signal undisturbed.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:45"
+    }
+  ],
+  "video_length": 356
+}

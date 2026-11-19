@@ -1,0 +1,25 @@
+{
+  "sample_id": 56888,
+  "video_id": "1ya9Od6T5NM",
+  "question": "how to use the crutches on stairs with a railing?",
+  "segment_start": "02:38",
+  "segment_end": "03:01",
+  "steps_list": [
+    {
+      "step_caption": "Walk to the stairs.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Hold both crutches under the opposite side of the railing.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "02:57"
+    },
+    {
+      "step_caption": "Reach for the hand railing.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:01"
+    }
+  ],
+  "video_length": 268
+}

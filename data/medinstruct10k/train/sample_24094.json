@@ -1,0 +1,25 @@
+{
+  "sample_id": 24094,
+  "video_id": "VjRKxSo8yhQ",
+  "question": "how to remove the catheter from the body?",
+  "segment_start": "01:36",
+  "segment_end": "02:18",
+  "steps_list": [
+    {
+      "step_caption": "Place an absorbent pad under the catheter area",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Remove the tape securing the catheter to the leg",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Attach a syringe to the balloon port to withdraw the sterile saline",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:18"
+    }
+  ],
+  "video_length": 187
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 3079,
+  "question": "How to stretch your shoulders while standing to treat shoulder bursitis?",
+  "video_id": "m9ml29HVKH4",
+  "segment_start": "04:31",
+  "segment_end": "04:46",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Clasp your hands behind your back and pull them backward to stretch the shoulders.",
+      "step_caption_start": "04:31",
+      "step_caption_end": "04:36"
+    },
+    {
+      "step_caption": "Hold a towel behind your back with both hands and pull it to stretch the shoulders.",
+      "step_caption_start": "04:36",
+      "step_caption_end": "04:46"
+    }
+  ],
+  "video_length": 731
+}

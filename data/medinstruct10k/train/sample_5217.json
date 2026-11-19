@@ -1,0 +1,30 @@
+{
+  "sample_id": 5217,
+  "video_id": "n-5R2Pu8RQU",
+  "question": "how to apply antibiotic ointment and a bandage to a cut",
+  "segment_start": "03:42",
+  "segment_end": "06:09",
+  "steps_list": [
+    {
+      "step_caption": "Apply antibiotic ointment to the cut.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "04:24"
+    },
+    {
+      "step_caption": "Replace the cap on the ointment tube.",
+      "step_caption_start": "04:24",
+      "step_caption_end": "04:48"
+    },
+    {
+      "step_caption": "Remove the bandage from its outer wrapper.",
+      "step_caption_start": "04:48",
+      "step_caption_end": "05:22"
+    },
+    {
+      "step_caption": "Peel the protective backing off the bandage.",
+      "step_caption_start": "05:22",
+      "step_caption_end": "06:09"
+    }
+  ],
+  "video_length": 520
+}

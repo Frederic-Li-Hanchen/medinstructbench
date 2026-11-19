@@ -1,0 +1,30 @@
+{
+  "sample_id": 56342,
+  "video_id": "TegrNn5YIsc",
+  "question": "how to seal a shallow cut with super glue?",
+  "segment_start": "00:20",
+  "segment_end": "01:26",
+  "steps_list": [
+    {
+      "step_caption": "Wipe blood off the wound with a paper towel.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Apply super glue across the top of the wound.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Apply a drop of water to the glue to make it cure exceptionally fast.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Check that the glue has fully coated the top of the wound.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:26"
+    }
+  ],
+  "video_length": 91
+}

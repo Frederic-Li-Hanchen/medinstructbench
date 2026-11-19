@@ -1,0 +1,25 @@
+{
+  "sample_id": 59103,
+  "video_id": "n65HW1iJUuY",
+  "question": "how to perform chest compressions?",
+  "segment_start": "00:49",
+  "segment_end": "01:23",
+  "steps_list": [
+    {
+      "step_caption": "Place two or three fingers on the center of the infant's breastbone just below the nipple line.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Compress the chest one and a half inches in depth 30 times.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Tilt the infant's head back slightly to give breaths.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:23"
+    }
+  ],
+  "video_length": 120
+}

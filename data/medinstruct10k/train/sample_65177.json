@@ -1,0 +1,25 @@
+{
+  "sample_id": 65177,
+  "video_id": "rv6Fhkgb9bo",
+  "question": "how to check a person's pulse?",
+  "segment_start": "00:45",
+  "segment_end": "02:09",
+  "steps_list": [
+    {
+      "step_caption": "Locate the radial pulse on the patient's wrist.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Count the pulse for 30 seconds and multiply by two, then observe the respiration rate for 30 seconds and multiply by two.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Place the patient's arm across their chest to feel the respiration rate if visual observation is difficult.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:09"
+    }
+  ],
+  "video_length": 460
+}

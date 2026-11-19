@@ -1,0 +1,25 @@
+{
+  "sample_id": 10812,
+  "video_id": "tAJLrle7VG8",
+  "question": "how to make ice packs?",
+  "segment_start": "01:44",
+  "segment_end": "02:03",
+  "steps_list": [
+    {
+      "step_caption": "Partially close the zipper on the bag.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Lay the bag flat to press out the remaining air and seal it completely.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Check the bag to ensure it is properly sealed.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:03"
+    }
+  ],
+  "video_length": 177
+}

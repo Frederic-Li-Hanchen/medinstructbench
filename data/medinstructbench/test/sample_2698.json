@@ -1,0 +1,22 @@
+{
+  "sample_id": 2698,
+  "question": "How to perform chin tucks in bed to fix poor posture?",
+  "video_id": "EnAyXA3_Mo4",
+  "segment_start": "04:18",
+  "segment_end": "04:42",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Remove the pillow from under the head before getting out of bed.",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:31"
+    },
+    {
+      "step_caption": "With the head flat on the bed, perform chin tucks.",
+      "step_caption_start": "04:31",
+      "step_caption_end": "04:42"
+    }
+  ],
+  "video_length": 600
+}

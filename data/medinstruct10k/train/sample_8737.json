@@ -1,0 +1,25 @@
+{
+  "sample_id": 8737,
+  "video_id": "wNOJ6RM-tts",
+  "question": "how to clean a contact lens before putting it in your eye?",
+  "segment_start": "00:28",
+  "segment_end": "02:06",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands, place the contact lens in your palm, add solution, and gently rub it.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Place the contact lens in a case, fill it with solution, and screw the cap on securely.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Let the contact lens soak in the solution before placing it in your eye.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "02:06"
+    }
+  ],
+  "video_length": 128
+}

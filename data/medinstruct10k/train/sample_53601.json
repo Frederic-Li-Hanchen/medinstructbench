@@ -1,0 +1,25 @@
+{
+  "sample_id": 53601,
+  "video_id": "WA44cMcgOiY",
+  "question": "how to position your head for nasal irrigation using a neti pot",
+  "segment_start": "00:59",
+  "segment_end": "01:25",
+  "steps_list": [
+    {
+      "step_caption": "Lean over the sink and tilt your head.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Keep your mouth open.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Close your throat.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:25"
+    }
+  ],
+  "video_length": 161
+}

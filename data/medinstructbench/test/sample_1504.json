@@ -1,0 +1,37 @@
+{
+  "sample_id": 1504,
+  "question": "How to identify if you may have leg numbness from a herniated disc?",
+  "video_id": "_-h1KxHfzho",
+  "segment_start": "06:30",
+  "segment_end": "07:42",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Have the person lie down on their back on the table.",
+      "step_caption_start": "06:30",
+      "step_caption_end": "06:52"
+    },
+    {
+      "step_caption": "Lift the painful-side leg straight up, keeping the knee extended and the other leg flat.",
+      "step_caption_start": "06:52",
+      "step_caption_end": "06:58"
+    },
+    {
+      "step_caption": "Raise the leg until the person starts to feel pain, then back off slightly.",
+      "step_caption_start": "06:58",
+      "step_caption_end": "07:02"
+    },
+    {
+      "step_caption": "Dorsiflex the ankle by pushing the foot down and check whether it increases numbness and back pain.",
+      "step_caption_start": "07:02",
+      "step_caption_end": "07:29"
+    },
+    {
+      "step_caption": "Have the person lift their head to further stretch the nerve.",
+      "step_caption_start": "07:29",
+      "step_caption_end": "07:42"
+    }
+  ],
+  "video_length": 633
+}

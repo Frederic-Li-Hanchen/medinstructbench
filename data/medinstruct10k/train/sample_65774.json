@@ -1,0 +1,25 @@
+{
+  "sample_id": 65774,
+  "video_id": "TOYd8gRrZkM",
+  "question": "how to use an automated external defibrillator (AED)?",
+  "segment_start": "00:59",
+  "segment_end": "01:24",
+  "steps_list": [
+    {
+      "step_caption": "Turn on the automated external defibrillator.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Apply the pads to the patient's bare chest.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Plug in the pads connector next to the flashing light.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:24"
+    }
+  ],
+  "video_length": 409
+}

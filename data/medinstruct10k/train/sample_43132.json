@@ -1,0 +1,25 @@
+{
+  "sample_id": 43132,
+  "video_id": "r-9OxwOQX9c",
+  "question": "how to walk with a walker?",
+  "segment_start": "10:09",
+  "segment_end": "10:58",
+  "steps_list": [
+    {
+      "step_caption": "Walk with a walker for weight-bearing as tolerated and partial weight-bearing.",
+      "step_caption_start": "10:09",
+      "step_caption_end": "10:29"
+    },
+    {
+      "step_caption": "Walk with a walker for toe-touch weight-bearing.",
+      "step_caption_start": "10:29",
+      "step_caption_end": "10:48"
+    },
+    {
+      "step_caption": "Walk with a walker for non weight-bearing.",
+      "step_caption_start": "10:48",
+      "step_caption_end": "10:58"
+    }
+  ],
+  "video_length": 730
+}

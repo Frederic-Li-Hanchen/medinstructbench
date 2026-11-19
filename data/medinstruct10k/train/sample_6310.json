@@ -1,0 +1,25 @@
+{
+  "sample_id": 6310,
+  "video_id": "43kYy0veEco",
+  "question": "how to perform an otoscopic ear examination?",
+  "segment_start": "02:11",
+  "segment_end": "02:31",
+  "steps_list": [
+    {
+      "step_caption": "Instruct the patient and prepare the otoscope for the examination.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Grasp the pinna and pull it up and back to straighten the ear canal.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Insert the speculum into the external ear canal and inspect the ear.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:31"
+    }
+  ],
+  "video_length": 345
+}

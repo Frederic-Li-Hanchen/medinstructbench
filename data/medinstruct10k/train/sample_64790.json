@@ -1,0 +1,40 @@
+{
+  "sample_id": 64790,
+  "video_id": "0N8sY8I7Uwo",
+  "question": "how to use a Lifepak 12 defibrillator/monitor?",
+  "segment_start": "01:32",
+  "segment_end": "03:56",
+  "steps_list": [
+    {
+      "step_caption": "Open the front door of the machine to view the patient's rhythm.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Select Lead II on the monitor to get the clearest EKG picture.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Increase the size of the EKG waveform to see it more easily.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Use the dial to access the menu and explore options like archives, user tests, and alarm volume.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Press the event button to document specific events or administered medications.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Press the energy select button to choose the energy level for cardioversion.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "03:56"
+    }
+  ],
+  "video_length": 483
+}

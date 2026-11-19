@@ -1,0 +1,27 @@
+{
+  "sample_id": 2319,
+  "question": "How to stretch the whole body while lying down to aid constipation?",
+  "video_id": "Hp-bXOTuQck",
+  "segment_start": "03:08",
+  "segment_end": "03:15",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Release the hugged knee and lower the leg back down to the table.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:09"
+    },
+    {
+      "step_caption": "Extend the arms overhead and stretch the whole body out long.",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Take a big breath in while holding the full-body stretch.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:15"
+    }
+  ],
+  "video_length": 598
+}

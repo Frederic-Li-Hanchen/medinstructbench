@@ -1,0 +1,25 @@
+{
+  "sample_id": 7069,
+  "video_id": "Z3d5Yt2fKwE",
+  "question": "how to attach the tube to the chamber?",
+  "segment_start": "00:41",
+  "segment_end": "01:11",
+  "steps_list": [
+    {
+      "step_caption": "Connect the mouthpiece to the T-shaped piece.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Attach the chamber to the bottom of the T-shaped piece.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Connect one end of the long tube to the bottom of the chamber.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:11"
+    }
+  ],
+  "video_length": 184
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 62907,
+  "video_id": "7nkflApSi1o",
+  "question": "how to prepare a compression stocking for application?",
+  "segment_start": "04:21",
+  "segment_end": "05:04",
+  "steps_list": [
+    {
+      "step_caption": "Expose the patient's leg",
+      "step_caption_start": "04:21",
+      "step_caption_end": "04:44"
+    },
+    {
+      "step_caption": "Reach inside the stocking and grasp the heel",
+      "step_caption_start": "04:44",
+      "step_caption_end": "04:53"
+    },
+    {
+      "step_caption": "Pull the stocking inside out down to the heel",
+      "step_caption_start": "04:53",
+      "step_caption_end": "05:04"
+    }
+  ],
+  "video_length": 398
+}

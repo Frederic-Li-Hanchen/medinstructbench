@@ -1,0 +1,25 @@
+{
+  "sample_id": 68903,
+  "video_id": "cvBYWa3nsd4",
+  "question": "how to identify precancerous cells in a Pap smear and perform a fecal occult blood test",
+  "segment_start": "00:49",
+  "segment_end": "01:20",
+  "steps_list": [
+    {
+      "step_caption": "Examine a normal Pap smear to see healthy cells",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Examine an abnormal Pap smear to identify malformed, irregular precancerous cells",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Perform a fecal occult blood test by applying a solution to a stool sample to check for blood",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:20"
+    }
+  ],
+  "video_length": 166
+}

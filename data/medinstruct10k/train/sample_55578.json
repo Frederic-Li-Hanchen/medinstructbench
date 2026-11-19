@@ -1,0 +1,25 @@
+{
+  "sample_id": 55578,
+  "video_id": "EkoSVWcMDP8",
+  "question": "how to prepare clove-infused olive oil",
+  "segment_start": "01:28",
+  "segment_end": "03:21",
+  "steps_list": [
+    {
+      "step_caption": "Crush the cloves.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Add the crushed cloves to the olive oil and mix it.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Cover the jar tightly with tin foil.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "03:21"
+    }
+  ],
+  "video_length": 398
+}

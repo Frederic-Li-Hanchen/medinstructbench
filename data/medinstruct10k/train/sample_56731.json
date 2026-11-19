@@ -1,0 +1,30 @@
+{
+  "sample_id": 56731,
+  "video_id": "D5uywZB79HY",
+  "question": "how to use a goniometer to measure shoulder flexion?",
+  "segment_start": "00:01",
+  "segment_end": "00:41",
+  "steps_list": [
+    {
+      "step_caption": "Seat the subject with their humerus in a neutral position.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:21"
+    },
+    {
+      "step_caption": "Place the axis of the goniometer on the lateral aspect of the humerus, just distal to the acromion process.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Keep the stationary and movable bars parallel to the trunk.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Instruct the client to raise their arm in front of their body in a sagittal plane.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:41"
+    }
+  ],
+  "video_length": 463
+}

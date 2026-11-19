@@ -1,0 +1,30 @@
+{
+  "sample_id": 16016,
+  "video_id": "svrRIuLu5LA",
+  "question": "how to measure forearm pronation and supination with a goniometer",
+  "segment_start": "01:20",
+  "segment_end": "02:40",
+  "steps_list": [
+    {
+      "step_caption": "Align the goniometer on the dorsal aspect of the wrist.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Have the patient pronate the forearm and measure the angle.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Position the goniometer on the volar aspect of the wrist to measure supination.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Align the moving arm of the goniometer with the volar aspect of the wrist.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:40"
+    }
+  ],
+  "video_length": 159
+}

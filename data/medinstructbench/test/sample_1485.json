@@ -1,0 +1,27 @@
+{
+  "sample_id": 1485,
+  "question": "How to perform squats with a yoga ball to improve blood flow in the legs?",
+  "video_id": "SWvj8N96rLs",
+  "segment_start": "03:04",
+  "segment_end": "04:07",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get an exercise ball to use for wall squats.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:20"
+    },
+    {
+      "step_caption": "Place the exercise ball against the wall behind your lower back and lean into it.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Squat down against the ball, keeping the knees behind the front of the feet, then stand back up and repeat.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "04:07"
+    }
+  ],
+  "video_length": 791
+}

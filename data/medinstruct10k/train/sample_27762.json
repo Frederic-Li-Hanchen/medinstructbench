@@ -1,0 +1,30 @@
+{
+  "sample_id": 27762,
+  "video_id": "OaSovqEimyA",
+  "question": "how to perform chest compressions?",
+  "segment_start": "03:15",
+  "segment_end": "04:24",
+  "steps_list": [
+    {
+      "step_caption": "Position hands on the chest and lock elbows",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Administer two rescue breaths",
+      "step_caption_start": "03:45",
+      "step_caption_end": "04:01"
+    },
+    {
+      "step_caption": "Continue the cycle of 30 compressions and two rescue breaths",
+      "step_caption_start": "04:01",
+      "step_caption_end": "04:24"
+    }
+  ],
+  "video_length": 390
+}

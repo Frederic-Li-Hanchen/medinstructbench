@@ -1,0 +1,30 @@
+{
+  "sample_id": 14736,
+  "video_id": "heTQcEMDSGU",
+  "question": "how to collect a stool specimen using a collection kit",
+  "segment_start": "01:38",
+  "segment_end": "02:46",
+  "steps_list": [
+    {
+      "step_caption": "Position the collection paper with the corners facing the back of the toilet and push the center down.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Remove the tape backing from the sides of the collection paper and stick it securely to the toilet bowl.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Open the sample vial and use the attached scoop to collect the stool specimen, ensuring you fill it up to the orange line.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Securely close the cap on the sample vial after collecting the specimen.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:46"
+    }
+  ],
+  "video_length": 303
+}

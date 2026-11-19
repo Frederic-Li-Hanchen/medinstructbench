@@ -1,0 +1,22 @@
+{
+  "sample_id": 345,
+  "question": "How to increase neck range of motion with neck circles?",
+  "video_id": "0IKVfGywLCs",
+  "segment_start": "00:28",
+  "segment_end": "01:29",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Slowly circle the neck two times in one direction, moving through each segment (side, forward looking down, other side, back) at full range of motion.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Circle the neck in the opposite direction, again moving through every segment at full range of motion.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:29"
+    }
+  ],
+  "video_length": 430
+}

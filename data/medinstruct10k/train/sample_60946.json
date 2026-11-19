@@ -1,0 +1,30 @@
+{
+  "sample_id": 60946,
+  "video_id": "WAWerDZPo5U",
+  "question": "how to treat small burns?",
+  "segment_start": "00:44",
+  "segment_end": "01:04",
+  "steps_list": [
+    {
+      "step_caption": "Submerge smaller burns in cool water for at least five minutes.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Cover the wound with a clean dry cloth or sterile bandage.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Apply skin lotion to soothe the burn.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Do not apply ice or butter to the wound.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:04"
+    }
+  ],
+  "video_length": 92
+}

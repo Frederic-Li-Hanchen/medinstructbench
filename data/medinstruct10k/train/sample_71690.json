@@ -1,0 +1,20 @@
+{
+  "sample_id": 71690,
+  "video_id": "xz0eGJF6kh4",
+  "question": "how to walk with two crutches?",
+  "segment_start": "01:53",
+  "segment_end": "02:10",
+  "steps_list": [
+    {
+      "step_caption": "Move the crutches forward, step with the injured leg, and step through with the good leg.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Set one crutch aside if you choose to transition to walking with a single crutch.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:10"
+    }
+  ],
+  "video_length": 184
+}

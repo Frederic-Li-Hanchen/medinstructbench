@@ -1,0 +1,22 @@
+{
+  "sample_id": 2016,
+  "question": "How to stand down using the crutches?",
+  "video_id": "Za2-OVjaTPc",
+  "segment_start": "02:50",
+  "segment_end": "03:00",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Place both crutches in one hand, holding the hand grips together.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "02:57"
+    },
+    {
+      "step_caption": "Reach back for the chair with your free hand and lower yourself onto the seat.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:00"
+    }
+  ],
+  "video_length": 409
+}

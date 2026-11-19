@@ -1,0 +1,20 @@
+{
+  "sample_id": 62500,
+  "video_id": "GO403T2tlQo",
+  "question": "how to use crutches?",
+  "segment_start": "03:18",
+  "segment_end": "03:34",
+  "steps_list": [
+    {
+      "step_caption": "Move your right leg forward with the crutches",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Place your foot gently on the ground without putting weight on it",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:34"
+    }
+  ],
+  "video_length": 303
+}

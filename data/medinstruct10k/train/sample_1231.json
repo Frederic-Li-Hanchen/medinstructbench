@@ -1,0 +1,20 @@
+{
+  "sample_id": 1231,
+  "video_id": "ZL3m5ExD4Ww",
+  "question": "how to apply a cold compress for pain relief",
+  "segment_start": "00:06",
+  "segment_end": "00:21",
+  "steps_list": [
+    {
+      "step_caption": "Get a frozen ice pack or a package of frozen vegetables.",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Place a towel on the painful area, and place the ice pack on top of the towel.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:21"
+    }
+  ],
+  "video_length": 65
+}

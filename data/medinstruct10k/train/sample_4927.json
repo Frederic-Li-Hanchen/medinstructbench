@@ -1,0 +1,50 @@
+{
+  "sample_id": 4927,
+  "video_id": "K5Lsw4bsjrQ",
+  "question": "how to apply a butterfly bandage over a wound?",
+  "segment_start": "00:10",
+  "segment_end": "01:38",
+  "steps_list": [
+    {
+      "step_caption": "Cut off a piece of adhesive tape that is about one inch long.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Fold the piece of tape in half so that the non-sticky sides are against one another.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Cut a small triangular notch on one side of the folded tape.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Cut a matching triangular notch on the other side of the tape.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Unfold the tape so the sticky side is facing up.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Fold the center flaps inward across the middle of the tape so they overlap.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Apply the bandage across the wound, pulling the edges of the skin together.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Apply additional butterfly bandages as needed along the length of the wound.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:38"
+    }
+  ],
+  "video_length": 106
+}

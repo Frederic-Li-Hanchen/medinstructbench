@@ -1,0 +1,30 @@
+{
+  "sample_id": 5051,
+  "video_id": "QUHmNuLowrA",
+  "question": "how to properly apply a band-aid?",
+  "segment_start": "02:44",
+  "segment_end": "04:05",
+  "steps_list": [
+    {
+      "step_caption": "Peel back the tape from one side of the band-aid.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "03:03"
+    },
+    {
+      "step_caption": "Peel back the tape from the other side and prop the band-aid open.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Apply the band-aid to the desired area and smooth it out.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:48"
+    },
+    {
+      "step_caption": "Grasp the outer edge of the adhesive and quickly remove the band-aid.",
+      "step_caption_start": "03:48",
+      "step_caption_end": "04:05"
+    }
+  ],
+  "video_length": 368
+}

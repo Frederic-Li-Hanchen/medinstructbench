@@ -1,0 +1,35 @@
+{
+  "sample_id": 64524,
+  "video_id": "HnqiB0I1NwQ",
+  "question": "how to perform a digital rectal examination (DRE) to check the prostate?",
+  "segment_start": "01:49",
+  "segment_end": "03:24",
+  "steps_list": [
+    {
+      "step_caption": "Apply lubrication to your index finger and monitor the patient's face for signs of pain to ensure comfort.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Insert your index finger into the rectum with your palm facing down.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Assess the anal sphincter tone for normal tightness.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Perform a 360-degree sweep of the area to locate the prostate gland.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:12"
+    },
+    {
+      "step_caption": "Palpate the prostate to check for any abnormal masses, lumps, or irregularities.",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:24"
+    }
+  ],
+  "video_length": 254
+}

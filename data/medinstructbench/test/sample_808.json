@@ -1,0 +1,27 @@
+{
+  "sample_id": 808,
+  "question": "How one can do forward and backward tilts stretch that promotes the flexion and extension in the cervical spine?",
+  "video_id": "ObO3Pjj5IY4",
+  "segment_start": "03:18",
+  "segment_end": "04:39",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit upright with your head squarely over your shoulders and your back straight.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:27"
+    },
+    {
+      "step_caption": "Lower your chin toward your chest to bring your neck into flexion and hold for 30 seconds.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:35"
+    },
+    {
+      "step_caption": "Slowly lift your head and tilt your chin toward the ceiling into extension, hold for 30 seconds, and alternate 4-5 times.",
+      "step_caption_start": "03:35",
+      "step_caption_end": "04:39"
+    }
+  ],
+  "video_length": 557
+}

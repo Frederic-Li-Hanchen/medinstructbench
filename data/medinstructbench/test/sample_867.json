@@ -1,0 +1,27 @@
+{
+  "sample_id": 867,
+  "question": "How to check the lymph nodes in the groin area?",
+  "video_id": "L4KexZZAdyA",
+  "segment_start": "04:45",
+  "segment_end": "05:13",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Palpate along the inguinal crease where the leg bends, feeling slightly above and below the line in a circular motion.",
+      "step_caption_start": "04:45",
+      "step_caption_end": "04:58"
+    },
+    {
+      "step_caption": "Palpate the lymph nodes down the inside of the upper thigh in a V shape, down to about shorts level.",
+      "step_caption_start": "04:58",
+      "step_caption_end": "05:11"
+    },
+    {
+      "step_caption": "Repeat the groin lymph node check on the other side.",
+      "step_caption_start": "05:11",
+      "step_caption_end": "05:13"
+    }
+  ],
+  "video_length": 323
+}

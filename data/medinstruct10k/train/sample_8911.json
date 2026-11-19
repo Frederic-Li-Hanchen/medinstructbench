@@ -1,0 +1,25 @@
+{
+  "sample_id": 8911,
+  "video_id": "OUT-tvoTlxM",
+  "question": "how to clean a catheter using a syringe",
+  "segment_start": "05:44",
+  "segment_end": "06:31",
+  "steps_list": [
+    {
+      "step_caption": "Attach a wide-tip syringe to the end of the catheter",
+      "step_caption_start": "05:44",
+      "step_caption_end": "05:57"
+    },
+    {
+      "step_caption": "Place the other end of the catheter in water and repeatedly flush it using the syringe",
+      "step_caption_start": "05:57",
+      "step_caption_end": "06:18"
+    },
+    {
+      "step_caption": "Remove the plunger from the syringe before storing it to dry",
+      "step_caption_start": "06:18",
+      "step_caption_end": "06:31"
+    }
+  ],
+  "video_length": 391
+}

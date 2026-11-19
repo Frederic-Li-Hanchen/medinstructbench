@@ -1,0 +1,35 @@
+{
+  "sample_id": 8328,
+  "video_id": "CJ_QT_NRkis",
+  "question": "how to determine if a contact lens is inside out",
+  "segment_start": "02:53",
+  "segment_end": "05:14",
+  "steps_list": [
+    {
+      "step_caption": "Tear open the foil pouch to access the contact lens.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:16"
+    },
+    {
+      "step_caption": "Gently dab your fingertip into the liquid to lift out the contact lens.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Hold the contact lens up to observe its flexibility and slight tint.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "04:19"
+    },
+    {
+      "step_caption": "Check the outer surface of the lens for any printed letters or logos.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:40"
+    },
+    {
+      "step_caption": "Inspect the side profile of the lens to ensure it forms a perfect bowl shape without flared edges.",
+      "step_caption_start": "04:40",
+      "step_caption_end": "05:14"
+    }
+  ],
+  "video_length": 707
+}

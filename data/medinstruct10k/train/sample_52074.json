@@ -1,0 +1,25 @@
+{
+  "sample_id": 52074,
+  "video_id": "_R5mR2uFFS8",
+  "question": "how to use a stethoscope?",
+  "segment_start": "01:26",
+  "segment_end": "01:58",
+  "steps_list": [
+    {
+      "step_caption": "Inspect the stethoscope",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Warm the stethoscope",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Turn the head of the stethoscope",
+      "step_caption_start": "01:52",
+      "step_caption_end": "01:58"
+    }
+  ],
+  "video_length": 435
+}

@@ -1,0 +1,47 @@
+{
+  "sample_id": 2330,
+  "question": "How to stretch for tailbone pain relief?",
+  "video_id": "XJoHj3sBtnw",
+  "segment_start": "00:26",
+  "segment_end": "01:20",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get down onto all fours on the mat.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Spread the knees about shoulder-width apart.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Bring the feet in closer together than the knees.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Lean back as if sitting down on the feet, without going all the way down.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Shift the hips back and forth side to side to 'wag the tail'.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Sit over to one side and hold the stretch for 5 to 10 seconds.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Come back up and shift over to hold the stretch on the other side.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:20"
+    }
+  ],
+  "video_length": 390
+}

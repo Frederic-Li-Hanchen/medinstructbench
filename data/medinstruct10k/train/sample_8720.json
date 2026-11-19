@@ -1,0 +1,25 @@
+{
+  "sample_id": 8720,
+  "video_id": "YUz1HHkVvhk",
+  "question": "how to treat dry eyes?",
+  "segment_start": "02:06",
+  "segment_end": "02:45",
+  "steps_list": [
+    {
+      "step_caption": "Add a drop of eye solution onto the contact lens",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Place the lubricated contact lens onto the eye",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Always insert and remove the right contact lens first",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:45"
+    }
+  ],
+  "video_length": 441
+}

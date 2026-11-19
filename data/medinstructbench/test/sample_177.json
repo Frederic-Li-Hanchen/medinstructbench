@@ -1,0 +1,32 @@
+{
+  "sample_id": 177,
+  "question": "How to create the rotational core stability by doing Pall of the press?",
+  "video_id": "wUhzFUmNtlw",
+  "segment_start": "03:45",
+  "segment_end": "05:11",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Hold the free end of an anchored elastic band and take up the slack so the band is under tension.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "04:05"
+    },
+    {
+      "step_caption": "Stand with your feet about 30 centimetres apart.",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:09"
+    },
+    {
+      "step_caption": "Hold the band at your chest and press your arms straight out, bracing your core to resist rotation, holding each repetition for 8-10 seconds.",
+      "step_caption_start": "04:09",
+      "step_caption_end": "04:38"
+    },
+    {
+      "step_caption": "Repeat the Pallof press on the other side.",
+      "step_caption_start": "04:38",
+      "step_caption_end": "05:11"
+    }
+  ],
+  "video_length": 388
+}

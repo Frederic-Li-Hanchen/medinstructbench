@@ -1,0 +1,20 @@
+{
+  "sample_id": 53102,
+  "video_id": "NLwffS4XOQc",
+  "question": "how to remove contact lenses from the eye?",
+  "segment_start": "00:09",
+  "segment_end": "00:59",
+  "steps_list": [
+    {
+      "step_caption": "Place your fingers on the upper and lower eyelids, pull them apart, push towards the eye, and squeeze them together to remove the lens.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Repeat the same process for the other eye to remove the second lens.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:59"
+    }
+  ],
+  "video_length": 59
+}

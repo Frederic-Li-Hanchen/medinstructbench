@@ -1,0 +1,30 @@
+{
+  "sample_id": 6705,
+  "video_id": "b77oDzW4aFg",
+  "question": "how to heal a wound with plantain?",
+  "segment_start": "00:44",
+  "segment_end": "01:17",
+  "steps_list": [
+    {
+      "step_caption": "Find large plantain leaves.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Chew up the plantain leaves.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Place the chewed leaves on your wound, cover them with wet leaves, and tie them with grass.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Wrap the plantain leaves on another area like your leg, if necessary.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:17"
+    }
+  ],
+  "video_length": 78
+}

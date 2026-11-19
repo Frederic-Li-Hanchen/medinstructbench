@@ -1,0 +1,25 @@
+{
+  "sample_id": 7615,
+  "video_id": "fqUuPkaHFDI",
+  "question": "how to check the health of the tongue?",
+  "segment_start": "00:53",
+  "segment_end": "01:26",
+  "steps_list": [
+    {
+      "step_caption": "Ask the person to stick their tongue out.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Give the person a mirror to look at.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Point out the specific features of the tongue.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:26"
+    }
+  ],
+  "video_length": 571
+}

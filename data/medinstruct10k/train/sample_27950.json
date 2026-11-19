@@ -1,0 +1,25 @@
+{
+  "sample_id": 27950,
+  "video_id": "_HqQ4q0I8v0",
+  "question": "how to clean the hearing aid?",
+  "segment_start": "00:53",
+  "segment_end": "02:10",
+  "steps_list": [
+    {
+      "step_caption": "Wipe the surface of the hearing aid with a tissue.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Brush over the microphones on the hearing aid.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Clean the sound outlet using the brush and wire tool.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "02:10"
+    }
+  ],
+  "video_length": 278
+}

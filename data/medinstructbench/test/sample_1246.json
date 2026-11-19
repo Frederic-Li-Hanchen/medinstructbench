@@ -1,0 +1,22 @@
+{
+  "sample_id": 1246,
+  "question": "How to do tabletop protraction exercises to get relief from rotator cuff pain and strengthen the rotator cuff?",
+  "video_id": "vO76FlkROnk",
+  "segment_start": "04:33",
+  "segment_end": "05:18",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "With your hand stabilized on the table, rotate your torso forward to protract the shoulder blade and hold for a two count.",
+      "step_caption_start": "04:33",
+      "step_caption_end": "04:55"
+    },
+    {
+      "step_caption": "With your hand stable on the table, slowly pull the shoulder girdle back to retract the shoulder blade and hold for a one to two count.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "05:18"
+    }
+  ],
+  "video_length": 484
+}

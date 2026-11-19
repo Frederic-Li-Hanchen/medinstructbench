@@ -1,0 +1,40 @@
+{
+  "sample_id": 21969,
+  "video_id": "iCKanUv60yI",
+  "question": "how to insert the needle into the skin?",
+  "segment_start": "00:35",
+  "segment_end": "01:17",
+  "steps_list": [
+    {
+      "step_caption": "Set the dosage on the pen.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Expose the belly area for injection.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Pinch a chunk of skin on the belly.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Insert the needle into the pinched skin.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Push the plunger down to inject the medication.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Release the skin and remove the needle.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:17"
+    }
+  ],
+  "video_length": 76
+}

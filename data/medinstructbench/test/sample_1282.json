@@ -1,0 +1,22 @@
+{
+  "sample_id": 1282,
+  "question": "How to perform standing ankle pumps to reduce knee, calf, and ankle pain?",
+  "video_id": "MUX7JTTIFtY",
+  "segment_start": "08:45",
+  "segment_end": "09:15",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Stand holding a stable support, such as a chair or stick, for balance.",
+      "step_caption_start": "08:45",
+      "step_caption_end": "08:57"
+    },
+    {
+      "step_caption": "Rock back and forth by rising up onto your toes and then lifting your toes up off the floor.",
+      "step_caption_start": "08:57",
+      "step_caption_end": "09:15"
+    }
+  ],
+  "video_length": 807
+}

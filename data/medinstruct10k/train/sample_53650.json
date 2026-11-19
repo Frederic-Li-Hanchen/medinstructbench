@@ -1,0 +1,25 @@
+{
+  "sample_id": 53650,
+  "video_id": "7X-mOkiMS0A",
+  "question": "how to stand using the crutches?",
+  "segment_start": "01:12",
+  "segment_end": "01:31",
+  "steps_list": [
+    {
+      "step_caption": "Hold both crutches on the injured side and scoot to the edge of the chair.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Make sure the crutches are 4 to 6 inches in front and to the outer side of the injured leg.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Lean forward and use the arms and uninjured leg to pull yourself up.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:31"
+    }
+  ],
+  "video_length": 245
+}

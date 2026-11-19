@@ -1,0 +1,25 @@
+{
+  "sample_id": 59785,
+  "video_id": "DxE2PDBGvmw",
+  "question": "how to use crutches properly?",
+  "segment_start": "00:49",
+  "segment_end": "01:44",
+  "steps_list": [
+    {
+      "step_caption": "Keep a two-finger width between your armpit and the crutch pad.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Adjust the handgrip to align with your wrist when your arm is relaxed.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Transfer both crutches to one hand when using a sturdy railing.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 376
+}

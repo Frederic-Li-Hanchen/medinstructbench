@@ -1,0 +1,32 @@
+{
+  "sample_id": 854,
+  "question": "How to do stretching of the chest muscles or PEC muscles?",
+  "video_id": "6jHsraw2NIk",
+  "segment_start": "05:40",
+  "segment_end": "06:20",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit upright and clasp your hands together behind your back.",
+      "step_caption_start": "05:40",
+      "step_caption_end": "05:45"
+    },
+    {
+      "step_caption": "Push your clasped hands down and back while pushing your chest forward, holding the pec stretch.",
+      "step_caption_start": "05:45",
+      "step_caption_end": "06:10"
+    },
+    {
+      "step_caption": "Release the stretch and shake out your arms.",
+      "step_caption_start": "06:10",
+      "step_caption_end": "06:12"
+    },
+    {
+      "step_caption": "Clasp your hands behind you again and repeat the chest stretch, holding for 30 seconds.",
+      "step_caption_start": "06:12",
+      "step_caption_end": "06:20"
+    }
+  ],
+  "video_length": 485
+}

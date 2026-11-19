@@ -1,0 +1,25 @@
+{
+  "sample_id": 13559,
+  "video_id": "MAg0qvleY9w",
+  "question": "how to clean and put back your retainers?",
+  "segment_start": "02:00",
+  "segment_end": "02:56",
+  "steps_list": [
+    {
+      "step_caption": "Clean the retainer either with soap or with a toothpaste.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Put the retainer back in your mouth.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Rinse the retainer out and put it in the retainer case if it is not in your mouth.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:56"
+    }
+  ],
+  "video_length": 188
+}

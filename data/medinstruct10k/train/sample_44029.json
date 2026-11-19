@@ -1,0 +1,35 @@
+{
+  "sample_id": 44029,
+  "video_id": "4zzrjioX5v4",
+  "question": "how to inject insulin into the body?",
+  "segment_start": "05:38",
+  "segment_end": "07:05",
+  "steps_list": [
+    {
+      "step_caption": "Extract the required insulin dosage into the syringe, ensuring the removal of any air bubbles.",
+      "step_caption_start": "05:38",
+      "step_caption_end": "06:05"
+    },
+    {
+      "step_caption": "Select a suitable injection site, such as the fattiest area of the arm, and pinch the skin.",
+      "step_caption_start": "06:05",
+      "step_caption_end": "06:17"
+    },
+    {
+      "step_caption": "Sanitize the injection area thoroughly using an alcohol wipe.",
+      "step_caption_start": "06:17",
+      "step_caption_end": "06:22"
+    },
+    {
+      "step_caption": "Administer the insulin injection at a 45-degree angle, carefully controlling the plunger.",
+      "step_caption_start": "06:22",
+      "step_caption_end": "06:41"
+    },
+    {
+      "step_caption": "Dispose of the used syringe safely in a designated sharps container.",
+      "step_caption_start": "06:41",
+      "step_caption_end": "07:05"
+    }
+  ],
+  "video_length": 593
+}

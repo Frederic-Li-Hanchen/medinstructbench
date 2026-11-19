@@ -1,0 +1,35 @@
+{
+  "sample_id": 16115,
+  "video_id": "A0Cqoqa4Rno",
+  "question": "how to measure the fulcrum for dorsiflexion and plantarflexion",
+  "segment_start": "00:00",
+  "segment_end": "01:56",
+  "steps_list": [
+    {
+      "step_caption": "Identify the lateral malleolus for the fulcrum and the fibula for the stationary arm.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Identify the fifth metatarsal for the moving arm alignment.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Place the goniometer on the ankle and align the stationary and moving arms.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Adjust the patient's foot into a neutral position.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Move the patient's foot into dorsiflexion to measure the angle.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:56"
+    }
+  ],
+  "video_length": 181
+}

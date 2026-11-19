@@ -1,0 +1,30 @@
+{
+  "sample_id": 60782,
+  "video_id": "9GBRx6XhjGs",
+  "question": "how to give yourself a painless insulin injection?",
+  "segment_start": "00:02",
+  "segment_end": "00:44",
+  "steps_list": [
+    {
+      "step_caption": "Dial the pen to get the required units of insulin.",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:17"
+    },
+    {
+      "step_caption": "Take off the cap of the pen and take deep breaths.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Lift your shirt to pinch a part of your stomach and inject the needle.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Keep the needle pushed in for a few seconds and pull it out.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:44"
+    }
+  ],
+  "video_length": 59
+}

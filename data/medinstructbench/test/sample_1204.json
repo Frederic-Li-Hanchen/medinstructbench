@@ -1,0 +1,42 @@
+{
+  "sample_id": 1204,
+  "question": "How to perform towel rotation mobilisations to restore the proper neck posture?",
+  "video_id": "YRgdQcHziV8",
+  "segment_start": "01:03",
+  "segment_end": "01:55",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place a hand towel around your neck.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Cross the towel over in front of your neck.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Grab both ends of the towel with your hands.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Raise one end of the towel so it presses against one side of your jaw, keeping the neck relaxed.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Pull the towel over the jaw to rotate the head, and hold the stretch for about 30 seconds.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Alternate the stretch on each side 4 to 5 times, keeping the towel off the front of your throat and breathing slowly and deeply.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:55"
+    }
+  ],
+  "video_length": 447
+}

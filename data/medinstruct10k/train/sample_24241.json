@@ -1,0 +1,20 @@
+{
+  "sample_id": 24241,
+  "video_id": "82s4rDiziyQ",
+  "question": "how to position and drape a patient for a urinary catheterization",
+  "segment_start": "00:18",
+  "segment_end": "00:49",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient's legs by bending their knees and spreading them apart.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Adjust the blanket to expose only the necessary perineal area.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:49"
+    }
+  ],
+  "video_length": 352
+}

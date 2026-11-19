@@ -1,0 +1,25 @@
+{
+  "sample_id": 27658,
+  "video_id": "Oj8JrjVCY_s",
+  "question": "how to perform chest compressions?",
+  "segment_start": "01:28",
+  "segment_end": "02:06",
+  "steps_list": [
+    {
+      "step_caption": "Place your palm on the center of the chest",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Interlock your hands",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Keep your elbows locked and lean over the patient",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:06"
+    }
+  ],
+  "video_length": 219
+}

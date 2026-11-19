@@ -1,0 +1,35 @@
+{
+  "sample_id": 71818,
+  "video_id": "PkhSIDT2AWc",
+  "question": "how to identify the components and use of a goniometer for joint range of motion measurement?",
+  "segment_start": "01:04",
+  "segment_end": "02:36",
+  "steps_list": [
+    {
+      "step_caption": "Point out the central axis of the goniometer.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Recognize the stationary arm, which remains fixed with the protractor scale.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Identify the moving arm, which rotates independently of the protractor scale.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "On a smaller goniometer, identify the stationary arm connected to the numbered scale.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Identify the moving arm on the smaller goniometer that moves freely without affecting the scale.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:36"
+    }
+  ],
+  "video_length": 157
+}

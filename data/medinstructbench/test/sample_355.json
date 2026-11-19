@@ -1,0 +1,32 @@
+{
+  "sample_id": 355,
+  "question": "How to fix neck spasms with gentle neck and upper back massages?",
+  "video_id": "rgMiuNRv5_E",
+  "segment_start": "03:13",
+  "segment_end": "04:06",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Massage the back of the neck with circular motions, starting at the base of the skull and working down the muscles.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Massage the muscles at the front of the neck, including the scalenes and SCM.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Reach across and massage the upper trapezius at the back of one shoulder.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "03:58"
+    },
+    {
+      "step_caption": "Massage the upper trapezius on the other shoulder with circular motions.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:06"
+    }
+  ],
+  "video_length": 308
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 1202,
+  "video_id": "CcyYT3uYo8A",
+  "question": "how to apply a blood pressure cuff on the arm?",
+  "segment_start": "00:46",
+  "segment_end": "01:11",
+  "steps_list": [
+    {
+      "step_caption": "Extend the patient's arm and place the blood pressure cuff over it.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Wrap the cuff around the patient's arm with the artery label placed above the artery.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Secure the cuff snugly and ensure it does not slide down when the arm is lowered.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:11"
+    }
+  ],
+  "video_length": 185
+}

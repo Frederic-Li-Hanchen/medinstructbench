@@ -1,0 +1,25 @@
+{
+  "sample_id": 24588,
+  "video_id": "qXnc6kRJ9Jo",
+  "question": "how to apply liquid bandage to a cut finger?",
+  "segment_start": "00:12",
+  "segment_end": "00:40",
+  "steps_list": [
+    {
+      "step_caption": "Introduce the liquid bandage.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Paint the liquid bandage on the cut.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Let the liquid bandage dry on the cut.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:40"
+    }
+  ],
+  "video_length": 131
+}

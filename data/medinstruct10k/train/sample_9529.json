@@ -1,0 +1,30 @@
+{
+  "sample_id": 9529,
+  "video_id": "GIYglvvyFVI",
+  "question": "how to repair cracked heels?",
+  "segment_start": "02:00",
+  "segment_end": "03:59",
+  "steps_list": [
+    {
+      "step_caption": "Scrub your foot.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Apply generous amount of crack cream to your heel.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Wrap your foot in a plastic bag.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Put your socks on.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:59"
+    }
+  ],
+  "video_length": 248
+}

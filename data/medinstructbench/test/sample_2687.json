@@ -1,0 +1,27 @@
+{
+  "sample_id": 2687,
+  "question": "How to fold the bandage into a broad bandage?",
+  "video_id": "XxUsZad6dvM",
+  "segment_start": "00:54",
+  "segment_end": "01:03",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Fold the point of the triangular bandage down to its base.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Fold the top edge of the bandage down to the base.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Fold the bandage in half again to make a broad bandage.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:03"
+    }
+  ],
+  "video_length": 266
+}

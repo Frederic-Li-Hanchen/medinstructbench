@@ -1,0 +1,42 @@
+{
+  "sample_id": 744,
+  "question": "How to use a towel while lying on a bed for pain relief from a neck bulging disc pain?",
+  "video_id": "K8uaclac7PU",
+  "segment_start": "05:53",
+  "segment_end": "06:49",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie face down on the bed with your head extending past the edge to use gravity for neck traction.",
+      "step_caption_start": "05:53",
+      "step_caption_end": "06:00"
+    },
+    {
+      "step_caption": "Place the towel around the back of your head.",
+      "step_caption_start": "06:00",
+      "step_caption_end": "06:03"
+    },
+    {
+      "step_caption": "Grasp both ends of the towel and pull forward slightly.",
+      "step_caption_start": "06:03",
+      "step_caption_end": "06:06"
+    },
+    {
+      "step_caption": "Position the backs of your upper arms flush against the edge of the bed as a stable anchor.",
+      "step_caption_start": "06:06",
+      "step_caption_end": "06:18"
+    },
+    {
+      "step_caption": "Tuck your chin slightly.",
+      "step_caption_start": "06:18",
+      "step_caption_end": "06:20"
+    },
+    {
+      "step_caption": "Pull the towel forward at a slight angle toward the floor, holding 15 to 30 seconds and repeating up to five times.",
+      "step_caption_start": "06:20",
+      "step_caption_end": "06:49"
+    }
+  ],
+  "video_length": 645
+}

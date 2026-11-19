@@ -1,0 +1,27 @@
+{
+  "sample_id": 158,
+  "question": "How to treat neck pain by performing upper trap stretches?",
+  "video_id": "Rvv8pOEADYo",
+  "segment_start": "02:23",
+  "segment_end": "03:34",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit on your right hand to stabilize the right shoulder.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "With the other hand, gently pull your head to the side, keeping it upright, and hold for 30 seconds.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Repeat the stretch on the other side, pulling your head with the right hand.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:34"
+    }
+  ],
+  "video_length": 502
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 20042,
+  "video_id": "ECUHRL5Qgjs",
+  "question": "how to maintain proper hand hygiene while caring for a wound?",
+  "segment_start": "00:19",
+  "segment_end": "01:31",
+  "steps_list": [
+    {
+      "step_caption": "Remove all jewelry, wash hands vigorously with antibacterial soap for 20 seconds, rinse, and dry with a paper towel.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Rub a generous amount of alcohol-based cleaner on hands and forearms and wait until it air dries.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:31"
+    }
+  ],
+  "video_length": 358
+}

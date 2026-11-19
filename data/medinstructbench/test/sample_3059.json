@@ -1,0 +1,37 @@
+{
+  "sample_id": 3059,
+  "question": "How to measure the jaw opening using fingers?",
+  "video_id": "SH-zKg26KCE",
+  "segment_start": "03:55",
+  "segment_end": "04:18",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Insert one finger into the mouth up to the first knuckle to measure jaw opening.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:01"
+    },
+    {
+      "step_caption": "Insert one finger up to the bent knuckle.",
+      "step_caption_start": "04:01",
+      "step_caption_end": "04:03"
+    },
+    {
+      "step_caption": "Insert two fingers up to the first knuckle.",
+      "step_caption_start": "04:03",
+      "step_caption_end": "04:06"
+    },
+    {
+      "step_caption": "Insert two fingers up to the bent knuckles.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:09"
+    },
+    {
+      "step_caption": "Insert three fingers up to the first knuckle to check for maximum opening.",
+      "step_caption_start": "04:09",
+      "step_caption_end": "04:18"
+    }
+  ],
+  "video_length": 465
+}

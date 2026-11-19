@@ -1,0 +1,35 @@
+{
+  "sample_id": 24085,
+  "video_id": "8bINlAxRDa8",
+  "question": "how to administer the midazolam?",
+  "segment_start": "02:49",
+  "segment_end": "03:36",
+  "steps_list": [
+    {
+      "step_caption": "Twist the top off the ampoule and reposition the person's head.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Invert the ampoule and administer the midazolam between the lower side of the person's cheek and teeth.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Drip the midazolam slowly, approximately one drip per second, and do not squirt it into the mouth.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Turn the person onto their side in the recovery position, or support their head if seated, and maintain a clear airway.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Note the time the seizure stops, stay with the person, and follow standard first aid practice until they are recovered.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:36"
+    }
+  ],
+  "video_length": 376
+}

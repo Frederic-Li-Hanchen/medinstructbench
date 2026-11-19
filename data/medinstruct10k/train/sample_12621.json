@@ -1,0 +1,20 @@
+{
+  "sample_id": 12621,
+  "video_id": "Ee0LJutWV7o",
+  "question": "how to use ultra to treat liters of water?",
+  "segment_start": "00:30",
+  "segment_end": "00:49",
+  "steps_list": [
+    {
+      "step_caption": "Press the button, submerge, and stir until the lamp turns off.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Press the button once to treat a liter or twice to treat half a liter of water.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:49"
+    }
+  ],
+  "video_length": 106
+}

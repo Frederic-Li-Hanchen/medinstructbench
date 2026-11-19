@@ -1,0 +1,37 @@
+{
+  "sample_id": 985,
+  "question": "How to check whether you have a sprain or misalignment of the sternoclavicular joint?",
+  "video_id": "sd9VBkcKaR0",
+  "segment_start": "00:30",
+  "segment_end": "01:08",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Take your shirt off.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Look at the bony bumps just below your throat.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Press a finger into the soft spot at the base of the throat to locate the clavicle ends on either side.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Place your fingertips on both sternoclavicular joints and check that they are level.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Touch the joint to check for tenderness, bogginess or swelling.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:08"
+    }
+  ],
+  "video_length": 187
+}

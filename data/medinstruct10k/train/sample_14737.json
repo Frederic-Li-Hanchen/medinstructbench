@@ -1,0 +1,25 @@
+{
+  "sample_id": 14737,
+  "video_id": "heTQcEMDSGU",
+  "question": "how to collect a stool sample from an infant's diaper",
+  "segment_start": "03:58",
+  "segment_end": "04:32",
+  "steps_list": [
+    {
+      "step_caption": "Unscrew the cap from the sample vial.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:09"
+    },
+    {
+      "step_caption": "Scoop a stool sample from the diaper and place it into the vial.",
+      "step_caption_start": "04:09",
+      "step_caption_end": "04:17"
+    },
+    {
+      "step_caption": "Screw the cap tightly back onto the vial.",
+      "step_caption_start": "04:17",
+      "step_caption_end": "04:32"
+    }
+  ],
+  "video_length": 303
+}

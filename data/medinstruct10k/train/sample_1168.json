@@ -1,0 +1,30 @@
+{
+  "sample_id": 1168,
+  "video_id": "zRuStCoI6uQ",
+  "question": "how to pair the blood pressure monitor with the app?",
+  "segment_start": "00:20",
+  "segment_end": "00:45",
+  "steps_list": [
+    {
+      "step_caption": "Go to the devices section in the app menu.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Press and hold the start button on the blood pressure monitor.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Select the new device that appears on the app screen.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Confirm the pairing request on the app.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:45"
+    }
+  ],
+  "video_length": 46
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 12722,
+  "video_id": "I9Fjq4MjOkM",
+  "question": "how to perform a wet sock hydrotherapy treatment?",
+  "segment_start": "03:42",
+  "segment_end": "04:43",
+  "steps_list": [
+    {
+      "step_caption": "Squeeze excess water out of the wet socks.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "03:48"
+    },
+    {
+      "step_caption": "Put the wet sock onto the foot.",
+      "step_caption_start": "03:48",
+      "step_caption_end": "03:58"
+    },
+    {
+      "step_caption": "Place a plastic bag over the foot and wrap it around.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:28"
+    },
+    {
+      "step_caption": "Secure the plastic bag around the ankle with a loose knot.",
+      "step_caption_start": "04:28",
+      "step_caption_end": "04:43"
+    }
+  ],
+  "video_length": 497
+}

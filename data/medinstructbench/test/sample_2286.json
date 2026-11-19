@@ -1,0 +1,42 @@
+{
+  "sample_id": 2286,
+  "question": "How to correct your posture with a foam roller and towel?",
+  "video_id": "5R54QoUbbow",
+  "segment_start": "04:35",
+  "segment_end": "06:40",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Grab your foam roller.",
+      "step_caption_start": "04:35",
+      "step_caption_end": "05:04"
+    },
+    {
+      "step_caption": "Lay the foam roller down on the ground.",
+      "step_caption_start": "05:04",
+      "step_caption_end": "05:08"
+    },
+    {
+      "step_caption": "Sit down on the end of the foam roller.",
+      "step_caption_start": "05:08",
+      "step_caption_end": "05:12"
+    },
+    {
+      "step_caption": "Lie back on the foam roller so it runs along your spine from tailbone to head.",
+      "step_caption_start": "05:12",
+      "step_caption_end": "05:18"
+    },
+    {
+      "step_caption": "Grab a towel with both hands.",
+      "step_caption_start": "05:18",
+      "step_caption_end": "05:22"
+    },
+    {
+      "step_caption": "Raise the towel up and over your head toward the floor, hold about 10 seconds, then slowly return it to your hips, repeating for two minutes.",
+      "step_caption_start": "05:22",
+      "step_caption_end": "06:40"
+    }
+  ],
+  "video_length": 800
+}

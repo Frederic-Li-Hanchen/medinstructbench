@@ -1,0 +1,50 @@
+{
+  "sample_id": 24385,
+  "video_id": "dcTvagIYcuA",
+  "question": "how to perform a tunneled pleural catheter insertion",
+  "segment_start": "06:29",
+  "segment_end": "10:05",
+  "steps_list": [
+    {
+      "step_caption": "Anesthetize the insertion site and second entry point using a long needle.",
+      "step_caption_start": "06:29",
+      "step_caption_end": "07:10"
+    },
+    {
+      "step_caption": "Administer lidocaine at the second mark to create a wheal and flare.",
+      "step_caption_start": "07:10",
+      "step_caption_end": "07:32"
+    },
+    {
+      "step_caption": "Insert a finder needle attached to a syringe between the ribs and aspirate fluid.",
+      "step_caption_start": "07:32",
+      "step_caption_end": "08:00"
+    },
+    {
+      "step_caption": "Insert the guidewire through the needle and remove the needle.",
+      "step_caption_start": "08:00",
+      "step_caption_end": "08:17"
+    },
+    {
+      "step_caption": "Make small incisions around the guidewire and the entry point using a scalpel.",
+      "step_caption_start": "08:17",
+      "step_caption_end": "08:44"
+    },
+    {
+      "step_caption": "Use a tunneling catheter to create a path through the subcutaneous tissue.",
+      "step_caption_start": "08:44",
+      "step_caption_end": "09:17"
+    },
+    {
+      "step_caption": "Use dilators over the guidewire to dilate the tract.",
+      "step_caption_start": "09:17",
+      "step_caption_end": "09:55"
+    },
+    {
+      "step_caption": "Place an introducer with a breakaway sheath over the guidewire.",
+      "step_caption_start": "09:55",
+      "step_caption_end": "10:05"
+    }
+  ],
+  "video_length": 889
+}

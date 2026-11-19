@@ -1,0 +1,20 @@
+{
+  "sample_id": 65950,
+  "video_id": "m4a5JrCg5gk",
+  "question": "how to use a massager that can do flossing and massage?",
+  "segment_start": "01:01",
+  "segment_end": "01:23",
+  "steps_list": [
+    {
+      "step_caption": "Toggle between flosser and massage mode.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Select the pressure level.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:23"
+    }
+  ],
+  "video_length": 172
+}

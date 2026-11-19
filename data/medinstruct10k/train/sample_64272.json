@@ -1,0 +1,25 @@
+{
+  "sample_id": 64272,
+  "video_id": "W2t0KuMOosE",
+  "question": "how to floss your teeth properly?",
+  "segment_start": "15:45",
+  "segment_end": "16:14",
+  "steps_list": [
+    {
+      "step_caption": "Move the floss into the space between your teeth.",
+      "step_caption_start": "15:45",
+      "step_caption_end": "15:51"
+    },
+    {
+      "step_caption": "Perform an up-and-down motion on the tooth surface.",
+      "step_caption_start": "15:51",
+      "step_caption_end": "16:00"
+    },
+    {
+      "step_caption": "Follow a systematic method of flossing.",
+      "step_caption_start": "16:00",
+      "step_caption_end": "16:14"
+    }
+  ],
+  "video_length": 1118
+}

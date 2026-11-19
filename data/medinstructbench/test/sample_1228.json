@@ -1,0 +1,27 @@
+{
+  "sample_id": 1228,
+  "question": "How to use a tennis ball for pain relief in the butt muscles?",
+  "video_id": "Lmi3RiyCwrg",
+  "segment_start": "08:47",
+  "segment_end": "09:26",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Set the foam roller aside and take a tennis ball to use instead.",
+      "step_caption_start": "08:47",
+      "step_caption_end": "08:56"
+    },
+    {
+      "step_caption": "Place the tennis ball under the buttock muscle on a firm surface such as a carpeted floor.",
+      "step_caption_start": "08:56",
+      "step_caption_end": "09:15"
+    },
+    {
+      "step_caption": "Lean back onto the ball with the knee bent, controlling the pressure with your arms.",
+      "step_caption_start": "09:15",
+      "step_caption_end": "09:26"
+    }
+  ],
+  "video_length": 706
+}

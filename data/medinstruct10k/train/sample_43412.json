@@ -1,0 +1,30 @@
+{
+  "sample_id": 43412,
+  "video_id": "SL2eMFka_ag",
+  "question": "how to do a template for musculoskeletal exam?",
+  "segment_start": "07:49",
+  "segment_end": "08:22",
+  "steps_list": [
+    {
+      "step_caption": "Click the Provider dropdown menu.",
+      "step_caption_start": "07:49",
+      "step_caption_end": "07:53"
+    },
+    {
+      "step_caption": "Select the All option to view all providers' templates.",
+      "step_caption_start": "07:53",
+      "step_caption_end": "07:56"
+    },
+    {
+      "step_caption": "Scroll through the list of personal templates for the musculoskeletal exam.",
+      "step_caption_start": "07:56",
+      "step_caption_end": "08:04"
+    },
+    {
+      "step_caption": "Select an existing template to reuse.",
+      "step_caption_start": "08:04",
+      "step_caption_end": "08:22"
+    }
+  ],
+  "video_length": 1870
+}

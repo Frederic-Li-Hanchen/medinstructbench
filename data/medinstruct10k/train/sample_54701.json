@@ -1,0 +1,35 @@
+{
+  "sample_id": 54701,
+  "video_id": "Vvy0NCLtynM",
+  "question": "how to perform chest compressions?",
+  "segment_start": "00:33",
+  "segment_end": "01:25",
+  "steps_list": [
+    {
+      "step_caption": "Check the carotid pulse and start CPR.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Place the heel of one hand on the lower half of the sternum.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Put the other hand on top of the first hand.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Straighten your arms and press down to perform chest compressions.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Stop after 30 compressions and open the airway.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:25"
+    }
+  ],
+  "video_length": 140
+}

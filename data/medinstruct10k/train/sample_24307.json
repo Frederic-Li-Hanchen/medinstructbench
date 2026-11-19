@@ -1,0 +1,25 @@
+{
+  "sample_id": 24307,
+  "video_id": "Pb9qS_x5-nE",
+  "question": "how to insert a urinary catheter?",
+  "segment_start": "00:35",
+  "segment_end": "01:04",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient with legs spread and expose the perineal area.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Spread the labia with one hand and position the catheter tube for insertion.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Insert the sterile catheter tube into the urethra.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:04"
+    }
+  ],
+  "video_length": 211
+}

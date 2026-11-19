@@ -1,0 +1,45 @@
+{
+  "sample_id": 14629,
+  "video_id": "pkn4hYvcaD0",
+  "question": "how to draw urine from a bed?",
+  "segment_start": "01:03",
+  "segment_end": "02:16",
+  "steps_list": [
+    {
+      "step_caption": "Pull the privacy curtain.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Raise the bed to a comfortable working height.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Expose the catheter tubing.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Perform hand hygiene.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Put on clean gloves.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Drain urine from the catheter tubing into the collection bag.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Clamp the catheter tubing below the sampling port.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:16"
+    }
+  ],
+  "video_length": 386
+}

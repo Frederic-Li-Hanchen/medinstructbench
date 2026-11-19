@@ -1,0 +1,30 @@
+{
+  "sample_id": 4955,
+  "video_id": "0ywjBv3V9as",
+  "question": "how to cut a piece of medical tape",
+  "segment_start": "01:26",
+  "segment_end": "01:51",
+  "steps_list": [
+    {
+      "step_caption": "Gather scissors and medical tape.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Unroll an inch-long strip of tape.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Cut the tape with scissors.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Inspect the cut piece of tape.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:51"
+    }
+  ],
+  "video_length": 278
+}

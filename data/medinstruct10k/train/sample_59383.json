@@ -1,0 +1,30 @@
+{
+  "sample_id": 59383,
+  "video_id": "15CUW6xLhrA",
+  "question": "how to perform chest compressions?",
+  "segment_start": "01:21",
+  "segment_end": "01:55",
+  "steps_list": [
+    {
+      "step_caption": "Call emergency services for help.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Place the heel of one hand on the center of the chest and interlock your fingers with the other hand.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Keep your arms straight and push hard and fast.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Continue performing compressions until medical help arrives.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:55"
+    }
+  ],
+  "video_length": 131
+}

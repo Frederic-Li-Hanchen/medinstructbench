@@ -1,0 +1,30 @@
+{
+  "sample_id": 65352,
+  "video_id": "Nk5azpof60Q",
+  "question": "how to take blood pressure using a blood pressure cuff?",
+  "segment_start": "04:24",
+  "segment_end": "06:13",
+  "steps_list": [
+    {
+      "step_caption": "Support the patient's arm and place the blood pressure cuff around the upper arm.",
+      "step_caption_start": "04:24",
+      "step_caption_end": "04:47"
+    },
+    {
+      "step_caption": "Position the cuff two finger widths above the inner bend of the arm.",
+      "step_caption_start": "04:47",
+      "step_caption_end": "05:15"
+    },
+    {
+      "step_caption": "Locate the brachial artery and place the stethoscope on it.",
+      "step_caption_start": "05:15",
+      "step_caption_end": "05:37"
+    },
+    {
+      "step_caption": "Inflate the cuff to 160 mmHg and then slowly decrease the pressure to listen for the systolic blood pressure.",
+      "step_caption_start": "05:37",
+      "step_caption_end": "06:13"
+    }
+  ],
+  "video_length": 1516
+}

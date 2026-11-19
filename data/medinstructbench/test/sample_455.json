@@ -1,0 +1,22 @@
+{
+  "sample_id": 455,
+  "question": "How to perform fast feet exercise to recover from ACL reconstruction surgery?  ",
+  "video_id": "ZWu9MSC6WMw",
+  "segment_start": "00:57",
+  "segment_end": "01:04",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Perform fast feet, rapidly pattering the feet in place in an athletic stance.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Progress to forward skips.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:04"
+    }
+  ],
+  "video_length": 782
+}

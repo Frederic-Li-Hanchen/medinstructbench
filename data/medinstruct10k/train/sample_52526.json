@@ -1,0 +1,25 @@
+{
+  "sample_id": 52526,
+  "video_id": "jtFJSvrW7Z0",
+  "question": "how to perform chest compressions?",
+  "segment_start": "01:27",
+  "segment_end": "02:05",
+  "steps_list": [
+    {
+      "step_caption": "Push down into the center of the chest",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Compress the chest to a depth of 5 to 6 centimeters",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Maintain a compression rate of 100 to 120 beats per minute",
+      "step_caption_start": "01:36",
+      "step_caption_end": "02:05"
+    }
+  ],
+  "video_length": 1228
+}

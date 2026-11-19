@@ -1,0 +1,42 @@
+{
+  "sample_id": 358,
+  "question": "How to treat a burn in a baby?",
+  "video_id": "rqLbwfEZwQc",
+  "segment_start": "00:46",
+  "segment_end": "01:14",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Cool the burn under cold running water for at least 10 minutes.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Remove clothing from around the burn, leaving any clothing stuck to the skin.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Take cling film or a clean plastic bag to cover the burn.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Discard the first few centimetres of cling film.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Place a single sheet of cling film over the burn.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Scrunch the edges of the film without wrapping it around the limb.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:14"
+    }
+  ],
+  "video_length": 131
+}

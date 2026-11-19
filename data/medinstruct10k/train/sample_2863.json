@@ -1,0 +1,30 @@
+{
+  "sample_id": 2863,
+  "video_id": "DwopuCEbvos",
+  "question": "how to apply a tourniquet to stop bleeding from an extremity?",
+  "segment_start": "00:38",
+  "segment_end": "02:01",
+  "steps_list": [
+    {
+      "step_caption": "Slide the tourniquet high up over the injured extremity.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Pull the strap to tighten the tourniquet and remove all slack.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Turn the windlass device until the bleeding stops.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Secure the windlass device into the delta clip and assess for further injuries.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "02:01"
+    }
+  ],
+  "video_length": 124
+}

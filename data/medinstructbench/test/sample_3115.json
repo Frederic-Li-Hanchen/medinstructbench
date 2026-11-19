@@ -1,0 +1,72 @@
+{
+  "sample_id": 3115,
+  "question": "How to collect a blood gas sample from an arterial line?",
+  "video_id": "nopgqBoUmYg",
+  "segment_start": "00:02",
+  "segment_end": "01:36",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Confirm the patient's identity, waiting 20 to 30 minutes after any recent ventilator setting change before sampling.",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Check that the arterial line is functioning properly.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Remove at least three times the dead space of excess solution and diluted blood from the arterial line.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Clean the arterial line sampling port.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Attach the blood gas syringe to the arterial line sampling port.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Collect the blood sample into the syringe, then remove the syringe from the sampling port.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Gently tap the syringe to force air bubbles to the top.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Expel air bubbles through the tip cap or into a gauze.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Mix the sample thoroughly to dissolve the heparin.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Flush the arterial line until it is clear of blood.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Label the syringe with the patient ID.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Immediately transport the sample to the blood gas analyzer.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:36"
+    }
+  ],
+  "video_length": 102
+}

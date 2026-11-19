@@ -1,0 +1,25 @@
+{
+  "sample_id": 51751,
+  "video_id": "_Qo_Pnr-L-g",
+  "question": "how to perform child cpr?",
+  "segment_start": "00:07",
+  "segment_end": "00:36",
+  "steps_list": [
+    {
+      "step_caption": "Check if the scene is safe for you and the victim.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:16"
+    },
+    {
+      "step_caption": "Check for responsiveness by tapping the victim's shoulder and shouting, \"Are you okay?\".",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Activate EMS and get an AED if two rescuers are present; otherwise, shout for help and start CPR.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:36"
+    }
+  ],
+  "video_length": 135
+}

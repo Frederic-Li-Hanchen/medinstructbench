@@ -1,0 +1,25 @@
+{
+  "sample_id": 12995,
+  "video_id": "AWj9eQ-G0nU",
+  "question": "how to attach the slick tip to the feed line?",
+  "segment_start": "07:21",
+  "segment_end": "08:13",
+  "steps_list": [
+    {
+      "step_caption": "Hold the end of the feed line.",
+      "step_caption_start": "07:21",
+      "step_caption_end": "07:39"
+    },
+    {
+      "step_caption": "Prime the feed line using the pump.",
+      "step_caption_start": "07:39",
+      "step_caption_end": "08:07"
+    },
+    {
+      "step_caption": "Connect the slip tip to the end of the primed feed line.",
+      "step_caption_start": "08:07",
+      "step_caption_end": "08:13"
+    }
+  ],
+  "video_length": 544
+}

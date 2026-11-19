@@ -1,0 +1,40 @@
+{
+  "sample_id": 53131,
+  "video_id": "KKXDX_PLAbY",
+  "question": "how to use a skully ometer to check for scoliosis",
+  "segment_start": "00:46",
+  "segment_end": "02:51",
+  "steps_list": [
+    {
+      "step_caption": "Have the patient stand facing away from you.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Have the patient bend forward with their hands together like they are diving into a pool.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Place the scoliometer at a right angle to the back with the notch over the spinous process.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Go from the top to the bottom of the spine to see if there is a curve.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Have the patient bend forward to maximize the deformity.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Record the reading at the area of maximal deformity.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:51"
+    }
+  ],
+  "video_length": 173
+}

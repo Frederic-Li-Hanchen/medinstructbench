@@ -1,0 +1,32 @@
+{
+  "sample_id": 1227,
+  "question": "How to use a roller for pain relief in the butt muscles?",
+  "video_id": "Lmi3RiyCwrg",
+  "segment_start": "07:28",
+  "segment_end": "08:42",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit up from lying on your back to get ready for the foam roller exercise.",
+      "step_caption_start": "07:28",
+      "step_caption_end": "07:31"
+    },
+    {
+      "step_caption": "Get a six-inch diameter foam roller, either a short or long one, and use a vibrating one if you can.",
+      "step_caption_start": "07:31",
+      "step_caption_end": "07:51"
+    },
+    {
+      "step_caption": "Sit on the foam roller with the buttock on it, supporting yourself with your hand and crossing the leg over.",
+      "step_caption_start": "07:51",
+      "step_caption_end": "07:56"
+    },
+    {
+      "step_caption": "Roll the buttock over the roller, changing position to find the piriformis knot and shifting weight onto your arms or legs to adjust the pressure.",
+      "step_caption_start": "07:56",
+      "step_caption_end": "08:42"
+    }
+  ],
+  "video_length": 706
+}

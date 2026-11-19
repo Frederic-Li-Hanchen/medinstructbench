@@ -1,0 +1,20 @@
+{
+  "sample_id": 24478,
+  "video_id": "ZOwAHjzH4_Y",
+  "question": "how to handle a fenestrated drape during medical procedure preparation?",
+  "segment_start": "06:33",
+  "segment_end": "06:53",
+  "steps_list": [
+    {
+      "step_caption": "Open the package and place it on the table.",
+      "step_caption_start": "06:33",
+      "step_caption_end": "06:45"
+    },
+    {
+      "step_caption": "Grab the fenestrated drape from the corner and unfold it.",
+      "step_caption_start": "06:45",
+      "step_caption_end": "06:53"
+    }
+  ],
+  "video_length": 1190
+}

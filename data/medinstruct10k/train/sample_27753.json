@@ -1,0 +1,25 @@
+{
+  "sample_id": 27753,
+  "video_id": "uWWP0MCpH9w",
+  "question": "how to use an automated external defibrillator (AED)?",
+  "segment_start": "04:20",
+  "segment_end": "04:30",
+  "steps_list": [
+    {
+      "step_caption": "Turn the AED on",
+      "step_caption_start": "04:20",
+      "step_caption_end": "04:24"
+    },
+    {
+      "step_caption": "Put the pads on",
+      "step_caption_start": "04:24",
+      "step_caption_end": "04:27"
+    },
+    {
+      "step_caption": "Follow the prompts",
+      "step_caption_start": "04:27",
+      "step_caption_end": "04:30"
+    }
+  ],
+  "video_length": 420
+}

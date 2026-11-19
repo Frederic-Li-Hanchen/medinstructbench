@@ -1,0 +1,30 @@
+{
+  "sample_id": 46685,
+  "video_id": "4G5DG8XV_SE",
+  "question": "how to lower the bed and provide a call light for a patient?",
+  "segment_start": "10:31",
+  "segment_end": "11:14",
+  "steps_list": [
+    {
+      "step_caption": "Remove your gloves to avoid contaminating the bed controls.",
+      "step_caption_start": "10:31",
+      "step_caption_end": "10:40"
+    },
+    {
+      "step_caption": "Lower the bed to the lowest position and adjust the head of the bed for patient comfort.",
+      "step_caption_start": "10:40",
+      "step_caption_end": "10:58"
+    },
+    {
+      "step_caption": "Verify the top side rails are up, ensure proper body alignment, and assess the patient for pain.",
+      "step_caption_start": "10:58",
+      "step_caption_end": "11:08"
+    },
+    {
+      "step_caption": "Place the call light within the patient's reach.",
+      "step_caption_start": "11:08",
+      "step_caption_end": "11:14"
+    }
+  ],
+  "video_length": 735
+}

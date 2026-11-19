@@ -1,0 +1,20 @@
+{
+  "sample_id": 16189,
+  "video_id": "okv-1ERqN5c",
+  "question": "how to check if a burn is first-degree?",
+  "segment_start": "07:04",
+  "segment_end": "07:19",
+  "steps_list": [
+    {
+      "step_caption": "Press the burned skin to see if it turns white.",
+      "step_caption_start": "07:04",
+      "step_caption_end": "07:08"
+    },
+    {
+      "step_caption": "Release the pressure to see if the red color returns.",
+      "step_caption_start": "07:08",
+      "step_caption_end": "07:19"
+    }
+  ],
+  "video_length": 530
+}

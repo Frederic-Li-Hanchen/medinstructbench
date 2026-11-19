@@ -1,0 +1,22 @@
+{
+  "sample_id": 1384,
+  "question": "How to do Thomas test for hip flexor?",
+  "video_id": "NpW7rSF1PXs",
+  "segment_start": "02:19",
+  "segment_end": "02:24",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Have the patient sit at the end of the table and hug one knee to the chest.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Have the patient roll back to lie supine while holding the knee to the chest, letting the other leg hang off the table.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:24"
+    }
+  ],
+  "video_length": 616
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 2168,
+  "question": "How one can get mobility in their ankle by stretching the calf muscle?",
+  "video_id": "cWUrmjwKLWc",
+  "segment_start": "02:36",
+  "segment_end": "02:53",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Place the ball of your foot against a wall or pole.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Lock out your knee.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Lean your chest into the wall or pole with a straight back and hold for about a minute.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:53"
+    }
+  ],
+  "video_length": 196
+}

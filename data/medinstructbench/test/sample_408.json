@@ -1,0 +1,22 @@
+{
+  "sample_id": 408,
+  "question": "How do I relax my body with box breathing?",
+  "video_id": "vBm0H8Z48c8",
+  "segment_start": "01:56",
+  "segment_end": "03:23",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Perform box breathing: inhale for a count of four, hold for four, exhale for four, and hold for four, while imagining tracing a square.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Continue box breathing silently on your own for another round.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "03:23"
+    }
+  ],
+  "video_length": 1112
+}

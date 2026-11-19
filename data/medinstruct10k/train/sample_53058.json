@@ -1,0 +1,45 @@
+{
+  "sample_id": 53058,
+  "video_id": "MIysr5KsphY",
+  "question": "how to use a public access defibrillator?",
+  "segment_start": "00:58",
+  "segment_end": "03:31",
+  "steps_list": [
+    {
+      "step_caption": "Retrieve the defibrillator (AED) and open it.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Place the pads on the patient's bare chest.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Wait for the AED to analyze the heart rhythm.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Press the \"Shock\" button to deliver a shock.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Continue doing CPR on the patient for 2 minutes.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Stop doing CPR and let the AED analyze the heart rhythm again.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Administer another shock to the patient and continue doing CPR.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:31"
+    }
+  ],
+  "video_length": 308
+}

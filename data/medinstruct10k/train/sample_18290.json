@@ -1,0 +1,40 @@
+{
+  "sample_id": 18290,
+  "video_id": "WuMewWyaYOI",
+  "question": "how to cauterize a wound with a knife?",
+  "segment_start": "03:17",
+  "segment_end": "04:57",
+  "steps_list": [
+    {
+      "step_caption": "Heat the blade of the knife with a lighter.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Clean the heated blade with a towel.",
+      "step_caption_start": "03:37",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "Press the heated blade onto the wound.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "03:59"
+    },
+    {
+      "step_caption": "Examine the wound and the knife blade.",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:25"
+    },
+    {
+      "step_caption": "Reheat the blade of the knife with a lighter.",
+      "step_caption_start": "04:25",
+      "step_caption_end": "04:49"
+    },
+    {
+      "step_caption": "Press the reheated blade onto the wound again.",
+      "step_caption_start": "04:49",
+      "step_caption_end": "04:57"
+    }
+  ],
+  "video_length": 374
+}

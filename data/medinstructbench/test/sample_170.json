@@ -1,0 +1,22 @@
+{
+  "sample_id": 170,
+  "question": "How can I maximize my shoulder motion by performing horizontal row exercises using a resistance band after shoulder replacement surgery?",
+  "video_id": "7asp5IGATWI",
+  "segment_start": "04:16",
+  "segment_end": "04:35",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Start with your arm fully extended in front of you, holding the resistance band.",
+      "step_caption_start": "04:16",
+      "step_caption_end": "04:20"
+    },
+    {
+      "step_caption": "Pull your elbow back slowly until it is beside your body, holding the final position without going past the plane of the body.",
+      "step_caption_start": "04:20",
+      "step_caption_end": "04:35"
+    }
+  ],
+  "video_length": 379
+}

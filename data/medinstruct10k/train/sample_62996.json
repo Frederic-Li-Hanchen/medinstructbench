@@ -1,0 +1,35 @@
+{
+  "sample_id": 62996,
+  "video_id": "mnT9wynahEs",
+  "question": "how to check for hip flexion with a goniometer?",
+  "segment_start": "00:22",
+  "segment_end": "01:44",
+  "steps_list": [
+    {
+      "step_caption": "Ask the patient to place their arm across their stomach to clear the area for the goniometer.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Instruct the patient to perform active hip flexion by bringing their knee to their chest to check for obstructions, then lower the leg.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Palpate the hip to locate the greater trochanter of the femur, using internal and external rotation of the leg if necessary.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Ask the patient to actively flex their hip again by bringing their knee to their chest.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Align the goniometer's fulcrum with the greater trochanter, the stationary arm with the lateral midline of the pelvis, and the moving arm with the lateral midline of the femur to measure the hip flexion angle.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 103
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 47062,
+  "video_id": "LpUwAWmF3uU",
+  "question": "how to take an oral temperature with a digital thermometer",
+  "segment_start": "07:14",
+  "segment_end": "07:33",
+  "steps_list": [
+    {
+      "step_caption": "Wait for the thermometer to beep.",
+      "step_caption_start": "07:14",
+      "step_caption_end": "07:20"
+    },
+    {
+      "step_caption": "Remove the thermometer from the mouth.",
+      "step_caption_start": "07:20",
+      "step_caption_end": "07:23"
+    },
+    {
+      "step_caption": "Read the temperature on the display.",
+      "step_caption_start": "07:23",
+      "step_caption_end": "07:33"
+    }
+  ],
+  "video_length": 523
+}

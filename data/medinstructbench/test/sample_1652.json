@@ -1,0 +1,22 @@
+{
+  "sample_id": 1652,
+  "question": "How should you punch and row exercise for rotational muscles of the shoulder?",
+  "video_id": "uEZq0VH9yHA",
+  "segment_start": "03:47",
+  "segment_end": "04:26",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Take a resistance band and have a partner hold one end while you grip the other.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Pull the band back with one arm while rotating your trunk and punching forward with the opposite arm, returning slowly, for repeated reps.",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:26"
+    }
+  ],
+  "video_length": 336
+}

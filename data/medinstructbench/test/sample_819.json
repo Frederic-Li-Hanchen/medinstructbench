@@ -1,0 +1,27 @@
+{
+  "sample_id": 819,
+  "question": "How to get relief from tennis elbow pain by doing exercise against the table?",
+  "video_id": "NExFfXSe2Mc",
+  "segment_start": "09:15",
+  "segment_end": "09:51",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place your hand flat on the table with the fingers pointing toward you.",
+      "step_caption_start": "09:15",
+      "step_caption_end": "09:24"
+    },
+    {
+      "step_caption": "Straighten the elbow as much as you can.",
+      "step_caption_start": "09:24",
+      "step_caption_end": "09:27"
+    },
+    {
+      "step_caption": "Push against the table to rotate the arm, alternating pressure on and off about 10 times.",
+      "step_caption_start": "09:27",
+      "step_caption_end": "09:51"
+    }
+  ],
+  "video_length": 658
+}

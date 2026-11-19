@@ -1,0 +1,30 @@
+{
+  "sample_id": 71875,
+  "video_id": "V9eJ47AE3ys",
+  "question": "how to use the dmi pill crush?",
+  "segment_start": "00:10",
+  "segment_end": "00:42",
+  "steps_list": [
+    {
+      "step_caption": "Unscrew the cap of the pill crusher.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Put the pills inside the crusher.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Put the cap back on and turn it clockwise to crush the pills.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Repeat the process for other pills.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:42"
+    }
+  ],
+  "video_length": 82
+}

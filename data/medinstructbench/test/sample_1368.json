@@ -1,0 +1,32 @@
+{
+  "sample_id": 1368,
+  "question": "How to treat long-lasting foot pain by stretching the heel?",
+  "video_id": "aQ4R8E6m-VY",
+  "segment_start": "02:43",
+  "segment_end": "04:42",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place your foot into the rocking calf-stretching device while seated to stretch the heel cord.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "03:22"
+    },
+    {
+      "step_caption": "Stand on the device and rock forward and back to stretch the calf.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:36"
+    },
+    {
+      "step_caption": "Stand with your foot on an incline board to stretch the calf as an alternative to the rocking device.",
+      "step_caption_start": "03:36",
+      "step_caption_end": "04:09"
+    },
+    {
+      "step_caption": "Stretch the calf against a wall with the back heel down and toes pointing straight ahead, leaning into the wall.",
+      "step_caption_start": "04:09",
+      "step_caption_end": "04:42"
+    }
+  ],
+  "video_length": 590
+}

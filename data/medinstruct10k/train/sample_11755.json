@@ -1,0 +1,20 @@
+{
+  "sample_id": 11755,
+  "video_id": "mQePmndIM-E",
+  "question": "how to follow AED voice prompts regarding patient contact during a cardiac emergency?",
+  "segment_start": "01:16",
+  "segment_end": "01:25",
+  "steps_list": [
+    {
+      "step_caption": "Wait for the voice prompt \"do not touch the patient\".",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Wait for the voice prompt \"it is safe to touch the patient\".",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:25"
+    }
+  ],
+  "video_length": 241
+}

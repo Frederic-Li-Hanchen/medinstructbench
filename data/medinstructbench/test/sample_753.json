@@ -1,0 +1,22 @@
+{
+  "sample_id": 753,
+  "question": "How to check if an unconscious person is breathing?",
+  "video_id": "HpGGbPqYHy0",
+  "segment_start": "01:26",
+  "segment_end": "01:37",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Tilt the person's head back to open the airway.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Place your ear by their mouth to listen and feel for breathing while watching the chest move.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:37"
+    }
+  ],
+  "video_length": 184
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 57897,
+  "video_id": "kaZiDcSgZIc",
+  "question": "how to treat a pinched nerve by side bending and rotating the spine?",
+  "segment_start": "00:58",
+  "segment_end": "01:53",
+  "steps_list": [
+    {
+      "step_caption": "Perform side bending and rotation with a straight spine.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Flex the spine forward, side bend, and rotate in both directions.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Extend the spine backward, side bend, and rotate.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Switch legs and repeat the side bending and rotating motions.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:53"
+    }
+  ],
+  "video_length": 148
+}

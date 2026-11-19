@@ -1,0 +1,25 @@
+{
+  "sample_id": 66089,
+  "video_id": "zRgT-J6zMis",
+  "question": "how to use a nebulizer?",
+  "segment_start": "00:43",
+  "segment_end": "01:47",
+  "steps_list": [
+    {
+      "step_caption": "Take all the nebulizer pieces out of the bag.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Put the 2 pieces of the nebulizer together and twist them tight.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Put the mouthpiece on the side.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:47"
+    }
+  ],
+  "video_length": 267
+}

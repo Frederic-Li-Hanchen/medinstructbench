@@ -1,0 +1,25 @@
+{
+  "sample_id": 10740,
+  "video_id": "Ou5EjruQORE",
+  "question": "how to pack a travel first aid kit?",
+  "segment_start": "01:00",
+  "segment_end": "01:29",
+  "steps_list": [
+    {
+      "step_caption": "Pack ointments and creams in the top section.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Gather band-aids and gauze pads for the wider middle section.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Include a small travel kit with gloves, rolled gauze, and tape.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:29"
+    }
+  ],
+  "video_length": 203
+}

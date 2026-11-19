@@ -1,0 +1,20 @@
+{
+  "sample_id": 2976,
+  "video_id": "nTJx4e7wB_w",
+  "question": "how to clean a wound with an antibacterial pad?",
+  "segment_start": "01:26",
+  "segment_end": "01:58",
+  "steps_list": [
+    {
+      "step_caption": "Clean the wound with an antibacterial pad starting in the center and working your way out in a circular motion.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Repeat the cleaning process with a new antibacterial pad.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:58"
+    }
+  ],
+  "video_length": 322
+}

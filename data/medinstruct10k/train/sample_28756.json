@@ -1,0 +1,25 @@
+{
+  "sample_id": 28756,
+  "video_id": "saCLMec3O5E",
+  "question": "how to adjust the stethoscope?",
+  "segment_start": "00:29",
+  "segment_end": "00:58",
+  "steps_list": [
+    {
+      "step_caption": "Twist the earpieces to adjust them.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Stretch the headset out if it is too tight.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Check the chest piece of the stethoscope.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:58"
+    }
+  ],
+  "video_length": 134
+}

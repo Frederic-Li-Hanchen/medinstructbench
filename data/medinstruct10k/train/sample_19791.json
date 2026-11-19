@@ -1,0 +1,40 @@
+{
+  "sample_id": 19791,
+  "video_id": "7UwkWwtnJxg",
+  "question": "how to fit a chairside night guard?",
+  "segment_start": "00:12",
+  "segment_end": "03:14",
+  "steps_list": [
+    {
+      "step_caption": "Fit the warmed night guard over the teeth.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Have the patient bite gently into the guard.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Cool the guard to a hard state with air and water.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Smooth the guard in position.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Remove and replace the guard to check for undercuts.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Remove the final set guard.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:14"
+    }
+  ],
+  "video_length": 229
+}

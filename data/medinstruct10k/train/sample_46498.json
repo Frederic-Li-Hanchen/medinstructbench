@@ -1,0 +1,25 @@
+{
+  "sample_id": 46498,
+  "video_id": "1baNBdhxvwI",
+  "question": "how to identify the lot number on the strap?",
+  "segment_start": "02:30",
+  "segment_end": "02:46",
+  "steps_list": [
+    {
+      "step_caption": "Check the strap.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Find the lettering printed on the strap.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Open the strap to find the number.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:46"
+    }
+  ],
+  "video_length": 760
+}

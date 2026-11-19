@@ -1,0 +1,30 @@
+{
+  "sample_id": 23977,
+  "video_id": "LmU0-XT1fPU",
+  "question": "how to mix glucagon powder with liquid in a GlucaGen HypoKit",
+  "segment_start": "02:25",
+  "segment_end": "02:56",
+  "steps_list": [
+    {
+      "step_caption": "Leave the needle in the vial after injecting the liquid.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Gently move your hand to mix the contents until the powder is completely dissolved.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Pull the plunger to draw all the liquid back into the syringe.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Quickly insert the needle into the skin.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "02:56"
+    }
+  ],
+  "video_length": 341
+}

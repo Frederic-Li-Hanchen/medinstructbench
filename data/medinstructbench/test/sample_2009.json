@@ -1,0 +1,27 @@
+{
+  "sample_id": 2009,
+  "question": "How to perform a single leg heel raise to prevent varicose veins and spider veins?",
+  "video_id": "BldrK5mp9UI",
+  "segment_start": "05:53",
+  "segment_end": "06:49",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Holding a sturdy chair, rise onto the toes of both feet and slowly lower as the easier double-leg starting option.",
+      "step_caption_start": "05:53",
+      "step_caption_end": "06:12"
+    },
+    {
+      "step_caption": "Hold a sturdy chair for balance and lift one foot off the floor to stand on a single leg.",
+      "step_caption_start": "06:12",
+      "step_caption_end": "06:32"
+    },
+    {
+      "step_caption": "Raise the heel of the standing foot as high as possible, then lower it slowly and with control.",
+      "step_caption_start": "06:32",
+      "step_caption_end": "06:49"
+    }
+  ],
+  "video_length": 501
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 775,
+  "question": "How to get rid of knots in the upper back and shoulders with a wall stretch?",
+  "video_id": "fBpYx1XsMqg",
+  "segment_start": "07:13",
+  "segment_end": "07:32",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Stand facing the wall and place your hands behind your head.",
+      "step_caption_start": "07:13",
+      "step_caption_end": "07:17"
+    },
+    {
+      "step_caption": "Rest your elbows against the wall.",
+      "step_caption_start": "07:17",
+      "step_caption_end": "07:20"
+    },
+    {
+      "step_caption": "Lean your chest toward the wall to stretch the thoracic spine, repeating the stretch.",
+      "step_caption_start": "07:20",
+      "step_caption_end": "07:32"
+    }
+  ],
+  "video_length": 719
+}

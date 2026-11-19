@@ -1,0 +1,30 @@
+{
+  "sample_id": 8042,
+  "video_id": "xVYKgAuy93w",
+  "question": "how to properly size crutches?",
+  "segment_start": "00:22",
+  "segment_end": "01:09",
+  "steps_list": [
+    {
+      "step_caption": "Position the top of the crutches a few inches below the armpits.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Adjust the hand grips to hip level to create a slight bend in your elbow.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Bear your weight using your arm strength rather than resting on your underarms.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Take short steps and use hopping motions if you cannot bear weight on your foot.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:09"
+    }
+  ],
+  "video_length": 178
+}

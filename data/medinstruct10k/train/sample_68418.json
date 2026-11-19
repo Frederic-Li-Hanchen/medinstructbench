@@ -1,0 +1,25 @@
+{
+  "sample_id": 68418,
+  "video_id": "L4J1YCR9pAc",
+  "question": "how to inspect the aed?",
+  "segment_start": "09:46",
+  "segment_end": "10:15",
+  "steps_list": [
+    {
+      "step_caption": "Check the use-by date on the electrode package.",
+      "step_caption_start": "09:46",
+      "step_caption_end": "09:50"
+    },
+    {
+      "step_caption": "Push the lid release button to open and start the aed, and ensure the speaker is working.",
+      "step_caption_start": "09:50",
+      "step_caption_end": "10:02"
+    },
+    {
+      "step_caption": "Turn the device off by holding the button for a few seconds.",
+      "step_caption_start": "10:02",
+      "step_caption_end": "10:15"
+    }
+  ],
+  "video_length": 818
+}

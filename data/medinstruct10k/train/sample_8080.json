@@ -1,0 +1,30 @@
+{
+  "sample_id": 8080,
+  "video_id": "7X-mOkiMS0A",
+  "question": "how to walk with the crutches?",
+  "segment_start": "01:52",
+  "segment_end": "02:34",
+  "steps_list": [
+    {
+      "step_caption": "Position each crutch tip in front and to the outer side of each foot.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Place your crutches 12 to 15 inches in front of you.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Move your injured leg forward with your crutches, leaning your weight through your hands and keeping elbows tucked.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Step forward with your uninjured leg.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:34"
+    }
+  ],
+  "video_length": 245
+}

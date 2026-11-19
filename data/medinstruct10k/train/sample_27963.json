@@ -1,0 +1,25 @@
+{
+  "sample_id": 27963,
+  "video_id": "9quXSePL1ww",
+  "question": "how to clean the speaker of the hearing aid?",
+  "segment_start": "01:22",
+  "segment_end": "01:54",
+  "steps_list": [
+    {
+      "step_caption": "Get a brush and a wax loop.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Flick away the wax with the wax loop.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Brush the surface of the hearing aid.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:54"
+    }
+  ],
+  "video_length": 119
+}

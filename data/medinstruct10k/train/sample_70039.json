@@ -1,0 +1,25 @@
+{
+  "sample_id": 70039,
+  "video_id": "0dlDf8HiiQw",
+  "question": "how to sterilize culture media in an autoclave?",
+  "segment_start": "01:28",
+  "segment_end": "01:58",
+  "steps_list": [
+    {
+      "step_caption": "Place the flask into the basket, insert it into the autoclave, and seal the lid tightly.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Set the autoclave to sterilize mode at 121 degrees Celsius and 15 PSI with slow exhaust.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Log the date, time, and operation details while the autoclave runs for at least 15 minutes.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:58"
+    }
+  ],
+  "video_length": 197
+}

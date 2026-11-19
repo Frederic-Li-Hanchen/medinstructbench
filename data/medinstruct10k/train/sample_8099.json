@@ -1,0 +1,30 @@
+{
+  "sample_id": 8099,
+  "video_id": "4wbvBVcZ8TU",
+  "question": "how to walk and use stairs with crutches",
+  "segment_start": "01:00",
+  "segment_end": "03:17",
+  "steps_list": [
+    {
+      "step_caption": "Stand on your uninjured foot and practice the swing-through technique.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Walk continuously forward on a level surface.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Walk up the stairs by leading with your uninjured leg.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Walk down the stairs by leading with your crutches.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:17"
+    }
+  ],
+  "video_length": 208
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 216,
+  "question": "How to find veins in the arm?",
+  "video_id": "i3lo353gRwg",
+  "segment_start": "07:32",
+  "segment_end": "08:27",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Locate the median cubital vein in the antecubital fossa at the inner elbow.",
+      "step_caption_start": "07:32",
+      "step_caption_end": "07:59"
+    },
+    {
+      "step_caption": "Locate the basilic vein and its accessory branches if the median cubital vein cannot be found.",
+      "step_caption_start": "07:59",
+      "step_caption_end": "08:12"
+    },
+    {
+      "step_caption": "Locate the cephalic vein.",
+      "step_caption_start": "08:12",
+      "step_caption_end": "08:27"
+    }
+  ],
+  "video_length": 800
+}

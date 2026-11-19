@@ -1,0 +1,20 @@
+{
+  "sample_id": 36014,
+  "video_id": "sh1E-SgNGPw",
+  "question": "how to clean the gum using a circular toothbrush?",
+  "segment_start": "00:06",
+  "segment_end": "00:59",
+  "steps_list": [
+    {
+      "step_caption": "Place the toothbrush on the zero-degree mark and slide it down the side until it touches the gum.",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Switch the toothbrush on, keep it still against the tooth for three seconds, and move to the next tooth.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:59"
+    }
+  ],
+  "video_length": 64
+}

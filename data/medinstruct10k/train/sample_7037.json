@@ -1,0 +1,30 @@
+{
+  "sample_id": 7037,
+  "video_id": "x81-oh8L7-0",
+  "question": "how to use a nebulizer?",
+  "segment_start": "01:29",
+  "segment_end": "02:11",
+  "steps_list": [
+    {
+      "step_caption": "Inspect the nebulizer filter.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Connect the tubing to the compressor.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Pour the nebulizer medication into the medicine cup.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Twist the cap onto the medicine cup.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:11"
+    }
+  ],
+  "video_length": 254
+}

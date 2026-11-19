@@ -1,0 +1,55 @@
+{
+  "sample_id": 71957,
+  "video_id": "0oqEuTHtrwQ",
+  "question": "how to use an automated external defibrillator (aed)",
+  "segment_start": "01:24",
+  "segment_end": "03:16",
+  "steps_list": [
+    {
+      "step_caption": "Check the victim's responsiveness by gently shaking their shoulders.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Open the airway by tilting the head back and check for breathing.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Call emergency services if the victim does not respond.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Obtain the AED and open its cover to turn the device on.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Listen to the device's initial instructions and open the electrode pad packaging.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Apply the electrode pads to the patient's bare chest.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Stand clear and do not touch the patient while the AED analyzes the heart rhythm.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Remain clear of the patient as the AED determines a shock is necessary and prepares to deliver it.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Press the flashing shock button when instructed by the device.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:16"
+    }
+  ],
+  "video_length": 277
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 3704,
+  "video_id": "OeFSwUmFANk",
+  "question": "how to clean and wash your contact lenses?",
+  "segment_start": "03:54",
+  "segment_end": "05:08",
+  "steps_list": [
+    {
+      "step_caption": "Rinse the first contact lens with solution.",
+      "step_caption_start": "03:54",
+      "step_caption_end": "04:04"
+    },
+    {
+      "step_caption": "Place the rinsed contact lens in the case, add more solution, and close the lid.",
+      "step_caption_start": "04:04",
+      "step_caption_end": "04:28"
+    },
+    {
+      "step_caption": "Repeat the cleaning and storing process for the second contact lens.",
+      "step_caption_start": "04:28",
+      "step_caption_end": "05:02"
+    },
+    {
+      "step_caption": "Store the contact lenses in the case for six hours.",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:08"
+    }
+  ],
+  "video_length": 324
+}

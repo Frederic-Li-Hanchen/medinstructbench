@@ -1,0 +1,32 @@
+{
+  "sample_id": 1460,
+  "question": "How to do a shoulder blade retraction?",
+  "video_id": "QBzwQRcTRIA",
+  "segment_start": "09:08",
+  "segment_end": "10:07",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie face down at the edge of a bed with your arms dangling freely off the side.",
+      "step_caption_start": "09:08",
+      "step_caption_end": "09:27"
+    },
+    {
+      "step_caption": "Bend the elbows to 90 degrees.",
+      "step_caption_start": "09:27",
+      "step_caption_end": "09:29"
+    },
+    {
+      "step_caption": "Bring the bent arms up to the starting position beside the bed.",
+      "step_caption_start": "09:29",
+      "step_caption_end": "09:32"
+    },
+    {
+      "step_caption": "Lift the elbows toward the ceiling to squeeze the shoulder blades together, hold for 10 seconds, and repeat for five repetitions.",
+      "step_caption_start": "09:32",
+      "step_caption_end": "10:07"
+    }
+  ],
+  "video_length": 652
+}

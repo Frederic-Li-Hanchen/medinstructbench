@@ -1,0 +1,20 @@
+{
+  "sample_id": 59483,
+  "video_id": "AWt-ZcIfo3o",
+  "question": "how to use a lancing device for a blood glucose test?",
+  "segment_start": "03:04",
+  "segment_end": "03:34",
+  "steps_list": [
+    {
+      "step_caption": "Cleanse the finger with an alcohol pad.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Push the button on the lancing device to prick the finger and squeeze out a drop of blood.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:34"
+    }
+  ],
+  "video_length": 891
+}

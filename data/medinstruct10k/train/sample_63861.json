@@ -1,0 +1,30 @@
+{
+  "sample_id": 63861,
+  "video_id": "2Cj6yeKlm78",
+  "question": "how to walk with crutches?",
+  "segment_start": "00:01",
+  "segment_end": "04:17",
+  "steps_list": [
+    {
+      "step_caption": "Get up from the bed using crutches.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Walk with crutches.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Go down the stairs using crutches.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "03:53"
+    },
+    {
+      "step_caption": "Go up the stairs using crutches.",
+      "step_caption_start": "03:53",
+      "step_caption_end": "04:17"
+    }
+  ],
+  "video_length": 260
+}

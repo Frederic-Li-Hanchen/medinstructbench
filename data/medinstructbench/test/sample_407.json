@@ -1,0 +1,22 @@
+{
+  "sample_id": 407,
+  "question": "How do I relax my body with diaphragmatic breathing?",
+  "video_id": "vBm0H8Z48c8",
+  "segment_start": "00:44",
+  "segment_end": "01:55",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit upright and place one hand on your chest and the other on your belly.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Breathe in through your belly, keeping the chest still, then breathe out through your nose or mouth, repeating continuously.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:55"
+    }
+  ],
+  "video_length": 1112
+}

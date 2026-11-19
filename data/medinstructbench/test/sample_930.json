@@ -1,0 +1,22 @@
+{
+  "sample_id": 930,
+  "question": "How to cleanse gelatinous slough using mechanical debridement technique?",
+  "video_id": "mgI6pRA_qKA",
+  "segment_start": "01:25",
+  "segment_end": "01:45",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Load woven gauze onto the forceps for mechanical debridement.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Use a no-touch technique and firm force with the gauze-loaded forceps to pick up and mechanically remove the gelatinous slough from the wound.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:45"
+    }
+  ],
+  "video_length": 106
+}

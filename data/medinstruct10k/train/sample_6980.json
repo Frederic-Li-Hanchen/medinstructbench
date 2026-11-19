@@ -1,0 +1,30 @@
+{
+  "sample_id": 6980,
+  "video_id": "5utbZ6u5wFc",
+  "question": "how to prepare and use a nebulizer machine?",
+  "segment_start": "00:47",
+  "segment_end": "01:21",
+  "steps_list": [
+    {
+      "step_caption": "Connect the tube to the medicine chamber",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Put liquid medicine into the medicine chamber",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Insert the power cable into a power outlet and turn the power on",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Inhale the aerosolized medicine",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:21"
+    }
+  ],
+  "video_length": 196
+}

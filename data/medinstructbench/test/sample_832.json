@@ -1,0 +1,32 @@
+{
+  "sample_id": 832,
+  "question": "How to massage the hand with ice to treat trigger finger?",
+  "video_id": "V0FfMzemLnU",
+  "segment_start": "05:02",
+  "segment_end": "05:40",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Fill a small paper cup almost full of water for an ice massage.",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:15"
+    },
+    {
+      "step_caption": "Place the cup in the freezer and let the water freeze solid.",
+      "step_caption_start": "05:15",
+      "step_caption_end": "05:19"
+    },
+    {
+      "step_caption": "Tear the paper off the top of the cup all the way around to expose the ice.",
+      "step_caption_start": "05:19",
+      "step_caption_end": "05:28"
+    },
+    {
+      "step_caption": "Rub the ice over the affected palm area while keeping the finger tendons stretched, for about five minutes.",
+      "step_caption_start": "05:28",
+      "step_caption_end": "05:40"
+    }
+  ],
+  "video_length": 393
+}

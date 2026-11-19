@@ -1,0 +1,32 @@
+{
+  "sample_id": 1980,
+  "question": "How to strengthen the groin area muscles using a ball?",
+  "video_id": "H29Th36wzfs",
+  "segment_start": "05:42",
+  "segment_end": "06:55",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit with a small ball between your knees and perform gentle squeezes, 10 to 15 repetitions for up to three sets.",
+      "step_caption_start": "05:42",
+      "step_caption_end": "06:11"
+    },
+    {
+      "step_caption": "Squeeze a larger ball between the knees in long sitting to work different adductor fibers.",
+      "step_caption_start": "06:11",
+      "step_caption_end": "06:29"
+    },
+    {
+      "step_caption": "Squeeze an exercise ball between the knees.",
+      "step_caption_start": "06:29",
+      "step_caption_end": "06:39"
+    },
+    {
+      "step_caption": "Lie on your back, squeeze the exercise ball between the knees, and lift it up toward the chest.",
+      "step_caption_start": "06:39",
+      "step_caption_end": "06:55"
+    }
+  ],
+  "video_length": 696
+}

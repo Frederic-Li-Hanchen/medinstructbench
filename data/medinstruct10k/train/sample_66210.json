@@ -1,0 +1,25 @@
+{
+  "sample_id": 66210,
+  "video_id": "PB4UNNlrh2Y",
+  "question": "how to properly wrap a wound?",
+  "segment_start": "00:21",
+  "segment_end": "01:00",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands, remove the old dressing, and clean the wound.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Cover the injured area completely with a gauze pad or non-stick pad.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Secure the gauze pad firmly with rolled gauze.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:00"
+    }
+  ],
+  "video_length": 113
+}

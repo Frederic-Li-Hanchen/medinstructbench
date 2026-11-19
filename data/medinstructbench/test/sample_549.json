@@ -1,0 +1,52 @@
+{
+  "sample_id": 549,
+  "question": "How do i stop a nosebleed? ",
+  "video_id": "3Ag8rhvpCuE",
+  "segment_start": "03:07",
+  "segment_end": "03:41",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Make the patient sit in an airy room.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Keep the patient's head bent forward.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:16"
+    },
+    {
+      "step_caption": "Loosen the clothing around the patient's neck and chest.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Apply a cold sponge around the head and nose.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Press the bridge of the nose.",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Advise the patient to breathe through the mouth.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Do not blow the nose if there is a blood clot in it.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Advise the patient not to insert any object into the nose.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:41"
+    }
+  ],
+  "video_length": 287
+}

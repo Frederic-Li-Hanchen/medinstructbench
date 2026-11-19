@@ -1,0 +1,40 @@
+{
+  "sample_id": 55214,
+  "video_id": "F-K7HRnYcdA",
+  "question": "how to remove a loose tooth",
+  "segment_start": "02:00",
+  "segment_end": "04:17",
+  "steps_list": [
+    {
+      "step_caption": "Find a pair of pliers.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Try to pull the tooth out with the pliers.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Grip the tooth with a tissue and pull.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:42"
+    },
+    {
+      "step_caption": "Wiggle the tooth with a finger to check its looseness.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "03:53"
+    },
+    {
+      "step_caption": "Continue to pull the tooth out with a tissue.",
+      "step_caption_start": "03:53",
+      "step_caption_end": "04:06"
+    },
+    {
+      "step_caption": "Pull the tooth out completely using fingers and a tissue.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:17"
+    }
+  ],
+  "video_length": 420
+}

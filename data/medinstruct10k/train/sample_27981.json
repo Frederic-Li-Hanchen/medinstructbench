@@ -1,0 +1,30 @@
+{
+  "sample_id": 27981,
+  "video_id": "cvjFq4HM6MM",
+  "question": "how to clean a hearing aid?",
+  "segment_start": "02:48",
+  "segment_end": "03:57",
+  "steps_list": [
+    {
+      "step_caption": "Hold the hearing aid with the speaker pointing down.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Close the battery door of the behind-the-ear hearing aid.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:22"
+    },
+    {
+      "step_caption": "Check the receiver opening in the ear mold.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Brush off the bottom of the ear mold.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:57"
+    }
+  ],
+  "video_length": 404
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 27965,
+  "video_id": "xeJV2v6qQCU",
+  "question": "how to clean the hearing aid?",
+  "segment_start": "02:11",
+  "segment_end": "04:26",
+  "steps_list": [
+    {
+      "step_caption": "Clean the wax guard",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Clean the tip",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Clean the open fit tube",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Replace the wax guard",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Remove debris from the earmold",
+      "step_caption_start": "03:51",
+      "step_caption_end": "04:14"
+    },
+    {
+      "step_caption": "Clean the earmold tube",
+      "step_caption_start": "04:14",
+      "step_caption_end": "04:26"
+    }
+  ],
+  "video_length": 295
+}

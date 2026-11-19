@@ -1,0 +1,25 @@
+{
+  "sample_id": 54881,
+  "video_id": "FANnQfTMkTg",
+  "question": "how to inject insulin with an insulin pen?",
+  "segment_start": "01:49",
+  "segment_end": "03:00",
+  "steps_list": [
+    {
+      "step_caption": "Choose an injection site.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Inject the insulin.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Remove the needle.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "03:00"
+    }
+  ],
+  "video_length": 179
+}

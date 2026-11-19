@@ -1,0 +1,37 @@
+{
+  "sample_id": 2672,
+  "question": "How should you do reverse crunch exercise to strengthen your core muscles?",
+  "video_id": "6_hrMBnA1VA",
+  "segment_start": "00:42",
+  "segment_end": "01:48",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get down on the floor and lie on your back.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Engage your core, keep your back flat against the floor, and lift your knees up with the hips and knees bent.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Lower your bent knees toward the floor and bring them back up, keeping your core engaged and breathing out as you lift.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Straighten your legs further and lower them to tap the floor, then bring them back up.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Raise your arms overhead and lower your arms and legs together toward the floor, then bring them back up without arching your back.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:48"
+    }
+  ],
+  "video_length": 388
+}

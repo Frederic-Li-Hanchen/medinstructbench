@@ -1,0 +1,47 @@
+{
+  "sample_id": 1433,
+  "question": "How can I fix shoulder blade pain instantly using a wall or a door?",
+  "video_id": "EX2fMtX3s3A",
+  "segment_start": "00:39",
+  "segment_end": "02:00",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Get into a half-kneeling position beside the wall with both knees bent to 90 degrees and the down knee in line with the hip.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Position the side facing the wall flush against it, with ankle, knee, hip and shoulder touching the wall.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Place the arm nearest the wall straight out along the wall.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Bring the other arm forward to meet the first hand as if clapping.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Lean forward and round your shoulders to stretch the upper back, hold for 10 to 15 seconds, then relax and repeat.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Lean forward again with both hands together until you feel a stretch.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Slowly rotate the upper back, opening the top arm away and following it with the head, holding 10 to 15 seconds and repeating 3 to 5 times.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "02:00"
+    }
+  ],
+  "video_length": 282
+}

@@ -1,0 +1,32 @@
+{
+  "sample_id": 1185,
+  "question": "How to improve blood circulation with exercise and movement while sitting?",
+  "video_id": "Xnod8fBdUfk",
+  "segment_start": "00:30",
+  "segment_end": "00:43",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Stand up from your desk once an hour.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Perform some jumping jacks.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Do knee bends.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "While sitting, tap your legs with your hands.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:43"
+    }
+  ],
+  "video_length": 131
+}

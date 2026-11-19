@@ -1,0 +1,32 @@
+{
+  "sample_id": 2844,
+  "question": "How to relieve neck pain with a levator scapulae stretch? ",
+  "video_id": "xYFeFFzFftw",
+  "segment_start": "01:42",
+  "segment_end": "03:43",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Raise the arm on the side to be stretched, bending it so the elbow points up toward the ceiling.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Turn and lower the head so the nose points at a 45-degree angle toward the opposite knee.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Place the opposite hand up and over the back of the head.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:16"
+    },
+    {
+      "step_caption": "Gently pull the head down toward the opposite knee to stretch the levator scapulae, holding for 30 seconds and repeating three times on each side.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:43"
+    }
+  ],
+  "video_length": 565
+}

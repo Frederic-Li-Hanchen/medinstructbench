@@ -1,0 +1,25 @@
+{
+  "sample_id": 55374,
+  "video_id": "Ard-JSo3xsg",
+  "question": "how to disinfect a mouth guard?",
+  "segment_start": "00:35",
+  "segment_end": "01:23",
+  "steps_list": [
+    {
+      "step_caption": "Put the mouth guard into its case.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Pour hydrogen peroxide in the case to submerge the mouth guard.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Close the case and shake it to distribute the liquid.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:23"
+    }
+  ],
+  "video_length": 188
+}

@@ -1,0 +1,82 @@
+{
+  "sample_id": 471,
+  "question": "How to perform agility training exercise cone drill after ACL reconstruction surgery?",
+  "video_id": "ZWu9MSC6WMw",
+  "segment_start": "09:10",
+  "segment_end": "10:12",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Perform cone drill #1: sprint from one cone to the next, planting the outside leg to change direction in a controlled manner.",
+      "step_caption_start": "09:10",
+      "step_caption_end": "09:19"
+    },
+    {
+      "step_caption": "Perform cone drill #2 by backpedaling through the same cone pattern.",
+      "step_caption_start": "09:19",
+      "step_caption_end": "09:33"
+    },
+    {
+      "step_caption": "Begin cone drill #3 with a karaoke (carioca) along the first leg of the pattern.",
+      "step_caption_start": "09:33",
+      "step_caption_end": "09:40"
+    },
+    {
+      "step_caption": "Side shuffle along the second leg of the pattern.",
+      "step_caption_start": "09:40",
+      "step_caption_end": "09:42"
+    },
+    {
+      "step_caption": "Karaoke along the third leg of the pattern.",
+      "step_caption_start": "09:42",
+      "step_caption_end": "09:44"
+    },
+    {
+      "step_caption": "Finish with a side shuffle.",
+      "step_caption_start": "09:44",
+      "step_caption_end": "09:48"
+    },
+    {
+      "step_caption": "Start the M cone drill by sprinting forward to the first far cone.",
+      "step_caption_start": "09:48",
+      "step_caption_end": "09:53"
+    },
+    {
+      "step_caption": "Backpedal to the middle cone of the M.",
+      "step_caption_start": "09:53",
+      "step_caption_end": "09:55"
+    },
+    {
+      "step_caption": "Sprint forward to the far-right cone.",
+      "step_caption_start": "09:55",
+      "step_caption_end": "09:57"
+    },
+    {
+      "step_caption": "Backpedal down the final leg of the M.",
+      "step_caption_start": "09:57",
+      "step_caption_end": "10:01"
+    },
+    {
+      "step_caption": "Reverse the M drill by sprinting forward from the right side to the far-right cone.",
+      "step_caption_start": "10:01",
+      "step_caption_end": "10:05"
+    },
+    {
+      "step_caption": "Backpedal to the middle cone.",
+      "step_caption_start": "10:05",
+      "step_caption_end": "10:07"
+    },
+    {
+      "step_caption": "Sprint forward to the far-left cone.",
+      "step_caption_start": "10:07",
+      "step_caption_end": "10:09"
+    },
+    {
+      "step_caption": "Backpedal down the final leg to the near-left cone.",
+      "step_caption_start": "10:09",
+      "step_caption_end": "10:12"
+    }
+  ],
+  "video_length": 782
+}

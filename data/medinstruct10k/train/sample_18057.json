@@ -1,0 +1,50 @@
+{
+  "sample_id": 18057,
+  "video_id": "NIfsC7qLd9Y",
+  "question": "how to properly wash instruments in the washing machine?",
+  "segment_start": "06:23",
+  "segment_end": "07:57",
+  "steps_list": [
+    {
+      "step_caption": "Place clean submersible instruments in a wash pan and basket.",
+      "step_caption_start": "06:23",
+      "step_caption_end": "06:46"
+    },
+    {
+      "step_caption": "Place the pan or basket in an ultrasonic cleaner if appropriate.",
+      "step_caption_start": "06:46",
+      "step_caption_end": "07:07"
+    },
+    {
+      "step_caption": "Remove the pan from the ultrasonic cleaner and place it on the washer rack.",
+      "step_caption_start": "07:07",
+      "step_caption_end": "07:19"
+    },
+    {
+      "step_caption": "Open the washer door.",
+      "step_caption_start": "07:19",
+      "step_caption_end": "07:26"
+    },
+    {
+      "step_caption": "Push the instrument rack into the washer.",
+      "step_caption_start": "07:26",
+      "step_caption_end": "07:34"
+    },
+    {
+      "step_caption": "Close the washer door.",
+      "step_caption_start": "07:34",
+      "step_caption_end": "07:38"
+    },
+    {
+      "step_caption": "Select the appropriate wash cycle.",
+      "step_caption_start": "07:38",
+      "step_caption_end": "07:44"
+    },
+    {
+      "step_caption": "Press the start button to begin the wash cycle.",
+      "step_caption_start": "07:44",
+      "step_caption_end": "07:57"
+    }
+  ],
+  "video_length": 480
+}

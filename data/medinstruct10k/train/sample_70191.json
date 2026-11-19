@@ -1,0 +1,50 @@
+{
+  "sample_id": 70191,
+  "video_id": "-NodDRTsV88",
+  "question": "how to perform cpr on an adult?",
+  "segment_start": "00:40",
+  "segment_end": "01:55",
+  "steps_list": [
+    {
+      "step_caption": "Check the adult for breathing and signs of life.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Position the heel of one hand on the center of the chest and place the other hand on top.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Lock your elbows, keep your arms straight, and lean over the chest.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions at a depth of two inches.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Open the airway by tilting the head back, lifting the chin, and pinching the nose.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Place your mouth over the adult's mouth and give two slow, gentle rescue breaths.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Perform another set of 30 chest compressions.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Give two more rescue breaths and continue the CPR cycle.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:55"
+    }
+  ],
+  "video_length": 116
+}

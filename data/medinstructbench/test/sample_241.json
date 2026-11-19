@@ -1,0 +1,27 @@
+{
+  "sample_id": 241,
+  "question": "How to overcome the transition troubles for Turkish get up?",
+  "video_id": "MKfwTY8zAe8",
+  "segment_start": "12:43",
+  "segment_end": "13:33",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "In a half-kneeling position with the left leg forward and the kettlebell overhead, windmill down to the floor and come back up repeatedly.",
+      "step_caption_start": "12:43",
+      "step_caption_end": "13:00"
+    },
+    {
+      "step_caption": "From the bottom windmill position, stay rooted at all contact points and punch the arm up toward the ceiling to regain balance.",
+      "step_caption_start": "13:00",
+      "step_caption_end": "13:26"
+    },
+    {
+      "step_caption": "Practice lunges if you have trouble with the lunge portion of the get-up.",
+      "step_caption_start": "13:26",
+      "step_caption_end": "13:33"
+    }
+  ],
+  "video_length": 887
+}

@@ -1,0 +1,42 @@
+{
+  "sample_id": 263,
+  "question": "How to do motion tests?",
+  "video_id": "B4UYaumLy90",
+  "segment_start": "05:03",
+  "segment_end": "08:51",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand facing the examiner and fully abduct both arms out to the sides up to the ceiling and back down.",
+      "step_caption_start": "05:03",
+      "step_caption_end": "05:55"
+    },
+    {
+      "step_caption": "Flex both arms forward and up as far as possible, then lower them.",
+      "step_caption_start": "05:55",
+      "step_caption_end": "06:24"
+    },
+    {
+      "step_caption": "Perform the painful arc test by raising the arm from the side up to the ceiling and noting where pain occurs.",
+      "step_caption_start": "06:24",
+      "step_caption_end": "07:08"
+    },
+    {
+      "step_caption": "Perform the scratch test by reaching one arm behind the back as far up as possible, then lowering it.",
+      "step_caption_start": "07:08",
+      "step_caption_end": "07:22"
+    },
+    {
+      "step_caption": "Repeat the scratch test with the other arm behind the back, then lower it.",
+      "step_caption_start": "07:22",
+      "step_caption_end": "07:27"
+    },
+    {
+      "step_caption": "Compare how far up the back each hand reaches to identify the restricted side.",
+      "step_caption_start": "07:27",
+      "step_caption_end": "08:51"
+    }
+  ],
+  "video_length": 828
+}

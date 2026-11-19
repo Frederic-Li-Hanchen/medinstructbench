@@ -1,0 +1,30 @@
+{
+  "sample_id": 52394,
+  "video_id": "h09JOd5KQrQ",
+  "question": "how to apply a comfrey poultice on the broken arm",
+  "segment_start": "04:44",
+  "segment_end": "06:51",
+  "steps_list": [
+    {
+      "step_caption": "Take the pulp out of the bag and shape it into a suitable size.",
+      "step_caption_start": "04:44",
+      "step_caption_end": "05:06"
+    },
+    {
+      "step_caption": "Place the poultice onto the broken arm.",
+      "step_caption_start": "05:06",
+      "step_caption_end": "05:23"
+    },
+    {
+      "step_caption": "Wrap the arm with a cling wrap to stop the bandage from getting stained.",
+      "step_caption_start": "05:23",
+      "step_caption_end": "05:47"
+    },
+    {
+      "step_caption": "Use a stretch bandage to wrap the arm firmly to hold the poultice in place.",
+      "step_caption_start": "05:47",
+      "step_caption_end": "06:51"
+    }
+  ],
+  "video_length": 491
+}

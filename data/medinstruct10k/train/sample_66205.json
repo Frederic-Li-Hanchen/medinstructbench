@@ -1,0 +1,35 @@
+{
+  "sample_id": 66205,
+  "video_id": "HGahbLOFewM",
+  "question": "how to use a nebulizer in a vehicle?",
+  "segment_start": "04:10",
+  "segment_end": "04:59",
+  "steps_list": [
+    {
+      "step_caption": "Plug the 12-volt DC adapter directly into an appropriate vehicle outlet.",
+      "step_caption_start": "04:10",
+      "step_caption_end": "04:21"
+    },
+    {
+      "step_caption": "Attach the optional lithium-ion rechargeable battery.",
+      "step_caption_start": "04:21",
+      "step_caption_end": "04:35"
+    },
+    {
+      "step_caption": "Connect the included wing tip tubing to the air outlet of the compressor.",
+      "step_caption_start": "04:35",
+      "step_caption_end": "04:42"
+    },
+    {
+      "step_caption": "Pour your prescribed medication into your nebulizer cup.",
+      "step_caption_start": "04:42",
+      "step_caption_end": "04:49"
+    },
+    {
+      "step_caption": "Firmly attach the other end of the wing tip tubing to the air intake of your nebulizer cup.",
+      "step_caption_start": "04:49",
+      "step_caption_end": "04:59"
+    }
+  ],
+  "video_length": 430
+}

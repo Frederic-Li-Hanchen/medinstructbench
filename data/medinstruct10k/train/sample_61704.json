@@ -1,0 +1,35 @@
+{
+  "sample_id": 61704,
+  "video_id": "5eBf4NLfGjQ",
+  "question": "how to tie surgical knots for stitches",
+  "segment_start": "04:55",
+  "segment_end": "05:56",
+  "steps_list": [
+    {
+      "step_caption": "Pull the thread through the skin.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "05:08"
+    },
+    {
+      "step_caption": "Tie the first knot.",
+      "step_caption_start": "05:08",
+      "step_caption_end": "05:28"
+    },
+    {
+      "step_caption": "Tie the second knot.",
+      "step_caption_start": "05:28",
+      "step_caption_end": "05:41"
+    },
+    {
+      "step_caption": "Tie the third knot.",
+      "step_caption_start": "05:41",
+      "step_caption_end": "05:49"
+    },
+    {
+      "step_caption": "Cut the thread to finish the stitch.",
+      "step_caption_start": "05:49",
+      "step_caption_end": "05:56"
+    }
+  ],
+  "video_length": 369
+}

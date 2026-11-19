@@ -1,0 +1,25 @@
+{
+  "sample_id": 7074,
+  "video_id": "WXaN4Niz9V0",
+  "question": "how to assemble an inhaler spacer with a mask",
+  "segment_start": "03:55",
+  "segment_end": "04:09",
+  "steps_list": [
+    {
+      "step_caption": "Remove the mouthpiece cap from the spacer.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "03:59"
+    },
+    {
+      "step_caption": "Insert the metered-dose inhaler into the spacer.",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:04"
+    },
+    {
+      "step_caption": "Attach the pediatric mask to the mouthpiece of the spacer.",
+      "step_caption_start": "04:04",
+      "step_caption_end": "04:09"
+    }
+  ],
+  "video_length": 500
+}

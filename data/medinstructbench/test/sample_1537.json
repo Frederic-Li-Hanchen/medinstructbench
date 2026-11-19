@@ -1,0 +1,27 @@
+{
+  "sample_id": 1537,
+  "question": "How to load Lancet into the finger pressure?",
+  "video_id": "rMMpeLLgdgY",
+  "segment_start": "00:38",
+  "segment_end": "00:50",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Insert the lancet into the lancing device.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Push the lancet in until it snaps into place, then twist off its protective cover.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Set the removed lancet cover aside on the table.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:50"
+    }
+  ],
+  "video_length": 172
+}

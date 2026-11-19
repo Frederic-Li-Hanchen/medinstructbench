@@ -1,0 +1,20 @@
+{
+  "sample_id": 54005,
+  "video_id": "V94V4T_u1NM",
+  "question": "how to use a circular mask for resuscitation?",
+  "segment_start": "01:28",
+  "segment_end": "02:07",
+  "steps_list": [
+    {
+      "step_caption": "Place the circular mask over the stoma.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Remove any dressings to expose the stoma and perform resuscitation through it while closing the mouth and nose.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:07"
+    }
+  ],
+  "video_length": 147
+}

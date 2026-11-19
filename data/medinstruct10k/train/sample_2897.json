@@ -1,0 +1,30 @@
+{
+  "sample_id": 2897,
+  "video_id": "-6QJTTsp0_o",
+  "question": "how to apply a SWOT-T tourniquet?",
+  "segment_start": "04:24",
+  "segment_end": "06:39",
+  "steps_list": [
+    {
+      "step_caption": "Untuck the end of the tourniquet, pull it out, and unravel it to remove it from the arm.",
+      "step_caption_start": "04:24",
+      "step_caption_end": "05:15"
+    },
+    {
+      "step_caption": "Position the tourniquet high and tight on the arm, wrap it around once, and tuck the end underneath the band to hold it in place.",
+      "step_caption_start": "05:15",
+      "step_caption_end": "05:40"
+    },
+    {
+      "step_caption": "Pull, stretch, and wrap the tourniquet tightly around the arm multiple times.",
+      "step_caption_start": "05:40",
+      "step_caption_end": "06:06"
+    },
+    {
+      "step_caption": "Tuck the remaining end of the tourniquet securely under the wrapped layers.",
+      "step_caption_start": "06:06",
+      "step_caption_end": "06:39"
+    }
+  ],
+  "video_length": 418
+}

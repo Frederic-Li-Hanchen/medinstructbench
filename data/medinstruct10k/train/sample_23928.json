@@ -1,0 +1,30 @@
+{
+  "sample_id": 23928,
+  "video_id": "7oXFIteC9h0",
+  "question": "how to verify medication label details before administration",
+  "segment_start": "00:21",
+  "segment_end": "00:59",
+  "steps_list": [
+    {
+      "step_caption": "Select the medication from the available options",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Verify the medication name on the label",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Check the expiration date on the label",
+      "step_caption_start": "00:51",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Confirm the medication concentration on the label",
+      "step_caption_start": "00:54",
+      "step_caption_end": "00:59"
+    }
+  ],
+  "video_length": 244
+}

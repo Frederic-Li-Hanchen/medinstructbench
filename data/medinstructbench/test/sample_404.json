@@ -1,0 +1,22 @@
+{
+  "sample_id": 404,
+  "question": "How should you check the patient's airway?",
+  "video_id": "lKLO-wmKXBk",
+  "segment_start": "00:37",
+  "segment_end": "01:04",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Tilt the head back using the head-tilt chin-lift technique to open the airway.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Lean down over the patient's face to look, listen, and feel for breathing.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "01:04"
+    }
+  ],
+  "video_length": 113
+}

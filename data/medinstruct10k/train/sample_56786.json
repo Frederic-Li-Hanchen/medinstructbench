@@ -1,0 +1,25 @@
+{
+  "sample_id": 56786,
+  "video_id": "GtSi2IcfynE",
+  "question": "how to brush teeth with braces",
+  "segment_start": "01:42",
+  "segment_end": "02:14",
+  "steps_list": [
+    {
+      "step_caption": "Brush teeth with a soft bristled toothbrush.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Do not brush with a hard bristled toothbrush or harsh saw-like motions.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Use a proxy brush to clean between brackets.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:14"
+    }
+  ],
+  "video_length": 234
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 520,
+  "question": "How to use airway oscillating device to treat huff coughs?",
+  "video_id": "1Ufj3oU_M2w",
+  "segment_start": "03:25",
+  "segment_end": "03:42",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Exhale repeatedly through the airway oscillating device so its resistance and vibrations open the airways and loosen mucus.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Huff or cough out the mucus once it has moved into the larger airways.",
+      "step_caption_start": "03:37",
+      "step_caption_end": "03:42"
+    }
+  ],
+  "video_length": 265
+}

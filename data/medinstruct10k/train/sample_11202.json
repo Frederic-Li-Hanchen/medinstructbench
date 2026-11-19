@@ -1,0 +1,30 @@
+{
+  "sample_id": 11202,
+  "video_id": "Pe6UEck_hIY",
+  "question": "how to apply tape to the foot?",
+  "segment_start": "00:35",
+  "segment_end": "01:26",
+  "steps_list": [
+    {
+      "step_caption": "Identify the types of tape needed for the procedure.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Measure a strip of white tape around the sides and heel of the foot.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Remove the paper backing from the measured tape.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Apply the white tape lightly around the heel and sides of the foot.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:26"
+    }
+  ],
+  "video_length": 625
+}

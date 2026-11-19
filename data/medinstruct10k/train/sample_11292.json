@@ -1,0 +1,30 @@
+{
+  "sample_id": 11292,
+  "video_id": "44F4rvz5VgI",
+  "question": "how to treat heel plantar fasciitis with heel tape?",
+  "segment_start": "00:00",
+  "segment_end": "01:39",
+  "steps_list": [
+    {
+      "step_caption": "Apply the first piece of tape firmly to the pad of the heel.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Apply three additional pieces of tape, overlapping each piece over the previous one.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Apply a fifth piece of tape vertically at the back of the heel, overlapping the edges of the previous strips.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Apply a final piece of tape over the top of the foot to secure the ends of the fifth tape.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:39"
+    }
+  ],
+  "video_length": 98
+}

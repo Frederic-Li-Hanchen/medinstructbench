@@ -1,0 +1,25 @@
+{
+  "sample_id": 69402,
+  "video_id": "jtFJSvrW7Z0",
+  "question": "how to perform a bag-mask ventilator check",
+  "segment_start": "06:36",
+  "segment_end": "07:41",
+  "steps_list": [
+    {
+      "step_caption": "Take the equipment out of the packaging.",
+      "step_caption_start": "06:36",
+      "step_caption_end": "07:09"
+    },
+    {
+      "step_caption": "Connect to oxygen and ensure the reservoir bag fills without any leaks.",
+      "step_caption_start": "07:09",
+      "step_caption_end": "07:27"
+    },
+    {
+      "step_caption": "Check for leaks by placing your hand on the opening and squeezing the bag tightly.",
+      "step_caption_start": "07:27",
+      "step_caption_end": "07:41"
+    }
+  ],
+  "video_length": 1228
+}

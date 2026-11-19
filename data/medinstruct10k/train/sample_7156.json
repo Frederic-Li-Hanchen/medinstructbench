@@ -1,0 +1,30 @@
+{
+  "sample_id": 7156,
+  "video_id": "zVJdeg51-CA",
+  "question": "how to use a compressor nebulizer?",
+  "segment_start": "00:34",
+  "segment_end": "02:30",
+  "steps_list": [
+    {
+      "step_caption": "Attach the hose to the outlet",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Add medication to the cup",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Breathe in the medication",
+      "step_caption_start": "01:20",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Attach corrugated tubing",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:30"
+    }
+  ],
+  "video_length": 253
+}

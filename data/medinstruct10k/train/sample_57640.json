@@ -1,0 +1,30 @@
+{
+  "sample_id": 57640,
+  "video_id": "EbNOZt5VQdY",
+  "question": "how to measure a nasogastric tube for insertion",
+  "segment_start": "07:46",
+  "segment_end": "08:47",
+  "steps_list": [
+    {
+      "step_caption": "Measure the tube from the earlobe to the tip of the nose.",
+      "step_caption_start": "07:46",
+      "step_caption_end": "08:01"
+    },
+    {
+      "step_caption": "Measure from the tip of the nose down to the xiphoid process.",
+      "step_caption_start": "08:01",
+      "step_caption_end": "08:13"
+    },
+    {
+      "step_caption": "Continue measuring down to the belly button and identify the halfway point.",
+      "step_caption_start": "08:13",
+      "step_caption_end": "08:26"
+    },
+    {
+      "step_caption": "Place a piece of tape at the final measurement spot.",
+      "step_caption_start": "08:26",
+      "step_caption_end": "08:47"
+    }
+  ],
+  "video_length": 1115
+}

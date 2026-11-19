@@ -1,0 +1,32 @@
+{
+  "sample_id": 556,
+  "question": "How to stretch the hamstring for lower back pain relief?",
+  "video_id": "hbdK1kC_KyI",
+  "segment_start": "07:35",
+  "segment_end": "08:41",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit on the mat with your legs out in front and a soft bend in the knees to stretch the hamstrings.",
+      "step_caption_start": "07:35",
+      "step_caption_end": "08:17"
+    },
+    {
+      "step_caption": "If your hamstrings are very tight, bend one leg in toward you.",
+      "step_caption_start": "08:17",
+      "step_caption_end": "08:23"
+    },
+    {
+      "step_caption": "Bend the other knee slightly, keeping your chest up and back straight.",
+      "step_caption_start": "08:23",
+      "step_caption_end": "08:31"
+    },
+    {
+      "step_caption": "Lean forward from the hips, pushing your belly toward your thigh.",
+      "step_caption_start": "08:31",
+      "step_caption_end": "08:41"
+    }
+  ],
+  "video_length": 626
+}

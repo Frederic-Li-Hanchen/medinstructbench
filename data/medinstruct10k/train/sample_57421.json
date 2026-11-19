@@ -1,0 +1,35 @@
+{
+  "sample_id": 57421,
+  "video_id": "d63RJ2m_vVo",
+  "question": "how to use an automated external defibrillator?",
+  "segment_start": "03:36",
+  "segment_end": "05:01",
+  "steps_list": [
+    {
+      "step_caption": "Peel the backing from one pad and place it below the casualty's right collar bone",
+      "step_caption_start": "03:36",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Place the other pad on the casualty's left side over the lower ribs",
+      "step_caption_start": "03:45",
+      "step_caption_end": "03:52"
+    },
+    {
+      "step_caption": "Stop CPR and ensure no one touches the casualty while the AED analyzes the heart rhythm",
+      "step_caption_start": "03:52",
+      "step_caption_end": "04:02"
+    },
+    {
+      "step_caption": "Make sure everyone stands clear and press the shock button if directed",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:20"
+    },
+    {
+      "step_caption": "Follow the voice or visual instructions and restart CPR",
+      "step_caption_start": "04:20",
+      "step_caption_end": "05:01"
+    }
+  ],
+  "video_length": 332
+}

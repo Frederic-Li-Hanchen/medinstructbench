@@ -1,0 +1,20 @@
+{
+  "sample_id": 12182,
+  "video_id": "d-qBCIBuHUE",
+  "question": "how to use an automated external defibrillator (AED) during CPR?",
+  "segment_start": "03:40",
+  "segment_end": "03:49",
+  "steps_list": [
+    {
+      "step_caption": "Let the AED re-analyze the casualty.",
+      "step_caption_start": "03:40",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Continue the process until EMS takes over.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "03:49"
+    }
+  ],
+  "video_length": 255
+}

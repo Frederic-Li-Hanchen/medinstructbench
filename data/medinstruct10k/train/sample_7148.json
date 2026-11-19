@@ -1,0 +1,50 @@
+{
+  "sample_id": 7148,
+  "video_id": "SuNhqIgEb-8",
+  "question": "how to use a nebulizer?",
+  "segment_start": "00:02",
+  "segment_end": "01:22",
+  "steps_list": [
+    {
+      "step_caption": "Hook the tube up to the nebulizer",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:13"
+    },
+    {
+      "step_caption": "Connect the other end of the tube to the medicine cup",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Insert the inner piece into the medicine cup",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Squirt the medicine into the medicine cup",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Put the cap on the medicine cup",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Attach the mask to the medicine cup",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Turn the nebulizer on",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Place the mask over the face and breathe",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:22"
+    }
+  ],
+  "video_length": 94
+}

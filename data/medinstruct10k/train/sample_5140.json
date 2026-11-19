@@ -1,0 +1,30 @@
+{
+  "sample_id": 5140,
+  "video_id": "N0Dl6QMMwtE",
+  "question": "how to remove a hydrocolloid gel bandage from a finger wound",
+  "segment_start": "01:01",
+  "segment_end": "02:07",
+  "steps_list": [
+    {
+      "step_caption": "Peel the bottom edge of the bandage from the base of the finger.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Roll the bandage up towards the tip of the finger.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Pull the bandage completely off the fingertip.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Inspect the healed wound and the removed bandage.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "02:07"
+    }
+  ],
+  "video_length": 132
+}

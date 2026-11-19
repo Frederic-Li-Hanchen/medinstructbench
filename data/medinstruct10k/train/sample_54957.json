@@ -1,0 +1,25 @@
+{
+  "sample_id": 54957,
+  "video_id": "toStEtTx5zo",
+  "question": "how to manage an infant's airway and check for responsiveness during CPR?",
+  "segment_start": "02:51",
+  "segment_end": "03:10",
+  "steps_list": [
+    {
+      "step_caption": "Avoid tilting the infant's head all the way back.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Recognize that over-tilting can pinch the trachea and block the airway.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Check for responsiveness by grabbing the infant's leg instead of tapping and shouting.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:10"
+    }
+  ],
+  "video_length": 297
+}

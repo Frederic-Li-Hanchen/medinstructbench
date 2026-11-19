@@ -1,0 +1,45 @@
+{
+  "sample_id": 70066,
+  "video_id": "EWFNJdQixTg",
+  "question": "how to give a medication by gravity?",
+  "segment_start": "06:24",
+  "segment_end": "08:27",
+  "steps_list": [
+    {
+      "step_caption": "Turn off the stopcock and detach the flush syringe.",
+      "step_caption_start": "06:24",
+      "step_caption_end": "06:31"
+    },
+    {
+      "step_caption": "Remove the plunger from the syringe.",
+      "step_caption_start": "06:31",
+      "step_caption_end": "06:40"
+    },
+    {
+      "step_caption": "Attach the syringe barrel to the medication port and hold both securely.",
+      "step_caption_start": "06:40",
+      "step_caption_end": "07:18"
+    },
+    {
+      "step_caption": "Pour the medication into the syringe barrel and allow it to run through by gravity.",
+      "step_caption_start": "07:18",
+      "step_caption_end": "07:28"
+    },
+    {
+      "step_caption": "Turn off the stopcock immediately after the medication runs through.",
+      "step_caption_start": "07:28",
+      "step_caption_end": "07:32"
+    },
+    {
+      "step_caption": "Pour water into the syringe to flush the medication through the tube.",
+      "step_caption_start": "07:32",
+      "step_caption_end": "07:59"
+    },
+    {
+      "step_caption": "Disconnect the syringe, cap the port, and ensure the patient remains elevated.",
+      "step_caption_start": "07:59",
+      "step_caption_end": "08:27"
+    }
+  ],
+  "video_length": 541
+}

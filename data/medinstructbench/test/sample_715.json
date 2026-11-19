@@ -1,0 +1,22 @@
+{
+  "sample_id": 715,
+  "question": "How should you do bench-assisted stretch to fix anterior hip tilt?",
+  "video_id": "sOGyQ0sLk6c",
+  "segment_start": "05:22",
+  "segment_end": "05:59",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Kneel in a lunge and rest your rear foot up on a bench, wall or couch with the knee bent.",
+      "step_caption_start": "05:22",
+      "step_caption_end": "05:36"
+    },
+    {
+      "step_caption": "Tuck your tailbone in and thrust your hips forward slowly and in a controlled manner.",
+      "step_caption_start": "05:36",
+      "step_caption_end": "05:59"
+    }
+  ],
+  "video_length": 699
+}

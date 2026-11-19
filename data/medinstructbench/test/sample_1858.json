@@ -1,0 +1,47 @@
+{
+  "sample_id": 1858,
+  "question": "How to self-massage muscle knots in the upper back?",
+  "video_id": "1CbUPfDyEtI",
+  "segment_start": "07:26",
+  "segment_end": "09:22",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit down on the edge of the treatment table.",
+      "step_caption_start": "07:26",
+      "step_caption_end": "07:46"
+    },
+    {
+      "step_caption": "Turn around on the table to face away, exposing the upper back.",
+      "step_caption_start": "07:46",
+      "step_caption_end": "07:49"
+    },
+    {
+      "step_caption": "Hook the Theracane over the shoulder and position its knob on the muscle knot between the shoulder blades.",
+      "step_caption_start": "07:49",
+      "step_caption_end": "08:12"
+    },
+    {
+      "step_caption": "Lean into the Theracane to apply pressure on the knot and hold for 20 to 30 seconds until the muscle releases, then move to another spot.",
+      "step_caption_start": "08:12",
+      "step_caption_end": "08:53"
+    },
+    {
+      "step_caption": "Stand up and place a tennis ball between the upper back and the wall.",
+      "step_caption_start": "08:53",
+      "step_caption_end": "09:01"
+    },
+    {
+      "step_caption": "Squat, roll and rotate against the wall to bring the tennis ball onto the muscle knot.",
+      "step_caption_start": "09:01",
+      "step_caption_end": "09:11"
+    },
+    {
+      "step_caption": "Lean into the tennis ball and hold pressure on the knot for about 20 to 30 seconds.",
+      "step_caption_start": "09:11",
+      "step_caption_end": "09:22"
+    }
+  ],
+  "video_length": 704
+}

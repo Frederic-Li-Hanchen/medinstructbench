@@ -1,0 +1,25 @@
+{
+  "sample_id": 16147,
+  "video_id": "tPH8GtW-BVw",
+  "question": "how to measure wrist range of motion using a goniometer",
+  "segment_start": "08:39",
+  "segment_end": "09:35",
+  "steps_list": [
+    {
+      "step_caption": "Note the initial goniometer reading for active range of motion.",
+      "step_caption_start": "08:39",
+      "step_caption_end": "08:47"
+    },
+    {
+      "step_caption": "Apply passive force across the metacarpal heads to extend the wrist.",
+      "step_caption_start": "08:47",
+      "step_caption_end": "09:02"
+    },
+    {
+      "step_caption": "Align the goniometer to measure and record the passive range of motion.",
+      "step_caption_start": "09:02",
+      "step_caption_end": "09:35"
+    }
+  ],
+  "video_length": 581
+}

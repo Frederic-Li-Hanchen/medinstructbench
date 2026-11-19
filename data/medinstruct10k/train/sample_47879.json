@@ -1,0 +1,25 @@
+{
+  "sample_id": 47879,
+  "video_id": "-5Cxr7Omjhs",
+  "question": "how to measure thumb carpometacarpal (CMC) joint extension using a goniometer",
+  "segment_start": "07:45",
+  "segment_end": "08:33",
+  "steps_list": [
+    {
+      "step_caption": "Align the goniometer's axis on the CMC joint, the stationary arm with the radius, and the movable arm with the first metacarpal.",
+      "step_caption_start": "07:45",
+      "step_caption_end": "07:58"
+    },
+    {
+      "step_caption": "Instruct the patient to extend their thumb and align the movable arm to read the starting measurement.",
+      "step_caption_start": "07:58",
+      "step_caption_end": "08:12"
+    },
+    {
+      "step_caption": "Ask the patient to extend their thumb further, measure the new position, and calculate the degrees of CMC extension.",
+      "step_caption_start": "08:12",
+      "step_caption_end": "08:33"
+    }
+  ],
+  "video_length": 822
+}

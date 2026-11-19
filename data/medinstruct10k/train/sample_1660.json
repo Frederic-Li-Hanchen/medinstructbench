@@ -1,0 +1,30 @@
+{
+  "sample_id": 1660,
+  "video_id": "cTBCuosb3Dc",
+  "question": "how to insert a progesterone capsule?",
+  "segment_start": "00:02",
+  "segment_end": "01:25",
+  "steps_list": [
+    {
+      "step_caption": "Open the pill bottle and take one capsule out.",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Take an empty needle.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Poke three or four holes in the capsule with the needle.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Insert the capsule vaginally.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:25"
+    }
+  ],
+  "video_length": 120
+}

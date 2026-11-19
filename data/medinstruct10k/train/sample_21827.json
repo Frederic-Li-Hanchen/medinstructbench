@@ -1,0 +1,25 @@
+{
+  "sample_id": 21827,
+  "video_id": "GxNWCB90BVQ",
+  "question": "how to inject insulin into the body?",
+  "segment_start": "02:19",
+  "segment_end": "03:28",
+  "steps_list": [
+    {
+      "step_caption": "Put air into the vial.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Pull the insulin into the syringe.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Inject the insulin in the proper place.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:28"
+    }
+  ],
+  "video_length": 292
+}

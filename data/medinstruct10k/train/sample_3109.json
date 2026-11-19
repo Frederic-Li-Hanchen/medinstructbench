@@ -1,0 +1,25 @@
+{
+  "sample_id": 3109,
+  "video_id": "HCkmRtibVUA",
+  "question": "How to grade prostate enlargement during a digital rectal examination (DRE)?",
+  "segment_start": "00:00",
+  "segment_end": "01:15",
+  "steps_list": [
+    {
+      "step_caption": "Classify the prostate as normal if impalpable or as Grade 1 enlargement if easily palpable.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Grade the enlargement as Grade 2 if the upper margin is palpable only with extra force.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Assign Grade 3 enlargement if the upper margin cannot be palpated despite significant effort.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:15"
+    }
+  ],
+  "video_length": 75
+}

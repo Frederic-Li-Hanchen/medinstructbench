@@ -1,0 +1,22 @@
+{
+  "sample_id": 3089,
+  "question": "How to get a crick out of your neck by moving the neck?",
+  "video_id": "6rK3QDN8MF8",
+  "segment_start": "00:00",
+  "segment_end": "00:13",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Slowly rock your head from side to side.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:05"
+    },
+    {
+      "step_caption": "Gently roll your head around in a circle to work out any knots.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:13"
+    }
+  ],
+  "video_length": 46
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 12861,
+  "video_id": "NnbfPVwSKxQ",
+  "question": "how to change a gastrostomy tube (G-tube)",
+  "segment_start": "01:36",
+  "segment_end": "02:43",
+  "steps_list": [
+    {
+      "step_caption": "Wipe the stoma area clean and cover it with a gauze pad",
+      "step_caption_start": "01:36",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Draw water into a syringe to prepare for the new tube",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Apply lubricant to the new G-tube and insert it into the stoma",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Inject water into the balloon port using the syringe to secure the G-tube",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:43"
+    }
+  ],
+  "video_length": 164
+}

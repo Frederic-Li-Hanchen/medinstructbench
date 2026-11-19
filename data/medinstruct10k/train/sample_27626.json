@@ -1,0 +1,30 @@
+{
+  "sample_id": 27626,
+  "video_id": "wwXr1sr5VKs",
+  "question": "how to use an aed on a child?",
+  "segment_start": "01:40",
+  "segment_end": "02:19",
+  "steps_list": [
+    {
+      "step_caption": "Clear the victim before delivering a shock.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Resume CPR and use adult pads if child pads are not available.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Place one pad on the front of the chest and one on the back if there is less than 1 inch between the pads.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Ensure no one is touching the victim during analysis or shock, and perform a splash test if the victim is in a puddle.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:19"
+    }
+  ],
+  "video_length": 152
+}

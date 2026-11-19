@@ -1,0 +1,40 @@
+{
+  "sample_id": 70694,
+  "video_id": "CB86Cj3FYus",
+  "question": "how to ventilate the chest with a barrier device?",
+  "segment_start": "05:11",
+  "segment_end": "06:14",
+  "steps_list": [
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "05:11",
+      "step_caption_end": "05:31"
+    },
+    {
+      "step_caption": "Secure a barrier device over the casualty's mouth.",
+      "step_caption_start": "05:31",
+      "step_caption_end": "05:37"
+    },
+    {
+      "step_caption": "Perform head tilt, chin lift, and pinch the nose before ventilating.",
+      "step_caption_start": "05:37",
+      "step_caption_end": "05:41"
+    },
+    {
+      "step_caption": "Watch for the chest to rise and allow air to escape.",
+      "step_caption_start": "05:41",
+      "step_caption_end": "05:45"
+    },
+    {
+      "step_caption": "Ventilate a second time and let air escape before starting compressions again.",
+      "step_caption_start": "05:45",
+      "step_caption_end": "05:51"
+    },
+    {
+      "step_caption": "Resume chest compressions.",
+      "step_caption_start": "05:51",
+      "step_caption_end": "06:14"
+    }
+  ],
+  "video_length": 401
+}

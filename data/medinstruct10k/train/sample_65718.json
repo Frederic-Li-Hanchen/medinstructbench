@@ -1,0 +1,25 @@
+{
+  "sample_id": 65718,
+  "video_id": "DV_9dbCmeFs",
+  "question": "how to walk with crutches?",
+  "segment_start": "02:49",
+  "segment_end": "03:53",
+  "steps_list": [
+    {
+      "step_caption": "Step forward with crutches",
+      "step_caption_start": "02:49",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Practice walking",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "Step with opposite crutch and foot",
+      "step_caption_start": "03:41",
+      "step_caption_end": "03:53"
+    }
+  ],
+  "video_length": 537
+}

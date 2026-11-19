@@ -1,0 +1,25 @@
+{
+  "sample_id": 11955,
+  "video_id": "yaCLc9Vx_yU",
+  "question": "how to prepare and apply AED pads to a patient",
+  "segment_start": "01:07",
+  "segment_end": "01:38",
+  "steps_list": [
+    {
+      "step_caption": "Ensure the patient's chest is exposed and open the AED pad packaging.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Observe the placement pictures on the AED pads.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Peel a pad from its plastic backing and apply it to the patient's bare skin as indicated.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:38"
+    }
+  ],
+  "video_length": 156
+}

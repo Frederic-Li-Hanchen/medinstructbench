@@ -1,0 +1,57 @@
+{
+  "sample_id": 1515,
+  "question": "How should you do stage three of McKenzie's neck exercise to fix a pinched nerve in the neck?",
+  "video_id": "yBxMyhPYNzo",
+  "segment_start": "02:28",
+  "segment_end": "03:14",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit upright and squeeze your shoulder blades together.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Tuck your chin in to create a double chin.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Tilt your head back into extension.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Rotate the extended head an inch to the left and right, five repetitions each side.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:49"
+    },
+    {
+      "step_caption": "Return your head to the middle position.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Sit upright and squeeze your shoulder blades together again.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Tuck your chin in to create a double chin.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Tilt your head backwards.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Turn your head a little to the left and right, as if saying no.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:14"
+    }
+  ],
+  "video_length": 574
+}

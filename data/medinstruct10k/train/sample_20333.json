@@ -1,0 +1,25 @@
+{
+  "sample_id": 20333,
+  "video_id": "sPRbnJzKEys",
+  "question": "how to perform cpr on an unconscious person?",
+  "segment_start": "04:54",
+  "segment_end": "05:26",
+  "steps_list": [
+    {
+      "step_caption": "Call 911 or designate a bystander to call for emergency assistance.",
+      "step_caption_start": "04:54",
+      "step_caption_end": "05:08"
+    },
+    {
+      "step_caption": "Compress the chest using two fingers just below the nipple line for an infant.",
+      "step_caption_start": "05:08",
+      "step_caption_end": "05:19"
+    },
+    {
+      "step_caption": "Use two hands for an adult, one hand for a child, and two fingers for an infant.",
+      "step_caption_start": "05:19",
+      "step_caption_end": "05:26"
+    }
+  ],
+  "video_length": 438
+}

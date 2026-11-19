@@ -1,0 +1,27 @@
+{
+  "sample_id": 2852,
+  "question": "How can I do standing overhead stretch to help improve mobility in my shoulder?",
+  "video_id": "1PdyCdtkcGk",
+  "segment_start": "08:33",
+  "segment_end": "08:52",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Place your right hand on top of the golf club with the club hanging down.",
+      "step_caption_start": "08:33",
+      "step_caption_end": "08:35"
+    },
+    {
+      "step_caption": "Grab the club handle with your left hand.",
+      "step_caption_start": "08:35",
+      "step_caption_end": "08:36"
+    },
+    {
+      "step_caption": "Push the club up with your left hand to raise your right arm as high as possible toward the ceiling and hold.",
+      "step_caption_start": "08:36",
+      "step_caption_end": "08:52"
+    }
+  ],
+  "video_length": 824
+}

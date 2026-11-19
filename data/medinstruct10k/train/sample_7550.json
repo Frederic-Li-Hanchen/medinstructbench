@@ -1,0 +1,30 @@
+{
+  "sample_id": 7550,
+  "video_id": "V7XUqWlqpdU",
+  "question": "how to drain a paronychia or infected fingernail?",
+  "segment_start": "02:02",
+  "segment_end": "03:07",
+  "steps_list": [
+    {
+      "step_caption": "Puncture the top of the paronychia with a needle and wipe away the pus",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Use the needle to squeeze out more pus and wipe it away",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Puncture the bottom of the paronychia with the needle and wipe away the pus",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Squeeze the paronychia with fingers and the needle to drain the remaining pus",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:07"
+    }
+  ],
+  "video_length": 569
+}

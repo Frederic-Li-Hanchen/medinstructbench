@@ -1,0 +1,42 @@
+{
+  "sample_id": 2135,
+  "question": "How to treat an eye injury?",
+  "video_id": "PHrrxe3p8vw",
+  "segment_start": "00:49",
+  "segment_end": "01:26",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Tell the casualty not to rub their eyes.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Have the casualty sit down facing a light.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Gently open the casualty's eyelid with your fingers.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Ask the casualty to look right, left, down and up while you inspect the eye.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Tilt the casualty's head towards the injured side.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Rinse the eye with clean water or saline to wash out the object.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:26"
+    }
+  ],
+  "video_length": 156
+}

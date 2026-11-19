@@ -1,0 +1,25 @@
+{
+  "sample_id": 36019,
+  "video_id": "l0dA5KtwJsU",
+  "question": "how to use an electric toothbrush to clean the gums?",
+  "segment_start": "00:50",
+  "segment_end": "01:59",
+  "steps_list": [
+    {
+      "step_caption": "Angle the bristles towards the gum at 45 degrees on the top teeth.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Angle the bristles down towards the gum on the bottom teeth.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Avoid using a backward and forward scrubbing motion.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:59"
+    }
+  ],
+  "video_length": 121
+}

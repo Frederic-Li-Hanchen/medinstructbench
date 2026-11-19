@@ -1,0 +1,27 @@
+{
+  "sample_id": 994,
+  "question": "How to perform high marches with a chair to treat osteoporosis?",
+  "video_id": "gv_0UT_bIXw",
+  "segment_start": "06:47",
+  "segment_end": "07:09",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Place a sturdy chair beside you for support.",
+      "step_caption_start": "06:47",
+      "step_caption_end": "06:50"
+    },
+    {
+      "step_caption": "Stand beside the chair and hold onto its back for support.",
+      "step_caption_start": "06:50",
+      "step_caption_end": "06:52"
+    },
+    {
+      "step_caption": "March in place, lifting the knees high while holding the chair.",
+      "step_caption_start": "06:52",
+      "step_caption_end": "07:09"
+    }
+  ],
+  "video_length": 733
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 49182,
+  "video_id": "qwnvjQCpU1k",
+  "question": "how to bring up the oxygen content in the blood?",
+  "segment_start": "08:13",
+  "segment_end": "08:33",
+  "steps_list": [
+    {
+      "step_caption": "Provide oxygen to the patient using a bag and mask",
+      "step_caption_start": "08:13",
+      "step_caption_end": "08:23"
+    },
+    {
+      "step_caption": "Observe the oximeter to ensure the oxygen level returns to a safe limit",
+      "step_caption_start": "08:23",
+      "step_caption_end": "08:33"
+    }
+  ],
+  "video_length": 1298
+}

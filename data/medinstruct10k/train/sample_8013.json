@@ -1,0 +1,30 @@
+{
+  "sample_id": 8013,
+  "video_id": "vPsA7SyuKZo",
+  "question": "how to go down stairs using the bum scoot method",
+  "segment_start": "05:51",
+  "segment_end": "06:40",
+  "steps_list": [
+    {
+      "step_caption": "Stand up from the stairs by pushing down on the crutch handles and holding the handrail.",
+      "step_caption_start": "05:51",
+      "step_caption_end": "06:05"
+    },
+    {
+      "step_caption": "Lower yourself onto the top step and hand your crutches to a helper.",
+      "step_caption_start": "06:05",
+      "step_caption_end": "06:20"
+    },
+    {
+      "step_caption": "Move your good leg down and scoot your bum down the stairs while a helper supports your injured leg.",
+      "step_caption_start": "06:20",
+      "step_caption_end": "06:34"
+    },
+    {
+      "step_caption": "Take the crutches from your helper and stand up at the bottom of the stairs.",
+      "step_caption_start": "06:34",
+      "step_caption_end": "06:40"
+    }
+  ],
+  "video_length": 412
+}

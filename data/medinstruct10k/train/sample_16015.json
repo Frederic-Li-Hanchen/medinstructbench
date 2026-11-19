@@ -1,0 +1,25 @@
+{
+  "sample_id": 16015,
+  "video_id": "svrRIuLu5LA",
+  "question": "how to measure forearm pronation using a goniometer?",
+  "segment_start": "00:35",
+  "segment_end": "01:06",
+  "steps_list": [
+    {
+      "step_caption": "Move the patient's forearm into pronation.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Keep the stationary arm of the goniometer vertical and parallel to the humerus.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Place the moving arm on the dorsal surface of the wrist, just proximal to the styloid processes.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:06"
+    }
+  ],
+  "video_length": 159
+}

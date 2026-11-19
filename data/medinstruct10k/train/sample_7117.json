@@ -1,0 +1,40 @@
+{
+  "sample_id": 7117,
+  "video_id": "qgxaplAtRpg",
+  "question": "how to use a nebulizer for your baby",
+  "segment_start": "00:20",
+  "segment_end": "02:37",
+  "steps_list": [
+    {
+      "step_caption": "Pour the prescribed liquid medicine into the nebulizer cup and securely close the cap.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Attach one end of the tube to the bottom of the nebulizer cup.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Attach the mask to the top of the nebulizer cup.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Connect the other end of the tube into the electronic nebulizer machine.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Turn on the electronic nebulizer machine to start generating steam.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Hold the baby in an upright position on your lap and place the mask over their face to administer the treatment.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:37"
+    }
+  ],
+  "video_length": 161
+}

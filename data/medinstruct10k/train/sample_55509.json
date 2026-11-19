@@ -1,0 +1,25 @@
+{
+  "sample_id": 55509,
+  "video_id": "9K3yL4vW6h0",
+  "question": "how to clean the nebulizer chamber?",
+  "segment_start": "00:55",
+  "segment_end": "01:09",
+  "steps_list": [
+    {
+      "step_caption": "Unscrew the plastic chamber and soak in warm soapy water for 15 minutes.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Run water through the chamber.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Shake off the water and set out to dry.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:09"
+    }
+  ],
+  "video_length": 78
+}

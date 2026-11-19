@@ -1,0 +1,32 @@
+{
+  "sample_id": 66,
+  "question": "How to stretch against a wall for pain relief from heel plantar fasciitis?",
+  "video_id": "FtbKGWfQVCk",
+  "segment_start": "02:55",
+  "segment_end": "04:01",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the foot against the wall with the heel as close to the wall as possible.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Bring your body up toward the wall.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Bend the knee forward toward the wall to stretch the Achilles tendon and calf, and hold.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:33"
+    },
+    {
+      "step_caption": "Ease off the stretch slowly.",
+      "step_caption_start": "03:33",
+      "step_caption_end": "04:01"
+    }
+  ],
+  "video_length": 303
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 140,
+  "question": "How to exercise the hip muscles to prevent osteoarthritis?",
+  "video_id": "P9AstEWm3vo",
+  "segment_start": "04:34",
+  "segment_end": "05:36",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Place one foot on a small stool and repeatedly step up and step down, keeping the knee level with the foot so it does not go beyond the toes.",
+      "step_caption_start": "04:34",
+      "step_caption_end": "05:20"
+    },
+    {
+      "step_caption": "Switch legs and perform the step-up and step-down with the other leg, doing 10 repetitions on each leg.",
+      "step_caption_start": "05:20",
+      "step_caption_end": "05:36"
+    }
+  ],
+  "video_length": 627
+}

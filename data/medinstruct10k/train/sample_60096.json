@@ -1,0 +1,25 @@
+{
+  "sample_id": 60096,
+  "video_id": "kvjF3R0GQx4",
+  "question": "how to apply a windlass tourniquet to the leg",
+  "segment_start": "00:00",
+  "segment_end": "01:18",
+  "steps_list": [
+    {
+      "step_caption": "Place the tourniquet on the leg.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:20"
+    },
+    {
+      "step_caption": "Route the strap through the buckle and pull the strap tight.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Turn the windlass rod to apply pressure.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:18"
+    }
+  ],
+  "video_length": 79
+}

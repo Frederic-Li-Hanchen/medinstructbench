@@ -1,0 +1,25 @@
+{
+  "sample_id": 65247,
+  "video_id": "54BQkN2GGT0",
+  "question": "how to clean your own teeth at home?",
+  "segment_start": "02:18",
+  "segment_end": "04:33",
+  "steps_list": [
+    {
+      "step_caption": "Apply disclosing drops to teeth.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Use a scaler to scrape plaque from teeth.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "04:08"
+    },
+    {
+      "step_caption": "Floss teeth using a water flosser.",
+      "step_caption_start": "04:08",
+      "step_caption_end": "04:33"
+    }
+  ],
+  "video_length": 548
+}

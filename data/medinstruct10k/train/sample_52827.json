@@ -1,0 +1,25 @@
+{
+  "sample_id": 52827,
+  "video_id": "2_bx3Bt9Wu0",
+  "question": "how to treat a third degree burn?",
+  "segment_start": "02:16",
+  "segment_end": "03:16",
+  "steps_list": [
+    {
+      "step_caption": "Find a loose, dry, sterile dressing.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Wrap the dressing lightly over the burn.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Monitor the patient for shock.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:16"
+    }
+  ],
+  "video_length": 434
+}

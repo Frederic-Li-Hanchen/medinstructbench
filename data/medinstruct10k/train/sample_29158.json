@@ -1,0 +1,25 @@
+{
+  "sample_id": 29158,
+  "video_id": "SbryjOfILs4",
+  "question": "how to identify if you have a corneal speck?",
+  "segment_start": "01:03",
+  "segment_end": "02:26",
+  "steps_list": [
+    {
+      "step_caption": "Inspect the lower lid for specks.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Flip the upper eyelid to check for trapped particles.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Shine a light from the side to inspect the cornea.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:26"
+    }
+  ],
+  "video_length": 212
+}

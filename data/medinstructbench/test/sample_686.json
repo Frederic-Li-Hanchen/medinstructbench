@@ -1,0 +1,42 @@
+{
+  "sample_id": 686,
+  "question": "How to reduce light on electronics to improve sleep?",
+  "video_id": "fk-_SwHhLLc",
+  "segment_start": "03:16",
+  "segment_end": "04:29",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Limit naps to less than 30 minutes and cut out screen time an hour before bed.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "If you must use a device before bed, turn on its night shift setting.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "04:03"
+    },
+    {
+      "step_caption": "Turn your screen brightness down as low as possible.",
+      "step_caption_start": "04:03",
+      "step_caption_end": "04:08"
+    },
+    {
+      "step_caption": "Use the dark or night setting for reading.",
+      "step_caption_start": "04:08",
+      "step_caption_end": "04:19"
+    },
+    {
+      "step_caption": "Put your phone on do not disturb mode while sleeping.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Avoid checking work emails or reading stressful content right before bed.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:29"
+    }
+  ],
+  "video_length": 460
+}

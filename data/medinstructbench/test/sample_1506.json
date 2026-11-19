@@ -1,0 +1,27 @@
+{
+  "sample_id": 1506,
+  "question": "How to identify if you may have leg numbness from false sciatica?",
+  "video_id": "_-h1KxHfzho",
+  "segment_start": "09:15",
+  "segment_end": "10:04",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back on the table to test for piriformis-related false sciatica.",
+      "step_caption_start": "09:15",
+      "step_caption_end": "09:39"
+    },
+    {
+      "step_caption": "Bring the affected (right) leg up and pull the knee toward the opposite shoulder to stretch the piriformis.",
+      "step_caption_start": "09:39",
+      "step_caption_end": "09:56"
+    },
+    {
+      "step_caption": "Repeat the stretch on the other leg and compare which side feels tighter.",
+      "step_caption_start": "09:56",
+      "step_caption_end": "10:04"
+    }
+  ],
+  "video_length": 633
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 28985,
+  "video_id": "xyFL_s1KyV4",
+  "question": "how to fill a sock with rice to make a heat pack?",
+  "segment_start": "03:39",
+  "segment_end": "05:09",
+  "steps_list": [
+    {
+      "step_caption": "Get a big cotton sock.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "04:05"
+    },
+    {
+      "step_caption": "Add rice into the sock using a funnel.",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:33"
+    },
+    {
+      "step_caption": "Tie a knot at the top of the sock.",
+      "step_caption_start": "04:33",
+      "step_caption_end": "04:53"
+    },
+    {
+      "step_caption": "Microwave the sock for 2 minutes.",
+      "step_caption_start": "04:53",
+      "step_caption_end": "05:09"
+    }
+  ],
+  "video_length": 493
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 287,
+  "question": "How to stop chest pain by exercise?",
+  "video_id": "4HWQvO2lLlA",
+  "segment_start": "08:22",
+  "segment_end": "08:54",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Perform thoracic extensions over the foam roller with hands behind the head.",
+      "step_caption_start": "08:22",
+      "step_caption_end": "08:30"
+    },
+    {
+      "step_caption": "Lie back on a ball placed under the rib joints to massage the thoracic spine more specifically.",
+      "step_caption_start": "08:30",
+      "step_caption_end": "08:54"
+    }
+  ],
+  "video_length": 831
+}

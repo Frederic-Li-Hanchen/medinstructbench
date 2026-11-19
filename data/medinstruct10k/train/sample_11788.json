@@ -1,0 +1,25 @@
+{
+  "sample_id": 11788,
+  "video_id": "7ukk5hOV8e0",
+  "question": "how to follow voice prompts on an AED training device",
+  "segment_start": "01:38",
+  "segment_end": "01:47",
+  "steps_list": [
+    {
+      "step_caption": "Wait for the voice prompt \"attach defib pads to patient's bare chest\"",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Wait for the voice prompt \"don't touch patient, analyzing\"",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Wait for the voice prompt \"shock advised\"",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:47"
+    }
+  ],
+  "video_length": 235
+}

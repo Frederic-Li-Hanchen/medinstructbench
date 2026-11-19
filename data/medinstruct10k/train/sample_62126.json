@@ -1,0 +1,30 @@
+{
+  "sample_id": 62126,
+  "video_id": "_VGo1NxbLDA",
+  "question": "how to clean a wound with hydrogen peroxide?",
+  "segment_start": "00:06",
+  "segment_end": "02:20",
+  "steps_list": [
+    {
+      "step_caption": "Pour hydrogen peroxide on the wound.",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Allow the hydrogen peroxide to bubble on the wound.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Pour hydrogen peroxide on the wound a second time.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Let the hydrogen peroxide continue to bubble and kill germs.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "02:20"
+    }
+  ],
+  "video_length": 139
+}

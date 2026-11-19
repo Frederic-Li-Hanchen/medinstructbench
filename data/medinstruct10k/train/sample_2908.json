@@ -1,0 +1,35 @@
+{
+  "sample_id": 2908,
+  "video_id": "4vbwD9yWUs4",
+  "question": "how to apply a combat application tourniquet (CAT)",
+  "segment_start": "03:01",
+  "segment_end": "04:26",
+  "steps_list": [
+    {
+      "step_caption": "Orient the strap and slip the injured limb through the tourniquet loop.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:16"
+    },
+    {
+      "step_caption": "Position the tourniquet two to three inches above the wound, pull the strap tight, and secure the velcro.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Use three fingers to check the tightness under the buckle.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:42"
+    },
+    {
+      "step_caption": "Twist the windlass until the bleeding and pulse stop.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "04:07"
+    },
+    {
+      "step_caption": "Lock the windlass in the clip, secure the remaining strap, and apply the time strap.",
+      "step_caption_start": "04:07",
+      "step_caption_end": "04:26"
+    }
+  ],
+  "video_length": 297
+}

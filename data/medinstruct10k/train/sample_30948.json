@@ -1,0 +1,25 @@
+{
+  "sample_id": 30948,
+  "video_id": "XDTWRMs07XU",
+  "question": "how to properly hold a surgical instrument?",
+  "segment_start": "09:05",
+  "segment_end": "09:50",
+  "steps_list": [
+    {
+      "step_caption": "Place your thumb and ring finger into the scissor loops.",
+      "step_caption_start": "09:05",
+      "step_caption_end": "09:18"
+    },
+    {
+      "step_caption": "Rest your index finger near the pivot and tuck your middle finger against the finger guard for stability.",
+      "step_caption_start": "09:18",
+      "step_caption_end": "09:32"
+    },
+    {
+      "step_caption": "Use the tips of the scissors for tissue dissection, avoiding cutting sutures to prevent blunting.",
+      "step_caption_start": "09:32",
+      "step_caption_end": "09:50"
+    }
+  ],
+  "video_length": 1022
+}

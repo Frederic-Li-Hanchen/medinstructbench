@@ -1,0 +1,40 @@
+{
+  "sample_id": 18054,
+  "video_id": "zkv3INyKh8k",
+  "question": "how to sterilize medical instruments?",
+  "segment_start": "00:21",
+  "segment_end": "01:14",
+  "steps_list": [
+    {
+      "step_caption": "Place the medical instruments into an ultrasonic cleaner.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Rinse the instruments.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Place the instruments in a dryer.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Place the instruments into a sterilization bag.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Put the bag in an autoclave to sterilize the instruments.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Check the indicator to see if the sterilization has been completed.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:14"
+    }
+  ],
+  "video_length": 78
+}

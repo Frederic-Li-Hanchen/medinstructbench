@@ -1,0 +1,20 @@
+{
+  "sample_id": 20304,
+  "video_id": "VPE8cvaxtgM",
+  "question": "how to change the compressor?",
+  "segment_start": "01:08",
+  "segment_end": "01:19",
+  "steps_list": [
+    {
+      "step_caption": "Change the compressor every 5 cycles or 2 minutes to avoid fatigue.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Change the compressor role in less than 5 seconds.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:19"
+    }
+  ],
+  "video_length": 80
+}

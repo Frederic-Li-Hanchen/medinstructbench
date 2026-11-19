@@ -1,0 +1,22 @@
+{
+  "sample_id": 2459,
+  "question": "How to perform mini-squats to rehabilitate an ankle sprain?",
+  "video_id": "Ehan_VI7p4c",
+  "segment_start": "08:16",
+  "segment_end": "08:53",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand upright for mini squats with your weight distributed evenly, 50% on each foot.",
+      "step_caption_start": "08:16",
+      "step_caption_end": "08:25"
+    },
+    {
+      "step_caption": "Perform mini squats by slightly bending your knees and then standing back up, repeating for about 30 to 90 reps.",
+      "step_caption_start": "08:25",
+      "step_caption_end": "08:53"
+    }
+  ],
+  "video_length": 723
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 59123,
+  "video_id": "zSyhAC-cmbQ",
+  "question": "how to insert a bladder catheter over a guidewire?",
+  "segment_start": "00:02",
+  "segment_end": "01:20",
+  "steps_list": [
+    {
+      "step_caption": "coil a guidewire into the bladder through the cystoscope",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "insert an 18 gauge puncture needle through the opening of the foley catheter",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "remove the needle and pass the guidewire through the catheter",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "advance the catheter over the guidewire until reaching the bladder",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "inflate the balloon and remove the guidewire",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:20"
+    }
+  ],
+  "video_length": 87
+}

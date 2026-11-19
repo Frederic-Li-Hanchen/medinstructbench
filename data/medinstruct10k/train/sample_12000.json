@@ -1,0 +1,20 @@
+{
+  "sample_id": 12000,
+  "video_id": "RwO5JJ66VZA",
+  "question": "how to use an AED to deliver a shock",
+  "segment_start": "08:29",
+  "segment_end": "08:35",
+  "steps_list": [
+    {
+      "step_caption": "Wait for the AED prompt to shock the patient.",
+      "step_caption_start": "08:29",
+      "step_caption_end": "08:32"
+    },
+    {
+      "step_caption": "Ensure no one is touching the patient before you press the shock button.",
+      "step_caption_start": "08:32",
+      "step_caption_end": "08:35"
+    }
+  ],
+  "video_length": 1067
+}

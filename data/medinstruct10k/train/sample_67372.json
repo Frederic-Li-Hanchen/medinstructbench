@@ -1,0 +1,45 @@
+{
+  "sample_id": 67372,
+  "video_id": "EYd7OnCt7ug",
+  "question": "how to take a bone marrow biopsy?",
+  "segment_start": "03:06",
+  "segment_end": "04:26",
+  "steps_list": [
+    {
+      "step_caption": "Insert the needle into the puncture wound and rotate it until it reaches the bone marrow.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:26"
+    },
+    {
+      "step_caption": "Remove the trocar and rotate the needle to penetrate the bone marrow.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Insert the spoon into the needle.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:47"
+    },
+    {
+      "step_caption": "Rotate the biopsy needle in both directions to cut the biopsy loose.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "04:00"
+    },
+    {
+      "step_caption": "Pull out the needle with the spoon and biopsy.",
+      "step_caption_start": "04:00",
+      "step_caption_end": "04:09"
+    },
+    {
+      "step_caption": "Remove the spoon from the needle and put the biopsy in fixation fluid.",
+      "step_caption_start": "04:09",
+      "step_caption_end": "04:20"
+    },
+    {
+      "step_caption": "Close the incision with strips and cover it with an adhesive bandage.",
+      "step_caption_start": "04:20",
+      "step_caption_end": "04:26"
+    }
+  ],
+  "video_length": 276
+}

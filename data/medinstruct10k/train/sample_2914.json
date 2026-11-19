@@ -1,0 +1,30 @@
+{
+  "sample_id": 2914,
+  "video_id": "yCIhu_MLdJs",
+  "question": "how to put a tourniquet on a bleeding arm?",
+  "segment_start": "05:37",
+  "segment_end": "06:44",
+  "steps_list": [
+    {
+      "step_caption": "Identify the location of the artery in the upper arm.",
+      "step_caption_start": "05:37",
+      "step_caption_end": "05:57"
+    },
+    {
+      "step_caption": "Place extra padding over the artery on the inner arm.",
+      "step_caption_start": "05:57",
+      "step_caption_end": "06:15"
+    },
+    {
+      "step_caption": "Slip the tourniquet over the padded area and tighten it.",
+      "step_caption_start": "06:15",
+      "step_caption_end": "06:23"
+    },
+    {
+      "step_caption": "Leave the tourniquet on as long as bleeding persists, occasionally loosening it to allow blood flow.",
+      "step_caption_start": "06:23",
+      "step_caption_end": "06:44"
+    }
+  ],
+  "video_length": 438
+}

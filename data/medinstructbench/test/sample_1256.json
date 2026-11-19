@@ -1,0 +1,22 @@
+{
+  "sample_id": 1256,
+  "question": "How to treat shoulder pain by hanging from a bar?",
+  "video_id": "2dK6NM3fIWE",
+  "segment_start": "02:08",
+  "segment_end": "03:39",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand at a pull-up bar and grasp it overhead with both hands.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Hang from the pull-up bar with your toes on the floor for 10 to 15 seconds, and repeat three times.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:39"
+    }
+  ],
+  "video_length": 730
+}

@@ -1,0 +1,32 @@
+{
+  "sample_id": 2667,
+  "question": "How to treat a pinched nerve in the back while lying on your back?",
+  "video_id": "sUQlgaZm624",
+  "segment_start": "01:18",
+  "segment_end": "01:58",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back with a rolled-up towel under your lower back to arch it.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Lie on a larger lumbar pillow under your lower back for a deeper arch and hold the position for up to a couple of minutes.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Sit on a stability ball and roll it under you until your back lies flat along the ball, following the curve of your spine.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Let your back extend over the ball until your lower back relaxes, and hold this extended position.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:58"
+    }
+  ],
+  "video_length": 260
+}

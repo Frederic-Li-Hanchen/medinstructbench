@@ -1,0 +1,40 @@
+{
+  "sample_id": 69656,
+  "video_id": "vcpoy8kiePY",
+  "question": "how to treat your bed for bed bugs?",
+  "segment_start": "00:52",
+  "segment_end": "02:33",
+  "steps_list": [
+    {
+      "step_caption": "Put your sheets and covers in the dryer.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Vacuum your mattress, box spring, and bed frame.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Steam your bed.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Spray the joints with a contact spray.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Follow up with a residual spray.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Encase your mattress and box spring.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:33"
+    }
+  ],
+  "video_length": 470
+}

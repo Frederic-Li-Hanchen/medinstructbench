@@ -1,0 +1,25 @@
+{
+  "sample_id": 44687,
+  "video_id": "38Wty2Rpj7U",
+  "question": "how to tell if an acne scar is anchored or tethered",
+  "segment_start": "04:40",
+  "segment_end": "04:56",
+  "steps_list": [
+    {
+      "step_caption": "Examine the acne scars while the face is at rest.",
+      "step_caption_start": "04:40",
+      "step_caption_end": "04:45"
+    },
+    {
+      "step_caption": "Instruct the person to smile to animate their facial muscles.",
+      "step_caption_start": "04:45",
+      "step_caption_end": "04:52"
+    },
+    {
+      "step_caption": "Check for inward puckering of the scars to confirm tethering.",
+      "step_caption_start": "04:52",
+      "step_caption_end": "04:56"
+    }
+  ],
+  "video_length": 857
+}

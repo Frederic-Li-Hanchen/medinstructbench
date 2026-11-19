@@ -1,0 +1,22 @@
+{
+  "sample_id": 1773,
+  "question": "How to treat medial epicondylitis with an air cast band?",
+  "video_id": "xCZoFTVKJQk",
+  "segment_start": "03:46",
+  "segment_end": "04:50",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Position the air-bladder counterforce band on the forearm just distal to the sore spot at the elbow, not directly over it.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "04:19"
+    },
+    {
+      "step_caption": "Tighten the band snugly around the forearm.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:50"
+    }
+  ],
+  "video_length": 840
+}

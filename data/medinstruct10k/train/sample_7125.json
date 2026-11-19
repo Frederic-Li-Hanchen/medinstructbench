@@ -1,0 +1,35 @@
+{
+  "sample_id": 7125,
+  "video_id": "FArgvKvvqGU",
+  "question": "how to use an mdi?",
+  "segment_start": "05:18",
+  "segment_end": "06:00",
+  "steps_list": [
+    {
+      "step_caption": "Insert the MDI into the back of the spacer.",
+      "step_caption_start": "05:18",
+      "step_caption_end": "05:26"
+    },
+    {
+      "step_caption": "Press the MDI to release medicine into the spacer and breathe it in.",
+      "step_caption_start": "05:26",
+      "step_caption_end": "05:41"
+    },
+    {
+      "step_caption": "Exhale completely before using the MDI.",
+      "step_caption_start": "05:41",
+      "step_caption_end": "05:47"
+    },
+    {
+      "step_caption": "Press the MDI, inhale deeply, and hold your breath for 10 seconds.",
+      "step_caption_start": "05:47",
+      "step_caption_end": "05:57"
+    },
+    {
+      "step_caption": "Exhale slowly after holding your breath.",
+      "step_caption_start": "05:57",
+      "step_caption_end": "06:00"
+    }
+  ],
+  "video_length": 806
+}

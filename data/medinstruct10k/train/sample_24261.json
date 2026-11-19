@@ -1,0 +1,25 @@
+{
+  "sample_id": 24261,
+  "video_id": "cykm9SIXgXg",
+  "question": "how to prepare for self-catheterization?",
+  "segment_start": "09:25",
+  "segment_end": "10:21",
+  "steps_list": [
+    {
+      "step_caption": "Open the antiseptic towelette packet.",
+      "step_caption_start": "09:25",
+      "step_caption_end": "09:33"
+    },
+    {
+      "step_caption": "Wipe the area with the towelette and leave it on top.",
+      "step_caption_start": "09:33",
+      "step_caption_end": "10:02"
+    },
+    {
+      "step_caption": "Shake the catheter packet to distribute the liquid.",
+      "step_caption_start": "10:02",
+      "step_caption_end": "10:21"
+    }
+  ],
+  "video_length": 1141
+}

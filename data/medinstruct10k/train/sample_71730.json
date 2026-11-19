@@ -1,0 +1,30 @@
+{
+  "sample_id": 71730,
+  "video_id": "eB3eK6vf7CI",
+  "question": "how to apply a band-aid on a cut?",
+  "segment_start": "00:07",
+  "segment_end": "02:00",
+  "steps_list": [
+    {
+      "step_caption": "Tear the outer cover of the band-aid.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Take the band-aid out from the cover.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Remove the plastic cover of the band-aid.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Paste the band-aid on the cut.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "02:00"
+    }
+  ],
+  "video_length": 249
+}

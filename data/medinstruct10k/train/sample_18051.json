@@ -1,0 +1,25 @@
+{
+  "sample_id": 18051,
+  "video_id": "kyBpDjlLxVg",
+  "question": "how to label a surgical instrument before autoclaving it?",
+  "segment_start": "08:24",
+  "segment_end": "08:50",
+  "steps_list": [
+    {
+      "step_caption": "Write down the name of the surgical instrument on the package.",
+      "step_caption_start": "08:24",
+      "step_caption_end": "08:33"
+    },
+    {
+      "step_caption": "Include the date for autoclaving.",
+      "step_caption_start": "08:33",
+      "step_caption_end": "08:37"
+    },
+    {
+      "step_caption": "Include the initials of the person who packed the surgical instrument.",
+      "step_caption_start": "08:37",
+      "step_caption_end": "08:50"
+    }
+  ],
+  "video_length": 559
+}

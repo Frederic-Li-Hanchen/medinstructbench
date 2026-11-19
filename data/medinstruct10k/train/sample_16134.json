@@ -1,0 +1,25 @@
+{
+  "sample_id": 16134,
+  "video_id": "15G960Yl_JQ",
+  "question": "how to measure cervical flexion?",
+  "segment_start": "02:21",
+  "segment_end": "04:02",
+  "steps_list": [
+    {
+      "step_caption": "Explain the purpose of measuring cervical flexion and demonstrate the movement.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Instruct the patient to sit back with their back supported, look straight ahead, and perform a trial movement.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Use a goniometer to measure the patient's cervical flexion.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "04:02"
+    }
+  ],
+  "video_length": 242
+}

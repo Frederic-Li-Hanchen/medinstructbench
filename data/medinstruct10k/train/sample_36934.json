@@ -1,0 +1,35 @@
+{
+  "sample_id": 36934,
+  "video_id": "1Ggit4Zhx8s",
+  "question": "how to make a coffee enema?",
+  "segment_start": "04:50",
+  "segment_end": "07:15",
+  "steps_list": [
+    {
+      "step_caption": "Stir the coffee in the pot.",
+      "step_caption_start": "04:50",
+      "step_caption_end": "05:01"
+    },
+    {
+      "step_caption": "Strain the coffee into a container using a sieve.",
+      "step_caption_start": "05:01",
+      "step_caption_end": "05:29"
+    },
+    {
+      "step_caption": "Add water to the pot and pour it into the container until there are 2 liters of coffee concentrate.",
+      "step_caption_start": "05:29",
+      "step_caption_end": "06:08"
+    },
+    {
+      "step_caption": "Pour the coffee concentrate into an empty jar.",
+      "step_caption_start": "06:08",
+      "step_caption_end": "06:52"
+    },
+    {
+      "step_caption": "Add water to the jar and put the remaining coffee concentrate in the fridge.",
+      "step_caption_start": "06:52",
+      "step_caption_end": "07:15"
+    }
+  ],
+  "video_length": 504
+}

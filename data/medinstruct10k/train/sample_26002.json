@@ -1,0 +1,30 @@
+{
+  "sample_id": 26002,
+  "video_id": "OVaImhnTKKE",
+  "question": "how to adjust the height of crutches",
+  "segment_start": "01:50",
+  "segment_end": "02:44",
+  "steps_list": [
+    {
+      "step_caption": "Have the patient place one arm up at a 90 degree angle and the other hand straight out.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Place the crutch against the patient's arms to measure the length.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Check the height of the first crutch.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Adjust the height of the second crutch.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:44"
+    }
+  ],
+  "video_length": 359
+}

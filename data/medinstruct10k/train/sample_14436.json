@@ -1,0 +1,30 @@
+{
+  "sample_id": 14436,
+  "video_id": "P9xMoWDihh8",
+  "question": "how to help an infant whose lungs do not rise?",
+  "segment_start": "01:36",
+  "segment_end": "02:12",
+  "steps_list": [
+    {
+      "step_caption": "Deliver the breath and watch the chest rise, readjusting the tilt of the head if the chest does not rise.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Deliver a second breath and watch for the chest to rise.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Pinch the nose closed and deliver breaths into the infant's mouth if unable to cover both the mouth and nose entirely.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Readjust the tilt of the head and give an additional breath if the chest does not rise.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:12"
+    }
+  ],
+  "video_length": 154
+}

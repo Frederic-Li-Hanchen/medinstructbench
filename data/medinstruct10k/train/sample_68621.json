@@ -1,0 +1,40 @@
+{
+  "sample_id": 68621,
+  "video_id": "FBlUVjyNJAk",
+  "question": "how to walk with crutches?",
+  "segment_start": "00:24",
+  "segment_end": "02:52",
+  "steps_list": [
+    {
+      "step_caption": "Measure the distance between the top of the crutch and the armpit to ensure it is three finger lengths.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Check the height of the crutch handle by fitting the crutch between a bent elbow and a closed fist.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Walk forward by placing weight on the handles, moving the crutches and the operated leg first, then following with the unoperated leg.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Step up onto a raised platform by leading with the unoperated leg, followed by the operated leg and crutches.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Step down from a raised platform by leading with the operated leg and crutches, followed by the unoperated leg.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Approach a bed and position a step stool to prepare for bed mobility exercises.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:52"
+    }
+  ],
+  "video_length": 197
+}

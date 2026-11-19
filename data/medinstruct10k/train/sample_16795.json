@@ -1,0 +1,25 @@
+{
+  "sample_id": 16795,
+  "video_id": "flLt9swaWFM",
+  "question": "how to use a Waterpik water flosser?",
+  "segment_start": "01:02",
+  "segment_end": "02:32",
+  "steps_list": [
+    {
+      "step_caption": "Fill the reservoir with warm water and secure it onto the base.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Set the water pressure to a low level, hold the pause button, and turn the device on.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Aim the tip at a right angle between each tooth, let it pulse for a few seconds, and move along the gumline.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:32"
+    }
+  ],
+  "video_length": 180
+}

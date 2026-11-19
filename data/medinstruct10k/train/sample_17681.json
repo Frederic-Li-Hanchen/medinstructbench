@@ -1,0 +1,30 @@
+{
+  "sample_id": 17681,
+  "video_id": "j8i_BT0afdM",
+  "question": "how to change the filter on a phonak hearing aid?",
+  "segment_start": "00:00",
+  "segment_end": "00:57",
+  "steps_list": [
+    {
+      "step_caption": "Remove the dome from the hearing aid.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Take a filter stick from the pack and identify the ends.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Remove the old filter with the empty end of the stick and insert the new filter.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Push the dome back onto the hearing aid over the ridges.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:57"
+    }
+  ],
+  "video_length": 60
+}

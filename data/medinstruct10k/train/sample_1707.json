@@ -1,0 +1,20 @@
+{
+  "sample_id": 1707,
+  "video_id": "tnEre7FHUAQ",
+  "question": "how to administer nasal spray?",
+  "segment_start": "01:35",
+  "segment_end": "01:53",
+  "steps_list": [
+    {
+      "step_caption": "Spray the medication into the nose without inhaling.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Sniff back slightly to keep the medication from dripping out.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:53"
+    }
+  ],
+  "video_length": 188
+}

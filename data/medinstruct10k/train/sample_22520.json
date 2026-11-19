@@ -1,0 +1,45 @@
+{
+  "sample_id": 22520,
+  "video_id": "9DMmfWuvxgI",
+  "question": "how to use a steripen to treat contaminated water?",
+  "segment_start": "05:40",
+  "segment_end": "07:59",
+  "steps_list": [
+    {
+      "step_caption": "Remove the pre-filter.",
+      "step_caption_start": "05:40",
+      "step_caption_end": "05:47"
+    },
+    {
+      "step_caption": "Set the timer on the steripen.",
+      "step_caption_start": "05:47",
+      "step_caption_end": "06:06"
+    },
+    {
+      "step_caption": "Put the steripen in the bottle.",
+      "step_caption_start": "06:06",
+      "step_caption_end": "06:10"
+    },
+    {
+      "step_caption": "Turn the steripen on.",
+      "step_caption_start": "06:10",
+      "step_caption_end": "06:29"
+    },
+    {
+      "step_caption": "Agitate the bottle while the steripen is on.",
+      "step_caption_start": "06:29",
+      "step_caption_end": "07:45"
+    },
+    {
+      "step_caption": "Take the steripen out.",
+      "step_caption_start": "07:45",
+      "step_caption_end": "07:51"
+    },
+    {
+      "step_caption": "Remove the protective pre-filter.",
+      "step_caption_start": "07:51",
+      "step_caption_end": "07:59"
+    }
+  ],
+  "video_length": 525
+}

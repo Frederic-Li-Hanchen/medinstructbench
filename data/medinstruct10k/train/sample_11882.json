@@ -1,0 +1,25 @@
+{
+  "sample_id": 11882,
+  "video_id": "8LQtFLyYhNs",
+  "question": "how to apply a pad to the victim?",
+  "segment_start": "02:28",
+  "segment_end": "02:56",
+  "steps_list": [
+    {
+      "step_caption": "Review the instructions on the packaging and unfold the electrode pads.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Review the placement diagrams on the electrode pads.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Peel the protective backing off the electrode pad.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "02:56"
+    }
+  ],
+  "video_length": 229
+}

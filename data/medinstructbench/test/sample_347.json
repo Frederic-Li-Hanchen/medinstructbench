@@ -1,0 +1,92 @@
+{
+  "sample_id": 347,
+  "question": "How to treat neck stiffness with a 90-second stretching routine?",
+  "video_id": "0IKVfGywLCs",
+  "segment_start": "03:10",
+  "segment_end": "05:50",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place one hand on the opposite side of the neck.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Place the other hand behind your back.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:33"
+    },
+    {
+      "step_caption": "Press the shoulder down to keep the upper trapezius relaxed.",
+      "step_caption_start": "03:33",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Stretch your spine up tall.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "03:47"
+    },
+    {
+      "step_caption": "Bring your ear straight down toward your shoulder and hold for 30 seconds.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "04:05"
+    },
+    {
+      "step_caption": "Tilt your head slightly forward while keeping the ear toward the shoulder, and hold for 30 seconds.",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:31"
+    },
+    {
+      "step_caption": "Turn your head to look down at your armpit and hold for 30 seconds.",
+      "step_caption_start": "04:31",
+      "step_caption_end": "04:51"
+    },
+    {
+      "step_caption": "Switch sides and place the other arm behind your back.",
+      "step_caption_start": "04:51",
+      "step_caption_end": "04:55"
+    },
+    {
+      "step_caption": "Place the opposite hand on the other side of the head.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "04:57"
+    },
+    {
+      "step_caption": "Bring your ear straight down to the side and hold for 30 seconds.",
+      "step_caption_start": "04:57",
+      "step_caption_end": "05:02"
+    },
+    {
+      "step_caption": "Tilt your head slightly forward and hold for 30 seconds.",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:10"
+    },
+    {
+      "step_caption": "Turn your head to look down at your armpit.",
+      "step_caption_start": "05:10",
+      "step_caption_end": "05:15"
+    },
+    {
+      "step_caption": "Press down gently with your hand and hold for 30 seconds.",
+      "step_caption_start": "05:15",
+      "step_caption_end": "05:37"
+    },
+    {
+      "step_caption": "Bring your ear straight down toward your shoulder again and hold for 30 seconds.",
+      "step_caption_start": "05:37",
+      "step_caption_end": "05:40"
+    },
+    {
+      "step_caption": "Bring your head slightly forward and hold for 30 seconds.",
+      "step_caption_start": "05:40",
+      "step_caption_end": "05:43"
+    },
+    {
+      "step_caption": "Bring your head down to look at your pocket and hold for 30 seconds.",
+      "step_caption_start": "05:43",
+      "step_caption_end": "05:50"
+    }
+  ],
+  "video_length": 430
+}

@@ -1,0 +1,42 @@
+{
+  "sample_id": 1752,
+  "question": "How to replace regulator from empty oxygen tank to new oxygen tank?",
+  "video_id": "QoTZuYleYAU",
+  "segment_start": "01:57",
+  "segment_end": "02:31",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Turn the T-handle to loosen and remove the regulator from the empty oxygen tank.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Make sure the washer is in place between the regulator pins.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Place the regulator on the new oxygen tank.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Line up the regulator pins with the holes on the tank valve.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Tighten the regulator onto the tank with the T-handle.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Use the cylinder wrench to turn the tank valve on.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:31"
+    }
+  ],
+  "video_length": 280
+}

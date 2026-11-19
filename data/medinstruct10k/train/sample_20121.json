@@ -1,0 +1,30 @@
+{
+  "sample_id": 20121,
+  "video_id": "mhKVBYN8Fhg",
+  "question": "how to inject dermal filler into the tear trough using a micro-cannula?",
+  "segment_start": "00:17",
+  "segment_end": "01:48",
+  "steps_list": [
+    {
+      "step_caption": "Prime the micro-cannula.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Create an insertion point down to the periosteal layer using a sharp needle.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Insert the micro-cannula into the created insertion point.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Feel for the tip of the cannula and guide it up to the lateral tear trough area.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:48"
+    }
+  ],
+  "video_length": 248
+}

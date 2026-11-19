@@ -1,0 +1,30 @@
+{
+  "sample_id": 69829,
+  "video_id": "MoP0LTBd9i8",
+  "question": "how to clean earwax",
+  "segment_start": "02:25",
+  "segment_end": "03:34",
+  "steps_list": [
+    {
+      "step_caption": "Do not use a Q-tip to clean your ear.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Avoid holding your nose and blowing to pop your ears.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Turn your ear under hot water to let the earwax drain out.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Pour a hydrogen peroxide solution into the ear, insert a cotton ball, and rest your head on a pillow.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:34"
+    }
+  ],
+  "video_length": 217
+}

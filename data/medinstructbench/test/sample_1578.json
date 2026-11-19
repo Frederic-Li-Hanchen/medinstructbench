@@ -1,0 +1,22 @@
+{
+  "sample_id": 1578,
+  "question": "How to perform a side bend stretch while standing to treat hiatal hernias?",
+  "video_id": "2Wgylrijzlg",
+  "segment_start": "06:42",
+  "segment_end": "07:32",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Standing, raise one arm overhead and side-bend away from it, sliding the other hand down your leg and pushing out the hip, holding 10\u201330 seconds.",
+      "step_caption_start": "06:42",
+      "step_caption_end": "07:17"
+    },
+    {
+      "step_caption": "Switch sides and repeat the standing side bend, raising the other arm up and over while sliding the opposite hand down, holding 15\u201330 seconds, three to five times.",
+      "step_caption_start": "07:17",
+      "step_caption_end": "07:32"
+    }
+  ],
+  "video_length": 539
+}

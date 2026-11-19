@@ -1,0 +1,30 @@
+{
+  "sample_id": 5044,
+  "video_id": "TrmfrFqzQbA",
+  "question": "how to apply a wrap around the foot for pain relief?",
+  "segment_start": "02:29",
+  "segment_end": "04:35",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the bandage around the foot while maintaining a neutral position",
+      "step_caption_start": "02:29",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Apply a figure-eight wrap around the ankle and foot",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:53"
+    },
+    {
+      "step_caption": "Repeat the figure-eight wrap to fully cover the area",
+      "step_caption_start": "03:53",
+      "step_caption_end": "04:27"
+    },
+    {
+      "step_caption": "Secure the end of the bandage with clips",
+      "step_caption_start": "04:27",
+      "step_caption_end": "04:35"
+    }
+  ],
+  "video_length": 320
+}

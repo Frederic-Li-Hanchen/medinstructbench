@@ -1,0 +1,40 @@
+{
+  "sample_id": 24151,
+  "video_id": "t9chmk8iFno",
+  "question": "how to prepare a sterile urinary catheterization kit",
+  "segment_start": "05:31",
+  "segment_end": "07:38",
+  "steps_list": [
+    {
+      "step_caption": "Open the sterile kit.",
+      "step_caption_start": "05:31",
+      "step_caption_end": "05:36"
+    },
+    {
+      "step_caption": "Put on the first sterile glove.",
+      "step_caption_start": "05:36",
+      "step_caption_end": "05:49"
+    },
+    {
+      "step_caption": "Put on the second sterile glove.",
+      "step_caption_start": "05:49",
+      "step_caption_end": "06:24"
+    },
+    {
+      "step_caption": "Pour iodine over the cotton balls.",
+      "step_caption_start": "06:24",
+      "step_caption_end": "06:52"
+    },
+    {
+      "step_caption": "Squeeze lubricating jelly into the tray.",
+      "step_caption_start": "06:52",
+      "step_caption_end": "07:05"
+    },
+    {
+      "step_caption": "Connect the sterile water syringe to the catheter.",
+      "step_caption_start": "07:05",
+      "step_caption_end": "07:38"
+    }
+  ],
+  "video_length": 462
+}

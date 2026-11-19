@@ -1,0 +1,42 @@
+{
+  "sample_id": 1182,
+  "question": "How to perform the glute bridge exercise for osteoporosis?",
+  "video_id": "Hy_TdbU6ALA",
+  "segment_start": "09:20",
+  "segment_end": "10:10",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie down on your back on the mat.",
+      "step_caption_start": "09:20",
+      "step_caption_end": "09:33"
+    },
+    {
+      "step_caption": "Place your hands flat on the floor next to your body.",
+      "step_caption_start": "09:33",
+      "step_caption_end": "09:35"
+    },
+    {
+      "step_caption": "Position your feet shoulder-width apart.",
+      "step_caption_start": "09:35",
+      "step_caption_end": "09:37"
+    },
+    {
+      "step_caption": "Drive your hips up, squeeze the glutes at the top, then lower slowly with control, and repeat.",
+      "step_caption_start": "09:37",
+      "step_caption_end": "09:55"
+    },
+    {
+      "step_caption": "Place your feet farther from your body and bridge to target the hamstrings more.",
+      "step_caption_start": "09:55",
+      "step_caption_end": "10:03"
+    },
+    {
+      "step_caption": "Bring your feet closer to your body and bridge to target the glutes more.",
+      "step_caption_start": "10:03",
+      "step_caption_end": "10:10"
+    }
+  ],
+  "video_length": 667
+}

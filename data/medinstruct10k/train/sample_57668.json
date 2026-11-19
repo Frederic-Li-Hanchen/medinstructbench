@@ -1,0 +1,30 @@
+{
+  "sample_id": 57668,
+  "video_id": "GYFQZ2C-l1I",
+  "question": "how to make a rice sock heating pad?",
+  "segment_start": "02:55",
+  "segment_end": "05:49",
+  "steps_list": [
+    {
+      "step_caption": "Fold the top part of the sock.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "04:20"
+    },
+    {
+      "step_caption": "Put a funnel into the sock.",
+      "step_caption_start": "04:20",
+      "step_caption_end": "04:42"
+    },
+    {
+      "step_caption": "Add rice into the funnel.",
+      "step_caption_start": "04:42",
+      "step_caption_end": "05:39"
+    },
+    {
+      "step_caption": "Knot the top part of the sock.",
+      "step_caption_start": "05:39",
+      "step_caption_end": "05:49"
+    }
+  ],
+  "video_length": 458
+}

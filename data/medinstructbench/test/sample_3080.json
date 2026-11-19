@@ -1,0 +1,27 @@
+{
+  "sample_id": 3080,
+  "question": "How to stretch your shoulders while seated to treat shoulder bursitis?",
+  "video_id": "m9ml29HVKH4",
+  "segment_start": "04:46",
+  "segment_end": "05:04",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Sit down in a chair.",
+      "step_caption_start": "04:46",
+      "step_caption_end": "04:54"
+    },
+    {
+      "step_caption": "Place your hands behind your head with elbows pointing out to the sides.",
+      "step_caption_start": "04:54",
+      "step_caption_end": "04:56"
+    },
+    {
+      "step_caption": "Lean back in the chair and pull your elbows back to stretch the front of the shoulders.",
+      "step_caption_start": "04:56",
+      "step_caption_end": "05:04"
+    }
+  ],
+  "video_length": 731
+}

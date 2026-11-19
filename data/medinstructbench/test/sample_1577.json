@@ -1,0 +1,27 @@
+{
+  "sample_id": 1577,
+  "question": "How to perform a thoracic side bend stretch while seated to treat hiatal hernias?",
+  "video_id": "2Wgylrijzlg",
+  "segment_start": "05:44",
+  "segment_end": "06:40",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit upright in a chair and clasp your hands behind your head or neck.",
+      "step_caption_start": "05:44",
+      "step_caption_end": "06:05"
+    },
+    {
+      "step_caption": "Side-bend your upper back to one side by raising one elbow toward the ceiling and looking up, holding for 10 to 15 seconds.",
+      "step_caption_start": "06:05",
+      "step_caption_end": "06:27"
+    },
+    {
+      "step_caption": "Side-bend to the other side by raising the opposite elbow, alternating sides three to five times each.",
+      "step_caption_start": "06:27",
+      "step_caption_end": "06:40"
+    }
+  ],
+  "video_length": 539
+}

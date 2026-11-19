@@ -1,0 +1,55 @@
+{
+  "sample_id": 20060,
+  "video_id": "AOx5RQK7CBg",
+  "question": "how to treat a ridged cheek with a syringe?",
+  "segment_start": "00:45",
+  "segment_end": "02:57",
+  "steps_list": [
+    {
+      "step_caption": "Examine the visible ridge on the cheek to formulate a treatment strategy.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Clean the skin surface using an alcohol wipe.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Administer the first injection of the filler.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Massage the injected area to flatten the bolus.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Administer a second injection using multiple passes.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Massage the area again to ensure smoothness.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Wipe the cheek and assess the smoothness of the treated area.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Perform a final minor injection to perfect the contour.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Apply pressure with a gauze pad to prevent bruising.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:57"
+    }
+  ],
+  "video_length": 180
+}

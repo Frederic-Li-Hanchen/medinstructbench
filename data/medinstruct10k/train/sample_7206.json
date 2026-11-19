@@ -1,0 +1,25 @@
+{
+  "sample_id": 7206,
+  "video_id": "bzkZyzbqaKA",
+  "question": "how to assemble and use a nebulizer",
+  "segment_start": "03:11",
+  "segment_end": "04:04",
+  "steps_list": [
+    {
+      "step_caption": "Attach the mouthpiece to the nebulizer cup.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:38"
+    },
+    {
+      "step_caption": "Connect the tubing to the compressor and the nebulizer cup.",
+      "step_caption_start": "03:38",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Place the mouthpiece in your mouth and breathe normally.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "04:04"
+    }
+  ],
+  "video_length": 280
+}

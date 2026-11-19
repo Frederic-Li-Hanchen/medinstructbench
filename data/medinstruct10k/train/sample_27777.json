@@ -1,0 +1,45 @@
+{
+  "sample_id": 27777,
+  "video_id": "d63RJ2m_vVo",
+  "question": "how to perform cpr on an unconscious person?",
+  "segment_start": "00:45",
+  "segment_end": "02:09",
+  "steps_list": [
+    {
+      "step_caption": "Check for normal breathing by looking, listening, and feeling for up to 10 seconds.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Shout for help, ask someone to call emergency services, and send for a defibrillator.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Kneel at the side of the casualty, level with their chest.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Place the heel of one hand in the center of the chest.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Place your other hand on top, interlock your fingers, and raise your fingers away from the ribs.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Lean over the casualty with straight arms and press down on the breastbone to a depth of 5-6cm.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Release the pressure from your hands, maintaining contact with the chest, and allow it to rise fully.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:09"
+    }
+  ],
+  "video_length": 332
+}

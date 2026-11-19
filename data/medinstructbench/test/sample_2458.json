@@ -1,0 +1,27 @@
+{
+  "sample_id": 2458,
+  "question": "How to perform weight shifts to rehabilitate an ankle sprain?",
+  "video_id": "Ehan_VI7p4c",
+  "segment_start": "07:29",
+  "segment_end": "08:13",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the injured foot down on the floor.",
+      "step_caption_start": "07:29",
+      "step_caption_end": "07:51"
+    },
+    {
+      "step_caption": "Shift your weight onto the injured left side, hold it there, then shift back onto the right.",
+      "step_caption_start": "07:51",
+      "step_caption_end": "08:05"
+    },
+    {
+      "step_caption": "Lift the uninjured leg to bear full weight on the injured side.",
+      "step_caption_start": "08:05",
+      "step_caption_end": "08:13"
+    }
+  ],
+  "video_length": 723
+}

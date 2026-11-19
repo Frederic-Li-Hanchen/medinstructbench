@@ -1,0 +1,25 @@
+{
+  "sample_id": 56738,
+  "video_id": "Vvy0NCLtynM",
+  "question": "how to check for a carotid pulse during adult BLS?",
+  "segment_start": "00:17",
+  "segment_end": "00:39",
+  "steps_list": [
+    {
+      "step_caption": "Review the CPR steps in the adult BLS process.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Check for the carotid pulse on the side of the neck for no more than 10 seconds.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Begin CPR with 30 chest compressions and two breaths if you are unsure you feel a pulse.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:39"
+    }
+  ],
+  "video_length": 140
+}

@@ -1,0 +1,52 @@
+{
+  "sample_id": 103,
+  "question": "How to do modified clamshell exercise to fix morning lower back pain?",
+  "video_id": "fzPFpPdbIJ0",
+  "segment_start": "02:55",
+  "segment_end": "04:40",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your side with the side you are targeting facing up toward the ceiling.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:09"
+    },
+    {
+      "step_caption": "Stabilize your upper body weight on your bottom arm.",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Place your top hand on your hip for stability.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Keep your feet together and raise the top knee toward the ceiling, rotating it back as far as is comfortable and holding for about 15 seconds.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Slowly lower the knee, rest, and repeat three to five times, driving the knee back further each time.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "04:01"
+    },
+    {
+      "step_caption": "Return to the original clamshell position with the top knee raised.",
+      "step_caption_start": "04:01",
+      "step_caption_end": "04:05"
+    },
+    {
+      "step_caption": "Lift the top foot, driving the heel up toward the ceiling, and hold for about five seconds.",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:20"
+    },
+    {
+      "step_caption": "Slowly lower the heel back to the other heel, and repeat for about five repetitions.",
+      "step_caption_start": "04:20",
+      "step_caption_end": "04:40"
+    }
+  ],
+  "video_length": 675
+}

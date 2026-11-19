@@ -1,0 +1,27 @@
+{
+  "sample_id": 1783,
+  "question": "How to get rid of neck pain by performing chin tucks?",
+  "video_id": "S8W0J8zbg00",
+  "segment_start": "00:46",
+  "segment_end": "01:50",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit upright in a chair with good posture and hold up two fingers.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Push your chin straight back with two fingers into a chin tuck, hold 10\u201315 seconds, relax, and repeat 3\u20135 times.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Keep the chin tucked back and tilt your head to look up toward the ceiling, hold 10\u201315 seconds, relax, and repeat 3\u20135 times.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:50"
+    }
+  ],
+  "video_length": 268
+}

@@ -1,0 +1,45 @@
+{
+  "sample_id": 68552,
+  "video_id": "wGoHiesVm5o",
+  "question": "how to open a sterile foley catheter kit and don sterile gloves",
+  "segment_start": "03:38",
+  "segment_end": "05:39",
+  "steps_list": [
+    {
+      "step_caption": "Open the top flap of the sterile foley kit away from you",
+      "step_caption_start": "03:38",
+      "step_caption_end": "03:53"
+    },
+    {
+      "step_caption": "Open the side flaps of the sterile foley kit",
+      "step_caption_start": "03:53",
+      "step_caption_end": "04:03"
+    },
+    {
+      "step_caption": "Open the bottom flap of the sterile foley kit towards you and flatten the wrapper",
+      "step_caption_start": "04:03",
+      "step_caption_end": "04:31"
+    },
+    {
+      "step_caption": "Remove the sterile gloves package and unfold its outer wrapper",
+      "step_caption_start": "04:31",
+      "step_caption_end": "04:53"
+    },
+    {
+      "step_caption": "Don the first sterile glove",
+      "step_caption_start": "04:53",
+      "step_caption_end": "05:04"
+    },
+    {
+      "step_caption": "Don the second sterile glove",
+      "step_caption_start": "05:04",
+      "step_caption_end": "05:20"
+    },
+    {
+      "step_caption": "Flatten the sterile kit wrapper further using your sterile gloved hands",
+      "step_caption_start": "05:20",
+      "step_caption_end": "05:39"
+    }
+  ],
+  "video_length": 905
+}

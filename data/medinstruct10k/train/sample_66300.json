@@ -1,0 +1,35 @@
+{
+  "sample_id": 66300,
+  "video_id": "-Z-If3xMvxY",
+  "question": "how to hide a cold sore?",
+  "segment_start": "00:31",
+  "segment_end": "02:35",
+  "steps_list": [
+    {
+      "step_caption": "Wash and dry the cold sore area.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Apply the bandage to the cold sore.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Apply foundation over the bandage.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Apply loose powder over the foundation.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Apply lip gloss over the bandage.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:35"
+    }
+  ],
+  "video_length": 179
+}

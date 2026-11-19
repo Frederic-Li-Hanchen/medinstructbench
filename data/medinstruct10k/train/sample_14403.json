@@ -1,0 +1,25 @@
+{
+  "sample_id": 14403,
+  "video_id": "v4xNlmYZ-lE",
+  "question": "how to perform mask to mouth breathing on an infant?",
+  "segment_start": "00:02",
+  "segment_end": "00:27",
+  "steps_list": [
+    {
+      "step_caption": "Position yourself at the victim's side.",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:09"
+    },
+    {
+      "step_caption": "Place the mask on the victim's face.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Seal the mask on the face.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:27"
+    }
+  ],
+  "video_length": 61
+}

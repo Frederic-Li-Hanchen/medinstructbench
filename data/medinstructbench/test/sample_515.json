@@ -1,0 +1,42 @@
+{
+  "sample_id": 515,
+  "question": "How to perform straight leg raises to treat quadriceps tendonitis or tear?",
+  "video_id": "8n7aepxLpW8",
+  "segment_start": "00:35",
+  "segment_end": "03:29",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back with the non-exercising knee bent and the foot flat for stability.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Perform slow, controlled straight leg raises to about 45 degrees, keeping the knee straight.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Turn onto your side with the bottom leg bent to prepare for hip abduction.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Slowly raise the straight top leg with the toes pointing forward, without rolling back.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Turn onto the other side and bend the top leg over in front with the foot flat for hip adduction.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Slowly raise the straight bottom leg with the toes pointing forward to work the inner thigh.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:29"
+    }
+  ],
+  "video_length": 555
+}

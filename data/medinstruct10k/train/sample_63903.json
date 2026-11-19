@@ -1,0 +1,25 @@
+{
+  "sample_id": 63903,
+  "video_id": "Nk5azpof60Q",
+  "question": "how to provide oral hygiene for a patient?",
+  "segment_start": "18:05",
+  "segment_end": "18:36",
+  "steps_list": [
+    {
+      "step_caption": "Place a towel across the patient's chest.",
+      "step_caption_start": "18:05",
+      "step_caption_end": "18:14"
+    },
+    {
+      "step_caption": "Have the patient rinse their mouth before brushing.",
+      "step_caption_start": "18:14",
+      "step_caption_end": "18:25"
+    },
+    {
+      "step_caption": "Wet the toothbrush by pouring water over it into the emesis basin.",
+      "step_caption_start": "18:25",
+      "step_caption_end": "18:36"
+    }
+  ],
+  "video_length": 1516
+}

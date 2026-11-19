@@ -1,0 +1,30 @@
+{
+  "sample_id": 16140,
+  "video_id": "yzFa-A5oZ6g",
+  "question": "how to measure the range of motion of the finger?",
+  "segment_start": "00:41",
+  "segment_end": "01:08",
+  "steps_list": [
+    {
+      "step_caption": "Align the stationary arm with the dorsal midline of the metacarpal.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Align the movable arm with the midline of the proximal phalange.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Ask the patient to bend their finger.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Read the measurement on the goniometer.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:08"
+    }
+  ],
+  "video_length": 318
+}

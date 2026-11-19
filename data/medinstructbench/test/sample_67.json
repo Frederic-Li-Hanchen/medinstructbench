@@ -1,0 +1,27 @@
+{
+  "sample_id": 67,
+  "question": "How to perform a pumping exercise to reduce hand swelling?",
+  "video_id": "N7xgClqYevU",
+  "segment_start": "00:12",
+  "segment_end": "01:40",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Elevate the hand above the elbow, with the elbow at about shoulder level.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "With the hand elevated, spread the fingers wide and pump them into a fist, repeating about 10 times.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Spread all five fingers wide and then squeeze them together in a starfish pumping motion, repeating 10 times.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:40"
+    }
+  ],
+  "video_length": 259
+}

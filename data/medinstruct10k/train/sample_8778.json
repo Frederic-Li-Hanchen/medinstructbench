@@ -1,0 +1,25 @@
+{
+  "sample_id": 8778,
+  "video_id": "WOKnMeOH33o",
+  "question": "how to remove a contact lens using a Q-tip",
+  "segment_start": "00:00",
+  "segment_end": "00:44",
+  "steps_list": [
+    {
+      "step_caption": "Bend a clean q-tip in half",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:20"
+    },
+    {
+      "step_caption": "Place the q-tip at the side of the lens and grip to remove",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Repeat on the other eye",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:44"
+    }
+  ],
+  "video_length": 59
+}

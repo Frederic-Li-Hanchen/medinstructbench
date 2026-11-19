@@ -1,0 +1,25 @@
+{
+  "sample_id": 59667,
+  "video_id": "pvU5uluAhkE",
+  "question": "how to measure vital signs including radial pulse and tympanic temperature?",
+  "segment_start": "00:58",
+  "segment_end": "01:37",
+  "steps_list": [
+    {
+      "step_caption": "Measure the pulse rate and respirations, then record the results.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Place a plastic cover on the tympanic thermometer.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Insert the thermometer into the ear canal to measure the temperature.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:37"
+    }
+  ],
+  "video_length": 201
+}

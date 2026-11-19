@@ -1,0 +1,32 @@
+{
+  "sample_id": 1962,
+  "question": "How to perform prone T's to fix rounded shoulders?",
+  "video_id": "_HK_Kf-4wxU",
+  "segment_start": "06:49",
+  "segment_end": "08:10",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie face down on a bench (or the floor) to begin the prone T exercise.",
+      "step_caption_start": "06:49",
+      "step_caption_end": "07:06"
+    },
+    {
+      "step_caption": "Let your arms hang down at your sides.",
+      "step_caption_start": "07:06",
+      "step_caption_end": "07:13"
+    },
+    {
+      "step_caption": "Externally rotate your arms so your thumbs point outward.",
+      "step_caption_start": "07:13",
+      "step_caption_end": "07:16"
+    },
+    {
+      "step_caption": "Raise your arms out into a T position while squeezing your shoulder blades together, then lower them, and repeat.",
+      "step_caption_start": "07:16",
+      "step_caption_end": "08:10"
+    }
+  ],
+  "video_length": 630
+}

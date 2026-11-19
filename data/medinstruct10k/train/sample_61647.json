@@ -1,0 +1,30 @@
+{
+  "sample_id": 61647,
+  "video_id": "SjrIit0fYgo",
+  "question": "how to prepare the injection site for subcutaneous injections?",
+  "segment_start": "03:06",
+  "segment_end": "03:55",
+  "steps_list": [
+    {
+      "step_caption": "Put the cap back on the needle.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Choose a suitable subcutaneous injection site on the arms, legs, or abdomen.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Inspect the skin for any bruising, burns, swelling, hardness, or irritation.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:43"
+    },
+    {
+      "step_caption": "Clean the injection site with an alcohol swab and let it dry thoroughly.",
+      "step_caption_start": "03:43",
+      "step_caption_end": "03:55"
+    }
+  ],
+  "video_length": 293
+}

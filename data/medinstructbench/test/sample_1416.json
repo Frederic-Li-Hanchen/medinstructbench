@@ -1,0 +1,32 @@
+{
+  "sample_id": 1416,
+  "question": "How to prevent a hand vein from rolling?",
+  "video_id": "NkKNLBMq-C8",
+  "segment_start": "05:56",
+  "segment_end": "07:24",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Assess the hand vein for rolling by moving it side to side with your finger.",
+      "step_caption_start": "05:56",
+      "step_caption_end": "06:43"
+    },
+    {
+      "step_caption": "Have the patient make a tight fist to hold the hand vein taut so it does not roll.",
+      "step_caption_start": "06:43",
+      "step_caption_end": "06:59"
+    },
+    {
+      "step_caption": "For a rolling forearm vein, apply traction with your hand to keep the skin taut before inserting the needle.",
+      "step_caption_start": "06:59",
+      "step_caption_end": "07:19"
+    },
+    {
+      "step_caption": "Release the tourniquet once the IV is started.",
+      "step_caption_start": "07:19",
+      "step_caption_end": "07:24"
+    }
+  ],
+  "video_length": 482
+}

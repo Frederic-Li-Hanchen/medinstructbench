@@ -1,0 +1,40 @@
+{
+  "sample_id": 62396,
+  "video_id": "upEgTfrtYGg",
+  "question": "how to use a rats tourniquet?",
+  "segment_start": "00:19",
+  "segment_end": "01:50",
+  "steps_list": [
+    {
+      "step_caption": "Identify the parts of the RATS tourniquet.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Run the running end through the loop.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Pull the tourniquet tight.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Wrap the tourniquet circumferentially around the limb.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Cleat off the end.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Verify that the blood flow has stopped.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:50"
+    }
+  ],
+  "video_length": 115
+}

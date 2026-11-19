@@ -1,0 +1,22 @@
+{
+  "sample_id": 2699,
+  "question": "How to perform the W stretch in bed to fix poor posture?",
+  "video_id": "EnAyXA3_Mo4",
+  "segment_start": "04:42",
+  "segment_end": "05:14",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Perform the W stretch lying on your back, pressing the shoulders down into the mattress with the hands and chin drawn back, breathing deeply with each repetition for 5 to 10 reps.",
+      "step_caption_start": "04:42",
+      "step_caption_end": "05:11"
+    },
+    {
+      "step_caption": "Get out of bed.",
+      "step_caption_start": "05:11",
+      "step_caption_end": "05:14"
+    }
+  ],
+  "video_length": 600
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 14563,
+  "video_id": "kTAtUqrgjoQ",
+  "question": "how to collect a urine specimen using a Norchem chain of custody form?",
+  "segment_start": "01:30",
+  "segment_end": "02:36",
+  "steps_list": [
+    {
+      "step_caption": "Select the proper chain of custody form and verify its correctness.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Fill in the required information on the form using the ID.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Have the donor remove any excess clothing.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Wash and dry hands without soap.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Open the collection kit and remove the specimen cup.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:36"
+    }
+  ],
+  "video_length": 538
+}

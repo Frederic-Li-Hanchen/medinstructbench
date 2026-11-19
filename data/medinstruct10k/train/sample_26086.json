@@ -1,0 +1,35 @@
+{
+  "sample_id": 26086,
+  "video_id": "jAfTVPtXXgA",
+  "question": "how to adjust a smartcrutch",
+  "segment_start": "00:22",
+  "segment_end": "03:25",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the angle of the crutch.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Adjust the height of the crutch.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Adjust the forearm length of the crutch.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Repeat the same settings on the other crutch.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:49"
+    },
+    {
+      "step_caption": "Take the crutches for a test drive.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "03:25"
+    }
+  ],
+  "video_length": 215
+}

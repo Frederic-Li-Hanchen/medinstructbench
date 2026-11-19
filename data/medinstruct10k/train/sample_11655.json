@@ -1,0 +1,30 @@
+{
+  "sample_id": 11655,
+  "video_id": "Q4dzTWLtje4",
+  "question": "how to attach a hearing protector to the ear?",
+  "segment_start": "01:43",
+  "segment_end": "02:57",
+  "steps_list": [
+    {
+      "step_caption": "Wiggle the pinna to set the hearing protector properly.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Place the hearing protector inside the ear canal and rotate it clockwise.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Hold the pinna and wiggle the hearing protector to ensure a proper seal.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Apply cream to the hearing protector before insertion.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:57"
+    }
+  ],
+  "video_length": 181
+}

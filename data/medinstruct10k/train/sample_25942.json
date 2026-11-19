@@ -1,0 +1,35 @@
+{
+  "sample_id": 25942,
+  "video_id": "_sGstORa99c",
+  "question": "how to change the tip on crutches?",
+  "segment_start": "00:09",
+  "segment_end": "03:08",
+  "steps_list": [
+    {
+      "step_caption": "Remove the crutch skin and place the crutch in the sink",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Run water down into the old tip",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Remove the old crutch tip",
+      "step_caption_start": "01:36",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Place the new tip onto the crutch",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Replace the crutch skin",
+      "step_caption_start": "02:20",
+      "step_caption_end": "03:08"
+    }
+  ],
+  "video_length": 190
+}

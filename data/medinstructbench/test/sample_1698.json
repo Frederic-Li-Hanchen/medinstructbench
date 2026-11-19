@@ -1,0 +1,127 @@
+{
+  "sample_id": 1698,
+  "question": "How to manage spinal injury in water?",
+  "video_id": "wZbmTHJiUgQ",
+  "segment_start": "00:11",
+  "segment_end": "04:47",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Approach the casualty while minimising water movement around them.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Apply a vice grip to immobilise the casualty's head.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Roll the casualty face up while maintaining the vice grip.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:21"
+    },
+    {
+      "step_caption": "Check the casualty for breathing.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Bring the casualty towards the pool edge.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Have the deck lifeguard take over with a trapezius grip, securing the head between the forearms.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Support the casualty's hips.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Bring the spinal board to the casualty.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Knife the spinal board under the casualty.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Place a buoyant aid under the spinal board to assist if needed.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Fasten the chest straps below the armpits, high over the thoracic cage.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Fasten the hip strap over the pelvic crest and wrists.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Fasten the thigh strap over the lower half of the thigh.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Fasten the calf strap around the lower half of the calf.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Recheck the tightness of each strap, working back up towards the head.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Apply a vice grip to allow release from the trapezius grip.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:26"
+    },
+    {
+      "step_caption": "Place the speed blocks in the tracks on the board.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Slide the head blocks evenly against the casualty's head and lock them in place.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Have the lifeguard hold the board.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Have one lifeguard exit the water.",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:09"
+    },
+    {
+      "step_caption": "Move the remaining in-water lifeguard to the casualty's feet.",
+      "step_caption_start": "04:09",
+      "step_caption_end": "04:21"
+    },
+    {
+      "step_caption": "Lift the casualty's head end onto the pool deck.",
+      "step_caption_start": "04:21",
+      "step_caption_end": "04:28"
+    },
+    {
+      "step_caption": "Slide the rest of the casualty onto the pool deck with minimal disturbance.",
+      "step_caption_start": "04:28",
+      "step_caption_end": "04:47"
+    }
+  ],
+  "video_length": 298
+}

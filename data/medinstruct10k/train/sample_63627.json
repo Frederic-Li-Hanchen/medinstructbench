@@ -1,0 +1,30 @@
+{
+  "sample_id": 63627,
+  "video_id": "SbryjOfILs4",
+  "question": "how to identify foreign bodies in the eye?",
+  "segment_start": "00:12",
+  "segment_end": "03:28",
+  "steps_list": [
+    {
+      "step_caption": "Look down to inspect the sensitive area of the cornea.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Flip the eyelid to check for foreign bodies.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Use a flashlight to check the cornea from the side view.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Shine the flashlight to inspect for a scratch or ulcer.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "03:28"
+    }
+  ],
+  "video_length": 212
+}

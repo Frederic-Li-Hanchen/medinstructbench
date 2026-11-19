@@ -1,0 +1,30 @@
+{
+  "sample_id": 59181,
+  "video_id": "HE4m2gzH8J8",
+  "question": "how to clean the hearing aid?",
+  "segment_start": "00:27",
+  "segment_end": "01:49",
+  "steps_list": [
+    {
+      "step_caption": "Wipe down the hearing aids with a non-alcoholic wipe or Kleenex.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Brush the faceplate of the hearing aid with the cleaning brush tool.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Insert the vent cleaning tool into the hole on the top part of the faceplate to clean out the vent.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Use the wire loop cleaning tool to get wax out.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:49"
+    }
+  ],
+  "video_length": 206
+}

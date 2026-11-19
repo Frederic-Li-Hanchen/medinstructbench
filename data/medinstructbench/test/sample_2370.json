@@ -1,0 +1,52 @@
+{
+  "sample_id": 2370,
+  "question": "How to perform a kneeling exercise to treat pinched femoral nerve or meralgie paresthetica?",
+  "video_id": "WHnHHh7Rgoc",
+  "segment_start": "10:16",
+  "segment_end": "11:45",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place a pillow on the floor beside the table to kneel on.",
+      "step_caption_start": "10:16",
+      "step_caption_end": "10:25"
+    },
+    {
+      "step_caption": "Kneel on the pillow in a half-kneeling position with one knee down and the other foot forward.",
+      "step_caption_start": "10:25",
+      "step_caption_end": "10:33"
+    },
+    {
+      "step_caption": "Shift the body forward with upright posture to stretch the hip flexor of the kneeling leg.",
+      "step_caption_start": "10:33",
+      "step_caption_end": "10:40"
+    },
+    {
+      "step_caption": "Place a hand on the back of the hip and push the pelvis forward to deepen the stretch.",
+      "step_caption_start": "10:40",
+      "step_caption_end": "11:06"
+    },
+    {
+      "step_caption": "Hold a pole with one hand for balance.",
+      "step_caption_start": "11:06",
+      "step_caption_end": "11:15"
+    },
+    {
+      "step_caption": "Shift forward into the hip flexor stretch.",
+      "step_caption_start": "11:15",
+      "step_caption_end": "11:17"
+    },
+    {
+      "step_caption": "Raise the free arm overhead and lean the trunk sideways away from the stretched hip.",
+      "step_caption_start": "11:17",
+      "step_caption_end": "11:40"
+    },
+    {
+      "step_caption": "Repeat the stretch on the other side and compare right versus left.",
+      "step_caption_start": "11:40",
+      "step_caption_end": "11:45"
+    }
+  ],
+  "video_length": 750
+}

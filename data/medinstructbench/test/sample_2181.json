@@ -1,0 +1,52 @@
+{
+  "sample_id": 2181,
+  "question": "How to use the pump of compression controller ?",
+  "video_id": "SLeY_5F_7I0",
+  "segment_start": "04:35",
+  "segment_end": "05:15",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Apply the compression sleeves to the patient's legs.",
+      "step_caption_start": "04:35",
+      "step_caption_end": "04:38"
+    },
+    {
+      "step_caption": "Connect the tubing to the sleeve on the first leg.",
+      "step_caption_start": "04:38",
+      "step_caption_end": "04:40"
+    },
+    {
+      "step_caption": "Connect the tubing to the pump.",
+      "step_caption_start": "04:40",
+      "step_caption_end": "04:42"
+    },
+    {
+      "step_caption": "Connect the tubing to the sleeve on the other leg.",
+      "step_caption_start": "04:42",
+      "step_caption_end": "04:45"
+    },
+    {
+      "step_caption": "Press the power button to start the pump for garment detection.",
+      "step_caption_start": "04:45",
+      "step_caption_end": "04:55"
+    },
+    {
+      "step_caption": "For foot cuffs, apply and connect them the same way as the leg sleeves, then start the pump to detect the cuffs.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "05:08"
+    },
+    {
+      "step_caption": "Press button A to confirm the foot cuff on side A.",
+      "step_caption_start": "05:08",
+      "step_caption_end": "05:12"
+    },
+    {
+      "step_caption": "Press button B to confirm the foot cuff on side B.",
+      "step_caption_start": "05:12",
+      "step_caption_end": "05:15"
+    }
+  ],
+  "video_length": 456
+}

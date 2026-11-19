@@ -1,0 +1,20 @@
+{
+  "sample_id": 58984,
+  "video_id": "J4VKg0aZTgA",
+  "question": "how to clean a wound?",
+  "segment_start": "00:11",
+  "segment_end": "00:36",
+  "steps_list": [
+    {
+      "step_caption": "Wash the wound with soap, warm water, and a towel.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Apply pressure to the wound to stop any bleeding.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:36"
+    }
+  ],
+  "video_length": 84
+}

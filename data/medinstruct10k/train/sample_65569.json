@@ -1,0 +1,40 @@
+{
+  "sample_id": 65569,
+  "video_id": "1ppBZq2K4CI",
+  "question": "how to measure metacarpophalangeal (MCP) joint flexion and extension with a goniometer?",
+  "segment_start": "00:13",
+  "segment_end": "01:56",
+  "steps_list": [
+    {
+      "step_caption": "Stabilize the metacarpal.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Find the appropriate surface for the measurement: dorsum for flexion and palmar volar for extension.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Flex the joint to evaluate end feel.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Place the goniometer parallel to the metacarpal with the fulcrum lined up at the joint.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Read the goniometer for the flexion measurement.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Turn the hand over and follow the same procedure for extension.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:56"
+    }
+  ],
+  "video_length": 136
+}

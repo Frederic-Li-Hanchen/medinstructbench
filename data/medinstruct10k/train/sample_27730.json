@@ -1,0 +1,40 @@
+{
+  "sample_id": 27730,
+  "video_id": "bOBNsMCgK04",
+  "question": "how to perform cpr on an unconscious person?",
+  "segment_start": "00:06",
+  "segment_end": "01:44",
+  "steps_list": [
+    {
+      "step_caption": "Check for danger",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:12"
+    },
+    {
+      "step_caption": "Kneel beside the patient, check for a response, and shout for help",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Open the patient's airway and listen for breathing",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Pinch the patient's nose and give two breaths",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Continue CPR until a defibrillator arrives",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 192
+}

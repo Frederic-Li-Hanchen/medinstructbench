@@ -1,0 +1,40 @@
+{
+  "sample_id": 46643,
+  "video_id": "1tYIpX7say0",
+  "question": "how to collect a stool specimen for laboratory testing?",
+  "segment_start": "20:24",
+  "segment_end": "22:02",
+  "steps_list": [
+    {
+      "step_caption": "Put on gloves, give the patient a bed pan, and offer a plastic bag for the tissue.",
+      "step_caption_start": "20:24",
+      "step_caption_end": "20:44"
+    },
+    {
+      "step_caption": "Take the specimen from one part of the stool and place it in the container, get another specimen from a different part, place it in the container, and cover.",
+      "step_caption_start": "20:44",
+      "step_caption_end": "21:05"
+    },
+    {
+      "step_caption": "Observe the stool for abnormalities and tell the nurse if there is.",
+      "step_caption_start": "21:05",
+      "step_caption_end": "21:12"
+    },
+    {
+      "step_caption": "Place the label on the container and put it in the biohazard bag without touching the inside.",
+      "step_caption_start": "21:12",
+      "step_caption_end": "21:27"
+    },
+    {
+      "step_caption": "Empty the remaining stool into the toilet, flush, and complete the steps.",
+      "step_caption_start": "21:27",
+      "step_caption_end": "21:38"
+    },
+    {
+      "step_caption": "Check the stool for blood if there's bleeding in the stomach or intestines.",
+      "step_caption_start": "21:38",
+      "step_caption_end": "22:02"
+    }
+  ],
+  "video_length": 1543
+}

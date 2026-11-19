@@ -1,0 +1,25 @@
+{
+  "sample_id": 13806,
+  "video_id": "ieqANg8kuug",
+  "question": "how to perform a deadlift with correct bar position",
+  "segment_start": "03:15",
+  "segment_end": "03:34",
+  "steps_list": [
+    {
+      "step_caption": "Grasp the barbell and stand upright.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Position the barbell close to your shins.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Perform the deadlift, gliding the barbell along your legs.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:34"
+    }
+  ],
+  "video_length": 395
+}

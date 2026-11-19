@@ -1,0 +1,30 @@
+{
+  "sample_id": 53590,
+  "video_id": "qnkb3vH4NGY",
+  "question": "how to set up a sterile field?",
+  "segment_start": "00:29",
+  "segment_end": "02:27",
+  "steps_list": [
+    {
+      "step_caption": "Take out the catheter kit out of the package.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Set it between the legs and open it.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Take out a drape and place it under patient.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Take gloves and put them on.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "02:27"
+    }
+  ],
+  "video_length": 473
+}

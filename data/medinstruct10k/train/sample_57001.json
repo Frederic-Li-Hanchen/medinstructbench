@@ -1,0 +1,25 @@
+{
+  "sample_id": 57001,
+  "video_id": "VPE8cvaxtgM",
+  "question": "how to perform infant CPR with two rescuers?",
+  "segment_start": "00:02",
+  "segment_end": "01:08",
+  "steps_list": [
+    {
+      "step_caption": "Place both thumbs side by side in the center of the infant's chest while supporting their back with the fingers of both hands.",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Deliver 15 compressions by depressing the breastbone approximately one and a half inches deep with both thumbs.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Pause for the second rescuer to open the airway using a head tilt-chin lift and administer two breaths.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:08"
+    }
+  ],
+  "video_length": 80
+}

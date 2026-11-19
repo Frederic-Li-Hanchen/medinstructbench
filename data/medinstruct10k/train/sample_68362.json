@@ -1,0 +1,30 @@
+{
+  "sample_id": 68362,
+  "video_id": "U4fHZoEsmHM",
+  "question": "how to perform reverse and forward lunges with proper form?",
+  "segment_start": "00:45",
+  "segment_end": "01:42",
+  "steps_list": [
+    {
+      "step_caption": "Perform a parallel squat to establish the proper 90-degree knee flexion for lunging.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Step back into a static reverse lunge to verify the 90-degree angle in both the front and back knees.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Execute alternating reverse lunges continuously by dropping the back knee down to 90 degrees.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Engage the core and keep shoulders aligned over hips while performing alternating forward lunges.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:42"
+    }
+  ],
+  "video_length": 197
+}

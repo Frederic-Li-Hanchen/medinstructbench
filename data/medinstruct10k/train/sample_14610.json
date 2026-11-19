@@ -1,0 +1,50 @@
+{
+  "sample_id": 14610,
+  "video_id": "Nyqr7_JmBok",
+  "question": "how to collect sputum using a suction catheter?",
+  "segment_start": "01:51",
+  "segment_end": "03:12",
+  "steps_list": [
+    {
+      "step_caption": "Put on sterile gloves.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Connect the sterile suction catheter to the sputum trap.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Lubricate the end of the suction catheter with sterile water.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Gently insert the lubricated catheter tip through the patient's nasopharynx.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Apply suction for 5 to 10 seconds.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Release the suction, remove the catheter, and flush the specimen.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Detach the catheter from the sputum trap and turn off the suction.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Tightly close the specimen container and dispose of the catheter.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:12"
+    }
+  ],
+  "video_length": 257
+}

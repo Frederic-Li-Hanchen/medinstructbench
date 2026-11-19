@@ -1,0 +1,37 @@
+{
+  "sample_id": 337,
+  "question": "How once can test themselves for a meniscus tear?",
+  "video_id": "N088fFpNoUM",
+  "segment_start": "00:52",
+  "segment_end": "01:51",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit on the floor and place the knee in a slightly bent position.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Rub your thumb firmly and in a controlled manner over the knee joint line.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Feel for warmth, swelling, unusual alignment or pain compared with the other knee.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Move the knee back and forth between straight and bent.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Move the knee in a circular motion from left to right.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:51"
+    }
+  ],
+  "video_length": 588
+}

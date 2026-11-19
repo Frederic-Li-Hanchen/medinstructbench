@@ -1,0 +1,20 @@
+{
+  "sample_id": 4966,
+  "video_id": "JSC79hBbAuU",
+  "question": "how to modify an adhesive bandage to prevent it from peeling off",
+  "segment_start": "00:26",
+  "segment_end": "00:56",
+  "steps_list": [
+    {
+      "step_caption": "Compare a normal adhesive bandage with a modified bandage.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Cut a horizontal slit through the middle of the adhesive parts on both ends of the bandage.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:56"
+    }
+  ],
+  "video_length": 190
+}

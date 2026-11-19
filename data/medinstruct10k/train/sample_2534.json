@@ -1,0 +1,25 @@
+{
+  "sample_id": 2534,
+  "video_id": "oa6R-wLbaW4",
+  "question": "how to use a tourniquet?",
+  "segment_start": "02:10",
+  "segment_end": "03:14",
+  "steps_list": [
+    {
+      "step_caption": "Put the tourniquet high and tight if you are not sure where the injury starts and stops.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Place the tourniquet 2-3 inches above the wound if the injury is visible.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Apply the tourniquet on the forearm if there is an injury to the hand.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:14"
+    }
+  ],
+  "video_length": 329
+}

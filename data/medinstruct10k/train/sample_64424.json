@@ -1,0 +1,35 @@
+{
+  "sample_id": 64424,
+  "video_id": "KwCExykwVGI",
+  "question": "how to care for an ulcer after a whirlpool treatment?",
+  "segment_start": "03:55",
+  "segment_end": "05:15",
+  "steps_list": [
+    {
+      "step_caption": "Put on clean gloves.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:01"
+    },
+    {
+      "step_caption": "Clean the ulcer with normal saline or a prescribed wound cleaning agent.",
+      "step_caption_start": "04:01",
+      "step_caption_end": "04:41"
+    },
+    {
+      "step_caption": "Pat the area dry with a piece of gauze.",
+      "step_caption_start": "04:41",
+      "step_caption_end": "04:53"
+    },
+    {
+      "step_caption": "Wash the skin surrounding the ulcer and dry it thoroughly.",
+      "step_caption_start": "04:53",
+      "step_caption_end": "05:06"
+    },
+    {
+      "step_caption": "Remove and dispose of your gloves properly.",
+      "step_caption_start": "05:06",
+      "step_caption_end": "05:15"
+    }
+  ],
+  "video_length": 508
+}

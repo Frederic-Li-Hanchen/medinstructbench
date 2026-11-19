@@ -1,0 +1,30 @@
+{
+  "sample_id": 28414,
+  "video_id": "Uwt5jubIVlo",
+  "question": "how to assess if a person is in respiratory arrest?",
+  "segment_start": "00:53",
+  "segment_end": "01:44",
+  "steps_list": [
+    {
+      "step_caption": "Determine if the patient is breathing by feeling for air exchange with your ear and cheek",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Assess circulation by checking for a pulse on the carotid artery",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Determine the need for rescue breathing if a pulse is present but the patient is not breathing",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Deliver one rescue breath every five seconds and periodically re-evaluate the pulse",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 122
+}

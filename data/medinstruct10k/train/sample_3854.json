@@ -1,0 +1,25 @@
+{
+  "sample_id": 3854,
+  "video_id": "LbcesrZbAls",
+  "question": "how to get rid of a tick without risking infection?",
+  "segment_start": "00:00",
+  "segment_end": "00:56",
+  "steps_list": [
+    {
+      "step_caption": "Take a piece of tape.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Place the tape over the tick.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Fold the tape over to trap the tick.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:56"
+    }
+  ],
+  "video_length": 56
+}

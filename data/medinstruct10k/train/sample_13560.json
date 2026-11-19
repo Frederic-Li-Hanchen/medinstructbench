@@ -1,0 +1,25 @@
+{
+  "sample_id": 13560,
+  "video_id": "neMN-vkfcb8",
+  "question": "how to put in a dental retainer",
+  "segment_start": "00:31",
+  "segment_end": "00:52",
+  "steps_list": [
+    {
+      "step_caption": "Display the dental retainer to the camera.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Hold the retainer and orient it correctly in your hands.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Look in a mirror and open your mouth to prepare for insertion.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:52"
+    }
+  ],
+  "video_length": 129
+}

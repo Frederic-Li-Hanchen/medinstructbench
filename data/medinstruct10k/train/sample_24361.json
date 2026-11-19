@@ -1,0 +1,30 @@
+{
+  "sample_id": 24361,
+  "video_id": "09iSp2zMB_M",
+  "question": "how to attach the catheter to the securement device?",
+  "segment_start": "02:48",
+  "segment_end": "04:32",
+  "steps_list": [
+    {
+      "step_caption": "Add water to the Foley balloon.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Apply traction by pulling the catheter straight forward.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Secure the catheter to the securement device just below the split.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Verify the catheter has proper traction, cover the patient, and continue monitoring.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "04:32"
+    }
+  ],
+  "video_length": 463
+}

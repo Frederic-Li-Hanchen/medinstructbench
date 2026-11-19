@@ -1,0 +1,22 @@
+{
+  "sample_id": 1283,
+  "question": "How to stretch calf muscles with a wall to reduce knee, calf, and ankle pain?",
+  "video_id": "MUX7JTTIFtY",
+  "segment_start": "09:16",
+  "segment_end": "09:43",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Lean against the wall and stretch the calf of one leg, keeping the toes pointed straight ahead and holding for 5 to 15 seconds.",
+      "step_caption_start": "09:16",
+      "step_caption_end": "09:32"
+    },
+    {
+      "step_caption": "Repeat the wall calf stretch on the other leg, holding gently for about five seconds.",
+      "step_caption_start": "09:32",
+      "step_caption_end": "09:43"
+    }
+  ],
+  "video_length": 807
+}

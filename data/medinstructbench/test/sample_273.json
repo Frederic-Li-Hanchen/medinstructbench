@@ -1,0 +1,22 @@
+{
+  "sample_id": 273,
+  "question": "How can I pull the ears while doing yawn for eustachian tubes draining?",
+  "video_id": "1-SZ1r1dnho",
+  "segment_start": "08:25",
+  "segment_end": "09:18",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Pull the ears outward while yawning repeatedly to open the eustachian tubes.",
+      "step_caption_start": "08:25",
+      "step_caption_end": "09:02"
+    },
+    {
+      "step_caption": "Keep pulling the ears while moving the mouth around, saying the vowels.",
+      "step_caption_start": "09:02",
+      "step_caption_end": "09:18"
+    }
+  ],
+  "video_length": 614
+}

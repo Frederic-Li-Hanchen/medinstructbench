@@ -1,0 +1,40 @@
+{
+  "sample_id": 61644,
+  "video_id": "G_XdWxIXD0M",
+  "question": "how to properly brush your teeth with manual and electric toothbrushes",
+  "segment_start": "00:31",
+  "segment_end": "02:01",
+  "steps_list": [
+    {
+      "step_caption": "Brush the outer edges of your teeth with a manual toothbrush",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Brush the biting surfaces of the teeth",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Brush the inner edges of the teeth",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Use an electric toothbrush to brush the outer edges at a 45-degree angle",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Brush the biting surfaces with the electric toothbrush",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Brush the inner edges of the teeth and continue around the mouth",
+      "step_caption_start": "01:38",
+      "step_caption_end": "02:01"
+    }
+  ],
+  "video_length": 123
+}

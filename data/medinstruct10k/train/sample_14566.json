@@ -1,0 +1,40 @@
+{
+  "sample_id": 14566,
+  "video_id": "kTAtUqrgjoQ",
+  "question": "how to prepare a specimen bag?",
+  "segment_start": "06:40",
+  "segment_end": "07:48",
+  "steps_list": [
+    {
+      "step_caption": "Verify the information on the chain of custody form, then sign and date it.",
+      "step_caption_start": "06:40",
+      "step_caption_end": "06:51"
+    },
+    {
+      "step_caption": "Place the specimen in the smaller compartment of the bag containing the absorbent pad.",
+      "step_caption_start": "06:51",
+      "step_caption_end": "07:01"
+    },
+    {
+      "step_caption": "Tear off the perforated edges of the form and separate the original white copy.",
+      "step_caption_start": "07:01",
+      "step_caption_end": "07:10"
+    },
+    {
+      "step_caption": "Fold the white copy of the form and place it into the larger compartment of the bag.",
+      "step_caption_start": "07:10",
+      "step_caption_end": "07:23"
+    },
+    {
+      "step_caption": "Fold and seal the bag by placing the glue strip over the black hash-marked portion.",
+      "step_caption_start": "07:23",
+      "step_caption_end": "07:32"
+    },
+    {
+      "step_caption": "Ensure the bag remains flat without rolling it up or using rubber bands or tape.",
+      "step_caption_start": "07:32",
+      "step_caption_end": "07:48"
+    }
+  ],
+  "video_length": 538
+}

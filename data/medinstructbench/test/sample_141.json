@@ -1,0 +1,27 @@
+{
+  "sample_id": 141,
+  "question": "How to perform lunges to prevent knee osteoarthritis?",
+  "video_id": "P9AstEWm3vo",
+  "segment_start": "05:36",
+  "segment_end": "06:40",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Perform lunges: step one leg forward and the other back, then bend both knees while keeping the front knee in line with the foot.",
+      "step_caption_start": "05:36",
+      "step_caption_end": "06:14"
+    },
+    {
+      "step_caption": "Place a stool between your legs and bend both knees until the back of the rear knee touches the stool.",
+      "step_caption_start": "06:14",
+      "step_caption_end": "06:31"
+    },
+    {
+      "step_caption": "Repeat the stool-guided lunge with the other leg forward.",
+      "step_caption_start": "06:31",
+      "step_caption_end": "06:40"
+    }
+  ],
+  "video_length": 627
+}

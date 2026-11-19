@@ -1,0 +1,22 @@
+{
+  "sample_id": 2252,
+  "question": "How to effectively brush your teeth to minimize gum recession at home?",
+  "video_id": "x29jZh_hxzM",
+  "segment_start": "02:46",
+  "segment_end": "03:00",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Angle the toothbrush bristles toward the gumline.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Brush the upper teeth downward from the gum, wiggling the brush slightly with each downward stroke.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:00"
+    }
+  ],
+  "video_length": 293
+}

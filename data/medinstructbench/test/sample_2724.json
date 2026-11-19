@@ -1,0 +1,42 @@
+{
+  "sample_id": 2724,
+  "question": "How to use an incentive spirometer to maintain respiratory fitness?",
+  "video_id": "VHN5zPaw96w",
+  "segment_start": "00:52",
+  "segment_end": "01:17",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Exhale naturally before using the incentive spirometer.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Place the spirometer mouthpiece in your mouth.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Inhale slowly and deeply, keeping the flow indicator in the best range.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Hold your breath for five seconds.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Exhale.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Cough to clear secretions after the final breath hold.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:17"
+    }
+  ],
+  "video_length": 89
+}

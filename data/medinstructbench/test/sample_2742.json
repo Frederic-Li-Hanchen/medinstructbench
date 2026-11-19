@@ -1,0 +1,42 @@
+{
+  "sample_id": 2742,
+  "question": "How to treat patellofemoral pain by pushing the knee cap?",
+  "video_id": "9s3geiwg1AA",
+  "segment_start": "05:06",
+  "segment_end": "06:25",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Sit with the leg relaxed and locate the kneecap to prepare for patellar mobilization.",
+      "step_caption_start": "05:06",
+      "step_caption_end": "05:22"
+    },
+    {
+      "step_caption": "Push the kneecap downward.",
+      "step_caption_start": "05:22",
+      "step_caption_end": "05:27"
+    },
+    {
+      "step_caption": "Push the kneecap upward.",
+      "step_caption_start": "05:27",
+      "step_caption_end": "05:29"
+    },
+    {
+      "step_caption": "Push the kneecap sideways toward the other knee, keeping the leg relaxed.",
+      "step_caption_start": "05:29",
+      "step_caption_end": "05:37"
+    },
+    {
+      "step_caption": "Push the kneecap down again, feeling it actually move.",
+      "step_caption_start": "05:37",
+      "step_caption_end": "05:42"
+    },
+    {
+      "step_caption": "Push the kneecap up again, moving it around with the quadriceps fully relaxed.",
+      "step_caption_start": "05:42",
+      "step_caption_end": "06:25"
+    }
+  ],
+  "video_length": 714
+}

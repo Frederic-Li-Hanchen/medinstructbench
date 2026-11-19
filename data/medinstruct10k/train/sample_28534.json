@@ -1,0 +1,20 @@
+{
+  "sample_id": 28534,
+  "video_id": "r3xyL1J76BU",
+  "question": "how to check if a person has a thready pulse?",
+  "segment_start": "01:49",
+  "segment_end": "02:12",
+  "steps_list": [
+    {
+      "step_caption": "Locate the radial pulse on the lateral or thumb side of the patient's wrist.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Check alternative pulse points such as the carotid, brachial, femoral, or dorsalis pedis, and avoid pressing too hard during the assessment.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:12"
+    }
+  ],
+  "video_length": 165
+}

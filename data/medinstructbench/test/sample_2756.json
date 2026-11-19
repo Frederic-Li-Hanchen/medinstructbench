@@ -1,0 +1,42 @@
+{
+  "sample_id": 2756,
+  "question": "How to do a child's pose full back stretching to help with back tightness stiffness?",
+  "video_id": "44eYerscDWk",
+  "segment_start": "01:03",
+  "segment_end": "02:39",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Kneel on the floor with a towel or pillow under your knees for comfort.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Use an elevated flat surface such as a bed, couch or desk in front of you.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Bend your elbows to 90 degrees and rest the backs of your arms on the surface.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Reach your palms behind you and place them on top of your shoulders, gripping the upper back.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Tuck your chin towards your chest.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Sit your buttocks back towards your heels with straight posture, hold 15 to 30 seconds, and repeat up to five times.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:39"
+    }
+  ],
+  "video_length": 677
+}

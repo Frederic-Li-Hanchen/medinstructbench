@@ -1,0 +1,25 @@
+{
+  "sample_id": 67965,
+  "video_id": "avYRvVHAvfM",
+  "question": "how to give a rescue breath to a baby?",
+  "segment_start": "00:44",
+  "segment_end": "01:23",
+  "steps_list": [
+    {
+      "step_caption": "Tilt the baby's head back and gently lift the chin to open the airway.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Pick out any visible obstructions from the mouth and nose.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Make a seal around the mouth and nose and give five initial rescue breaths.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:23"
+    }
+  ],
+  "video_length": 184
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 65337,
+  "video_id": "d-kwJADWkFM",
+  "question": "how to hang the catheter bag on the side of the bed?",
+  "segment_start": "11:55",
+  "segment_end": "12:38",
+  "steps_list": [
+    {
+      "step_caption": "Remove the diamond drape from the patient.",
+      "step_caption_start": "11:55",
+      "step_caption_end": "12:05"
+    },
+    {
+      "step_caption": "Take the catheter bag to hang on the side of the bed.",
+      "step_caption_start": "12:05",
+      "step_caption_end": "12:20"
+    },
+    {
+      "step_caption": "Hang the catheter bag on the side of the bed.",
+      "step_caption_start": "12:20",
+      "step_caption_end": "12:31"
+    },
+    {
+      "step_caption": "Prepare to secure the catheter to the patient's leg.",
+      "step_caption_start": "12:31",
+      "step_caption_end": "12:38"
+    }
+  ],
+  "video_length": 868
+}

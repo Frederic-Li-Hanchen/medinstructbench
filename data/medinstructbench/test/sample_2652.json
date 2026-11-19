@@ -1,0 +1,32 @@
+{
+  "sample_id": 2652,
+  "question": "How to perform chin tucks to treat cervical herniated discs?",
+  "video_id": "IOKNxhzJ1Tg",
+  "segment_start": "00:16",
+  "segment_end": "01:45",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Tuck the chin straight in, not down, to bring the neck into a neutral position.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Place a finger in front of the chin as a target.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Draw the chin back away from the finger, hold for three to five seconds, then relax.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Perform the chin tuck without the finger, pulling the chin straight back and holding for three to five seconds.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:45"
+    }
+  ],
+  "video_length": 698
+}

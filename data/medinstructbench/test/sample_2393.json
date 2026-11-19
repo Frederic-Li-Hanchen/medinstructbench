@@ -1,0 +1,22 @@
+{
+  "sample_id": 2393,
+  "question": "How to perform hip internal rotations  to treat bowed legs?",
+  "video_id": "JnO9-wL2xRo",
+  "segment_start": "00:41",
+  "segment_end": "02:01",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your side in a clamshell position with knees bent and hips stacked perpendicular to the floor.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Keep your knees together and slowly lift the top foot up to internally rotate the hip, then lower it, repeating 5 to 10 times.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "02:01"
+    }
+  ],
+  "video_length": 515
+}

@@ -1,0 +1,107 @@
+{
+  "sample_id": 1120,
+  "question": "How to use an insulin pen?",
+  "video_id": "Pl28IILPDTU",
+  "segment_start": "00:24",
+  "segment_end": "05:08",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Take the lid off the insulin pen.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Check the colour on the pen to confirm you have the right insulin.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Check the bung in the cartridge window to see how much insulin is left.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Keep the insulin pen in use at room temperature for up to one month.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Store spare insulin in the fridge.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Wash your hands before starting.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Select a new pen needle of the appropriate length.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Peel the paper seal off the needle.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Push and twist the needle onto the pen until it is tight.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Remove the clear outer needle cap.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Carefully remove the inner needle cover.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Dial two units (four clicks) on the pen for an air shot.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "With the needle pointing up, press the end of the pen and check insulin comes out.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:20"
+    },
+    {
+      "step_caption": "Choose and rotate an injection site: back of the arm, abdomen around the navel, outer thighs or buttocks.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "04:07"
+    },
+    {
+      "step_caption": "Dial the number of insulin units to be given.",
+      "step_caption_start": "04:07",
+      "step_caption_end": "04:27"
+    },
+    {
+      "step_caption": "Insert the needle straight into the skin at a 90-degree angle without pinching.",
+      "step_caption_start": "04:27",
+      "step_caption_end": "04:44"
+    },
+    {
+      "step_caption": "Move your thumb to the end of the pen and push down fully.",
+      "step_caption_start": "04:44",
+      "step_caption_end": "04:52"
+    },
+    {
+      "step_caption": "Hold the needle in place for a count of ten.",
+      "step_caption_start": "04:52",
+      "step_caption_end": "05:04"
+    },
+    {
+      "step_caption": "Withdraw the needle from the skin.",
+      "step_caption_start": "05:04",
+      "step_caption_end": "05:08"
+    }
+  ],
+  "video_length": 372
+}

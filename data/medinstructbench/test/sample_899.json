@@ -1,0 +1,37 @@
+{
+  "sample_id": 899,
+  "question": "How to do an orthopedic stress test using the motion palpation technique?",
+  "video_id": "ABNPrL4UcuA",
+  "segment_start": "01:09",
+  "segment_end": "02:16",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Grasp the clavicle at the sternoclavicular joint to begin the stress test.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Check that the clavicle shows good motion as it is pushed down and up.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Place your finger on the sternoclavicular joint for motion palpation.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Have the patient raise their arm and feel the clavicle move down and rotate.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Adjust the clavicle down and into rotation to restore sternoclavicular joint motion.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:16"
+    }
+  ],
+  "video_length": 184
+}

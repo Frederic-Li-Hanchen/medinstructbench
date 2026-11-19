@@ -1,0 +1,25 @@
+{
+  "sample_id": 16827,
+  "video_id": "L3SIlxdLGxI",
+  "question": "how to use an electric toothbrush to brush teeth",
+  "segment_start": "05:28",
+  "segment_end": "05:56",
+  "steps_list": [
+    {
+      "step_caption": "Brush the outside of the upper teeth",
+      "step_caption_start": "05:28",
+      "step_caption_end": "05:45"
+    },
+    {
+      "step_caption": "Brush the inside of the upper teeth",
+      "step_caption_start": "05:45",
+      "step_caption_end": "05:52"
+    },
+    {
+      "step_caption": "Brush the biting surfaces",
+      "step_caption_start": "05:52",
+      "step_caption_end": "05:56"
+    }
+  ],
+  "video_length": 368
+}

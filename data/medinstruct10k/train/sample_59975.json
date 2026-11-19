@@ -1,0 +1,25 @@
+{
+  "sample_id": 59975,
+  "video_id": "eQvDJKIZFLg",
+  "question": "how to get rid of phlegm?",
+  "segment_start": "00:57",
+  "segment_end": "01:41",
+  "steps_list": [
+    {
+      "step_caption": "Gargle with warm salt water.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Drink a lot of warm liquids.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Drink peppermint tea.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:41"
+    }
+  ],
+  "video_length": 221
+}

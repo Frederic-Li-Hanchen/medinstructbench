@@ -1,0 +1,50 @@
+{
+  "sample_id": 12153,
+  "video_id": "fpux8j5JQkU",
+  "question": "how to apply AED pads to a patient's chest?",
+  "segment_start": "02:38",
+  "segment_end": "03:15",
+  "steps_list": [
+    {
+      "step_caption": "Open the AED pads packet.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Peel the backing off the first pad.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Apply the first pad to the patient's upper right bare chest.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:49"
+    },
+    {
+      "step_caption": "Peel the backing off the second pad.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Apply the second pad to the patient's lower left chest.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Stand clear of the patient while the AED analyzes the heart rhythm.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Press the shock button to deliver a shock when advised.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Begin CPR chest compressions when the AED indicates it is safe.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:15"
+    }
+  ],
+  "video_length": 307
+}

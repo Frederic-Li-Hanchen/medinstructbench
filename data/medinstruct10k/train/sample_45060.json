@@ -1,0 +1,30 @@
+{
+  "sample_id": 45060,
+  "video_id": "v2mY1h0BdTw",
+  "question": "how to use water gel dressings to cool the burn?",
+  "segment_start": "02:50",
+  "segment_end": "03:36",
+  "steps_list": [
+    {
+      "step_caption": "Take a dressing out of the kit.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Tear the packet open and pull out the dressing.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Unfold the dressing.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Lay the dressing over the area of the burn.",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:36"
+    }
+  ],
+  "video_length": 646
+}

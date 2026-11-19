@@ -1,0 +1,35 @@
+{
+  "sample_id": 8063,
+  "video_id": "miN4SHTKCj4",
+  "question": "how to use the crutches on a step?",
+  "segment_start": "00:30",
+  "segment_end": "01:15",
+  "steps_list": [
+    {
+      "step_caption": "Bend the knee of your non weight bearing leg to put the foot out of the way first.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Keep your crutches a bit wider than your hips apart and put the weight down through your hands.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Hop up onto the step, straighten yourself out, put the crutches on the step and assist in stabilizing.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Move close to the edge of the step and put your non weight bearing foot out in front.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Place the crutches down, put weight down through the hands, and hop down.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:15"
+    }
+  ],
+  "video_length": 76
+}

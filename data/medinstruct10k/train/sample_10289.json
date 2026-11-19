@@ -1,0 +1,25 @@
+{
+  "sample_id": 10289,
+  "video_id": "QA-wi0d7-Ro",
+  "question": "how to perform lymphatic drainage by pumping the head and neck?",
+  "segment_start": "06:37",
+  "segment_end": "06:53",
+  "steps_list": [
+    {
+      "step_caption": "Pump the venous angle.",
+      "step_caption_start": "06:37",
+      "step_caption_end": "06:46"
+    },
+    {
+      "step_caption": "Pump the neck.",
+      "step_caption_start": "06:46",
+      "step_caption_end": "06:48"
+    },
+    {
+      "step_caption": "Pump around the ears.",
+      "step_caption_start": "06:48",
+      "step_caption_end": "06:53"
+    }
+  ],
+  "video_length": 434
+}

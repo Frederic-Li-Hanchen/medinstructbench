@@ -1,0 +1,25 @@
+{
+  "sample_id": 54204,
+  "video_id": "dcTvagIYcuA",
+  "question": "how to prepare a tunneling catheter?",
+  "segment_start": "02:48",
+  "segment_end": "05:37",
+  "steps_list": [
+    {
+      "step_caption": "Find the optimal place to insert the catheter.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "04:14"
+    },
+    {
+      "step_caption": "Open the catheter and shorten the fenestrated tip if necessary.",
+      "step_caption_start": "04:14",
+      "step_caption_end": "04:58"
+    },
+    {
+      "step_caption": "Attach the tunneling device to the fenestrated end of the catheter.",
+      "step_caption_start": "04:58",
+      "step_caption_end": "05:37"
+    }
+  ],
+  "video_length": 889
+}

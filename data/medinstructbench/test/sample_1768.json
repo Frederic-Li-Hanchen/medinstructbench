@@ -1,0 +1,27 @@
+{
+  "sample_id": 1768,
+  "question": "How should you exercise using dumbells that reduce shoulder pain?",
+  "video_id": "JjmLrEIXYTA",
+  "segment_start": "04:43",
+  "segment_end": "05:48",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Raise both dumbbells forward and all the way up above your head, then lower them fully, for 30 to 45 repetitions through the full range of motion.",
+      "step_caption_start": "04:43",
+      "step_caption_end": "05:14"
+    },
+    {
+      "step_caption": "Raise both dumbbells sideways and straight up overhead, then lower them fully, for 30 to 45 repetitions.",
+      "step_caption_start": "05:14",
+      "step_caption_end": "05:30"
+    },
+    {
+      "step_caption": "With arms down and palms facing down, lift the dumbbells backward into extension and bring them forward again.",
+      "step_caption_start": "05:30",
+      "step_caption_end": "05:48"
+    }
+  ],
+  "video_length": 384
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 65413,
+  "video_id": "woCegmBnBk0",
+  "question": "how to treat a cat bite?",
+  "segment_start": "00:13",
+  "segment_end": "00:41",
+  "steps_list": [
+    {
+      "step_caption": "Wash the wound immediately with soap and warm water.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Rinse all the soap from the wound and then follow with a good antiseptic such as iodine.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:41"
+    }
+  ],
+  "video_length": 88
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 64936,
+  "video_id": "naURIiD1G_0",
+  "question": "how to apply a bandage to a subcutaneous injection site?",
+  "segment_start": "06:55",
+  "segment_end": "07:11",
+  "steps_list": [
+    {
+      "step_caption": "Avoid massaging the injection site.",
+      "step_caption_start": "06:55",
+      "step_caption_end": "06:59"
+    },
+    {
+      "step_caption": "Apply a bandage to the injection site.",
+      "step_caption_start": "06:59",
+      "step_caption_end": "07:11"
+    }
+  ],
+  "video_length": 430
+}

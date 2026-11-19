@@ -1,0 +1,40 @@
+{
+  "sample_id": 23938,
+  "video_id": "7o6tAYOUL4M",
+  "question": "how to prepare glucagon for injection?",
+  "segment_start": "00:16",
+  "segment_end": "00:55",
+  "steps_list": [
+    {
+      "step_caption": "Call the diabetes center.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Gather supplies.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Remove the cap from the vial of glucagon.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Remove the needle protector from the syringe.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Inject all of the liquid into the vial of glucagon.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Remove the syringe and gently swirl the vial.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:55"
+    }
+  ],
+  "video_length": 142
+}

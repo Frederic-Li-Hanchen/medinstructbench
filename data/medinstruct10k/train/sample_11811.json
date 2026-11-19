@@ -1,0 +1,20 @@
+{
+  "sample_id": 11811,
+  "video_id": "71ciePI5KHc",
+  "question": "how to place the pads without the blue plastic on the patients bare chest?",
+  "segment_start": "01:12",
+  "segment_end": "01:20",
+  "steps_list": [
+    {
+      "step_caption": "Pick up the pad package and peel off the pad without the blue plastic",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Place the pad firmly on the patient's bare chest",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:20"
+    }
+  ],
+  "video_length": 195
+}

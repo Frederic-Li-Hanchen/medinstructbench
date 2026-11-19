@@ -1,0 +1,30 @@
+{
+  "sample_id": 28538,
+  "video_id": "Z4li6d5rjnQ",
+  "question": "how to check for breathing using the head-tilt chin-lift maneuver",
+  "segment_start": "00:50",
+  "segment_end": "01:30",
+  "steps_list": [
+    {
+      "step_caption": "Place one hand on the casualty's forehead and tilt the head back.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Place the fingertips of the other hand under the lower jaw and lift the chin forward.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Place an ear over the casualty's mouth and nose to look, listen, and feel for breathing.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Maintain the airway and pinch the nose closed to give breaths.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:30"
+    }
+  ],
+  "video_length": 182
+}

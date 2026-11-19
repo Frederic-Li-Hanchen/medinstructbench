@@ -1,0 +1,40 @@
+{
+  "sample_id": 4450,
+  "video_id": "LtbAl3AKohs",
+  "question": "how to perform a digital rectal examination",
+  "segment_start": "02:58",
+  "segment_end": "04:08",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient on their side and bring their knees up.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Put on a pair of gloves.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:22"
+    },
+    {
+      "step_caption": "Apply a generous amount of lubricant to the finger.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Press the finger against the anus to apply pressure.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "Insert the finger into the rectum.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "04:01"
+    },
+    {
+      "step_caption": "Offer the patient a tissue.",
+      "step_caption_start": "04:01",
+      "step_caption_end": "04:08"
+    }
+  ],
+  "video_length": 322
+}

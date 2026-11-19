@@ -1,0 +1,22 @@
+{
+  "sample_id": 2229,
+  "question": "How to get rid of knots in the upper back by performing extensions over a chair?",
+  "video_id": "23ZSv7p8xkc",
+  "segment_start": "03:01",
+  "segment_end": "03:26",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Seated in an office chair, cross your arms over your chest or place your hands behind your head.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Extend your upper back backward over the top of the chair backrest.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:26"
+    }
+  ],
+  "video_length": 382
+}

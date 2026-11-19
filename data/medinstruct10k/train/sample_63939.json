@@ -1,0 +1,25 @@
+{
+  "sample_id": 63939,
+  "video_id": "xCWL1dvvesk",
+  "question": "how to remove a wound dressing?",
+  "segment_start": "02:17",
+  "segment_end": "03:10",
+  "steps_list": [
+    {
+      "step_caption": "Provide privacy, identify the patient, check allergies, and explain the procedure.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Put on non-sterile gloves and position the patient on their side.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Remove the tape by pulling it towards the incision and take off the secondary dressing.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:10"
+    }
+  ],
+  "video_length": 513
+}

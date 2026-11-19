@@ -1,0 +1,32 @@
+{
+  "sample_id": 225,
+  "question": "How to position a heart attack patient?",
+  "video_id": "gDwt7dD3awc",
+  "segment_start": "01:39",
+  "segment_end": "02:00",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Help the casualty into a comfortable position to ease the strain on the heart.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Sit the casualty on the floor with their head and shoulders supported and their knees bent.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Place cushions behind the casualty's back and under their knees.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Keep the casualty seated on the floor, supported against the cushions with their knees bent.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:00"
+    }
+  ],
+  "video_length": 218
+}

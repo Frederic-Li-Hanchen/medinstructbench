@@ -1,0 +1,30 @@
+{
+  "sample_id": 62542,
+  "video_id": "BLm4fCyj1CY",
+  "question": "how to ship a diagnostic specimen to the CDP EG lab?",
+  "segment_start": "02:49",
+  "segment_end": "04:03",
+  "steps_list": [
+    {
+      "step_caption": "Place the bag into a container with packing material.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Place the container into a shipping box, and secure it with packing tape and a shipping label.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Place a return address and biohazard sticker on the box, and label the box with Diagnostic Specimen UN3373.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:47"
+    },
+    {
+      "step_caption": "Use a courier service to deliver the specimens to the lab.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "04:03"
+    }
+  ],
+  "video_length": 288
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 60386,
+  "video_id": "_cT4HM8Fz3I",
+  "question": "how to use crutches?",
+  "segment_start": "01:11",
+  "segment_end": "01:45",
+  "steps_list": [
+    {
+      "step_caption": "Walk with crutches while keeping your foot back.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Make sure not to rest your armpits on the crutches.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Back up to sit.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:45"
+    }
+  ],
+  "video_length": 251
+}

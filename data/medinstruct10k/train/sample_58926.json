@@ -1,0 +1,30 @@
+{
+  "sample_id": 58926,
+  "video_id": "rv6Fhkgb9bo",
+  "question": "how to perform a patient orientation assessment",
+  "segment_start": "06:37",
+  "segment_end": "06:51",
+  "steps_list": [
+    {
+      "step_caption": "Ask the patient what day it is.",
+      "step_caption_start": "06:37",
+      "step_caption_end": "06:39"
+    },
+    {
+      "step_caption": "Ask the patient what month it is.",
+      "step_caption_start": "06:39",
+      "step_caption_end": "06:41"
+    },
+    {
+      "step_caption": "Ask the patient what year it is.",
+      "step_caption_start": "06:41",
+      "step_caption_end": "06:43"
+    },
+    {
+      "step_caption": "Ask the patient why you are there.",
+      "step_caption_start": "06:43",
+      "step_caption_end": "06:51"
+    }
+  ],
+  "video_length": 460
+}

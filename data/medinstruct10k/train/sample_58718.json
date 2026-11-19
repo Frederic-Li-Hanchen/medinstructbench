@@ -1,0 +1,30 @@
+{
+  "sample_id": 58718,
+  "video_id": "RFKisbQKjVs",
+  "question": "how to brush a retainer after orthodontic treatment?",
+  "segment_start": "00:04",
+  "segment_end": "00:42",
+  "steps_list": [
+    {
+      "step_caption": "Take a hawley retainer and a toothbrush.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Brush the hawley retainer with the toothbrush.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Take an invisalign retainer.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Brush the invisalign retainer with the toothbrush.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:42"
+    }
+  ],
+  "video_length": 41
+}

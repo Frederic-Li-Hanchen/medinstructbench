@@ -1,0 +1,30 @@
+{
+  "sample_id": 66766,
+  "video_id": "5MNvseNtpBw",
+  "question": "how to test if you may have tmj?",
+  "segment_start": "02:02",
+  "segment_end": "02:33",
+  "steps_list": [
+    {
+      "step_caption": "Place your pinkies in your ears.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Slide your pinkies forward.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Open and close your jaw as wide as you can.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Check for any crepitation, cracking, or jaw slipping from left to right.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:33"
+    }
+  ],
+  "video_length": 162
+}

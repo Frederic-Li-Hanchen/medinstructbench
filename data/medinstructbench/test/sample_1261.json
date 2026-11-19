@@ -1,0 +1,47 @@
+{
+  "sample_id": 1261,
+  "question": "How to check blood flow in your feet?",
+  "video_id": "gC3VPuZZLuY",
+  "segment_start": "00:40",
+  "segment_end": "04:01",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Inspect the skin of the foot for turgor, checking that it is soft, supple and flexible rather than tight and shiny.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Look for hair growth on the top of the foot and toes as a sign of good circulation.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Palpate the dorsalis pedis pulse on the top of the foot, just lateral to the big toe's extensor tendon.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Palpate the posterior tibial pulse behind the medial ankle.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Check capillary refill by squeezing the tip of a toe to blanch it, releasing, and watching color return within 3-5 seconds.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Elevate the foot so the toes are above hip level.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Squeeze the elevated toe to blanch it, release, and watch it turn pink again within 3-5 seconds.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "04:01"
+    }
+  ],
+  "video_length": 268
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 63892,
+  "video_id": "QRLp2kcG4Nc",
+  "question": "how to prepare a saline solution for use in the bathroom?",
+  "segment_start": "01:22",
+  "segment_end": "02:44",
+  "steps_list": [
+    {
+      "step_caption": "Add salt to a measuring cup.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Pour hot water over the salt.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Stir the mixture to dilute the salt.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Add cold water to make the solution lukewarm and test the temperature.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Take the prepared solution to the bathroom.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:44"
+    }
+  ],
+  "video_length": 292
+}

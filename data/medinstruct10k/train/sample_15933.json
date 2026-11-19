@@ -1,0 +1,30 @@
+{
+  "sample_id": 15933,
+  "video_id": "WOTmka9l_II",
+  "question": "how to measure elbow extension using a goniometer?",
+  "segment_start": "00:33",
+  "segment_end": "01:21",
+  "steps_list": [
+    {
+      "step_caption": "Place a towel under the distal humerus and position the arm in full supination.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Place the axis of the goniometer over the lateral epicondyle of the humerus.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Align the stationary arm with the acromion process.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Align the moving arm with the radial styloid process and read the measurement.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:21"
+    }
+  ],
+  "video_length": 101
+}

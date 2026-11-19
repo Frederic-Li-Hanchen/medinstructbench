@@ -1,0 +1,35 @@
+{
+  "sample_id": 6983,
+  "video_id": "zRgT-J6zMis",
+  "question": "how to use a nebulizer to treat asthma?",
+  "segment_start": "00:43",
+  "segment_end": "01:30",
+  "steps_list": [
+    {
+      "step_caption": "Attach one end of the tube to the compressor.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Connect the other end of the tube to the bottom of the medication cup and attach the mouthpiece.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Spin off the top of the medication cup and pour the liquid medication inside.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Cap the medication cup and turn the unit on.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Breathe the vapor from the mouthpiece until the treatment is over, then turn the unit off.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:30"
+    }
+  ],
+  "video_length": 267
+}

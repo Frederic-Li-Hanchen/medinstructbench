@@ -1,0 +1,25 @@
+{
+  "sample_id": 2932,
+  "video_id": "lJqdz7KEk3E",
+  "question": "how to use a windlass to stop bleeding?",
+  "segment_start": "01:45",
+  "segment_end": "02:06",
+  "steps_list": [
+    {
+      "step_caption": "Turn the windlass to compress the artery until the bleeding stops",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Secure the windlass into the locking device",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Check for a distal pulse to confirm the blood flow is occluded",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:06"
+    }
+  ],
+  "video_length": 155
+}

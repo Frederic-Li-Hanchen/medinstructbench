@@ -1,0 +1,20 @@
+{
+  "sample_id": 3016,
+  "video_id": "pNhFvX9EKZ0",
+  "question": "how to make sterile saline solution",
+  "segment_start": "01:53",
+  "segment_end": "02:26",
+  "steps_list": [
+    {
+      "step_caption": "Add a liter of water and two teaspoons of non-iodized salt to a pot, boil for fifteen minutes, and let it cool.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Store the sterile saline by pouring it into a sterile canning jar and securing it with a sterile lid.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:26"
+    }
+  ],
+  "video_length": 206
+}

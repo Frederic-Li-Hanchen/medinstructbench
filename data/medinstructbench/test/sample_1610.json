@@ -1,0 +1,37 @@
+{
+  "sample_id": 1610,
+  "question": "How to improve the mobility around the ankle?",
+  "video_id": "Sm1p5jBp2cQ",
+  "segment_start": "07:22",
+  "segment_end": "07:42",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit down on the floor beside the foam roller.",
+      "step_caption_start": "07:22",
+      "step_caption_end": "07:24"
+    },
+    {
+      "step_caption": "Place your right lower leg on the foam roller, keeping the knee straight.",
+      "step_caption_start": "07:24",
+      "step_caption_end": "07:29"
+    },
+    {
+      "step_caption": "Cross your left leg over the top of the right leg.",
+      "step_caption_start": "07:29",
+      "step_caption_end": "07:32"
+    },
+    {
+      "step_caption": "Lift your bottom slightly off the floor.",
+      "step_caption_start": "07:32",
+      "step_caption_end": "07:34"
+    },
+    {
+      "step_caption": "Roll the calf slowly up and down from the back of the knee to the ankle.",
+      "step_caption_start": "07:34",
+      "step_caption_end": "07:42"
+    }
+  ],
+  "video_length": 540
+}

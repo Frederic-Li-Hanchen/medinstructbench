@@ -1,0 +1,25 @@
+{
+  "sample_id": 45476,
+  "video_id": "Zq49-pjn2D4",
+  "question": "how to operate the pause and pulse feature on a water flosser",
+  "segment_start": "11:38",
+  "segment_end": "11:59",
+  "steps_list": [
+    {
+      "step_caption": "Observe the default pulsing water stream emitted from the flosser tip.",
+      "step_caption_start": "11:38",
+      "step_caption_end": "11:51"
+    },
+    {
+      "step_caption": "Press and hold the pause button on the handle to stop the water flow.",
+      "step_caption_start": "11:51",
+      "step_caption_end": "11:54"
+    },
+    {
+      "step_caption": "Release the pause button to resume the water flow.",
+      "step_caption_start": "11:54",
+      "step_caption_end": "11:59"
+    }
+  ],
+  "video_length": 1136
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 11221,
+  "video_id": "F-iNGk4cpfM",
+  "question": "how to strap the foot to fix heel plantar fasciitis?",
+  "segment_start": "00:57",
+  "segment_end": "03:29",
+  "steps_list": [
+    {
+      "step_caption": "Place an anchor around the distal part of the plantar fascia",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Wrap an anchor around the heel",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Place four strips of tape from the middle of the foot fanning outwards",
+      "step_caption_start": "01:29",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Re-anchor the top and bottom of the foot",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Add more support to the medial arch and re-anchor",
+      "step_caption_start": "02:45",
+      "step_caption_end": "03:29"
+    }
+  ],
+  "video_length": 212
+}

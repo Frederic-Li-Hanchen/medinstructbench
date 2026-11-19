@@ -1,0 +1,35 @@
+{
+  "sample_id": 69111,
+  "video_id": "0-8NcpqW9cI",
+  "question": "how to remove a foley catheter?",
+  "segment_start": "01:53",
+  "segment_end": "03:07",
+  "steps_list": [
+    {
+      "step_caption": "Prepare a 10ml syringe.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Place a clean paper towel to absorb any urine dribble.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Insert the syringe into the catheter to let the fluid back.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Pinch the catheter and gently slide it out.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Hold the catheter in an upward position to ensure it is intact.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "03:07"
+    }
+  ],
+  "video_length": 188
+}

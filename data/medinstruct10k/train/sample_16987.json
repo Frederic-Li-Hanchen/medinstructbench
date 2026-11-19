@@ -1,0 +1,25 @@
+{
+  "sample_id": 16987,
+  "video_id": "P-7F3dVDzQE",
+  "question": "how to remove tonsil stones with a curved-tip irrigation syringe",
+  "segment_start": "00:10",
+  "segment_end": "01:15",
+  "steps_list": [
+    {
+      "step_caption": "Test the syringe's water pressure by squeezing it into the sink",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Direct the syringe tip into the tonsils and flush out the stones with water",
+      "step_caption_start": "00:33",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Refill the syringe and repeat the process if necessary",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:15"
+    }
+  ],
+  "video_length": 93
+}

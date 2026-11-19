@@ -1,0 +1,45 @@
+{
+  "sample_id": 58743,
+  "video_id": "VjRKxSo8yhQ",
+  "question": "how to remove the catheter from the body?",
+  "segment_start": "01:17",
+  "segment_end": "03:02",
+  "steps_list": [
+    {
+      "step_caption": "Put on a pair of clean gloves",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Put down an absorbent sheet",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Remove the tape",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Take the sterile saline out of the balloon in the catheter",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Remove the catheter in one smooth pull",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Ensure the catheter tip is intact and clean",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Dispose it off in a biohazard container",
+      "step_caption_start": "02:45",
+      "step_caption_end": "03:02"
+    }
+  ],
+  "video_length": 187
+}

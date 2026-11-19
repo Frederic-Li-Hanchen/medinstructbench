@@ -1,0 +1,20 @@
+{
+  "sample_id": 27667,
+  "video_id": "OwrqRXfSZoc",
+  "question": "how to check for abnormal breathing?",
+  "segment_start": "01:18",
+  "segment_end": "01:37",
+  "steps_list": [
+    {
+      "step_caption": "Tap the victim's collarbone and shout to check for responsiveness.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Look for normal, abnormal, or no breathing.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:37"
+    }
+  ],
+  "video_length": 371
+}

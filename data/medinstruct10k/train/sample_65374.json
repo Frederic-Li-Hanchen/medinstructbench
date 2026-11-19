@@ -1,0 +1,40 @@
+{
+  "sample_id": 65374,
+  "video_id": "-AV5XhhJnMw",
+  "question": "how to use a tourniquet?",
+  "segment_start": "00:54",
+  "segment_end": "03:29",
+  "steps_list": [
+    {
+      "step_caption": "Hold the band and throw it out to unfold the tourniquet.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Wrap the strap around the limb and thread it through the buckle.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Position the tourniquet high on the limb and pull the strap tight.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Twist the friction bar until the blood flow stops.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Lock the friction bar into the clip and tuck in the excess strap.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Secure the tail end of the strap over the friction bar.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "03:29"
+    }
+  ],
+  "video_length": 217
+}

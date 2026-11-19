@@ -1,0 +1,30 @@
+{
+  "sample_id": 3142,
+  "video_id": "B76oGAFKb28",
+  "question": "how to perform a clinical knee assessment including range of motion and ligament testing",
+  "segment_start": "02:51",
+  "segment_end": "03:48",
+  "steps_list": [
+    {
+      "step_caption": "Assess the active flexion and extension of the knee.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Assess the passive flexion and extension of the knee.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Lift the legs to check for knee hyperextension.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Perform the anterior drawer test to check for anterior cruciate ligament injury.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "03:48"
+    }
+  ],
+  "video_length": 326
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 2804,
+  "question": "How to perform a simple scalp massage to improve blood circulation?",
+  "video_id": "_hb7isbiW3s",
+  "segment_start": "02:11",
+  "segment_end": "04:23",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Place the pads of your fingers at the front hairline, apply firm pressure and slide them up to the top of your head.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Press your fingers firmly into the scalp at the sides and back of your head and slide them up to the top.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Firmly press down on the top of your head with the pads of your middle fingers.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "04:23"
+    }
+  ],
+  "video_length": 304
+}

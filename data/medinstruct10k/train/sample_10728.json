@@ -1,0 +1,35 @@
+{
+  "sample_id": 10728,
+  "video_id": "2yyA8PRdWeE",
+  "question": "how to fit an oval-8 splint?",
+  "segment_start": "00:32",
+  "segment_end": "01:44",
+  "steps_list": [
+    {
+      "step_caption": "Have a healthcare provider fit and adjust the splint.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Determine the appropriate size using the sizing guide.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Slide the splint onto the finger.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Apply a thin piece of silicone gel to the top of the finger for cushioning.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Slip the splint over the finger and the silicone gel.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 112
+}

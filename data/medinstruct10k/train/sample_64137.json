@@ -1,0 +1,55 @@
+{
+  "sample_id": 64137,
+  "video_id": "C2VPINb9MEg",
+  "question": "how to perform CPR and use an AED in a medical emergency scenario?",
+  "segment_start": "03:16",
+  "segment_end": "07:00",
+  "steps_list": [
+    {
+      "step_caption": "Perform chest compressions while preparing the AED.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Stop CPR when the AED analyzes the patient's heart rhythm.",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "Deliver a shock using the AED.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Resume chest compressions.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "04:56"
+    },
+    {
+      "step_caption": "Call for a switch to prevent fatigue.",
+      "step_caption_start": "04:56",
+      "step_caption_end": "04:59"
+    },
+    {
+      "step_caption": "Continue CPR.",
+      "step_caption_start": "04:59",
+      "step_caption_end": "05:52"
+    },
+    {
+      "step_caption": "Stop CPR for the AED to analyze the rhythm again.",
+      "step_caption_start": "05:52",
+      "step_caption_end": "06:10"
+    },
+    {
+      "step_caption": "Deliver another shock using the AED.",
+      "step_caption_start": "06:10",
+      "step_caption_end": "06:14"
+    },
+    {
+      "step_caption": "Resume CPR.",
+      "step_caption_start": "06:14",
+      "step_caption_end": "07:00"
+    }
+  ],
+  "video_length": 450
+}

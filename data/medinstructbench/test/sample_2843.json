@@ -1,0 +1,32 @@
+{
+  "sample_id": 2843,
+  "question": "How to relieve neck pain with an upper trap stretch? ",
+  "video_id": "xYFeFFzFftw",
+  "segment_start": "00:22",
+  "segment_end": "01:42",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Place one hand behind your back at the middle of the lower back, with the elbow out to the side and close to the body.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Bring the other hand up and over the head so the fingers touch the top of the opposite ear.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Gently pull the head toward the shoulder, keeping the opposite shoulder down, and hold for 30 seconds.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "For a deeper stretch, pull the elbow behind the back downward toward the floor.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:42"
+    }
+  ],
+  "video_length": 565
+}

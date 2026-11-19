@@ -1,0 +1,20 @@
+{
+  "sample_id": 24254,
+  "video_id": "cykm9SIXgXg",
+  "question": "how to open a medical supply package with limited hand function",
+  "segment_start": "02:28",
+  "segment_end": "02:50",
+  "steps_list": [
+    {
+      "step_caption": "Try pulling the package apart with your fingers.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Bite one side of the package while pulling on the other side.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:50"
+    }
+  ],
+  "video_length": 1141
+}

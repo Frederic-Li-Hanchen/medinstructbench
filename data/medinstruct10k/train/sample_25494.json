@@ -1,0 +1,25 @@
+{
+  "sample_id": 25494,
+  "video_id": "naSTOz93YgA",
+  "question": "how to use the smart guide to identify when it's time to make a quadrant",
+  "segment_start": "04:33",
+  "segment_end": "05:18",
+  "steps_list": [
+    {
+      "step_caption": "Press the power button to activate the smart guide.",
+      "step_caption_start": "04:33",
+      "step_caption_end": "04:50"
+    },
+    {
+      "step_caption": "Wait for the smart guide timer to reach thirty seconds.",
+      "step_caption_start": "04:50",
+      "step_caption_end": "04:59"
+    },
+    {
+      "step_caption": "Observe the green flashing lights and audio signal indicating a quadrant change.",
+      "step_caption_start": "04:59",
+      "step_caption_end": "05:18"
+    }
+  ],
+  "video_length": 579
+}

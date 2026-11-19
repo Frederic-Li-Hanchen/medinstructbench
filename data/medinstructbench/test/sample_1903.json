@@ -1,0 +1,27 @@
+{
+  "sample_id": 1903,
+  "question": "How to do isometric exercises?",
+  "video_id": "X7ZIQySz2s0",
+  "segment_start": "07:15",
+  "segment_end": "08:13",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Place a foam roll or rolled towel under the knee as a target.",
+      "step_caption_start": "07:15",
+      "step_caption_end": "07:23"
+    },
+    {
+      "step_caption": "Keep the heel down on the surface throughout the quad set without lifting the leg.",
+      "step_caption_start": "07:23",
+      "step_caption_end": "07:31"
+    },
+    {
+      "step_caption": "Press the knee down into the roll to contract the quadriceps, hold for three to five seconds, then relax and repeat.",
+      "step_caption_start": "07:31",
+      "step_caption_end": "08:13"
+    }
+  ],
+  "video_length": 725
+}

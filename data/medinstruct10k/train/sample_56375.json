@@ -1,0 +1,20 @@
+{
+  "sample_id": 56375,
+  "video_id": "O0WhoZS4L4g",
+  "question": "how to finish a male urinary catheterization and reposition the patient?",
+  "segment_start": "03:53",
+  "segment_end": "04:31",
+  "steps_list": [
+    {
+      "step_caption": "Cover the catheter tube with a towel.",
+      "step_caption_start": "03:53",
+      "step_caption_end": "04:04"
+    },
+    {
+      "step_caption": "Reposition the patient and cover them with the blanket.",
+      "step_caption_start": "04:04",
+      "step_caption_end": "04:31"
+    }
+  ],
+  "video_length": 269
+}

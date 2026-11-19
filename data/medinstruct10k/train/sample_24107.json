@@ -1,0 +1,35 @@
+{
+  "sample_id": 24107,
+  "video_id": "-cQawl1w5zw",
+  "question": "how to insert a catheter into the body?",
+  "segment_start": "05:02",
+  "segment_end": "07:34",
+  "steps_list": [
+    {
+      "step_caption": "Pop off the cap from the insertion tip",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:09"
+    },
+    {
+      "step_caption": "Insert the tip and begin advancing the catheter into the body",
+      "step_caption_start": "05:09",
+      "step_caption_end": "05:29"
+    },
+    {
+      "step_caption": "Situate the bag and continue to advance the catheter until urine flows",
+      "step_caption_start": "05:29",
+      "step_caption_end": "06:38"
+    },
+    {
+      "step_caption": "Remove the end cap from the drainage tube",
+      "step_caption_start": "06:38",
+      "step_caption_end": "07:01"
+    },
+    {
+      "step_caption": "Hold the bag by the bottom thumb loop to drain it into the toilet",
+      "step_caption_start": "07:01",
+      "step_caption_end": "07:34"
+    }
+  ],
+  "video_length": 474
+}

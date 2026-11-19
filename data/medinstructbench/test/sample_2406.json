@@ -1,0 +1,42 @@
+{
+  "sample_id": 2406,
+  "question": "How to do a child's pose exercise to decompress your back in bed for instant pain relief?",
+  "video_id": "lUBQ7-uOWKw",
+  "segment_start": "04:06",
+  "segment_end": "05:03",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get on all fours in bed.",
+      "step_caption_start": "04:06",
+      "step_caption_end": "04:15"
+    },
+    {
+      "step_caption": "Hook your feet over the edge of the bed as a stable anchor.",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:23"
+    },
+    {
+      "step_caption": "Begin the child's pose by tucking your chin toward your chest.",
+      "step_caption_start": "04:23",
+      "step_caption_end": "04:28"
+    },
+    {
+      "step_caption": "Reach your arms out in front of you on the bed.",
+      "step_caption_start": "04:28",
+      "step_caption_end": "04:30"
+    },
+    {
+      "step_caption": "Lower your buttocks toward your heels, keeping your arms straight and gripping the bed with your fingers.",
+      "step_caption_start": "04:30",
+      "step_caption_end": "04:38"
+    },
+    {
+      "step_caption": "Inch your fingers forward to intensify the stretch and hold it for 30 seconds with slow breathing.",
+      "step_caption_start": "04:38",
+      "step_caption_end": "05:03"
+    }
+  ],
+  "video_length": 610
+}

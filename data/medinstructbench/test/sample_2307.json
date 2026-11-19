@@ -1,0 +1,42 @@
+{
+  "sample_id": 2307,
+  "question": "How can I do modified jumping jack exercises to improve upper body dynamics?",
+  "video_id": "lIingaUTg6I",
+  "segment_start": "12:33",
+  "segment_end": "15:20",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Perform modified jumping jacks, raising the bent arms overhead while stepping one foot out to the side.",
+      "step_caption_start": "12:33",
+      "step_caption_end": "13:11"
+    },
+    {
+      "step_caption": "Stand in one place and move only the arms if balance is a challenge.",
+      "step_caption_start": "13:11",
+      "step_caption_end": "13:28"
+    },
+    {
+      "step_caption": "Perform the jumping jacks with big, full arm swings overhead while kicking one leg out and turning the head to the side.",
+      "step_caption_start": "13:28",
+      "step_caption_end": "14:12"
+    },
+    {
+      "step_caption": "Do another 30-second round of modified jumping jacks at a slower pace.",
+      "step_caption_start": "14:12",
+      "step_caption_end": "14:36"
+    },
+    {
+      "step_caption": "Lower the arms to a stop-sign position while doing the jumping jacks.",
+      "step_caption_start": "14:36",
+      "step_caption_end": "15:04"
+    },
+    {
+      "step_caption": "Do the stop-sign arm movements without stepping the legs out.",
+      "step_caption_start": "15:04",
+      "step_caption_end": "15:20"
+    }
+  ],
+  "video_length": 1282
+}

@@ -1,0 +1,32 @@
+{
+  "sample_id": 1404,
+  "question": "How to do an inhaling exhaling exercise?",
+  "video_id": "EM18snVgV_c",
+  "segment_start": "09:21",
+  "segment_end": "11:05",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place your tongue on the roof of your mouth and prepare to inhale and exhale while thinking the word \"peace\" on each exhale.",
+      "step_caption_start": "09:21",
+      "step_caption_end": "09:40"
+    },
+    {
+      "step_caption": "Keep the tongue up and close your eyes.",
+      "step_caption_start": "09:40",
+      "step_caption_end": "09:44"
+    },
+    {
+      "step_caption": "Relax your eyes and jaw.",
+      "step_caption_start": "09:44",
+      "step_caption_end": "09:51"
+    },
+    {
+      "step_caption": "Breathe in deeply, expanding the rib cage, and say \"peace\" in your head as you breathe out, repeating continuously.",
+      "step_caption_start": "09:51",
+      "step_caption_end": "11:05"
+    }
+  ],
+  "video_length": 686
+}

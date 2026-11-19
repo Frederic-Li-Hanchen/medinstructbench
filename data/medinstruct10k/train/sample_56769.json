@@ -1,0 +1,40 @@
+{
+  "sample_id": 56769,
+  "video_id": "f9IJQDbb8Vs",
+  "question": "how to adjust the height of the crutches?",
+  "segment_start": "00:04",
+  "segment_end": "04:26",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the length of the crutches.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Separate the crutches into two parts.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Reassemble the crutches.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Slide the extra tube over the top to adjust the height.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Readjust the height.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Show the tip of the crutch.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "04:26"
+    }
+  ],
+  "video_length": 387
+}

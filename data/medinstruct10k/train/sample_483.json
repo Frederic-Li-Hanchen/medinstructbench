@@ -1,0 +1,30 @@
+{
+  "sample_id": 483,
+  "video_id": "HSTwTY1iGVo",
+  "question": "how to measure protein with a food scale?",
+  "segment_start": "01:52",
+  "segment_end": "02:21",
+  "steps_list": [
+    {
+      "step_caption": "Reset the food scale to zero",
+      "step_caption_start": "01:52",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Select the desired unit of measurement",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Place the food on the scale to weigh it",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Check the nutrition label to verify the protein content",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:21"
+    }
+  ],
+  "video_length": 408
+}

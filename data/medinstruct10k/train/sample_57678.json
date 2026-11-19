@@ -1,0 +1,35 @@
+{
+  "sample_id": 57678,
+  "video_id": "KVOtPrytoSs",
+  "question": "how to make a gel pack from a cup?",
+  "segment_start": "01:16",
+  "segment_end": "03:14",
+  "steps_list": [
+    {
+      "step_caption": "Place a zip-lock bag inside a cup",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Pour gel solution into the bag",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Lift the bag out of the cup",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Squeeze out air bubbles and seal the bag",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Put the bag into another zip-lock bag to make it heavy-duty",
+      "step_caption_start": "02:52",
+      "step_caption_end": "03:14"
+    }
+  ],
+  "video_length": 335
+}

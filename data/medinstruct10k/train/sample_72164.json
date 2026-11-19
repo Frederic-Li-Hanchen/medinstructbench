@@ -1,0 +1,25 @@
+{
+  "sample_id": 72164,
+  "video_id": "aiZBhzqjRnE",
+  "question": "how to treat burns with aloe vera gel?",
+  "segment_start": "02:05",
+  "segment_end": "03:25",
+  "steps_list": [
+    {
+      "step_caption": "Wash the body to remove sunblock lotion.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Cut a piece of an aloe vera plant.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Apply the aloe vera directly on the burn area.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:25"
+    }
+  ],
+  "video_length": 365
+}

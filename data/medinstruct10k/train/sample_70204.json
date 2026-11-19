@@ -1,0 +1,45 @@
+{
+  "sample_id": 70204,
+  "video_id": "7HrXuQx20ZE",
+  "question": "how to close a wound with steri-strips?",
+  "segment_start": "02:32",
+  "segment_end": "07:14",
+  "steps_list": [
+    {
+      "step_caption": "Pull one steri-strip off and apply it to the center of the wound, pulling it tight.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Apply a second steri-strip to the side of the center strip.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:42"
+    },
+    {
+      "step_caption": "Wipe the bleeding wound and apply pressure to it.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "04:15"
+    },
+    {
+      "step_caption": "Apply a third steri-strip to the other side of the wound.",
+      "step_caption_start": "04:15",
+      "step_caption_end": "05:07"
+    },
+    {
+      "step_caption": "Wipe the wound again if it oozes blood and apply gentle pressure.",
+      "step_caption_start": "05:07",
+      "step_caption_end": "05:39"
+    },
+    {
+      "step_caption": "Apply additional steri-strips to fully close the wound and apply pressure.",
+      "step_caption_start": "05:39",
+      "step_caption_end": "06:38"
+    },
+    {
+      "step_caption": "Check the wound and prepare cloth tape to wrap around the steri-strips.",
+      "step_caption_start": "06:38",
+      "step_caption_end": "07:14"
+    }
+  ],
+  "video_length": 522
+}

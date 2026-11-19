@@ -1,0 +1,35 @@
+{
+  "sample_id": 61474,
+  "video_id": "49L5RI5Owbc",
+  "question": "how to inject an epi pen?",
+  "segment_start": "05:06",
+  "segment_end": "06:07",
+  "steps_list": [
+    {
+      "step_caption": "Hold the epi-pen in a fist.",
+      "step_caption_start": "05:06",
+      "step_caption_end": "05:33"
+    },
+    {
+      "step_caption": "Hold it over the outer aspect of the thigh.",
+      "step_caption_start": "05:33",
+      "step_caption_end": "05:41"
+    },
+    {
+      "step_caption": "Take the safety catch off.",
+      "step_caption_start": "05:41",
+      "step_caption_end": "05:46"
+    },
+    {
+      "step_caption": "Inject into the thigh for 10 seconds.",
+      "step_caption_start": "05:46",
+      "step_caption_end": "05:53"
+    },
+    {
+      "step_caption": "Remove the epi-pen.",
+      "step_caption_start": "05:53",
+      "step_caption_end": "06:07"
+    }
+  ],
+  "video_length": 375
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 42264,
+  "video_id": "HzcrIGBGUyY",
+  "question": "how to adjust the height of the chair?",
+  "segment_start": "01:54",
+  "segment_end": "02:40",
+  "steps_list": [
+    {
+      "step_caption": "Depress the top round button to activate the air cushion for moving the chair back and forth",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Push the upper toggle switch to raise or lower the seat height",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Push the middle toggle switch to recline the chair backrest",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Push the lower toggle switch to tilt the entire chair up, setting the patient to elbow height",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:40"
+    }
+  ],
+  "video_length": 681
+}

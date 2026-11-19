@@ -1,0 +1,30 @@
+{
+  "sample_id": 2948,
+  "video_id": "kxincmNI_3k",
+  "question": "how to manage wound packing in junctional areas where a tourniquet is ineffective",
+  "segment_start": "01:42",
+  "segment_end": "02:22",
+  "steps_list": [
+    {
+      "step_caption": "Identify the junctional area, like the shoulder, where a tourniquet is ineffective.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Pack the shoulder wound with combat gauze in case of a gunshot injury.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Pack the wound, hold pressure, and wrap it if a tourniquet has been applied for an extended period.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Remove the tourniquet carefully while monitoring the wound to prevent further bleeding and restore blood flow.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:22"
+    }
+  ],
+  "video_length": 187
+}

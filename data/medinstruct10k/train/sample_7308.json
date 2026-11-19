@@ -1,0 +1,30 @@
+{
+  "sample_id": 7308,
+  "video_id": "gTiUxnGV48k",
+  "question": "how to use a gum stimulator?",
+  "segment_start": "00:41",
+  "segment_end": "03:03",
+  "steps_list": [
+    {
+      "step_caption": "Open the packaging and inspect the gum stimulator.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Position the tip at a 45-degree angle on the outer gums of a dental model and apply light pressure in circular motions.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Apply the stimulator to the inner, lingual surfaces of the model's teeth using gentle strokes.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Use the gum stimulator on a real person's mouth, massaging the gums at a 45-degree angle along each tooth.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "03:03"
+    }
+  ],
+  "video_length": 182
+}

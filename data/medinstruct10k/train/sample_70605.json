@@ -1,0 +1,35 @@
+{
+  "sample_id": 70605,
+  "video_id": "mD56cV7Dirs",
+  "question": "how to measure mcp movement p.i.p and di?",
+  "segment_start": "00:00",
+  "segment_end": "01:13",
+  "steps_list": [
+    {
+      "step_caption": "Make a fist and keep the thumb out of the way.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:17"
+    },
+    {
+      "step_caption": "Place the stationary arm on the metacarpal bone and the moving arm over the mcp joint.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Take the measurement.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Ensure both arms are flat against the bone to get a correct reading.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Go to the pip joint and line the long arm up on the proximal phalanx.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:13"
+    }
+  ],
+  "video_length": 119
+}

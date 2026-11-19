@@ -1,0 +1,30 @@
+{
+  "sample_id": 53171,
+  "video_id": "zSYzVvdfbq4",
+  "question": "how to use a dental guard?",
+  "segment_start": "00:59",
+  "segment_end": "02:00",
+  "steps_list": [
+    {
+      "step_caption": "Remove the guard from its packaging and wash it with warm water.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Put the guard on either your upper or lower teeth and bite it.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Adjust the band length by pulling or pushing the molar pads.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Try it again to make sure it covers at least one molar but does not extend past your last molar.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "02:00"
+    }
+  ],
+  "video_length": 127
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 2938,
+  "video_id": "PEODCkW1gGs",
+  "question": "how to apply and tighten a tourniquet to control bleeding?",
+  "segment_start": "02:08",
+  "segment_end": "02:45",
+  "steps_list": [
+    {
+      "step_caption": "Place the constricting band around the arm above the wound.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Tighten the band and turn the windlass to stop the bleeding.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Lock the windlass in place.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:45"
+    }
+  ],
+  "video_length": 198
+}

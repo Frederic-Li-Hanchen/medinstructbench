@@ -1,0 +1,25 @@
+{
+  "sample_id": 19946,
+  "video_id": "htgyPKNHUls",
+  "question": "how to treat a pinched nerve in the leg?",
+  "segment_start": "00:19",
+  "segment_end": "01:06",
+  "steps_list": [
+    {
+      "step_caption": "Sit up straight.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Straighten the affected leg and look up at the same time, holding for 5 seconds.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Bend your knee and look down, holding for 5 seconds.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:06"
+    }
+  ],
+  "video_length": 260
+}

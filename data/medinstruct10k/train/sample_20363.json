@@ -1,0 +1,35 @@
+{
+  "sample_id": 20363,
+  "video_id": "y37ai6So-oc",
+  "question": "how to perform infant CPR",
+  "segment_start": "01:27",
+  "segment_end": "02:15",
+  "steps_list": [
+    {
+      "step_caption": "Check the infant's airway for blockages",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Check if the infant is breathing",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Tip the infant's head back to open the airway",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Seal your lips around the nose and mouth and give five rescue breaths",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Perform chest compressions using two fingers placed between the nipples",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:15"
+    }
+  ],
+  "video_length": 543
+}

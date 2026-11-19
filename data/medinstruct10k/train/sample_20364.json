@@ -1,0 +1,30 @@
+{
+  "sample_id": 20364,
+  "video_id": "y37ai6So-oc",
+  "question": "how to perform infant chest compressions",
+  "segment_start": "02:27",
+  "segment_end": "03:31",
+  "steps_list": [
+    {
+      "step_caption": "Perform 30 chest compressions and 2 rescue breaths",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Check the baby's airway",
+      "step_caption_start": "02:53",
+      "step_caption_end": "02:57"
+    },
+    {
+      "step_caption": "Check for breathing and provide 5 rescue breaths",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Place the baby on a firm surface for compressions",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:31"
+    }
+  ],
+  "video_length": 543
+}

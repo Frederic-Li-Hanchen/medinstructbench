@@ -1,0 +1,27 @@
+{
+  "sample_id": 189,
+  "question": "How to increase your chances of finding a vein?",
+  "video_id": "dKenI4Q2pWE",
+  "segment_start": "02:35",
+  "segment_end": "04:13",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Apply a tourniquet to the upper arm, not too tight and not too loose.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "03:12"
+    },
+    {
+      "step_caption": "Have the patient let the arm hang down by their side.",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Have the patient repeatedly open and close the fist.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "04:13"
+    }
+  ],
+  "video_length": 356
+}

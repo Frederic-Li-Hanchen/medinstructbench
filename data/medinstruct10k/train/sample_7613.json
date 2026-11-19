@@ -1,0 +1,30 @@
+{
+  "sample_id": 7613,
+  "video_id": "UXN81dMeiHA",
+  "question": "how to treat an abdominal injury?",
+  "segment_start": "00:36",
+  "segment_end": "01:18",
+  "steps_list": [
+    {
+      "step_caption": "Assess the victim, alert emergency medical services, and attend to the ABCs.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Cover protruding organs with a thick, moist dressing.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Secure the dressing with tape without applying direct pressure or pushing the organs back inside.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Treat the victim for shock.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:18"
+    }
+  ],
+  "video_length": 85
+}

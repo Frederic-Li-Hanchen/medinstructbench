@@ -1,0 +1,25 @@
+{
+  "sample_id": 14731,
+  "video_id": "ZzRHqNZV3nY",
+  "question": "how to maintain sterility of tubing ends during a medical procedure?",
+  "segment_start": "04:02",
+  "segment_end": "04:44",
+  "steps_list": [
+    {
+      "step_caption": "Hold the tubing ends to prevent contamination.",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:21"
+    },
+    {
+      "step_caption": "Place the tubing ends into a sterile drape.",
+      "step_caption_start": "04:21",
+      "step_caption_end": "04:32"
+    },
+    {
+      "step_caption": "Tuck the sterile drape containing the tubing ends under the patient's leg.",
+      "step_caption_start": "04:32",
+      "step_caption_end": "04:44"
+    }
+  ],
+  "video_length": 486
+}

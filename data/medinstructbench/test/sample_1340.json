@@ -1,0 +1,32 @@
+{
+  "sample_id": 1340,
+  "question": "How should you excercise to get lower abs muscles?",
+  "video_id": "YdJ_SnygbM4",
+  "segment_start": "03:21",
+  "segment_end": "04:38",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie back on the mat to get into position for the lower abs exercises.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Perform double straight leg raises for 20 seconds, keeping the back flat and the belly button drawn in while lifting the pelvis toward the chest.",
+      "step_caption_start": "03:37",
+      "step_caption_end": "03:59"
+    },
+    {
+      "step_caption": "Perform oblique leg raises by lowering the feet down and to the left, then pulling them up toward the right shoulder.",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:18"
+    },
+    {
+      "step_caption": "Switch sides: lower the feet down and to the right, then pull them up toward the left shoulder.",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:38"
+    }
+  ],
+  "video_length": 715
+}

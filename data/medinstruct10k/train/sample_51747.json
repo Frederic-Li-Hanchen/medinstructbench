@@ -1,0 +1,20 @@
+{
+  "sample_id": 51747,
+  "video_id": "hLbbwq9bchw",
+  "question": "how to check for pulse and breathing",
+  "segment_start": "06:56",
+  "segment_end": "07:19",
+  "steps_list": [
+    {
+      "step_caption": "Place two fingers on the neck to check for a pulse.",
+      "step_caption_start": "06:56",
+      "step_caption_end": "07:08"
+    },
+    {
+      "step_caption": "Place your ear near the patient's mouth and look at the chest to check for breathing for up to ten seconds.",
+      "step_caption_start": "07:08",
+      "step_caption_end": "07:19"
+    }
+  ],
+  "video_length": 768
+}

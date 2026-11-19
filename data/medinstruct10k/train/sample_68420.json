@@ -1,0 +1,35 @@
+{
+  "sample_id": 68420,
+  "video_id": "n5nVpcIlNAA",
+  "question": "how to apply cut seal on the wound?",
+  "segment_start": "01:40",
+  "segment_end": "02:32",
+  "steps_list": [
+    {
+      "step_caption": "Clean and dry the wound",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Evert the skin edges so that it is not rolled inwards and meet perfectly",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Hold the cut seal ampoule upwards and break it",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Aspirate the contents in the sterile dropper provided with it",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Stabilize the wound edges and apply the cut seal in the form of tiny droplets",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:32"
+    }
+  ],
+  "video_length": 151
+}

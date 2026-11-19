@@ -1,0 +1,30 @@
+{
+  "sample_id": 24104,
+  "video_id": "-cQawl1w5zw",
+  "question": "how to advance a catheter out of its sterile packaging bag using a sliding gripper",
+  "segment_start": "02:53",
+  "segment_end": "03:34",
+  "steps_list": [
+    {
+      "step_caption": "Position your hand around the blue sliding gripper.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Push the sliding gripper forward to advance the catheter.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Pull the sliding gripper backward without applying pressure.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Repeat the forward and backward sliding motions to continue advancing the catheter.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:34"
+    }
+  ],
+  "video_length": 474
+}

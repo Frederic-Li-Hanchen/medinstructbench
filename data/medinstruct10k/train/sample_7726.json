@@ -1,0 +1,25 @@
+{
+  "sample_id": 7726,
+  "video_id": "xCWL1dvvesk",
+  "question": "how to don PPE and prepare saline for wound irrigation",
+  "segment_start": "06:22",
+  "segment_end": "06:59",
+  "steps_list": [
+    {
+      "step_caption": "Put on an isolation gown.",
+      "step_caption_start": "06:22",
+      "step_caption_end": "06:43"
+    },
+    {
+      "step_caption": "Put on gloves.",
+      "step_caption_start": "06:43",
+      "step_caption_end": "06:51"
+    },
+    {
+      "step_caption": "Draw up saline into a syringe.",
+      "step_caption_start": "06:51",
+      "step_caption_end": "06:59"
+    }
+  ],
+  "video_length": 513
+}

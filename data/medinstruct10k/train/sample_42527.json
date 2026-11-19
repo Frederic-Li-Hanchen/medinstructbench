@@ -1,0 +1,20 @@
+{
+  "sample_id": 42527,
+  "video_id": "cvBYWa3nsd4",
+  "question": "how to test for colon cancer?",
+  "segment_start": "01:08",
+  "segment_end": "01:20",
+  "steps_list": [
+    {
+      "step_caption": "Smear a stool sample onto a test card.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Apply developer solution to the stool sample.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:20"
+    }
+  ],
+  "video_length": 166
+}

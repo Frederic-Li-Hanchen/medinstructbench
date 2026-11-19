@@ -1,0 +1,40 @@
+{
+  "sample_id": 56934,
+  "video_id": "v8LtkK2KLtI",
+  "question": "how to treat a child with a seizure?",
+  "segment_start": "05:24",
+  "segment_end": "05:59",
+  "steps_list": [
+    {
+      "step_caption": "Begin CPR if breathing and heartbeat stop.",
+      "step_caption_start": "05:24",
+      "step_caption_end": "05:28"
+    },
+    {
+      "step_caption": "Inform the rescue squad of the medication administered.",
+      "step_caption_start": "05:28",
+      "step_caption_end": "05:37"
+    },
+    {
+      "step_caption": "Dispose of all used equipment and medicine safely out of the reach of children.",
+      "step_caption_start": "05:37",
+      "step_caption_end": "05:44"
+    },
+    {
+      "step_caption": "Remove gloves and wash your hands.",
+      "step_caption_start": "05:44",
+      "step_caption_end": "05:47"
+    },
+    {
+      "step_caption": "Document the date, time, and dose of medication given.",
+      "step_caption_start": "05:47",
+      "step_caption_end": "05:54"
+    },
+    {
+      "step_caption": "Follow up with the parent or guardian and healthcare provider as needed.",
+      "step_caption_start": "05:54",
+      "step_caption_end": "05:59"
+    }
+  ],
+  "video_length": 359
+}

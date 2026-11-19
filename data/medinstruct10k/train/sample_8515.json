@@ -1,0 +1,35 @@
+{
+  "sample_id": 8515,
+  "video_id": "AcMI27VkmPA",
+  "question": "how to take out your contacts?",
+  "segment_start": "05:25",
+  "segment_end": "06:59",
+  "steps_list": [
+    {
+      "step_caption": "Empty the used solution from the contact case.",
+      "step_caption_start": "05:25",
+      "step_caption_end": "05:57"
+    },
+    {
+      "step_caption": "Rinse out the contact case with solution.",
+      "step_caption_start": "05:57",
+      "step_caption_end": "06:11"
+    },
+    {
+      "step_caption": "Fill both sides of the case with clean solution.",
+      "step_caption_start": "06:11",
+      "step_caption_end": "06:25"
+    },
+    {
+      "step_caption": "Pull down your bottom lid, pinch the contact lens, and remove it from your eye.",
+      "step_caption_start": "06:25",
+      "step_caption_end": "06:44"
+    },
+    {
+      "step_caption": "Place the contact lens in the case and screw on the lid.",
+      "step_caption_start": "06:44",
+      "step_caption_end": "06:59"
+    }
+  ],
+  "video_length": 509
+}

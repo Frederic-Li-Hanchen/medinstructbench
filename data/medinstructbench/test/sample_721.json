@@ -1,0 +1,37 @@
+{
+  "sample_id": 721,
+  "question": "How to stop the bleeding in severed fingers? ",
+  "video_id": "4zyM_6VyDAk",
+  "segment_start": "00:21",
+  "segment_end": "01:05",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Apply gauze or a bandage directly to the severed finger site to slow the bleeding, without rubbing any exposed bone.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Hold steady direct pressure on the wound.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Tape the gauze down securely over the wound.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Elevate the injured hand.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Have the patient sit or lie down to prevent dizziness.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:05"
+    }
+  ],
+  "video_length": 147
+}

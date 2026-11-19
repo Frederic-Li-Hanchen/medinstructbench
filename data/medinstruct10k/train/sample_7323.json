@@ -1,0 +1,25 @@
+{
+  "sample_id": 7323,
+  "video_id": "IyScDxUA1fQ",
+  "question": "how to use a plaque disclosing applicator to identify dental plaque?",
+  "segment_start": "00:14",
+  "segment_end": "01:02",
+  "steps_list": [
+    {
+      "step_caption": "Snap the head of the applicator to release the disclosing liquid.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Apply the liquid onto the teeth, then have the patient swish and rinse.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Shine a light on the teeth to identify the dental plaque.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:02"
+    }
+  ],
+  "video_length": 125
+}

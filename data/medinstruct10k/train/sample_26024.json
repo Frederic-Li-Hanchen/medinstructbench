@@ -1,0 +1,20 @@
+{
+  "sample_id": 26024,
+  "video_id": "xYQzh90Y5mw",
+  "question": "how to walk up and down stairs with crutches",
+  "segment_start": "01:34",
+  "segment_end": "02:50",
+  "steps_list": [
+    {
+      "step_caption": "Walk down the stairs by placing the crutches down first, then the bad leg, and finally the good leg.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Walk up the stairs by stepping up with the good leg first, followed by the bad leg and crutches.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:50"
+    }
+  ],
+  "video_length": 170
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 978,
+  "question": "How to do a single leg bridge to strengthen the glutes?",
+  "video_id": "GFus5TyIlCM",
+  "segment_start": "03:20",
+  "segment_end": "03:41",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back with one knee bent and the other leg held out straight.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Push through the bent leg's hip to lift your hips toward the ceiling, keeping the other leg straight, and repeat.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:41"
+    }
+  ],
+  "video_length": 581
+}

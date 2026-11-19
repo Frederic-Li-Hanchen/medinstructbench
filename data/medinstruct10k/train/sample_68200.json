@@ -1,0 +1,50 @@
+{
+  "sample_id": 68200,
+  "video_id": "S2_EU1T-o-g",
+  "question": "how to wrap a wound using a pressure applicator?",
+  "segment_start": "01:33",
+  "segment_end": "03:18",
+  "steps_list": [
+    {
+      "step_caption": "Rip open the outer and inner packaging to remove the bandage, and unfold it.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Place the sterile pad on the wound, offsetting the pressure applicator, and wrap one revolution.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Insert the bandage into the pressure applicator and begin wrapping in the opposite direction, tightening as you go.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Once the wrap is complete, insert one side of the closure bar into the fabric folds to secure.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "To achieve more pressure, twist the cloth leader on top of the pressure applicator each time you wrap, then close it.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Wrap below and above the initial revolution to ensure no outside debris contacts the wound, then secure the wrap.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:49"
+    },
+    {
+      "step_caption": "For self-application, insert the leader into the pressure applicator to create a loop, bring the pad to the wound, and wrap to secure.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Alternatively, use the cloth loop near the pressure applicator for self-application, bring the pad to the wound, wrap, and close.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:18"
+    }
+  ],
+  "video_length": 408
+}

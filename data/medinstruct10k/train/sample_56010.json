@@ -1,0 +1,25 @@
+{
+  "sample_id": 56010,
+  "video_id": "vPsA7SyuKZo",
+  "question": "how to go up stairs with crutches?",
+  "segment_start": "03:40",
+  "segment_end": "04:07",
+  "steps_list": [
+    {
+      "step_caption": "Push down on the handle of the crutch and railing.",
+      "step_caption_start": "03:40",
+      "step_caption_end": "03:47"
+    },
+    {
+      "step_caption": "Lift your good leg onto the stair and follow with the crutch.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "03:54"
+    },
+    {
+      "step_caption": "Continue up the stairs leading with your good foot.",
+      "step_caption_start": "03:54",
+      "step_caption_end": "04:07"
+    }
+  ],
+  "video_length": 412
+}

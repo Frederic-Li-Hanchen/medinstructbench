@@ -1,0 +1,25 @@
+{
+  "sample_id": 54006,
+  "video_id": "xICBWe-UbTo",
+  "question": "how to apply kinesiology tape for calf pain?",
+  "segment_start": "01:50",
+  "segment_end": "03:10",
+  "steps_list": [
+    {
+      "step_caption": "Round the corners of the tape.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Apply the first strip of tape horizontally just above the point of pain.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Apply the second strip of tape horizontally just below the point of pain.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "03:10"
+    }
+  ],
+  "video_length": 245
+}

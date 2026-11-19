@@ -1,0 +1,35 @@
+{
+  "sample_id": 16018,
+  "video_id": "AybNZNl_UUY",
+  "question": "how to measure the flexion of the hand?",
+  "segment_start": "00:00",
+  "segment_end": "00:52",
+  "steps_list": [
+    {
+      "step_caption": "Place the arm on the support and position the palm vertically.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:09"
+    },
+    {
+      "step_caption": "Place the goniometer on the hand to measure the index finger joint.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:13"
+    },
+    {
+      "step_caption": "Align the stationary and movable arms of the goniometer over the hand.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Bend the finger to its maximum.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Look at the goniometer to read the result.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:52"
+    }
+  ],
+  "video_length": 51
+}

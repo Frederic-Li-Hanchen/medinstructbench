@@ -1,0 +1,35 @@
+{
+  "sample_id": 11150,
+  "video_id": "WDahvhgSL78",
+  "question": "how to attach the tape to the skin?",
+  "segment_start": "00:26",
+  "segment_end": "02:06",
+  "steps_list": [
+    {
+      "step_caption": "Find an anchor point and apply it to the skin.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Apply 50% tension while taping under the foot.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Release the end of the tape.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Activate the glue by causing friction and heat.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Take the second strip and pull to tear the paper.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "02:06"
+    }
+  ],
+  "video_length": 276
+}

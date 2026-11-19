@@ -1,0 +1,30 @@
+{
+  "sample_id": 67011,
+  "video_id": "5I_DqhTBD4w",
+  "question": "how to apply tape to treat plantar fasciitis?",
+  "segment_start": "00:00",
+  "segment_end": "02:07",
+  "steps_list": [
+    {
+      "step_caption": "Wrap a long strip of tape horizontally around the heel.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Place a piece of tape vertically at the bottom of the heel.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Overlap the initial vertical tape with a second strip.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Overlap the second vertical tape with a third strip.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:07"
+    }
+  ],
+  "video_length": 131
+}

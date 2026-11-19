@@ -1,0 +1,30 @@
+{
+  "sample_id": 7487,
+  "video_id": "0qte35JcO8I",
+  "question": "how to clean your clear retainer?",
+  "segment_start": "03:21",
+  "segment_end": "03:52",
+  "steps_list": [
+    {
+      "step_caption": "Remove the clear retainer from your teeth.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:33"
+    },
+    {
+      "step_caption": "Apply a small amount of toothpaste onto a toothbrush.",
+      "step_caption_start": "03:33",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Brush the inside of the clear retainer using warm water and toothpaste.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "03:48"
+    },
+    {
+      "step_caption": "Rinse the retainer out, flip it over, and clean the other side.",
+      "step_caption_start": "03:48",
+      "step_caption_end": "03:52"
+    }
+  ],
+  "video_length": 276
+}

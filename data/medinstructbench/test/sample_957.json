@@ -1,0 +1,42 @@
+{
+  "sample_id": 957,
+  "question": "How to empty the drain from the tube?",
+  "video_id": "khhgqXuZk2g",
+  "segment_start": "08:55",
+  "segment_end": "09:59",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands before stripping the drain.",
+      "step_caption_start": "08:55",
+      "step_caption_end": "09:19"
+    },
+    {
+      "step_caption": "Firmly hold the drain near the insertion site with your non-dominant hand without moving it.",
+      "step_caption_start": "09:19",
+      "step_caption_end": "09:26"
+    },
+    {
+      "step_caption": "Place an alcohol prep pad around the drain close to the stitch with your dominant hand.",
+      "step_caption_start": "09:26",
+      "step_caption_end": "09:33"
+    },
+    {
+      "step_caption": "Gently pinch the drain through the alcohol prep pad with your thumb and first finger.",
+      "step_caption_start": "09:33",
+      "step_caption_end": "09:38"
+    },
+    {
+      "step_caption": "Slide the alcohol prep pad down the entire length of the drain until your fingers reach the top of the bulb, moving the fluid into the bulb.",
+      "step_caption_start": "09:38",
+      "step_caption_end": "09:57"
+    },
+    {
+      "step_caption": "Repeat the stripping procedure for each drain.",
+      "step_caption_start": "09:57",
+      "step_caption_end": "09:59"
+    }
+  ],
+  "video_length": 1011
+}

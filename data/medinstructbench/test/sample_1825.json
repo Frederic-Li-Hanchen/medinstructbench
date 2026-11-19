@@ -1,0 +1,22 @@
+{
+  "sample_id": 1825,
+  "question": "How to perform the Heimlich maneuver?",
+  "video_id": "ljL9JcK6RnM",
+  "segment_start": "00:13",
+  "segment_end": "00:45",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Line your upper abdomen up against the back of a chair and thrust yourself onto it.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Hunch over and thrust your fist into your stomach repeatedly until the food is expelled.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:45"
+    }
+  ],
+  "video_length": 55
+}

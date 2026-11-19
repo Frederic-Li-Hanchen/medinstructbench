@@ -1,0 +1,30 @@
+{
+  "sample_id": 57953,
+  "video_id": "uJW20fTVkmk",
+  "question": "how to make a homemade cold pack",
+  "segment_start": "00:41",
+  "segment_end": "01:25",
+  "steps_list": [
+    {
+      "step_caption": "Pour one cup of rubbing alcohol into a ziploc bag.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Add four cups of water to the bag and mix.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Remove all air from the bag and zip it closed.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Enclose the bag inside a second ziploc bag to prevent leaks.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:25"
+    }
+  ],
+  "video_length": 105
+}

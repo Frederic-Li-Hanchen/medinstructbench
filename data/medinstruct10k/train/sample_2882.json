@@ -1,0 +1,25 @@
+{
+  "sample_id": 2882,
+  "video_id": "upEgTfrtYGg",
+  "question": "how to use a rats tourniquet?",
+  "segment_start": "00:19",
+  "segment_end": "00:42",
+  "steps_list": [
+    {
+      "step_caption": "Set up a pulse oximeter and a stopwatch to monitor the pulse.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Insert three fingers into the three-finger loop of the tourniquet.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Locate the cleat and grasp the strap to prepare for application.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:42"
+    }
+  ],
+  "video_length": 115
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 16162,
+  "video_id": "aiZBhzqjRnE",
+  "question": "how to treat sunburn with aloe vera gel?",
+  "segment_start": "02:05",
+  "segment_end": "02:33",
+  "steps_list": [
+    {
+      "step_caption": "Wash your skin to remove sunblock lotion.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Obtain a fresh aloe vera plant.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Cut a leaf from the aloe vera plant.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:33"
+    }
+  ],
+  "video_length": 365
+}

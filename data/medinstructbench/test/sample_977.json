@@ -1,0 +1,32 @@
+{
+  "sample_id": 977,
+  "question": "How can I do bridges to strengthen the glutes?",
+  "video_id": "GFus5TyIlCM",
+  "segment_start": "02:52",
+  "segment_end": "03:13",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back with your knees bent.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Squeeze your buttocks together to contract the glutes.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Lift your hips off the ground, pushing your pelvis toward the ceiling, and hold the bridge position for about three seconds.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Lower your hips back down slowly.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:13"
+    }
+  ],
+  "video_length": 581
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 124,
+  "question": "How to apply direct pressure on open wound direct pressure?",
+  "video_id": "EppQNxRX6zs",
+  "segment_start": "00:01",
+  "segment_end": "00:06",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Apply direct pressure to the open wound with a gauze pad.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:04"
+    },
+    {
+      "step_caption": "Elevate the injured arm while maintaining pressure on the wound.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:06"
+    }
+  ],
+  "video_length": 48
+}

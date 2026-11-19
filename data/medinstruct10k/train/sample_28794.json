@@ -1,0 +1,40 @@
+{
+  "sample_id": 28794,
+  "video_id": "QGpk5Nb6UrQ",
+  "question": "how to use a stethoscope and its diaphragm and bell components",
+  "segment_start": "01:39",
+  "segment_end": "04:36",
+  "steps_list": [
+    {
+      "step_caption": "Identify the diaphragm and bell components on the stethoscope.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Turn the chest piece until it clicks to engage the desired side.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Identify the diaphragm for high-pitched sounds and the bell for low-pitched sounds.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Press the diaphragm firmly against the skin to listen to high-pitched sounds.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:43"
+    },
+    {
+      "step_caption": "Place the bell gently on the skin to listen to low-pitched sounds.",
+      "step_caption_start": "03:43",
+      "step_caption_end": "04:15"
+    },
+    {
+      "step_caption": "Angle the earpieces forward before inserting them into your ears.",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:36"
+    }
+  ],
+  "video_length": 339
+}

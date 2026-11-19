@@ -1,0 +1,22 @@
+{
+  "sample_id": 565,
+  "question": "How to perform chin tucks to treat a pinched nerve or neck pain?",
+  "video_id": "i3Pvv1FbD7o",
+  "segment_start": "04:05",
+  "segment_end": "04:50",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Tuck your chin straight back, as if bringing your chin toward your Adam's apple.",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:27"
+    },
+    {
+      "step_caption": "Sit in a chair and hold a soft ball to begin the next exercise.",
+      "step_caption_start": "04:27",
+      "step_caption_end": "04:50"
+    }
+  ],
+  "video_length": 798
+}

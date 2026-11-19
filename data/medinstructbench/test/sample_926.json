@@ -1,0 +1,37 @@
+{
+  "sample_id": 926,
+  "question": "How to sit up properly with a stiff neck?",
+  "video_id": "WNW1qzf4qbk",
+  "segment_start": "03:26",
+  "segment_end": "04:19",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Roll up the towel and wrap it back around your neck for support before moving.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:49"
+    },
+    {
+      "step_caption": "Roll onto one side with the towel supporting your neck.",
+      "step_caption_start": "03:49",
+      "step_caption_end": "03:57"
+    },
+    {
+      "step_caption": "Push up sideways with your arm and slowly sit up over the side of the bed.",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:11"
+    },
+    {
+      "step_caption": "Take the towel off from around your neck.",
+      "step_caption_start": "04:11",
+      "step_caption_end": "04:15"
+    },
+    {
+      "step_caption": "Remove the warm pack from your neck.",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:19"
+    }
+  ],
+  "video_length": 430
+}

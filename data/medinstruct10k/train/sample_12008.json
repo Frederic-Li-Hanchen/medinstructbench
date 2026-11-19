@@ -1,0 +1,20 @@
+{
+  "sample_id": 12008,
+  "video_id": "GDuhatOr3go",
+  "question": "how to use an external defibrillator for pacing?",
+  "segment_start": "01:45",
+  "segment_end": "01:59",
+  "steps_list": [
+    {
+      "step_caption": "Press the shock button to deliver a synchronized shock.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Turn the dial to the pacer setting to use the defibrillator as a pacemaker.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "01:59"
+    }
+  ],
+  "video_length": 250
+}

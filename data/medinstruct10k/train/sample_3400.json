@@ -1,0 +1,30 @@
+{
+  "sample_id": 3400,
+  "video_id": "BzvzCOu_l5c",
+  "question": "how to raise the bed for a person with a spinal cord injury?",
+  "segment_start": "00:22",
+  "segment_end": "00:53",
+  "steps_list": [
+    {
+      "step_caption": "Ensure the patient can tolerate laying flat.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Lower the head of the bed.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Put on clean gloves.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Raise the bed to a comfortable working height.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:53"
+    }
+  ],
+  "video_length": 384
+}

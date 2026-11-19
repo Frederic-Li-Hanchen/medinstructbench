@@ -1,0 +1,30 @@
+{
+  "sample_id": 58827,
+  "video_id": "po2iLU4Ur9w",
+  "question": "how to apply a makeshift tourniquet and stabilize an impaled object",
+  "segment_start": "06:23",
+  "segment_end": "09:02",
+  "steps_list": [
+    {
+      "step_caption": "Tie a wide bandage above the bleeding site.",
+      "step_caption_start": "06:23",
+      "step_caption_end": "07:00"
+    },
+    {
+      "step_caption": "Rotate the pen to tighten the tourniquet.",
+      "step_caption_start": "07:00",
+      "step_caption_end": "07:17"
+    },
+    {
+      "step_caption": "Do not remove an impaled object.",
+      "step_caption_start": "07:17",
+      "step_caption_end": "07:59"
+    },
+    {
+      "step_caption": "Stabilize the impaled object with bulky dressings.",
+      "step_caption_start": "07:59",
+      "step_caption_end": "09:02"
+    }
+  ],
+  "video_length": 649
+}

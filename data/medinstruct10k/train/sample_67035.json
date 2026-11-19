@@ -1,0 +1,35 @@
+{
+  "sample_id": 67035,
+  "video_id": "GSfa88kfO7M",
+  "question": "how are surgical instruments inspected and sterilized?",
+  "segment_start": "01:58",
+  "segment_end": "03:56",
+  "steps_list": [
+    {
+      "step_caption": "Wash the surgical instruments using computer-controlled thermo-disinfectors.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Inspect the functional features and general condition of the surgical instruments.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Package and seal the instruments in packets or appropriate containers.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Sterilize the containers and individual instruments in an autoclave.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Store the surgical instruments in suitable cabinets for reuse.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:56"
+    }
+  ],
+  "video_length": 237
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 670,
+  "question": "How to treat neck and back pain by performing chin tucks?",
+  "video_id": "5AAL2RcIxM8",
+  "segment_start": "02:50",
+  "segment_end": "03:50",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit in a chair to prepare for chin tucks.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Sit in good posture and tuck your chin straight back, without tilting it up or down.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:35"
+    },
+    {
+      "step_caption": "Apply overpressure to the chin with your fingers during the chin tuck.",
+      "step_caption_start": "03:35",
+      "step_caption_end": "03:50"
+    }
+  ],
+  "video_length": 560
+}

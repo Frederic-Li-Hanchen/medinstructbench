@@ -1,0 +1,40 @@
+{
+  "sample_id": 56556,
+  "video_id": "L3SIlxdLGxI",
+  "question": "how to use a tooth and gum brush?",
+  "segment_start": "02:01",
+  "segment_end": "04:09",
+  "steps_list": [
+    {
+      "step_caption": "Place half of the brush on the gums and the other half on the teeth.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Start at the back and brush the outer surfaces of the teeth.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Brush the inner surfaces of the teeth, spending a few seconds on each tooth.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Brush the chewing surfaces of the teeth.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:26"
+    },
+    {
+      "step_caption": "Use an interproximal brush and dental floss before brushing.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:42"
+    },
+    {
+      "step_caption": "Apply a pea-sized amount of toothpaste onto the toothbrush.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "04:09"
+    }
+  ],
+  "video_length": 368
+}

@@ -1,0 +1,45 @@
+{
+  "sample_id": 54098,
+  "video_id": "RBl-lMHlDu0",
+  "question": "how to prepare glucagon syringe?",
+  "segment_start": "03:54",
+  "segment_end": "05:12",
+  "steps_list": [
+    {
+      "step_caption": "Remove the gray cap from the vial",
+      "step_caption_start": "03:54",
+      "step_caption_end": "04:00"
+    },
+    {
+      "step_caption": "Remove the cap from the syringe",
+      "step_caption_start": "04:00",
+      "step_caption_end": "04:04"
+    },
+    {
+      "step_caption": "Push the diluent from the syringe into the vial",
+      "step_caption_start": "04:04",
+      "step_caption_end": "04:24"
+    },
+    {
+      "step_caption": "Gently swirl the vial to mix the solution",
+      "step_caption_start": "04:24",
+      "step_caption_end": "04:34"
+    },
+    {
+      "step_caption": "Withdraw the glucagon solution into the syringe",
+      "step_caption_start": "04:34",
+      "step_caption_end": "04:52"
+    },
+    {
+      "step_caption": "Remove air bubbles from the syringe",
+      "step_caption_start": "04:52",
+      "step_caption_end": "05:05"
+    },
+    {
+      "step_caption": "Recheck the five rights to ensure the correct medication",
+      "step_caption_start": "05:05",
+      "step_caption_end": "05:12"
+    }
+  ],
+  "video_length": 439
+}

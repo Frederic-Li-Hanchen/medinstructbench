@@ -1,0 +1,25 @@
+{
+  "sample_id": 13657,
+  "video_id": "4MEKcT-N_0o",
+  "question": "how to perform lunges with a step?",
+  "segment_start": "00:20",
+  "segment_end": "00:58",
+  "steps_list": [
+    {
+      "step_caption": "Step forward into a lunge, ensuring your knee stays directly over your foot.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Perform forward lunges continuously across the length of the shallow end.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Reverse your direction to perform backward lunges across the pool.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:58"
+    }
+  ],
+  "video_length": 60
+}

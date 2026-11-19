@@ -1,0 +1,25 @@
+{
+  "sample_id": 64903,
+  "video_id": "PEODCkW1gGs",
+  "question": "how to apply a tactical tourniquet?",
+  "segment_start": "01:52",
+  "segment_end": "02:45",
+  "steps_list": [
+    {
+      "step_caption": "Place the tourniquet above the wound and tighten the constricting band.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Turn the windlass to tighten the tourniquet and stop the bleeding.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Lock the windlass in place to secure the tourniquet.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:45"
+    }
+  ],
+  "video_length": 198
+}

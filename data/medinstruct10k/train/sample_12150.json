@@ -1,0 +1,20 @@
+{
+  "sample_id": 12150,
+  "video_id": "L4J1YCR9pAc",
+  "question": "how to turn on an automated external defibrillator (AED) and hear voice prompts?",
+  "segment_start": "09:56",
+  "segment_end": "10:03",
+  "steps_list": [
+    {
+      "step_caption": "Open the lid to turn on the automated external defibrillator (AED).",
+      "step_caption_start": "09:56",
+      "step_caption_end": "09:58"
+    },
+    {
+      "step_caption": "Listen to the voice prompts from the AED.",
+      "step_caption_start": "09:58",
+      "step_caption_end": "10:03"
+    }
+  ],
+  "video_length": 818
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 52022,
+  "video_id": "L5PPi7hBgWQ",
+  "question": "how to perform lung auscultation using a stethoscope?",
+  "segment_start": "04:45",
+  "segment_end": "05:31",
+  "steps_list": [
+    {
+      "step_caption": "Start auscultation on the posterior chest by moving the stethoscope in a side-to-side and downward pattern.",
+      "step_caption_start": "04:45",
+      "step_caption_end": "05:14"
+    },
+    {
+      "step_caption": "Compare the lung sounds symmetrically on both sides of the chest.",
+      "step_caption_start": "05:14",
+      "step_caption_end": "05:31"
+    }
+  ],
+  "video_length": 796
+}

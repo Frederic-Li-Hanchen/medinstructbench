@@ -1,0 +1,32 @@
+{
+  "sample_id": 610,
+  "question": "How to get the most benefit out a knee extension exercise for pain relief?",
+  "video_id": "VWMxjFuYHPc",
+  "segment_start": "09:36",
+  "segment_end": "10:10",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Perform a seated knee extension (long arc quad) by straightening the leg out in front of you.",
+      "step_caption_start": "09:36",
+      "step_caption_end": "09:45"
+    },
+    {
+      "step_caption": "Pull the toes up at the end of the extension to contract the quadriceps.",
+      "step_caption_start": "09:45",
+      "step_caption_end": "09:55"
+    },
+    {
+      "step_caption": "Alternatively, straighten the leg without pulling the toes up.",
+      "step_caption_start": "09:55",
+      "step_caption_end": "09:58"
+    },
+    {
+      "step_caption": "Extend the knee again and pull the toes up for maximum quadriceps benefit.",
+      "step_caption_start": "09:58",
+      "step_caption_end": "10:10"
+    }
+  ],
+  "video_length": 806
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 15993,
+  "video_id": "EAhhrkvrmjk",
+  "question": "how to measure the rotation of the hip?",
+  "segment_start": "06:00",
+  "segment_end": "06:12",
+  "steps_list": [
+    {
+      "step_caption": "Stabilize the patient's knee and grasp the ankle.",
+      "step_caption_start": "06:00",
+      "step_caption_end": "06:06"
+    },
+    {
+      "step_caption": "Move the lower leg outward to assess internal rotation of the hip.",
+      "step_caption_start": "06:06",
+      "step_caption_end": "06:12"
+    }
+  ],
+  "video_length": 478
+}

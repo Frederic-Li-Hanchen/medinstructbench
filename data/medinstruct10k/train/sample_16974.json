@@ -1,0 +1,30 @@
+{
+  "sample_id": 16974,
+  "video_id": "fHXOPun1cOs",
+  "question": "how to properly brush your teeth to prevent gum disease?",
+  "segment_start": "02:36",
+  "segment_end": "03:23",
+  "steps_list": [
+    {
+      "step_caption": "Begin by brushing the inside surfaces of the lower and upper jaw.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:56"
+    },
+    {
+      "step_caption": "Move on to brush the outside surfaces of the teeth.",
+      "step_caption_start": "02:56",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Brush the chewing surfaces and the anterior teeth.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:09"
+    },
+    {
+      "step_caption": "Check if the teeth are well cleaned using plaque disclosing tablets.",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:23"
+    }
+  ],
+  "video_length": 294
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 27947,
+  "video_id": "EyaV4aNnCwI",
+  "question": "how to clean the inside of the hearing aid?",
+  "segment_start": "00:22",
+  "segment_end": "01:48",
+  "steps_list": [
+    {
+      "step_caption": "Clean the outside of the hearing aid with a cloth and a brush.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Detach the tube from the hearing aid and wipe it clean.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Insert the cleaning wire into the tube and push it all the way through.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Reattach the clean tube onto the hearing aid.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:48"
+    }
+  ],
+  "video_length": 129
+}

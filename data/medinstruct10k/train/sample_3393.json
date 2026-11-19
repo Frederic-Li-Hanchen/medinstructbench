@@ -1,0 +1,30 @@
+{
+  "sample_id": 3393,
+  "video_id": "DUu-y3Oc-Us",
+  "question": "how to take a baby's temperature using a digital rectal thermometer?",
+  "segment_start": "00:14",
+  "segment_end": "00:47",
+  "steps_list": [
+    {
+      "step_caption": "Clean the thermometer with rubbing alcohol or soap and warm water.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Coat the tip of the thermometer with petroleum jelly.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Position your baby on his back or on his belly across your lap.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Turn the thermometer on, insert the tip gently, and wait for it to beep before removing it.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:47"
+    }
+  ],
+  "video_length": 118
+}

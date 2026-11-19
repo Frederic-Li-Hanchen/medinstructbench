@@ -1,0 +1,22 @@
+{
+  "sample_id": 1431,
+  "question": "How to regain bending in the knee through prone extension hangs after surgery?",
+  "video_id": "7TAslg8p2Vo",
+  "segment_start": "04:02",
+  "segment_end": "04:19",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie prone on the table and let your heels hang over the edge.",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:07"
+    },
+    {
+      "step_caption": "Strap an ankle weight around the ankle and let the weighted leg hang to straighten the knee.",
+      "step_caption_start": "04:07",
+      "step_caption_end": "04:19"
+    }
+  ],
+  "video_length": 304
+}

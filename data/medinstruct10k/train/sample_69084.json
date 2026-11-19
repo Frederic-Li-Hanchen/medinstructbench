@@ -1,0 +1,30 @@
+{
+  "sample_id": 69084,
+  "video_id": "RFncdUfaJNg",
+  "question": "how to apply a tourniquet?",
+  "segment_start": "01:24",
+  "segment_end": "01:53",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the tourniquet around the patient's arm without letting it roll.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Grasp the ends of the tourniquet to prepare for tightening.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Pull the strap tightly to apply tension.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Place your pointer finger under the tourniquet.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:53"
+    }
+  ],
+  "video_length": 187
+}

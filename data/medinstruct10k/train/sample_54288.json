@@ -1,0 +1,25 @@
+{
+  "sample_id": 54288,
+  "video_id": "61FlJc9I7O0",
+  "question": "how to brush your teeth with an electric toothbrush?",
+  "segment_start": "00:12",
+  "segment_end": "01:28",
+  "steps_list": [
+    {
+      "step_caption": "Choose an electric toothbrush with a round head to easily access back molars.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Time your brushing session for two minutes using a self-timer or by watching a television program.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Hold the electric toothbrush against your teeth and let the oscillating motion clean without using manual hand strokes.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:28"
+    }
+  ],
+  "video_length": 162
+}

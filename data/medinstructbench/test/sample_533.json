@@ -1,0 +1,47 @@
+{
+  "sample_id": 533,
+  "question": "How to sleep properly without hurting your shoulder?",
+  "video_id": "K8-ruqhKhF4",
+  "segment_start": "05:11",
+  "segment_end": "06:54",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie down on your back.",
+      "step_caption_start": "05:11",
+      "step_caption_end": "05:17"
+    },
+    {
+      "step_caption": "Place a pillow on your torso under the painful arm to support it.",
+      "step_caption_start": "05:17",
+      "step_caption_end": "05:40"
+    },
+    {
+      "step_caption": "Roll onto your side with the painful shoulder on top, supported on a pillow.",
+      "step_caption_start": "05:40",
+      "step_caption_end": "05:51"
+    },
+    {
+      "step_caption": "Place a second pillow in front of your chest and rest the painful top arm on it for support.",
+      "step_caption_start": "05:51",
+      "step_caption_end": "06:28"
+    },
+    {
+      "step_caption": "Arrange two pillows to form a small canal between them for the painful shoulder if you tend to roll onto that side.",
+      "step_caption_start": "06:28",
+      "step_caption_end": "06:39"
+    },
+    {
+      "step_caption": "Lie on the painful side with the shoulder in the pillow canal.",
+      "step_caption_start": "06:39",
+      "step_caption_end": "06:50"
+    },
+    {
+      "step_caption": "Lean back slightly to take more pressure off the shoulder.",
+      "step_caption_start": "06:50",
+      "step_caption_end": "06:54"
+    }
+  ],
+  "video_length": 795
+}

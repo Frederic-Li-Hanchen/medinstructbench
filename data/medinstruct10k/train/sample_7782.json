@@ -1,0 +1,25 @@
+{
+  "sample_id": 7782,
+  "video_id": "NPf9PWJJzoo",
+  "question": "how to treat a cut?",
+  "segment_start": "00:09",
+  "segment_end": "01:24",
+  "steps_list": [
+    {
+      "step_caption": "Apply pressure to the cut with a gauze pad.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Wrap a bandage around the arm to secure the gauze.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Apply a dressing directly to any facial lacerations.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:24"
+    }
+  ],
+  "video_length": 103
+}

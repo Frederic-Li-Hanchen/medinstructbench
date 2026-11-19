@@ -1,0 +1,45 @@
+{
+  "sample_id": 61392,
+  "video_id": "QWeHy7W669A",
+  "question": "how to draw urine from a catheter?",
+  "segment_start": "01:20",
+  "segment_end": "03:31",
+  "steps_list": [
+    {
+      "step_caption": "Put on gloves.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Expose the patient.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Clamp the catheter below the port.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Clean the port with an alcohol swab.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Insert a syringe into the port and draw urine.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:49"
+    },
+    {
+      "step_caption": "Inject the urine into a specimen container.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Unclamp the catheter and dispose of the needle.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:31"
+    }
+  ],
+  "video_length": 303
+}

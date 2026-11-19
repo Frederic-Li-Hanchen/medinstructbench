@@ -1,0 +1,25 @@
+{
+  "sample_id": 8039,
+  "video_id": "EM8F7ufTXrc",
+  "question": "how to climb stairs with crutches",
+  "segment_start": "00:39",
+  "segment_end": "01:13",
+  "steps_list": [
+    {
+      "step_caption": "Step onto the stair with your uninjured leg.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Bring your crutches and injured leg up to the same stair.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Repeat the process to continue climbing the stairs.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:13"
+    }
+  ],
+  "video_length": 242
+}

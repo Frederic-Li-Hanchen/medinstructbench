@@ -1,0 +1,30 @@
+{
+  "sample_id": 47113,
+  "video_id": "9axgLnPzGRc",
+  "question": "how to bandage a wound?",
+  "segment_start": "07:14",
+  "segment_end": "09:39",
+  "steps_list": [
+    {
+      "step_caption": "Place the wound pad over the injury.",
+      "step_caption_start": "07:14",
+      "step_caption_end": "07:31"
+    },
+    {
+      "step_caption": "Pull out a long piece of bandage wrap.",
+      "step_caption_start": "07:31",
+      "step_caption_end": "07:50"
+    },
+    {
+      "step_caption": "Wrap the bandage around the hand to secure the pad.",
+      "step_caption_start": "07:50",
+      "step_caption_end": "08:39"
+    },
+    {
+      "step_caption": "Finish wrapping and inspect the bandaged wound.",
+      "step_caption_start": "08:39",
+      "step_caption_end": "09:39"
+    }
+  ],
+  "video_length": 614
+}

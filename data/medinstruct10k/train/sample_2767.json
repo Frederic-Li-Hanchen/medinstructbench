@@ -1,0 +1,40 @@
+{
+  "sample_id": 2767,
+  "video_id": "kyRDJCAs9Vo",
+  "question": "how to use a tourniquet?",
+  "segment_start": "00:52",
+  "segment_end": "01:44",
+  "steps_list": [
+    {
+      "step_caption": "Apply pressure on the wound and open the tourniquet.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Place the tourniquet around the injured leg.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Click the tourniquet in place and pull out the slack.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Turn the windlass.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Secure the windlass in place.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Reassure the injured person and call EMS.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 115
+}

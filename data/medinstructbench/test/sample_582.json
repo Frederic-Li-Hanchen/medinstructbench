@@ -1,0 +1,32 @@
+{
+  "sample_id": 582,
+  "question": "How to put and turn leg on a chair for knee pain relief?",
+  "video_id": "T3qKHLP8fVo",
+  "segment_start": "02:10",
+  "segment_end": "02:53",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Make sure you have good balance and place one leg up on the seat of the chair.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Grab the lower leg firmly with both hands just below the knee.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Rotate the lower leg while keeping a deep grip with both hands.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "While turning the leg, bend the knee forward to gain more knee bend, stopping if pain increases.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:53"
+    }
+  ],
+  "video_length": 660
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 7014,
+  "video_id": "op_E0cocZ3g",
+  "question": "how to check the filter on a nebulizer",
+  "segment_start": "02:17",
+  "segment_end": "02:47",
+  "steps_list": [
+    {
+      "step_caption": "Locate the filter compartment on the side of the nebulizer and pull out the filter.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Inspect the color of the filter to check if it is brown or dark, which indicates it needs replacement.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:47"
+    }
+  ],
+  "video_length": 663
+}

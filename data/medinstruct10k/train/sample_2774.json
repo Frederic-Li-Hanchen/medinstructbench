@@ -1,0 +1,30 @@
+{
+  "sample_id": 2774,
+  "video_id": "_aiNVrnmYEs",
+  "question": "how to use a tourniquet?",
+  "segment_start": "01:19",
+  "segment_end": "02:21",
+  "steps_list": [
+    {
+      "step_caption": "Ensure the safety screw is up.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Place the tourniquet tightly on the arm.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Turn the windlass to tighten the tourniquet.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Lock the windlass in place.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:21"
+    }
+  ],
+  "video_length": 164
+}

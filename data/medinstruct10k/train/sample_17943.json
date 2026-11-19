@@ -1,0 +1,25 @@
+{
+  "sample_id": 17943,
+  "video_id": "TyraK2yphlw",
+  "question": "how to use a thumb forceps?",
+  "segment_start": "00:27",
+  "segment_end": "00:55",
+  "steps_list": [
+    {
+      "step_caption": "Hold and examine the toothed thumb forceps.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Use the toothed thumb forceps to grasp tough structures such as skin or fascia.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Examine the plain thumb forceps, which lacks teeth.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:55"
+    }
+  ],
+  "video_length": 530
+}

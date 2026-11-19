@@ -1,0 +1,47 @@
+{
+  "sample_id": 1715,
+  "question": "How one can do rib mobilization with a strap?",
+  "video_id": "E_FQEVq3mgQ",
+  "segment_start": "01:10",
+  "segment_end": "02:12",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sling the strap behind your back.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Sit on the strap's free end on the opposite side.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Position the strap at the base of the neck over the first rib.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Pull the strap across the body with your hand like fastening a seatbelt.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Gently pull down on the strap while exhaling, and hold for 5 to 10 seconds.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Side-bend the neck away while maintaining the strap tension.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Rotate the head while maintaining the strap tension.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:12"
+    }
+  ],
+  "video_length": 420
+}

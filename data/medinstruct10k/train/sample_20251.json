@@ -1,0 +1,30 @@
+{
+  "sample_id": 20251,
+  "video_id": "HXOPvHwjNm0",
+  "question": "how to perform cpr on an unconscious person?",
+  "segment_start": "00:28",
+  "segment_end": "01:24",
+  "steps_list": [
+    {
+      "step_caption": "Clear the airway by tilting the head back, then look, listen, and feel for breathing.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Place the heel of your hand in the center of the chest and perform 30 compressions.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Deliver two rescue breaths by pinching the nose and tilting the head back.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Resume chest compressions to continue the cycle of 30 compressions and two rescue breaths.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:24"
+    }
+  ],
+  "video_length": 199
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 53208,
+  "video_id": "vHPLXd1YExk",
+  "question": "how to vacuum form a dental retainer matrix using a biostar machine?",
+  "segment_start": "00:02",
+  "segment_end": "01:40",
+  "steps_list": [
+    {
+      "step_caption": "Place the dental cast on the biostar machine.",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Place a wet paper towel over regions of the cast that you don't need.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Let the invisacryl heat up.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Vacuum form the retainer matrix.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:40"
+    }
+  ],
+  "video_length": 522
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 4706,
+  "video_id": "g3bV3uUf_aw",
+  "question": "how to use a neti pot to clean your sinuses?",
+  "segment_start": "01:46",
+  "segment_end": "03:12",
+  "steps_list": [
+    {
+      "step_caption": "Add the neti pot packet to distilled water.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Warm the mixture to the desired temperature.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Transfer the solution to the neti pot.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Pour the saline solution into one nostril and let it flow out the other.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "03:12"
+    }
+  ],
+  "video_length": 193
+}

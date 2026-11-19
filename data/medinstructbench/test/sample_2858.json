@@ -1,0 +1,22 @@
+{
+  "sample_id": 2858,
+  "question": "How to do rescue breath?",
+  "video_id": "oIuGLGlQ2gg",
+  "segment_start": "01:37",
+  "segment_end": "01:41",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Reposition the patient's head and neck to open the airway.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Attempt the rescue breath again through the mask.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:41"
+    }
+  ],
+  "video_length": 163
+}

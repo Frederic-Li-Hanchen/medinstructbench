@@ -1,0 +1,30 @@
+{
+  "sample_id": 57317,
+  "video_id": "Vbfvp7TPy4o",
+  "question": "how to make a gel ice pack with a ziplock bag",
+  "segment_start": "01:41",
+  "segment_end": "02:43",
+  "steps_list": [
+    {
+      "step_caption": "Pour water into the ziploc bag.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Seal the ziploc bag.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Mix the contents of the bag.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Place the bag in the freezer.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:43"
+    }
+  ],
+  "video_length": 190
+}

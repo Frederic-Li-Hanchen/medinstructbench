@@ -1,0 +1,30 @@
+{
+  "sample_id": 51726,
+  "video_id": "Ma-RT0W3KBo",
+  "question": "how to apply oil to the nostrils for nasal hygiene",
+  "segment_start": "09:13",
+  "segment_end": "10:15",
+  "steps_list": [
+    {
+      "step_caption": "Apply sesame seed oil to a finger.",
+      "step_caption_start": "09:13",
+      "step_caption_end": "09:21"
+    },
+    {
+      "step_caption": "Gently rub the oil onto the inside of the nostril.",
+      "step_caption_start": "09:21",
+      "step_caption_end": "09:37"
+    },
+    {
+      "step_caption": "Blow the nose into a tissue to clear out any debris.",
+      "step_caption_start": "09:37",
+      "step_caption_end": "10:01"
+    },
+    {
+      "step_caption": "Observe the contents expelled from the nose.",
+      "step_caption_start": "10:01",
+      "step_caption_end": "10:15"
+    }
+  ],
+  "video_length": 703
+}

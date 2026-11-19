@@ -1,0 +1,40 @@
+{
+  "sample_id": 12155,
+  "video_id": "W_CkSv3sBZ8",
+  "question": "how to use an automated external defibrillator (AED) and perform CPR",
+  "segment_start": "02:06",
+  "segment_end": "03:25",
+  "steps_list": [
+    {
+      "step_caption": "Check responsiveness, call for help, and open the airway.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Check for breathing.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Attach the defibrillator pads to the patient's bare chest.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:49"
+    },
+    {
+      "step_caption": "Ensure no one is touching the patient while the AED analyzes the heart rhythm.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Press the flashing shock button to deliver a shock.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Begin CPR, following the metronome if available.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:25"
+    }
+  ],
+  "video_length": 284
+}

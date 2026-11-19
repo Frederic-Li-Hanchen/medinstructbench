@@ -1,0 +1,20 @@
+{
+  "sample_id": 68904,
+  "video_id": "cvBYWa3nsd4",
+  "question": "how to perform a colonoscopy to check for colon cancer?",
+  "segment_start": "01:26",
+  "segment_end": "01:44",
+  "steps_list": [
+    {
+      "step_caption": "Place a flexible tube into the colon.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Examine the colon for cancer or growths.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 166
+}

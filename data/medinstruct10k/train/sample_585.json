@@ -1,0 +1,40 @@
+{
+  "sample_id": 585,
+  "video_id": "Au4_dljB5Bg",
+  "question": "how to treat jaw pain by opening and swinging the jaw?",
+  "segment_start": "01:37",
+  "segment_end": "05:31",
+  "steps_list": [
+    {
+      "step_caption": "Assess the jaw's present range of motion by opening and closing the mouth",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Apply pressure under the chin and slowly open and close the jaw",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Open the mouth slightly and glide the jaw from side to side",
+      "step_caption_start": "02:27",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Open and swing the jaw from side to side",
+      "step_caption_start": "03:31",
+      "step_caption_end": "04:09"
+    },
+    {
+      "step_caption": "Open the mouth, swing to one side, and close down on the back molars",
+      "step_caption_start": "04:09",
+      "step_caption_end": "04:27"
+    },
+    {
+      "step_caption": "Place fingers on the cheeks, open the mouth fully, and slowly return to neutral",
+      "step_caption_start": "04:27",
+      "step_caption_end": "05:31"
+    }
+  ],
+  "video_length": 368
+}

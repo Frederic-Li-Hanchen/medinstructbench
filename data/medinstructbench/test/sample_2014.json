@@ -1,0 +1,22 @@
+{
+  "sample_id": 2014,
+  "question": "How to walk with non-weight bearing using crutches?",
+  "video_id": "Za2-OVjaTPc",
+  "segment_start": "01:30",
+  "segment_end": "01:58",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Walk with the crutches keeping the injured foot off the ground, pushing through your hands to bear the weight.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Never lean on the tops of the crutches; bear your weight through your hands, not your armpits.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:58"
+    }
+  ],
+  "video_length": 409
+}

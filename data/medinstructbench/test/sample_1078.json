@@ -1,0 +1,22 @@
+{
+  "sample_id": 1078,
+  "question": "How to obtain a swab from nostrils to perform a flu test?",
+  "video_id": "79zs_gX2y5Q",
+  "segment_start": "01:44",
+  "segment_end": "02:02",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Insert the swab into the first nostril and advance it toward the back of the nasal passage to collect the sample.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Insert the swab into the other nostril to sample both nostrils.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:02"
+    }
+  ],
+  "video_length": 286
+}

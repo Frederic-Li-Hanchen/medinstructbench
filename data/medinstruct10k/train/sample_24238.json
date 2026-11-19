@@ -1,0 +1,25 @@
+{
+  "sample_id": 24238,
+  "video_id": "ArmYrjPgMUc",
+  "question": "how to perform nasogastric tube insertion?",
+  "segment_start": "00:43",
+  "segment_end": "01:02",
+  "steps_list": [
+    {
+      "step_caption": "Insert the nasogastric tube into the patient's nostril.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Instruct the patient to keep their chin down while advancing the tube.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Have the patient drink water to facilitate swallowing as you push the tube down.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:02"
+    }
+  ],
+  "video_length": 251
+}

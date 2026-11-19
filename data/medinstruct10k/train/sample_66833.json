@@ -1,0 +1,30 @@
+{
+  "sample_id": 66833,
+  "video_id": "Wsy7dpJafcI",
+  "question": "how to use an app-assisted electric toothbrush to monitor brushing coverage",
+  "segment_start": "01:48",
+  "segment_end": "03:28",
+  "steps_list": [
+    {
+      "step_caption": "Mount your phone on the mirror and align your face with the app's camera view.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Familiarize yourself with the mouth zones shown on the app interface.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Start brushing your teeth and monitor the app to ensure all blue zones turn white.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Stop brushing and review your overall score and any missed areas on the app.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "03:28"
+    }
+  ],
+  "video_length": 220
+}

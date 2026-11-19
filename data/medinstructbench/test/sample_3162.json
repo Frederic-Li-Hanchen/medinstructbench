@@ -1,0 +1,21 @@
+{
+  "sample_id": 3162,
+  "question": "How to use knee glide to gain the motion on knee after surgery?",
+  "video_id": "lfhDPB8LaTk",
+  "segment_start": "01:54",
+  "segment_end": "02:32",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place your foot on the knee glide on a flat surface or any flooring and slide it back and forth to bend and straighten the knee.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Tilt the knee glide up onto an incline to start range-of-motion work soon after surgery.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:32"
+    }
+  ]
+}

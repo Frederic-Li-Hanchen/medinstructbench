@@ -1,0 +1,32 @@
+{
+  "sample_id": 450,
+  "question": "How to treat a winging scapula while on all fours?",
+  "video_id": "bEN6fscM1Fw",
+  "segment_start": "09:33",
+  "segment_end": "10:38",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get onto the treatment table on hands and knees in the quadruped position.",
+      "step_caption_start": "09:33",
+      "step_caption_end": "09:56"
+    },
+    {
+      "step_caption": "With elbows straight in quadruped, push up through the arms to protract the shoulder blades, then squeeze them together and down, repeating.",
+      "step_caption_start": "09:56",
+      "step_caption_end": "10:19"
+    },
+    {
+      "step_caption": "Progress by straightening the legs into a full push-up (plank) position on the hands and toes.",
+      "step_caption_start": "10:19",
+      "step_caption_end": "10:23"
+    },
+    {
+      "step_caption": "Hold the push-up (plank) position on straight arms while the partner observes the scapular winging.",
+      "step_caption_start": "10:23",
+      "step_caption_end": "10:38"
+    }
+  ],
+  "video_length": 664
+}

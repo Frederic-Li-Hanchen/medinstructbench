@@ -1,0 +1,20 @@
+{
+  "sample_id": 52389,
+  "video_id": "hue_HkIpxKU",
+  "question": "how to inject the remaining amount of insulin from a pen?",
+  "segment_start": "10:44",
+  "segment_end": "11:13",
+  "steps_list": [
+    {
+      "step_caption": "Inject the remaining insulin from the current pen, then use a new pen for the rest of the dose.",
+      "step_caption_start": "10:44",
+      "step_caption_end": "10:58"
+    },
+    {
+      "step_caption": "Discard the current pen and use a new pen to inject the entire dose.",
+      "step_caption_start": "10:58",
+      "step_caption_end": "11:13"
+    }
+  ],
+  "video_length": 752
+}

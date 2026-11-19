@@ -1,0 +1,30 @@
+{
+  "sample_id": 72129,
+  "video_id": "NxGDAyQmSDo",
+  "question": "how to rinse the medicine out of the nebulizer after each treatment?",
+  "segment_start": "03:40",
+  "segment_end": "04:04",
+  "steps_list": [
+    {
+      "step_caption": "Rinse the medicine out of the nebulizer with sterile water.",
+      "step_caption_start": "03:40",
+      "step_caption_end": "03:47"
+    },
+    {
+      "step_caption": "Make sterile water by boiling tap water.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "03:54"
+    },
+    {
+      "step_caption": "Shake off any excess water and air dry the nebulizer.",
+      "step_caption_start": "03:54",
+      "step_caption_end": "03:59"
+    },
+    {
+      "step_caption": "Clean and disinfect the mask and nebulizer.",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:04"
+    }
+  ],
+  "video_length": 277
+}

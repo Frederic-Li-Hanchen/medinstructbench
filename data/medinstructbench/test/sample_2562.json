@@ -1,0 +1,27 @@
+{
+  "sample_id": 2562,
+  "question": "How to wrap the bandage across the arterial bleeding?",
+  "video_id": "wA4ps2Bw1e0",
+  "segment_start": "00:45",
+  "segment_end": "01:10",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Maintain direct pressure on the wound while preparing to wrap the bandage.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Wrap the bandage starting at the distal end of the arm and work toward the heart.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Twist the bandage over the wound to apply extra pressure.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:10"
+    }
+  ],
+  "video_length": 100
+}

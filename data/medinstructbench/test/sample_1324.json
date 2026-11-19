@@ -1,0 +1,42 @@
+{
+  "sample_id": 1324,
+  "question": "How to self-identify ischial bursitis versus high hamstring tendinopathy?",
+  "video_id": "j0_-jkRbZEs",
+  "segment_start": "02:22",
+  "segment_end": "04:02",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Review your history: athletic activity such as squats or hill or speed workouts points to high hamstring tendinopathy, while prolonged sitting points to ischial bursitis.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Place your foot up on a chair or table to test the hamstring.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:22"
+    },
+    {
+      "step_caption": "Lean forward over the raised leg and note whether the pain worsens, which suggests hamstring tendinopathy.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Lie down on your back on a table.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Have a partner lift your straight leg to stretch the hamstring and note whether the pain worsens.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "With the leg raised, push it down against your partner's resistance.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "04:02"
+    }
+  ],
+  "video_length": 675
+}

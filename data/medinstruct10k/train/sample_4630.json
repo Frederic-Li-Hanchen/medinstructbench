@@ -1,0 +1,25 @@
+{
+  "sample_id": 4630,
+  "video_id": "_-zfGbeeW04",
+  "question": "how to make saline water using a finger?",
+  "segment_start": "00:49",
+  "segment_end": "01:14",
+  "steps_list": [
+    {
+      "step_caption": "Wet your finger with water.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Dip your wet finger into the sea salt.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Put your finger into the water and stir to make saline water.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:14"
+    }
+  ],
+  "video_length": 148
+}

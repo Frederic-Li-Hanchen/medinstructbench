@@ -1,0 +1,20 @@
+{
+  "sample_id": 60908,
+  "video_id": "-f4zyFhlviU",
+  "question": "how to perform chest compressions?",
+  "segment_start": "02:14",
+  "segment_end": "02:29",
+  "steps_list": [
+    {
+      "step_caption": "Place the heel of your hand in the center of the patient's chest.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Keep your elbows locked and straight and use your body weight to compress.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:29"
+    }
+  ],
+  "video_length": 300
+}

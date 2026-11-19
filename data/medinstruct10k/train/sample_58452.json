@@ -1,0 +1,25 @@
+{
+  "sample_id": 58452,
+  "video_id": "4zzrjioX5v4",
+  "question": "how to prepare for blood glucose monitoring?",
+  "segment_start": "00:18",
+  "segment_end": "00:54",
+  "steps_list": [
+    {
+      "step_caption": "Introduce the blood glucose monitoring procedure to the patient.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Begin gathering the necessary equipment.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Identify the specific supplies needed for the test, such as the lancet, strips, and monitor.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:54"
+    }
+  ],
+  "video_length": 593
+}

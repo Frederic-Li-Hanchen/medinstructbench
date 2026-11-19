@@ -1,0 +1,20 @@
+{
+  "sample_id": 51805,
+  "video_id": "Nk5azpof60Q",
+  "question": "how to apply a clothing protector to a patient",
+  "segment_start": "17:50",
+  "segment_end": "18:09",
+  "steps_list": [
+    {
+      "step_caption": "Hold the clothing protector",
+      "step_caption_start": "17:50",
+      "step_caption_end": "18:03"
+    },
+    {
+      "step_caption": "Place it on the patient's chest",
+      "step_caption_start": "18:03",
+      "step_caption_end": "18:09"
+    }
+  ],
+  "video_length": 1516
+}

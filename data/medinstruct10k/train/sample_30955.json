@@ -1,0 +1,30 @@
+{
+  "sample_id": 30955,
+  "video_id": "CF4WbcqR9RI",
+  "question": "how to inspect an instrument for malfunctions?",
+  "segment_start": "04:41",
+  "segment_end": "05:48",
+  "steps_list": [
+    {
+      "step_caption": "Position the instrument in front of a backlight.",
+      "step_caption_start": "04:41",
+      "step_caption_end": "04:55"
+    },
+    {
+      "step_caption": "Close the ratchets and inspect the jaws for regular gaps.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "05:12"
+    },
+    {
+      "step_caption": "Slowly close the teeth of the forceps to observe how they mesh together.",
+      "step_caption_start": "05:12",
+      "step_caption_end": "05:24"
+    },
+    {
+      "step_caption": "Inspect the instrument for sharp distortions in the metal.",
+      "step_caption_start": "05:24",
+      "step_caption_end": "05:48"
+    }
+  ],
+  "video_length": 757
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 12763,
+  "video_id": "nnyl98nr1WY",
+  "question": "how to treat a high fever?",
+  "segment_start": "00:39",
+  "segment_end": "00:59",
+  "steps_list": [
+    {
+      "step_caption": "Provide plenty of fluids to the child.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Offer a simple, cooling treat like an ice pop.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Cool the child's fever with a lukewarm bath or compress.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:59"
+    }
+  ],
+  "video_length": 70
+}

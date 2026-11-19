@@ -1,0 +1,20 @@
+{
+  "sample_id": 1375,
+  "video_id": "xxKfzi70z8E",
+  "question": "how to treat a sting?",
+  "segment_start": "00:37",
+  "segment_end": "01:05",
+  "steps_list": [
+    {
+      "step_caption": "Seek medical attention if you have a severe allergic reaction.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Remove the stinger immediately.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:05"
+    }
+  ],
+  "video_length": 230
+}

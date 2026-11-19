@@ -1,0 +1,37 @@
+{
+  "sample_id": 848,
+  "question": "How to administer first aid to a person with severed body parts?",
+  "video_id": "ESx4Z6Eq3PU",
+  "segment_start": "00:27",
+  "segment_end": "00:58",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Apply direct pressure to the wound with a clean cloth or plastic bag.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Lay the casualty down on their back.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Call the emergency services.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Ask the casualty to apply pressure to the wound themselves while you search for the severed body part.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "If the casualty cannot do so, apply a pressure dressing using a cloth and a wide tie.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:58"
+    }
+  ],
+  "video_length": 111
+}

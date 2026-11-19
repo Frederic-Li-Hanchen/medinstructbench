@@ -1,0 +1,40 @@
+{
+  "sample_id": 55695,
+  "video_id": "Kd-GhvP_Qyo",
+  "question": "how to clean, insert, and remove a rigid gas permeable (RGP) contact lens?",
+  "segment_start": "00:15",
+  "segment_end": "01:50",
+  "steps_list": [
+    {
+      "step_caption": "Place the lens in the palm of your hand and add a cleaning solution.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Rub the lens in the palm of your hand to clean it.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Rinse the lens with a saline solution.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Place the lens on the tip of your finger and add a conditioning solution.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Hold the upper and lower eyelids and insert the lens into the eye.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Pull the temporal side of the eye and ask the patient to look in and down to remove the lens.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:50"
+    }
+  ],
+  "video_length": 111
+}

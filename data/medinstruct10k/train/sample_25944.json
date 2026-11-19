@@ -1,0 +1,30 @@
+{
+  "sample_id": 25944,
+  "video_id": "1lF3d0S10Vc",
+  "question": "how to measure for crutches?",
+  "segment_start": "00:18",
+  "segment_end": "01:11",
+  "steps_list": [
+    {
+      "step_caption": "Have the patient stand next to a height measurement device.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Have the patient stand against the wall with heels touching.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Measure the patient's height.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Obtain the correct size of crutches for the patient.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:11"
+    }
+  ],
+  "video_length": 200
+}

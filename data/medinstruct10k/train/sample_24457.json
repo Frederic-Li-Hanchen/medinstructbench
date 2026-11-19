@@ -1,0 +1,40 @@
+{
+  "sample_id": 24457,
+  "video_id": "zwnzQlEGHa8",
+  "question": "how to insert a foley catheter into the bladder?",
+  "segment_start": "03:01",
+  "segment_end": "04:34",
+  "steps_list": [
+    {
+      "step_caption": "Remove the foley catheter from its box.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:16"
+    },
+    {
+      "step_caption": "Dip the foley catheter in surgical lube.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Insert the foley catheter into the urethra and push it into the bladder.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:55"
+    },
+    {
+      "step_caption": "Inflate the balloon with a syringe to hold the foley catheter in the bladder.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:11"
+    },
+    {
+      "step_caption": "Pull on the foley catheter slightly to make sure it is in place.",
+      "step_caption_start": "04:11",
+      "step_caption_end": "04:18"
+    },
+    {
+      "step_caption": "Secure the foley catheter to the patient's leg.",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:34"
+    }
+  ],
+  "video_length": 274
+}

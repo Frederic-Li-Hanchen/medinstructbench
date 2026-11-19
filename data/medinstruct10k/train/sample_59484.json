@@ -1,0 +1,25 @@
+{
+  "sample_id": 59484,
+  "video_id": "UnWnxCdH4CY",
+  "question": "how to perform a medial and lateral pterygoid release for jaw pain?",
+  "segment_start": "00:39",
+  "segment_end": "02:02",
+  "steps_list": [
+    {
+      "step_caption": "Use a penlight to locate the back corner of the mouth.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Insert your thumb into the back corner of the mouth to find the correct spot.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Apply pressure to the patient's tolerance until the muscle releases, then remove your thumb.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "02:02"
+    }
+  ],
+  "video_length": 128
+}

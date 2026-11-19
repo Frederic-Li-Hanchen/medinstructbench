@@ -1,0 +1,42 @@
+{
+  "sample_id": 2839,
+  "question": "How to do a superman exercise to prevent a lower back pain?",
+  "video_id": "Y9-54bnvPGg",
+  "segment_start": "00:06",
+  "segment_end": "00:34",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie face down on a mat or flat surface with your arms outstretched overhead.",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:07"
+    },
+    {
+      "step_caption": "Raise your arms and legs 4 to 5 inches off the surface, hold for 5 seconds, then return to the starting position.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:21"
+    },
+    {
+      "step_caption": "Raise one arm and the opposite leg together.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Switch sides and raise the other arm and opposite leg.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Switch back and raise the first arm and opposite leg again.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Switch sides again and raise the other arm and opposite leg.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:34"
+    }
+  ],
+  "video_length": 44
+}

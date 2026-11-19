@@ -1,0 +1,30 @@
+{
+  "sample_id": 7018,
+  "video_id": "op_E0cocZ3g",
+  "question": "how to use an inhaler correctly?",
+  "segment_start": "06:57",
+  "segment_end": "07:35",
+  "steps_list": [
+    {
+      "step_caption": "Take the cap off the inhaler.",
+      "step_caption_start": "06:57",
+      "step_caption_end": "07:16"
+    },
+    {
+      "step_caption": "Shake the inhaler.",
+      "step_caption_start": "07:16",
+      "step_caption_end": "07:19"
+    },
+    {
+      "step_caption": "Put your mouth on the inhaler before squeezing it.",
+      "step_caption_start": "07:19",
+      "step_caption_end": "07:28"
+    },
+    {
+      "step_caption": "Squeeze the inhaler to release a puff of vapor.",
+      "step_caption_start": "07:28",
+      "step_caption_end": "07:35"
+    }
+  ],
+  "video_length": 663
+}

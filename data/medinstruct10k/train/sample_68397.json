@@ -1,0 +1,30 @@
+{
+  "sample_id": 68397,
+  "video_id": "J4URxWUeGSA",
+  "question": "how to treat and bandage a minor burn?",
+  "segment_start": "00:50",
+  "segment_end": "02:12",
+  "steps_list": [
+    {
+      "step_caption": "Apply aloe vera to the burn.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Take out some gauze from a first aid kit.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Place the gauze onto the burn.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Tape the gauze in place.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:12"
+    }
+  ],
+  "video_length": 203
+}

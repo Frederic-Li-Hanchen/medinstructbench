@@ -1,0 +1,30 @@
+{
+  "sample_id": 28051,
+  "video_id": "xB3O6lyEnFQ",
+  "question": "how to clean a behind-the-ear hearing aid?",
+  "segment_start": "01:40",
+  "segment_end": "03:02",
+  "steps_list": [
+    {
+      "step_caption": "Use the wire loop to scoop debris from the holes in the earmold.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Push a monofilament wire through the air passageway of the earmold to ensure it is clear.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Use the brush tool to clear debris from the microphone ports on the hearing aid.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Open the battery door and brush it out to remove any remaining debris.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "03:02"
+    }
+  ],
+  "video_length": 571
+}

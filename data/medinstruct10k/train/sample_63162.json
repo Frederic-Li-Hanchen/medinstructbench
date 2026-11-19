@@ -1,0 +1,20 @@
+{
+  "sample_id": 63162,
+  "video_id": "hjdIyyC8T-E",
+  "question": "how to use a metered dose inhaler and a spacer device",
+  "segment_start": "02:49",
+  "segment_end": "03:21",
+  "steps_list": [
+    {
+      "step_caption": "Observe the patient's metered dose inhaler technique to check for escaping mist or poor coordination.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Introduce a spacer device to hold the aerosolized medication for patients with coordination difficulties.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:21"
+    }
+  ],
+  "video_length": 303
+}

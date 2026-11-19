@@ -1,0 +1,30 @@
+{
+  "sample_id": 50670,
+  "video_id": "WEMnRC22oOs",
+  "question": "how to insert the tip of the syringe into the rectum?",
+  "segment_start": "22:01",
+  "segment_end": "24:47",
+  "steps_list": [
+    {
+      "step_caption": "Lubricate the tip of the syringe.",
+      "step_caption_start": "22:01",
+      "step_caption_end": "22:33"
+    },
+    {
+      "step_caption": "Insert the tip into the rectum.",
+      "step_caption_start": "22:33",
+      "step_caption_end": "22:47"
+    },
+    {
+      "step_caption": "Squeeze the bulb until it is almost empty.",
+      "step_caption_start": "22:47",
+      "step_caption_end": "24:12"
+    },
+    {
+      "step_caption": "Lie on your left side, and keep elevating your legs.",
+      "step_caption_start": "24:12",
+      "step_caption_end": "24:47"
+    }
+  ],
+  "video_length": 1780
+}

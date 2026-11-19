@@ -1,0 +1,22 @@
+{
+  "sample_id": 529,
+  "question": "How should you do McKenzie technique massage with your thumb to heal the golfer's elbow?",
+  "video_id": "tK1SPKmOZzw",
+  "segment_start": "04:45",
+  "segment_end": "05:26",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Place your thumb directly on the tender tendon at the inner elbow and squeeze gently.",
+      "step_caption_start": "04:45",
+      "step_caption_end": "04:59"
+    },
+    {
+      "step_caption": "Keeping thumb pressure on the tendon, bend the wrist up and down 10 times.",
+      "step_caption_start": "04:59",
+      "step_caption_end": "05:26"
+    }
+  ],
+  "video_length": 488
+}

@@ -1,0 +1,37 @@
+{
+  "sample_id": 754,
+  "question": "How to place an unconscious person who is breathing in the recovery position?",
+  "video_id": "HpGGbPqYHy0",
+  "segment_start": "01:37",
+  "segment_end": "01:57",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Bend the casualty's far leg up at the knee.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Bring the casualty's far arm across his chest.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Pull the casualty by the bent knee to roll him toward you onto his side.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Place the casualty's hand under his cheek to support his head.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Go and get help.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "01:57"
+    }
+  ],
+  "video_length": 184
+}

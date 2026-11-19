@@ -1,0 +1,35 @@
+{
+  "sample_id": 67828,
+  "video_id": "DdGvug9zpOg",
+  "question": "how to change a hearing aid filter?",
+  "segment_start": "00:43",
+  "segment_end": "01:25",
+  "steps_list": [
+    {
+      "step_caption": "Take out a new filter.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Remove the old filter from the hearing aid.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Replace with the new filter.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Discard the old filter.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Replace the dome.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:25"
+    }
+  ],
+  "video_length": 85
+}

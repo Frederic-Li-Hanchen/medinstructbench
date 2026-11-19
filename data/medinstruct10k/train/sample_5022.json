@@ -1,0 +1,20 @@
+{
+  "sample_id": 5022,
+  "video_id": "M9R2etUOxXI",
+  "question": "how to apply a butterfly bandage to close a cut?",
+  "segment_start": "00:00",
+  "segment_end": "01:20",
+  "steps_list": [
+    {
+      "step_caption": "Clean the skin around the cut and apply an ointment.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Affix the butterfly bandage on one side of the cut, pull the cut together, and affix the other side.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "01:20"
+    }
+  ],
+  "video_length": 80
+}

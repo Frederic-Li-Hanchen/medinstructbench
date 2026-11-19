@@ -1,0 +1,25 @@
+{
+  "sample_id": 69790,
+  "video_id": "5SBRX6jq3GI",
+  "question": "how to place a stethoscope over the pulse point?",
+  "segment_start": "02:08",
+  "segment_end": "02:37",
+  "steps_list": [
+    {
+      "step_caption": "Identify the medial aspect of the arm",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Palpate the pulse point to locate the strongest pulse",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Place the stethoscope over the strongest pulse point",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:37"
+    }
+  ],
+  "video_length": 163
+}

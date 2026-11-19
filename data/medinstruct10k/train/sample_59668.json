@@ -1,0 +1,35 @@
+{
+  "sample_id": 59668,
+  "video_id": "WjWpQHzGgv8",
+  "question": "how to treat a splinter on the playground?",
+  "segment_start": "00:31",
+  "segment_end": "01:24",
+  "steps_list": [
+    {
+      "step_caption": "Wash hands and the affected area with mild soap and water or antiseptic foam.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Disinfect a needle and tweezers with alcohol.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Loosen the skin around the splinter and gently remove it with tweezers.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Apply antibiotic ointment to the affected area using gauze.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Cover the area with an adhesive bandage.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:24"
+    }
+  ],
+  "video_length": 83
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 61300,
+  "video_id": "cCEtTjlR-GM",
+  "question": "how to perform artificial respiration using the Sylvester method and the mouth-to-mouth technique?",
+  "segment_start": "07:32",
+  "segment_end": "10:52",
+  "steps_list": [
+    {
+      "step_caption": "Perform the Sylvester method by raising the patient's arms and then pressing down on their chest.",
+      "step_caption_start": "07:32",
+      "step_caption_end": "08:37"
+    },
+    {
+      "step_caption": "Position the patient's head back with a pillow under their shoulder and place a handkerchief over their mouth.",
+      "step_caption_start": "08:37",
+      "step_caption_end": "09:28"
+    },
+    {
+      "step_caption": "Pinch the patient's nose, take a deep breath, and blow into their mouth to perform artificial respiration.",
+      "step_caption_start": "09:28",
+      "step_caption_end": "10:52"
+    }
+  ],
+  "video_length": 769
+}

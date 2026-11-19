@@ -1,0 +1,22 @@
+{
+  "sample_id": 1566,
+  "question": "How to mix the insulin bottle before injecting it?",
+  "video_id": "y4_y-QqnV14",
+  "segment_start": "01:16",
+  "segment_end": "01:27",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Pick up the cloudy insulin bottle first and place it between your palms.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Gently roll the bottle between your palms until the insulin is well mixed.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:27"
+    }
+  ],
+  "video_length": 368
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 56270,
+  "video_id": "lkoOVBsuU1Y",
+  "question": "how to check for ticks?",
+  "segment_start": "00:16",
+  "segment_end": "01:25",
+  "steps_list": [
+    {
+      "step_caption": "Check your body for ticks when you come inside from playing.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Check for ticks in between fingers and toes, behind knees, and under armpits.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Check for ticks starting from the toes, up into the legs, and around the waist.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Check for ticks behind the ears and in the hair.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:25"
+    }
+  ],
+  "video_length": 100
+}

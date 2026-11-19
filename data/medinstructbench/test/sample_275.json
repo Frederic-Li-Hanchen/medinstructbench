@@ -1,0 +1,62 @@
+{
+  "sample_id": 275,
+  "question": "How to test if your back pain is caused due to sacral iliac?",
+  "video_id": "RRpLyC2xxO8",
+  "segment_start": "01:11",
+  "segment_end": "03:58",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Have the patient lie flat on his back.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Cross the painful-side leg over the other knee into a figure-four (Patrick test) position.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Stabilize the opposite pelvis and gently push the bent knee down, checking whether it reproduces the pain.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Move the patient to the table edge and let the painful-side leg hang off the edge.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Bring the other knee up toward the chest and have the patient hold it.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Gently push down on the hanging leg while pushing the flexed knee, and ask if it reproduces the pain.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Have the patient lie on his side.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Press down on the iliac crest (flare of the ilium) and ask about pain.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "03:20"
+    },
+    {
+      "step_caption": "Have the patient lie flat on his stomach.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Place one hand over the other on the sacrum below the belt, press down and then release.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:58"
+    }
+  ],
+  "video_length": 348
+}

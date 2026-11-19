@@ -1,0 +1,35 @@
+{
+  "sample_id": 65063,
+  "video_id": "ViI15SGCTVU",
+  "question": "how to set up a tourniquet?",
+  "segment_start": "06:31",
+  "segment_end": "10:08",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the tourniquet for setup.",
+      "step_caption_start": "06:31",
+      "step_caption_end": "06:58"
+    },
+    {
+      "step_caption": "Run the tag end of the strap through the buckle to create a loop.",
+      "step_caption_start": "06:58",
+      "step_caption_end": "07:36"
+    },
+    {
+      "step_caption": "Fold the tourniquet in half, securing the velcro.",
+      "step_caption_start": "07:36",
+      "step_caption_end": "08:00"
+    },
+    {
+      "step_caption": "Wrap the time stamp tab around the folded tourniquet to secure it.",
+      "step_caption_start": "08:00",
+      "step_caption_end": "09:11"
+    },
+    {
+      "step_caption": "Attach the prepared tourniquet to your gear for quick access.",
+      "step_caption_start": "09:11",
+      "step_caption_end": "10:08"
+    }
+  ],
+  "video_length": 679
+}

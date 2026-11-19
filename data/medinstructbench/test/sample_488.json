@@ -1,0 +1,27 @@
+{
+  "sample_id": 488,
+  "question": "How to move the fingers properly to fix trigger finger?",
+  "video_id": "bXGFI5s0bOY",
+  "segment_start": "04:11",
+  "segment_end": "05:30",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Actively move the finger through its pain-free range of motion for 10 to 20 repetitions throughout the day.",
+      "step_caption_start": "04:11",
+      "step_caption_end": "04:51"
+    },
+    {
+      "step_caption": "Stretch the affected finger into extension at its end range for 5 to 10 repetitions.",
+      "step_caption_start": "04:51",
+      "step_caption_end": "05:08"
+    },
+    {
+      "step_caption": "Bend the finger through the trigger point and press it down into flexion, 2 to 3 times per day.",
+      "step_caption_start": "05:08",
+      "step_caption_end": "05:30"
+    }
+  ],
+  "video_length": 590
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 7552,
+  "video_id": "V7XUqWlqpdU",
+  "question": "how to treat an infected paronychia",
+  "segment_start": "05:24",
+  "segment_end": "06:03",
+  "steps_list": [
+    {
+      "step_caption": "Push down on the edge of the nail.",
+      "step_caption_start": "05:24",
+      "step_caption_end": "05:27"
+    },
+    {
+      "step_caption": "Wipe your finger with a tissue.",
+      "step_caption_start": "05:27",
+      "step_caption_end": "05:35"
+    },
+    {
+      "step_caption": "Push hard on the skin below the nail to squeeze the pus out.",
+      "step_caption_start": "05:35",
+      "step_caption_end": "05:58"
+    },
+    {
+      "step_caption": "Wipe away the squeezed pus with a tissue.",
+      "step_caption_start": "05:58",
+      "step_caption_end": "06:03"
+    }
+  ],
+  "video_length": 569
+}

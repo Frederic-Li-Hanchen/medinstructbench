@@ -1,0 +1,25 @@
+{
+  "sample_id": 21863,
+  "video_id": "OUdgMe8K_rc",
+  "question": "how to remove air bubbles and prime a syringe for injection",
+  "segment_start": "00:49",
+  "segment_end": "01:24",
+  "steps_list": [
+    {
+      "step_caption": "Flick the syringe to force air bubbles to the top.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Press the plunger slightly with a tissue to expel the air.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Verify that all air bubbles have been removed.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:24"
+    }
+  ],
+  "video_length": 187
+}

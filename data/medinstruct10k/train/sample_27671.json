@@ -1,0 +1,35 @@
+{
+  "sample_id": 27671,
+  "video_id": "OwrqRXfSZoc",
+  "question": "how to perform ventilations with a bag valve mask?",
+  "segment_start": "05:04",
+  "segment_end": "06:05",
+  "steps_list": [
+    {
+      "step_caption": "Perform chest compressions and call for a switch",
+      "step_caption_start": "05:04",
+      "step_caption_end": "05:20"
+    },
+    {
+      "step_caption": "Switch positions with the assisting rescuer",
+      "step_caption_start": "05:20",
+      "step_caption_end": "05:29"
+    },
+    {
+      "step_caption": "Prepare the bag valve mask while resuming chest compressions",
+      "step_caption_start": "05:29",
+      "step_caption_end": "05:47"
+    },
+    {
+      "step_caption": "Administer two slow ventilations with the bag valve mask",
+      "step_caption_start": "05:47",
+      "step_caption_end": "05:52"
+    },
+    {
+      "step_caption": "Continue the CPR cycle until advanced medical help arrives",
+      "step_caption_start": "05:52",
+      "step_caption_end": "06:05"
+    }
+  ],
+  "video_length": 371
+}

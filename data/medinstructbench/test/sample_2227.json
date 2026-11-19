@@ -1,0 +1,27 @@
+{
+  "sample_id": 2227,
+  "question": "How to get rid of knots in the upper back by performing extensions with a towel?",
+  "video_id": "23ZSv7p8xkc",
+  "segment_start": "01:27",
+  "segment_end": "01:59",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Take a small hand towel.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Place the towel behind your head at the bumps at the base of the skull.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Gently pull the towel forward and up with your elbows while extending your head back, repeating 5 to 10 times.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:59"
+    }
+  ],
+  "video_length": 382
+}

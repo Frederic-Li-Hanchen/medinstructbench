@@ -1,0 +1,35 @@
+{
+  "sample_id": 26052,
+  "video_id": "iAxQ2VrrGUY",
+  "question": "how to adjust the height of the crutches?",
+  "segment_start": "00:17",
+  "segment_end": "03:04",
+  "steps_list": [
+    {
+      "step_caption": "Determine the correct height for the crutches.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Adjust the height of the crutches using the pins.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Adjust the handle angle.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Check the forearm flexion angle.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Adjust the forearm strap.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "03:04"
+    }
+  ],
+  "video_length": 227
+}

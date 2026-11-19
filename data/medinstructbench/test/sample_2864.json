@@ -1,0 +1,27 @@
+{
+  "sample_id": 2864,
+  "question": "How one can do 4/7/8 breathing to relax their body?",
+  "video_id": "M6UBlnV1Cyk",
+  "segment_start": "04:47",
+  "segment_end": "06:35",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Place the tip of your tongue on the gum line just behind the upper front teeth and keep it there.",
+      "step_caption_start": "04:47",
+      "step_caption_end": "04:57"
+    },
+    {
+      "step_caption": "Perform 4-7-8 breathing cycles: inhale through the nose for four, hold for seven, and exhale through the mouth with a whooshing sound for eight.",
+      "step_caption_start": "04:57",
+      "step_caption_end": "06:27"
+    },
+    {
+      "step_caption": "Return to your natural, neutral breathing and rest in it.",
+      "step_caption_start": "06:27",
+      "step_caption_end": "06:35"
+    }
+  ],
+  "video_length": 406
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 36492,
+  "video_id": "fFccAQ3IME0",
+  "question": "how to create a medical binder?",
+  "segment_start": "04:01",
+  "segment_end": "04:20",
+  "steps_list": [
+    {
+      "step_caption": "Put the insurance card section at the very beginning.",
+      "step_caption_start": "04:01",
+      "step_caption_end": "04:07"
+    },
+    {
+      "step_caption": "Add the doctor's website log-in information after the insurance card section.",
+      "step_caption_start": "04:07",
+      "step_caption_end": "04:20"
+    }
+  ],
+  "video_length": 678
+}

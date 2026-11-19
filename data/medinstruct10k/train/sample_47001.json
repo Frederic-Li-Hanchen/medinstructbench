@@ -1,0 +1,20 @@
+{
+  "sample_id": 47001,
+  "video_id": "S66-SOESelY",
+  "question": "how to brush your teeth with activated charcoal?",
+  "segment_start": "04:13",
+  "segment_end": "04:30",
+  "steps_list": [
+    {
+      "step_caption": "Hold the toothbrush with activated charcoal",
+      "step_caption_start": "04:13",
+      "step_caption_end": "04:19"
+    },
+    {
+      "step_caption": "Brush your teeth",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:30"
+    }
+  ],
+  "video_length": 768
+}

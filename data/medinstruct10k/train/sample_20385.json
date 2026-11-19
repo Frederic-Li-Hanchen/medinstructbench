@@ -1,0 +1,25 @@
+{
+  "sample_id": 20385,
+  "video_id": "nBhFX7Y7uMM",
+  "question": "how to perform cpr on a victim?",
+  "segment_start": "00:06",
+  "segment_end": "00:47",
+  "steps_list": [
+    {
+      "step_caption": "Place the heel of your hand on the center of the patient's chest.",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Interlock your fingers and keep them off the chest.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Position yourself 90 degrees over the patient, locking your elbows.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:47"
+    }
+  ],
+  "video_length": 62
+}

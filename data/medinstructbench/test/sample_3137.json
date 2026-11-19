@@ -1,0 +1,32 @@
+{
+  "sample_id": 3137,
+  "question": "How to stretch the rhomboid muscles for upper back pain relief?",
+  "video_id": "2AN6nO_3t8s",
+  "segment_start": "00:32",
+  "segment_end": "02:28",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Extend both arms straight out in front of you at shoulder height.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Keep the elbows straight and interlock the knuckles together.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Reach the arms further forward while keeping the hips still to stretch the rhomboids, holding 15\u201330 seconds and repeating 3\u20135 times.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Modify the stretch by repeating it with the arms progressively lower each time until reaching toward the floor.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:28"
+    }
+  ],
+  "video_length": 353
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 58083,
+  "video_id": "r1ILLcl0FoI",
+  "question": "how to insert a prosthetic eye",
+  "segment_start": "01:24",
+  "segment_end": "02:30",
+  "steps_list": [
+    {
+      "step_caption": "Wash and dry the prosthetic eye",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Locate the top of the prosthetic eye using the marked initials",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Look down and position the prosthetic eye for insertion",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:30"
+    }
+  ],
+  "video_length": 197
+}

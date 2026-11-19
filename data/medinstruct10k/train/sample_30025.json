@@ -1,0 +1,25 @@
+{
+  "sample_id": 30025,
+  "video_id": "GFRTC0EkJfo",
+  "question": "how to use an eyecup for eye washing",
+  "segment_start": "03:10",
+  "segment_end": "04:35",
+  "steps_list": [
+    {
+      "step_caption": "Pour the eye wash solution into the eye cup.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Place the eye cup over your eye, tilt your head back, and blink.",
+      "step_caption_start": "03:37",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Repeat the process for the other eye and dry the eye area with a towel.",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:35"
+    }
+  ],
+  "video_length": 312
+}

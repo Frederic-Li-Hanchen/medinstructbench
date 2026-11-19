@@ -1,0 +1,30 @@
+{
+  "sample_id": 64313,
+  "video_id": "Y988KPJWZ2c",
+  "question": "how to adjust the crutches?",
+  "segment_start": "00:38",
+  "segment_end": "01:47",
+  "steps_list": [
+    {
+      "step_caption": "Ensure the crutches have adjustments for your height.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Place the crutch under your arm.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Leave a small space between your armpit and the top rest of the crutch.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Adjust the hand grip so your wrist hits it when straight down, and your elbow is slightly bent when holding it.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:47"
+    }
+  ],
+  "video_length": 164
+}

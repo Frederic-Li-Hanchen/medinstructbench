@@ -1,0 +1,67 @@
+{
+  "sample_id": 1552,
+  "question": "How to perform extensions to treat neck pain from a pinched nerve?",
+  "video_id": "_WrqTD33nDM",
+  "segment_start": "05:19",
+  "segment_end": "08:15",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit in a chair with a solid back.",
+      "step_caption_start": "05:19",
+      "step_caption_end": "05:31"
+    },
+    {
+      "step_caption": "Perform a couple of chin tucks to warm up.",
+      "step_caption_start": "05:31",
+      "step_caption_end": "05:34"
+    },
+    {
+      "step_caption": "Extend the neck back as far as tolerated, backing off if it hurts.",
+      "step_caption_start": "05:34",
+      "step_caption_end": "06:12"
+    },
+    {
+      "step_caption": "Place a rolled towel behind the neck for support.",
+      "step_caption_start": "06:12",
+      "step_caption_end": "06:20"
+    },
+    {
+      "step_caption": "Extend the head back over the towel roll, using it to help pull the head back up.",
+      "step_caption_start": "06:20",
+      "step_caption_end": "06:31"
+    },
+    {
+      "step_caption": "Place the edge of a towel behind the neck.",
+      "step_caption_start": "06:31",
+      "step_caption_end": "06:44"
+    },
+    {
+      "step_caption": "Pull the towel edge up toward the eyes while extending the neck back.",
+      "step_caption_start": "06:44",
+      "step_caption_end": "06:51"
+    },
+    {
+      "step_caption": "Move the towel to lower neck levels and repeat the extension.",
+      "step_caption_start": "06:51",
+      "step_caption_end": "07:22"
+    },
+    {
+      "step_caption": "Lie on your back on a bed with the head at the edge.",
+      "step_caption_start": "07:22",
+      "step_caption_end": "07:26"
+    },
+    {
+      "step_caption": "Lower the head off the edge of the bed while supporting it with your hand.",
+      "step_caption_start": "07:26",
+      "step_caption_end": "07:32"
+    },
+    {
+      "step_caption": "Use a whole towel behind the head to control lowering it off the bed edge.",
+      "step_caption_start": "07:32",
+      "step_caption_end": "08:15"
+    }
+  ],
+  "video_length": 600
+}

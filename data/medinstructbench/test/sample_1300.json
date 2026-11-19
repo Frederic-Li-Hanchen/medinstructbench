@@ -1,0 +1,27 @@
+{
+  "sample_id": 1300,
+  "question": "How do I buddy tape an injured toe?",
+  "video_id": "opnpcyO5vx0",
+  "segment_start": "00:16",
+  "segment_end": "02:15",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Wrap a six-inch piece of Coban twice around the injured toe with light pressure.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Pass the Coban under the adjacent toe, then over the top, and secure it down.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Massage the Coban where it overlaps so the layers stick together.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "02:15"
+    }
+  ],
+  "video_length": 146
+}

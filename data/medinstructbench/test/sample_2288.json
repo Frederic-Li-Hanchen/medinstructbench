@@ -1,0 +1,47 @@
+{
+  "sample_id": 2288,
+  "question": "How to correct your posture with a doorway or corner?",
+  "video_id": "5R54QoUbbow",
+  "segment_start": "07:24",
+  "segment_end": "08:48",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place your hands up high on either side of a door frame.",
+      "step_caption_start": "07:24",
+      "step_caption_end": "07:41"
+    },
+    {
+      "step_caption": "Take a step forward into the door frame.",
+      "step_caption_start": "07:41",
+      "step_caption_end": "07:43"
+    },
+    {
+      "step_caption": "Shift your weight onto your front foot to stretch the chest and front of the shoulders.",
+      "step_caption_start": "07:43",
+      "step_caption_end": "08:08"
+    },
+    {
+      "step_caption": "Place your hands at about shoulder height on the door frame.",
+      "step_caption_start": "08:08",
+      "step_caption_end": "08:14"
+    },
+    {
+      "step_caption": "Step through the doorway to repeat the stretch at mid-range.",
+      "step_caption_start": "08:14",
+      "step_caption_end": "08:17"
+    },
+    {
+      "step_caption": "Place your hands down low at about waist height on either side of the door frame.",
+      "step_caption_start": "08:17",
+      "step_caption_end": "08:24"
+    },
+    {
+      "step_caption": "Step through the doorway again and hold the stretch about 20 seconds, repeating three times.",
+      "step_caption_start": "08:24",
+      "step_caption_end": "08:48"
+    }
+  ],
+  "video_length": 800
+}

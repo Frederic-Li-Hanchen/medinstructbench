@@ -1,0 +1,35 @@
+{
+  "sample_id": 12867,
+  "video_id": "eOLfcFXTKIY",
+  "question": "how to prepare liquid enteral formula for nutritional support",
+  "segment_start": "00:47",
+  "segment_end": "01:22",
+  "steps_list": [
+    {
+      "step_caption": "Display the available liquid enteral formula options.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Open the can of liquid enteral formula.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Pour the liquid enteral formula into a cup.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Pick up the cup of formula and a feeding syringe.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Carry the prepared formula and syringe to the patient.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:22"
+    }
+  ],
+  "video_length": 373
+}

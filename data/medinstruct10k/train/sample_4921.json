@@ -1,0 +1,40 @@
+{
+  "sample_id": 4921,
+  "video_id": "U7aAhahzHrg",
+  "question": "how to use an injection pen?",
+  "segment_start": "00:16",
+  "segment_end": "02:35",
+  "steps_list": [
+    {
+      "step_caption": "Open the case and take out the injection pen.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Open the cartridge case and attach the pen to a cartridge.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Unscrew the end of the pen to remove the vial.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Measure the required dose using a stylus.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Inject a partial dose by pushing the stylus down.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Replace the needle and put it back in the case.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:35"
+    }
+  ],
+  "video_length": 159
+}

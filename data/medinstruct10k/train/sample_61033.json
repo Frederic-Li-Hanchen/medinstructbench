@@ -1,0 +1,25 @@
+{
+  "sample_id": 61033,
+  "video_id": "b7_AWrlPzBI",
+  "question": "how to treat bruised ribs?",
+  "segment_start": "00:00",
+  "segment_end": "00:40",
+  "steps_list": [
+    {
+      "step_caption": "Identify patient guarding around the rib cage.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Remove the patient's hands to assess the injured area.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Select a cold compress to apply to the bruised ribs.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:40"
+    }
+  ],
+  "video_length": 130
+}

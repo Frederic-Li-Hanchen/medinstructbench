@@ -1,0 +1,30 @@
+{
+  "sample_id": 7166,
+  "video_id": "kqPOUBqQfMk",
+  "question": "how to use a nebulizer?",
+  "segment_start": "00:09",
+  "segment_end": "00:57",
+  "steps_list": [
+    {
+      "step_caption": "Attach one end of the tubing to the compressor and the other end to the nebulizer cup.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Squeeze the medicine from the plastic bottle into the nebulizer cup.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Connect the mask to the cup and place it securely on the face.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Turn on the machine, breathe in the mist, and gently tap the cup until it is empty.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:57"
+    }
+  ],
+  "video_length": 69
+}

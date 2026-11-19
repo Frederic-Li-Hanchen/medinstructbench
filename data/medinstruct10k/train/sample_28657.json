@@ -1,0 +1,20 @@
+{
+  "sample_id": 28657,
+  "video_id": "rv6Fhkgb9bo",
+  "question": "how to count a patient's pulse?",
+  "segment_start": "01:11",
+  "segment_end": "01:20",
+  "steps_list": [
+    {
+      "step_caption": "Find the radial pulse in the lower arm just below the thumb.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Tell the patient that you are counting her pulse for a minute.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:20"
+    }
+  ],
+  "video_length": 460
+}

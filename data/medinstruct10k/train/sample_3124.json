@@ -1,0 +1,25 @@
+{
+  "sample_id": 3124,
+  "video_id": "lmoDCU_4FHw",
+  "question": "how to perform a digital rectal examination and check for the anal wink reflex?",
+  "segment_start": "04:51",
+  "segment_end": "05:25",
+  "steps_list": [
+    {
+      "step_caption": "Touch the area to check for an anal reflex.",
+      "step_caption_start": "04:51",
+      "step_caption_end": "05:00"
+    },
+    {
+      "step_caption": "Tell the patient to bear down like they need to poop to straighten the rectum.",
+      "step_caption_start": "05:00",
+      "step_caption_end": "05:20"
+    },
+    {
+      "step_caption": "Insert the finger while they bear down.",
+      "step_caption_start": "05:20",
+      "step_caption_end": "05:25"
+    }
+  ],
+  "video_length": 441
+}

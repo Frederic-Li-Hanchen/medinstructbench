@@ -1,0 +1,25 @@
+{
+  "sample_id": 67490,
+  "video_id": "SsCxnccrsKM",
+  "question": "how to gather supplies for an intramuscular (IM) injection?",
+  "segment_start": "01:26",
+  "segment_end": "01:44",
+  "steps_list": [
+    {
+      "step_caption": "Gather a syringe and needle.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Gather sterile alcohol wipes and bandages.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Gather a marker or label.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 365
+}

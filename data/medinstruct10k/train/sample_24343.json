@@ -1,0 +1,35 @@
+{
+  "sample_id": 24343,
+  "video_id": "f1TDcs670hY",
+  "question": "how to lubricate a urinary catheter and place a sterile drape",
+  "segment_start": "05:40",
+  "segment_end": "06:59",
+  "steps_list": [
+    {
+      "step_caption": "Remove the plastic sheath from the catheter.",
+      "step_caption_start": "05:40",
+      "step_caption_end": "06:05"
+    },
+    {
+      "step_caption": "Squeeze lubricant into the tray and lubricate the catheter tip.",
+      "step_caption_start": "06:05",
+      "step_caption_end": "06:24"
+    },
+    {
+      "step_caption": "Set aside the top compartment of the sterile tray.",
+      "step_caption_start": "06:24",
+      "step_caption_end": "06:28"
+    },
+    {
+      "step_caption": "Transfer the sterile tray to the patient's bed.",
+      "step_caption_start": "06:28",
+      "step_caption_end": "06:33"
+    },
+    {
+      "step_caption": "Unfold and place the sterile fenestrated drape over the patient's perineum.",
+      "step_caption_start": "06:33",
+      "step_caption_end": "06:59"
+    }
+  ],
+  "video_length": 599
+}

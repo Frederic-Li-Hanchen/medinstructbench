@@ -1,0 +1,30 @@
+{
+  "sample_id": 55842,
+  "video_id": "ohEJGfwpuSg",
+  "question": "how to remove the contact lens from the eye?",
+  "segment_start": "01:30",
+  "segment_end": "02:11",
+  "steps_list": [
+    {
+      "step_caption": "Gently touch the contact lens and practice moving it to get accustomed to the sensation.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Direct your gaze to the opposite side to shift the contact lens away from the center.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Place your index finger on the contact lens and drag it horizontally across the sclera.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Gently pinch the contact lens between your thumb and index finger to remove it from the eye.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:11"
+    }
+  ],
+  "video_length": 134
+}

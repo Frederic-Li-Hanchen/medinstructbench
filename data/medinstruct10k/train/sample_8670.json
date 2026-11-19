@@ -1,0 +1,35 @@
+{
+  "sample_id": 8670,
+  "video_id": "90HVL0FSk88",
+  "question": "how to put a contact in the eye?",
+  "segment_start": "01:32",
+  "segment_end": "03:05",
+  "steps_list": [
+    {
+      "step_caption": "Hold your upper eyelid open with one hand.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Pull your lower eyelid down using the middle finger of your other hand.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Place the contact lens on your index finger and attempt to insert it into your eye.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Retry the insertion process to successfully place the contact lens in your eye.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Repeat the procedure to insert a contact lens into your other eye.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "03:05"
+    }
+  ],
+  "video_length": 281
+}

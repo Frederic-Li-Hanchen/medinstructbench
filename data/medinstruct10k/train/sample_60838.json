@@ -1,0 +1,35 @@
+{
+  "sample_id": 60838,
+  "video_id": "LLUEWWTWoyc",
+  "question": "how to apply a strap tourniquet?",
+  "segment_start": "00:08",
+  "segment_end": "01:57",
+  "steps_list": [
+    {
+      "step_caption": "Identify the components of the strap tourniquet.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Place the black hook over the limb and pull it under.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Insert the strap into the black hook and begin pulling.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Stretch the elastic strap and wrap it tightly around the limb.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Tuck the S-hook under the elastic band to secure the tourniquet.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:57"
+    }
+  ],
+  "video_length": 120
+}

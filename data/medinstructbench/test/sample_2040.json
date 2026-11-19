@@ -1,0 +1,27 @@
+{
+  "sample_id": 2040,
+  "question": "How can I do glutes exercise for the strong knees?",
+  "video_id": "MNbwlsqgKLc",
+  "segment_start": "00:53",
+  "segment_end": "01:58",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Holding a table for support, keep one leg straight and lift it backward and down repeatedly to engage the glutes.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Bend the knee and lift the bent leg backward and up repeatedly to work the glutes.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Perform small pulses with the lifted leg.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "01:58"
+    }
+  ],
+  "video_length": 1601
+}

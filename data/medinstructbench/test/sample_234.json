@@ -1,0 +1,22 @@
+{
+  "sample_id": 234,
+  "question": "How to check whether you have sufficient side-bend range of motion before doing a Turkish get-up?",
+  "video_id": "MKfwTY8zAe8",
+  "segment_start": "00:54",
+  "segment_end": "01:28",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "From half-kneeling, move into the windmill position on one side by hinging and rotating through the hip while keeping the back straight.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Repeat the windmill position check on the other side.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:28"
+    }
+  ],
+  "video_length": 887
+}

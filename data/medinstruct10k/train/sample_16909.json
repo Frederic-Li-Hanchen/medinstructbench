@@ -1,0 +1,30 @@
+{
+  "sample_id": 16909,
+  "video_id": "eZcisKcoqSc",
+  "question": "how to remove plaque from the teeth using a bottle brush?",
+  "segment_start": "00:19",
+  "segment_end": "01:06",
+  "steps_list": [
+    {
+      "step_caption": "Insert the bottle brush right up.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Use the side of the brush to pull against the side of the tooth.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Insert the brush again and pull forwards.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Ensure a vertical movement upwards to clean underneath the contact point.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:06"
+    }
+  ],
+  "video_length": 65
+}

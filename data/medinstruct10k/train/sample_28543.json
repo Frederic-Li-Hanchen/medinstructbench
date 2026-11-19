@@ -1,0 +1,20 @@
+{
+  "sample_id": 28543,
+  "video_id": "pvU5uluAhkE",
+  "question": "how to take a tympanic temperature?",
+  "segment_start": "01:17",
+  "segment_end": "01:27",
+  "steps_list": [
+    {
+      "step_caption": "Put a plastic cover on the thermometer.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Insert the thermometer into the ear.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:27"
+    }
+  ],
+  "video_length": 201
+}

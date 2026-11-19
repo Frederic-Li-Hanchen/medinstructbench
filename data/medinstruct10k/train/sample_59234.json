@@ -1,0 +1,25 @@
+{
+  "sample_id": 59234,
+  "video_id": "0478QJoK4jA",
+  "question": "how to administer a shock to a child?",
+  "segment_start": "01:33",
+  "segment_end": "02:03",
+  "steps_list": [
+    {
+      "step_caption": "Wait for the AED to assess the heart rhythm and ensure no one touches the child.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Stand clear of the child when the AED advises a shock.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Press the orange shock button to deliver the shock.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:03"
+    }
+  ],
+  "video_length": 144
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 2665,
+  "video_id": "dt3QV1vZ8QY",
+  "question": "how to apply a combat application tourniquet?",
+  "segment_start": "00:23",
+  "segment_end": "00:51",
+  "steps_list": [
+    {
+      "step_caption": "Administer the tourniquet on yourself and tighten it.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Place the tourniquet proximal to the injury site and crank it down with the windlass until the bleeding stops.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:51"
+    }
+  ],
+  "video_length": 145
+}

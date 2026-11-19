@@ -1,0 +1,27 @@
+{
+  "sample_id": 2049,
+  "question": "How can I do squats for strengthening the knees?",
+  "video_id": "MNbwlsqgKLc",
+  "segment_start": "19:05",
+  "segment_end": "20:32",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand with your toes pointed straight ahead to begin front squats.",
+      "step_caption_start": "19:05",
+      "step_caption_end": "19:15"
+    },
+    {
+      "step_caption": "Lift your arms up to counterbalance.",
+      "step_caption_start": "19:15",
+      "step_caption_end": "19:18"
+    },
+    {
+      "step_caption": "Perform slow squats, sitting back with your knees over your ankles, then straighten your legs fully and push through your heels.",
+      "step_caption_start": "19:18",
+      "step_caption_end": "20:32"
+    }
+  ],
+  "video_length": 1601
+}

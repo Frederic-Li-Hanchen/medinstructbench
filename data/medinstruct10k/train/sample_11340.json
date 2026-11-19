@@ -1,0 +1,35 @@
+{
+  "sample_id": 11340,
+  "video_id": "TLJeZdZUSXY",
+  "question": "how to use kinesiology tape to treat plantar fasciitis?",
+  "segment_start": "00:23",
+  "segment_end": "02:36",
+  "steps_list": [
+    {
+      "step_caption": "Apply the first piece of tape to the bottom of the foot.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Stretch the tape across the bottom of the foot.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Rub the tape with the backing paper to activate the adhesive.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Apply the second piece of tape starting from the inside of the ankle, crossing under the heel.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Rub the tape with the backing paper to activate the adhesive.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:36"
+    }
+  ],
+  "video_length": 170
+}

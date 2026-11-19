@@ -1,0 +1,45 @@
+{
+  "sample_id": 20329,
+  "video_id": "Q9ecZm1VIOo",
+  "question": "how to perform cpr on an unconscious adult?",
+  "segment_start": "00:07",
+  "segment_end": "02:14",
+  "steps_list": [
+    {
+      "step_caption": "Check the area for safety and see if the victim is conscious.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:17"
+    },
+    {
+      "step_caption": "Tap the victim's shoulder, ask if they are okay, and call 911.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Lay the victim on their back on a flat, firm surface.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Check for breathing and signs of life for up to 10 seconds.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Place your hands on the center of the chest and perform 30 compressions.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Tilt the head back, lift the chin, pinch the nose, and give 2 breaths.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Continue the CPR cycle until help arrives.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:14"
+    }
+  ],
+  "video_length": 134
+}

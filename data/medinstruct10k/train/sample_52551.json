@@ -1,0 +1,20 @@
+{
+  "sample_id": 52551,
+  "video_id": "eKf78ypsHT4",
+  "question": "how to apply AED pads to a patient?",
+  "segment_start": "02:00",
+  "segment_end": "02:27",
+  "steps_list": [
+    {
+      "step_caption": "Peel the blue backing off the pad and stick it onto the top right side of the patient's chest.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Peel the blue backing off the second pad and place it on the bottom left side of the patient's chest.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:27"
+    }
+  ],
+  "video_length": 331
+}

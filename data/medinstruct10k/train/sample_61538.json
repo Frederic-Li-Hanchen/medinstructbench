@@ -1,0 +1,30 @@
+{
+  "sample_id": 61538,
+  "video_id": "Q4dzTWLtje4",
+  "question": "how to insert a hearing protector into the ear?",
+  "segment_start": "00:55",
+  "segment_end": "02:57",
+  "steps_list": [
+    {
+      "step_caption": "Grasp the hearing protector between the thumb and forefinger, ensuring the flat section rests on the thumb.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Insert the tip into the right ear canal, rotate it backwards while applying pressure, and wiggle the pinna to ensure a good seal.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Insert the tip into the left ear canal, rotate it clockwise, and wiggle the protector while holding the pinna to secure the fit.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Apply a small amount of otoform cream to the hearing protector and smear it around to ease insertion and improve the seal.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:57"
+    }
+  ],
+  "video_length": 181
+}

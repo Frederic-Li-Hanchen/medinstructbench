@@ -1,0 +1,35 @@
+{
+  "sample_id": 68221,
+  "video_id": "iKLJEg9DQZs",
+  "question": "how to remove the splint from the finger?",
+  "segment_start": "00:16",
+  "segment_end": "01:26",
+  "steps_list": [
+    {
+      "step_caption": "peel off a piece of tape from the tape roll",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "roll one end over and stick it down on the table",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "wash your hands with the splint on",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "remove the splint and hold the splint on the top of the finger so that the fingertip doesn't bend",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "set it down on the table and slide the splint off while the finger stays straight, and get the remaining soap out of the finger",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:26"
+    }
+  ],
+  "video_length": 381
+}

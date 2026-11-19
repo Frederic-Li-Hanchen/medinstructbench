@@ -1,0 +1,25 @@
+{
+  "sample_id": 11838,
+  "video_id": "jTPmYSYoG3U",
+  "question": "how to give deep compressions?",
+  "segment_start": "03:16",
+  "segment_end": "03:27",
+  "steps_list": [
+    {
+      "step_caption": "Observe the lower line which represents two and a half inches.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Ensure each compression is deep enough to touch the upper line.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Continue giving chest compressions.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:27"
+    }
+  ],
+  "video_length": 483
+}

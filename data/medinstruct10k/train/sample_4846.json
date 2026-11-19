@@ -1,0 +1,25 @@
+{
+  "sample_id": 4846,
+  "video_id": "fo4Z3rNS-g4",
+  "question": "how to treat a runny nose with salt water?",
+  "segment_start": "00:27",
+  "segment_end": "01:02",
+  "steps_list": [
+    {
+      "step_caption": "Put warm water into a neti pot.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Put salt into the neti pot.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Put the neti pot in your nose.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:02"
+    }
+  ],
+  "video_length": 270
+}

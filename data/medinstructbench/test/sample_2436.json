@@ -1,0 +1,22 @@
+{
+  "sample_id": 2436,
+  "question": "How to stretch the quadriceps?",
+  "video_id": "Q8m25MkEr0o",
+  "segment_start": "13:47",
+  "segment_end": "14:46",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your side, bend the top knee, grasp the ankle and pull the heel toward the buttock, bringing the thigh back to stretch the quadriceps.",
+      "step_caption_start": "13:47",
+      "step_caption_end": "14:16"
+    },
+    {
+      "step_caption": "Turn onto the other side and stretch the other quadriceps, holding for 10 to 15 seconds for a couple of rounds.",
+      "step_caption_start": "14:16",
+      "step_caption_end": "14:46"
+    }
+  ],
+  "video_length": 1315
+}

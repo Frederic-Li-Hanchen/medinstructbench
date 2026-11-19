@@ -1,0 +1,35 @@
+{
+  "sample_id": 27987,
+  "video_id": "sTrZGyo4xU8",
+  "question": "how to clean the hearing aid?",
+  "segment_start": "01:24",
+  "segment_end": "02:34",
+  "steps_list": [
+    {
+      "step_caption": "Check and ensure a fresh battery is installed in the hearing aid.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Unscrew the earmold tubing from the main body of the hearing aid.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Attach a tube blower to the unscrewed tubing and squeeze it to expel moisture and debris.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Carefully screw the earmold tubing back onto the hearing aid body.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Cup the hearing aid in your hand and listen for feedback noise to verify it is working.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:34"
+    }
+  ],
+  "video_length": 165
+}

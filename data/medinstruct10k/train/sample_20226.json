@@ -1,0 +1,25 @@
+{
+  "sample_id": 20226,
+  "video_id": "E0lD49Qv0wM",
+  "question": "how to apply pressure on the infant?",
+  "segment_start": "01:31",
+  "segment_end": "02:29",
+  "steps_list": [
+    {
+      "step_caption": "Identify the correct hand placement location on the center of the infant's chest.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Place two fingers or two thumbs on the center of the infant's chest.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions by pushing down on the infant's chest.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:29"
+    }
+  ],
+  "video_length": 151
+}

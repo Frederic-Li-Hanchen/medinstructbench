@@ -1,0 +1,32 @@
+{
+  "sample_id": 2471,
+  "question": "How to do external rotator stretch with a towel for flexibility and mobility in the shoulder?",
+  "video_id": "UJ7WK2fcatg",
+  "segment_start": "02:25",
+  "segment_end": "02:40",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Grab the towel with one hand.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Bring the towel over your head and down behind your back, with your other hand behind your back.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Pull the towel upward with the top hand to stretch the lower arm's shoulder, drawing it over the shoulder.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Pull the towel across toward the other shoulder to continue the stretch.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:40"
+    }
+  ],
+  "video_length": 226
+}

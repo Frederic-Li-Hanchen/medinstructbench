@@ -1,0 +1,25 @@
+{
+  "sample_id": 71800,
+  "video_id": "VjoZBDTQi4Q",
+  "question": "how to check if a disk is out of position?",
+  "segment_start": "00:01",
+  "segment_end": "02:03",
+  "steps_list": [
+    {
+      "step_caption": "Palpate the pterygoid muscle to determine if there is pain.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Open your mouth wide and check if you can open it to 40 millimeters.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Put the disk back into position by using an appliance.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "02:03"
+    }
+  ],
+  "video_length": 124
+}

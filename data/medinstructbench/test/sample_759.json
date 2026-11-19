@@ -1,0 +1,52 @@
+{
+  "sample_id": 759,
+  "question": "How to drain the sinus?",
+  "video_id": "I47xi2F3W9g",
+  "segment_start": "01:48",
+  "segment_end": "03:28",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the right thumb under the left cheekbone and push in and out.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "With the other hand, grasp the lower left ear and pull it straight out, holding for 10 seconds.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Place the left thumb under the right cheekbone and push in and out.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "With the other hand, grasp the lower right ear and pull it straight out, holding for 10 seconds, then release.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Squeeze the nostrils closed with the fingers.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Take a deep breath.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Tilt the head back and hold the breath as long as possible while keeping the nose pinched.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Release the nose and exhale as the head returns to neutral.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:28"
+    }
+  ],
+  "video_length": 241
+}

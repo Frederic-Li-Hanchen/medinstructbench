@@ -1,0 +1,35 @@
+{
+  "sample_id": 65561,
+  "video_id": "fvqCTHVrhk4",
+  "question": "how to attach the straps to the patient lift?",
+  "segment_start": "00:36",
+  "segment_end": "02:16",
+  "steps_list": [
+    {
+      "step_caption": "Secure the first strap to the patient's thigh.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Secure the second strap to the patient's other thigh.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Position the patient lift over the straps.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Attach the straps to the patient lift.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Lift the patient's lower body.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:16"
+    }
+  ],
+  "video_length": 179
+}

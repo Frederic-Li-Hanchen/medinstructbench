@@ -1,0 +1,25 @@
+{
+  "sample_id": 2533,
+  "video_id": "oa6R-wLbaW4",
+  "question": "how to apply a tourniquet to the upper arm",
+  "segment_start": "01:43",
+  "segment_end": "02:06",
+  "steps_list": [
+    {
+      "step_caption": "Place the tourniquet as high as possible on the upper arm.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Pull the strap firmly to tighten the tourniquet around the arm.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Wrap the remaining length of the strap securely around the arm.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:06"
+    }
+  ],
+  "video_length": 329
+}

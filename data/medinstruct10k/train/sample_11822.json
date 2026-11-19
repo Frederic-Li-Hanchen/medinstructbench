@@ -1,0 +1,20 @@
+{
+  "sample_id": 11822,
+  "video_id": "Kih6922gd5c",
+  "question": "how to perform chest compressions and monitor cardiac rhythm during resuscitation?",
+  "segment_start": "05:01",
+  "segment_end": "05:12",
+  "steps_list": [
+    {
+      "step_caption": "Perform continuous chest compressions.",
+      "step_caption_start": "05:01",
+      "step_caption_end": "05:09"
+    },
+    {
+      "step_caption": "Stop chest compressions briefly to check the cardiac rhythm on the monitor.",
+      "step_caption_start": "05:09",
+      "step_caption_end": "05:12"
+    }
+  ],
+  "video_length": 356
+}

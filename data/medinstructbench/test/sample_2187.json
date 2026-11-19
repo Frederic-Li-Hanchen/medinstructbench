@@ -1,0 +1,42 @@
+{
+  "sample_id": 2187,
+  "question": "How to check for the diastasis recti before resuming the normal workout activities?",
+  "video_id": "LpsvIeGBKuk",
+  "segment_start": "03:05",
+  "segment_end": "04:59",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back with knees bent and place your right hand behind your head.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Place three fingers of the left hand vertically just above the belly button.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Lift the head and shoulders slightly off the floor to activate the abdominal muscles.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Feel for the valley between the two rectus muscle bellies and find its middle.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Slide the vertical fingers up and down along the midline above and below the belly button to check the integrity of the linea alba.",
+      "step_caption_start": "03:37",
+      "step_caption_end": "04:23"
+    },
+    {
+      "step_caption": "Rotate the fingers horizontally into the gap and measure the separation width in finger-widths along the midline.",
+      "step_caption_start": "04:23",
+      "step_caption_end": "04:59"
+    }
+  ],
+  "video_length": 437
+}

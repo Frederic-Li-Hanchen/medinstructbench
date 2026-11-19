@@ -1,0 +1,20 @@
+{
+  "sample_id": 53615,
+  "video_id": "UE_fG47hfos",
+  "question": "how to treat a severe burn?",
+  "segment_start": "00:14",
+  "segment_end": "01:11",
+  "steps_list": [
+    {
+      "step_caption": "Place the affected hand under cool running water.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Keep the affected area under the cool running water until the paramedics arrive.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "01:11"
+    }
+  ],
+  "video_length": 76
+}

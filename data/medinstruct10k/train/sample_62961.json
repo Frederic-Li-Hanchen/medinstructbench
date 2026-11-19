@@ -1,0 +1,30 @@
+{
+  "sample_id": 62961,
+  "video_id": "NZHoBx3Bhnc",
+  "question": "how to walk with the crutches?",
+  "segment_start": "02:16",
+  "segment_end": "02:52",
+  "steps_list": [
+    {
+      "step_caption": "Place the crutches about a step length in front of you.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Bring the injured leg forward to meet the crutches.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Step forward with the good leg to join it in line with the crutches.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Repeat the sequence to continue walking.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:52"
+    }
+  ],
+  "video_length": 202
+}

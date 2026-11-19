@@ -1,0 +1,30 @@
+{
+  "sample_id": 28698,
+  "video_id": "v11DRJ8QLE0",
+  "question": "how to listen to lung sounds with a stethoscope",
+  "segment_start": "00:34",
+  "segment_end": "01:22",
+  "steps_list": [
+    {
+      "step_caption": "Hold the stethoscope by placing a finger on either side of the bell, avoiding the use of your thumb.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Tap the diaphragm lightly to check if you are using the correct side.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Listen to the anterior of the body by placing the diaphragm mid-clavicular on both the right and left sides.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Listen to the posterior of the body between the shoulder blades on both sides, asking the patient to take a deep breath.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:22"
+    }
+  ],
+  "video_length": 86
+}

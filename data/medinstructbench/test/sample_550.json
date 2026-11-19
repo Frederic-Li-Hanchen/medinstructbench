@@ -1,0 +1,32 @@
+{
+  "sample_id": 550,
+  "question": "How do i control a bleeding skull?",
+  "video_id": "3Ag8rhvpCuE",
+  "segment_start": "03:42",
+  "segment_end": "03:55",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Apply direct pressure to the bleeding skull if it is fractured.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Place a cushion pad on the wound and bandage it around the head.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Place wet cotton in the mouth.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "03:52"
+    },
+    {
+      "step_caption": "Ask the patient to keep the cotton pressed in the mouth.",
+      "step_caption_start": "03:52",
+      "step_caption_end": "03:55"
+    }
+  ],
+  "video_length": 287
+}

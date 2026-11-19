@@ -1,0 +1,30 @@
+{
+  "sample_id": 63001,
+  "video_id": "UciV617B3qc",
+  "question": "how to perform stationary swinging lunges?",
+  "segment_start": "01:17",
+  "segment_end": "01:41",
+  "steps_list": [
+    {
+      "step_caption": "Step forward with one leg and lower your hips to perform a forward lunge.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Swing the active leg straight back behind you to perform a reverse lunge.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Alternate between forward and reverse lunges without letting the moving foot touch the ground to maintain balance.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Hold a dumbbell in each hand to add resistance and increase the intensity of the movement.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:41"
+    }
+  ],
+  "video_length": 101
+}

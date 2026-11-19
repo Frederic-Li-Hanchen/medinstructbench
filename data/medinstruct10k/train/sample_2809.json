@@ -1,0 +1,25 @@
+{
+  "sample_id": 2809,
+  "video_id": "kvjF3R0GQx4",
+  "question": "how to remove the pulse from a windlass?",
+  "segment_start": "00:11",
+  "segment_end": "01:18",
+  "steps_list": [
+    {
+      "step_caption": "Feed the blue band through the buckle",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Pull out the slack to tighten",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Turn the windlass",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:18"
+    }
+  ],
+  "video_length": 79
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 64802,
+  "video_id": "CYeGdqH9trM",
+  "question": "how to put on personal protective equipment for first aid?",
+  "segment_start": "00:49",
+  "segment_end": "01:25",
+  "steps_list": [
+    {
+      "step_caption": "Put on a pair of latex-free gloves.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Have a CPR breathing barrier ready.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:25"
+    }
+  ],
+  "video_length": 300
+}

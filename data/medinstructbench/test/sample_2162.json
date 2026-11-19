@@ -1,0 +1,22 @@
+{
+  "sample_id": 2162,
+  "question": "How to connect a tube to the oxygen tank?",
+  "video_id": "LRmR_j0RF7A",
+  "segment_start": "02:38",
+  "segment_end": "02:46",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Connect the oxygen tubing to the nipple adapter on the tank regulator.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Prepare the nasal cannula.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:46"
+    }
+  ],
+  "video_length": 205
+}

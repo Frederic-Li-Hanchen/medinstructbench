@@ -1,0 +1,47 @@
+{
+  "sample_id": 2184,
+  "question": "How to provide rescue breaths to baby after the electric shock?",
+  "video_id": "Qld84UtmFpE",
+  "segment_start": "01:59",
+  "segment_end": "02:39",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place one hand on the baby's forehead and gently tilt the head back to open the airway.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Gently lift the baby's chin with a fingertip to open the airway.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Pick out any visible obstructions from the mouth and nose.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Take a breath and seal your lips around the baby's mouth and nose.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Blow gently and steadily into the baby for up to one second.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Remove your mouth and watch the chest fall.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Give five initial rescue breaths.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:39"
+    }
+  ],
+  "video_length": 309
+}

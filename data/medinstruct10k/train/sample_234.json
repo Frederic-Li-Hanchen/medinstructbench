@@ -1,0 +1,30 @@
+{
+  "sample_id": 234,
+  "video_id": "K0FFD2DQN_E",
+  "question": "how to calculate the nutritional value of a bowl of cereal?",
+  "segment_start": "01:37",
+  "segment_end": "02:22",
+  "steps_list": [
+    {
+      "step_caption": "Place the bowl on the scale and press zero.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Add the cereal to the bowl to measure its weight.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Press zero again to reset the scale before adding milk.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Press the mode button to switch the scale to measure milk.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:22"
+    }
+  ],
+  "video_length": 297
+}

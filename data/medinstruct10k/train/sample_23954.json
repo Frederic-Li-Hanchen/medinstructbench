@@ -1,0 +1,25 @@
+{
+  "sample_id": 23954,
+  "video_id": "5Y9G3dIOmpY",
+  "question": "how to administer glucagon to a student?",
+  "segment_start": "02:49",
+  "segment_end": "03:19",
+  "steps_list": [
+    {
+      "step_caption": "Apply pressure to the injection site and use a bandaid if necessary.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "02:57"
+    },
+    {
+      "step_caption": "Put the used syringe in the glucagon case.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Roll the student into a safe position as they may throw up.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:19"
+    }
+  ],
+  "video_length": 222
+}

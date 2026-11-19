@@ -1,0 +1,47 @@
+{
+  "sample_id": 117,
+  "question": "How to stretch the lower back to fix bulging disc pain?",
+  "video_id": "SPAQJIKakm0",
+  "segment_start": "02:11",
+  "segment_end": "04:06",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Find two sturdy, level surfaces of even height, such as cabinets or two chairs, to grab onto.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Grab onto the edges of the two surfaces with your hands.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Rise up onto your tiptoes.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Drop your body weight, supporting yourself with your arms and keeping the core and low back relaxed, and hold for 15 to 30 seconds.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Sit at the edge of a sturdy chair that has two armrests.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Extend your feet out in front of you.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Lift yourself up with your arms, keeping your weight on your heels and the core relaxed, and hold for 15 to 30 seconds, repeating three to five times.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "04:06"
+    }
+  ],
+  "video_length": 329
+}

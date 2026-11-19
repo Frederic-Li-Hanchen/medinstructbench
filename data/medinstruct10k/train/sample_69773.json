@@ -1,0 +1,25 @@
+{
+  "sample_id": 69773,
+  "video_id": "THOiQhnahZw",
+  "question": "how to perform cpr on an infant?",
+  "segment_start": "00:46",
+  "segment_end": "02:02",
+  "steps_list": [
+    {
+      "step_caption": "Position two or three fingers on the center of the infant's chest and perform 30 compressions.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Use a resuscitation bag attached to the trach tube to give 2 breaths, ensuring the chest rises.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Repeat the cycle of 30 compressions and 2 breaths.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "02:02"
+    }
+  ],
+  "video_length": 145
+}

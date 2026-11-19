@@ -1,0 +1,35 @@
+{
+  "sample_id": 70015,
+  "video_id": "P4xeyw_6P1c",
+  "question": "how to measure trunk rotation using a goniometer?",
+  "segment_start": "02:49",
+  "segment_end": "04:24",
+  "steps_list": [
+    {
+      "step_caption": "Have the patient cross their arms over their chest and sit upright, and stand behind them.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "03:12"
+    },
+    {
+      "step_caption": "Place the goniometer's axis over the center of the patient's head.",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Align the stationary arm parallel to the imaginary line between the two iliac crests, or the two acromion processes.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:58"
+    },
+    {
+      "step_caption": "Instruct the patient to rotate their trunk to one side.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:14"
+    },
+    {
+      "step_caption": "Align the movable arm with the imaginary line between the two acromion processes.",
+      "step_caption_start": "04:14",
+      "step_caption_end": "04:24"
+    }
+  ],
+  "video_length": 269
+}

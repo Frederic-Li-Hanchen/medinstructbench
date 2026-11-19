@@ -1,0 +1,35 @@
+{
+  "sample_id": 14648,
+  "video_id": "v75csE6OE2s",
+  "question": "how to draw urine from a catheter?",
+  "segment_start": "01:21",
+  "segment_end": "02:53",
+  "steps_list": [
+    {
+      "step_caption": "Insert the needle into the port and draw the required amount of urine.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Unclamp the catheter and reattach it to the patient's leg.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Empty the urine from the syringe into a sterile specimen cup.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Discard the needle into a sharps container and place the cap onto the specimen cup.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Label the specimen cup, ensure it is sent to the lab, and cover the patient.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:53"
+    }
+  ],
+  "video_length": 368
+}

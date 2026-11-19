@@ -1,0 +1,27 @@
+{
+  "sample_id": 918,
+  "question": "How to perform chin tucks to treat muscle knots?",
+  "video_id": "9PC9Mn0VO00",
+  "segment_start": "06:55",
+  "segment_end": "08:12",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Have the patient sit sideways on the table to address the forward head posture causing the muscle knots.",
+      "step_caption_start": "06:55",
+      "step_caption_end": "07:26"
+    },
+    {
+      "step_caption": "Tuck the chin straight into the throat and pull the head backward, avoiding nodding the chin down toward the chest.",
+      "step_caption_start": "07:26",
+      "step_caption_end": "07:45"
+    },
+    {
+      "step_caption": "Move the head straight back to stretch the suboccipital muscles at the base of the skull and retrain posture.",
+      "step_caption_start": "07:45",
+      "step_caption_end": "08:12"
+    }
+  ],
+  "video_length": 922
+}

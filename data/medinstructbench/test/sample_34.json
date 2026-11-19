@@ -1,0 +1,42 @@
+{
+  "sample_id": 34,
+  "question": "How to perform Heimlich maneuver on infants for choking?",
+  "video_id": "HIwIusfXhkM",
+  "segment_start": "02:10",
+  "segment_end": "02:40",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Hold the infant face down along your forearm, supporting the head and jaw with one hand.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Give five back slaps between the infant's shoulder blades with the heel of your hand.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Roll the infant face up, supporting the head.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Place two fingers on the breastbone one finger-width below the nipple line.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Deliver five chest thrusts about 1.5 inches deep at roughly one per second.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Repeat cycles of five back slaps and five chest thrusts until the object is expelled or the infant becomes unresponsive.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:40"
+    }
+  ],
+  "video_length": 216
+}

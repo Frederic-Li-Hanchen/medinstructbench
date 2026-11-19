@@ -1,0 +1,27 @@
+{
+  "sample_id": 2447,
+  "question": "How to remove phlegm and sputum with pressure from breathing?",
+  "video_id": "m_4CGZzTTCo",
+  "segment_start": "04:41",
+  "segment_end": "05:25",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Prepare a plastic bottle of water with a straw inserted into it.",
+      "step_caption_start": "04:41",
+      "step_caption_end": "04:48"
+    },
+    {
+      "step_caption": "Take a deep breath, hold it for 2\u20133 seconds, then blow through the straw into the water for as long as you can.",
+      "step_caption_start": "04:48",
+      "step_caption_end": "05:09"
+    },
+    {
+      "step_caption": "Repeat 10\u201320 breaths, then finish with 2\u20133 huff coughs.",
+      "step_caption_start": "05:09",
+      "step_caption_end": "05:25"
+    }
+  ],
+  "video_length": 340
+}

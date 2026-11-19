@@ -1,0 +1,25 @@
+{
+  "sample_id": 72116,
+  "video_id": "y37ai6So-oc",
+  "question": "how to check if a baby is breathing?",
+  "segment_start": "01:19",
+  "segment_end": "01:42",
+  "steps_list": [
+    {
+      "step_caption": "Ask for help.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Check the airway for any object and hook it out.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Check if the baby is breathing.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:42"
+    }
+  ],
+  "video_length": 543
+}

@@ -1,0 +1,32 @@
+{
+  "sample_id": 1869,
+  "question": "How to perform pursed lips breathing to cleanse and strengthen lungs?",
+  "video_id": "Cku0MNQ31iU",
+  "segment_start": "02:35",
+  "segment_end": "03:16",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit up straight with your feet planted firmly on the floor.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Inhale through your nose for two counts.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Hold your breath for one count.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Exhale through pursed lips for four counts.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:16"
+    }
+  ],
+  "video_length": 243
+}

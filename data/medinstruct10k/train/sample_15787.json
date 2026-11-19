@@ -1,0 +1,25 @@
+{
+  "sample_id": 15787,
+  "video_id": "Llae42gRjDA",
+  "question": "how to measure the mandibular depression?",
+  "segment_start": "00:00",
+  "segment_end": "00:53",
+  "steps_list": [
+    {
+      "step_caption": "Select the millimeter scale on the ruler part of the goniometer.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Approach the patient and instruct them to close their mouth.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Locate the measurement points between the top and bottom teeth and ask the patient to open their mouth.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:53"
+    }
+  ],
+  "video_length": 265
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 69073,
+  "video_id": "PHcTvfYu5pg",
+  "question": "how to store a defibrillator?",
+  "segment_start": "01:11",
+  "segment_end": "01:30",
+  "steps_list": [
+    {
+      "step_caption": "Mount the defibrillator on a wall or keep it in a purpose-built cabinet.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Store it in a convenient location in its bag.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Check for a green flashing light to ensure the machine is in standby mode and ready to be used.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:30"
+    }
+  ],
+  "video_length": 175
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 57611,
+  "video_id": "avYRvVHAvfM",
+  "question": "how to pump the baby's chest?",
+  "segment_start": "01:23",
+  "segment_end": "01:39",
+  "steps_list": [
+    {
+      "step_caption": "Use two fingers in the center of the chest and push down one-third of its depth.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Release the pressure, allowing the chest to come back up before pressing down again.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Give 30 pumps at a rate of 100 to 120 pumps per minute.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:39"
+    }
+  ],
+  "video_length": 184
+}

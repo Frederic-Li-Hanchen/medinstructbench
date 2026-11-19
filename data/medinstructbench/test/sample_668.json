@@ -1,0 +1,42 @@
+{
+  "sample_id": 668,
+  "question": "How to perform the knee exam by raising the legs?",
+  "video_id": "oyKH4EYfJDM",
+  "segment_start": "03:17",
+  "segment_end": "03:47",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Have the patient raise the first leg straight as high as possible, then lower it.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:20"
+    },
+    {
+      "step_caption": "Have the patient raise the other leg straight as high as possible, then lower it.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Have the patient actively bend the first knee up to the chest, then straighten it.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Have the patient bend the other knee up to the chest, then relax.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Passively flex the first knee by holding the ankle and placing a hand over the knee, pushing it up and through.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:38"
+    },
+    {
+      "step_caption": "Passively flex the other knee in the same way, pushing it up and through.",
+      "step_caption_start": "03:38",
+      "step_caption_end": "03:47"
+    }
+  ],
+  "video_length": 289
+}

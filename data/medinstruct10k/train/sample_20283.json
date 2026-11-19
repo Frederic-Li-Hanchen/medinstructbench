@@ -1,0 +1,50 @@
+{
+  "sample_id": 20283,
+  "video_id": "_pZumbBhIEw",
+  "question": "how to check if a person is dead or dying?",
+  "segment_start": "01:03",
+  "segment_end": "02:39",
+  "steps_list": [
+    {
+      "step_caption": "Remove any dangerous materials from the surrounding area",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Kneel down beside the person and ask for consent",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Check the person's airway to ensure it is clear",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Listen for breathing and feel the abdomen for movement",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Check for the person's pulse on their neck",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Check the person's skin temperature on their forehead",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Take out the CPR mouthpiece and hold it without contaminating it",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Place the mouthpiece over the person's mouth and seal the mask",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:39"
+    }
+  ],
+  "video_length": 346
+}

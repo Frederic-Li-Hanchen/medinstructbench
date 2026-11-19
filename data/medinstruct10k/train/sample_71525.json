@@ -1,0 +1,55 @@
+{
+  "sample_id": 71525,
+  "video_id": "4yw3BX_Pg6s",
+  "question": "how to connect the ozone generator to the nasal cannula?",
+  "segment_start": "07:06",
+  "segment_end": "09:40",
+  "steps_list": [
+    {
+      "step_caption": "Connect the oxygen tank to the ozone generator input.",
+      "step_caption_start": "07:06",
+      "step_caption_end": "08:02"
+    },
+    {
+      "step_caption": "Connect the ozone output to the trap.",
+      "step_caption_start": "08:02",
+      "step_caption_end": "08:11"
+    },
+    {
+      "step_caption": "Connect the trap to the glass bubbler.",
+      "step_caption_start": "08:11",
+      "step_caption_end": "08:23"
+    },
+    {
+      "step_caption": "Connect the nasal cannula to the glass bubbler.",
+      "step_caption_start": "08:23",
+      "step_caption_end": "08:51"
+    },
+    {
+      "step_caption": "Open the oxygen tank valve first.",
+      "step_caption_start": "08:51",
+      "step_caption_end": "08:54"
+    },
+    {
+      "step_caption": "Start the ozone generator timer.",
+      "step_caption_start": "08:54",
+      "step_caption_end": "08:58"
+    },
+    {
+      "step_caption": "Set the oxygen regulator flow to 1/4.",
+      "step_caption_start": "08:58",
+      "step_caption_end": "09:04"
+    },
+    {
+      "step_caption": "Do inhalation for 10 minutes, 4 times a day.",
+      "step_caption_start": "09:04",
+      "step_caption_end": "09:36"
+    },
+    {
+      "step_caption": "Turn the oxygen regulator to zero.",
+      "step_caption_start": "09:36",
+      "step_caption_end": "09:40"
+    }
+  ],
+  "video_length": 657
+}

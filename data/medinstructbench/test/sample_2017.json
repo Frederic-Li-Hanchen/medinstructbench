@@ -1,0 +1,42 @@
+{
+  "sample_id": 2017,
+  "question": "How to walk using the crutches?",
+  "video_id": "Za2-OVjaTPc",
+  "segment_start": "03:08",
+  "segment_end": "03:40",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Squeeze the crutches between your upper arms and ribs to prepare to take a step.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Bear your weight through your hands, not your armpits.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Move the crutches forward.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Move the injured leg forward, placing the foot even with the crutches.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Put as much weight as allowed on the injured leg, taking the rest through your arms and hands.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Step past the crutches with your stronger leg.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:40"
+    }
+  ],
+  "video_length": 409
+}

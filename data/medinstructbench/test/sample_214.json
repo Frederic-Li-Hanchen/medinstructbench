@@ -1,0 +1,42 @@
+{
+  "sample_id": 214,
+  "question": "How to use a nasal spray to their own self?",
+  "video_id": "GW2PiOFhFtY",
+  "segment_start": "03:39",
+  "segment_end": "04:02",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Prime the nasal spray before use.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:43"
+    },
+    {
+      "step_caption": "With your chin touching your chest, insert the nozzle into one nostril, directing it towards the ear.",
+      "step_caption_start": "03:43",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Press the nozzle firmly to deliver the spray.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "03:55"
+    },
+    {
+      "step_caption": "Repeat the spray in the other nostril.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "03:57"
+    },
+    {
+      "step_caption": "Withdraw the nozzle from your nostril.",
+      "step_caption_start": "03:57",
+      "step_caption_end": "03:59"
+    },
+    {
+      "step_caption": "Sniff gently after spraying.",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:02"
+    }
+  ],
+  "video_length": 275
+}

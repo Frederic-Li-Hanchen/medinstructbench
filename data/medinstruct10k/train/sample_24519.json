@@ -1,0 +1,30 @@
+{
+  "sample_id": 24519,
+  "video_id": "fEBfSb0_uwE",
+  "question": "how to apply liquid patches to the skin?",
+  "segment_start": "00:14",
+  "segment_end": "00:59",
+  "steps_list": [
+    {
+      "step_caption": "Apply liquid to the hand.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Apply the artificial skin patch on the liquid.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Apply a good amount of liquid to the middle of the patch.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Apply liquid around the outside of the patch until it is flat and translucent.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:59"
+    }
+  ],
+  "video_length": 58
+}

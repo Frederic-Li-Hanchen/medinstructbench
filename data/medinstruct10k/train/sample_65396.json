@@ -1,0 +1,20 @@
+{
+  "sample_id": 65396,
+  "video_id": "bY-ZAzYB4Ew",
+  "question": "how to apply a three-sided occlusive dressing for a chest wound?",
+  "segment_start": "00:11",
+  "segment_end": "01:13",
+  "steps_list": [
+    {
+      "step_caption": "Cover the chest wound with a piece of plastic or a glove.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Tape three sides of the plastic or glove down.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "01:13"
+    }
+  ],
+  "video_length": 208
+}

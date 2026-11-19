@@ -1,0 +1,20 @@
+{
+  "sample_id": 27538,
+  "video_id": "vX2A98kides",
+  "question": "how to log food items in a nutrition tracking app",
+  "segment_start": "03:59",
+  "segment_end": "04:09",
+  "steps_list": [
+    {
+      "step_caption": "Search for the food item and select it from the search results.",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:04"
+    },
+    {
+      "step_caption": "Adjust the portion size and add the food item to the diary.",
+      "step_caption_start": "04:04",
+      "step_caption_end": "04:09"
+    }
+  ],
+  "video_length": 603
+}

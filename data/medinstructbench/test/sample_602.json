@@ -1,0 +1,32 @@
+{
+  "sample_id": 602,
+  "question": "How to activate the inner leg muscles for pain relief?",
+  "video_id": "VWMxjFuYHPc",
+  "segment_start": "04:47",
+  "segment_end": "05:37",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit up from the propped position on the mat.",
+      "step_caption_start": "04:47",
+      "step_caption_end": "04:49"
+    },
+    {
+      "step_caption": "Place a ball or pillow between your thighs, just above the knees.",
+      "step_caption_start": "04:49",
+      "step_caption_end": "04:53"
+    },
+    {
+      "step_caption": "Lie back on the mat with knees bent, holding the ball between them so the knees stay about hip-width apart.",
+      "step_caption_start": "04:53",
+      "step_caption_end": "05:03"
+    },
+    {
+      "step_caption": "Squeeze your knees into the ball, hold for three to five seconds, then relax, repeating about ten times.",
+      "step_caption_start": "05:03",
+      "step_caption_end": "05:37"
+    }
+  ],
+  "video_length": 806
+}

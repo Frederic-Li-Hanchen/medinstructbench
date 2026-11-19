@@ -1,0 +1,32 @@
+{
+  "sample_id": 1916,
+  "question": "How to stretch the hip muscles to treat hip arthritis?",
+  "video_id": "lZrZGmMsAMw",
+  "segment_start": "07:50",
+  "segment_end": "08:32",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Kneel down on one knee in a half-kneeling position, using a pillow or pad under the kneeling knee.",
+      "step_caption_start": "07:50",
+      "step_caption_end": "08:00"
+    },
+    {
+      "step_caption": "Lean forward to stretch the hip flexor of the kneeling leg.",
+      "step_caption_start": "08:00",
+      "step_caption_end": "08:03"
+    },
+    {
+      "step_caption": "Switch legs, kneeling on the other knee to reverse the position.",
+      "step_caption_start": "08:03",
+      "step_caption_end": "08:05"
+    },
+    {
+      "step_caption": "Lean forward with tall, relaxed posture and deep breathing to stretch the other hip flexor, holding onto a table for support.",
+      "step_caption_start": "08:05",
+      "step_caption_end": "08:32"
+    }
+  ],
+  "video_length": 630
+}

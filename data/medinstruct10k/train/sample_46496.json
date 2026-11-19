@@ -1,0 +1,35 @@
+{
+  "sample_id": 46496,
+  "video_id": "PpMXLYL0fVw",
+  "question": "how to put a tourniquet on a wounded person?",
+  "segment_start": "07:46",
+  "segment_end": "08:48",
+  "steps_list": [
+    {
+      "step_caption": "Take everything out of the wounded person's pocket",
+      "step_caption_start": "07:46",
+      "step_caption_end": "07:52"
+    },
+    {
+      "step_caption": "Slide the tourniquet up the leg",
+      "step_caption_start": "07:52",
+      "step_caption_end": "08:21"
+    },
+    {
+      "step_caption": "Tighten the tourniquet strap snugly",
+      "step_caption_start": "08:21",
+      "step_caption_end": "08:26"
+    },
+    {
+      "step_caption": "Twist the windlass until the bleeding stops",
+      "step_caption_start": "08:26",
+      "step_caption_end": "08:30"
+    },
+    {
+      "step_caption": "Secure the windlass with the tri-ring",
+      "step_caption_start": "08:30",
+      "step_caption_end": "08:48"
+    }
+  ],
+  "video_length": 545
+}

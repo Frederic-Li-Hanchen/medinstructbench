@@ -1,0 +1,32 @@
+{
+  "sample_id": 2611,
+  "question": "How one can stretch the left piriformis muscle while seating to reduce sciatica nerve pain?",
+  "video_id": "R_GXQ77a9pU",
+  "segment_start": "02:42",
+  "segment_end": "03:18",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit and place your left ankle on your right knee.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Lean your trunk forwards over the crossed leg.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Use your left elbow to push your left knee down while leaning forwards.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Push the knee down and rotate your body towards the left side.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:18"
+    }
+  ],
+  "video_length": 370
+}

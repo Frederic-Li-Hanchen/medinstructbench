@@ -1,0 +1,25 @@
+{
+  "sample_id": 7662,
+  "video_id": "gWu4aCppzZk",
+  "question": "how to clean and apply pressure to a hand wound",
+  "segment_start": "00:48",
+  "segment_end": "01:57",
+  "steps_list": [
+    {
+      "step_caption": "Irrigate the wound to remove any dirt or debris.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Wipe away excess blood and clean the surrounding skin.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Apply direct pressure to the wound using sterile gauze pads to control bleeding.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:57"
+    }
+  ],
+  "video_length": 333
+}

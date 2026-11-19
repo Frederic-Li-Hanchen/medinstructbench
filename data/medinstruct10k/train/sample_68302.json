@@ -1,0 +1,30 @@
+{
+  "sample_id": 68302,
+  "video_id": "0UX1tRDO1us",
+  "question": "how to ice the elbow with an ice pack?",
+  "segment_start": "01:55",
+  "segment_end": "03:07",
+  "steps_list": [
+    {
+      "step_caption": "Load ice into the bladder.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Close the flaps and velcro the bladder.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Load the ice bladder into the elbow sleeve.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Wrap the sleeve around the elbow and tighten the straps.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "03:07"
+    }
+  ],
+  "video_length": 249
+}

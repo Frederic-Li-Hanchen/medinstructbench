@@ -1,0 +1,25 @@
+{
+  "sample_id": 7011,
+  "video_id": "JZAqAMKaMyI",
+  "question": "how to remove the vios from its packaging?",
+  "segment_start": "03:38",
+  "segment_end": "04:08",
+  "steps_list": [
+    {
+      "step_caption": "Remove the Vios from its packaging and retain all contents.",
+      "step_caption_start": "03:38",
+      "step_caption_end": "04:00"
+    },
+    {
+      "step_caption": "Place the Vios on a flat, stable, unpadded surface.",
+      "step_caption_start": "04:00",
+      "step_caption_end": "04:05"
+    },
+    {
+      "step_caption": "Ensure the power switch is in the off position.",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:08"
+    }
+  ],
+  "video_length": 403
+}

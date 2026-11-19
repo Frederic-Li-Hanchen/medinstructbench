@@ -1,0 +1,20 @@
+{
+  "sample_id": 2683,
+  "video_id": "1IUPmZGq5LE",
+  "question": "how to check the cuff?",
+  "segment_start": "01:22",
+  "segment_end": "01:48",
+  "steps_list": [
+    {
+      "step_caption": "Check the cuff to ensure it is properly inflated, undamaged, and free of wrinkles.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Untie the ribbon and remove the cuff to adjust its position.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:48"
+    }
+  ],
+  "video_length": 108
+}

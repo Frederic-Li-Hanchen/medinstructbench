@@ -1,0 +1,30 @@
+{
+  "sample_id": 56657,
+  "video_id": "Ds42wXRKztg",
+  "question": "how to self-administer a basti syringe?",
+  "segment_start": "03:02",
+  "segment_end": "05:19",
+  "steps_list": [
+    {
+      "step_caption": "Warm the oil in a container.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:22"
+    },
+    {
+      "step_caption": "Fill the basti syringe with the warm oil.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:38"
+    },
+    {
+      "step_caption": "Prepare the room and lie down in a comfortable position.",
+      "step_caption_start": "03:38",
+      "step_caption_end": "04:07"
+    },
+    {
+      "step_caption": "Insert the syringe and slowly press the oil out.",
+      "step_caption_start": "04:07",
+      "step_caption_end": "05:19"
+    }
+  ],
+  "video_length": 623
+}

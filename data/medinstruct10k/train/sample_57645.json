@@ -1,0 +1,40 @@
+{
+  "sample_id": 57645,
+  "video_id": "bUR75vHYzGQ",
+  "question": "how to brush the teeth of a person with special needs",
+  "segment_start": "00:34",
+  "segment_end": "02:43",
+  "steps_list": [
+    {
+      "step_caption": "Have the person sit down.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Get a spin brush.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Put a bib around their neck.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Put toothpaste on the toothbrush.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Have the person brush their teeth.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Finish the job yourself.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:43"
+    }
+  ],
+  "video_length": 263
+}

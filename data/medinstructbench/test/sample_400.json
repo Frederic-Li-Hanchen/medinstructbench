@@ -1,0 +1,27 @@
+{
+  "sample_id": 400,
+  "question": "How should you do abdominal breathing or diaphragmatic breathing by increasing the hold time?",
+  "video_id": "nxw7rAmQeAI",
+  "segment_start": "04:08",
+  "segment_end": "04:47",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Hold your breath for a count of seven.",
+      "step_caption_start": "04:08",
+      "step_caption_end": "04:12"
+    },
+    {
+      "step_caption": "Exhale slowly through pursed lips for a count of eight.",
+      "step_caption_start": "04:12",
+      "step_caption_end": "04:18"
+    },
+    {
+      "step_caption": "Practice the full inhale-hold-exhale breathing cycle repeatedly.",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:47"
+    }
+  ],
+  "video_length": 310
+}

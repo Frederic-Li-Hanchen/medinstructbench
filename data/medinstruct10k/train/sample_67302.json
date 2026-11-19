@@ -1,0 +1,35 @@
+{
+  "sample_id": 67302,
+  "video_id": "WvAtcM4vMuc",
+  "question": "how to prepare a person for viewing?",
+  "segment_start": "02:04",
+  "segment_end": "05:54",
+  "steps_list": [
+    {
+      "step_caption": "Identify the person",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Wash the body and close the mouth and eyes",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Preserve the body by injecting chemicals and draining blood",
+      "step_caption_start": "02:54",
+      "step_caption_end": "04:17"
+    },
+    {
+      "step_caption": "Wash the body again, do hair and makeup, and dress the person",
+      "step_caption_start": "04:17",
+      "step_caption_end": "05:04"
+    },
+    {
+      "step_caption": "Place the person into the coffin",
+      "step_caption_start": "05:04",
+      "step_caption_end": "05:54"
+    }
+  ],
+  "video_length": 648
+}

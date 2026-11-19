@@ -1,0 +1,30 @@
+{
+  "sample_id": 18856,
+  "video_id": "O1x-a7aOE4Q",
+  "question": "how to make a ginger lemon fruit salad?",
+  "segment_start": "01:37",
+  "segment_end": "01:58",
+  "steps_list": [
+    {
+      "step_caption": "Take 1 chopped apple in a bowl.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Add mango pulp.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Add 1 diced pear.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Add 1 peeled and deseeded orange.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "01:58"
+    }
+  ],
+  "video_length": 160
+}

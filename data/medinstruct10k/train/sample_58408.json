@@ -1,0 +1,25 @@
+{
+  "sample_id": 58408,
+  "video_id": "9-MACGAGCSI",
+  "question": "how to measure trunk flexion and extension range of motion?",
+  "segment_start": "00:00",
+  "segment_end": "02:41",
+  "steps_list": [
+    {
+      "step_caption": "Instruct the patient to roll their back down one segment at a time and reach their hands to the floor as far as they can.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Identify the S1 and C7 spinous processes by palpating the patient's spine.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Measure the distance between the two identified points while the patient is standing straight, then measure the distance again while they are fully flexed forward.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:41"
+    }
+  ],
+  "video_length": 244
+}

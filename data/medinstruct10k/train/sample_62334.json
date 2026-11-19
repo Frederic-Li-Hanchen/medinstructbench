@@ -1,0 +1,35 @@
+{
+  "sample_id": 62334,
+  "video_id": "45kvj5E7sA4",
+  "question": "how to check if a contact lens is ready for use?",
+  "segment_start": "00:11",
+  "segment_end": "00:49",
+  "steps_list": [
+    {
+      "step_caption": "Wash and dry your hands with a clean, lint-free towel.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Shake the contact lens pack gently and peel back the foil lid.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Pour or gently slide the contact lens out of the container.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Place the lens on your index finger and take a close look at it.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Check that the lens has a perfectly round edge, and flip it over if the edge is flared.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:49"
+    }
+  ],
+  "video_length": 89
+}

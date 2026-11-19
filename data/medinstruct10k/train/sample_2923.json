@@ -1,0 +1,20 @@
+{
+  "sample_id": 2923,
+  "video_id": "O5F7miluMnY",
+  "question": "how to reassess a tourniquet to check if bleeding has stopped?",
+  "segment_start": "05:00",
+  "segment_end": "05:31",
+  "steps_list": [
+    {
+      "step_caption": "Unfasten the tourniquet strap and pull it out of the buckle.",
+      "step_caption_start": "05:00",
+      "step_caption_end": "05:15"
+    },
+    {
+      "step_caption": "Gently loosen the tourniquet to check for bleeding, and re-tighten if it continues.",
+      "step_caption_start": "05:15",
+      "step_caption_end": "05:31"
+    }
+  ],
+  "video_length": 364
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 11306,
+  "video_id": "CiAac9ZSMD8",
+  "question": "how to tape the foot to treat heel pain?",
+  "segment_start": "00:00",
+  "segment_end": "00:35",
+  "steps_list": [
+    {
+      "step_caption": "Identify the starting point on the ball of the foot.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:08"
+    },
+    {
+      "step_caption": "Place a strip of tape on the starting point.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:17"
+    },
+    {
+      "step_caption": "Pull the tape down to the heel without wrinkling it.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:35"
+    }
+  ],
+  "video_length": 199
+}

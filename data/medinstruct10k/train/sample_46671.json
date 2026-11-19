@@ -1,0 +1,25 @@
+{
+  "sample_id": 46671,
+  "video_id": "OEwSHkwwFno",
+  "question": "how to read and record values from a urinalysis reagent strip?",
+  "segment_start": "05:13",
+  "segment_end": "06:26",
+  "steps_list": [
+    {
+      "step_caption": "Invert the tube to mix the urine sample and the additive.",
+      "step_caption_start": "05:13",
+      "step_caption_end": "05:33"
+    },
+    {
+      "step_caption": "Lay the reagent strip container so you can read the values.",
+      "step_caption_start": "05:33",
+      "step_caption_end": "05:46"
+    },
+    {
+      "step_caption": "Record the values from the strip on the urinalysis form.",
+      "step_caption_start": "05:46",
+      "step_caption_end": "06:26"
+    }
+  ],
+  "video_length": 630
+}

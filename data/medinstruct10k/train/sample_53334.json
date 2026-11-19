@@ -1,0 +1,30 @@
+{
+  "sample_id": 53334,
+  "video_id": "40fZ-1-LC9s",
+  "question": "how to check if a person is breathing?",
+  "segment_start": "01:03",
+  "segment_end": "01:32",
+  "steps_list": [
+    {
+      "step_caption": "Call out for help.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Open the airway by tilting the head back and lifting the chin.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Check for breathing for up to 10 seconds.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Call the emergency services if the casualty is not breathing.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:32"
+    }
+  ],
+  "video_length": 280
+}

@@ -1,0 +1,47 @@
+{
+  "sample_id": 2527,
+  "question": "How to move an unconscious person in the recovery position?",
+  "video_id": "Qu_PkCu3XRA",
+  "segment_start": "03:25",
+  "segment_end": "04:11",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Move the casualty's nearest arm out at 90 degrees.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Lean over the casualty and grab their far hand.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "03:53"
+    },
+    {
+      "step_caption": "Place the back of the far hand against the casualty's cheek.",
+      "step_caption_start": "03:53",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Lift the casualty's far knee up.",
+      "step_caption_start": "03:56",
+      "step_caption_end": "03:58"
+    },
+    {
+      "step_caption": "Pull on the raised knee to roll the casualty towards you onto their side.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:01"
+    },
+    {
+      "step_caption": "Adjust the upper leg so the knee is bent at 90 degrees.",
+      "step_caption_start": "04:01",
+      "step_caption_end": "04:07"
+    },
+    {
+      "step_caption": "Tilt the head and lift the chin to open the airway.",
+      "step_caption_start": "04:07",
+      "step_caption_end": "04:11"
+    }
+  ],
+  "video_length": 333
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 53161,
+  "video_id": "hozdlqWeomc",
+  "question": "how to perform one-arm dumbbell rows?",
+  "segment_start": "01:11",
+  "segment_end": "01:24",
+  "steps_list": [
+    {
+      "step_caption": "Bend over and place one hand on a bench.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Pull the dumbbell upwards.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Slowly bring it back down.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:24"
+    }
+  ],
+  "video_length": 474
+}

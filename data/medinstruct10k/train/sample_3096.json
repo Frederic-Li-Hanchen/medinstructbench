@@ -1,0 +1,25 @@
+{
+  "sample_id": 3096,
+  "video_id": "f9OreW1n0qU",
+  "question": "how to take an oral temperature?",
+  "segment_start": "00:33",
+  "segment_end": "01:06",
+  "steps_list": [
+    {
+      "step_caption": "Identify the oral thermometer to be used for the temperature measurement.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Place the thermometer probe firmly under the patient's tongue and have them close their mouth.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Wait for the thermometer to beep to indicate that the oral temperature reading is complete.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:06"
+    }
+  ],
+  "video_length": 200
+}

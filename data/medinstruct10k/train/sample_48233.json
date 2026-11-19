@@ -1,0 +1,30 @@
+{
+  "sample_id": 48233,
+  "video_id": "VQJQ7Dx0K48",
+  "question": "how to prepare and flush a gastrostomy feeding tube?",
+  "segment_start": "04:24",
+  "segment_end": "06:34",
+  "steps_list": [
+    {
+      "step_caption": "Close the roller clamp on the feeding bag tubing and add the prescribed formula.",
+      "step_caption_start": "04:24",
+      "step_caption_end": "04:55"
+    },
+    {
+      "step_caption": "Draw 30 mL of water into the syringe for the flush.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "05:47"
+    },
+    {
+      "step_caption": "Clamp or kink the feeding tube.",
+      "step_caption_start": "05:47",
+      "step_caption_end": "06:10"
+    },
+    {
+      "step_caption": "Remove the cap from the feeding port, attach the syringe, and slowly push the water in to flush the tube.",
+      "step_caption_start": "06:10",
+      "step_caption_end": "06:34"
+    }
+  ],
+  "video_length": 779
+}

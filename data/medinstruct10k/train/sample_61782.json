@@ -1,0 +1,25 @@
+{
+  "sample_id": 61782,
+  "video_id": "UXN81dMeiHA",
+  "question": "how to treat an abdominal evisceration wound",
+  "segment_start": "01:00",
+  "segment_end": "01:24",
+  "steps_list": [
+    {
+      "step_caption": "Moisten a dressing",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Cover the protruding organs with the moist dressing",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Secure the dressing with tape without applying direct pressure",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:24"
+    }
+  ],
+  "video_length": 85
+}

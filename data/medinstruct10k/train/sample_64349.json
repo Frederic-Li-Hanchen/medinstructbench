@@ -1,0 +1,30 @@
+{
+  "sample_id": 64349,
+  "video_id": "ssSNtDr6TZg",
+  "question": "how to place the contact lens on the eye?",
+  "segment_start": "01:05",
+  "segment_end": "01:19",
+  "steps_list": [
+    {
+      "step_caption": "Hold down your lower eyelid and lift your upper lid.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Look up and gently place the lens on the white of your eye.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Remove your finger and blink a few times to center the lens.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Repeat the same process with your other eye.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:19"
+    }
+  ],
+  "video_length": 115
+}

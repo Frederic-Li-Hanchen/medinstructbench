@@ -1,0 +1,30 @@
+{
+  "sample_id": 5037,
+  "video_id": "XB0Ve3LxKc8",
+  "question": "how to apply a high arm sling using a triangular bandage",
+  "segment_start": "02:36",
+  "segment_end": "03:30",
+  "steps_list": [
+    {
+      "step_caption": "Place the bandage over the injured arm",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Form a pocket at the elbow",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Twist the bandage at the elbow",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Tie the bandage around the back",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:30"
+    }
+  ],
+  "video_length": 351
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 64255,
+  "video_id": "nTJx4e7wB_w",
+  "question": "how to treat a wound with an antibacterial pad?",
+  "segment_start": "01:26",
+  "segment_end": "04:42",
+  "steps_list": [
+    {
+      "step_caption": "Clean the wound with an antibacterial pad.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Prepare a sterile gauze pad.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Apply antibiotic ointment to the gauze pad and place it on the wound.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Wrap the wound with a bandage roll.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "04:10"
+    },
+    {
+      "step_caption": "Follow daily wound care instructions.",
+      "step_caption_start": "04:10",
+      "step_caption_end": "04:42"
+    }
+  ],
+  "video_length": 322
+}

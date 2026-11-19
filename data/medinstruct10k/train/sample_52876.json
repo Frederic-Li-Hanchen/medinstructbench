@@ -1,0 +1,50 @@
+{
+  "sample_id": 52876,
+  "video_id": "tPH8GtW-BVw",
+  "question": "how to do a goniometric assessment of wrist extension?",
+  "segment_start": "06:27",
+  "segment_end": "08:09",
+  "steps_list": [
+    {
+      "step_caption": "Stabilize the distal radioulnar joint",
+      "step_caption_start": "06:27",
+      "step_caption_end": "06:37"
+    },
+    {
+      "step_caption": "Instruct the patient to perform active wrist extension",
+      "step_caption_start": "06:37",
+      "step_caption_end": "06:43"
+    },
+    {
+      "step_caption": "Identify the triquetrum, ulna, and fifth metacarpal as goniometric landmarks",
+      "step_caption_start": "06:43",
+      "step_caption_end": "06:59"
+    },
+    {
+      "step_caption": "Visually estimate the angle of active wrist extension",
+      "step_caption_start": "06:59",
+      "step_caption_end": "07:04"
+    },
+    {
+      "step_caption": "Perform passive wrist extension to assess the end feel",
+      "step_caption_start": "07:04",
+      "step_caption_end": "07:31"
+    },
+    {
+      "step_caption": "Pre-set the goniometer to the visually estimated extension angle",
+      "step_caption_start": "07:31",
+      "step_caption_end": "07:48"
+    },
+    {
+      "step_caption": "Instruct the patient to actively extend the wrist for measurement",
+      "step_caption_start": "07:48",
+      "step_caption_end": "07:57"
+    },
+    {
+      "step_caption": "Align the goniometer with the anatomical landmarks to measure the angle",
+      "step_caption_start": "07:57",
+      "step_caption_end": "08:09"
+    }
+  ],
+  "video_length": 581
+}

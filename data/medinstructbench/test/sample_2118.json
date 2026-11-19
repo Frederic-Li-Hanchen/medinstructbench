@@ -1,0 +1,27 @@
+{
+  "sample_id": 2118,
+  "question": "How do I know I have rotated pelvis by looking at my foot?",
+  "video_id": "5DTwZztVnoY",
+  "segment_start": "00:47",
+  "segment_end": "01:16",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "March on the spot for three to five seconds.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Stand still.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Look down at your feet and check whether one foot points more outward, indicating a rotated pelvis.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:16"
+    }
+  ],
+  "video_length": 728
+}

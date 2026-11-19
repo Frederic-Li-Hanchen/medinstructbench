@@ -1,0 +1,35 @@
+{
+  "sample_id": 68671,
+  "video_id": "ps3G4cJ82q0",
+  "question": "how to perform a self-injection in the abdomen",
+  "segment_start": "00:17",
+  "segment_end": "02:14",
+  "steps_list": [
+    {
+      "step_caption": "Wipe the injection area on the abdomen with an alcohol pad.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Remove the safety cap from the syringe.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Pinch the skin on the abdomen and insert the needle to inject the medication.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Wipe the injection site with a clean alcohol pad.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Replace the safety cap on the needle and dispose of the syringe in a safety container.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:14"
+    }
+  ],
+  "video_length": 134
+}

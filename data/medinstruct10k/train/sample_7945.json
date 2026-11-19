@@ -1,0 +1,45 @@
+{
+  "sample_id": 7945,
+  "video_id": "elGPkPwXYLs",
+  "question": "how to walk with crutches?",
+  "segment_start": "00:00",
+  "segment_end": "05:51",
+  "steps_list": [
+    {
+      "step_caption": "Adjust your crutches to your height.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Walk by stepping through the crutches with your uninjured leg.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Walk up and down the stairs without a railing.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Walk up and down the stairs using a railing.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "03:16"
+    },
+    {
+      "step_caption": "Use a single crutch to walk.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:57"
+    },
+    {
+      "step_caption": "Focus on walking normally without crutches.",
+      "step_caption_start": "03:57",
+      "step_caption_end": "05:02"
+    },
+    {
+      "step_caption": "Walk while being non-weight bearing.",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:51"
+    }
+  ],
+  "video_length": 354
+}

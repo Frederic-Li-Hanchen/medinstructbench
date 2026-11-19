@@ -1,0 +1,25 @@
+{
+  "sample_id": 12997,
+  "video_id": "hSv4FOwZ9kQ",
+  "question": "how to prepare a g tube?",
+  "segment_start": "00:42",
+  "segment_end": "01:24",
+  "steps_list": [
+    {
+      "step_caption": "Open the G-tube packaging.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Gather the additional items required for placement.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Position the patient on their back.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:24"
+    }
+  ],
+  "video_length": 387
+}

@@ -1,0 +1,77 @@
+{
+  "sample_id": 1815,
+  "question": "How to apply an oxygen mask to the patient?",
+  "video_id": "gQ4XcIWRDoI",
+  "segment_start": "03:59",
+  "segment_end": "08:00",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Open the sterile sealed package of the simple oxygen mask.",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:10"
+    },
+    {
+      "step_caption": "Discard the plastic and paper packaging.",
+      "step_caption_start": "04:10",
+      "step_caption_end": "05:13"
+    },
+    {
+      "step_caption": "Connect one end of the oxygen tubing to the mask port.",
+      "step_caption_start": "05:13",
+      "step_caption_end": "05:48"
+    },
+    {
+      "step_caption": "Screw the nipple adapter tightly onto the flow meter.",
+      "step_caption_start": "05:48",
+      "step_caption_end": "06:02"
+    },
+    {
+      "step_caption": "Push the oxygen tubing onto the flow meter nipple adapter.",
+      "step_caption_start": "06:02",
+      "step_caption_end": "06:11"
+    },
+    {
+      "step_caption": "Turn on the oxygen flow at the flow meter.",
+      "step_caption_start": "06:11",
+      "step_caption_end": "06:45"
+    },
+    {
+      "step_caption": "Position yourself in front of the patient.",
+      "step_caption_start": "06:45",
+      "step_caption_end": "06:53"
+    },
+    {
+      "step_caption": "Run the head strap around the back of the patient's head over the ears.",
+      "step_caption_start": "06:53",
+      "step_caption_end": "07:00"
+    },
+    {
+      "step_caption": "Fit the mask over the patient's nose and mouth.",
+      "step_caption_start": "07:00",
+      "step_caption_end": "07:07"
+    },
+    {
+      "step_caption": "Pinch the nose clip over the bridge of the nose.",
+      "step_caption_start": "07:07",
+      "step_caption_end": "07:17"
+    },
+    {
+      "step_caption": "Adjust the mask to obtain a good seal around the nose and mouth.",
+      "step_caption_start": "07:17",
+      "step_caption_end": "07:41"
+    },
+    {
+      "step_caption": "Check from the side that the strap sits above the ears around the back of the head.",
+      "step_caption_start": "07:41",
+      "step_caption_end": "07:55"
+    },
+    {
+      "step_caption": "Tighten the strap at the front of the mask as needed.",
+      "step_caption_start": "07:55",
+      "step_caption_end": "08:00"
+    }
+  ],
+  "video_length": 663
+}

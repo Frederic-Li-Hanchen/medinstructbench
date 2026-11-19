@@ -1,0 +1,20 @@
+{
+  "sample_id": 28614,
+  "video_id": "OzmpVa7N-l0",
+  "question": "how to take an axillary temperature reading",
+  "segment_start": "13:45",
+  "segment_end": "13:56",
+  "steps_list": [
+    {
+      "step_caption": "Shake the thermometer until the temperature reads below thirty five degrees Celsius.",
+      "step_caption_start": "13:45",
+      "step_caption_end": "13:51"
+    },
+    {
+      "step_caption": "Insert the thermometer into the armpit.",
+      "step_caption_start": "13:51",
+      "step_caption_end": "13:56"
+    }
+  ],
+  "video_length": 1252
+}

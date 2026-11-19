@@ -1,0 +1,27 @@
+{
+  "sample_id": 603,
+  "question": "How to keep weight steady during a mini-squat for knee pain relief?",
+  "video_id": "VWMxjFuYHPc",
+  "segment_start": "12:07",
+  "segment_end": "12:52",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand with your feet about shoulder-width apart.",
+      "step_caption_start": "12:07",
+      "step_caption_end": "12:16"
+    },
+    {
+      "step_caption": "Keep your weight evenly distributed between your heels and toes.",
+      "step_caption_start": "12:16",
+      "step_caption_end": "12:25"
+    },
+    {
+      "step_caption": "Stick your buttocks back as you lower into a shallow mini squat, keeping your toes visible.",
+      "step_caption_start": "12:25",
+      "step_caption_end": "12:52"
+    }
+  ],
+  "video_length": 806
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 4982,
+  "video_id": "sCReh8GCUjc",
+  "question": "how to apply i-strip tape to the knee for IT pain relief?",
+  "segment_start": "00:34",
+  "segment_end": "02:24",
+  "steps_list": [
+    {
+      "step_caption": "Locate the point of pain on the side of the knee.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Apply the first i-strip above the point of pain.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Cut a second i-strip into two smaller strips.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Apply the first smaller strip over the point of pain.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Apply the second smaller strip below the first one.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:24"
+    }
+  ],
+  "video_length": 154
+}

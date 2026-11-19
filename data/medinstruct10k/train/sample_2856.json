@@ -1,0 +1,35 @@
+{
+  "sample_id": 2856,
+  "video_id": "xCAtICwwJ54",
+  "question": "how to prepare a tourniquet for use",
+  "segment_start": "00:33",
+  "segment_end": "01:25",
+  "steps_list": [
+    {
+      "step_caption": "Remove the plastic wrapping from the tourniquet.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Take out the instructions and put them to the side.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Remove the two rubber bands from the tourniquet.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Unfold the tourniquet.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Loosen the strap to fit over any limb.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:25"
+    }
+  ],
+  "video_length": 205
+}

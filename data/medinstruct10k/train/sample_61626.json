@@ -1,0 +1,30 @@
+{
+  "sample_id": 61626,
+  "video_id": "SeA8a3rWJlM",
+  "question": "how to jump with crutches?",
+  "segment_start": "01:42",
+  "segment_end": "02:08",
+  "steps_list": [
+    {
+      "step_caption": "Hold the crutches securely under your arms.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Raise your injured foot off the ground.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Place the crutches down onto the lower level.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Jump down onto the lower level using your uninjured foot.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:08"
+    }
+  ],
+  "video_length": 133
+}

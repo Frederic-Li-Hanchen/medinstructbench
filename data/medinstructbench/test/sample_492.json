@@ -1,0 +1,27 @@
+{
+  "sample_id": 492,
+  "question": "How to test the hip for arthritis?",
+  "video_id": "bdsc241YuFc",
+  "segment_start": "05:17",
+  "segment_end": "05:44",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back on a bed or the floor to test hip abduction.",
+      "step_caption_start": "05:17",
+      "step_caption_end": "05:26"
+    },
+    {
+      "step_caption": "Slide one leg straight out to the side as far as it can go and note the range.",
+      "step_caption_start": "05:26",
+      "step_caption_end": "05:33"
+    },
+    {
+      "step_caption": "Slide the other leg out to the side as far as it can go and compare.",
+      "step_caption_start": "05:33",
+      "step_caption_end": "05:44"
+    }
+  ],
+  "video_length": 672
+}

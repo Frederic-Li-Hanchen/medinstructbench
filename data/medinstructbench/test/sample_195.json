@@ -1,0 +1,202 @@
+{
+  "sample_id": 195,
+  "question": "How to help an adult who has become unconscious due to choking?",
+  "video_id": "5kmsKNvKAvU",
+  "segment_start": "00:15",
+  "segment_end": "03:31",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Activate EMS by calling 911 once the person is lowered to the ground.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Give 30 chest compressions.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Open the airway.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Look in the mouth for an obstruction.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Remove the visible object with a hooking finger sweep from the side of the mouth.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Cover the mouth and nose with a mask.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Attempt one rescue breath.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Reposition the head.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Attempt another rescue breath.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Return to 30 chest compressions.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Place the mask back on the face.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Attempt a rescue breath.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Reposition the head if the breath does not go in.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Attempt another rescue breath.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Go back to chest compressions.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Deliver a second rescue breath if the first breath goes in.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Check the carotid pulse for no longer than 10 seconds.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Begin rescue breathing if there is a pulse but no breathing.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Start CPR if there is no pulse and no breathing.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Send a bystander to call 911.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Give 30 chest compressions.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Open the airway with a head tilt.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Look in the mouth for the obstruction.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Place the mask over the mouth and nose.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Attempt a breath through the mask.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Reposition the head.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Attempt another breath.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Give 30 more chest compressions.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Open the airway.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Look in the mouth for the obstruction.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Attempt a breath.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Reposition the head.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:09"
+    },
+    {
+      "step_caption": "Attempt another breath.",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Continue with 30 chest compressions.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:16"
+    },
+    {
+      "step_caption": "Give a second breath if the first breath goes in.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Check for a pulse.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Continue rescue breathing if there is a pulse but no breathing.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Start CPR if there is no pulse and no breathing.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:31"
+    }
+  ],
+  "video_length": 217
+}

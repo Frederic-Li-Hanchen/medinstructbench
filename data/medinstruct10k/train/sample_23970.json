@@ -1,0 +1,35 @@
+{
+  "sample_id": 23970,
+  "video_id": "Mwk4g5es6fo",
+  "question": "how to prepare the liquid for injection?",
+  "segment_start": "00:33",
+  "segment_end": "01:22",
+  "steps_list": [
+    {
+      "step_caption": "Inject the liquid from the syringe into the vial.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Remove the vial and shake it vigorously to mix the contents.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Insert the needle back into the vial and draw the mixed liquid into the syringe.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Flick the syringe and push the plunger up to remove any air bubbles.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Identify the appropriate muscle sites for administering the injection.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:22"
+    }
+  ],
+  "video_length": 97
+}

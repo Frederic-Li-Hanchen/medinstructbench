@@ -1,0 +1,25 @@
+{
+  "sample_id": 49054,
+  "video_id": "iZOwys-DyAQ",
+  "question": "how to immobilize the wrist with an elastic band?",
+  "segment_start": "01:28",
+  "segment_end": "01:51",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the elastic bandage in a figure-eight pattern around the wrist and hand.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Secure the end of the bandage with the provided elastic clips.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Check the patient's fingers to ensure they are not experiencing numbness.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:51"
+    }
+  ],
+  "video_length": 122
+}

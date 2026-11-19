@@ -1,0 +1,22 @@
+{
+  "sample_id": 2781,
+  "question": "How you can find the tender spot in your calf?",
+  "video_id": "VYXSyQmTAXQ",
+  "segment_start": "03:46",
+  "segment_end": "04:58",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Palpate across the calf muscle fibers, working side to side and up and down with the knee bent and ankle plantar flexed, to locate the tender spot.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "04:45"
+    },
+    {
+      "step_caption": "Rate the tenderness of the spot on a 0-10 scale and note it.",
+      "step_caption_start": "04:45",
+      "step_caption_end": "04:58"
+    }
+  ],
+  "video_length": 568
+}

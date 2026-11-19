@@ -1,0 +1,40 @@
+{
+  "sample_id": 21638,
+  "video_id": "IX82DVnwxhY",
+  "question": "how to identify rabies?",
+  "segment_start": "01:23",
+  "segment_end": "02:36",
+  "steps_list": [
+    {
+      "step_caption": "Observe the drooling of saliva to avoid swallowing",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Observe continuous salivation",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Notice excessive perspiration and dilated pupils",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Secure the patient to prevent convulsions",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Watch for increasing agitation and delirium",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Check for paralysis, apathy, and stupor",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:36"
+    }
+  ],
+  "video_length": 211
+}

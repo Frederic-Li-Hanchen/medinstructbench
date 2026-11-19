@@ -1,0 +1,47 @@
+{
+  "sample_id": 2088,
+  "question": "How can I do exercise if I have a winged shoulder on one side?",
+  "video_id": "wVw1QBIyYv8",
+  "segment_start": "09:34",
+  "segment_end": "10:53",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Assume a forearm plank position against the door, feet spaced away and body tilted, with elbows bent and upper body weight on the forearms.",
+      "step_caption_start": "09:34",
+      "step_caption_end": "09:50"
+    },
+    {
+      "step_caption": "Interlock your fingers and focus on the side with scapular winging.",
+      "step_caption_start": "09:50",
+      "step_caption_end": "10:01"
+    },
+    {
+      "step_caption": "Press your body weight through the affected (right) elbow and forearm into the door, maintaining the pressure throughout the exercise.",
+      "step_caption_start": "10:01",
+      "step_caption_end": "10:13"
+    },
+    {
+      "step_caption": "Take the opposite (left) arm off the door.",
+      "step_caption_start": "10:13",
+      "step_caption_end": "10:19"
+    },
+    {
+      "step_caption": "Slowly rotate your body toward the left while pressing the right arm into the door, and hold for five seconds.",
+      "step_caption_start": "10:19",
+      "step_caption_end": "10:42"
+    },
+    {
+      "step_caption": "Return to the starting position and take a breather.",
+      "step_caption_start": "10:42",
+      "step_caption_end": "10:46"
+    },
+    {
+      "step_caption": "Repeat the rotation, driving your body weight into the door even more.",
+      "step_caption_start": "10:46",
+      "step_caption_end": "10:53"
+    }
+  ],
+  "video_length": 677
+}

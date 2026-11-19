@@ -1,0 +1,32 @@
+{
+  "sample_id": 1178,
+  "question": "How to do a side step up for osteoporosis?",
+  "video_id": "Hy_TdbU6ALA",
+  "segment_start": "03:40",
+  "segment_end": "04:45",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand sideways close to the step or stairs and slowly step up onto it.",
+      "step_caption_start": "03:40",
+      "step_caption_end": "03:49"
+    },
+    {
+      "step_caption": "Lower yourself back down with a single leg in a slow, controlled manner.",
+      "step_caption_start": "03:49",
+      "step_caption_end": "03:57"
+    },
+    {
+      "step_caption": "Perform the step-ups beside a wall, using it for balance.",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:25"
+    },
+    {
+      "step_caption": "Switch legs and repeat the side step-ups on the other side.",
+      "step_caption_start": "04:25",
+      "step_caption_end": "04:45"
+    }
+  ],
+  "video_length": 667
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 72446,
+  "video_id": "CjotehYttpE",
+  "question": "how to measure hip abduction range of motion using a goniometer",
+  "segment_start": "00:00",
+  "segment_end": "02:25",
+  "steps_list": [
+    {
+      "step_caption": "Palpate the patient's anterior superior iliac spines (ASIS) to use as landmarks.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Align the goniometer fulcrum on the test ASIS, the stationary arm toward the opposite ASIS, and the moving arm toward the patella.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Instruct the patient to abduct their leg while keeping their toes and kneecap pointing up.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Correct any external rotation and realign the moving arm with the patella.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Read the abduction measurement from the goniometer.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:25"
+    }
+  ],
+  "video_length": 197
+}

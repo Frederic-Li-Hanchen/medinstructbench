@@ -1,0 +1,40 @@
+{
+  "sample_id": 20334,
+  "video_id": "sPRbnJzKEys",
+  "question": "how to perform infant CPR and rescue breathing",
+  "segment_start": "05:26",
+  "segment_end": "06:13",
+  "steps_list": [
+    {
+      "step_caption": "Push down one and a half inches on the baby's chest.",
+      "step_caption_start": "05:26",
+      "step_caption_end": "05:32"
+    },
+    {
+      "step_caption": "Check if the baby is breathing for ten seconds.",
+      "step_caption_start": "05:32",
+      "step_caption_end": "05:37"
+    },
+    {
+      "step_caption": "Place your mouth over the baby's mouth and nose and blow air into both.",
+      "step_caption_start": "05:37",
+      "step_caption_end": "05:49"
+    },
+    {
+      "step_caption": "Breathe once and ensure the baby's chest rises.",
+      "step_caption_start": "05:49",
+      "step_caption_end": "05:56"
+    },
+    {
+      "step_caption": "Give the baby another breath and go back to chest compressions.",
+      "step_caption_start": "05:56",
+      "step_caption_end": "05:59"
+    },
+    {
+      "step_caption": "Give breaths by using the air stored in your cheeks.",
+      "step_caption_start": "05:59",
+      "step_caption_end": "06:13"
+    }
+  ],
+  "video_length": 438
+}

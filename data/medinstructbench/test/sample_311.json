@@ -1,0 +1,22 @@
+{
+  "sample_id": 311,
+  "question": "How should you do a high doorway stretch to fix the rotator cuff pain?",
+  "video_id": "FnOq_VZm-nk",
+  "segment_start": "05:32",
+  "segment_end": "06:16",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Place your forearms on the doorframe with your elbows just below shoulder height.",
+      "step_caption_start": "05:32",
+      "step_caption_end": "05:38"
+    },
+    {
+      "step_caption": "Lean your head, torso and whole body forward through the doorway to stretch the chest and internal rotators, holding for about 15 seconds.",
+      "step_caption_start": "05:38",
+      "step_caption_end": "06:16"
+    }
+  ],
+  "video_length": 538
+}

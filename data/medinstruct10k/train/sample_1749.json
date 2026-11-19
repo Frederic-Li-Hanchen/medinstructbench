@@ -1,0 +1,25 @@
+{
+  "sample_id": 1749,
+  "video_id": "V9eJ47AE3ys",
+  "question": "how to use a pill crusher",
+  "segment_start": "00:20",
+  "segment_end": "00:27",
+  "steps_list": [
+    {
+      "step_caption": "Unscrew the cap.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Put the pill inside.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Put the cap back on.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:27"
+    }
+  ],
+  "video_length": 82
+}

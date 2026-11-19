@@ -1,0 +1,30 @@
+{
+  "sample_id": 52811,
+  "video_id": "1tYIpX7say0",
+  "question": "how to clean the genital area?",
+  "segment_start": "07:48",
+  "segment_end": "09:31",
+  "steps_list": [
+    {
+      "step_caption": "Clean the female genital area.",
+      "step_caption_start": "07:48",
+      "step_caption_end": "08:08"
+    },
+    {
+      "step_caption": "Clean the male genital area.",
+      "step_caption_start": "08:08",
+      "step_caption_end": "08:39"
+    },
+    {
+      "step_caption": "Assist the patient in voiding.",
+      "step_caption_start": "08:39",
+      "step_caption_end": "08:55"
+    },
+    {
+      "step_caption": "Empty the collected specimen into a container.",
+      "step_caption_start": "08:55",
+      "step_caption_end": "09:31"
+    }
+  ],
+  "video_length": 1543
+}

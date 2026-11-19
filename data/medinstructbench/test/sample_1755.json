@@ -1,0 +1,37 @@
+{
+  "sample_id": 1755,
+  "question": "How to strengthen the neck muscles by performing lateral flexion?",
+  "video_id": "8NSOwYfrZIo",
+  "segment_start": "06:20",
+  "segment_end": "07:08",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Roll from lying on your back onto your side.",
+      "step_caption_start": "06:20",
+      "step_caption_end": "06:24"
+    },
+    {
+      "step_caption": "Lying on your side, lower your head toward the table, then raise it sideways toward the ceiling as far as possible, for 3 sets of 10 repetitions.",
+      "step_caption_start": "06:24",
+      "step_caption_end": "06:40"
+    },
+    {
+      "step_caption": "Roll over onto your other side.",
+      "step_caption_start": "06:40",
+      "step_caption_end": "06:42"
+    },
+    {
+      "step_caption": "Perform 10 more repetitions of lateral flexion lying on the left side.",
+      "step_caption_start": "06:42",
+      "step_caption_end": "06:44"
+    },
+    {
+      "step_caption": "Continue lowering and raising your head sideways on the right side, stopping if anything pinches or hurts.",
+      "step_caption_start": "06:44",
+      "step_caption_end": "07:08"
+    }
+  ],
+  "video_length": 840
+}

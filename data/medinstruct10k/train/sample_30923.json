@@ -1,0 +1,25 @@
+{
+  "sample_id": 30923,
+  "video_id": "QQuyzOlG3Bk",
+  "question": "how to determine if you have conductive hearing loss?",
+  "segment_start": "13:55",
+  "segment_end": "15:02",
+  "steps_list": [
+    {
+      "step_caption": "Strike the tuning fork.",
+      "step_caption_start": "13:55",
+      "step_caption_end": "14:39"
+    },
+    {
+      "step_caption": "Place the tuning fork on the mastoid bone.",
+      "step_caption_start": "14:39",
+      "step_caption_end": "14:57"
+    },
+    {
+      "step_caption": "Move the tuning fork next to the ear.",
+      "step_caption_start": "14:57",
+      "step_caption_end": "15:02"
+    }
+  ],
+  "video_length": 1626
+}

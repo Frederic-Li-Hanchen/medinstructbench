@@ -1,0 +1,25 @@
+{
+  "sample_id": 67019,
+  "video_id": "YXbsujadP8Y",
+  "question": "how to clean a wound?",
+  "segment_start": "05:33",
+  "segment_end": "07:20",
+  "steps_list": [
+    {
+      "step_caption": "Clean the wound with an antiseptic wipe.",
+      "step_caption_start": "05:33",
+      "step_caption_end": "06:09"
+    },
+    {
+      "step_caption": "Use a second antiseptic wipe to clean the area again.",
+      "step_caption_start": "06:09",
+      "step_caption_end": "06:26"
+    },
+    {
+      "step_caption": "Apply topical triple antibiotic ointment to a dressing and place it over the wound.",
+      "step_caption_start": "06:26",
+      "step_caption_end": "07:20"
+    }
+  ],
+  "video_length": 542
+}

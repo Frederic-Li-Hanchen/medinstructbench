@@ -1,0 +1,35 @@
+{
+  "sample_id": 64501,
+  "video_id": "gh1PTNnaykU",
+  "question": "how to apply a bandage to a finger so it doesn't peel off",
+  "segment_start": "00:47",
+  "segment_end": "03:09",
+  "steps_list": [
+    {
+      "step_caption": "Cut a horizontal slit on both ends of the bandage.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Peel off the backing and center the bandage pad over the fingertip.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Cross the top adhesive strips diagonally downwards and wrap the bottom strips horizontally.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Place the pad of a split bandage over the wound on the finger joint.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Wrap the top adhesive strips diagonally upwards and the bottom strips diagonally downwards to avoid covering the joint.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "03:09"
+    }
+  ],
+  "video_length": 190
+}

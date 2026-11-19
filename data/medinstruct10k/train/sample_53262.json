@@ -1,0 +1,25 @@
+{
+  "sample_id": 53262,
+  "video_id": "pJEu86c0iEA",
+  "question": "how to floss around a retainer?",
+  "segment_start": "00:49",
+  "segment_end": "02:59",
+  "steps_list": [
+    {
+      "step_caption": "Stick a floss threader directly through teeth.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Insert a floss threader from the top under the wire.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Insert a floss threader from the back pointing upwards.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:59"
+    }
+  ],
+  "video_length": 190
+}

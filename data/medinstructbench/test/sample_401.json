@@ -1,0 +1,47 @@
+{
+  "sample_id": 401,
+  "question": "How to apply hormone cream on the skin?",
+  "video_id": "Do0vttY7OuY",
+  "segment_start": "00:10",
+  "segment_end": "02:24",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Dispense one pump of hormone cream from the airless pump.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Apply the cream to the inner forearm and rub the two forearms together until it is absorbed.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "For men, apply the cream to the upper torso, avoiding hairy areas.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Wash your hands right after applying the cream with them.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Discard any pump of cream that spurts or looks short because of an air bubble.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Dispense a new pump of cream.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Rotate application sites.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:24"
+    }
+  ],
+  "video_length": 150
+}

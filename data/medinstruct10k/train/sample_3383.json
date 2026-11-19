@@ -1,0 +1,20 @@
+{
+  "sample_id": 3383,
+  "video_id": "fvqCTHVrhk4",
+  "question": "how to use a patient lifter?",
+  "segment_start": "01:56",
+  "segment_end": "02:16",
+  "steps_list": [
+    {
+      "step_caption": "Attach the straps to the patient lift",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Push the button to lift the patient's lower body",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:16"
+    }
+  ],
+  "video_length": 179
+}

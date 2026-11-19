@@ -1,0 +1,30 @@
+{
+  "sample_id": 25511,
+  "video_id": "HXXJNYr8rHo",
+  "question": "how to enable the toothbrush sound recognition feature in the Oral-B app",
+  "segment_start": "02:06",
+  "segment_end": "02:35",
+  "steps_list": [
+    {
+      "step_caption": "Open the menu on the left side of the app screen.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Select \"Settings\" from the menu.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Select \"Timer\" within the \"Settings\" menu.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Scroll down and turn on the \"Toothbrush Sound Recognition\" feature.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:35"
+    }
+  ],
+  "video_length": 303
+}

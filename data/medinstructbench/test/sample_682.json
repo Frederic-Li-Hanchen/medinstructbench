@@ -1,0 +1,47 @@
+{
+  "sample_id": 682,
+  "question": "How to get up from a sitting position with crutches?",
+  "video_id": "nNCOBqxGXqU",
+  "segment_start": "08:49",
+  "segment_end": "10:25",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit with the crutches and bring both crutches together in one hand on the side of the sore leg.",
+      "step_caption_start": "08:49",
+      "step_caption_end": "09:21"
+    },
+    {
+      "step_caption": "Push up from the seat with your free hand while leaning on the crutches, and stand.",
+      "step_caption_start": "09:21",
+      "step_caption_end": "09:24"
+    },
+    {
+      "step_caption": "Sit in a chair with a back, holding both crutches together in one hand, and turn so your free hand can grip the back of the chair.",
+      "step_caption_start": "09:24",
+      "step_caption_end": "09:53"
+    },
+    {
+      "step_caption": "Push up using the back of the chair and the crutches to stand.",
+      "step_caption_start": "09:53",
+      "step_caption_end": "09:57"
+    },
+    {
+      "step_caption": "Place a crutch under each arm.",
+      "step_caption_start": "09:57",
+      "step_caption_end": "10:07"
+    },
+    {
+      "step_caption": "Alternatively, sit holding one crutch in each hand.",
+      "step_caption_start": "10:07",
+      "step_caption_end": "10:13"
+    },
+    {
+      "step_caption": "Push up on both crutches to stand.",
+      "step_caption_start": "10:13",
+      "step_caption_end": "10:25"
+    }
+  ],
+  "video_length": 654
+}

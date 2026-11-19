@@ -1,0 +1,25 @@
+{
+  "sample_id": 13456,
+  "video_id": "KWZYO8frZ9g",
+  "question": "how to put in dental aligners",
+  "segment_start": "01:45",
+  "segment_end": "02:13",
+  "steps_list": [
+    {
+      "step_caption": "Pick up and hold the upper dental aligner.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Position the aligner over the upper teeth and press it firmly into place.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Pick up and hold the lower dental aligner.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:13"
+    }
+  ],
+  "video_length": 690
+}

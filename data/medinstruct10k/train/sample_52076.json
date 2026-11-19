@@ -1,0 +1,30 @@
+{
+  "sample_id": 52076,
+  "video_id": "_R5mR2uFFS8",
+  "question": "how to listen for heart valves?",
+  "segment_start": "03:01",
+  "segment_end": "03:50",
+  "steps_list": [
+    {
+      "step_caption": "Expose the chest to prepare for the examination.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Identify the bell and diaphragm of the stethoscope.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:32"
+    },
+    {
+      "step_caption": "Auscultate along the costal margins within the intercostal spaces on both sides.",
+      "step_caption_start": "03:32",
+      "step_caption_end": "03:40"
+    },
+    {
+      "step_caption": "Identify the size and anatomical position of the heart on the chest.",
+      "step_caption_start": "03:40",
+      "step_caption_end": "03:50"
+    }
+  ],
+  "video_length": 435
+}

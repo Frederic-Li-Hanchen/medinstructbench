@@ -1,0 +1,30 @@
+{
+  "sample_id": 4663,
+  "video_id": "x5pxNDSWDPc",
+  "question": "how to prepare a saline solution for nasal irrigation using a neti pot?",
+  "segment_start": "02:40",
+  "segment_end": "03:20",
+  "steps_list": [
+    {
+      "step_caption": "Stir the mixture in the measuring cup until fully dissolved.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Remove the lid from the neti pot.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Pour the mixed saline solution into the neti pot.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:16"
+    },
+    {
+      "step_caption": "Secure the lid back onto the neti pot.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:20"
+    }
+  ],
+  "video_length": 346
+}

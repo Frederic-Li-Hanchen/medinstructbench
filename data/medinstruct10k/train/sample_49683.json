@@ -1,0 +1,35 @@
+{
+  "sample_id": 49683,
+  "video_id": "AKebK7MOyuc",
+  "question": "how to apply topical medication to the scalp",
+  "segment_start": "04:59",
+  "segment_end": "06:05",
+  "steps_list": [
+    {
+      "step_caption": "Apply medication to the front center of the scalp and rub it in.",
+      "step_caption_start": "04:59",
+      "step_caption_end": "05:09"
+    },
+    {
+      "step_caption": "Apply medication to the top right side of the scalp and rub it in.",
+      "step_caption_start": "05:09",
+      "step_caption_end": "05:21"
+    },
+    {
+      "step_caption": "Apply medication to the top left side of the scalp and rub it in.",
+      "step_caption_start": "05:21",
+      "step_caption_end": "05:28"
+    },
+    {
+      "step_caption": "Apply medication to the back right side of the scalp and rub it in.",
+      "step_caption_start": "05:28",
+      "step_caption_end": "05:39"
+    },
+    {
+      "step_caption": "Apply medication to the back left side of the scalp and thoroughly massage the entire scalp.",
+      "step_caption_start": "05:39",
+      "step_caption_end": "06:05"
+    }
+  ],
+  "video_length": 763
+}

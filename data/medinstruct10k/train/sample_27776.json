@@ -1,0 +1,20 @@
+{
+  "sample_id": 27776,
+  "video_id": "d63RJ2m_vVo",
+  "question": "how to check for a response and open the airway?",
+  "segment_start": "00:18",
+  "segment_end": "00:44",
+  "steps_list": [
+    {
+      "step_caption": "Ensure the area is safe, then check for a response by gently shaking each shoulder and asking loudly if the person is okay.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "If there is no response, open the airway by placing one hand on the forehead and the fingertips of the other hand under the chin to gently tilt the head back.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:44"
+    }
+  ],
+  "video_length": 332
+}

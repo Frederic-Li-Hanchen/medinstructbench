@@ -1,0 +1,30 @@
+{
+  "sample_id": 14478,
+  "video_id": "IKEi2e2tafw",
+  "question": "how to check if a baby is alert?",
+  "segment_start": "01:28",
+  "segment_end": "01:35",
+  "steps_list": [
+    {
+      "step_caption": "Pick the baby up",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Shake the baby gently",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Rub the baby's face",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Tap the baby's chest and shout",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:35"
+    }
+  ],
+  "video_length": 316
+}

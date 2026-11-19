@@ -1,0 +1,35 @@
+{
+  "sample_id": 21813,
+  "video_id": "naURIiD1G_0",
+  "question": "how to administer a subcutaneous insulin injection",
+  "segment_start": "05:31",
+  "segment_end": "07:11",
+  "steps_list": [
+    {
+      "step_caption": "Clean the injection site with an alcohol swab in a circular motion.",
+      "step_caption_start": "05:31",
+      "step_caption_end": "05:45"
+    },
+    {
+      "step_caption": "Remove the needle cap and determine the correct injection angle.",
+      "step_caption_start": "05:45",
+      "step_caption_end": "06:17"
+    },
+    {
+      "step_caption": "Pinch the skin, insert the needle at a 45-degree angle, aspirate gently, and inject the medication.",
+      "step_caption_start": "06:17",
+      "step_caption_end": "06:45"
+    },
+    {
+      "step_caption": "Remove the needle and gently rub the injection site with a swab.",
+      "step_caption_start": "06:45",
+      "step_caption_end": "06:58"
+    },
+    {
+      "step_caption": "Place a band-aid over the injection site.",
+      "step_caption_start": "06:58",
+      "step_caption_end": "07:11"
+    }
+  ],
+  "video_length": 430
+}

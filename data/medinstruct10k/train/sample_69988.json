@@ -1,0 +1,25 @@
+{
+  "sample_id": 69988,
+  "video_id": "Ez575cr-4dQ",
+  "question": "how to get coffee grounds out of the liquid?",
+  "segment_start": "01:38",
+  "segment_end": "03:17",
+  "steps_list": [
+    {
+      "step_caption": "Pour the coffee liquid from one pot to another pot.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Rinse the first pot and drain out the coffee grounds inside.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Pour the coffee liquid back to the first pot.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "03:17"
+    }
+  ],
+  "video_length": 200
+}

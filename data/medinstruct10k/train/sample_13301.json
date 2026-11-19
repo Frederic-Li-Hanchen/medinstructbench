@@ -1,0 +1,25 @@
+{
+  "sample_id": 13301,
+  "video_id": "yTOM1pKaugk",
+  "question": "how to turn a removable orthodontic expander",
+  "segment_start": "00:39",
+  "segment_end": "01:48",
+  "steps_list": [
+    {
+      "step_caption": "Hold the removable expander plate outside the mouth.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Locate the expansion screw's center wheel and its holes.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Identify the arrow on the plate to determine the correct direction for turning.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:48"
+    }
+  ],
+  "video_length": 312
+}

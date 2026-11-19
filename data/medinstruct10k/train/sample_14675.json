@@ -1,0 +1,40 @@
+{
+  "sample_id": 14675,
+  "video_id": "53I0H5HlbAA",
+  "question": "how to take a culture from a wound?",
+  "segment_start": "01:51",
+  "segment_end": "03:33",
+  "steps_list": [
+    {
+      "step_caption": "Sanitize your hands.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Put on a pair of clean gloves.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Open the culture kit and remove the swabs.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Roll the swabs in the wound bed to collect the culture.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Place the swabs into the culture tube.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:22"
+    },
+    {
+      "step_caption": "Wipe down the area around the wound.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:33"
+    }
+  ],
+  "video_length": 221
+}

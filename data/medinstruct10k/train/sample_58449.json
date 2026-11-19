@@ -1,0 +1,40 @@
+{
+  "sample_id": 58449,
+  "video_id": "HXOPvHwjNm0",
+  "question": "how to administer a shock to an unconscious person?",
+  "segment_start": "02:05",
+  "segment_end": "03:13",
+  "steps_list": [
+    {
+      "step_caption": "Turn the defibrillator on.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Listen to the instructions, remove clothing from the patient's chest, and examine the pictures on the adhesive pads.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Place one pad at the base of the rib cage and the other at the collar bone.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Ensure nobody is touching the patient while the machine analyzes the heart rhythm.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Press the flashing orange button if a shock is advised.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Call for an ambulance and begin CPR.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:13"
+    }
+  ],
+  "video_length": 199
+}

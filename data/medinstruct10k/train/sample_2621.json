@@ -1,0 +1,35 @@
+{
+  "sample_id": 2621,
+  "video_id": "LLUEWWTWoyc",
+  "question": "how to apply a tourniquet?",
+  "segment_start": "00:39",
+  "segment_end": "01:57",
+  "steps_list": [
+    {
+      "step_caption": "Identify the black hook and silver S-hook on the tourniquet, place the black hook end over the limb, and pull the hook end under the limb.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Place the strap into the black hook and begin pulling.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Keep the elastic stretched out and begin wrapping the strap around the limb.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Maintain constant tension on the strap as you continue wrapping until you reach the end.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Tuck the S-hook underneath the elastic band to secure the tourniquet in place.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:57"
+    }
+  ],
+  "video_length": 120
+}

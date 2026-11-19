@@ -1,0 +1,32 @@
+{
+  "sample_id": 1213,
+  "question": "How to remove neck pain from sleeping wrong with a chin tuck followed by neck bending?",
+  "video_id": "AzAaJv0qUI8",
+  "segment_start": "04:46",
+  "segment_end": "05:41",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Tuck your chin in to retract the head before side bending.",
+      "step_caption_start": "04:46",
+      "step_caption_end": "04:57"
+    },
+    {
+      "step_caption": "Keeping the chin tucked, bend your neck sideways toward the stiff side.",
+      "step_caption_start": "04:57",
+      "step_caption_end": "05:07"
+    },
+    {
+      "step_caption": "To switch to the other direction, first tuck your chin in again.",
+      "step_caption_start": "05:07",
+      "step_caption_end": "05:08"
+    },
+    {
+      "step_caption": "Keeping the chin tucked, bend your neck sideways toward the other side.",
+      "step_caption_start": "05:08",
+      "step_caption_end": "05:41"
+    }
+  ],
+  "video_length": 377
+}

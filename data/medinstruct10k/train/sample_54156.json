@@ -1,0 +1,30 @@
+{
+  "sample_id": 54156,
+  "video_id": "eOe0qdl9tGc",
+  "question": "how to perform chest compressions on an unconscious person?",
+  "segment_start": "00:21",
+  "segment_end": "00:59",
+  "steps_list": [
+    {
+      "step_caption": "Check if the person is unresponsive and not breathing.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Locate the center of the person's chest.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Place one palm on the center of the chest and interlock your fingers.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Perform hard and fast compressions at a rate of 100 beats per minute.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:59"
+    }
+  ],
+  "video_length": 91
+}

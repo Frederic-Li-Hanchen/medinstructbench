@@ -1,0 +1,35 @@
+{
+  "sample_id": 72096,
+  "video_id": "WR-0LLvFTsA",
+  "question": "how to check if a gastrostomy feeding tube is in place?",
+  "segment_start": "04:15",
+  "segment_end": "05:40",
+  "steps_list": [
+    {
+      "step_caption": "Get a feeding tube and a larger syringe.",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:42"
+    },
+    {
+      "step_caption": "Connect the feeding tube and push some water through the syringe.",
+      "step_caption_start": "04:42",
+      "step_caption_end": "05:01"
+    },
+    {
+      "step_caption": "Pull back the syringe to see if you get any stomach content.",
+      "step_caption_start": "05:01",
+      "step_caption_end": "05:09"
+    },
+    {
+      "step_caption": "Flush the content and disconnect the feeding tube.",
+      "step_caption_start": "05:09",
+      "step_caption_end": "05:19"
+    },
+    {
+      "step_caption": "Wipe the area with a piece of cloth.",
+      "step_caption_start": "05:19",
+      "step_caption_end": "05:40"
+    }
+  ],
+  "video_length": 339
+}

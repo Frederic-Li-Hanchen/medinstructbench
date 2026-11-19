@@ -1,0 +1,20 @@
+{
+  "sample_id": 20393,
+  "video_id": "mJKQMbffcEs",
+  "question": "how to check if a baby is not breathing?",
+  "segment_start": "00:09",
+  "segment_end": "00:38",
+  "steps_list": [
+    {
+      "step_caption": "Check the baby's responsiveness by clapping your hands and tapping their feet, and call 911 if they do not respond.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Open the baby's airway and check for breathing by looking at the chest, listening for breath sounds, and feeling for breath on your cheek.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:38"
+    }
+  ],
+  "video_length": 112
+}

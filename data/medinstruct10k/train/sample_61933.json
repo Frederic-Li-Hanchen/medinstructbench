@@ -1,0 +1,35 @@
+{
+  "sample_id": 61933,
+  "video_id": "U8Jc1WFn84U",
+  "question": "how to perform cardiopulmonary resuscitation?",
+  "segment_start": "05:48",
+  "segment_end": "06:47",
+  "steps_list": [
+    {
+      "step_caption": "Perform two-person CPR using a 30:2 compression-to-ventilation ratio.",
+      "step_caption_start": "05:48",
+      "step_caption_end": "06:04"
+    },
+    {
+      "step_caption": "Change roles between the compressor and ventilator to prevent fatigue.",
+      "step_caption_start": "06:04",
+      "step_caption_end": "06:12"
+    },
+    {
+      "step_caption": "Perform continuous chest compressions at a rate of 100 per minute if an advanced airway is used.",
+      "step_caption_start": "06:12",
+      "step_caption_end": "06:20"
+    },
+    {
+      "step_caption": "Provide continuous ventilations at a rate of 10 to 12 per minute.",
+      "step_caption_start": "06:20",
+      "step_caption_end": "06:30"
+    },
+    {
+      "step_caption": "Continue high-quality chest compressions and ventilations without interruption until the patient is resuscitated.",
+      "step_caption_start": "06:30",
+      "step_caption_end": "06:47"
+    }
+  ],
+  "video_length": 414
+}

@@ -1,0 +1,42 @@
+{
+  "sample_id": 1955,
+  "question": "How to correctly measure the dimensions of the wounds?",
+  "video_id": "ZWMaR-jheGY",
+  "segment_start": "01:25",
+  "segment_end": "02:27",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Measure the wound length at its maximum longitudinal dimension with a ruler.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Measure the wound width at its widest point with the ruler.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Probe all areas of the wound with the cotton end of a cotton-tipped applicator to find the deepest point.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Slide your finger down the applicator to skin level and pinch it at that point.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Withdraw the applicator from the wound while keeping the pinch.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Lay the applicator against a ruler to read the wound depth.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:27"
+    }
+  ],
+  "video_length": 237
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 56987,
+  "video_id": "VYfom_aZjyo",
+  "question": "how to tape an injury?",
+  "segment_start": "00:29",
+  "segment_end": "00:50",
+  "steps_list": [
+    {
+      "step_caption": "Reach up and over, stretching the affected side of the body",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Tear the center of a strip to expose the adhesive",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Apply gently to the area of pain with a slight stretch",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:50"
+    }
+  ],
+  "video_length": 80
+}

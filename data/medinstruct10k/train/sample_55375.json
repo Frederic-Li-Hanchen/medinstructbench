@@ -1,0 +1,30 @@
+{
+  "sample_id": 55375,
+  "video_id": "VYz7g13DCbQ",
+  "question": "how to treat a sore throat with a q-tip?",
+  "segment_start": "01:30",
+  "segment_end": "03:05",
+  "steps_list": [
+    {
+      "step_caption": "Add one teaspoon of cayenne pepper to a pot of soup.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Coat a cotton swab completely with cayenne pepper.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Wipe the coated swab back and forth on the back of the tongue.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Wait for the cayenne pepper to create a tingling sensation and open up the throat.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "03:05"
+    }
+  ],
+  "video_length": 185
+}

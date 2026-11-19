@@ -1,0 +1,25 @@
+{
+  "sample_id": 57210,
+  "video_id": "idQl4WfyL3U",
+  "question": "how to perform chest compressions?",
+  "segment_start": "01:14",
+  "segment_end": "01:25",
+  "steps_list": [
+    {
+      "step_caption": "Kneel at the victim's side.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Place your hands in the center of the chest.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Press hard and fast until help arrives.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:25"
+    }
+  ],
+  "video_length": 124
+}

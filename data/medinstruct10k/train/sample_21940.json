@@ -1,0 +1,20 @@
+{
+  "sample_id": 21940,
+  "video_id": "IfWiEqnVJYo",
+  "question": "how to prepare an insulin syringe",
+  "segment_start": "01:25",
+  "segment_end": "01:39",
+  "steps_list": [
+    {
+      "step_caption": "Remove the cap off the syringe.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Pull the plunger down to the required amount of insulin.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:39"
+    }
+  ],
+  "video_length": 186
+}

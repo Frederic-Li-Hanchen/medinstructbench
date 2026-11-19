@@ -1,0 +1,30 @@
+{
+  "sample_id": 70936,
+  "video_id": "nLNZPK0H2as",
+  "question": "how to brush a dental retainer",
+  "segment_start": "03:51",
+  "segment_end": "04:40",
+  "steps_list": [
+    {
+      "step_caption": "Rinse the retainer under running water.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "04:09"
+    },
+    {
+      "step_caption": "Apply a small amount of toothpaste to a toothbrush.",
+      "step_caption_start": "04:09",
+      "step_caption_end": "04:21"
+    },
+    {
+      "step_caption": "Wet the toothbrush under running water.",
+      "step_caption_start": "04:21",
+      "step_caption_end": "04:26"
+    },
+    {
+      "step_caption": "Brush the retainer thoroughly with the toothbrush.",
+      "step_caption_start": "04:26",
+      "step_caption_end": "04:40"
+    }
+  ],
+  "video_length": 625
+}

@@ -1,0 +1,87 @@
+{
+  "sample_id": 3026,
+  "question": "How to perform the reverse Esmarch technique to better find veins for injection?",
+  "video_id": "7lGE4OH0uJw",
+  "segment_start": "03:51",
+  "segment_end": "08:10",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Apply the elastic Esmarch bandage around the proximal limb as a tourniquet.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "04:35"
+    },
+    {
+      "step_caption": "Wrap the bandage distally, stretching and applying it to squeeze blood toward the distal extremity.",
+      "step_caption_start": "04:35",
+      "step_caption_end": "05:05"
+    },
+    {
+      "step_caption": "Tap the skin over the distal veins to induce venodilation.",
+      "step_caption_start": "05:05",
+      "step_caption_end": "05:33"
+    },
+    {
+      "step_caption": "Slightly bend the catheter needle to allow a low angle of insertion.",
+      "step_caption_start": "05:33",
+      "step_caption_end": "05:40"
+    },
+    {
+      "step_caption": "Insert the IV catheter into the vein at a low angle.",
+      "step_caption_start": "05:40",
+      "step_caption_end": "05:46"
+    },
+    {
+      "step_caption": "Release the Esmarch bandage once the catheter is in place.",
+      "step_caption_start": "05:46",
+      "step_caption_end": "05:52"
+    },
+    {
+      "step_caption": "Choose the arm that has had fewer unsuccessful IV attempts.",
+      "step_caption_start": "05:52",
+      "step_caption_end": "06:21"
+    },
+    {
+      "step_caption": "Keep the arm hanging down or horizontal, never elevated.",
+      "step_caption_start": "06:21",
+      "step_caption_end": "06:31"
+    },
+    {
+      "step_caption": "Apply the first round of the Esmarch bandage proximally as a tourniquet.",
+      "step_caption_start": "06:31",
+      "step_caption_end": "06:41"
+    },
+    {
+      "step_caption": "Wrap the bandage circularly toward the hand, stretching and applying to squeeze blood distally.",
+      "step_caption_start": "06:41",
+      "step_caption_end": "07:39"
+    },
+    {
+      "step_caption": "Inspect the superficial veins on the volar side of the wrist.",
+      "step_caption_start": "07:39",
+      "step_caption_end": "07:42"
+    },
+    {
+      "step_caption": "Tap the skin over the veins several times to dilate them.",
+      "step_caption_start": "07:42",
+      "step_caption_end": "07:48"
+    },
+    {
+      "step_caption": "Pull and stretch the skin distally to stabilize the vein.",
+      "step_caption_start": "07:48",
+      "step_caption_end": "07:52"
+    },
+    {
+      "step_caption": "Select a vein at the junction of two tributaries for puncture.",
+      "step_caption_start": "07:52",
+      "step_caption_end": "07:59"
+    },
+    {
+      "step_caption": "Insert the catheter into the vein and confirm the flashback.",
+      "step_caption_start": "07:59",
+      "step_caption_end": "08:10"
+    }
+  ],
+  "video_length": 501
+}

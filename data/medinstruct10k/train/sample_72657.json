@@ -1,0 +1,30 @@
+{
+  "sample_id": 72657,
+  "video_id": "g88dmDWZSec",
+  "question": "how to check if someone is breathing?",
+  "segment_start": "01:51",
+  "segment_end": "02:23",
+  "steps_list": [
+    {
+      "step_caption": "Clear the airway by checking and sweeping the back of the person's throat.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Place your ear near the mouth and look down the chest for 10 seconds to observe any movement.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Listen for breathing sounds and feel for breaths on your cheek.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Place the person in the recovery position if they are breathing normally, or prepare to begin CPR if they are not.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:23"
+    }
+  ],
+  "video_length": 305
+}

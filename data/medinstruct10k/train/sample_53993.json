@@ -1,0 +1,40 @@
+{
+  "sample_id": 53993,
+  "video_id": "YiQfe-oz2C4",
+  "question": "how to use an insulin pen?",
+  "segment_start": "00:14",
+  "segment_end": "01:38",
+  "steps_list": [
+    {
+      "step_caption": "Clean the rubber stopper on the end of the insulin pen with an alcohol pad.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Remove the protective tab from the needle and twist the needle tightly onto the pen.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Clean the injection site with an alcohol pad and let it dry.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Prime the pen needle by dialing two units and pushing the button to ensure a stream of insulin appears.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Dial your correct dose of insulin.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Inject the needle straight into the skin, push the button, count for ten seconds, and then remove the needle.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:38"
+    }
+  ],
+  "video_length": 130
+}

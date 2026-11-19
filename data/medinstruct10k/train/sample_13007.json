@@ -1,0 +1,25 @@
+{
+  "sample_id": 13007,
+  "video_id": "WR-0LLvFTsA",
+  "question": "how to prepare and replace a MIC-KEY gastrostomy feeding tube",
+  "segment_start": "00:17",
+  "segment_end": "01:09",
+  "steps_list": [
+    {
+      "step_caption": "Obtain a new MIC-KEY feeding tube",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Draw 5 mL of air into a syringe and inject it into the new tube to stretch the balloon",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Insert the empty syringe into the port of the old MIC-KEY tube",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:09"
+    }
+  ],
+  "video_length": 339
+}

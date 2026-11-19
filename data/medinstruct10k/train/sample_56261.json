@@ -1,0 +1,35 @@
+{
+  "sample_id": 56261,
+  "video_id": "4DlfCPtXCP0",
+  "question": "how to brush and floss around the implants?",
+  "segment_start": "04:27",
+  "segment_end": "05:15",
+  "steps_list": [
+    {
+      "step_caption": "Floss the implant",
+      "step_caption_start": "04:27",
+      "step_caption_end": "04:50"
+    },
+    {
+      "step_caption": "Put toothpaste on the toothbrush",
+      "step_caption_start": "04:50",
+      "step_caption_end": "04:54"
+    },
+    {
+      "step_caption": "Pull off a piece of dental floss",
+      "step_caption_start": "04:54",
+      "step_caption_end": "05:01"
+    },
+    {
+      "step_caption": "Brush the gum and teeth in a circular motion",
+      "step_caption_start": "05:01",
+      "step_caption_end": "05:05"
+    },
+    {
+      "step_caption": "Floss around the implant",
+      "step_caption_start": "05:05",
+      "step_caption_end": "05:15"
+    }
+  ],
+  "video_length": 358
+}

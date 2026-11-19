@@ -1,0 +1,30 @@
+{
+  "sample_id": 54209,
+  "video_id": "n-5R2Pu8RQU",
+  "question": "how to apply a bandage and antibiotic ointment to a wound",
+  "segment_start": "03:42",
+  "segment_end": "07:20",
+  "steps_list": [
+    {
+      "step_caption": "Apply antibiotic ointment to the wound.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "04:49"
+    },
+    {
+      "step_caption": "Open the bandage wrapper.",
+      "step_caption_start": "04:49",
+      "step_caption_end": "05:24"
+    },
+    {
+      "step_caption": "Peel the backing off the bandage.",
+      "step_caption_start": "05:24",
+      "step_caption_end": "06:10"
+    },
+    {
+      "step_caption": "Place the bandage over the wound.",
+      "step_caption_start": "06:10",
+      "step_caption_end": "07:20"
+    }
+  ],
+  "video_length": 520
+}

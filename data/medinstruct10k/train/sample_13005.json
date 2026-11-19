@@ -1,0 +1,25 @@
+{
+  "sample_id": 13005,
+  "video_id": "IHoE-jdZUqc",
+  "question": "how to inflate the balloon of a gastrostomy tube to secure it",
+  "segment_start": "03:28",
+  "segment_end": "03:44",
+  "steps_list": [
+    {
+      "step_caption": "Take a syringe filled with water.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:32"
+    },
+    {
+      "step_caption": "Insert the syringe into the balloon port and inject the water.",
+      "step_caption_start": "03:32",
+      "step_caption_end": "03:38"
+    },
+    {
+      "step_caption": "Remove the syringe from the port.",
+      "step_caption_start": "03:38",
+      "step_caption_end": "03:44"
+    }
+  ],
+  "video_length": 226
+}

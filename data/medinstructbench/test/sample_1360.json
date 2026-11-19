@@ -1,0 +1,32 @@
+{
+  "sample_id": 1360,
+  "question": "How should you do standing inferior capsule stretch for shoulder impingement using a chair?",
+  "video_id": "dvcEKpJB4EA",
+  "segment_start": "03:33",
+  "segment_end": "04:17",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Place the hand of your painful arm on the back of the chair.",
+      "step_caption_start": "03:33",
+      "step_caption_end": "03:35"
+    },
+    {
+      "step_caption": "Stagger your feet, one foot forward and one back.",
+      "step_caption_start": "03:35",
+      "step_caption_end": "03:40"
+    },
+    {
+      "step_caption": "Press down on the back of the chair with your arm.",
+      "step_caption_start": "03:40",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Hinge at your hips and lower your chest toward the floor until you feel a stretch in your armpit, holding for 20 seconds and repeating up to three times.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "04:17"
+    }
+  ],
+  "video_length": 535
+}

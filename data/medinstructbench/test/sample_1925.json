@@ -1,0 +1,27 @@
+{
+  "sample_id": 1925,
+  "question": "How to provide rescue breaths in an unconscious adult?",
+  "video_id": "ZBZfB27K-t4",
+  "segment_start": "00:43",
+  "segment_end": "00:55",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Give a rescue breath through the face shield while pinching the nose and watch for chest rise.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Reposition the airway with a head tilt\u2013chin lift.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Pinch the nose shut and give another rescue breath.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:55"
+    }
+  ],
+  "video_length": 115
+}

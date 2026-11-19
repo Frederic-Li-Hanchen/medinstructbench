@@ -1,0 +1,32 @@
+{
+  "sample_id": 1479,
+  "question": "How should you do partial hang exercise for shoulder impingement?",
+  "video_id": "hbFm9z_bvhM",
+  "segment_start": "04:33",
+  "segment_end": "05:18",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Grip an overhead bar or beam with both hands, palms facing away from you.",
+      "step_caption_start": "04:33",
+      "step_caption_end": "04:48"
+    },
+    {
+      "step_caption": "Perform a partial hang by bending your knees and hanging from the bar for 10 to 30 seconds, supporting yourself with your legs as needed.",
+      "step_caption_start": "04:48",
+      "step_caption_end": "05:02"
+    },
+    {
+      "step_caption": "Release the bar and rest for about one minute.",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:07"
+    },
+    {
+      "step_caption": "Repeat the partial hang, continuing the cycle for 10 to 15 minutes a day.",
+      "step_caption_start": "05:07",
+      "step_caption_end": "05:18"
+    }
+  ],
+  "video_length": 569
+}

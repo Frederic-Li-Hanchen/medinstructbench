@@ -1,0 +1,52 @@
+{
+  "sample_id": 2295,
+  "question": "How to perform a doorway stretch to treat shoulder pain?",
+  "video_id": "Aq6RMo7RJ9c",
+  "segment_start": "04:39",
+  "segment_end": "06:18",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Go up to a doorway to begin the doorway stretch.",
+      "step_caption_start": "04:39",
+      "step_caption_end": "04:49"
+    },
+    {
+      "step_caption": "Place your hands low on either side of the doorframe at a comfortable level.",
+      "step_caption_start": "04:49",
+      "step_caption_end": "04:55"
+    },
+    {
+      "step_caption": "Take a big step forward through the doorway.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "04:57"
+    },
+    {
+      "step_caption": "Shift your weight onto your front foot to stretch the front of the chest and shoulders.",
+      "step_caption_start": "04:57",
+      "step_caption_end": "05:12"
+    },
+    {
+      "step_caption": "Move your hands up to just below shoulder level on the doorframe.",
+      "step_caption_start": "05:12",
+      "step_caption_end": "05:25"
+    },
+    {
+      "step_caption": "Step into the doorway and hold the stretch for 20-30 seconds, repeating three times.",
+      "step_caption_start": "05:25",
+      "step_caption_end": "05:39"
+    },
+    {
+      "step_caption": "Place your forearms high on the doorframe with elbows at shoulder level and hands above your head.",
+      "step_caption_start": "05:39",
+      "step_caption_end": "05:57"
+    },
+    {
+      "step_caption": "Step through the doorway until a comfortable stretch is felt, hold for 20 seconds, and repeat three times.",
+      "step_caption_start": "05:57",
+      "step_caption_end": "06:18"
+    }
+  ],
+  "video_length": 870
+}

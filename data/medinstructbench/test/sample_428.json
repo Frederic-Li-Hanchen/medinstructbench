@@ -1,0 +1,42 @@
+{
+  "sample_id": 428,
+  "question": "How to stretch the upper back and neck with an upper trapezius stretch?",
+  "video_id": "aHNH4yeXgQg",
+  "segment_start": "10:32",
+  "segment_end": "11:50",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the arm of the affected side behind the lower back, reaching it across as far as possible.",
+      "step_caption_start": "10:32",
+      "step_caption_end": "11:02"
+    },
+    {
+      "step_caption": "Place the other hand on the side of the head and pull the head toward the opposite shoulder, holding about 10 seconds, then relax.",
+      "step_caption_start": "11:02",
+      "step_caption_end": "11:33"
+    },
+    {
+      "step_caption": "Drive the arm behind the back further across.",
+      "step_caption_start": "11:33",
+      "step_caption_end": "11:36"
+    },
+    {
+      "step_caption": "Pull the ear further toward the shoulder to deepen the stretch.",
+      "step_caption_start": "11:36",
+      "step_caption_end": "11:43"
+    },
+    {
+      "step_caption": "Switch sides and place the other arm behind the lower back.",
+      "step_caption_start": "11:43",
+      "step_caption_end": "11:46"
+    },
+    {
+      "step_caption": "Place the opposite hand on the head and pull it toward the other shoulder.",
+      "step_caption_start": "11:46",
+      "step_caption_end": "11:50"
+    }
+  ],
+  "video_length": 861
+}

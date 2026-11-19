@@ -1,0 +1,25 @@
+{
+  "sample_id": 58154,
+  "video_id": "at7BK38ujAE",
+  "question": "how to prepare a patient for peri-care?",
+  "segment_start": "02:00",
+  "segment_end": "02:31",
+  "steps_list": [
+    {
+      "step_caption": "Raise the bed to a comfortable working height.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Place the sterile kit on a clean and dry bedside table.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Pull the covers back to expose the patient.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:31"
+    }
+  ],
+  "video_length": 680
+}

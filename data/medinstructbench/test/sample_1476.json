@@ -1,0 +1,27 @@
+{
+  "sample_id": 1476,
+  "question": "How can I do a bicep curl with the band?",
+  "video_id": "c0-urMVG8xw",
+  "segment_start": "23:16",
+  "segment_end": "24:38",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand on the resistance band with both feet about hip-to-shoulder width apart, holding one end in each hand.",
+      "step_caption_start": "23:16",
+      "step_caption_end": "23:29"
+    },
+    {
+      "step_caption": "Perform bicep curls with both arms, palms facing up and elbows by your sides, lowering the band slowly and with control.",
+      "step_caption_start": "23:29",
+      "step_caption_end": "24:09"
+    },
+    {
+      "step_caption": "Perform hammer curls with both arms, thumbs up and elbows close to your sides, moving slowly and with control.",
+      "step_caption_start": "24:09",
+      "step_caption_end": "24:38"
+    }
+  ],
+  "video_length": 1596
+}

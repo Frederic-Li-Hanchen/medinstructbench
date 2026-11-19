@@ -1,0 +1,30 @@
+{
+  "sample_id": 2815,
+  "video_id": "cQmlti1E3Bc",
+  "question": "how to apply a tourniquet?",
+  "segment_start": "02:13",
+  "segment_end": "02:46",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the fabric around the wound and tie a knot.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Tie another knot over the first one and place the windlass between the two knots.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Turn the windlass to tighten the tourniquet.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Make a note of the exact time the tourniquet was applied.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:46"
+    }
+  ],
+  "video_length": 172
+}

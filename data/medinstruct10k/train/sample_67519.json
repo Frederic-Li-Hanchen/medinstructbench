@@ -1,0 +1,25 @@
+{
+  "sample_id": 67519,
+  "video_id": "X2nei1wBY5M",
+  "question": "how to clean and maintain a contact lens case after use",
+  "segment_start": "02:05",
+  "segment_end": "02:17",
+  "steps_list": [
+    {
+      "step_caption": "Dump the remaining solution from the contact lens case.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Rinse the contact lens case thoroughly with water.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Allow the contact lens case to air dry completely.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:17"
+    }
+  ],
+  "video_length": 137
+}

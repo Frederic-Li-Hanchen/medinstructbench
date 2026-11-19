@@ -1,0 +1,40 @@
+{
+  "sample_id": 7510,
+  "video_id": "xbFzzhd5F-g",
+  "question": "How to use a dental pressure molding machine and trim an orthodontic retainer?",
+  "segment_start": "01:29",
+  "segment_end": "04:02",
+  "steps_list": [
+    {
+      "step_caption": "Place the dental model onto the pressure molding machine.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Set the heating time on the machine.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Unpack the thermoforming blank and secure it onto the machine with the locking ring.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Swing the heating element over the blank to start the heating cycle.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Move the heating element aside and close the pressure chamber to mold the retainer.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Trim the molded retainer along the gingival margin using a handpiece.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "04:02"
+    }
+  ],
+  "video_length": 402
+}

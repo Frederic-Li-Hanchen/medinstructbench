@@ -1,0 +1,20 @@
+{
+  "sample_id": 69086,
+  "video_id": "RFncdUfaJNg",
+  "question": "how to find a vein by making a fist?",
+  "segment_start": "02:15",
+  "segment_end": "02:24",
+  "steps_list": [
+    {
+      "step_caption": "Ask the patient to make a fist",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Ask the patient not to pump their fist",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:24"
+    }
+  ],
+  "video_length": 187
+}

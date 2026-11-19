@@ -1,0 +1,35 @@
+{
+  "sample_id": 62834,
+  "video_id": "BotYnPhByWg",
+  "question": "how to assemble and adjust a dual-head stethoscope",
+  "segment_start": "00:39",
+  "segment_end": "04:14",
+  "steps_list": [
+    {
+      "step_caption": "Align the earpieces by gently twisting the metal tubes.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Fit the rubber tubing over the headset part of the unit.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Rotate the dual-head chest piece to select the diaphragm or bell.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "03:13"
+    },
+    {
+      "step_caption": "Push the rubber tubing firmly onto the stem of the chest piece.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:54"
+    },
+    {
+      "step_caption": "Ensure the assembled stethoscope has earpieces pointing slightly forward.",
+      "step_caption_start": "03:54",
+      "step_caption_end": "04:14"
+    }
+  ],
+  "video_length": 329
+}

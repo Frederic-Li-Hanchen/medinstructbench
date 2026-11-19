@@ -1,0 +1,20 @@
+{
+  "sample_id": 7276,
+  "video_id": "6Txmj2ArlKo",
+  "question": "how to identify dental plaque during a dental examination?",
+  "segment_start": "01:25",
+  "segment_end": "02:04",
+  "steps_list": [
+    {
+      "step_caption": "Examine the patient's teeth and gums visually to identify plaque buildup and inflammation.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Propose the use of a plaque disclosing solution to make invisible plaque visible, ensuring the patient understands and consents to the procedure.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "02:04"
+    }
+  ],
+  "video_length": 528
+}

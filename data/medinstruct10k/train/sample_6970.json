@@ -1,0 +1,30 @@
+{
+  "sample_id": 6970,
+  "video_id": "RiB3GGvfnTs",
+  "question": "how to clean and disinfect a mesh nebulizer",
+  "segment_start": "05:20",
+  "segment_end": "05:40",
+  "steps_list": [
+    {
+      "step_caption": "Pour distilled water into the medication bottle.",
+      "step_caption_start": "05:20",
+      "step_caption_end": "05:26"
+    },
+    {
+      "step_caption": "Close the mesh cap.",
+      "step_caption_start": "05:26",
+      "step_caption_end": "05:28"
+    },
+    {
+      "step_caption": "Turn the device on and allow the distilled water to nebulize for one to two minutes.",
+      "step_caption_start": "05:28",
+      "step_caption_end": "05:35"
+    },
+    {
+      "step_caption": "Turn the device off and remove the mesh cap.",
+      "step_caption_start": "05:35",
+      "step_caption_end": "05:40"
+    }
+  ],
+  "video_length": 575
+}

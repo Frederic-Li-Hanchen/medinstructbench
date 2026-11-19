@@ -1,0 +1,30 @@
+{
+  "sample_id": 59028,
+  "video_id": "P29UJm33GKE",
+  "question": "how to prepare a sterile urinary catheterization kit?",
+  "segment_start": "01:14",
+  "segment_end": "02:53",
+  "steps_list": [
+    {
+      "step_caption": "Remove the plastic bag to use it as a trash bag.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Open the sterile field carefully by grabbing the edges.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Remove and unfold the sterile drape.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Take out the sterile gloves.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:53"
+    }
+  ],
+  "video_length": 643
+}

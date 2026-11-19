@@ -1,0 +1,25 @@
+{
+  "sample_id": 3365,
+  "video_id": "XZNtrYEN_uw",
+  "question": "how to place a patient on their side?",
+  "segment_start": "00:04",
+  "segment_end": "00:33",
+  "steps_list": [
+    {
+      "step_caption": "Identify the necessary equipment, such as three pillows, needed for the procedure.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:14"
+    },
+    {
+      "step_caption": "Pick up the pillows and carry them away from your uniform for infection control.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Place the gathered materials on the table and greet the patient.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:33"
+    }
+  ],
+  "video_length": 241
+}

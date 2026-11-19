@@ -1,0 +1,45 @@
+{
+  "sample_id": 68012,
+  "video_id": "U8Jc1WFn84U",
+  "question": "how to perform chest compressions in an unconscious person?",
+  "segment_start": "04:40",
+  "segment_end": "05:54",
+  "steps_list": [
+    {
+      "step_caption": "Wear gloves and check patient.",
+      "step_caption_start": "04:40",
+      "step_caption_end": "04:49"
+    },
+    {
+      "step_caption": "Open airway and deliver two rescue breaths.",
+      "step_caption_start": "04:49",
+      "step_caption_end": "05:01"
+    },
+    {
+      "step_caption": "Check for a carotid pulse.",
+      "step_caption_start": "05:01",
+      "step_caption_end": "05:07"
+    },
+    {
+      "step_caption": "Start chest compressions.",
+      "step_caption_start": "05:07",
+      "step_caption_end": "05:16"
+    },
+    {
+      "step_caption": "Provide two breaths after 30 compressions.",
+      "step_caption_start": "05:16",
+      "step_caption_end": "05:26"
+    },
+    {
+      "step_caption": "Check for a carotid pulse after two minutes.",
+      "step_caption_start": "05:26",
+      "step_caption_end": "05:40"
+    },
+    {
+      "step_caption": "Perform two-person CPR.",
+      "step_caption_start": "05:40",
+      "step_caption_end": "05:54"
+    }
+  ],
+  "video_length": 414
+}

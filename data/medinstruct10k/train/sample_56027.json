@@ -1,0 +1,35 @@
+{
+  "sample_id": 56027,
+  "video_id": "oHttmR3YEpI",
+  "question": "how to perform a coffee enema procedure?",
+  "segment_start": "02:43",
+  "segment_end": "03:47",
+  "steps_list": [
+    {
+      "step_caption": "Explain the procedure to the patient.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "02:49"
+    },
+    {
+      "step_caption": "Have the patient undress.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Prepare the enema tube.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Insert the enema tube.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Administer the enema fluid.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:47"
+    }
+  ],
+  "video_length": 347
+}

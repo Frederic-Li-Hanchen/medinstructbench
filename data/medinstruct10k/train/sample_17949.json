@@ -1,0 +1,25 @@
+{
+  "sample_id": 17949,
+  "video_id": "TyraK2yphlw",
+  "question": "how to hold the needle with a ratchet?",
+  "segment_start": "04:04",
+  "segment_end": "04:51",
+  "steps_list": [
+    {
+      "step_caption": "Hold the needle with the tip of the needle holder.",
+      "step_caption_start": "04:04",
+      "step_caption_end": "04:14"
+    },
+    {
+      "step_caption": "Squeeze the ratchet to lock the needle in place.",
+      "step_caption_start": "04:14",
+      "step_caption_end": "04:34"
+    },
+    {
+      "step_caption": "Position the needle at a 90-degree angle to the needle holder.",
+      "step_caption_start": "04:34",
+      "step_caption_end": "04:51"
+    }
+  ],
+  "video_length": 530
+}

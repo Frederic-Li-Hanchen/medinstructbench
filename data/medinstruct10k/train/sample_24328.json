@@ -1,0 +1,40 @@
+{
+  "sample_id": 24328,
+  "video_id": "d-kwJADWkFM",
+  "question": "how to prepare and drape a male patient for urinary catheterization",
+  "segment_start": "00:03",
+  "segment_end": "01:54",
+  "steps_list": [
+    {
+      "step_caption": "Raise the bed to an appropriate working height.",
+      "step_caption_start": "00:03",
+      "step_caption_end": "00:17"
+    },
+    {
+      "step_caption": "Explain the perineal hygiene process and fold down the top linens to expose the patient's legs.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Place a blanket or sheet over the patient's upper body for privacy.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Position the patient's legs by spreading them apart.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Wrap and tuck the blanket around the patient's legs to provide warmth and maintain privacy.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Wash your hands before beginning the sterile catheterization procedure.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:54"
+    }
+  ],
+  "video_length": 868
+}

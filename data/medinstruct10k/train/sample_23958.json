@@ -1,0 +1,35 @@
+{
+  "sample_id": 23958,
+  "video_id": "49L5RI5Owbc",
+  "question": "how to use an epi pen?",
+  "segment_start": "01:48",
+  "segment_end": "02:54",
+  "steps_list": [
+    {
+      "step_caption": "Hold the pen in a fist",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Identify the injection site",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Put the epipen in position",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Take the safety catch off",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Swing the pen into the thigh",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:54"
+    }
+  ],
+  "video_length": 375
+}

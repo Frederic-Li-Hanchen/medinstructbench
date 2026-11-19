@@ -1,0 +1,35 @@
+{
+  "sample_id": 7601,
+  "video_id": "woCegmBnBk0",
+  "question": "how to treat a cat bite?",
+  "segment_start": "00:13",
+  "segment_end": "01:11",
+  "steps_list": [
+    {
+      "step_caption": "Wash the wound immediately with soap and warm water.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Rinse all the soap from the wound and follow with a good antiseptic.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Apply firm pressure to the puncture marks and keep the wound elevated.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Cover the bite with an antibiotic ointment and wrap it in clean gauze.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "See a doctor if things get worse.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:11"
+    }
+  ],
+  "video_length": 88
+}

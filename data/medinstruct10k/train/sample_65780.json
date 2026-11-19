@@ -1,0 +1,25 @@
+{
+  "sample_id": 65780,
+  "video_id": "IfrP8_5AsII",
+  "question": "how to use a neti pot for nasal irrigation?",
+  "segment_start": "05:43",
+  "segment_end": "06:29",
+  "steps_list": [
+    {
+      "step_caption": "Empty any residual water from the neti pot.",
+      "step_caption_start": "05:43",
+      "step_caption_end": "05:54"
+    },
+    {
+      "step_caption": "Test the airflow in each nostril to identify the less obstructed side.",
+      "step_caption_start": "05:54",
+      "step_caption_end": "06:17"
+    },
+    {
+      "step_caption": "Pour the prepared saline solution into the neti pot.",
+      "step_caption_start": "06:17",
+      "step_caption_end": "06:29"
+    }
+  ],
+  "video_length": 575
+}

@@ -1,0 +1,37 @@
+{
+  "sample_id": 2598,
+  "question": "How to do exercise with the grip strengthener to restore maximum function after carpal tunnel surgery?",
+  "video_id": "-AH8Pjgdwko",
+  "segment_start": "14:36",
+  "segment_end": "16:14",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Pick up the handle of the resistance band to use in place of a dumbbell.",
+      "step_caption_start": "14:36",
+      "step_caption_end": "14:48"
+    },
+    {
+      "step_caption": "Loop the stretchy band under your feet, starting with only one band.",
+      "step_caption_start": "14:48",
+      "step_caption_end": "15:00"
+    },
+    {
+      "step_caption": "Rest your forearms on your thighs and let the wrist drop down holding the handle palm up to stretch the carpal tunnel.",
+      "step_caption_start": "15:00",
+      "step_caption_end": "15:20"
+    },
+    {
+      "step_caption": "Curl the wrist up into full flexion against the band and lower it, repeating 10 to 15 times.",
+      "step_caption_start": "15:20",
+      "step_caption_end": "15:54"
+    },
+    {
+      "step_caption": "Turn the palm down and perform wrist extension against the band.",
+      "step_caption_start": "15:54",
+      "step_caption_end": "16:14"
+    }
+  ],
+  "video_length": 1015
+}

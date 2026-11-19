@@ -1,0 +1,35 @@
+{
+  "sample_id": 71789,
+  "video_id": "lJTzNnP76KY",
+  "question": "how to use rst 5,000 water flosser?",
+  "segment_start": "00:01",
+  "segment_end": "01:47",
+  "steps_list": [
+    {
+      "step_caption": "Attach the nozzle to the main unit and tighten it.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Open the cap of the water tank and fill the water.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Select the mode of operation by pressing the mode button.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Place the nozzle with its tip pointing to the teeth and switch on the unit.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Empty the water tank.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:47"
+    }
+  ],
+  "video_length": 141
+}

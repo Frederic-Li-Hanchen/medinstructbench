@@ -1,0 +1,25 @@
+{
+  "sample_id": 7809,
+  "video_id": "nl0m5tVvbB0",
+  "question": "how to remove disposable gloves properly",
+  "segment_start": "02:06",
+  "segment_end": "02:24",
+  "steps_list": [
+    {
+      "step_caption": "Pinch the back of one glove and pull it off inside out.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Pull your finger underneath the other glove to take it off.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Dispose of the gloves in a biohazard bag.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:24"
+    }
+  ],
+  "video_length": 142
+}

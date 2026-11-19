@@ -1,0 +1,30 @@
+{
+  "sample_id": 56694,
+  "video_id": "qVf0P6p0G4s",
+  "question": "how to use a Littmann stethoscope?",
+  "segment_start": "00:21",
+  "segment_end": "01:14",
+  "steps_list": [
+    {
+      "step_caption": "Choose the correct ear tips",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Adjust the tension of the headset",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Use a double-sided chest piece",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Use a tunable diaphragm",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:14"
+    }
+  ],
+  "video_length": 125
+}

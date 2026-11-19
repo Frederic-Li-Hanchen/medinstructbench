@@ -1,0 +1,27 @@
+{
+  "sample_id": 2045,
+  "question": "How can I do tibialis anterior exercise for strengthening the knees?",
+  "video_id": "MNbwlsqgKLc",
+  "segment_start": "13:00",
+  "segment_end": "14:22",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lift your toes off the ground and walk on your heels in a circle.",
+      "step_caption_start": "13:00",
+      "step_caption_end": "13:27"
+    },
+    {
+      "step_caption": "Heel-walk in a circle in the opposite direction.",
+      "step_caption_start": "13:27",
+      "step_caption_end": "13:42"
+    },
+    {
+      "step_caption": "Stand in place and rock back and forth from heels to toes, pausing briefly at each end of the motion.",
+      "step_caption_start": "13:42",
+      "step_caption_end": "14:22"
+    }
+  ],
+  "video_length": 1601
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 661,
+  "video_id": "Km7XuZXhH6A",
+  "question": "how to mobilize the jaw for opening the mouth?",
+  "segment_start": "07:00",
+  "segment_end": "07:59",
+  "steps_list": [
+    {
+      "step_caption": "Apply an anterior and inferior force to the jaw.",
+      "step_caption_start": "07:00",
+      "step_caption_end": "07:43"
+    },
+    {
+      "step_caption": "Have the patient sit up and reassess the jaw opening.",
+      "step_caption_start": "07:43",
+      "step_caption_end": "07:59"
+    }
+  ],
+  "video_length": 482
+}

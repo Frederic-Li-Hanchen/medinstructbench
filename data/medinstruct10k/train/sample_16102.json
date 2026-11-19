@@ -1,0 +1,20 @@
+{
+  "sample_id": 16102,
+  "video_id": "D5uywZB79HY",
+  "question": "how to measure the range of motion for forearm pronation using a goniometer?",
+  "segment_start": "07:31",
+  "segment_end": "07:41",
+  "steps_list": [
+    {
+      "step_caption": "Rotate the forearm medially around the ulna and start the measurement at 0 degrees.",
+      "step_caption_start": "07:31",
+      "step_caption_end": "07:37"
+    },
+    {
+      "step_caption": "Read the goniometer measurement, which typically ranges from 80 to 90 degrees.",
+      "step_caption_start": "07:37",
+      "step_caption_end": "07:41"
+    }
+  ],
+  "video_length": 463
+}

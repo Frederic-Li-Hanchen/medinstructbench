@@ -1,0 +1,25 @@
+{
+  "sample_id": 51750,
+  "video_id": "hLbbwq9bchw",
+  "question": "how to place a person in the recovery position",
+  "segment_start": "09:58",
+  "segment_end": "10:19",
+  "steps_list": [
+    {
+      "step_caption": "Place the person's arm across their chest",
+      "step_caption_start": "09:58",
+      "step_caption_end": "10:06"
+    },
+    {
+      "step_caption": "Cross the person's legs",
+      "step_caption_start": "10:06",
+      "step_caption_end": "10:13"
+    },
+    {
+      "step_caption": "Pull the person towards you",
+      "step_caption_start": "10:13",
+      "step_caption_end": "10:19"
+    }
+  ],
+  "video_length": 768
+}

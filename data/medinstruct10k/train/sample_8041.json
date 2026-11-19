@@ -1,0 +1,35 @@
+{
+  "sample_id": 8041,
+  "video_id": "bdtbfZ1KSzI",
+  "question": "how to use a roll about knee walker?",
+  "segment_start": "00:02",
+  "segment_end": "01:02",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the knee walker to your height",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:21"
+    },
+    {
+      "step_caption": "Use the knobs to adjust the handle bars and seat",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Do not sit on your injured foot",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Use the brake and swivel handle bars",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Move about using your uninjured foot",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:02"
+    }
+  ],
+  "video_length": 67
+}

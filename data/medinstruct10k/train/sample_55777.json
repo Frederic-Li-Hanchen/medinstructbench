@@ -1,0 +1,30 @@
+{
+  "sample_id": 55777,
+  "video_id": "XfdPdlJ0tIg",
+  "question": "how to use the SWAGGER mnemonic to identify major lung sounds?",
+  "segment_start": "01:06",
+  "segment_end": "01:25",
+  "steps_list": [
+    {
+      "step_caption": "Memorize that R stands for Rales, Crackles, and Crepitations.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Pause and review the full SWAGGER mnemonic.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Recognize that SWAGGER represents major lung sounds.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Learn related terms such as Hamman's Sign, which correlates with the heartbeat.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:25"
+    }
+  ],
+  "video_length": 123
+}

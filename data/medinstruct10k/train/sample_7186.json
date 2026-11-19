@@ -1,0 +1,25 @@
+{
+  "sample_id": 7186,
+  "video_id": "fz2WCNbBDBM",
+  "question": "how to use a nebulizer?",
+  "segment_start": "02:04",
+  "segment_end": "02:17",
+  "steps_list": [
+    {
+      "step_caption": "Breathe through the mouthpiece.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Tap the nebulizer cup to ensure all medicine is nebulized.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Watch and listen for sputtering to indicate the end of the treatment.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:17"
+    }
+  ],
+  "video_length": 214
+}

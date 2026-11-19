@@ -1,0 +1,30 @@
+{
+  "sample_id": 7758,
+  "video_id": "noDxydboLrA",
+  "question": "how to apply a bandage to a wound on the back?",
+  "segment_start": "08:22",
+  "segment_end": "08:55",
+  "steps_list": [
+    {
+      "step_caption": "Examine the wound on the back.",
+      "step_caption_start": "08:22",
+      "step_caption_end": "08:29"
+    },
+    {
+      "step_caption": "Peel off the wrapper of the bandage.",
+      "step_caption_start": "08:29",
+      "step_caption_end": "08:37"
+    },
+    {
+      "step_caption": "Apply the bandage over the wound.",
+      "step_caption_start": "08:37",
+      "step_caption_end": "08:44"
+    },
+    {
+      "step_caption": "Press the bandage to ensure it is securely attached to the skin.",
+      "step_caption_start": "08:44",
+      "step_caption_end": "08:55"
+    }
+  ],
+  "video_length": 537
+}

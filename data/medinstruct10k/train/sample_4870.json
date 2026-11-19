@@ -1,0 +1,30 @@
+{
+  "sample_id": 4870,
+  "video_id": "6zwqHFhySPs",
+  "question": "how to use a neti pot to treat nasal congestion?",
+  "segment_start": "03:11",
+  "segment_end": "05:18",
+  "steps_list": [
+    {
+      "step_caption": "Tilt your head sideways over the sink to a 90-degree angle.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Place the spout of the neti pot into your top nostril.",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:32"
+    },
+    {
+      "step_caption": "Breathe through your mouth and pour the solution into the upper nostril.",
+      "step_caption_start": "04:32",
+      "step_caption_end": "05:04"
+    },
+    {
+      "step_caption": "Gently blow your nose with a tissue to clear the nasal passages.",
+      "step_caption_start": "05:04",
+      "step_caption_end": "05:18"
+    }
+  ],
+  "video_length": 411
+}

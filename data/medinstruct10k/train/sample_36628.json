@@ -1,0 +1,25 @@
+{
+  "sample_id": 36628,
+  "video_id": "RgGgtJRh7EQ",
+  "question": "how to administer a colon enema to a child?",
+  "segment_start": "07:28",
+  "segment_end": "08:06",
+  "steps_list": [
+    {
+      "step_caption": "Place your child on the toilet with the catheter in place.",
+      "step_caption_start": "07:28",
+      "step_caption_end": "07:48"
+    },
+    {
+      "step_caption": "Connect a syringe to the balloon port on the catheter, pull back the plunger to deflate the balloon, and remove the catheter.",
+      "step_caption_start": "07:48",
+      "step_caption_end": "08:00"
+    },
+    {
+      "step_caption": "Have your child sit on the toilet for 45 minutes.",
+      "step_caption_start": "08:00",
+      "step_caption_end": "08:06"
+    }
+  ],
+  "video_length": 678
+}

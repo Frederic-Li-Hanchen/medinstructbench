@@ -1,0 +1,25 @@
+{
+  "sample_id": 49244,
+  "video_id": "SqwTm5ONYjM",
+  "question": "how to put honey into a turnip?",
+  "segment_start": "03:15",
+  "segment_end": "04:11",
+  "steps_list": [
+    {
+      "step_caption": "Hollow out a black turnip.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Pour honey into the hollowed turnip.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:54"
+    },
+    {
+      "step_caption": "Cover the turnip.",
+      "step_caption_start": "03:54",
+      "step_caption_end": "04:11"
+    }
+  ],
+  "video_length": 255
+}

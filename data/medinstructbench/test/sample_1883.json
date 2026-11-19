@@ -1,0 +1,57 @@
+{
+  "sample_id": 1883,
+  "question": "How can I get out of bed if having back pain and sciatica?",
+  "video_id": "PphtXzLO_4o",
+  "segment_start": "01:11",
+  "segment_end": "02:00",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie flat on your back.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Slowly bend your knees toward your chest, keeping your feet flat on the bed.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Roll your whole body onto your side toward the edge of the bed, with your bent knees over the edge.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Slowly lower both legs off the bed, letting gravity take them.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Push up with the bottom elbow and the other arm until you are sitting fully upright.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Lie on your back with your knees bent and feet flat on the bed.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Roll your whole body onto your side.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Lower both legs off the edge of the bed.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Push up with your arms to a seated upright position.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:00"
+    }
+  ],
+  "video_length": 160
+}

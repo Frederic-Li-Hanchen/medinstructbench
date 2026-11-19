@@ -1,0 +1,35 @@
+{
+  "sample_id": 61902,
+  "video_id": "qYkjR1pI4h0",
+  "question": "how to use an antacid eye wash?",
+  "segment_start": "00:17",
+  "segment_end": "01:11",
+  "steps_list": [
+    {
+      "step_caption": "Select an appropriate antacid.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Put on gloves and get a water bottle with a squirt top.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Mix antacid with water and shake.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Approach the victim, explain the process, and direct them to their knees.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Open the victim's eyes and pour the antacid wash.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:11"
+    }
+  ],
+  "video_length": 70
+}

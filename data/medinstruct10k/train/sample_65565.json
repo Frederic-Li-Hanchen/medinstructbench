@@ -1,0 +1,30 @@
+{
+  "sample_id": 65565,
+  "video_id": "sXOfdMzJiaw",
+  "question": "how to perform rescue breathing in an unconscious person?",
+  "segment_start": "01:56",
+  "segment_end": "02:41",
+  "steps_list": [
+    {
+      "step_caption": "Check the victim for a pulse.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Administer the first rescue breath.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Provide one breath every five seconds.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Recheck the pulse after two minutes of rescue breathing.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:41"
+    }
+  ],
+  "video_length": 173
+}

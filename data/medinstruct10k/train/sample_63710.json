@@ -1,0 +1,25 @@
+{
+  "sample_id": 63710,
+  "video_id": "fz2WCNbBDBM",
+  "question": "how to use an acorn nebulizer?",
+  "segment_start": "00:12",
+  "segment_end": "00:48",
+  "steps_list": [
+    {
+      "step_caption": "Plug the compressor machine into an electrical outlet.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Twist the top of the nebulizer cup counterclockwise to open it.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Pour the recommended amount of medicine and saline into the nebulizer cup.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:48"
+    }
+  ],
+  "video_length": 214
+}

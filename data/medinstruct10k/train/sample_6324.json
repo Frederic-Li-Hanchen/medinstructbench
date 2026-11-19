@@ -1,0 +1,25 @@
+{
+  "sample_id": 6324,
+  "video_id": "M76BzyrDhTw",
+  "question": "how to clean your ear with hydrogen peroxide?",
+  "segment_start": "04:48",
+  "segment_end": "06:04",
+  "steps_list": [
+    {
+      "step_caption": "Wait for the hydrogen peroxide to stop fizzing in your ear.",
+      "step_caption_start": "04:48",
+      "step_caption_end": "05:22"
+    },
+    {
+      "step_caption": "Jiggle your head to swirl the hydrogen peroxide around.",
+      "step_caption_start": "05:22",
+      "step_caption_end": "05:42"
+    },
+    {
+      "step_caption": "Wait for the popping sound to slow down.",
+      "step_caption_start": "05:42",
+      "step_caption_end": "06:04"
+    }
+  ],
+  "video_length": 573
+}

@@ -1,0 +1,37 @@
+{
+  "sample_id": 268,
+  "question": "How can I do Tragus massage for eustachian tubes draining?",
+  "video_id": "1-SZ1r1dnho",
+  "segment_start": "01:59",
+  "segment_end": "03:13",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Pinch the tragus and gently pulse-pull it outward.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Massage just in front of the ear with circular motions.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Press and hold firmly on any tender spot in front of the ear.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Keep holding the pressure while breathing deeply and relaxing your face for 40 seconds to a minute.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Return to circular motions in front of the ear once the tenderness eases.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:13"
+    }
+  ],
+  "video_length": 614
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 1252,
+  "question": "How one can do isometric exercises that help in strengthening the rotator cuff?",
+  "video_id": "vO76FlkROnk",
+  "segment_start": "07:23",
+  "segment_end": "07:46",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Push the hand forward against the wall in forward elevation to perform an isometric shoulder contraction.",
+      "step_caption_start": "07:23",
+      "step_caption_end": "07:31"
+    },
+    {
+      "step_caption": "Press the arm out to the side against the wall to perform an isometric abduction contraction.",
+      "step_caption_start": "07:31",
+      "step_caption_end": "07:40"
+    },
+    {
+      "step_caption": "Press the back of the hand outward against the wall to perform an isometric external rotation contraction.",
+      "step_caption_start": "07:40",
+      "step_caption_end": "07:46"
+    }
+  ],
+  "video_length": 484
+}

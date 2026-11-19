@@ -1,0 +1,30 @@
+{
+  "sample_id": 11312,
+  "video_id": "FHqktE6MaUw",
+  "question": "how to stabilize the tibialis anterior with tape?",
+  "segment_start": "00:14",
+  "segment_end": "01:54",
+  "steps_list": [
+    {
+      "step_caption": "Apply tape to the plantar fascia and Achilles tendon, then position the patient supine to begin the anterior procedure.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Prepare the kinesiology tape and apply the anchor to the proximal head of the tibia.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Dorsiflex the foot, apply a slight stretch to the tape, and wrap it securely underneath the arch of the foot.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Apply friction by rubbing the applied tape to activate the adhesive.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:54"
+    }
+  ],
+  "video_length": 116
+}

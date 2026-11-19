@@ -1,0 +1,35 @@
+{
+  "sample_id": 19826,
+  "video_id": "DcB_7OHralQ",
+  "question": "how to clean a dental retainer or mouthguard using effervescent soak?",
+  "segment_start": "00:25",
+  "segment_end": "02:01",
+  "steps_list": [
+    {
+      "step_caption": "Open the packet of effervescent soak.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Pour the effervescent powder into a glass of warm water.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Mix the solution with a spoon.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Submerge the dental retainer in the solution and let it soak.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Remove the retainer and rinse it in cold water.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "02:01"
+    }
+  ],
+  "video_length": 130
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 15985,
+  "video_id": "mnT9wynahEs",
+  "question": "how to measure hip flexion?",
+  "segment_start": "00:09",
+  "segment_end": "01:44",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient supine and perform active hip flexion",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Palpate the greater trochanter",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Align the goniometer and read the measurement",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 103
+}

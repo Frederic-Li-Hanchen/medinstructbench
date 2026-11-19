@@ -1,0 +1,35 @@
+{
+  "sample_id": 15971,
+  "video_id": "bfk56ZSRGY4",
+  "question": "how to measure internal and external rotation of the shoulder with a goniometer",
+  "segment_start": "00:00",
+  "segment_end": "01:22",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient's elbow at 90 degrees of flexion and demonstrate the rotation motions.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Place the goniometer under the olecranon process of the elbow.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Have the patient internally rotate their arm to measure the angle.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Have the patient externally rotate their arm to measure the angle.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Set up an alternative measurement position by holding the patient's arm in 90 degrees of abduction.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:22"
+    }
+  ],
+  "video_length": 123
+}

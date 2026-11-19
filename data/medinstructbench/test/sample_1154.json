@@ -1,0 +1,22 @@
+{
+  "sample_id": 1154,
+  "question": "How should you do floor serratus exercise with a side-form roll?",
+  "video_id": "rG0tAy3WUmM",
+  "segment_start": "03:50",
+  "segment_end": "05:08",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Kneel on the mat and place both hands on top of the foam roller in front of you.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "03:55"
+    },
+    {
+      "step_caption": "Roll the foam roller forward slowly, reaching the arms overhead and sinking the chest toward the floor, then roll back and repeat while pressing into the roller.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "05:08"
+    }
+  ],
+  "video_length": 497
+}

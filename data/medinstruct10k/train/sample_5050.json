@@ -1,0 +1,25 @@
+{
+  "sample_id": 5050,
+  "video_id": "QUHmNuLowrA",
+  "question": "how to handle a bandage without contaminating the sterile pad?",
+  "segment_start": "02:17",
+  "segment_end": "02:49",
+  "steps_list": [
+    {
+      "step_caption": "Locate the slit on the paper backing of the bandage.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Peel the paper off the back of the bandage.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Avoid touching the sterile pad with fingers to prevent contamination before applying it to the wound.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:49"
+    }
+  ],
+  "video_length": 368
+}

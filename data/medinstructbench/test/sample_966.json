@@ -1,0 +1,22 @@
+{
+  "sample_id": 966,
+  "question": "How to stretch down your jaw?",
+  "video_id": "2J8Ue5i5wDI",
+  "segment_start": "01:42",
+  "segment_end": "01:51",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Place your thumbs under your jaw on both sides.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Look upward with your mouth open while pushing up on your jaw to stretch it.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:51"
+    }
+  ],
+  "video_length": 119
+}

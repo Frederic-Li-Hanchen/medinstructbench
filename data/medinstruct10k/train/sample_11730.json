@@ -1,0 +1,35 @@
+{
+  "sample_id": 11730,
+  "video_id": "TkXRwwFqkv0",
+  "question": "how to clean your hearing aid?",
+  "segment_start": "00:44",
+  "segment_end": "02:13",
+  "steps_list": [
+    {
+      "step_caption": "Brush over the front of the hearing aid where the microphone is.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Brush the wax guard side of the hearing aid and use a pick to remove wax.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Wipe the hearing aid with a dry tissue to remove residual wax.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Remove the earmold of a behind-the-ear hearing aid to wash it in warm soapy water.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Use a pick to remove wax or debris from the hole of the earmold.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:13"
+    }
+  ],
+  "video_length": 204
+}

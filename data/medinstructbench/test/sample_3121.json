@@ -1,0 +1,67 @@
+{
+  "sample_id": 3121,
+  "question": "How can I use a peak flow meter?",
+  "video_id": "RRLY6anXXQo",
+  "segment_start": "00:22",
+  "segment_end": "00:58",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand up straight.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Hold the meter so the indicator is at the bottom when it is placed in your mouth.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Take a deep breath to fill your lungs completely.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Place the mouthpiece in your mouth.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Lightly bite down on the mouthpiece with your teeth.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Close your lips around the mouthpiece.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Blow out as hard and fast as you can in a single blow.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Record the number shown on the meter.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Repeat the measurement steps three times.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Note the highest of the three readings as your peak flow.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Write down the result and report it to your study coordinator.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:58"
+    }
+  ],
+  "video_length": 70
+}

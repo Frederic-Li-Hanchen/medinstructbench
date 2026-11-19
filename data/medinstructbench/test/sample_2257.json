@@ -1,0 +1,22 @@
+{
+  "sample_id": 2257,
+  "question": "How to do resting position exercise to heal TMJ pain?",
+  "video_id": "QwhD5UTUW60",
+  "segment_start": "01:48",
+  "segment_end": "02:08",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Take a couple of deep breaths while maintaining good posture with the shoulders back and the head up.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Open the mouth six times while keeping the tongue in the resting position.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:08"
+    }
+  ],
+  "video_length": 364
+}

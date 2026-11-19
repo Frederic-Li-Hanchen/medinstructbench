@@ -1,0 +1,37 @@
+{
+  "sample_id": 2396,
+  "question": "How to stretch the butt muscles to treat bowed legs?",
+  "video_id": "JnO9-wL2xRo",
+  "segment_start": "04:24",
+  "segment_end": "05:28",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back with your knees bent to prepare for the figure-four glute stretch.",
+      "step_caption_start": "04:24",
+      "step_caption_end": "04:39"
+    },
+    {
+      "step_caption": "Cross the leg to be stretched over the opposite knee in a figure-four position.",
+      "step_caption_start": "04:39",
+      "step_caption_end": "04:51"
+    },
+    {
+      "step_caption": "Grab behind the opposite thigh and pull it toward you, holding the stretch for 30 seconds, three times.",
+      "step_caption_start": "04:51",
+      "step_caption_end": "05:12"
+    },
+    {
+      "step_caption": "Cross the other leg over the opposite knee, just above the knee.",
+      "step_caption_start": "05:12",
+      "step_caption_end": "05:17"
+    },
+    {
+      "step_caption": "Grab underneath the thigh and pull it toward you until you feel a comfortable stretch, holding 30 seconds, three times.",
+      "step_caption_start": "05:17",
+      "step_caption_end": "05:28"
+    }
+  ],
+  "video_length": 515
+}

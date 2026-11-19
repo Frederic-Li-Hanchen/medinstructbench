@@ -1,0 +1,30 @@
+{
+  "sample_id": 68490,
+  "video_id": "zVmoBO1Wb-Y",
+  "question": "how to remove wax from the ear?",
+  "segment_start": "05:07",
+  "segment_end": "07:24",
+  "steps_list": [
+    {
+      "step_caption": "Use an otoscope to examine the ear and remove the earwax.",
+      "step_caption_start": "05:07",
+      "step_caption_end": "05:44"
+    },
+    {
+      "step_caption": "Insert an endoscope into the ear to visualize the ear canal on a screen.",
+      "step_caption_start": "05:44",
+      "step_caption_end": "06:19"
+    },
+    {
+      "step_caption": "Navigate the endoscope to examine the inside of the ear.",
+      "step_caption_start": "06:19",
+      "step_caption_end": "06:49"
+    },
+    {
+      "step_caption": "Use a curette to safely extract the earwax.",
+      "step_caption_start": "06:49",
+      "step_caption_end": "07:24"
+    }
+  ],
+  "video_length": 601
+}

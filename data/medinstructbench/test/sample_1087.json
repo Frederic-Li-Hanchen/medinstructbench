@@ -1,0 +1,22 @@
+{
+  "sample_id": 1087,
+  "question": "How to treat muscle spasms or cramps with a self-massage and movement?",
+  "video_id": "U_Hph1UeACs",
+  "segment_start": "04:32",
+  "segment_end": "04:42",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Manually massage the cramping calf muscle.",
+      "step_caption_start": "04:32",
+      "step_caption_end": "04:38"
+    },
+    {
+      "step_caption": "Jiggle the cramping muscle to get it moving.",
+      "step_caption_start": "04:38",
+      "step_caption_end": "04:42"
+    }
+  ],
+  "video_length": 343
+}

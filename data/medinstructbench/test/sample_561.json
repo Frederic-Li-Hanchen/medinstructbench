@@ -1,0 +1,27 @@
+{
+  "sample_id": 561,
+  "question": "How to perform side bends to relieve pain from a pinched nerve?",
+  "video_id": "drP_sp-nPog",
+  "segment_start": "10:14",
+  "segment_end": "11:13",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit upright with really good posture to prepare for side bending.",
+      "step_caption_start": "10:14",
+      "step_caption_end": "10:33"
+    },
+    {
+      "step_caption": "Tuck your chin.",
+      "step_caption_start": "10:33",
+      "step_caption_end": "10:35"
+    },
+    {
+      "step_caption": "Bend your head sideways toward the side of pain without pulling.",
+      "step_caption_start": "10:35",
+      "step_caption_end": "11:13"
+    }
+  ],
+  "video_length": 849
+}

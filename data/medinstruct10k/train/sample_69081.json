@@ -1,0 +1,35 @@
+{
+  "sample_id": 69081,
+  "video_id": "UZEqQlOYXSo",
+  "question": "how to attach the hose to the bottle?",
+  "segment_start": "03:27",
+  "segment_end": "03:49",
+  "steps_list": [
+    {
+      "step_caption": "Pour water into the bottle using a funnel.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:32"
+    },
+    {
+      "step_caption": "Screw the hose onto the bottle.",
+      "step_caption_start": "03:32",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Let some water out so there is no air in the tube and pinch it.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Lubricate the tip with something natural like olive oil or coconut oil.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:43"
+    },
+    {
+      "step_caption": "Hang the bottle upside down on something that's about shoulder height like a towel rack or cupboard handle.",
+      "step_caption_start": "03:43",
+      "step_caption_end": "03:49"
+    }
+  ],
+  "video_length": 433
+}

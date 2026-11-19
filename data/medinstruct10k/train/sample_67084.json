@@ -1,0 +1,30 @@
+{
+  "sample_id": 67084,
+  "video_id": "fcMo9a1Cl0Y",
+  "question": "how to use an ultrasonic cleaner to clean surgical instruments",
+  "segment_start": "01:38",
+  "segment_end": "03:27",
+  "steps_list": [
+    {
+      "step_caption": "Place your instruments in the appropriate basket and place them in the machine.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Activate the machine.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Submerge a sonocheck ampule to demonstrate the process.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Submerge a wash check monitor in its harness.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:27"
+    }
+  ],
+  "video_length": 320
+}

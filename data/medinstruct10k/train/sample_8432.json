@@ -1,0 +1,20 @@
+{
+  "sample_id": 8432,
+  "video_id": "5OuvWaaOlsM",
+  "question": "how to apply contact lenses to the eye?",
+  "segment_start": "00:57",
+  "segment_end": "03:16",
+  "steps_list": [
+    {
+      "step_caption": "Place the soft contact lens on the index finger, pull down the lower eyelid, and apply the lens into the eye.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Fill the hard contact lens with solution, pull down the lower eyelid, look straight ahead, and apply the lens directly onto the cornea.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "03:16"
+    }
+  ],
+  "video_length": 418
+}

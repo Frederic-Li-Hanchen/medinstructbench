@@ -1,0 +1,32 @@
+{
+  "sample_id": 1335,
+  "question": "How can I do traction exercise to get rid of meniscus pain quickly using a bath towel?",
+  "video_id": "2DJIILaaioI",
+  "segment_start": "00:51",
+  "segment_end": "01:30",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Take a bath towel and roll it up.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Place the rolled towel underneath the knee you want to traction.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Grab the leg just below the knee.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Pull the shin down to squeeze the knee into the towel, hold about 15 seconds, then release and repeat.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:30"
+    }
+  ],
+  "video_length": 222
+}

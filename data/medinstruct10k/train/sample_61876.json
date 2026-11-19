@@ -1,0 +1,40 @@
+{
+  "sample_id": 61876,
+  "video_id": "ulFQId2Ip80",
+  "question": "how to clean your retainer with vinegar and hot water?",
+  "segment_start": "01:18",
+  "segment_end": "04:00",
+  "steps_list": [
+    {
+      "step_caption": "Pour a small amount of white vinegar into a container.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Scrub the retainer with a cotton swab dipped in the vinegar.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Prepare a denture cleaning solution with warm water and soak the retainer.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Remove the retainer after 20 minutes and rinse it under warm water.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Brush the retainer with a toothbrush dipped in the cleaning solution.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Give the retainer a final rinse under warm water.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "04:00"
+    }
+  ],
+  "video_length": 239
+}

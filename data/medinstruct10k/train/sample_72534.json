@@ -1,0 +1,30 @@
+{
+  "sample_id": 72534,
+  "video_id": "I5JYp5leswM",
+  "question": "how to use crutches on stairs",
+  "segment_start": "02:14",
+  "segment_end": "03:26",
+  "steps_list": [
+    {
+      "step_caption": "Hold the handrail with one hand and use a single crutch to walk up the stairs.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Use two crutches to walk up the stairs.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Hold the handrail with one hand and use a single crutch to walk down the stairs.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Use two crutches to walk down the stairs.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:26"
+    }
+  ],
+  "video_length": 208
+}

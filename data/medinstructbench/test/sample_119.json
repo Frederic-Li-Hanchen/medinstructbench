@@ -1,0 +1,27 @@
+{
+  "sample_id": 119,
+  "question": "How to use ear plugs to protect hearing?",
+  "video_id": "s5QAoL6IUMA",
+  "segment_start": "03:17",
+  "segment_end": "03:51",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Reach behind the head and pull the ear back to open the ear canal.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:27"
+    },
+    {
+      "step_caption": "Insert the foam earplug all the way into the ear canal so it fits snugly.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Alternatively, insert a rubber earplug into the ear canal to block out sound.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "03:51"
+    }
+  ],
+  "video_length": 325
+}

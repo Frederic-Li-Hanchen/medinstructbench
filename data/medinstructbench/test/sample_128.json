@@ -1,0 +1,47 @@
+{
+  "sample_id": 128,
+  "question": "How can I do wall circuit stretching exercises to get rid of pelvic pain?",
+  "video_id": "qNmNLR4cCIg",
+  "segment_start": "01:03",
+  "segment_end": "02:45",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back beside a wall or door and place your legs straight up against it, with your buttocks not quite touching the wall.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Perform the scissor stretch: lift one straight leg back off the wall while moving the same-side arm back with it, and hold about five seconds.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Repeat the scissor stretch on the other leg, alternating sides for 5 to 10 slow, controlled repetitions each.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Perform the V stretch: open both legs apart down the wall as far as possible, hold 5 to 10 seconds, bring them back up, and repeat 3 to 5 times.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Lift one leg off the wall and draw five slow, big circles with the foot.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Switch direction and draw five more circles with the same leg.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Switch to the other leg and repeat the leg circles.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "02:45"
+    }
+  ],
+  "video_length": 669
+}

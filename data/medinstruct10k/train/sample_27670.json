@@ -1,0 +1,30 @@
+{
+  "sample_id": 27670,
+  "video_id": "OwrqRXfSZoc",
+  "question": "how to use a bag valve mask to resuscitate an unconscious person",
+  "segment_start": "03:35",
+  "segment_end": "04:28",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the bag valve mask and position it over the unconscious person's nose and mouth.",
+      "step_caption_start": "03:35",
+      "step_caption_end": "03:48"
+    },
+    {
+      "step_caption": "Seal the mask using the CE method and administer two slow, full breaths.",
+      "step_caption_start": "03:48",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Coordinate with a second rescuer to alternate providing breaths and performing chest compressions.",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:13"
+    },
+    {
+      "step_caption": "Practice the initial emergency response by verifying scene safety, checking responsiveness, and calling for help.",
+      "step_caption_start": "04:13",
+      "step_caption_end": "04:28"
+    }
+  ],
+  "video_length": 371
+}

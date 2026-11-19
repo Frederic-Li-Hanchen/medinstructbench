@@ -1,0 +1,35 @@
+{
+  "sample_id": 67271,
+  "video_id": "qwnvjQCpU1k",
+  "question": "how to do rescue breathing?",
+  "segment_start": "09:37",
+  "segment_end": "11:34",
+  "steps_list": [
+    {
+      "step_caption": "Tilt the head back and lift the jaw.",
+      "step_caption_start": "09:37",
+      "step_caption_end": "10:58"
+    },
+    {
+      "step_caption": "Pinch the nostrils.",
+      "step_caption_start": "10:58",
+      "step_caption_end": "11:01"
+    },
+    {
+      "step_caption": "Seal the victim's mouth with your mouth and breathe into them.",
+      "step_caption_start": "11:01",
+      "step_caption_end": "11:08"
+    },
+    {
+      "step_caption": "Remove your mouth and listen for escaping air.",
+      "step_caption_start": "11:08",
+      "step_caption_end": "11:22"
+    },
+    {
+      "step_caption": "Readjust support on the jaw if necessary and continue rescue breathing.",
+      "step_caption_start": "11:22",
+      "step_caption_end": "11:34"
+    }
+  ],
+  "video_length": 1298
+}

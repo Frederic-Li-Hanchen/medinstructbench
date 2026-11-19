@@ -1,0 +1,27 @@
+{
+  "sample_id": 590,
+  "question": "How to stretching exercise if having a pain on one side of your head to relieve a headache instantly?",
+  "video_id": "UI5AQhYUrpc",
+  "segment_start": "04:08",
+  "segment_end": "04:25",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Turn your chin toward the side opposite the painful side, e.g., to the right for left-sided pain.",
+      "step_caption_start": "04:08",
+      "step_caption_end": "04:12"
+    },
+    {
+      "step_caption": "Place both hands on the back of your head with the chin still turned.",
+      "step_caption_start": "04:12",
+      "step_caption_end": "04:14"
+    },
+    {
+      "step_caption": "Tuck your chin toward your chest and gently pull your head forward, holding for 10 seconds and repeating three to five times.",
+      "step_caption_start": "04:14",
+      "step_caption_end": "04:25"
+    }
+  ],
+  "video_length": 618
+}

@@ -1,0 +1,32 @@
+{
+  "sample_id": 2849,
+  "question": "How can I do external rotator stretch to help improve mobility in my shoulder?",
+  "video_id": "1PdyCdtkcGk",
+  "segment_start": "05:09",
+  "segment_end": "05:57",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie down on your back.",
+      "step_caption_start": "05:09",
+      "step_caption_end": "05:23"
+    },
+    {
+      "step_caption": "Grab a golf club, broom or mop and hold it in your right hand.",
+      "step_caption_start": "05:23",
+      "step_caption_end": "05:30"
+    },
+    {
+      "step_caption": "Bend your right elbow to 90 degrees and keep it tucked into your side.",
+      "step_caption_start": "05:30",
+      "step_caption_end": "05:35"
+    },
+    {
+      "step_caption": "Use your left arm to push the club so your right hand rotates out to the side until a comfortable stretch is felt in the front of the shoulder.",
+      "step_caption_start": "05:35",
+      "step_caption_end": "05:57"
+    }
+  ],
+  "video_length": 824
+}

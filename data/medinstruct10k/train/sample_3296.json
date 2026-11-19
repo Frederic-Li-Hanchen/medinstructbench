@@ -1,0 +1,35 @@
+{
+  "sample_id": 3296,
+  "video_id": "qkdKlQjI1Ss",
+  "question": "how to use a magnet to hold a diaper on a crawling baby?",
+  "segment_start": "01:23",
+  "segment_end": "02:52",
+  "steps_list": [
+    {
+      "step_caption": "Open the magnetic pad.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Place the diaper in the pad and close the flap.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Place the pad on the baby's stomach and wrap the strap around them.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Fold the diaper up and fasten the tabs.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Undo the straps and open the pad to remove the diaper.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:52"
+    }
+  ],
+  "video_length": 386
+}

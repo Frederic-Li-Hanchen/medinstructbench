@@ -1,0 +1,35 @@
+{
+  "sample_id": 44024,
+  "video_id": "4zzrjioX5v4",
+  "question": "how to use a blood glucose meter to test blood sugar",
+  "segment_start": "01:22",
+  "segment_end": "02:08",
+  "steps_list": [
+    {
+      "step_caption": "Insert the test strip into the blood glucose machine.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Prick the side of the finger with the lancet to obtain a blood source.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Wipe away the first drop of blood.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Massage the finger to obtain a second drop of blood.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Apply the second drop of blood to the test strip in the blood glucose monitor.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:08"
+    }
+  ],
+  "video_length": 593
+}

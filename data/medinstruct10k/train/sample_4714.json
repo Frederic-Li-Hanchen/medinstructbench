@@ -1,0 +1,30 @@
+{
+  "sample_id": 4714,
+  "video_id": "TTg3gRs5QF0",
+  "question": "how to perform nasal irrigation using a neti pot?",
+  "segment_start": "00:34",
+  "segment_end": "02:00",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the saline solution by filling the neti pot with warm water and mixing in a saline packet.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Bend over and tilt your head sideways to prepare for the nasal rinse.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Place the spout in your upper nostril and gently pour the saline solution so it drains out the lower nostril.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Remove the neti pot from your nose and use a towel to wipe away any excess solution.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:00"
+    }
+  ],
+  "video_length": 164
+}

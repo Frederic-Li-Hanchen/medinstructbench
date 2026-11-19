@@ -1,0 +1,22 @@
+{
+  "sample_id": 1844,
+  "question": "How to rinse your mouth through hydrogen peroxide?",
+  "video_id": "xFM6p-FybxQ",
+  "segment_start": "02:42",
+  "segment_end": "02:49",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Pour 1/4 cup of 1% or 3% hydrogen peroxide into a cup.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Add 1/4 cup of water to the hydrogen peroxide in the cup.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "02:49"
+    }
+  ],
+  "video_length": 265
+}

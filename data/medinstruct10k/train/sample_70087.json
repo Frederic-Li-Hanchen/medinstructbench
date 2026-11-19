@@ -1,0 +1,25 @@
+{
+  "sample_id": 70087,
+  "video_id": "IUufhwgHPqw",
+  "question": "how to clean your hearing aid?",
+  "segment_start": "01:00",
+  "segment_end": "02:20",
+  "steps_list": [
+    {
+      "step_caption": "Clean the hearing aid and vent hole using a wire loop.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Take the hearing aid to a specialist to replace the wax guard if needed.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Use a sterile alcohol prep pad to wipe down the hearing aid.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:20"
+    }
+  ],
+  "video_length": 144
+}

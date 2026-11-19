@@ -1,0 +1,30 @@
+{
+  "sample_id": 70627,
+  "video_id": "gnyiwPXSxkI",
+  "question": "how to position a stroke patient in bed?",
+  "segment_start": "01:33",
+  "segment_end": "02:21",
+  "steps_list": [
+    {
+      "step_caption": "Roll the patient onto their strong side and ensure the head is supported and in good alignment.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Place a pillow under the weak arm to support it.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Place a pillow under the weak leg to support it.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "When positioning on the weak side, place the weak arm away from the body before turning the patient over.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:21"
+    }
+  ],
+  "video_length": 258
+}

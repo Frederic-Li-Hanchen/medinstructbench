@@ -1,0 +1,47 @@
+{
+  "sample_id": 1223,
+  "question": "How to stretch the hip to treat spondylolisthesis?",
+  "video_id": "jzcKlm0jo8w",
+  "segment_start": "10:33",
+  "segment_end": "12:49",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back on the mat with knees bent and head on a pillow.",
+      "step_caption_start": "10:33",
+      "step_caption_end": "11:09"
+    },
+    {
+      "step_caption": "Hold both knees to your chest with both arms.",
+      "step_caption_start": "11:09",
+      "step_caption_end": "11:25"
+    },
+    {
+      "step_caption": "Hold one knee to your chest with the other leg straight.",
+      "step_caption_start": "11:25",
+      "step_caption_end": "11:33"
+    },
+    {
+      "step_caption": "Hold the knee from underneath the thigh and keep the position for 15 to 30 seconds.",
+      "step_caption_start": "11:33",
+      "step_caption_end": "11:50"
+    },
+    {
+      "step_caption": "Bring both legs up and hold both knees to the chest.",
+      "step_caption_start": "11:50",
+      "step_caption_end": "11:56"
+    },
+    {
+      "step_caption": "Hug the knees over the shins and hold for 30 seconds.",
+      "step_caption_start": "11:56",
+      "step_caption_end": "12:13"
+    },
+    {
+      "step_caption": "Pull the knees higher to lift the hips off the ground.",
+      "step_caption_start": "12:13",
+      "step_caption_end": "12:49"
+    }
+  ],
+  "video_length": 977
+}

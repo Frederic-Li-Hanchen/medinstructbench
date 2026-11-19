@@ -1,0 +1,40 @@
+{
+  "sample_id": 17667,
+  "video_id": "1_LppHjkh3k",
+  "question": "how to replace a wax guard in a hearing aid?",
+  "segment_start": "00:39",
+  "segment_end": "01:31",
+  "steps_list": [
+    {
+      "step_caption": "Remove the eartip from the hearing aid.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Insert the removal hook into the used wax guard and pull it straight out.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Turn the holder around so the new wax guard is in position.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Insert the holder into the sound outlet to place the new wax guard, then pull the holder straight out.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Press the receiver gently against a flat surface to ensure the wax guard is secure.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Discard the holder with the used wax guard.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:31"
+    }
+  ],
+  "video_length": 96
+}

@@ -1,0 +1,32 @@
+{
+  "sample_id": 1936,
+  "question": "How to strengthen the rotator cuff with seated rows?",
+  "video_id": "6u8QpNmQy_g",
+  "segment_start": "07:59",
+  "segment_end": "08:45",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit on the mat with your knees slightly bent and take hold of a resistance band.",
+      "step_caption_start": "07:59",
+      "step_caption_end": "08:24"
+    },
+    {
+      "step_caption": "Wrap the band around your feet to anchor it.",
+      "step_caption_start": "08:24",
+      "step_caption_end": "08:26"
+    },
+    {
+      "step_caption": "Hold the band ends with thumbs up and elbows by your sides.",
+      "step_caption_start": "08:26",
+      "step_caption_end": "08:31"
+    },
+    {
+      "step_caption": "Pull the band back, squeezing your shoulder blades together, and repeat.",
+      "step_caption_start": "08:31",
+      "step_caption_end": "08:45"
+    }
+  ],
+  "video_length": 690
+}

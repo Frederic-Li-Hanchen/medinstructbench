@@ -1,0 +1,35 @@
+{
+  "sample_id": 58814,
+  "video_id": "l7GCh64pE8I",
+  "question": "how to perform a zoom teeth whitening procedure",
+  "segment_start": "00:44",
+  "segment_end": "05:09",
+  "steps_list": [
+    {
+      "step_caption": "Place a lip retractor and protective eyewear on the patient.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Apply a protective layer to isolate the gums.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Brush the whitening gel onto the outer surface of the teeth.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Apply the light source to the teeth to activate the whitening gel.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "04:13"
+    },
+    {
+      "step_caption": "Remove the protective gum barrier using a curette.",
+      "step_caption_start": "04:13",
+      "step_caption_end": "05:09"
+    }
+  ],
+  "video_length": 491
+}

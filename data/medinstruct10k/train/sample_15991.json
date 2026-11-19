@@ -1,0 +1,30 @@
+{
+  "sample_id": 15991,
+  "video_id": "EAhhrkvrmjk",
+  "question": "how to measure the internal rotation of a patient with femoral acetabular",
+  "segment_start": "02:26",
+  "segment_end": "03:04",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient sitting at the edge of the plinth with landmarks exposed.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Place a towel underneath the patient's leg to align the femur at 90 degrees.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Ensure the patient is facing straight forward without hip abduction or adduction.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Prepare the goniometer for measurement.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:04"
+    }
+  ],
+  "video_length": 478
+}

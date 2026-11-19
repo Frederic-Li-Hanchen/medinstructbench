@@ -1,0 +1,60 @@
+{
+  "sample_id": 71699,
+  "video_id": "jfSRoP5m5Wg",
+  "question": "how to access a vein using a catheter?",
+  "segment_start": "04:10",
+  "segment_end": "09:45",
+  "steps_list": [
+    {
+      "step_caption": "Put on sterile gloves",
+      "step_caption_start": "04:10",
+      "step_caption_end": "04:36"
+    },
+    {
+      "step_caption": "Prep the patient's arm with an antiseptic swab",
+      "step_caption_start": "04:36",
+      "step_caption_end": "04:46"
+    },
+    {
+      "step_caption": "Apply sterile drapes over the patient's arm",
+      "step_caption_start": "04:46",
+      "step_caption_end": "05:31"
+    },
+    {
+      "step_caption": "Prepare the sterile ultrasound probe cover",
+      "step_caption_start": "05:31",
+      "step_caption_end": "06:00"
+    },
+    {
+      "step_caption": "Cover the ultrasound probe with the sterile sleeve",
+      "step_caption_start": "06:00",
+      "step_caption_end": "06:50"
+    },
+    {
+      "step_caption": "Locate the vein using the ultrasound probe",
+      "step_caption_start": "06:50",
+      "step_caption_end": "07:00"
+    },
+    {
+      "step_caption": "Draw the local anesthetic into a syringe",
+      "step_caption_start": "07:00",
+      "step_caption_end": "07:56"
+    },
+    {
+      "step_caption": "Insert the midline catheter into the vein under ultrasound guidance",
+      "step_caption_start": "07:56",
+      "step_caption_end": "09:09"
+    },
+    {
+      "step_caption": "Flush the extension set and connect it to the catheter",
+      "step_caption_start": "09:09",
+      "step_caption_end": "09:34"
+    },
+    {
+      "step_caption": "Prepare the antimicrobial dressing for the insertion site",
+      "step_caption_start": "09:34",
+      "step_caption_end": "09:45"
+    }
+  ],
+  "video_length": 626
+}

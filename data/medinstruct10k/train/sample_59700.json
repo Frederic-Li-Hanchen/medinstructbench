@@ -1,0 +1,25 @@
+{
+  "sample_id": 59700,
+  "video_id": "oa6R-wLbaW4",
+  "question": "how to use a tourniquet?",
+  "segment_start": "01:43",
+  "segment_end": "03:10",
+  "steps_list": [
+    {
+      "step_caption": "Put the tourniquet high and tight on an arm",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Put the tourniquet high and tight on a leg",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Put the tourniquet 2 to 3 inches above the wound",
+      "step_caption_start": "02:41",
+      "step_caption_end": "03:10"
+    }
+  ],
+  "video_length": 329
+}

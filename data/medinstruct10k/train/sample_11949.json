@@ -1,0 +1,30 @@
+{
+  "sample_id": 11949,
+  "video_id": "X3L6qLdtUfA",
+  "question": "how to use a defibrillator?",
+  "segment_start": "01:58",
+  "segment_end": "02:18",
+  "steps_list": [
+    {
+      "step_caption": "Press the analyze button.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Stand clear while the machine analyzes the patient's heart rhythm.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Ensure no one is touching the patient.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Push the shock button.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:18"
+    }
+  ],
+  "video_length": 348
+}

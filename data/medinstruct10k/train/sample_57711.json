@@ -1,0 +1,35 @@
+{
+  "sample_id": 57711,
+  "video_id": "OsOiTf2A36E",
+  "question": "how to use a sterile field kit?",
+  "segment_start": "03:25",
+  "segment_end": "05:16",
+  "steps_list": [
+    {
+      "step_caption": "Open up the sterile kit.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Use the plastic wrapping as a trash bag and place it near the patient.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "04:10"
+    },
+    {
+      "step_caption": "Pull back the paper wrap touching only the outer two inches to expose the sterile kit.",
+      "step_caption_start": "04:10",
+      "step_caption_end": "04:31"
+    },
+    {
+      "step_caption": "Take the first drape by the edges and place it under the patient.",
+      "step_caption_start": "04:31",
+      "step_caption_end": "05:05"
+    },
+    {
+      "step_caption": "Remove the sterile gloves from the kit to prepare for use.",
+      "step_caption_start": "05:05",
+      "step_caption_end": "05:16"
+    }
+  ],
+  "video_length": 915
+}

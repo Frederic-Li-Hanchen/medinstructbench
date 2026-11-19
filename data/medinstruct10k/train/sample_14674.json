@@ -1,0 +1,25 @@
+{
+  "sample_id": 14674,
+  "video_id": "53I0H5HlbAA",
+  "question": "how to treat a wound with saline and four by fours?",
+  "segment_start": "01:02",
+  "segment_end": "01:42",
+  "steps_list": [
+    {
+      "step_caption": "Squirt normal saline into a four by four to soak it.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Clean the wound and mop up any excess drainage with the gauze.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Irrigate the wound by squirting normal saline directly onto it from the syringe.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:42"
+    }
+  ],
+  "video_length": 221
+}

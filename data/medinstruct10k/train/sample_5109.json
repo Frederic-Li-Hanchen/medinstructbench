@@ -1,0 +1,30 @@
+{
+  "sample_id": 5109,
+  "video_id": "OUoYy02OrvY",
+  "question": "how to apply band-aid the right way?",
+  "segment_start": "00:09",
+  "segment_end": "02:42",
+  "steps_list": [
+    {
+      "step_caption": "Cut two triangles on both sides of a band-aid for a fingertip cut",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Apply the cut band-aid onto the cut fingertip",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Cut triangles on both sides of the band-aid for a knuckle cut",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Apply the cut band-aid to the knuckle and secure it",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:42"
+    }
+  ],
+  "video_length": 284
+}

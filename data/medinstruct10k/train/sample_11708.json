@@ -1,0 +1,25 @@
+{
+  "sample_id": 11708,
+  "video_id": "9rjBsFd_b4Q",
+  "question": "how to insert the lanyard into the ear plug?",
+  "segment_start": "00:17",
+  "segment_end": "01:49",
+  "steps_list": [
+    {
+      "step_caption": "Take one earplug and the red end of the lanyard.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Place the tip of the lanyard in the center of the earplug and gently screw it in.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Repeat the same procedure for the other earplug using the blue end of the lanyard.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:49"
+    }
+  ],
+  "video_length": 108
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 66194,
+  "video_id": "AXNRHC_jhw4",
+  "question": "how to walk with the crutches?",
+  "segment_start": "00:45",
+  "segment_end": "01:10",
+  "steps_list": [
+    {
+      "step_caption": "Put the crutches under the armpits.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Lift the injured foot up and behind you.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Move the crutches forward and use a rocking motion to walk, placing your weight on your hands.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:10"
+    }
+  ],
+  "video_length": 88
+}

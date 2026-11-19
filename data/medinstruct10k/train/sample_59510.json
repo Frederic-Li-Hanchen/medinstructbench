@@ -1,0 +1,30 @@
+{
+  "sample_id": 59510,
+  "video_id": "2kEmqzrBqA8",
+  "question": "how to stand with the crutches?",
+  "segment_start": "00:26",
+  "segment_end": "01:12",
+  "steps_list": [
+    {
+      "step_caption": "Hold both crutches together on the side of the injured leg.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Place your free hand on the sitting surface.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Bend your uninjured knee and place your foot slightly behind it.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Push off using your hands and your uninjured leg to stand up.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:12"
+    }
+  ],
+  "video_length": 133
+}

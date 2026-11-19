@@ -1,0 +1,35 @@
+{
+  "sample_id": 56048,
+  "video_id": "dcTvagIYcuA",
+  "question": "How to insert a needle, guidewire, and dilators into the pleural space for catheter placement?",
+  "segment_start": "07:31",
+  "segment_end": "10:05",
+  "steps_list": [
+    {
+      "step_caption": "Insert the needle and syringe into the pleural space and aspirate to confirm placement.",
+      "step_caption_start": "07:31",
+      "step_caption_end": "08:00"
+    },
+    {
+      "step_caption": "Advance the guidewire through the needle and then carefully remove the needle.",
+      "step_caption_start": "08:00",
+      "step_caption_end": "08:17"
+    },
+    {
+      "step_caption": "Create small incisions with a scalpel around the guidewire and at the planned catheter entry site.",
+      "step_caption_start": "08:17",
+      "step_caption_end": "08:44"
+    },
+    {
+      "step_caption": "Use a tunneling tool to create a subcutaneous path from the entry site to the guidewire exit site.",
+      "step_caption_start": "08:44",
+      "step_caption_end": "09:17"
+    },
+    {
+      "step_caption": "Sequentially introduce dilators over the guidewire to enlarge the tract into the pleural space.",
+      "step_caption_start": "09:17",
+      "step_caption_end": "10:05"
+    }
+  ],
+  "video_length": 889
+}

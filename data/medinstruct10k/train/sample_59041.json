@@ -1,0 +1,20 @@
+{
+  "sample_id": 59041,
+  "video_id": "OrQ9nr9lQzY",
+  "question": "how to properly wash your hands and prepare the environment for contact lens application?",
+  "segment_start": "00:21",
+  "segment_end": "01:04",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands thoroughly with mild soap.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Rinse and dry your hands completely with a lint-free towel and close the sink drain.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "01:04"
+    }
+  ],
+  "video_length": 256
+}

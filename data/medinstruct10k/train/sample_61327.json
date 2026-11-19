@@ -1,0 +1,25 @@
+{
+  "sample_id": 61327,
+  "video_id": "_3OkFtuTHEs",
+  "question": "how to use an ice wrap on the knee?",
+  "segment_start": "00:03",
+  "segment_end": "00:31",
+  "steps_list": [
+    {
+      "step_caption": "Place the ice wrap on the knee.",
+      "step_caption_start": "00:03",
+      "step_caption_end": "00:17"
+    },
+    {
+      "step_caption": "Wrap the top strap around and secure it to the neoprene.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Wrap the bottom strap around and adhere it to the neoprene.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:31"
+    }
+  ],
+  "video_length": 40
+}

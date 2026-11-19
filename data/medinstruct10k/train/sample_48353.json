@@ -1,0 +1,35 @@
+{
+  "sample_id": 48353,
+  "video_id": "EbNOZt5VQdY",
+  "question": "how to prepare supplies for nasogastric tube insertion",
+  "segment_start": "08:42",
+  "segment_end": "10:10",
+  "steps_list": [
+    {
+      "step_caption": "Get a glass of water.",
+      "step_caption_start": "08:42",
+      "step_caption_end": "09:07"
+    },
+    {
+      "step_caption": "Keep tape ready to secure the tube.",
+      "step_caption_start": "09:07",
+      "step_caption_end": "09:16"
+    },
+    {
+      "step_caption": "Have a syringe ready.",
+      "step_caption_start": "09:16",
+      "step_caption_end": "09:25"
+    },
+    {
+      "step_caption": "Get pH paper.",
+      "step_caption_start": "09:25",
+      "step_caption_end": "09:36"
+    },
+    {
+      "step_caption": "Get lubrication for the end of the tube.",
+      "step_caption_start": "09:36",
+      "step_caption_end": "10:10"
+    }
+  ],
+  "video_length": 1115
+}

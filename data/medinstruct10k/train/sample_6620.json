@@ -1,0 +1,30 @@
+{
+  "sample_id": 6620,
+  "video_id": "EOt8myYEJqE",
+  "question": "how to prepare a green tea and ginger compress for pain relief?",
+  "segment_start": "01:01",
+  "segment_end": "02:52",
+  "steps_list": [
+    {
+      "step_caption": "Gather necessary materials including hot water, a bowl, a cotton cloth, and green tea.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Cut open green tea bags and pour the loose leaves into a small bowl.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Add a small amount of hot water to the tea leaves and mix until soaked.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Grate a chunk of fresh ginger directly into the bowl with the tea.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:52"
+    }
+  ],
+  "video_length": 358
+}

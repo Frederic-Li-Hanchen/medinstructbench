@@ -1,0 +1,30 @@
+{
+  "sample_id": 20402,
+  "video_id": "Qit70bQJHjw",
+  "question": "how to perform chest compressions on a child and an infant?",
+  "segment_start": "02:06",
+  "segment_end": "02:46",
+  "steps_list": [
+    {
+      "step_caption": "Perform chest compressions on a child using one or two hands.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Place two fingers just below the nipple line on the infant's chest.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Tilt the infant's head back slightly.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Perform chest compressions on the infant using two fingers.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "02:46"
+    }
+  ],
+  "video_length": 174
+}

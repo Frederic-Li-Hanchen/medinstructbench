@@ -1,0 +1,30 @@
+{
+  "sample_id": 7472,
+  "video_id": "Oywxn38KerQ",
+  "question": "how to put in a dental retainer?",
+  "segment_start": "00:21",
+  "segment_end": "01:23",
+  "steps_list": [
+    {
+      "step_caption": "Position the top retainer in your mouth.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Push the top retainer into place.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Position the bottom retainer in your mouth.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Push the bottom retainer into place.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:23"
+    }
+  ],
+  "video_length": 291
+}

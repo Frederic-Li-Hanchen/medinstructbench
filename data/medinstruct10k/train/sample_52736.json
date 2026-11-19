@@ -1,0 +1,25 @@
+{
+  "sample_id": 52736,
+  "video_id": "BjFxIiHnXng",
+  "question": "how to use crutches on a handrail?",
+  "segment_start": "01:57",
+  "segment_end": "02:20",
+  "steps_list": [
+    {
+      "step_caption": "Place both crutches together on one side.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Grip the hand grips of both crutches with one hand.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Grasp the handrail with your other hand.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:20"
+    }
+  ],
+  "video_length": 215
+}

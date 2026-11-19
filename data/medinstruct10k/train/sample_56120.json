@@ -1,0 +1,35 @@
+{
+  "sample_id": 56120,
+  "video_id": "YFiV5xAWoWA",
+  "question": "how to perform low-dye strapping for the foot?",
+  "segment_start": "00:06",
+  "segment_end": "02:01",
+  "steps_list": [
+    {
+      "step_caption": "Apply the first anchor strip from the first metatarsal neck along the medial and lateral sides of the foot.",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Apply the second anchor strip overlapping the first.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Apply the first plantar rest strip starting laterally, around the heel, and finishing medially.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Apply additional plantar rest strips, overlapping the previous strip by half.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Apply a locking strip across the bottom of the foot while dorsiflexing the big toe.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "02:01"
+    }
+  ],
+  "video_length": 161
+}

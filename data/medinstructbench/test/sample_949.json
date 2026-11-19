@@ -1,0 +1,22 @@
+{
+  "sample_id": 949,
+  "question": "How can I do posterior strengthening exercises to get rid of neck pain?",
+  "video_id": "31O1RiYYWsk",
+  "segment_start": "04:17",
+  "segment_end": "05:01",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place your hands behind your head with your fingers interlaced behind your neck.",
+      "step_caption_start": "04:17",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Repeatedly extend your head back and flex it forward while your hands provide resistance.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "05:01"
+    }
+  ],
+  "video_length": 655
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 71931,
+  "video_id": "2u7Ent_L5Uc",
+  "question": "how to apply a Combat Application Tourniquet (CAT)",
+  "segment_start": "00:18",
+  "segment_end": "01:34",
+  "steps_list": [
+    {
+      "step_caption": "Insert the injured limb through the loop and position the tourniquet above the bleeding site.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Pull the band tightly and fasten it back on itself all the way around the limb.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Twist the rod until the bleeding has stopped.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Secure the rod inside a clip to lock it in place and check for bleeding and a distal pulse.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Route the band over the rod, secure with the TIME strap, and record the time.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:34"
+    }
+  ],
+  "video_length": 107
+}

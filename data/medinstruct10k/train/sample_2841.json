@@ -1,0 +1,45 @@
+{
+  "sample_id": 2841,
+  "video_id": "wGZNWYAOtkw",
+  "question": "how to apply a combat application tourniquet?",
+  "segment_start": "00:31",
+  "segment_end": "03:07",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the tourniquet for one-handed use by passing the red tip through the buckle, pulling it through, and folding the band onto itself to form a loop.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Insert the wounded limb through the loop formed by the band and position the tourniquet proximal to the bleeding site.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Pull the band very tight, securely fasten it back on itself, and adhere it around the limb without going beyond the rod clip.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Twist the rod until bright red bleeding has stopped and the distal pulse is eliminated.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Place the rod inside the clip to lock it in place, then recheck for bleeding and the absence of a distal pulse.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Adhere the remaining band over the rod and inside the clip, and secure everything with the white strap.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Record the time of application on the white strap and consider applying a second tourniquet if bleeding is not controlled.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "03:07"
+    }
+  ],
+  "video_length": 306
+}

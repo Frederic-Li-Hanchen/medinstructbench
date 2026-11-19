@@ -1,0 +1,25 @@
+{
+  "sample_id": 8119,
+  "video_id": "UUIenEdS2sQ",
+  "question": "how to walk with crutches?",
+  "segment_start": "00:59",
+  "segment_end": "02:38",
+  "steps_list": [
+    {
+      "step_caption": "Perform toe-touch weight-bearing by moving the crutches forward and touching only the toe of your surgical leg to the floor for balance.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Perform flat-foot weight-bearing by moving the crutches first, stepping flat with the surgical foot to apply half your weight, and following with your uninjured leg.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Perform non-weight-bearing walking by keeping your surgical leg completely elevated, advancing the crutches, and hopping forward with your uninjured leg.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:38"
+    }
+  ],
+  "video_length": 164
+}

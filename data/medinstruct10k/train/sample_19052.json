@@ -1,0 +1,35 @@
+{
+  "sample_id": 19052,
+  "video_id": "hyxpLsuYypE",
+  "question": "how to use kinesiology tape to treat hamstring tendinopathy?",
+  "segment_start": "00:09",
+  "segment_end": "02:29",
+  "steps_list": [
+    {
+      "step_caption": "Locate the source of the pain.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Prepare the kinesiology tape.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Apply the tape along the medial hamstring.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Apply the tape along the lateral hamstring.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Rub the tape to activate the adhesive.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:29"
+    }
+  ],
+  "video_length": 155
+}

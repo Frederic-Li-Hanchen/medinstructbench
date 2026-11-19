@@ -1,0 +1,25 @@
+{
+  "sample_id": 59790,
+  "video_id": "d8lOOdLnmms",
+  "question": "how to use an elbow crutch?",
+  "segment_start": "00:00",
+  "segment_end": "02:14",
+  "steps_list": [
+    {
+      "step_caption": "Determine the correct height and fit for the elbow crutch.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Adjust the height of the elbow crutch.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Adjust the elbow support of the crutch.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:14"
+    }
+  ],
+  "video_length": 155
+}

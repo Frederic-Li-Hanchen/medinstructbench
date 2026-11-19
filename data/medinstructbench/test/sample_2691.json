@@ -1,0 +1,37 @@
+{
+  "sample_id": 2691,
+  "question": "How to do a stress test in the back area for the sports hernia exam?",
+  "video_id": "Ur7UCjQTV9E",
+  "segment_start": "08:19",
+  "segment_end": "09:32",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Have the patient scoot back on the table.",
+      "step_caption_start": "08:19",
+      "step_caption_end": "08:23"
+    },
+    {
+      "step_caption": "Have the patient slump forward into full spinal flexion with the head down.",
+      "step_caption_start": "08:23",
+      "step_caption_end": "09:03"
+    },
+    {
+      "step_caption": "Have the patient grab the table edges and pull against the seat while staying slumped.",
+      "step_caption_start": "09:03",
+      "step_caption_end": "09:06"
+    },
+    {
+      "step_caption": "Have the patient briefly pull up on the seat edges, then relax, and note any increase in groin pain.",
+      "step_caption_start": "09:06",
+      "step_caption_end": "09:31"
+    },
+    {
+      "step_caption": "Have the patient stand up for the last test.",
+      "step_caption_start": "09:31",
+      "step_caption_end": "09:32"
+    }
+  ],
+  "video_length": 687
+}

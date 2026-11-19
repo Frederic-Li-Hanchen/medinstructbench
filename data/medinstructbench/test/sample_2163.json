@@ -1,0 +1,32 @@
+{
+  "sample_id": 2163,
+  "question": "How to put oxygen tube around your face and nose?",
+  "video_id": "LRmR_j0RF7A",
+  "segment_start": "02:48",
+  "segment_end": "02:59",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Hold the nasal cannula and orient the prongs so they face toward your nose.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Insert the prongs into your nostrils.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Loop the tubing over your ears.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Slide the tubing adjuster up under your chin to secure the cannula.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "02:59"
+    }
+  ],
+  "video_length": 205
+}

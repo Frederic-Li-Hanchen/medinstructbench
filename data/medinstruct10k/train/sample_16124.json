@@ -1,0 +1,30 @@
+{
+  "sample_id": 16124,
+  "video_id": "IraCzM84Qd8",
+  "question": "how to measure cervical rotation?",
+  "segment_start": "02:28",
+  "segment_end": "04:16",
+  "steps_list": [
+    {
+      "step_caption": "Identify the landmarks for the goniometer placement on the patient's head, shoulders, and nose.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "03:20"
+    },
+    {
+      "step_caption": "Ask the patient to actively rotate their head to the right and left to visually estimate their range of motion.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Align the goniometer on the patient's head, instruct them to rotate to the right, and record the measurement.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Realign the goniometer on the patient's head, instruct them to rotate to the left, and record the measurement.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "04:16"
+    }
+  ],
+  "video_length": 254
+}

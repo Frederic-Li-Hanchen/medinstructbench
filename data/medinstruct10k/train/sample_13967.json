@@ -1,0 +1,45 @@
+{
+  "sample_id": 13967,
+  "video_id": "7IKk3JYXBGA",
+  "question": "how to flush the eye properly?",
+  "segment_start": "00:00",
+  "segment_end": "01:51",
+  "steps_list": [
+    {
+      "step_caption": "Obtain an isotonic eye wash solution or a squirt bottle filled with water.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Have the patient sit, place a cloth next to their eye, and tilt their head back.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Turn on a bright light and hold the eye open to locate the debris.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Forcefully flush the solution across the eye to remove the dirt or debris.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Ask the patient to blink and dry their face to check if the irritation is gone.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Flush the eye a second time if the debris or irritation persists.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Transport the patient to a medical facility if the irritation continues after the second flush.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:51"
+    }
+  ],
+  "video_length": 124
+}

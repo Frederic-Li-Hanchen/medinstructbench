@@ -1,0 +1,40 @@
+{
+  "sample_id": 1245,
+  "video_id": "0UX1tRDO1us",
+  "question": "how to apply an ice wrap to a shoulder and elbow",
+  "segment_start": "01:17",
+  "segment_end": "03:07",
+  "steps_list": [
+    {
+      "step_caption": "Fill the shoulder wrap with ice and seal it.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Attach the shoulder wrap to the shoulder using the straps.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Fill the elbow ice bladder with ice.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Seal the elbow ice bladder.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Insert the ice bladder into the elbow sleeve.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Wrap the elbow sleeve around the elbow and secure the straps.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "03:07"
+    }
+  ],
+  "video_length": 249
+}

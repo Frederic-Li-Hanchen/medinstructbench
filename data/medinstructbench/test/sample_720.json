@@ -1,0 +1,27 @@
+{
+  "sample_id": 720,
+  "question": "How should you do reverse ab curls that strengthen the core muscles?",
+  "video_id": "sOGyQ0sLk6c",
+  "segment_start": "09:49",
+  "segment_end": "10:39",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back with knees bent and flatten your back by tilting the pelvis posteriorly, tucking the tailbone.",
+      "step_caption_start": "09:49",
+      "step_caption_end": "09:57"
+    },
+    {
+      "step_caption": "Lift your bent knees up toward your chest while keeping your back flat, then slowly lower your feet to the ground and lift again with control.",
+      "step_caption_start": "09:57",
+      "step_caption_end": "10:14"
+    },
+    {
+      "step_caption": "Perform 15 to 20 repetitions for 3 to 4 sets, keeping the pelvis out of an anterior tilt, and straighten your legs to increase the intensity.",
+      "step_caption_start": "10:14",
+      "step_caption_end": "10:39"
+    }
+  ],
+  "video_length": 699
+}

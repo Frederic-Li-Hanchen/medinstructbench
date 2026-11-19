@@ -1,0 +1,22 @@
+{
+  "sample_id": 1381,
+  "question": "How to strap the leg for pressure relief when you have Osgood Schlatter's disease?",
+  "video_id": "AcTLP5Fsz7A",
+  "segment_start": "06:02",
+  "segment_end": "06:53",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Place a patellar tendon strap around the knee over the tendon, between the bottom of the kneecap and the Osgood-Schlatter bump.",
+      "step_caption_start": "06:02",
+      "step_caption_end": "06:29"
+    },
+    {
+      "step_caption": "Tighten the strap enough to apply pressure on the tendon.",
+      "step_caption_start": "06:29",
+      "step_caption_end": "06:53"
+    }
+  ],
+  "video_length": 608
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 122,
+  "question": "How to properly ice a leg after surgery or injury?",
+  "video_id": "d8-GG4KD_Tw",
+  "segment_start": "00:56",
+  "segment_end": "01:38",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the ice pack directly on the injured area, such as the side of the knee, behind the knee, or around the ankle.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Wrap the ice pack in a thin barrier such as a towel or a reusable grocery bag.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Apply the wrapped ice pack against the skin of the leg for about 30 minutes at a time.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:38"
+    }
+  ],
+  "video_length": 186
+}

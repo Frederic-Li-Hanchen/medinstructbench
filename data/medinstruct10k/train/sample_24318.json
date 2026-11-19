@@ -1,0 +1,40 @@
+{
+  "sample_id": 24318,
+  "video_id": "ZBMhi5HrS2s",
+  "question": "how to float a balloon?",
+  "segment_start": "04:49",
+  "segment_end": "05:59",
+  "steps_list": [
+    {
+      "step_caption": "Flush the PA line",
+      "step_caption_start": "04:49",
+      "step_caption_end": "04:56"
+    },
+    {
+      "step_caption": "Insert the Swan catheter",
+      "step_caption_start": "04:56",
+      "step_caption_end": "05:00"
+    },
+    {
+      "step_caption": "Inflate the balloon",
+      "step_caption_start": "05:00",
+      "step_caption_end": "05:07"
+    },
+    {
+      "step_caption": "Advance the catheter while monitoring pressure waveforms",
+      "step_caption_start": "05:07",
+      "step_caption_end": "05:40"
+    },
+    {
+      "step_caption": "Secure the catheter cap",
+      "step_caption_start": "05:40",
+      "step_caption_end": "05:47"
+    },
+    {
+      "step_caption": "Remove the drape and apply a sterile tegaderm",
+      "step_caption_start": "05:47",
+      "step_caption_end": "05:59"
+    }
+  ],
+  "video_length": 358
+}

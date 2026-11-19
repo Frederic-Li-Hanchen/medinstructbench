@@ -1,0 +1,30 @@
+{
+  "sample_id": 62872,
+  "video_id": "PWzTtkPjCYs",
+  "question": "how to do a sinus rinse?",
+  "segment_start": "00:50",
+  "segment_end": "02:47",
+  "steps_list": [
+    {
+      "step_caption": "Use a traditional neti pot to rinse your sinuses.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Prepare a sinus rinse squeeze bottle with the saline packet.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Squeeze the bottle to flush the solution through your sinuses.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Blow your nose to clear any remaining liquid.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:47"
+    }
+  ],
+  "video_length": 184
+}

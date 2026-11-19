@@ -1,0 +1,25 @@
+{
+  "sample_id": 69211,
+  "video_id": "wGyLIf8zgxI",
+  "question": "how to remove earwax using microsuction",
+  "segment_start": "00:01",
+  "segment_end": "00:51",
+  "steps_list": [
+    {
+      "step_caption": "Locate the earwax inside the ear canal.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Use a microsuction tool to pull the earwax out.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Inspect the removed earwax.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:51"
+    }
+  ],
+  "video_length": 58
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 10665,
+  "video_id": "ww2_e0DoUy8",
+  "question": "how to do thumb splints?",
+  "segment_start": "06:16",
+  "segment_end": "07:56",
+  "steps_list": [
+    {
+      "step_caption": "Ensure the hand is in a neutral position with the thumb extending outwards.",
+      "step_caption_start": "06:16",
+      "step_caption_end": "06:33"
+    },
+    {
+      "step_caption": "Roll back the exposed stockinette over the initial splint material.",
+      "step_caption_start": "06:33",
+      "step_caption_end": "06:40"
+    },
+    {
+      "step_caption": "Wrap an elastic bandage around the splint, starting from the top and working downwards.",
+      "step_caption_start": "06:40",
+      "step_caption_end": "07:03"
+    },
+    {
+      "step_caption": "Apply pressure using a handshake grip to mold the splint around the base of the thumb.",
+      "step_caption_start": "07:03",
+      "step_caption_end": "07:56"
+    }
+  ],
+  "video_length": 510
+}

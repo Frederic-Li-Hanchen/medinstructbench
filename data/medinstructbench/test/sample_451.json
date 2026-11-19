@@ -1,0 +1,22 @@
+{
+  "sample_id": 451,
+  "question": "How to perform nerve glides to treat cervical radiculopathy or pinched nerves near the neck?",
+  "video_id": "gZUNcfcdHW4",
+  "segment_start": "00:31",
+  "segment_end": "01:23",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Raise the arm into a stop-sign position with the palm turned to face you.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Side-bend the head away while straightening the arm out to the side, then return, repeating about 10 times.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:23"
+    }
+  ],
+  "video_length": 268
+}

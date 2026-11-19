@@ -1,0 +1,22 @@
+{
+  "sample_id": 490,
+  "question": "How to use a rubber band to fix trigger finger?",
+  "video_id": "bXGFI5s0bOY",
+  "segment_start": "07:16",
+  "segment_end": "07:41",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Loop a rubber band around the fingertips of the affected hand.",
+      "step_caption_start": "07:16",
+      "step_caption_end": "07:28"
+    },
+    {
+      "step_caption": "Spread the fingers open against the rubber band's resistance, repeating 10 to 15 times.",
+      "step_caption_start": "07:28",
+      "step_caption_end": "07:41"
+    }
+  ],
+  "video_length": 590
+}

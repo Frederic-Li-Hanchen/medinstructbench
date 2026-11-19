@@ -1,0 +1,25 @@
+{
+  "sample_id": 7511,
+  "video_id": "xbFzzhd5F-g",
+  "question": "how to remove a dental model from a pressure forming machine?",
+  "segment_start": "04:05",
+  "segment_end": "04:20",
+  "steps_list": [
+    {
+      "step_caption": "Unlock the pressure forming machine.",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:07"
+    },
+    {
+      "step_caption": "Lift the lid to open the machine.",
+      "step_caption_start": "04:07",
+      "step_caption_end": "04:11"
+    },
+    {
+      "step_caption": "Remove the formed dental model from the machine.",
+      "step_caption_start": "04:11",
+      "step_caption_end": "04:20"
+    }
+  ],
+  "video_length": 402
+}

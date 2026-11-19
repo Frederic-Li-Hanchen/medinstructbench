@@ -1,0 +1,25 @@
+{
+  "sample_id": 24293,
+  "video_id": "wGoHiesVm5o",
+  "question": "how to prepare a clean workspace and gather supplies for a medical procedure?",
+  "segment_start": "01:05",
+  "segment_end": "01:26",
+  "steps_list": [
+    {
+      "step_caption": "Obtain a sanitizing wipe and thoroughly clean the work table.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Remove and discard your used gloves, then perform hand hygiene.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Gather the necessary medical supplies and set them on the clean workspace.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:26"
+    }
+  ],
+  "video_length": 905
+}

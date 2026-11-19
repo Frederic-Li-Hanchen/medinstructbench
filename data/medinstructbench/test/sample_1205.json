@@ -1,0 +1,47 @@
+{
+  "sample_id": 1205,
+  "question": "How to perform towel extensions and flexions to restore the proper neck posture?",
+  "video_id": "YRgdQcHziV8",
+  "segment_start": "01:56",
+  "segment_end": "03:50",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Wrap a towel behind your neck, grab both ends, and let the weight of your arms pull the towel forward and down.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Keeping gentle towel pressure, flex and extend your neck back and forth in a controlled manner.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Move the towel slightly up from the base of your skull.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Repeat the neck flexions and extensions at the new towel position.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Use a resistance power band behind your neck and perform the neck flexions and extensions.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Place a towel between the power band and your neck.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Perform the neck flexions and extensions with the band over the towel.",
+      "step_caption_start": "03:37",
+      "step_caption_end": "03:50"
+    }
+  ],
+  "video_length": 447
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 20241,
+  "video_id": "KjKx3YPgli4",
+  "question": "how to give chest compressions to an infant?",
+  "segment_start": "00:33",
+  "segment_end": "00:57",
+  "steps_list": [
+    {
+      "step_caption": "Position two fingers in the center of the chest below the nipple line.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Press the infant's breastbone down at least 1/3 the depth of the chest, allowing full recoil after each compression, for a total of 30 compressions.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Perform a head-tilt chin-lift to open the airway.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "00:57"
+    }
+  ],
+  "video_length": 131
+}

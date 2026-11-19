@@ -1,0 +1,35 @@
+{
+  "sample_id": 68725,
+  "video_id": "lFLiUsrDEro",
+  "question": "how to use a closed flash card system in an autoclave?",
+  "segment_start": "02:11",
+  "segment_end": "04:08",
+  "steps_list": [
+    {
+      "step_caption": "Flash sterilize the instruments in the autoclave.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Push the flash guard lid backward, check the sterilization integrator, and close the exhaust port.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Pull the autoclave rack forward, remove the closed flash guard system, and place it on a mobile stand.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "03:26"
+    },
+    {
+      "step_caption": "Maintain the sterility of the items within the unit.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:57"
+    },
+    {
+      "step_caption": "Remove the double loaded flash guard from the autoclave, push the lid back, and remove the sterilization integrator.",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:08"
+    }
+  ],
+  "video_length": 330
+}

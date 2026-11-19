@@ -1,0 +1,30 @@
+{
+  "sample_id": 4777,
+  "video_id": "t8KOsNtpV8w",
+  "question": "how to perform nasal irrigation with a neti pot",
+  "segment_start": "01:01",
+  "segment_end": "01:54",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the water temperature to make it warm.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Fill the neti pot with 8 oz. of warm water.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Stir the mixture to dissolve the salt.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Insert the spout into one nostril and pour the solution.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:54"
+    }
+  ],
+  "video_length": 183
+}

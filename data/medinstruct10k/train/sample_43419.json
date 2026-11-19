@@ -1,0 +1,30 @@
+{
+  "sample_id": 43419,
+  "video_id": "SL2eMFka_ag",
+  "question": "how to document physical exam findings in eClinicalWorks",
+  "segment_start": "14:01",
+  "segment_end": "14:24",
+  "steps_list": [
+    {
+      "step_caption": "Click \"OK\" to close the physical exam notes window.",
+      "step_caption_start": "14:01",
+      "step_caption_end": "14:06"
+    },
+    {
+      "step_caption": "Review the progress notes and open the physical examination window.",
+      "step_caption_start": "14:06",
+      "step_caption_end": "14:16"
+    },
+    {
+      "step_caption": "Select a category from the physical examination window.",
+      "step_caption_start": "14:16",
+      "step_caption_end": "14:21"
+    },
+    {
+      "step_caption": "Click the \"Clear All\" button to clear the data.",
+      "step_caption_start": "14:21",
+      "step_caption_end": "14:24"
+    }
+  ],
+  "video_length": 1870
+}

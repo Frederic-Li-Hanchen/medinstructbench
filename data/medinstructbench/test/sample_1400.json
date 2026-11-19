@@ -1,0 +1,27 @@
+{
+  "sample_id": 1400,
+  "question": "How to massage your jaw?",
+  "video_id": "EM18snVgV_c",
+  "segment_start": "04:19",
+  "segment_end": "05:06",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Press your knuckles into the jaw muscles.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Move your knuckles up under the cheekbones and find the tender spots.",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:28"
+    },
+    {
+      "step_caption": "Open and close your mouth repeatedly while pressing your knuckles under the cheekbones.",
+      "step_caption_start": "04:28",
+      "step_caption_end": "05:06"
+    }
+  ],
+  "video_length": 686
+}

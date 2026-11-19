@@ -1,0 +1,25 @@
+{
+  "sample_id": 66166,
+  "video_id": "06S8VUXcLsU",
+  "question": "how to get better when you're sick?",
+  "segment_start": "00:35",
+  "segment_end": "01:30",
+  "steps_list": [
+    {
+      "step_caption": "Stay warm",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Eat or drink hot foods",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Be lazy and relax",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:30"
+    }
+  ],
+  "video_length": 225
+}

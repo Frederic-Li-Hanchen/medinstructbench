@@ -1,0 +1,22 @@
+{
+  "sample_id": 2248,
+  "question": "How to put the wafer around the stoma?",
+  "video_id": "nzUN7K6l0jY",
+  "segment_start": "03:14",
+  "segment_end": "03:24",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Place the wafer over the stoma with the stoma centered in the cut-out opening.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Press the wafer firmly onto the skin around the stoma to seal it.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:24"
+    }
+  ],
+  "video_length": 247
+}

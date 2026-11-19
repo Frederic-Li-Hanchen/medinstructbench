@@ -1,0 +1,77 @@
+{
+  "sample_id": 595,
+  "question": "How to use your Turbuhaler device?",
+  "video_id": "02OPJUlsuhQ",
+  "segment_start": "00:10",
+  "segment_end": "01:46",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Twist the cap to remove it from the Turbuhaler.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Activate the dose by twisting the base anti-clockwise and then clockwise until it clicks.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Breathe out fully, away from the device.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Make a tight seal around the mouthpiece with your lips.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Breathe in rapidly through the mouthpiece.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Hold your breath for up to 10 seconds.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Breathe out with your head turned away from the inhaler.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Seal your lips around the mouthpiece.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Inhale rapidly through the mouthpiece.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Hold your breath while counting up to 10 seconds.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Check the dose counter and get a repeat prescription when it reaches about 10 or turns partially red.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Replace the cap and twist until it is closed properly.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Wipe the device, especially the mouthpiece, with a clean dry cloth.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:46"
+    }
+  ],
+  "video_length": 131
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 56589,
+  "video_id": "r-9OxwOQX9c",
+  "question": "how to stand up using a walker?",
+  "segment_start": "09:11",
+  "segment_end": "09:33",
+  "steps_list": [
+    {
+      "step_caption": "Place both hands on the armrests of the chair.",
+      "step_caption_start": "09:11",
+      "step_caption_end": "09:27"
+    },
+    {
+      "step_caption": "Push off the armrests to stand up.",
+      "step_caption_start": "09:27",
+      "step_caption_end": "09:30"
+    },
+    {
+      "step_caption": "Grab the handles of the walker.",
+      "step_caption_start": "09:30",
+      "step_caption_end": "09:33"
+    }
+  ],
+  "video_length": 730
+}

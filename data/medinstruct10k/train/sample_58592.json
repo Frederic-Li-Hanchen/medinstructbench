@@ -1,0 +1,45 @@
+{
+  "sample_id": 58592,
+  "video_id": "1tYIpX7say0",
+  "question": "how to collect a urine specimen?",
+  "segment_start": "09:25",
+  "segment_end": "10:57",
+  "steps_list": [
+    {
+      "step_caption": "Clean the bedpan, urinal, or specimen collector and return it to proper storage.",
+      "step_caption_start": "09:25",
+      "step_caption_end": "09:33"
+    },
+    {
+      "step_caption": "Remove your gloves and wash your hands.",
+      "step_caption_start": "09:33",
+      "step_caption_end": "09:37"
+    },
+    {
+      "step_caption": "Make the patient comfortable and replace the signal cord.",
+      "step_caption_start": "09:37",
+      "step_caption_end": "09:41"
+    },
+    {
+      "step_caption": "Assist the patient with hand washing.",
+      "step_caption_start": "09:41",
+      "step_caption_end": "09:44"
+    },
+    {
+      "step_caption": "Wash your hands again.",
+      "step_caption_start": "09:44",
+      "step_caption_end": "09:48"
+    },
+    {
+      "step_caption": "Store the labeled specimen and requisition slip in the appropriate refrigerated area, report to the nurse, and record your observations.",
+      "step_caption_start": "09:48",
+      "step_caption_end": "10:05"
+    },
+    {
+      "step_caption": "Use a disposable mid-stream clean catch kit when an uncontaminated urine specimen is required.",
+      "step_caption_start": "10:05",
+      "step_caption_end": "10:57"
+    }
+  ],
+  "video_length": 1543
+}

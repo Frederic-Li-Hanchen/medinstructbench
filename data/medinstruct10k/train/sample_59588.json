@@ -1,0 +1,35 @@
+{
+  "sample_id": 59588,
+  "video_id": "heTQcEMDSGU",
+  "question": "how to pack a biohazard sample?",
+  "segment_start": "02:39",
+  "segment_end": "03:58",
+  "steps_list": [
+    {
+      "step_caption": "Dispose of the paper portion of the collection device in the toilet, discard the frame, and flush.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Place the sample vial and absorbent paper into the biohazard bag and seal it.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Wash your hands thoroughly at the sink.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:27"
+    },
+    {
+      "step_caption": "Insert the lab slip and the sealed biohazard bag into the provided envelope and seal it.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Place the sealed envelope into the shipping box and close it securely.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "03:58"
+    }
+  ],
+  "video_length": 303
+}

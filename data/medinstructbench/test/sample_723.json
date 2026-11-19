@@ -1,0 +1,47 @@
+{
+  "sample_id": 723,
+  "question": "How to apply ice to the right knee joint for cold therapy?",
+  "video_id": "i-KjwNb2o9Q",
+  "segment_start": "01:34",
+  "segment_end": "02:26",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the ice pack on the anterior aspect of the patient's knee.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Wrap the towel underneath the knee to hold the ice pack in place.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Cover the ice pack with the second towel over the top.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Have the patient perform static quadriceps exercises while the ice is on.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Remove the towel after five minutes.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Check the skin for excessive redness, pain, wheals or adverse reaction.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Replace the towel over the knee and continue checking every five minutes.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:26"
+    }
+  ],
+  "video_length": 150
+}

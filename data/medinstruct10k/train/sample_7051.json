@@ -1,0 +1,20 @@
+{
+  "sample_id": 7051,
+  "video_id": "V6TnmKFm65U",
+  "question": "how to rinse medical device parts after washing",
+  "segment_start": "00:00",
+  "segment_end": "00:14",
+  "steps_list": [
+    {
+      "step_caption": "Take the part out of the soapy water.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:06"
+    },
+    {
+      "step_caption": "Rinse the part with distilled or clean tap water.",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:14"
+    }
+  ],
+  "video_length": 67
+}

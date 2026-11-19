@@ -1,0 +1,20 @@
+{
+  "sample_id": 65375,
+  "video_id": "q0mAT3BAr6Y",
+  "question": "how to perform a tooth sensitivity test using ice water",
+  "segment_start": "01:54",
+  "segment_end": "02:21",
+  "steps_list": [
+    {
+      "step_caption": "Provide the patient with a cup of ice water to swish in their mouth.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Instruct the patient to hold the water for three seconds, swallow, and report any sensitivity.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:21"
+    }
+  ],
+  "video_length": 388
+}

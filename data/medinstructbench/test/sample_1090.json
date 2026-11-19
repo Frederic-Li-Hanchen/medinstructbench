@@ -1,0 +1,22 @@
+{
+  "sample_id": 1090,
+  "question": "How to treat a stiff neck by performing chin tucks?",
+  "video_id": "oM36CrMj7QE",
+  "segment_start": "04:31",
+  "segment_end": "05:16",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Perform a chin tuck by drawing the chin straight back.",
+      "step_caption_start": "04:31",
+      "step_caption_end": "04:39"
+    },
+    {
+      "step_caption": "Place your hands behind your head and tuck the chin straight back, without tilting up or down, to gently stretch the neck muscles.",
+      "step_caption_start": "04:39",
+      "step_caption_end": "05:16"
+    }
+  ],
+  "video_length": 742
+}

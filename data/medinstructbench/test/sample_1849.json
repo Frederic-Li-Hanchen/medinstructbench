@@ -1,0 +1,42 @@
+{
+  "sample_id": 1849,
+  "question": "How one can interlace their fingers to increase lung capacity?",
+  "video_id": "0zfhriBrMMY",
+  "segment_start": "02:37",
+  "segment_end": "03:48",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Interlace all ten fingers behind your back.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Straighten and stretch the arms out behind you with fingers interlaced.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Take deep breaths into the upper chest while pinching the shoulder blades together, exhaling with the abs tightened.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Breathe out and release the arms.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:27"
+    },
+    {
+      "step_caption": "Twist the torso side to side, letting the arms swing.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:35"
+    },
+    {
+      "step_caption": "Keep twisting and let the hands tap against the ribs.",
+      "step_caption_start": "03:35",
+      "step_caption_end": "03:48"
+    }
+  ],
+  "video_length": 624
+}

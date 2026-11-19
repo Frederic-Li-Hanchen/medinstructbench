@@ -1,0 +1,35 @@
+{
+  "sample_id": 14420,
+  "video_id": "3Pxsqr9Snk4",
+  "question": "how to treat an unconscious person?",
+  "segment_start": "09:21",
+  "segment_end": "10:15",
+  "steps_list": [
+    {
+      "step_caption": "Remove the tube and check for foreign matter.",
+      "step_caption_start": "09:21",
+      "step_caption_end": "09:33"
+    },
+    {
+      "step_caption": "Ensure the tube is clear and reinsert it.",
+      "step_caption_start": "09:33",
+      "step_caption_end": "09:47"
+    },
+    {
+      "step_caption": "Press on the stomach if it bulges.",
+      "step_caption_start": "09:47",
+      "step_caption_end": "09:54"
+    },
+    {
+      "step_caption": "Clear the throat quickly if vomiting occurs.",
+      "step_caption_start": "09:54",
+      "step_caption_end": "09:58"
+    },
+    {
+      "step_caption": "Blow in your breath when the victim inhales and remove your mouth when they exhale.",
+      "step_caption_start": "09:58",
+      "step_caption_end": "10:15"
+    }
+  ],
+  "video_length": 753
+}

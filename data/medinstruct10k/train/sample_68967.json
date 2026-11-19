@@ -1,0 +1,25 @@
+{
+  "sample_id": 68967,
+  "video_id": "G3EYpadwqck",
+  "question": "how to check the expiration date and inspect the medication vials in a foil package",
+  "segment_start": "00:22",
+  "segment_end": "01:08",
+  "steps_list": [
+    {
+      "step_caption": "Check the expiration date on the foil package.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Open the foil package and take out the medication vials.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Check the medication liquid to ensure it is clear and color-free.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:08"
+    }
+  ],
+  "video_length": 75
+}

@@ -1,0 +1,37 @@
+{
+  "sample_id": 681,
+  "question": "How to walk with a single crutch?",
+  "video_id": "nNCOBqxGXqU",
+  "segment_start": "07:20",
+  "segment_end": "08:28",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Once partial weight-bearing is allowed, remove one crutch.",
+      "step_caption_start": "07:20",
+      "step_caption_end": "07:41"
+    },
+    {
+      "step_caption": "Hold the single crutch in the hand opposite the sore leg.",
+      "step_caption_start": "07:41",
+      "step_caption_end": "07:46"
+    },
+    {
+      "step_caption": "Avoid holding the crutch on the same side as the sore leg, since the opposite-hand position is more stable and natural.",
+      "step_caption_start": "07:46",
+      "step_caption_end": "07:57"
+    },
+    {
+      "step_caption": "Walk by advancing the crutch and the sore leg forward together, then stepping through with the good leg.",
+      "step_caption_start": "07:57",
+      "step_caption_end": "08:14"
+    },
+    {
+      "step_caption": "Alternatively, if slower, step crutch first, then the sore leg, then the good leg in a three-count pattern.",
+      "step_caption_start": "08:14",
+      "step_caption_end": "08:28"
+    }
+  ],
+  "video_length": 654
+}

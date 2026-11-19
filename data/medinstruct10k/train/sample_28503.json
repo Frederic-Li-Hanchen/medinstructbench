@@ -1,0 +1,40 @@
+{
+  "sample_id": 28503,
+  "video_id": "vllaT2_LDdk",
+  "question": "how to measure blood pressure using a sphygmomanometer?",
+  "segment_start": "01:30",
+  "segment_end": "03:02",
+  "steps_list": [
+    {
+      "step_caption": "Identify the bladder of the blood pressure cuff for placement over the brachial artery.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Securely wrap the blood pressure cuff around the patient's upper arm.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Place the stethoscope earpieces into your ears.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Position the diaphragm of the stethoscope over the brachial artery.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Pump the bulb to inflate the cuff to approximately 160 mmHg.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Slowly release the air from the cuff while listening for the systolic and diastolic sounds.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "03:02"
+    }
+  ],
+  "video_length": 267
+}

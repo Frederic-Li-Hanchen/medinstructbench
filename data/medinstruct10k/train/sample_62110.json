@@ -1,0 +1,25 @@
+{
+  "sample_id": 62110,
+  "video_id": "iWC4oz0ONU0",
+  "question": "how to adjust the crutches height?",
+  "segment_start": "02:08",
+  "segment_end": "03:35",
+  "steps_list": [
+    {
+      "step_caption": "Press the adjustable button and pull the crutch tip to change its length.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:49"
+    },
+    {
+      "step_caption": "Remove the wing nut and steel rod to reposition the hand grip pad.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Reinsert and tighten the wing nut and steel rod after finding a comfortable hand grip height.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:35"
+    }
+  ],
+  "video_length": 215
+}

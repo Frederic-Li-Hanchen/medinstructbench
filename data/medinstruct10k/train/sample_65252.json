@@ -1,0 +1,25 @@
+{
+  "sample_id": 65252,
+  "video_id": "kGfBazudSf0",
+  "question": "how to apply a sling using a cravat",
+  "segment_start": "00:17",
+  "segment_end": "00:58",
+  "steps_list": [
+    {
+      "step_caption": "Place the cravat under the arm and pull the ends around the neck.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Tie the ends of the cravat together behind the neck using a square knot.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Tie an overhand knot at the point of the elbow to create a pocket.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:58"
+    }
+  ],
+  "video_length": 58
+}

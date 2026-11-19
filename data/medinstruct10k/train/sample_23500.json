@@ -1,0 +1,30 @@
+{
+  "sample_id": 23500,
+  "video_id": "ruHWN7kQB2w",
+  "question": "how to treat a burn with turmeric powder and mustard oil?",
+  "segment_start": "01:55",
+  "segment_end": "02:33",
+  "steps_list": [
+    {
+      "step_caption": "Wash the burn with rose water and take 1 tsp of turmeric powder in a bowl.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Add 1 tbsp of mustard oil to the bowl.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Mix the ingredients well to make a fine paste.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Apply the paste on the burn and leave it for 30 minutes.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:33"
+    }
+  ],
+  "video_length": 154
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 13512,
+  "video_id": "OrICGR0zpvs",
+  "question": "how to floss under the retainer wire?",
+  "segment_start": "00:50",
+  "segment_end": "01:14",
+  "steps_list": [
+    {
+      "step_caption": "Cover a poking retainer wire with a small piece of orthodontic wax.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Insert a floss threader underneath the bonded retainer wire.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Pull the floss threader completely through to draw the floss under the retainer.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:14"
+    }
+  ],
+  "video_length": 210
+}

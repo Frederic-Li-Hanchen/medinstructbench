@@ -1,0 +1,30 @@
+{
+  "sample_id": 64574,
+  "video_id": "ON9FYOBpN-c",
+  "question": "how to do a doppler blood pressure test?",
+  "segment_start": "00:00",
+  "segment_end": "00:38",
+  "steps_list": [
+    {
+      "step_caption": "Place the blood pressure cuff on the patient's arm.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:08"
+    },
+    {
+      "step_caption": "Apply doppler gel to the arm.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Turn on the doppler and locate the pulse.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Pump the blood pressure cuff until the pulse stops.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:38"
+    }
+  ],
+  "video_length": 81
+}

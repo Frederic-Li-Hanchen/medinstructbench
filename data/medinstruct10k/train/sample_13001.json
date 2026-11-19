@@ -1,0 +1,35 @@
+{
+  "sample_id": 13001,
+  "video_id": "f0FsjQElvvM",
+  "question": "how to vent and flush a Mickey button gastrostomy tube",
+  "segment_start": "00:31",
+  "segment_end": "02:16",
+  "steps_list": [
+    {
+      "step_caption": "Pull the syringe plunger back to the 10ml mark.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Connect the syringe to the Mickey button.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Pull the syringe plunger up to vent the stomach.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Push the stomach contents back into the stomach.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Remove the syringe and prepare a water syringe to flush the line.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:16"
+    }
+  ],
+  "video_length": 158
+}

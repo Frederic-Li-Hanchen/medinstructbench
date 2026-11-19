@@ -1,0 +1,27 @@
+{
+  "sample_id": 661,
+  "question": "How to do wrist pronation and supination exercise with the weight for tennis elbow?",
+  "video_id": "BXAzcjxIHMg",
+  "segment_start": "05:55",
+  "segment_end": "06:19",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Hold a hammer upright by its handle to use as the weight for wrist pronation and supination.",
+      "step_caption_start": "05:55",
+      "step_caption_end": "06:01"
+    },
+    {
+      "step_caption": "Bend your elbow and keep it tucked at your side.",
+      "step_caption_start": "06:01",
+      "step_caption_end": "06:04"
+    },
+    {
+      "step_caption": "Rotate the forearm outward into supination, then back into pronation, and repeat.",
+      "step_caption_start": "06:04",
+      "step_caption_end": "06:19"
+    }
+  ],
+  "video_length": 437
+}

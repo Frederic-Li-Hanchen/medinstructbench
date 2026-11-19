@@ -1,0 +1,30 @@
+{
+  "sample_id": 48401,
+  "video_id": "pRV_7c1u82E",
+  "question": "how to remove a foreign object from the eye?",
+  "segment_start": "07:55",
+  "segment_end": "10:24",
+  "steps_list": [
+    {
+      "step_caption": "Use clean hands to remove the object from the eye.",
+      "step_caption_start": "07:55",
+      "step_caption_end": "08:41"
+    },
+    {
+      "step_caption": "Inspect the eye with a flashlight to ensure all debris is removed.",
+      "step_caption_start": "08:41",
+      "step_caption_end": "09:41"
+    },
+    {
+      "step_caption": "Apply eye drops to soothe the eye.",
+      "step_caption_start": "09:41",
+      "step_caption_end": "09:59"
+    },
+    {
+      "step_caption": "Inspect the eye again with a flashlight.",
+      "step_caption_start": "09:59",
+      "step_caption_end": "10:24"
+    }
+  ],
+  "video_length": 684
+}

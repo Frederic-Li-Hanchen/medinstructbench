@@ -1,0 +1,30 @@
+{
+  "sample_id": 70001,
+  "video_id": "_TRE0nYoRGQ",
+  "question": "how to put on and take off soft contact lenses?",
+  "segment_start": "00:54",
+  "segment_end": "03:53",
+  "steps_list": [
+    {
+      "step_caption": "Remove the contact lens by pulling the upper and lower eyelids open and pinching the lens off.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Clean and prepare the contact lens with saline solution in the palm of your hand.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Check that the contact lens is not inside out by ensuring it has a perfect bowl shape.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "03:26"
+    },
+    {
+      "step_caption": "Insert the contact lens by holding the eyelids open, placing the lens onto the eye, and slowly releasing the eyelids.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:53"
+    }
+  ],
+  "video_length": 335
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 24246,
+  "video_id": "1MP8wkXiz6A",
+  "question": "how to remove a foley catheter?",
+  "segment_start": "00:04",
+  "segment_end": "00:39",
+  "steps_list": [
+    {
+      "step_caption": "Explain the procedure and verify the patient's identity.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:10"
+    },
+    {
+      "step_caption": "Raise the bed to a comfortable working height and lower the side rail.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Close the curtain to ensure patient privacy.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Perform hand hygiene and put on clean gloves.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:39"
+    }
+  ],
+  "video_length": 133
+}

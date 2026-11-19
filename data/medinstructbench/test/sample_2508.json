@@ -1,0 +1,37 @@
+{
+  "sample_id": 2508,
+  "question": "How to treat the neck trigger point in the front of the neck with the thumb?",
+  "video_id": "WDsdNz2xzZ8",
+  "segment_start": "03:20",
+  "segment_end": "04:21",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Locate the sternocleidomastoid with your thumb and place it just behind the muscle.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Raise your elbow and move your thumb up to the top of the muscle.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Slide your thumb down the muscle, using the weight of your raised arm to apply pressure.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "03:59"
+    },
+    {
+      "step_caption": "Hold pressure on the tender spot for a few seconds until it releases.",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:03"
+    },
+    {
+      "step_caption": "Move a little farther down the muscle and hold again, continuing down as the pain eases.",
+      "step_caption_start": "04:03",
+      "step_caption_end": "04:21"
+    }
+  ],
+  "video_length": 311
+}

@@ -1,0 +1,45 @@
+{
+  "sample_id": 44032,
+  "video_id": "pbJodX3GNLM",
+  "question": "how to administer an emergency glucagon injection",
+  "segment_start": "01:10",
+  "segment_end": "03:25",
+  "steps_list": [
+    {
+      "step_caption": "Remove the cap off the syringe.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Empty the syringe liquid into the vial.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Swirl the vial around.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Withdraw 1 milliliter of the solution back into the syringe.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Use an alcohol wipe to clean the upper arm.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Insert the needle into the patient's arm and hold for three seconds before removing.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Turn the patient onto their side.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "03:25"
+    }
+  ],
+  "video_length": 268
+}

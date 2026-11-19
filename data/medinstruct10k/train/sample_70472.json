@@ -1,0 +1,30 @@
+{
+  "sample_id": 70472,
+  "video_id": "UAuHVKnXhjI",
+  "question": "how to treat a bee sting?",
+  "segment_start": "00:11",
+  "segment_end": "01:38",
+  "steps_list": [
+    {
+      "step_caption": "Calm the child down and give them a drink.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Wipe the sting site with a clean, moist cloth.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Apply a baking soda paste and a cold compress to the sting.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Give an analgesic and an antihistamine if the child remains upset.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:38"
+    }
+  ],
+  "video_length": 132
+}

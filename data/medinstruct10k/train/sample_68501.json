@@ -1,0 +1,35 @@
+{
+  "sample_id": 68501,
+  "video_id": "i75MYCbEjvQ",
+  "question": "how to make super ozonated water?",
+  "segment_start": "02:04",
+  "segment_end": "02:51",
+  "steps_list": [
+    {
+      "step_caption": "Fill a glass with water.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Drop the ozone stone into the glass of water.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Turn on the ozone machine to ozonate the water.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Remove the ozone stone from the glass.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Drink the super ozonated water.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "02:51"
+    }
+  ],
+  "video_length": 674
+}

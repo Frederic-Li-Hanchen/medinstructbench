@@ -1,0 +1,40 @@
+{
+  "sample_id": 68769,
+  "video_id": "_rs_M7knV1s",
+  "question": "how to use a nasal nebulizer?",
+  "segment_start": "00:15",
+  "segment_end": "01:15",
+  "steps_list": [
+    {
+      "step_caption": "Wash the components of the nasal nebulizer before use.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Place the compressor on a flat, dry surface and plug it into a wall outlet.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Attach the supply tubing to the output of the compressor.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Assemble the cup by placing the insert inside and the cover over it.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Connect the supply tubing to the cup's air inlet and place the cup in the compressor's holder.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Add saline and any prescribed medications into the assembled cup.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:15"
+    }
+  ],
+  "video_length": 183
+}

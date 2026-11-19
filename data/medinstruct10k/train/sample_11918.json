@@ -1,0 +1,20 @@
+{
+  "sample_id": 11918,
+  "video_id": "Fs5-EF9PQb4",
+  "question": "how to apply a pad to the patient?",
+  "segment_start": "00:55",
+  "segment_end": "01:16",
+  "steps_list": [
+    {
+      "step_caption": "Peel one pad from the yellow plastic liner.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Place the pad on the patient's bare skin and press firmly.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:16"
+    }
+  ],
+  "video_length": 199
+}

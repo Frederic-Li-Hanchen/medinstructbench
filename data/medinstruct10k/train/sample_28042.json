@@ -1,0 +1,25 @@
+{
+  "sample_id": 28042,
+  "video_id": "H-GtK6Vj-bo",
+  "question": "how to remove a foreign object from the ear canal using fine-tipped forceps",
+  "segment_start": "01:07",
+  "segment_end": "01:32",
+  "steps_list": [
+    {
+      "step_caption": "Remove the fine-tipped forceps from their sterile packaging.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Advance the forceps into the ear canal under direct visualization to locate the foreign body.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Securely grasp the foreign body with the forceps and gently extract it from the ear canal.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:32"
+    }
+  ],
+  "video_length": 293
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 51169,
+  "video_id": "hCi733zHvr8",
+  "question": "how to apply iodine on the skin?",
+  "segment_start": "05:26",
+  "segment_end": "06:08",
+  "steps_list": [
+    {
+      "step_caption": "Open the iodine bottle.",
+      "step_caption_start": "05:26",
+      "step_caption_end": "05:34"
+    },
+    {
+      "step_caption": "Squeeze the iodine on your hand.",
+      "step_caption_start": "05:34",
+      "step_caption_end": "05:39"
+    },
+    {
+      "step_caption": "Apply the iodine on the skin using a cotton swab.",
+      "step_caption_start": "05:39",
+      "step_caption_end": "06:08"
+    }
+  ],
+  "video_length": 730
+}

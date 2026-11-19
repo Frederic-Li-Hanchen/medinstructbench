@@ -1,0 +1,35 @@
+{
+  "sample_id": 54726,
+  "video_id": "8TPgS9fNMhk",
+  "question": "how to check if a defibrillator is working properly?",
+  "segment_start": "00:52",
+  "segment_end": "02:01",
+  "steps_list": [
+    {
+      "step_caption": "Turn the dial to any joule setting to let the screen boot up, then turn it back to the hourglass symbol.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Turn the dial to 150 joules to start the testing process.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Press the charge button and ensure the device is plugged in while it charges.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Press the shock button to initiate the shock and generate a printout.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Turn the dial off and check the printout to verify the joules match the setting.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "02:01"
+    }
+  ],
+  "video_length": 121
+}

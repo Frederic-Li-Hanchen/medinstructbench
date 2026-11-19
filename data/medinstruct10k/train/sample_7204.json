@@ -1,0 +1,30 @@
+{
+  "sample_id": 7204,
+  "video_id": "bzkZyzbqaKA",
+  "question": "how to use a nebulizer?",
+  "segment_start": "00:46",
+  "segment_end": "02:01",
+  "steps_list": [
+    {
+      "step_caption": "Twist off the top of the ampule, pour the medication into the cup, and close it.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Assemble the mouthpiece and T-piece, and attach them to the medication cup.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Connect one end of the hose to the compressor and the other end to the medication cup.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Turn on the compressor, put your mouth over the mouthpiece, and breathe normally.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:01"
+    }
+  ],
+  "video_length": 280
+}

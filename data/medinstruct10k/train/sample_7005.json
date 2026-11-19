@@ -1,0 +1,30 @@
+{
+  "sample_id": 7005,
+  "video_id": "p3yBBNM3l4Y",
+  "question": "how to check the identity of a patient?",
+  "segment_start": "04:33",
+  "segment_end": "04:57",
+  "steps_list": [
+    {
+      "step_caption": "Ask the patient to verbally confirm their name.",
+      "step_caption_start": "04:33",
+      "step_caption_end": "04:36"
+    },
+    {
+      "step_caption": "Reach for the patient's wrist to check their identity band.",
+      "step_caption_start": "04:36",
+      "step_caption_end": "04:41"
+    },
+    {
+      "step_caption": "Read the full name on the identity band aloud.",
+      "step_caption_start": "04:41",
+      "step_caption_end": "04:45"
+    },
+    {
+      "step_caption": "Confirm the patient's identity before proceeding to the next step.",
+      "step_caption_start": "04:45",
+      "step_caption_end": "04:57"
+    }
+  ],
+  "video_length": 602
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 17662,
+  "video_id": "MnlbnmyPm1k",
+  "question": "how to remove the ear plugs from the ears?",
+  "segment_start": "00:32",
+  "segment_end": "00:48",
+  "steps_list": [
+    {
+      "step_caption": "Press the earplug flat against the ear opening.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Press up behind the ear to loosen the earplug.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Grab the loosened earplug and remove it from the ear.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:48"
+    }
+  ],
+  "video_length": 49
+}

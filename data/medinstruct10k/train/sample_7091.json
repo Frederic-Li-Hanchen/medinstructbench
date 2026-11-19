@@ -1,0 +1,45 @@
+{
+  "sample_id": 7091,
+  "video_id": "n4wCkGvlCHw",
+  "question": "how to use a nebulizer?",
+  "segment_start": "00:21",
+  "segment_end": "02:01",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands thoroughly before setting up the nebulizer.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Place the compressor on a firm surface, avoiding the floor, and plug it into an electrical socket.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Connect the nebulizer to the compressor by pressing the tubing on firmly.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Twist open the single-dose medication vials and empty all their contents into the nebulizer.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Attach either the mouthpiece or the mask to the top of the nebulizer.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Sit the child upright, switch the compressor on, and keep the mask on them until the nebulizer begins to spit.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Switch off the compressor and disconnect the nebulizer to finish the treatment.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:01"
+    }
+  ],
+  "video_length": 198
+}

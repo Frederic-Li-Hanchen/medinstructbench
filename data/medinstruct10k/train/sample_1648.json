@@ -1,0 +1,25 @@
+{
+  "sample_id": 1648,
+  "video_id": "IVJqd8PqDG8",
+  "question": "how to perform a sacral colpopexy?",
+  "segment_start": "07:50",
+  "segment_end": "08:18",
+  "steps_list": [
+    {
+      "step_caption": "Perform a cystoscopy to inspect the bladder and ureters for any injuries.",
+      "step_caption_start": "07:50",
+      "step_caption_end": "08:05"
+    },
+    {
+      "step_caption": "Confirm ureteral patency by observing the efflux of blue dye from the ureters.",
+      "step_caption_start": "08:05",
+      "step_caption_end": "08:13"
+    },
+    {
+      "step_caption": "Conclude the sacral colpopexy procedure and observe the port sites.",
+      "step_caption_start": "08:13",
+      "step_caption_end": "08:18"
+    }
+  ],
+  "video_length": 571
+}

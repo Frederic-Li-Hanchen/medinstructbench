@@ -1,0 +1,25 @@
+{
+  "sample_id": 24312,
+  "video_id": "gniu7JUTmnY",
+  "question": "how to drape a client?",
+  "segment_start": "00:08",
+  "segment_end": "00:26",
+  "steps_list": [
+    {
+      "step_caption": "Unfold the drape.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:14"
+    },
+    {
+      "step_caption": "Fold the edges of the drape over the gloved hands.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Place the drape under the client's buttocks.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:26"
+    }
+  ],
+  "video_length": 294
+}

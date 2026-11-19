@@ -1,0 +1,30 @@
+{
+  "sample_id": 21941,
+  "video_id": "IfWiEqnVJYo",
+  "question": "how to give an injection",
+  "segment_start": "02:08",
+  "segment_end": "02:25",
+  "steps_list": [
+    {
+      "step_caption": "Pinch up the skin.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Push the needle straight into the skin.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Release the pinched skin.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Push down on the plunger.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:25"
+    }
+  ],
+  "video_length": 186
+}

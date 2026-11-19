@@ -1,0 +1,30 @@
+{
+  "sample_id": 23591,
+  "video_id": "SwJlZnu05Cw",
+  "question": "how to treat a baby who is choking?",
+  "segment_start": "02:24",
+  "segment_end": "03:18",
+  "steps_list": [
+    {
+      "step_caption": "Hold the baby in a recovery position with their head pointing downwards.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Deliver 5 back blows.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Turn the baby over and perform 5 chest thrusts.",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Repeat the cycle of 5 back blows and 5 chest thrusts, and call for an ambulance if the obstruction is not clear after 3 cycles.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:18"
+    }
+  ],
+  "video_length": 199
+}

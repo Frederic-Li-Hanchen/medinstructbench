@@ -1,0 +1,35 @@
+{
+  "sample_id": 71221,
+  "video_id": "7IKk3JYXBGA",
+  "question": "how to flush the eye?",
+  "segment_start": "00:25",
+  "segment_end": "01:51",
+  "steps_list": [
+    {
+      "step_caption": "Place water in a squirt bottle.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Place a cloth next to the eye and tilt the head back.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Open the eye to look for debris.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Flush the eye with the eye wash solution or water.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Blink and dry the side of the face to see if the irritation is gone.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:51"
+    }
+  ],
+  "video_length": 124
+}

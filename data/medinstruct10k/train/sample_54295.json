@@ -1,0 +1,30 @@
+{
+  "sample_id": 54295,
+  "video_id": "naURIiD1G_0",
+  "question": "how to inject insulin in an angle of 45 degrees?",
+  "segment_start": "05:31",
+  "segment_end": "07:02",
+  "steps_list": [
+    {
+      "step_caption": "cleanse the injection area with cotton",
+      "step_caption_start": "05:31",
+      "step_caption_end": "05:45"
+    },
+    {
+      "step_caption": "get the syringe and hold it like a dart",
+      "step_caption_start": "05:45",
+      "step_caption_end": "06:17"
+    },
+    {
+      "step_caption": "pinch the arm slightly and insert the needle in a 45 degrees angle and inject medication",
+      "step_caption_start": "06:17",
+      "step_caption_end": "06:48"
+    },
+    {
+      "step_caption": "remove the needle and gently massage the injection area",
+      "step_caption_start": "06:48",
+      "step_caption_end": "07:02"
+    }
+  ],
+  "video_length": 430
+}

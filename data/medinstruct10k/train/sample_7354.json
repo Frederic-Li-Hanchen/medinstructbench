@@ -1,0 +1,20 @@
+{
+  "sample_id": 7354,
+  "video_id": "O9rWPWS_d9Q",
+  "question": "how to rinse a patient's teeth after applying plaque-disclosing solution",
+  "segment_start": "00:40",
+  "segment_end": "00:55",
+  "steps_list": [
+    {
+      "step_caption": "Rinse the teeth with a water syringe while using a suction tube to clear the liquid.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Remove the water syringe and suction tube from the patient's mouth.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:55"
+    }
+  ],
+  "video_length": 88
+}

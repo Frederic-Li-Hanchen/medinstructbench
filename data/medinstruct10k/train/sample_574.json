@@ -1,0 +1,30 @@
+{
+  "sample_id": 574,
+  "video_id": "mo_T0qkNDwM",
+  "question": "how to treat a stiff neck by tracking the opening and closing of the mouth?",
+  "segment_start": "01:08",
+  "segment_end": "02:23",
+  "steps_list": [
+    {
+      "step_caption": "Place the tongue on the roof of the mouth to create a seal",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Track the opening and closing of the mouth with fingers",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Add resistance while opening or closing the mouth",
+      "step_caption_start": "01:38",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Perform the movements slowly and with control from a side profile",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:23"
+    }
+  ],
+  "video_length": 189
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 44400,
+  "video_id": "4qWLO4CJQQI",
+  "question": "how to make a charcoal poultice?",
+  "segment_start": "18:01",
+  "segment_end": "21:20",
+  "steps_list": [
+    {
+      "step_caption": "Get paper towels to make the poultice.",
+      "step_caption_start": "18:01",
+      "step_caption_end": "18:28"
+    },
+    {
+      "step_caption": "Mix the charcoal in a bowl.",
+      "step_caption_start": "18:28",
+      "step_caption_end": "19:56"
+    },
+    {
+      "step_caption": "Spread the mixture onto the paper towel and cover it with another sheet.",
+      "step_caption_start": "19:56",
+      "step_caption_end": "20:23"
+    },
+    {
+      "step_caption": "Apply the poultice to the affected area and secure it with plastic.",
+      "step_caption_start": "20:23",
+      "step_caption_end": "21:20"
+    }
+  ],
+  "video_length": 1709
+}

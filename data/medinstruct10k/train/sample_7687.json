@@ -1,0 +1,20 @@
+{
+  "sample_id": 7687,
+  "video_id": "W6LQ8I5YFWA",
+  "question": "how to stabilize an impaled object using a bandage",
+  "segment_start": "00:40",
+  "segment_end": "01:44",
+  "steps_list": [
+    {
+      "step_caption": "Leave the impaled object in place and prepare to bandage the area.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Wrap a bandage around the impaled object to stabilize it.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 171
+}

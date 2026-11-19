@@ -1,0 +1,25 @@
+{
+  "sample_id": 20316,
+  "video_id": "msRft-g-k_s",
+  "question": "how to identify unconscious people?",
+  "segment_start": "00:18",
+  "segment_end": "00:41",
+  "steps_list": [
+    {
+      "step_caption": "Observe the signs of an emergency",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Check for the patient's consciousness",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Call for emergency help",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:41"
+    }
+  ],
+  "video_length": 263
+}

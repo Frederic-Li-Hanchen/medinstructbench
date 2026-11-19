@@ -1,0 +1,25 @@
+{
+  "sample_id": 45487,
+  "video_id": "RbKdATHa0hc",
+  "question": "how to perform earwax removal with an irrigation device and a lighted probe?",
+  "segment_start": "03:40",
+  "segment_end": "04:06",
+  "steps_list": [
+    {
+      "step_caption": "Set up the patient for ear irrigation",
+      "step_caption_start": "03:40",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Examine the ear canal with a lighted probe",
+      "step_caption_start": "03:46",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Clear the ear canal with a lighted curette",
+      "step_caption_start": "03:51",
+      "step_caption_end": "04:06"
+    }
+  ],
+  "video_length": 632
+}

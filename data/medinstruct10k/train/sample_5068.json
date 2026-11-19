@@ -1,0 +1,25 @@
+{
+  "sample_id": 5068,
+  "video_id": "0rEa-d6Db2c",
+  "question": "how to stop the bleeding with pine sap?",
+  "segment_start": "01:28",
+  "segment_end": "02:35",
+  "steps_list": [
+    {
+      "step_caption": "Clean the wound with a rag.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Put pressure on the wound.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Look for pine sap on the tree.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:35"
+    }
+  ],
+  "video_length": 419
+}

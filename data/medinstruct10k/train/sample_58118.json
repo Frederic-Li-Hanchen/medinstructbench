@@ -1,0 +1,60 @@
+{
+  "sample_id": 58118,
+  "video_id": "zmnSaWFnPEc",
+  "question": "how to perform chest compressions if you don’t have an aed",
+  "segment_start": "00:11",
+  "segment_end": "01:57",
+  "steps_list": [
+    {
+      "step_caption": "Call 911.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:20"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Give 2 rescue breaths.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Give 2 rescue breaths.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Give 2 rescue breaths.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Give 2 rescue breaths.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Repeat this cycle until help arrives.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:57"
+    }
+  ],
+  "video_length": 121
+}

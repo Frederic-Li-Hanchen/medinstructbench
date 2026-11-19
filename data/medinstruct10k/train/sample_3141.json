@@ -1,0 +1,40 @@
+{
+  "sample_id": 3141,
+  "video_id": "B76oGAFKb28",
+  "question": "how to assess the knee for arthritis?",
+  "segment_start": "00:24",
+  "segment_end": "01:54",
+  "steps_list": [
+    {
+      "step_caption": "Gain consent.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Assess the gait.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Inspect the knee joints from all angles.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Assess the temperature of both knee joints.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Palpate the knee joint.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Repeat palpation on the other knee joint.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "01:54"
+    }
+  ],
+  "video_length": 326
+}

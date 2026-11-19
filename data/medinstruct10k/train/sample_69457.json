@@ -1,0 +1,35 @@
+{
+  "sample_id": 69457,
+  "video_id": "ZISbTH3GGq4",
+  "question": "how to use a disposable auto injector?",
+  "segment_start": "00:19",
+  "segment_end": "02:50",
+  "steps_list": [
+    {
+      "step_caption": "Familiarize yourself with the features and safety mechanisms of the auto injector.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Remove the cap from the auto injector.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Press and hold the auto injector against the injection site at a 90-degree angle.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Push and release the activation button to start the injection, waiting for the two audible clicks.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Remove the device from the injection site and allow the needle cover to lock.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:50"
+    }
+  ],
+  "video_length": 175
+}

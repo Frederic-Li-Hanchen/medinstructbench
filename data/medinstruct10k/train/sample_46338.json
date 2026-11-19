@@ -1,0 +1,20 @@
+{
+  "sample_id": 46338,
+  "video_id": "gRnHosfhhv8",
+  "question": "how to perform an otoscopic examination of the ear canal?",
+  "segment_start": "08:10",
+  "segment_end": "08:26",
+  "steps_list": [
+    {
+      "step_caption": "Insert the otoscope into the ear canal.",
+      "step_caption_start": "08:10",
+      "step_caption_end": "08:13"
+    },
+    {
+      "step_caption": "Examine the ear canal.",
+      "step_caption_start": "08:13",
+      "step_caption_end": "08:26"
+    }
+  ],
+  "video_length": 855
+}

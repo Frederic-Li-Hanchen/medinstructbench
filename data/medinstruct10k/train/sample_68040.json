@@ -1,0 +1,30 @@
+{
+  "sample_id": 68040,
+  "video_id": "dQRx-U9dkVw",
+  "question": "how to apply a cold compress on the skin?",
+  "segment_start": "02:25",
+  "segment_end": "03:27",
+  "steps_list": [
+    {
+      "step_caption": "Cover the ice bag with a cotton flannel or a towel.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Apply the cold compress on the skin and remove it after a maximum time of one hour.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Examine the skin after applying the cold compress and record the client's response.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Clean the equipment and wash your hands.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:27"
+    }
+  ],
+  "video_length": 447
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 19077,
+  "video_id": "U-q-fAwCM8U",
+  "question": "how to self-tape the thumb to prevent abduction?",
+  "segment_start": "00:10",
+  "segment_end": "01:55",
+  "steps_list": [
+    {
+      "step_caption": "Place the end of the tape on the dorsal part of the hand and wrap it around the wrist to form a base anchor.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Keep the thumb in relative abduction and wrap the tape around it, allowing the tape to crease slightly as it passes through the web space.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Bring the tape around the back of the hand, wrap it around the thumb a second time, and continue the wrap across the dorsal hand.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Apply a final loop around the thumb from a slightly different angle, wrap the remaining tape around the wrist, and tear it to secure the end.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:55"
+    }
+  ],
+  "video_length": 114
+}

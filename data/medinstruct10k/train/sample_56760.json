@@ -1,0 +1,30 @@
+{
+  "sample_id": 56760,
+  "video_id": "vT7crUNtfXo",
+  "question": "how to perform a catheterization?",
+  "segment_start": "00:05",
+  "segment_end": "01:38",
+  "steps_list": [
+    {
+      "step_caption": "Clean the penis using a sterile gauze.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Wipe the surrounding area using forceps and gauze.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Place a fenestrated sterile drape over the penis.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Hold the penis at a 90-degree angle to apply instillagel into the urethra.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:38"
+    }
+  ],
+  "video_length": 257
+}

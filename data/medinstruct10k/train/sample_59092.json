@@ -1,0 +1,30 @@
+{
+  "sample_id": 59092,
+  "video_id": "bLsa-TjOxYk",
+  "question": "how to clean the hearing aid?",
+  "segment_start": "00:26",
+  "segment_end": "01:58",
+  "steps_list": [
+    {
+      "step_caption": "open the battery door and take the battery out",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "wipe off the build up on the outside with a paper towel",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "brush the mic and crevices with a toothbrush",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "wipe the earpiece off with a paper towel",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:58"
+    }
+  ],
+  "video_length": 167
+}

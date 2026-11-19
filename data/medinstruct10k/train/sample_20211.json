@@ -1,0 +1,25 @@
+{
+  "sample_id": 20211,
+  "video_id": "toStEtTx5zo",
+  "question": "how to perform compressions and breaths on an infant?",
+  "segment_start": "04:10",
+  "segment_end": "04:49",
+  "steps_list": [
+    {
+      "step_caption": "Position two bent fingers on the infant's chest just below the nipple line.",
+      "step_caption_start": "04:10",
+      "step_caption_end": "04:16"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions to a depth of one-third to one-half the chest width.",
+      "step_caption_start": "04:16",
+      "step_caption_end": "04:29"
+    },
+    {
+      "step_caption": "Deliver two rescue breaths and continue the CPR cycles.",
+      "step_caption_start": "04:29",
+      "step_caption_end": "04:49"
+    }
+  ],
+  "video_length": 297
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 6461,
+  "video_id": "rP7kJFG5Uvk",
+  "question": "how to treat sneezing and runny nose?",
+  "segment_start": "00:32",
+  "segment_end": "01:14",
+  "steps_list": [
+    {
+      "step_caption": "Act quickly at the first symptoms of a cold.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Use an over-the-counter mucus thinner.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Close one nostril and blow gently through the other.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Eat chicken soup.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Drink a cup of tea or place a warm washcloth on your cheeks.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Call your doctor if your symptoms have not improved.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:14"
+    }
+  ],
+  "video_length": 87
+}

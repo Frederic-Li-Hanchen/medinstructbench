@@ -1,0 +1,40 @@
+{
+  "sample_id": 12111,
+  "video_id": "lpHkpBx2Lcs",
+  "question": "how to perform cardiopulmonary resuscitation using a cpr device",
+  "segment_start": "03:41",
+  "segment_end": "03:59",
+  "steps_list": [
+    {
+      "step_caption": "Remove the CPR device from its package",
+      "step_caption_start": "03:41",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Place the CPR device on the center of the patient's chest",
+      "step_caption_start": "03:44",
+      "step_caption_end": "03:48"
+    },
+    {
+      "step_caption": "Place the heel of one hand on the CPR device",
+      "step_caption_start": "03:48",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Place your other hand on top of the first hand",
+      "step_caption_start": "03:51",
+      "step_caption_end": "03:54"
+    },
+    {
+      "step_caption": "Lean over the patient with straight elbows",
+      "step_caption_start": "03:54",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Start CPR by pressing down on the CPR device",
+      "step_caption_start": "03:56",
+      "step_caption_end": "03:59"
+    }
+  ],
+  "video_length": 271
+}

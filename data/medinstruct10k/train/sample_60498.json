@@ -1,0 +1,35 @@
+{
+  "sample_id": 60498,
+  "video_id": "bUR75vHYzGQ",
+  "question": "how to brush someone else's teeth",
+  "segment_start": "02:38",
+  "segment_end": "03:57",
+  "steps_list": [
+    {
+      "step_caption": "Brush the top and bottom teeth on the right side.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Brush the top and bottom teeth on the left side.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Brush the front teeth.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Hold the person's head steady if they resist.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:38"
+    },
+    {
+      "step_caption": "Give the person water to spit into.",
+      "step_caption_start": "03:38",
+      "step_caption_end": "03:57"
+    }
+  ],
+  "video_length": 263
+}

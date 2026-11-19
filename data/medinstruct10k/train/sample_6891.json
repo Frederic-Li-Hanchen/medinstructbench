@@ -1,0 +1,25 @@
+{
+  "sample_id": 6891,
+  "video_id": "1SkWAa61esQ",
+  "question": "how to wash nebulizer parts with tap water and dish detergent?",
+  "segment_start": "00:34",
+  "segment_end": "01:09",
+  "steps_list": [
+    {
+      "step_caption": "Fill a bowl with tap water.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Add dish detergent to the water.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Wash the parts in the soapy water.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:09"
+    }
+  ],
+  "video_length": 71
+}

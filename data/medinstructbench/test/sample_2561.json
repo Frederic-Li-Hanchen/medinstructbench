@@ -1,0 +1,27 @@
+{
+  "sample_id": 2561,
+  "question": "How to apply pressure on arterial bleeding?",
+  "video_id": "wA4ps2Bw1e0",
+  "segment_start": "00:15",
+  "segment_end": "00:39",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Apply firm, direct pressure to the bleeding wound if there are no bone fractures.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "If it leaks through, add more bandage on top of the soaked dressing without removing the bottom layer.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Elevate the injured arm above the heart if there is no fracture or spinal injury.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:39"
+    }
+  ],
+  "video_length": 100
+}

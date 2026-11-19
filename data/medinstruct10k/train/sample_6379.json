@@ -1,0 +1,45 @@
+{
+  "sample_id": 6379,
+  "video_id": "iicZvG8OLAA",
+  "question": "how to treat a cough at home?",
+  "segment_start": "00:30",
+  "segment_end": "01:13",
+  "steps_list": [
+    {
+      "step_caption": "Add half a teaspoon of turmeric powder to a bowl.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Pour half a cup of milk into the bowl.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Add half a teaspoon of honey to the mixture and mix well.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Place half a teaspoon of garlic in another bowl.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Add half a teaspoon of honey to the garlic.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Pour one teaspoon of apple cider vinegar into the mixture.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Add one teaspoon of water.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:13"
+    }
+  ],
+  "video_length": 126
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 62496,
+  "video_id": "HwTXKhHj-LM",
+  "question": "how to apply a poultice to the skin?",
+  "segment_start": "00:09",
+  "segment_end": "01:20",
+  "steps_list": [
+    {
+      "step_caption": "Crush the herbs to be used in the poultice.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Grind dried herbs in a mortar to form a powder.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Place the herb on a piece of gauze.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Pour hot water over the herbs to warm them up.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Apply the poultice to the affected area.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:20"
+    }
+  ],
+  "video_length": 80
+}

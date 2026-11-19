@@ -1,0 +1,27 @@
+{
+  "sample_id": 2848,
+  "question": "How can I do shoulder extension stretch to help improve mobility in my shoulder?",
+  "video_id": "1PdyCdtkcGk",
+  "segment_start": "04:28",
+  "segment_end": "04:56",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Grab the head of the golf club (or similar stick) in your right hand down by your side.",
+      "step_caption_start": "04:28",
+      "step_caption_end": "04:31"
+    },
+    {
+      "step_caption": "Raise your left arm high in front of you, holding the upper end of the club.",
+      "step_caption_start": "04:31",
+      "step_caption_end": "04:34"
+    },
+    {
+      "step_caption": "Use your left arm to push your right arm back behind you as far as comfortable and hold the stretch for 20 seconds, repeating for three holds.",
+      "step_caption_start": "04:34",
+      "step_caption_end": "04:56"
+    }
+  ],
+  "video_length": 824
+}

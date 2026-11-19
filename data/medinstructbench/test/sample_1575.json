@@ -1,0 +1,42 @@
+{
+  "sample_id": 1575,
+  "question": "How to perform cat-cow exercises to treat hiatal hernias?",
+  "video_id": "2Wgylrijzlg",
+  "segment_start": "03:23",
+  "segment_end": "04:36",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Roll over from sitting onto your hands and knees.",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "Position your hands directly underneath your shoulders.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "03:48"
+    },
+    {
+      "step_caption": "Place your knees about hip-width apart.",
+      "step_caption_start": "03:48",
+      "step_caption_end": "03:53"
+    },
+    {
+      "step_caption": "Breathe in and move into cow pose, dropping your hips and looking up or forward.",
+      "step_caption_start": "03:53",
+      "step_caption_end": "04:04"
+    },
+    {
+      "step_caption": "Breathe out and move into cat pose, tucking your chin and arching your back up as much as you can.",
+      "step_caption_start": "04:04",
+      "step_caption_end": "04:11"
+    },
+    {
+      "step_caption": "Continue alternating between cow and cat poses, pausing about three seconds each way, for about five repetitions of each.",
+      "step_caption_start": "04:11",
+      "step_caption_end": "04:36"
+    }
+  ],
+  "video_length": 539
+}

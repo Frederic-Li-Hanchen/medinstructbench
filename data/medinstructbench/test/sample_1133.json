@@ -1,0 +1,32 @@
+{
+  "sample_id": 1133,
+  "question": "How to fix trigger finger?",
+  "video_id": "ZzhCckK5sYA",
+  "segment_start": "00:48",
+  "segment_end": "01:21",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Work on the structures above the finger, such as the hand, wrist, forearm and elbow.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Identify the underused muscles of the hand and finger.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Strengthen the underused muscles to restore balanced stress across the finger's pulley system.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Create gapping and joint mobility in the affected finger.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:21"
+    }
+  ],
+  "video_length": 104
+}

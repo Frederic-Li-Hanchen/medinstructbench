@@ -1,0 +1,25 @@
+{
+  "sample_id": 56218,
+  "video_id": "vZvY_pPfLKQ",
+  "question": "how to give breathing to an infant?",
+  "segment_start": "01:57",
+  "segment_end": "02:36",
+  "steps_list": [
+    {
+      "step_caption": "Hold the airway open and take a normal breath.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Cover the infant's mouth and nose and give two breaths while watching the chest rise.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Go back to the position to give compressions.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:36"
+    }
+  ],
+  "video_length": 187
+}

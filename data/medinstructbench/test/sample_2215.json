@@ -1,0 +1,22 @@
+{
+  "sample_id": 2215,
+  "question": "How to check the airway for anything that can block it?",
+  "video_id": "6yMqkqonvQ8",
+  "segment_start": "00:19",
+  "segment_end": "00:45",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Ensure the tongue has not fallen back into the throat and is not obstructing the patient's breathing.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Check inside the mouth for liquid, loose teeth or anything else that could obstruct the airway.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:45"
+    }
+  ],
+  "video_length": 203
+}

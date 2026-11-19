@@ -1,0 +1,22 @@
+{
+  "sample_id": 1986,
+  "question": "How to make a fist with the thumb to perform the Heimlich maneuver?",
+  "video_id": "SqpcTF2HFvg",
+  "segment_start": "00:24",
+  "segment_end": "00:29",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Stand behind the person.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Make a fist with your thumb.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:29"
+    }
+  ],
+  "video_length": 55
+}

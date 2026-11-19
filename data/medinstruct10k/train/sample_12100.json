@@ -1,0 +1,20 @@
+{
+  "sample_id": 12100,
+  "video_id": "zKRib8of1SA",
+  "question": "how to deliver a shock and perform chest compressions using an AED?",
+  "segment_start": "02:52",
+  "segment_end": "03:02",
+  "steps_list": [
+    {
+      "step_caption": "Press the shock button",
+      "step_caption_start": "02:52",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Perform chest compressions",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:02"
+    }
+  ],
+  "video_length": 205
+}

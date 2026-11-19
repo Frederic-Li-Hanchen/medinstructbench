@@ -1,0 +1,25 @@
+{
+  "sample_id": 58004,
+  "video_id": "JpGuSxDQ8js",
+  "question": "how to take a temperature?",
+  "segment_start": "01:18",
+  "segment_end": "02:43",
+  "steps_list": [
+    {
+      "step_caption": "Turn on and prepare the thermometer.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Place the thermometer under the tongue and hold it until it beeps.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Remove the thermometer and read the temperature.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:43"
+    }
+  ],
+  "video_length": 534
+}

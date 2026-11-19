@@ -1,0 +1,25 @@
+{
+  "sample_id": 47103,
+  "video_id": "h6HjPPEvuhQ",
+  "question": "how to pack a wound?",
+  "segment_start": "05:28",
+  "segment_end": "06:16",
+  "steps_list": [
+    {
+      "step_caption": "Present the hemostatic gauze.",
+      "step_caption_start": "05:28",
+      "step_caption_end": "05:39"
+    },
+    {
+      "step_caption": "Put your finger in the wound to locate the artery.",
+      "step_caption_start": "05:39",
+      "step_caption_end": "05:57"
+    },
+    {
+      "step_caption": "Pack the wound by pulling and tucking the gauze.",
+      "step_caption_start": "05:57",
+      "step_caption_end": "06:16"
+    }
+  ],
+  "video_length": 623
+}

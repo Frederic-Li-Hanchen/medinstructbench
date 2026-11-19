@@ -1,0 +1,52 @@
+{
+  "sample_id": 2606,
+  "question": "How to treat cuts and scrapes?",
+  "video_id": "YNwqdR0JaqE",
+  "segment_start": "00:12",
+  "segment_end": "00:49",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Press sterile gauze or a clean cloth firmly on the wound until the bleeding stops.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:16"
+    },
+    {
+      "step_caption": "Rinse the wound under cool, gentle running water.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Remove debris by gently rubbing the wound with a clean cloth.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Remove remaining debris with clean tweezers.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Do not apply disinfecting solutions to the wound.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Cover the wound with a bandage until a scab forms.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Change the dressing daily, or more often if it gets wet or dirty.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Leave the wound uncovered once a scab has formed.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:49"
+    }
+  ],
+  "video_length": 56
+}

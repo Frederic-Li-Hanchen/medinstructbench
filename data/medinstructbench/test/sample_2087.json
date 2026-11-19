@@ -1,0 +1,37 @@
+{
+  "sample_id": 2087,
+  "question": "How can I do dolphin press exercise to strengthen the weak serratus anterior muscle?",
+  "video_id": "wVw1QBIyYv8",
+  "segment_start": "08:38",
+  "segment_end": "09:23",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Kneel on all fours with forearms on the floor and elbows bent.",
+      "step_caption_start": "08:38",
+      "step_caption_end": "08:43"
+    },
+    {
+      "step_caption": "Straighten the legs onto the toes to move into a forearm plank.",
+      "step_caption_start": "08:43",
+      "step_caption_end": "08:50"
+    },
+    {
+      "step_caption": "Tuck the chin toward the chest.",
+      "step_caption_start": "08:50",
+      "step_caption_end": "08:53"
+    },
+    {
+      "step_caption": "Rock backward, lifting the hips toward the ceiling and lowering the head, then return to plank, repeating 10 to 15 times with a 5-second hold.",
+      "step_caption_start": "08:53",
+      "step_caption_end": "09:20"
+    },
+    {
+      "step_caption": "Lower the knees to the floor and rest before repeating the cycle.",
+      "step_caption_start": "09:20",
+      "step_caption_end": "09:23"
+    }
+  ],
+  "video_length": 677
+}

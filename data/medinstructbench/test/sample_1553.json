@@ -1,0 +1,32 @@
+{
+  "sample_id": 1553,
+  "question": "How to perform side bends to treat neck pain from a pinched nerve?",
+  "video_id": "_WrqTD33nDM",
+  "segment_start": "08:15",
+  "segment_end": "09:03",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit upright in a good posture.",
+      "step_caption_start": "08:15",
+      "step_caption_end": "08:27"
+    },
+    {
+      "step_caption": "Side bend the neck toward the side of the symptoms.",
+      "step_caption_start": "08:27",
+      "step_caption_end": "08:33"
+    },
+    {
+      "step_caption": "Tuck the chin.",
+      "step_caption_start": "08:33",
+      "step_caption_end": "08:35"
+    },
+    {
+      "step_caption": "Side bend the head toward the painful side while keeping the chin tucked.",
+      "step_caption_start": "08:35",
+      "step_caption_end": "09:03"
+    }
+  ],
+  "video_length": 600
+}

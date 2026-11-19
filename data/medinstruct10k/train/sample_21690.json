@@ -1,0 +1,25 @@
+{
+  "sample_id": 21690,
+  "video_id": "nCoIWHyBodQ",
+  "question": "how to blot skin lesions on the chin during a dermatological treatment?",
+  "segment_start": "01:22",
+  "segment_end": "01:39",
+  "steps_list": [
+    {
+      "step_caption": "Retrieve a piece of gauze to blot the lesions.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Blot the skin lesions with the gauze.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Remove the gauze from the area.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:39"
+    }
+  ],
+  "video_length": 220
+}

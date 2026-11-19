@@ -1,0 +1,30 @@
+{
+  "sample_id": 11291,
+  "video_id": "Uc-PQ3iAq4I",
+  "question": "how to apply tape to the foot?",
+  "segment_start": "00:17",
+  "segment_end": "02:00",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient prone with their feet hanging off the edge of the table.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Apply an anchor strip of tape around the edge of the foot from medial to lateral.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Apply additional strips of tape across the sole of the foot from medial to lateral, working towards the heel.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Apply a final anchor strip around the foot to secure the tape.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "02:00"
+    }
+  ],
+  "video_length": 142
+}

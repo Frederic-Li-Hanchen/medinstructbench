@@ -1,0 +1,25 @@
+{
+  "sample_id": 5938,
+  "video_id": "L3Ei6s7vSo0",
+  "question": "how to splint a separated shoulder?",
+  "segment_start": "00:00",
+  "segment_end": "00:37",
+  "steps_list": [
+    {
+      "step_caption": "Hold the arm in the position it is found in.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Take a triangular bandage and open it.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Let the bandage flop open and peel it so it is as broad as it can go.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:37"
+    }
+  ],
+  "video_length": 174
+}

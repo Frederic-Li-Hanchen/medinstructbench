@@ -1,0 +1,30 @@
+{
+  "sample_id": 28660,
+  "video_id": "rv6Fhkgb9bo",
+  "question": "how to measure blood pressure manually with a stethoscope and sphygmomanometer?",
+  "segment_start": "02:17",
+  "segment_end": "04:04",
+  "steps_list": [
+    {
+      "step_caption": "Expose the patient's upper arm.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Wrap the blood pressure cuff around the patient's upper arm.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Inflate the cuff while feeling the radial pulse to estimate systolic pressure.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Place the stethoscope over the brachial artery and inflate the cuff.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "04:04"
+    }
+  ],
+  "video_length": 460
+}

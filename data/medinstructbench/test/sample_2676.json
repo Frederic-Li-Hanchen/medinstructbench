@@ -1,0 +1,52 @@
+{
+  "sample_id": 2676,
+  "question": "How to check for diastasis recti abdominal separation?",
+  "video_id": "2sQWVVjxSoU",
+  "segment_start": "02:10",
+  "segment_end": "03:55",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back on the table with your knees bent in a relaxed position.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Place three fingers of one hand vertically at the belly button.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Place the other hand behind your head.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Lift your head off the table to tense the abdominal muscles.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Slowly palpate up the midline connective tissue to about two to three inches above the belly button.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Palpate down the midline to about two to three inches below the belly button, feeling for the width of any separation.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Turn your fingers horizontally to measure the width of the separation.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Push down into the linea alba to assess whether the connective tissue feels firm or soft.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "03:55"
+    }
+  ],
+  "video_length": 290
+}

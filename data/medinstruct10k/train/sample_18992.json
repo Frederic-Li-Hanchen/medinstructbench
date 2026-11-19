@@ -1,0 +1,35 @@
+{
+  "sample_id": 18992,
+  "video_id": "kaAs47A7f-s",
+  "question": "how to apply tension relief tape to the back of the neck?",
+  "segment_start": "00:43",
+  "segment_end": "04:27",
+  "steps_list": [
+    {
+      "step_caption": "Position the person by stretching the skin on the back of their neck.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Apply the first strip of tape.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Apply the second strip of tape.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Apply the third strip of tape.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Rub the tape to activate the adhesive.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "04:27"
+    }
+  ],
+  "video_length": 312
+}

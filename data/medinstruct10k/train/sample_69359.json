@@ -1,0 +1,25 @@
+{
+  "sample_id": 69359,
+  "video_id": "aO0xyXRPyCE",
+  "question": "how to go down stairs with crutches and a railing",
+  "segment_start": "04:08",
+  "segment_end": "04:27",
+  "steps_list": [
+    {
+      "step_caption": "Start close to the edge of the top stair.",
+      "step_caption_start": "04:08",
+      "step_caption_end": "04:12"
+    },
+    {
+      "step_caption": "Place your crutch on the stair below, followed by your injured leg.",
+      "step_caption_start": "04:12",
+      "step_caption_end": "04:21"
+    },
+    {
+      "step_caption": "Place your weight on your hands and step down with your good leg.",
+      "step_caption_start": "04:21",
+      "step_caption_end": "04:27"
+    }
+  ],
+  "video_length": 430
+}

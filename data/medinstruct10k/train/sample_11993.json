@@ -1,0 +1,20 @@
+{
+  "sample_id": 11993,
+  "video_id": "RwO5JJ66VZA",
+  "question": "how to check for breathing and give rescue breaths",
+  "segment_start": "04:15",
+  "segment_end": "04:34",
+  "steps_list": [
+    {
+      "step_caption": "Lean close to the person's face and check for breathing for ten seconds.",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:24"
+    },
+    {
+      "step_caption": "Pinch the nose and give two rescue breaths if the person is not breathing.",
+      "step_caption_start": "04:24",
+      "step_caption_end": "04:34"
+    }
+  ],
+  "video_length": 1067
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 464,
+  "question": "How to gain strength on the leg using single leg deadlift  exercise after ACL reconstruction surgery?  ",
+  "video_id": "ZWu9MSC6WMw",
+  "segment_start": "03:27",
+  "segment_end": "04:02",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Holding a dumbbell, stand on one leg, hinge forward to touch the weight to the floor while driving the non-stance leg back, then return to standing with the knee raised.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Switch sides and perform the single leg deadlift on the other leg, driving the heel back and returning the knee up in front.",
+      "step_caption_start": "03:37",
+      "step_caption_end": "03:54"
+    },
+    {
+      "step_caption": "Alternate back to the first leg and perform another single leg deadlift, touching the dumbbell toward the floor.",
+      "step_caption_start": "03:54",
+      "step_caption_end": "04:02"
+    }
+  ],
+  "video_length": 782
+}

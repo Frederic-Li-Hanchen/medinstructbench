@@ -1,0 +1,35 @@
+{
+  "sample_id": 70415,
+  "video_id": "Kih6922gd5c",
+  "question": "how to monitor the patient using a defibrillator?",
+  "segment_start": "01:43",
+  "segment_end": "04:12",
+  "steps_list": [
+    {
+      "step_caption": "Connect the ECG leads to monitor the patient",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Press the lead button to monitor through lead two",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Adjust the scale to get the optimum wave size",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Stop chest compressions to analyze the waveform",
+      "step_caption_start": "02:37",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Prepare the defibrillator and deliver a shock to the patient",
+      "step_caption_start": "03:00",
+      "step_caption_end": "04:12"
+    }
+  ],
+  "video_length": 356
+}

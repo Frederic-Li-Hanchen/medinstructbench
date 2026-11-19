@@ -1,0 +1,35 @@
+{
+  "sample_id": 16149,
+  "video_id": "88sDkozPNQ0",
+  "question": "how to measure pronation and supination of the forearm?",
+  "segment_start": "00:35",
+  "segment_end": "01:55",
+  "steps_list": [
+    {
+      "step_caption": "Have the patient stand with 90 degrees of elbow flexion and the forearm in a neutral position.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Turn the palm down to pronate the arm.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Place the fulcrum proximal to the ulnar styloid process, the stationary arm parallel to the anterior midline of the humerus, and the moving arm across the dorsal aspect of the distal radius and ulna.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Start in neutral and turn the palm up to supinate the arm.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Place the fulcrum proximal to the ulnar styloid process, the moving arm across the volar aspect of the radius and ulna, and the stationary arm parallel to the anterior midline of the humerus.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:55"
+    }
+  ],
+  "video_length": 114
+}

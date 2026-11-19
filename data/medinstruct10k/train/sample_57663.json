@@ -1,0 +1,40 @@
+{
+  "sample_id": 57663,
+  "video_id": "qnkb3vH4NGY",
+  "question": "how to perform female urinary catheterization?",
+  "segment_start": "03:58",
+  "segment_end": "06:40",
+  "steps_list": [
+    {
+      "step_caption": "Connect the sterile water syringe to the balloon inflation port.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:18"
+    },
+    {
+      "step_caption": "Use the non-dominant hand to expose the meatus.",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:44"
+    },
+    {
+      "step_caption": "Clean the patient using iodine-soaked cotton balls.",
+      "step_caption_start": "04:44",
+      "step_caption_end": "05:21"
+    },
+    {
+      "step_caption": "Insert the lubricated catheter into the urethra until urine flow is observed.",
+      "step_caption_start": "05:21",
+      "step_caption_end": "05:36"
+    },
+    {
+      "step_caption": "Inflate the catheter balloon with sterile water.",
+      "step_caption_start": "05:36",
+      "step_caption_end": "05:52"
+    },
+    {
+      "step_caption": "Remove the syringe, ensure the catheter is secured in the bladder, clean up, and secure the tube to the leg.",
+      "step_caption_start": "05:52",
+      "step_caption_end": "06:40"
+    }
+  ],
+  "video_length": 473
+}

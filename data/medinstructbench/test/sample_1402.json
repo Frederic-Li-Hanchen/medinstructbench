@@ -1,0 +1,47 @@
+{
+  "sample_id": 1402,
+  "question": "How to massage your back skull to help TMJ?",
+  "video_id": "EM18snVgV_c",
+  "segment_start": "06:00",
+  "segment_end": "07:18",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Reach one hand around to the back of your head and place your fingers just underneath the skull.",
+      "step_caption_start": "06:00",
+      "step_caption_end": "06:12"
+    },
+    {
+      "step_caption": "Perform cross-fiber massage under the skull, finding any tender spots.",
+      "step_caption_start": "06:12",
+      "step_caption_end": "06:17"
+    },
+    {
+      "step_caption": "Massage slightly below the suboccipital muscles.",
+      "step_caption_start": "06:17",
+      "step_caption_end": "06:22"
+    },
+    {
+      "step_caption": "Work out to the side and knead across the whole span of the skull base.",
+      "step_caption_start": "06:22",
+      "step_caption_end": "06:42"
+    },
+    {
+      "step_caption": "Switch to the other hand and place your fingers under the opposite side of the skull.",
+      "step_caption_start": "06:42",
+      "step_caption_end": "06:46"
+    },
+    {
+      "step_caption": "Dig in and massage under the skull with the other hand.",
+      "step_caption_start": "06:46",
+      "step_caption_end": "07:10"
+    },
+    {
+      "step_caption": "Bring your head down slightly to get deeper under the skull.",
+      "step_caption_start": "07:10",
+      "step_caption_end": "07:18"
+    }
+  ],
+  "video_length": 686
+}

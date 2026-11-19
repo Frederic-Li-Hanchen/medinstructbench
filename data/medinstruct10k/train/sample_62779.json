@@ -1,0 +1,50 @@
+{
+  "sample_id": 62779,
+  "video_id": "__BVDcbIOoA",
+  "question": "how to prepare a syringe for an IM injection?",
+  "segment_start": "00:14",
+  "segment_end": "01:43",
+  "steps_list": [
+    {
+      "step_caption": "Remove the cover from the vial",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Clean the vial top with an alcohol swab and let it dry",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Open the syringe package and attach the blunt fill needle",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Draw air into the syringe equal to the volume of the ordered medication",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Inject the air into the vial",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Invert the vial and withdraw the desired dose of medication",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Remove the syringe from the vial, expel any air, and verify the dose",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Scoop the needle cap into place and remove the blunt fill needle from the syringe",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:43"
+    }
+  ],
+  "video_length": 134
+}

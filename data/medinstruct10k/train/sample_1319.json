@@ -1,0 +1,30 @@
+{
+  "sample_id": 1319,
+  "video_id": "mmHiWGSMgPU",
+  "question": "how to make a rice pack to relieve muscle tension?",
+  "segment_start": "01:15",
+  "segment_end": "02:01",
+  "steps_list": [
+    {
+      "step_caption": "Add a few drops of essential oil to the rice pack",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Put the rice pack in the microwave",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Place a cup of water with the rice pack in the microwave",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Apply the heated rice pack to the desired area",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:01"
+    }
+  ],
+  "video_length": 145
+}

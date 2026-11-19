@@ -1,0 +1,30 @@
+{
+  "sample_id": 63460,
+  "video_id": "pJAd10F53-k",
+  "question": "how to perform abdominal thrusts for a conscious choking person?",
+  "segment_start": "00:06",
+  "segment_end": "00:23",
+  "steps_list": [
+    {
+      "step_caption": "Ask the victim if they are choking.",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:09"
+    },
+    {
+      "step_caption": "Encourage the victim to relax and cough to remove the object.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:13"
+    },
+    {
+      "step_caption": "Position yourself behind the upright victim.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Place your arms around the victim's abdomen to locate the navel.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:23"
+    }
+  ],
+  "video_length": 54
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 56224,
+  "video_id": "Y9SEpuLPT04",
+  "question": "how to treat a cough with almonds, butter and sugar?",
+  "segment_start": "01:44",
+  "segment_end": "02:51",
+  "steps_list": [
+    {
+      "step_caption": "Soak 7 almonds in water overnight.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Peel and grind soaked almonds into a fine paste.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Add 20 grams of butter to the almond paste.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Add a little sugar to the paste and mix it well.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:51"
+    }
+  ],
+  "video_length": 196
+}

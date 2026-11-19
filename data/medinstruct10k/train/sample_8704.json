@@ -1,0 +1,35 @@
+{
+  "sample_id": 8704,
+  "video_id": "ZJlhZkmJqwA",
+  "question": "how to clean a reusable contact lens?",
+  "segment_start": "02:25",
+  "segment_end": "03:18",
+  "steps_list": [
+    {
+      "step_caption": "Observe the preliminary demonstration of rinsing the lens and placing it in a storage case.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Place the lens in the palm of your hand and apply drops of multi-purpose solution.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Gently rub both sides of the lens with your little finger.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Rinse the lens thoroughly with saline or multi-purpose solution to remove loosened debris.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:09"
+    },
+    {
+      "step_caption": "Fill the storage case with fresh solution and place the cleaned lens inside.",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:18"
+    }
+  ],
+  "video_length": 254
+}

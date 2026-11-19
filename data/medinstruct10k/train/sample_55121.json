@@ -1,0 +1,30 @@
+{
+  "sample_id": 55121,
+  "video_id": "Oj8JrjVCY_s",
+  "question": "how to perform chest compressions?",
+  "segment_start": "01:28",
+  "segment_end": "03:38",
+  "steps_list": [
+    {
+      "step_caption": "Position your hands on the chest and keep your elbows locked",
+      "step_caption_start": "01:28",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Perform 30 chest compressions at a rate of 100 to 120 times per minute",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:49"
+    },
+    {
+      "step_caption": "Perform a head-tilt chin-lift, cover the patient's nose and mouth with a mask, and deliver two rescue breaths",
+      "step_caption_start": "02:49",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Resume chest compressions and continue the cycle",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:38"
+    }
+  ],
+  "video_length": 219
+}

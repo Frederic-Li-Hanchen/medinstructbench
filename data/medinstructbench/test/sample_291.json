@@ -1,0 +1,37 @@
+{
+  "sample_id": 291,
+  "question": "How to stretch for lower back and sciatica pain relief while in bed?",
+  "video_id": "JyBw2EhRZ6U",
+  "segment_start": "01:58",
+  "segment_end": "03:24",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lower one leg down completely straight on the bed.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Raise the affected leg and hook the opposite hand behind the knee, keeping the knee at about 90 degrees.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Rotate the bent leg toward the opposite side until you feel a good stretch and hold for about 15 seconds.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Straighten one arm up toward the ceiling.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:49"
+    },
+    {
+      "step_caption": "Rotate the upper body and head toward the opposite direction of the leg and hold for 15 seconds.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "03:24"
+    }
+  ],
+  "video_length": 353
+}

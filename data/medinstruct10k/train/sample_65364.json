@@ -1,0 +1,20 @@
+{
+  "sample_id": 65364,
+  "video_id": "hLbbwq9bchw",
+  "question": "how to check if a person is breathing properly?",
+  "segment_start": "09:24",
+  "segment_end": "09:57",
+  "steps_list": [
+    {
+      "step_caption": "Reassess the pulse and check for breathing simultaneously.",
+      "step_caption_start": "09:24",
+      "step_caption_end": "09:39"
+    },
+    {
+      "step_caption": "Put the person in a recovery position if they have a pulse and are breathing.",
+      "step_caption_start": "09:39",
+      "step_caption_end": "09:57"
+    }
+  ],
+  "video_length": 768
+}

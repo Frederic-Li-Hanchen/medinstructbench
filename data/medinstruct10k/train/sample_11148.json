@@ -1,0 +1,30 @@
+{
+  "sample_id": 11148,
+  "video_id": "TmPtID35RMU",
+  "question": "how to apply kinesiology tape to the bottom of the foot?",
+  "segment_start": "00:03",
+  "segment_end": "01:03",
+  "steps_list": [
+    {
+      "step_caption": "Measure two strips of tape for the foot",
+      "step_caption_start": "00:03",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Round the tape's corners",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Apply the first strip from just below the toes over the foot with no stretch",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Apply the second strip perpendicularly across the painful area",
+      "step_caption_start": "00:42",
+      "step_caption_end": "01:03"
+    }
+  ],
+  "video_length": 70
+}

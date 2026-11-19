@@ -1,0 +1,27 @@
+{
+  "sample_id": 587,
+  "question": "How to ice and elevate an ankle with a sprain?",
+  "video_id": "0T34BXpi33c",
+  "segment_start": "01:13",
+  "segment_end": "02:15",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Have the patient lie back on the treatment table.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Elevate the injured foot on a foam wedge above the level of the heart with the patient lying down.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Apply an ice pack wrapped in a thin pillowcase to the elevated ankle for 15 to 20 minutes.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "02:15"
+    }
+  ],
+  "video_length": 147
+}

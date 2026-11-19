@@ -1,0 +1,30 @@
+{
+  "sample_id": 3297,
+  "video_id": "qkdKlQjI1Ss",
+  "question": "how to put on a mini diaper when you are standing up?",
+  "segment_start": "03:18",
+  "segment_end": "04:49",
+  "steps_list": [
+    {
+      "step_caption": "Open the device, insert the back portion of the diaper, and close it.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Place the device on your back and wrap the strap around your waist.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "03:57"
+    },
+    {
+      "step_caption": "Pull the front of the diaper up and secure it to your waist.",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:16"
+    },
+    {
+      "step_caption": "Pull the strap out and undo the back magnet to remove the device.",
+      "step_caption_start": "04:16",
+      "step_caption_end": "04:49"
+    }
+  ],
+  "video_length": 386
+}

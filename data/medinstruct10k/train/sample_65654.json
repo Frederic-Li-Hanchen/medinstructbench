@@ -1,0 +1,25 @@
+{
+  "sample_id": 65654,
+  "video_id": "WOKnMeOH33o",
+  "question": "how to remove contact lenses using a cotton swab?",
+  "segment_start": "00:15",
+  "segment_end": "00:56",
+  "steps_list": [
+    {
+      "step_caption": "Bend a clean cotton swab in half to shape it like a tong.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:20"
+    },
+    {
+      "step_caption": "Place the cotton swab on the sides of the contact lens, grip it, and pull the lens out.",
+      "step_caption_start": "00:20",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Repeat the process on the other eye to remove the remaining lens.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:56"
+    }
+  ],
+  "video_length": 59
+}

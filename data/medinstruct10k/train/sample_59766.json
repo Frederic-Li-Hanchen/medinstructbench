@@ -1,0 +1,50 @@
+{
+  "sample_id": 59766,
+  "video_id": "iiEGoHipTqk",
+  "question": "how to perform a syringe irrigation?",
+  "segment_start": "01:16",
+  "segment_end": "04:34",
+  "steps_list": [
+    {
+      "step_caption": "Don clean gloves",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Place an absorbent pad under the connection of tubing and catheter to form a working field",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Place catch basin on pad",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Pour irrigant into solution container",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Disconnect catheter from drainage tube and place a sterile protective cap over the end of the drainage tube",
+      "step_caption_start": "02:31",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Coil tubing on bed to prevent it from falling on the floor",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Instill 30 to 50 milliliters of irrigant into catheter with gentle but firm pressure",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Remove syringe and allow solution to drain placing catheter over the edge of the basin and repeat irrigation as necessary until fluid returns are clear or clots removed",
+      "step_caption_start": "03:46",
+      "step_caption_end": "04:34"
+    }
+  ],
+  "video_length": 274
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 62305,
+  "video_id": "Qb8YtgKrWzs",
+  "question": "how to perform chest compressions?",
+  "segment_start": "01:41",
+  "segment_end": "04:27",
+  "steps_list": [
+    {
+      "step_caption": "Locate the lower part of the sternum.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Use both hands to push down hard and fast on the chest.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Tilt the head back, pinch the nose, and blow two strong breaths into the mouth.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Repeat the cycle of 30 chest compressions and 2 rescue breaths.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "04:27"
+    }
+  ],
+  "video_length": 285
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 28402,
+  "video_id": "5a7FUHtwKpo",
+  "question": "how to place a blood pressure cuff and stethoscope to measure blood pressure",
+  "segment_start": "03:08",
+  "segment_end": "03:31",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the blood pressure cuff securely around the patient's upper arm.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Insert the earpieces of the stethoscope into your ears.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Place the diaphragm of the stethoscope over the patient's brachial artery.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:31"
+    }
+  ],
+  "video_length": 244
+}

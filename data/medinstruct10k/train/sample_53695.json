@@ -1,0 +1,30 @@
+{
+  "sample_id": 53695,
+  "video_id": "1Ef_zlW8nGc",
+  "question": "how to determine the crutch height?",
+  "segment_start": "00:19",
+  "segment_end": "01:54",
+  "steps_list": [
+    {
+      "step_caption": "Calculate the crutch height by subtracting 16 inches from the patient's height or multiplying it by 77 percent.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Adjust the crutch length using the patient's height markers listed on the crutch.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Position the seated patient by abducting both arms and flexing one elbow to 90 degrees.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Measure the distance from the fingertips of the extended arm across the back to the olecranon of the flexed elbow.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:54"
+    }
+  ],
+  "video_length": 266
+}

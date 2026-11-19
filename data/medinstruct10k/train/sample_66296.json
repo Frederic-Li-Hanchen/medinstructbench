@@ -1,0 +1,35 @@
+{
+  "sample_id": 66296,
+  "video_id": "59ACOaStdYA",
+  "question": "how to make a coffee enema?",
+  "segment_start": "00:04",
+  "segment_end": "02:19",
+  "steps_list": [
+    {
+      "step_caption": "Add four cups of purified water to a stainless steel pot.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Add three tablespoons of enema coffee to the water and stir.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Bring the mixture to a high boil for five minutes.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Turn the stove down to low, cover the pot, and simmer for ten to fifteen minutes.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Remove the pot from the stove and let it cool to a lukewarm body temperature.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:19"
+    }
+  ],
+  "video_length": 308
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 5880,
+  "video_id": "k9Mku9Rc-QQ",
+  "question": "how to make a high arm sling?",
+  "segment_start": "00:06",
+  "segment_end": "01:43",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient's arm across their chest with their hand resting on the opposite shoulder.",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Drape the sling over the arm and place the top corner over the opposite shoulder.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Tuck the bottom edge of the sling under the arm and bring the corner around the back.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Tie the ends of the sling together at the back of the patient's neck.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Tuck in the excess fabric at the elbow and secure it with a piece of tape.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:43"
+    }
+  ],
+  "video_length": 101
+}

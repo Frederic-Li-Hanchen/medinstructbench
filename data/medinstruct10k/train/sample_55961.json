@@ -1,0 +1,40 @@
+{
+  "sample_id": 55961,
+  "video_id": "Mz6Dhqzv6f4",
+  "question": "how to take blood pressure",
+  "segment_start": "00:12",
+  "segment_end": "02:03",
+  "steps_list": [
+    {
+      "step_caption": "Place the blood pressure cuff on the patient's arm.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Locate the pulse on the arm.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Put on the stethoscope and place it on the arm.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Pump the blood pressure cuff up to 180.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Slowly release the pressure and listen for the first and last pulse.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Remove the stethoscope and explain the readings.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "02:03"
+    }
+  ],
+  "video_length": 124
+}

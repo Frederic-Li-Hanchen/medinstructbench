@@ -1,0 +1,27 @@
+{
+  "sample_id": 2597,
+  "question": "How to do exercise with the squishy ball to restore maximum function after carpal tunnel surgery?",
+  "video_id": "-AH8Pjgdwko",
+  "segment_start": "12:47",
+  "segment_end": "13:43",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Squeeze a soft squishy ball, working the individual fingers to regain mobility.",
+      "step_caption_start": "12:47",
+      "step_caption_end": "13:08"
+    },
+    {
+      "step_caption": "Progress to a harder spiky ball and squeeze it with the thumb and fingers for a minute or two, two or three times a day.",
+      "step_caption_start": "13:08",
+      "step_caption_end": "13:31"
+    },
+    {
+      "step_caption": "Switch to a firmer ball as grip strength improves.",
+      "step_caption_start": "13:31",
+      "step_caption_end": "13:43"
+    }
+  ],
+  "video_length": 1015
+}

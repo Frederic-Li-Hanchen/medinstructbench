@@ -1,0 +1,30 @@
+{
+  "sample_id": 70190,
+  "video_id": "-NodDRTsV88",
+  "question": "how to check the victim?",
+  "segment_start": "00:07",
+  "segment_end": "00:47",
+  "steps_list": [
+    {
+      "step_caption": "Check the scene for safety.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:13"
+    },
+    {
+      "step_caption": "Check the victim for consciousness by gently tapping their shoulder and shouting, and call 911 if there is no response.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Ensure the victim is lying on a hard, flat surface on their back, then check for breathing and signs of life for no more than 10 seconds.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Begin CPR if there is no breathing or signs of life.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:47"
+    }
+  ],
+  "video_length": 116
+}

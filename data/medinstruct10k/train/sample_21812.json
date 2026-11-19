@@ -1,0 +1,30 @@
+{
+  "sample_id": 21812,
+  "video_id": "naURIiD1G_0",
+  "question": "how to inject air into a vial?",
+  "segment_start": "02:29",
+  "segment_end": "03:19",
+  "steps_list": [
+    {
+      "step_caption": "Pull the plunger to let air inside the syringe.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Take out the cover of the needle.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Put the needle into the vial to inject the air.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Turn over the vial to extract the medication.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "03:19"
+    }
+  ],
+  "video_length": 430
+}

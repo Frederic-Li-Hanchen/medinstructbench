@@ -1,0 +1,32 @@
+{
+  "sample_id": 2415,
+  "question": "How to treat and further prevent blisters in the foot?",
+  "video_id": "Uj7td2L43pY",
+  "segment_start": "06:39",
+  "segment_end": "07:41",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Moisturize blister-prone areas of the foot with petroleum jelly or wax.",
+      "step_caption_start": "06:39",
+      "step_caption_end": "07:10"
+    },
+    {
+      "step_caption": "Rub deodorant on friction areas such as the back of the heel, the Achilles tendon and the bunion.",
+      "step_caption_start": "07:10",
+      "step_caption_end": "07:20"
+    },
+    {
+      "step_caption": "Apply foot powder such as cornstarch or talcum powder to moist, sweaty feet.",
+      "step_caption_start": "07:20",
+      "step_caption_end": "07:28"
+    },
+    {
+      "step_caption": "Apply antifungal creams or antiperspirant sprays to the feet to reduce sweat and friction.",
+      "step_caption_start": "07:28",
+      "step_caption_end": "07:41"
+    }
+  ],
+  "video_length": 559
+}

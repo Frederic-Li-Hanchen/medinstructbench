@@ -1,0 +1,25 @@
+{
+  "sample_id": 52550,
+  "video_id": "eKf78ypsHT4",
+  "question": "how to check for danger?",
+  "segment_start": "00:10",
+  "segment_end": "00:23",
+  "steps_list": [
+    {
+      "step_caption": "Check the environment for danger.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:12"
+    },
+    {
+      "step_caption": "Ask bystanders what happened.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:16"
+    },
+    {
+      "step_caption": "Check the victim's responsiveness.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:23"
+    }
+  ],
+  "video_length": 331
+}

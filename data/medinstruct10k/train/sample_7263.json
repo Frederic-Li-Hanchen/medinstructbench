@@ -1,0 +1,20 @@
+{
+  "sample_id": 7263,
+  "video_id": "_YRiFm4CTp0",
+  "question": "how to apply toothpaste to an electric toothbrush",
+  "segment_start": "02:09",
+  "segment_end": "02:28",
+  "steps_list": [
+    {
+      "step_caption": "Pick up the electric toothbrush and open the toothpaste cap",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Squeeze toothpaste onto the bristles of the electric toothbrush",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:28"
+    }
+  ],
+  "video_length": 383
+}

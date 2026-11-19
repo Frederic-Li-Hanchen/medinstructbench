@@ -1,0 +1,30 @@
+{
+  "sample_id": 27700,
+  "video_id": "-f4zyFhlviU",
+  "question": "how to deliver ventilations after chest compressions?",
+  "segment_start": "03:06",
+  "segment_end": "03:35",
+  "steps_list": [
+    {
+      "step_caption": "Complete thirty chest compressions following the in-hospital CPR protocol.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Attempt to deliver two ventilations using a bag-valve-mask.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Use a pocket mask to deliver two ventilations if a bag-valve-mask is not available.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:32"
+    },
+    {
+      "step_caption": "Resume chest compressions if no ventilation device is available.",
+      "step_caption_start": "03:32",
+      "step_caption_end": "03:35"
+    }
+  ],
+  "video_length": 300
+}

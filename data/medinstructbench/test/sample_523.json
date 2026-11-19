@@ -1,0 +1,22 @@
+{
+  "sample_id": 523,
+  "question": "How do I check if a sling is too tight?",
+  "video_id": "PwfBGkBXkFA",
+  "segment_start": "02:22",
+  "segment_end": "02:41",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Squeeze the fingernail of the slung arm for five seconds, then release and check that the colour returns within two seconds.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Recheck the circulation every ten minutes.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:41"
+    }
+  ],
+  "video_length": 180
+}

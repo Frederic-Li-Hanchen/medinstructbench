@@ -1,0 +1,25 @@
+{
+  "sample_id": 56095,
+  "video_id": "sXbQ3uYXHkU",
+  "question": "how to apply a cold pack to an injured ankle?",
+  "segment_start": "03:02",
+  "segment_end": "03:34",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the cold pack in a layer of a pillowcase for insulation.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Place the cold pack over the ankle and wrap it underneath.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Rest the ankle on the pack to hold it in place.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:34"
+    }
+  ],
+  "video_length": 275
+}

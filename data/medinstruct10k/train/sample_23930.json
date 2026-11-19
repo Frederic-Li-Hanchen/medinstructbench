@@ -1,0 +1,25 @@
+{
+  "sample_id": 23930,
+  "video_id": "7oXFIteC9h0",
+  "question": "how to administer d50 to the patient?",
+  "segment_start": "02:19",
+  "segment_end": "02:57",
+  "steps_list": [
+    {
+      "step_caption": "Open the valve.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Slowly push the D50.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Continue the slow push of D50.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "02:57"
+    }
+  ],
+  "video_length": 244
+}

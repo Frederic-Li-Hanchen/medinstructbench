@@ -1,0 +1,32 @@
+{
+  "sample_id": 12,
+  "question": "how to do ball walk out to prevent ACL injuries?",
+  "video_id": "xWBSf4BfKRk",
+  "segment_start": "03:07",
+  "segment_end": "03:30",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Walk your hands out on the physioball with control, keeping your core tight and spine flat.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Extend one hip to lift the leg, then lower it with control.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:22"
+    },
+    {
+      "step_caption": "Extend the opposite hip, then lower it with control.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Walk your hands back toward the ball with control.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:30"
+    }
+  ],
+  "video_length": 243
+}

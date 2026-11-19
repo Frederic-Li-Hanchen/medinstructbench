@@ -1,0 +1,30 @@
+{
+  "sample_id": 12135,
+  "video_id": "U_bDwFyVJW8",
+  "question": "how to apply plastic pad to bare skin?",
+  "segment_start": "02:18",
+  "segment_end": "02:33",
+  "steps_list": [
+    {
+      "step_caption": "Peel pad off blue plastic.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Apply pad to bare skin.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Press pad firmly.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Peel other pad off blue plastic.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:33"
+    }
+  ],
+  "video_length": 240
+}

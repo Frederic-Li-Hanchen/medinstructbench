@@ -1,0 +1,25 @@
+{
+  "sample_id": 44041,
+  "video_id": "R9L6Vlknl20",
+  "question": "how to use a test strip?",
+  "segment_start": "01:04",
+  "segment_end": "01:26",
+  "steps_list": [
+    {
+      "step_caption": "Take a blood glucose test strip out of the vial.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Insert the test strip into the port of the blood glucose meter.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Wait for the blood glucose meter to turn on and display the blood drop symbol.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:26"
+    }
+  ],
+  "video_length": 901
+}

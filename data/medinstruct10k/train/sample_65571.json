@@ -1,0 +1,40 @@
+{
+  "sample_id": 65571,
+  "video_id": "a60m1IxPiH0",
+  "question": "how to apply contact lenses to the eye?",
+  "segment_start": "00:47",
+  "segment_end": "02:09",
+  "steps_list": [
+    {
+      "step_caption": "Obtain a small piece of cloth that will not irritate the skin.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Use the cloth to gently pull down your lower eyelid.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Examine the contact lens to ensure it is clean.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Dry your fingers to prevent the contact lens from sticking.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Hold the contact lens by its edge.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Position the cloth and retract your lower eyelid.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:09"
+    }
+  ],
+  "video_length": 415
+}

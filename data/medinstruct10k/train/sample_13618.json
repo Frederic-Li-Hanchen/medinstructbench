@@ -1,0 +1,30 @@
+{
+  "sample_id": 13618,
+  "video_id": "sxEQZU9iLw8",
+  "question": "how to perform a stepping exercise to prevent osteoarthritis?",
+  "segment_start": "00:21",
+  "segment_end": "00:53",
+  "steps_list": [
+    {
+      "step_caption": "Stand with feet hip-width apart and place hands on hips.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Avoid over-reaching when taking a step forward.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Avoid under-stepping when taking a step forward.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Step forward and ensure feet are an equal distance apart.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:53"
+    }
+  ],
+  "video_length": 137
+}

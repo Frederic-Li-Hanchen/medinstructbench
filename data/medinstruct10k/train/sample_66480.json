@@ -1,0 +1,30 @@
+{
+  "sample_id": 66480,
+  "video_id": "QQuyzOlG3Bk",
+  "question": "how to use a tomahawk versus a queen square?",
+  "segment_start": "07:29",
+  "segment_end": "10:09",
+  "steps_list": [
+    {
+      "step_caption": "Test reflex with a Queen Square hammer",
+      "step_caption_start": "07:29",
+      "step_caption_end": "08:15"
+    },
+    {
+      "step_caption": "Test reflex incorrectly with a Tomahawk hammer",
+      "step_caption_start": "08:15",
+      "step_caption_end": "08:27"
+    },
+    {
+      "step_caption": "Test reflex correctly with a Tomahawk hammer",
+      "step_caption_start": "08:27",
+      "step_caption_end": "09:14"
+    },
+    {
+      "step_caption": "Review the portability of the Tomahawk hammer",
+      "step_caption_start": "09:14",
+      "step_caption_end": "10:09"
+    }
+  ],
+  "video_length": 1626
+}

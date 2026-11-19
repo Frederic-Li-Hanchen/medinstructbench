@@ -1,0 +1,42 @@
+{
+  "sample_id": 505,
+  "question": "How to ice the leg to cope with Osgood Schlatter disease or syndrome?",
+  "video_id": "fXFRuZz_qoI",
+  "segment_start": "06:09",
+  "segment_end": "07:03",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Take a styrofoam cup and fill it with water.",
+      "step_caption_start": "06:09",
+      "step_caption_end": "06:29"
+    },
+    {
+      "step_caption": "Put the water-filled cup in the freezer.",
+      "step_caption_start": "06:29",
+      "step_caption_end": "06:30"
+    },
+    {
+      "step_caption": "Tear off the top of the frozen cup to expose the ice.",
+      "step_caption_start": "06:30",
+      "step_caption_end": "06:38"
+    },
+    {
+      "step_caption": "Smooth the ice surface with your hand.",
+      "step_caption_start": "06:38",
+      "step_caption_end": "06:41"
+    },
+    {
+      "step_caption": "Rub the ice cup directly over the bump below the knee for about five minutes, until numb.",
+      "step_caption_start": "06:41",
+      "step_caption_end": "06:53"
+    },
+    {
+      "step_caption": "Place a towel under your leg to catch the melting water.",
+      "step_caption_start": "06:53",
+      "step_caption_end": "07:03"
+    }
+  ],
+  "video_length": 597
+}

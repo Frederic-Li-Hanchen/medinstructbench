@@ -1,0 +1,35 @@
+{
+  "sample_id": 14609,
+  "video_id": "Nyqr7_JmBok",
+  "question": "how to collect a sputum specimen?",
+  "segment_start": "00:04",
+  "segment_end": "01:55",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient and assess the patient's respiratory status.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Put on clean gloves and give the specimen container to the patient.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Ask the patient to take three or four slow, deep breaths.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Have the patient cough and expectorate sputum into the specimen container.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Prepare the equipment for collecting a specimen by suctioning.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:55"
+    }
+  ],
+  "video_length": 257
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 806,
+  "question": "How to stop a headache by draining your sinuses using sinus pressure?",
+  "video_id": "7u5fObwCkbo",
+  "segment_start": "01:14",
+  "segment_end": "01:48",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Place the palm of your hand between your eyebrows.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Push the palm into the sinus cavity and upward at the same time.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Extend your head backward and hold the position for 15 to 20 seconds.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:48"
+    }
+  ],
+  "video_length": 156
+}

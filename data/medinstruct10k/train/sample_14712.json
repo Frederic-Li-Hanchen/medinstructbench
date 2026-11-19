@@ -1,0 +1,20 @@
+{
+  "sample_id": 14712,
+  "video_id": "Liv0Lqam2-4",
+  "question": "how to collect a urine specimen from an indwelling catheter?",
+  "segment_start": "00:29",
+  "segment_end": "00:53",
+  "steps_list": [
+    {
+      "step_caption": "Put on clean gloves.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Clamp the urinary catheter for 15 to 20 minutes to allow urine to collect in the tubing.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:53"
+    }
+  ],
+  "video_length": 200
+}

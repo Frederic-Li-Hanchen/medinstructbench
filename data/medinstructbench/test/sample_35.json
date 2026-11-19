@@ -1,0 +1,57 @@
+{
+  "sample_id": 35,
+  "question": "How does a chiropractor treat popliteus muscle injury?",
+  "video_id": "Dne93FXRQU4",
+  "segment_start": "03:55",
+  "segment_end": "07:43",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Have the patient lie prone on the treatment table.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "03:59"
+    },
+    {
+      "step_caption": "Flex the patient's knee and support the lower leg.",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:03"
+    },
+    {
+      "step_caption": "Palpate along the hamstring tendons and push them and the calf muscle aside to reach the popliteus.",
+      "step_caption_start": "04:03",
+      "step_caption_end": "04:28"
+    },
+    {
+      "step_caption": "Press on the popliteus insertion point while rotating the foot from internal to external rotation repeatedly.",
+      "step_caption_start": "04:28",
+      "step_caption_end": "05:05"
+    },
+    {
+      "step_caption": "Move pressure to the popliteus origin near the fibula, avoiding the peroneal nerve, and repeat the foot rotations.",
+      "step_caption_start": "05:05",
+      "step_caption_end": "05:44"
+    },
+    {
+      "step_caption": "Have the patient hold the position while you pick up the ArthroStim instrument.",
+      "step_caption_start": "05:44",
+      "step_caption_end": "05:50"
+    },
+    {
+      "step_caption": "Coach the patient through a practice run of pushing the knee into full extension with the quadriceps while twisting the foot outward.",
+      "step_caption_start": "05:50",
+      "step_caption_end": "06:22"
+    },
+    {
+      "step_caption": "Apply the ArthroStim to the popliteus while the patient breathes out, extends the knee and rotates the foot out.",
+      "step_caption_start": "06:22",
+      "step_caption_end": "06:51"
+    },
+    {
+      "step_caption": "Have the patient push the outside of the foot against your body while pushing the knee down, repeating with the ArthroStim.",
+      "step_caption_start": "06:51",
+      "step_caption_end": "07:43"
+    }
+  ],
+  "video_length": 641
+}

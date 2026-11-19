@@ -1,0 +1,30 @@
+{
+  "sample_id": 57806,
+  "video_id": "U25kRylCg04",
+  "question": "how to fold a triangular bandage into a cravat?",
+  "segment_start": "15:34",
+  "segment_end": "16:35",
+  "steps_list": [
+    {
+      "step_caption": "Hold the triangular bandage open and fold it in half so the tip meets the base.",
+      "step_caption_start": "15:34",
+      "step_caption_end": "16:10"
+    },
+    {
+      "step_caption": "Fold the bandage in half again, bringing the top folded edge down to the base.",
+      "step_caption_start": "16:10",
+      "step_caption_end": "16:14"
+    },
+    {
+      "step_caption": "Fold the bandage in half one more time to complete the cravat.",
+      "step_caption_start": "16:14",
+      "step_caption_end": "16:22"
+    },
+    {
+      "step_caption": "Fold the ends of the cravat towards the center to create a thick trauma pad.",
+      "step_caption_start": "16:22",
+      "step_caption_end": "16:35"
+    }
+  ],
+  "video_length": 1069
+}

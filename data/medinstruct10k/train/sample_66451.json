@@ -1,0 +1,30 @@
+{
+  "sample_id": 66451,
+  "video_id": "ODWCaJghiF8",
+  "question": "how to measure the index finger range of motion?",
+  "segment_start": "00:04",
+  "segment_end": "03:03",
+  "steps_list": [
+    {
+      "step_caption": "Align the goniometer to measure index finger abduction.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Note the measurement.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Align the goniometer to measure index finger adduction.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Note the measurement.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "03:03"
+    }
+  ],
+  "video_length": 429
+}

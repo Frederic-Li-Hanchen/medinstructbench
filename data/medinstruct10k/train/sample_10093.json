@@ -1,0 +1,25 @@
+{
+  "sample_id": 10093,
+  "video_id": "GtbK6Bz3nfE",
+  "question": "how to use a filler to treat hair loss?",
+  "segment_start": "02:38",
+  "segment_end": "03:01",
+  "steps_list": [
+    {
+      "step_caption": "Open the filler bottle.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Squeeze the filler into the cap.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Apply the filler to the thinning edges.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "03:01"
+    }
+  ],
+  "video_length": 222
+}

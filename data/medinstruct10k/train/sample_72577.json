@@ -1,0 +1,30 @@
+{
+  "sample_id": 72577,
+  "video_id": "_R5mR2uFFS8",
+  "question": "how to perform auscultation for bowel sounds, thyroid bruits, and mammary souffles",
+  "segment_start": "05:24",
+  "segment_end": "07:16",
+  "steps_list": [
+    {
+      "step_caption": "Assess the abdomen for normal, absent, or tinkling bowel sounds.",
+      "step_caption_start": "05:24",
+      "step_caption_end": "05:44"
+    },
+    {
+      "step_caption": "Place the stethoscope on the neck to listen for a thyroid bruit.",
+      "step_caption_start": "05:44",
+      "step_caption_end": "05:59"
+    },
+    {
+      "step_caption": "Auscultate the chest to check for a mammary souffle.",
+      "step_caption_start": "05:59",
+      "step_caption_end": "06:31"
+    },
+    {
+      "step_caption": "Place the stethoscope below the xiphisternum to time peristalsis and listen for a splash.",
+      "step_caption_start": "06:31",
+      "step_caption_end": "07:16"
+    }
+  ],
+  "video_length": 435
+}

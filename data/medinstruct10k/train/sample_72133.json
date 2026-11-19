@@ -1,0 +1,55 @@
+{
+  "sample_id": 72133,
+  "video_id": "xyD0ykxm_9U",
+  "question": "how to inject insulin into the body?",
+  "segment_start": "01:17",
+  "segment_end": "03:40",
+  "steps_list": [
+    {
+      "step_caption": "Draw the required amount of insulin into the syringe.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Recap the needle using the scoop method.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Open a gauze pad and select an injection site.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Clean the selected injection site with an alcohol swab.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Put on gloves and remove the needle cover.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Pinch about two inches of skin at the injection site.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:57"
+    },
+    {
+      "step_caption": "Insert the needle into the skin at a 45 to 90-degree angle and inject the insulin.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Remove the needle and dispose of it in a biohazard box.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Apply pressure to the injection site with a gauze pad.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:40"
+    }
+  ],
+  "video_length": 233
+}

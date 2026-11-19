@@ -1,0 +1,27 @@
+{
+  "sample_id": 863,
+  "question": "How to check the lymph nodes behind the ears?",
+  "video_id": "L4KexZZAdyA",
+  "segment_start": "02:21",
+  "segment_end": "02:58",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stroke with two fingers behind the ears, from the top of each ear downward.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Gently pinch the area where the jaw bends, feeling for any lumps.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Run two fingers along underneath the jaw to the front and back again, keeping the head in a neutral position.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:58"
+    }
+  ],
+  "video_length": 323
+}

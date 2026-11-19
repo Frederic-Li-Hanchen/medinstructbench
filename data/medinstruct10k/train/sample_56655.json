@@ -1,0 +1,25 @@
+{
+  "sample_id": 56655,
+  "video_id": "ISDB5dfb6wo",
+  "question": "how to use cayenne pepper to treat congestion?",
+  "segment_start": "02:36",
+  "segment_end": "03:56",
+  "steps_list": [
+    {
+      "step_caption": "Fill capsules with cayenne pepper.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Take a pill.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Take another pill.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:56"
+    }
+  ],
+  "video_length": 240
+}

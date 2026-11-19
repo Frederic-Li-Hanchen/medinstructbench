@@ -1,0 +1,22 @@
+{
+  "sample_id": 596,
+  "question": "How to contract the quadricep muscle to relieve arthritic knee pain?",
+  "video_id": "VWMxjFuYHPc",
+  "segment_start": "00:28",
+  "segment_end": "01:52",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place a rolled-up towel or pool noodle under the knee as a target.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Push the knee down into the roll to contract the quadriceps, keeping the heel down, hold 3\u20135 seconds, then relax.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:52"
+    }
+  ],
+  "video_length": 806
+}

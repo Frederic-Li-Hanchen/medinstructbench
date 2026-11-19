@@ -1,0 +1,27 @@
+{
+  "sample_id": 2092,
+  "question": "How to check the air circulation?",
+  "video_id": "0jps5SZlTdo",
+  "segment_start": "01:45",
+  "segment_end": "02:04",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Squeeze the toenail for five seconds to check circulation.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Release the toenail and check that colour returns within two seconds.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Recheck the circulation every ten minutes.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:04"
+    }
+  ],
+  "video_length": 155
+}

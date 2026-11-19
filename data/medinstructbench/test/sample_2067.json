@@ -1,0 +1,27 @@
+{
+  "sample_id": 2067,
+  "question": "How to stretch the butt muscles for lower back pain relief?",
+  "video_id": "QbFcwpVo2yE",
+  "segment_start": "00:15",
+  "segment_end": "01:30",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back and pull the knee of the uninvolved side toward your chest with your fingers interlaced behind your thigh.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Lift your head into a small crunch and hold the stretch for about 10 seconds, then lower your head.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Switch to the other leg and repeat the stretch.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:30"
+    }
+  ],
+  "video_length": 546
+}

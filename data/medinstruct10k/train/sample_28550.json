@@ -1,0 +1,25 @@
+{
+  "sample_id": 28550,
+  "video_id": "VDaxj1pfsa4",
+  "question": "how to calculate respiratory rate by counting breaths?",
+  "segment_start": "01:05",
+  "segment_end": "01:19",
+  "steps_list": [
+    {
+      "step_caption": "Count the patient's breaths for 30 seconds.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Multiply the number of counted breaths by two to calculate the respiratory rate per minute.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Place a hand on the patient's shoulder or back to feel the breaths if it is difficult to visually observe the respiratory motion.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:19"
+    }
+  ],
+  "video_length": 115
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 52043,
+  "video_id": "OSRvlEQBER8",
+  "question": "how to use a streamer with a hearing aid?",
+  "segment_start": "07:30",
+  "segment_end": "09:16",
+  "steps_list": [
+    {
+      "step_caption": "Place the streamer's neck loop around your neck.",
+      "step_caption_start": "07:30",
+      "step_caption_end": "08:35"
+    },
+    {
+      "step_caption": "Plug the stethoscope's cord into the streamer.",
+      "step_caption_start": "08:35",
+      "step_caption_end": "08:51"
+    },
+    {
+      "step_caption": "Allow the streamer to wirelessly transmit the sound from the connected device to your hearing aids.",
+      "step_caption_start": "08:51",
+      "step_caption_end": "09:16"
+    }
+  ],
+  "video_length": 865
+}

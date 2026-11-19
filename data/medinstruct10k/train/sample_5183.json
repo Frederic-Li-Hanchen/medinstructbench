@@ -1,0 +1,35 @@
+{
+  "sample_id": 5183,
+  "video_id": "bD-usQ6VvJs",
+  "question": "how to tape a wound?",
+  "segment_start": "02:07",
+  "segment_end": "02:30",
+  "steps_list": [
+    {
+      "step_caption": "Apply tape to the gauze to secure it to the wound.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Choose the appropriate tape for your skin needs.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Cut two or four pieces of tape.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Apply tape to each side of the gauze pad.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Apply the gauze pad to the wound.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:30"
+    }
+  ],
+  "video_length": 153
+}

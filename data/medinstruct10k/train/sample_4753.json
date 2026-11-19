@@ -1,0 +1,35 @@
+{
+  "sample_id": 4753,
+  "video_id": "XguWsYfM9Wk",
+  "question": "how to use a salt water rinse to treat blocked sinuses?",
+  "segment_start": "00:07",
+  "segment_end": "01:26",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the salt water solution in the neti pot.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Pour the salt water solution into one nostril.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Blow your nose to clear the solution from your sinuses.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Pour the salt water solution into the other nostril.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Blow your nose again to clear the remaining solution.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:26"
+    }
+  ],
+  "video_length": 104
+}

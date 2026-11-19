@@ -1,0 +1,42 @@
+{
+  "sample_id": 1336,
+  "question": "How can I do traction exercise using both the knees to get rid of meniscus pain quickly using a bath towel?",
+  "video_id": "2DJIILaaioI",
+  "segment_start": "01:35",
+  "segment_end": "03:29",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Roll the bath towel up along its full length.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Grab both ends of the towel and wrap it behind the knee to be tractioned.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Pull the towel ends tight and lean forward until there is no slack behind the leg.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Anchor the two ends of the towel down on the table.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Slowly lower your buttocks toward your heels, keeping the sit bone aligned directly over the heel.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Hold the traction position for 15\u201330 seconds, then relax and repeat 3\u20135 times.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:29"
+    }
+  ],
+  "video_length": 222
+}

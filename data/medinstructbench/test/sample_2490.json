@@ -1,0 +1,27 @@
+{
+  "sample_id": 2490,
+  "question": "How to fix a stiff neck by rotating the neck?",
+  "video_id": "loKq72a-QCs",
+  "segment_start": "03:28",
+  "segment_end": "04:11",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit up nice and straight, ideally in a chair, to prepare for neck rotation.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:42"
+    },
+    {
+      "step_caption": "Rotate the head to the right.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Rotate the head to the left and compare which direction is stiffer.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "04:11"
+    }
+  ],
+  "video_length": 722
+}

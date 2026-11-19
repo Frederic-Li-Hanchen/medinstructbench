@@ -1,0 +1,22 @@
+{
+  "sample_id": 1747,
+  "question": "How to determine eye dominance using a magnifying lens?",
+  "video_id": "Sf7TL6S8RNk",
+  "segment_start": "02:37",
+  "segment_end": "03:07",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "With both eyes open, hold a plus magnifying lens over one eye, here the non-dominant right eye, and note that vision stays relatively clear.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Hold the plus lens over the non-dominant eye and note the increased blur.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:07"
+    }
+  ],
+  "video_length": 293
+}

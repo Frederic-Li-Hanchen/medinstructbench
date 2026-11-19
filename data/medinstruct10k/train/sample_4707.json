@@ -1,0 +1,35 @@
+{
+  "sample_id": 4707,
+  "video_id": "b2TzvVIyh1M",
+  "question": "how to get rid of snot with a salt bulb?",
+  "segment_start": "00:14",
+  "segment_end": "01:19",
+  "steps_list": [
+    {
+      "step_caption": "Prepare a saline solution and draw it into a bulb syringe.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Lay the infant down on their back.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Insert the bulb syringe into one nostril and flush the nasal cavity with the saline solution.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Repeat the saline flush on the other nostril.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Use the bulb syringe to suction the mucus and saline from the nostrils.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:19"
+    }
+  ],
+  "video_length": 79
+}

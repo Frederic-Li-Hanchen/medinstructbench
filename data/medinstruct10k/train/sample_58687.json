@@ -1,0 +1,35 @@
+{
+  "sample_id": 58687,
+  "video_id": "20MW87PrFlg",
+  "question": "how to perform overhead presses and bicep curls with hand weights",
+  "segment_start": "02:32",
+  "segment_end": "02:53",
+  "steps_list": [
+    {
+      "step_caption": "Pick up two hand weights.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Press the weights overhead.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Curl the weights.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Press the weights overhead again.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Curl the weights again.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "02:53"
+    }
+  ],
+  "video_length": 645
+}

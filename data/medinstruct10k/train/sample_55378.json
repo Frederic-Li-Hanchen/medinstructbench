@@ -1,0 +1,30 @@
+{
+  "sample_id": 55378,
+  "video_id": "CnbkWUGW4dQ",
+  "question": "how to perform infant CPR",
+  "segment_start": "00:36",
+  "segment_end": "01:43",
+  "steps_list": [
+    {
+      "step_caption": "Place the infant on their back on a firm, flat surface.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Check the infant for breathing and signs of life.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Place two or three fingers in the center of the chest and perform 30 compressions.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Tilt the infant's head back slightly to open the airway for rescue breaths.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:43"
+    }
+  ],
+  "video_length": 149
+}

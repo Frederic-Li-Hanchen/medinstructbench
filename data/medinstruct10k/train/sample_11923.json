@@ -1,0 +1,20 @@
+{
+  "sample_id": 11923,
+  "video_id": "lL3EmNRjlvE",
+  "question": "how to perform chest compressions as part of CPR",
+  "segment_start": "00:33",
+  "segment_end": "00:50",
+  "steps_list": [
+    {
+      "step_caption": "Place the palm of your hand in the lower half of the sternum.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Perform chest compressions hard and fast, pressing down at least two inches and allowing for full chest recoil.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:50"
+    }
+  ],
+  "video_length": 187
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 68975,
+  "video_id": "alJwmmNFJY0",
+  "question": "how to clean the nebulizer?",
+  "segment_start": "02:28",
+  "segment_end": "03:24",
+  "steps_list": [
+    {
+      "step_caption": "Rinse the medication chamber with warm water and remove the mouthpiece and the plastic adapter.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Push the orange release button on the back and slide out the medication chamber.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Fill the medication cap with water and hold down the start button to cleanse the device.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:24"
+    }
+  ],
+  "video_length": 287
+}

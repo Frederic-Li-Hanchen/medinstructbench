@@ -1,0 +1,30 @@
+{
+  "sample_id": 59893,
+  "video_id": "KjKx3YPgli4",
+  "question": "how to perform infant cpr?",
+  "segment_start": "00:06",
+  "segment_end": "00:33",
+  "steps_list": [
+    {
+      "step_caption": "Make sure the scene is safe for you and the victim, then check for responsiveness by tapping the baby's feet or shoulder.",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:17"
+    },
+    {
+      "step_caption": "Activate the emergency response system and call for an AED if two rescuers are present.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "If only one rescuer is present and the infant is unresponsive and not breathing, shout for help.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Immediately start chest compressions.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:33"
+    }
+  ],
+  "video_length": 131
+}

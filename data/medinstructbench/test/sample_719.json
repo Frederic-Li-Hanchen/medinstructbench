@@ -1,0 +1,22 @@
+{
+  "sample_id": 719,
+  "question": "How should you do glute bridges that strengthen the hips and prevent lower back pain?",
+  "video_id": "sOGyQ0sLk6c",
+  "segment_start": "08:21",
+  "segment_end": "09:47",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back with knees bent and posteriorly tilt the pelvis, tucking the tailbone down, rather than starting in an anterior tilt.",
+      "step_caption_start": "08:21",
+      "step_caption_end": "08:49"
+    },
+    {
+      "step_caption": "Keeping the tailbone tucked, thrust the hips up into a glute bridge in a controlled manner for 15\u201320 repetitions and 3\u20134 sets.",
+      "step_caption_start": "08:49",
+      "step_caption_end": "09:47"
+    }
+  ],
+  "video_length": 699
+}

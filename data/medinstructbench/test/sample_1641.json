@@ -1,0 +1,47 @@
+{
+  "sample_id": 1641,
+  "question": "How to apply eye drops by yourself?",
+  "video_id": "SnAfc6h4ax4",
+  "segment_start": "01:08",
+  "segment_end": "01:46",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Assume the same position and hold the eye drop bottle in your dominant hand.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Use two fingers of your non-dominant hand to pull down your lower eyelid.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Tilt your chin up so your head is parallel to the floor.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Gently pull down your lower eyelid with your non-dominant hand.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Raise the eye drop bottle above your eye.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Squeeze the bottle gently to instill one eye drop, keeping the tip a safe distance from the eye.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Blot the excess drops from around the eye with a tissue.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:46"
+    }
+  ],
+  "video_length": 206
+}

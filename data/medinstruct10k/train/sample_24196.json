@@ -1,0 +1,35 @@
+{
+  "sample_id": 24196,
+  "video_id": "nAFQDMBnDs4",
+  "question": "how to insert the foley catheter?",
+  "segment_start": "05:48",
+  "segment_end": "07:27",
+  "steps_list": [
+    {
+      "step_caption": "Lubricate the tip of the Foley catheter.",
+      "step_caption_start": "05:48",
+      "step_caption_end": "06:14"
+    },
+    {
+      "step_caption": "Insert the catheter into the urethra and hold it in place with your non-dominant hand.",
+      "step_caption_start": "06:14",
+      "step_caption_end": "06:39"
+    },
+    {
+      "step_caption": "Instill normal saline to inflate the balloon, gently pull to check placement, and remove the syringe.",
+      "step_caption_start": "06:39",
+      "step_caption_end": "07:05"
+    },
+    {
+      "step_caption": "Connect the drainage tube to the catheter.",
+      "step_caption_start": "07:05",
+      "step_caption_end": "07:14"
+    },
+    {
+      "step_caption": "Hang the drainage bag on a non-movable part of the bed frame.",
+      "step_caption_start": "07:14",
+      "step_caption_end": "07:27"
+    }
+  ],
+  "video_length": 570
+}

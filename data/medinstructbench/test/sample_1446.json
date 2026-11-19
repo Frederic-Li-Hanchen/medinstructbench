@@ -1,0 +1,32 @@
+{
+  "sample_id": 1446,
+  "question": "How to get stiff neck pain relief by performing neck tilts?",
+  "video_id": "SGkVwzMvQME",
+  "segment_start": "02:00",
+  "segment_end": "02:18",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Tilt your head down and rest your chin on your chest.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Gently tense your neck muscles, holding for 5 seconds.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Return your head to neutral position.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Repeat the neck tilt five times.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:18"
+    }
+  ],
+  "video_length": 405
+}

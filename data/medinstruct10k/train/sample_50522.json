@@ -1,0 +1,35 @@
+{
+  "sample_id": 50522,
+  "video_id": "c4kmQGsO058",
+  "question": "how to apply gauze to the wound?",
+  "segment_start": "06:50",
+  "segment_end": "07:21",
+  "steps_list": [
+    {
+      "step_caption": "Take the peri-wound ointment.",
+      "step_caption_start": "06:50",
+      "step_caption_end": "06:55"
+    },
+    {
+      "step_caption": "Apply the ointment around the peri-wound.",
+      "step_caption_start": "06:55",
+      "step_caption_end": "07:01"
+    },
+    {
+      "step_caption": "Use the no-touch sterile technique to apply gauze down onto the wound.",
+      "step_caption_start": "07:01",
+      "step_caption_end": "07:14"
+    },
+    {
+      "step_caption": "Place another gauze down over the wound.",
+      "step_caption_start": "07:14",
+      "step_caption_end": "07:19"
+    },
+    {
+      "step_caption": "Pick up the ABD pad.",
+      "step_caption_start": "07:19",
+      "step_caption_end": "07:21"
+    }
+  ],
+  "video_length": 720
+}

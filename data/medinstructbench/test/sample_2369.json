@@ -1,0 +1,37 @@
+{
+  "sample_id": 2369,
+  "question": "How to perform hip extensions to treat pinched femoral nerve or meralgie paresthetica?",
+  "video_id": "WHnHHh7Rgoc",
+  "segment_start": "08:35",
+  "segment_end": "10:15",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back near the edge of a firm bed with your shoulders well onto the bed.",
+      "step_caption_start": "08:35",
+      "step_caption_end": "08:56"
+    },
+    {
+      "step_caption": "Let the involved leg hang off the edge of the bed.",
+      "step_caption_start": "08:56",
+      "step_caption_end": "09:01"
+    },
+    {
+      "step_caption": "Pull the opposite knee toward your chest to set the pelvis.",
+      "step_caption_start": "09:01",
+      "step_caption_end": "09:18"
+    },
+    {
+      "step_caption": "Bend the hanging knee to bring the foot back and stretch the rectus femoris.",
+      "step_caption_start": "09:18",
+      "step_caption_end": "09:46"
+    },
+    {
+      "step_caption": "Apply gentle overpressure to the hanging thigh to increase the stretch.",
+      "step_caption_start": "09:46",
+      "step_caption_end": "10:15"
+    }
+  ],
+  "video_length": 750
+}

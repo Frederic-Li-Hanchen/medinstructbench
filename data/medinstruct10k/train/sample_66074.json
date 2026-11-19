@@ -1,0 +1,30 @@
+{
+  "sample_id": 66074,
+  "video_id": "Uy9C2bHsczI",
+  "question": "how to perform a vinyasa flow transition from plank to downward facing dog",
+  "segment_start": "19:50",
+  "segment_end": "20:25",
+  "steps_list": [
+    {
+      "step_caption": "Get into a plank position.",
+      "step_caption_start": "19:50",
+      "step_caption_end": "19:56"
+    },
+    {
+      "step_caption": "Lower yourself down from the plank position.",
+      "step_caption_start": "19:56",
+      "step_caption_end": "20:03"
+    },
+    {
+      "step_caption": "Stretch up into an upward-facing dog pose.",
+      "step_caption_start": "20:03",
+      "step_caption_end": "20:09"
+    },
+    {
+      "step_caption": "Move into a downward-facing dog pose.",
+      "step_caption_start": "20:09",
+      "step_caption_end": "20:25"
+    }
+  ],
+  "video_length": 1352
+}

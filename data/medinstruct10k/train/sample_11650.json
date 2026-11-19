@@ -1,0 +1,30 @@
+{
+  "sample_id": 11650,
+  "video_id": "DLmJAviFs-w",
+  "question": "how to insert the air plug into the ear?",
+  "segment_start": "01:19",
+  "segment_end": "01:41",
+  "steps_list": [
+    {
+      "step_caption": "Roll the earplug into a thin tube between your fingers.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Reach over your head to pull up your ear.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Insert the earplug into the ear canal.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Hold the earplug in place while the foam expands.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:41"
+    }
+  ],
+  "video_length": 286
+}

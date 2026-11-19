@@ -1,0 +1,47 @@
+{
+  "sample_id": 1559,
+  "question": "How to turn off the TENS unit after using it?",
+  "video_id": "EB3d57MXtG8",
+  "segment_start": "09:28",
+  "segment_end": "10:35",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Turn down the intensity dial until you no longer feel the electrical stimulation.",
+      "step_caption_start": "09:28",
+      "step_caption_end": "09:46"
+    },
+    {
+      "step_caption": "Turn the TENS unit off by holding down the on-off button until the screen goes black.",
+      "step_caption_start": "09:46",
+      "step_caption_end": "09:59"
+    },
+    {
+      "step_caption": "Peel the first electrode off the forearm, handling it as little as possible.",
+      "step_caption_start": "09:59",
+      "step_caption_end": "10:08"
+    },
+    {
+      "step_caption": "Place the removed electrode back onto its backing paper.",
+      "step_caption_start": "10:08",
+      "step_caption_end": "10:10"
+    },
+    {
+      "step_caption": "Peel the second electrode off near the elbow.",
+      "step_caption_start": "10:10",
+      "step_caption_end": "10:13"
+    },
+    {
+      "step_caption": "Place the second electrode onto the backing paper.",
+      "step_caption_start": "10:13",
+      "step_caption_end": "10:15"
+    },
+    {
+      "step_caption": "Seal the electrodes back in their Ziploc bag.",
+      "step_caption_start": "10:15",
+      "step_caption_end": "10:35"
+    }
+  ],
+  "video_length": 764
+}

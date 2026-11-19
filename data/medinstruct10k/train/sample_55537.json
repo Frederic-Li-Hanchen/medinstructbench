@@ -1,0 +1,40 @@
+{
+  "sample_id": 55537,
+  "video_id": "mfKRHhMYpaM",
+  "question": "how to descend stairs with crutches",
+  "segment_start": "01:59",
+  "segment_end": "02:50",
+  "steps_list": [
+    {
+      "step_caption": "Transfer one crutch to your other hand to make a \"T shape\" and hold onto the bannister.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Place the crutch down on the next step, brace your arms, and hop your uninjured leg down.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Repeat the movement sequence to descend the rest of the stairs.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "To descend without a bannister, place a crutch on either side of your weight-bearing foot and hover your injured foot over the edge.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Place both crutches down on the next step, balance your weight, brace your arms, and hop down.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Continue repeating the sequence until you reach the bottom.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:50"
+    }
+  ],
+  "video_length": 169
+}

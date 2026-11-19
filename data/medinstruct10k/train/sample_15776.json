@@ -1,0 +1,35 @@
+{
+  "sample_id": 15776,
+  "video_id": "XfWBKEETjdo",
+  "question": "how to measure the range of motion in the elbow?",
+  "segment_start": "02:19",
+  "segment_end": "03:54",
+  "steps_list": [
+    {
+      "step_caption": "Identify the stationary and movable arms of the goniometer.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Straighten the arm completely to establish the neutral zero-degree position.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Bend the elbow and adjust the goniometer's movable arm to match the angle.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:46"
+    },
+    {
+      "step_caption": "Read the measurement from the goniometer scale to determine the angle.",
+      "step_caption_start": "02:46",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Use the goniometer's built-in ruler to measure incisions, pressure sores, or redness.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:54"
+    }
+  ],
+  "video_length": 325
+}

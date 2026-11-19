@@ -1,0 +1,30 @@
+{
+  "sample_id": 63785,
+  "video_id": "RDtgzNWmYBw",
+  "question": "how to cannulate the subclavian vein?",
+  "segment_start": "06:18",
+  "segment_end": "06:59",
+  "steps_list": [
+    {
+      "step_caption": "Establish the location of the clavicle.",
+      "step_caption_start": "06:18",
+      "step_caption_end": "06:37"
+    },
+    {
+      "step_caption": "Place the index finger of your non-dominant hand in the sternal notch and your thumb on the mid-clavicle.",
+      "step_caption_start": "06:37",
+      "step_caption_end": "06:45"
+    },
+    {
+      "step_caption": "Determine the needle entry point.",
+      "step_caption_start": "06:45",
+      "step_caption_end": "06:54"
+    },
+    {
+      "step_caption": "Hold the needle 5 to 10 degrees to the coronal plane.",
+      "step_caption_start": "06:54",
+      "step_caption_end": "06:59"
+    }
+  ],
+  "video_length": 862
+}

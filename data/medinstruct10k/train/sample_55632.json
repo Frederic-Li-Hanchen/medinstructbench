@@ -1,0 +1,35 @@
+{
+  "sample_id": 55632,
+  "video_id": "fhWoRMGSbwo",
+  "question": "how to use a cpr face mask",
+  "segment_start": "00:44",
+  "segment_end": "01:37",
+  "steps_list": [
+    {
+      "step_caption": "Assemble the face mask",
+      "step_caption_start": "00:44",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Place the face mask over the victim's mouth and nose",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Create a seal and lift the victim's chin",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Breathe into the mask and watch for chest rise",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Rotate the adult mask if an infant mask is unavailable",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:37"
+    }
+  ],
+  "video_length": 220
+}

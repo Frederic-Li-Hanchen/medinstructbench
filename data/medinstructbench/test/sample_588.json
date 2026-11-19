@@ -1,0 +1,62 @@
+{
+  "sample_id": 588,
+  "question": "How to relieve a headache instantly by doing a stretching exercise?",
+  "video_id": "UI5AQhYUrpc",
+  "segment_start": "01:11",
+  "segment_end": "03:00",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit in a chair with good upright posture.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Make a fist with your left hand and place it at your chin.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Press your fist into your chin to perform a neck retraction.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Place your right hand on top of your head.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Press your fist further into your chin while pulling your head down with your right hand, holding 10 seconds and repeating 3-5 times.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Place your fist just to the side of your jaw on the side you want to target.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Press your fist into your jaw to perform a neck retraction.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Turn your head slightly toward the opposite (right) side.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Pull your head down with your hand on top, holding 10 seconds and repeating 3-5 times.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:57"
+    },
+    {
+      "step_caption": "Switch to the other side and repeat the stretch.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:00"
+    }
+  ],
+  "video_length": 618
+}

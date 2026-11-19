@@ -1,0 +1,25 @@
+{
+  "sample_id": 67306,
+  "video_id": "8m76K08l8zM",
+  "question": "how to perform an eye wash using a shot glass",
+  "segment_start": "00:32",
+  "segment_end": "01:04",
+  "steps_list": [
+    {
+      "step_caption": "Dissolve the eye wash mixture in a mug of water.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Pour the water into a shot glass.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Place the shot glass over your eye, lean back, and blink.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:04"
+    }
+  ],
+  "video_length": 109
+}

@@ -1,0 +1,50 @@
+{
+  "sample_id": 3608,
+  "video_id": "9mPG2r6HS54",
+  "question": "how to apply contact lenses on the eye?",
+  "segment_start": "00:45",
+  "segment_end": "01:50",
+  "steps_list": [
+    {
+      "step_caption": "Open the contact lens case for your right eye first to avoid mixing them up.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Scoop the lens out, apply lens solution, and place it on a dry fingertip.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Inspect the shape of the lens to ensure it is not inside out.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Hold your upper and lower eyelids open using your fingers.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Gently place the contact lens onto the surface of your eye.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Release your eyelid, close your eye momentarily, and blink to center the lens.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Put your contact lenses in before applying any makeup.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Repeat the application process for your left eye.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:50"
+    }
+  ],
+  "video_length": 198
+}

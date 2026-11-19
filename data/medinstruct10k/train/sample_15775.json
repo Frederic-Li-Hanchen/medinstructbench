@@ -1,0 +1,30 @@
+{
+  "sample_id": 15775,
+  "video_id": "XfWBKEETjdo",
+  "question": "how to read the scales on a goniometer",
+  "segment_start": "01:37",
+  "segment_end": "02:17",
+  "steps_list": [
+    {
+      "step_caption": "Read the inner black numbers from 0 to 180.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Read the middle red numbers from 110 to 360.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Read the outer red numbers from 0 to 90.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Identify the two arms of the goniometer.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:17"
+    }
+  ],
+  "video_length": 325
+}

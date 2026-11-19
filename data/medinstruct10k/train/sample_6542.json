@@ -1,0 +1,35 @@
+{
+  "sample_id": 6542,
+  "video_id": "G9r2QSb-74w",
+  "question": "how to prepare an herbal poultice using a cloth",
+  "segment_start": "02:52",
+  "segment_end": "06:54",
+  "steps_list": [
+    {
+      "step_caption": "Transfer the herbal mixture into a mixing bowl.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "03:55"
+    },
+    {
+      "step_caption": "Add flour to the herbal mixture and stir well to thicken it.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "05:05"
+    },
+    {
+      "step_caption": "Lay out a clean piece of cloth on a flat surface.",
+      "step_caption_start": "05:05",
+      "step_caption_end": "05:36"
+    },
+    {
+      "step_caption": "Scoop the herbal mixture onto the center of the cloth and spread it evenly.",
+      "step_caption_start": "05:36",
+      "step_caption_end": "06:28"
+    },
+    {
+      "step_caption": "Fold the edges of the cloth over the mixture to enclose it.",
+      "step_caption_start": "06:28",
+      "step_caption_end": "06:54"
+    }
+  ],
+  "video_length": 454
+}

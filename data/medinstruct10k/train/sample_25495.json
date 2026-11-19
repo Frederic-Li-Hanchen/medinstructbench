@@ -1,0 +1,30 @@
+{
+  "sample_id": 25495,
+  "video_id": "naSTOz93YgA",
+  "question": "how to use a pressure indicator on your toothbrush?",
+  "segment_start": "05:12",
+  "segment_end": "06:04",
+  "steps_list": [
+    {
+      "step_caption": "Start the brush and press normally against the teeth.",
+      "step_caption_start": "05:12",
+      "step_caption_end": "05:26"
+    },
+    {
+      "step_caption": "Press harder to activate the red indicator light on the brush handle.",
+      "step_caption_start": "05:26",
+      "step_caption_end": "05:41"
+    },
+    {
+      "step_caption": "Observe the sad face indicator on the smart guide when pressing too hard.",
+      "step_caption_start": "05:41",
+      "step_caption_end": "05:53"
+    },
+    {
+      "step_caption": "Use a downloadable smartphone app if a smart guide is unavailable.",
+      "step_caption_start": "05:53",
+      "step_caption_end": "06:04"
+    }
+  ],
+  "video_length": 579
+}

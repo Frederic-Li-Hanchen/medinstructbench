@@ -1,0 +1,20 @@
+{
+  "sample_id": 12178,
+  "video_id": "d-qBCIBuHUE",
+  "question": "how to place AED electrode pads on the chest",
+  "segment_start": "01:56",
+  "segment_end": "02:10",
+  "steps_list": [
+    {
+      "step_caption": "Place the second pad on the lower left side of the bare chest, at the bottom of the ribs.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Ensure the heart is between the two pads.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:10"
+    }
+  ],
+  "video_length": 255
+}

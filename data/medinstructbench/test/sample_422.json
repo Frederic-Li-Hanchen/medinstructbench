@@ -1,0 +1,62 @@
+{
+  "sample_id": 422,
+  "question": "How to examine the ear with an otoscope?",
+  "video_id": "7R7lKEVBFaQ",
+  "segment_start": "00:33",
+  "segment_end": "01:38",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Hold the otoscope like a hammer, gripping the power handle between thumb and forefinger close to the light source.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Alternatively, hold the otoscope like a pencil between thumb and forefinger with the ulnar side of the hand resting on the patient's cheek.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Have the patient sit down and tilt their head slightly away from you.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Turn the otoscope on at full intensity.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Align the green marks on the focus wheel to the default position.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Attach a new disposable ear speculum.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Examine the healthy ear first.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Straighten the outer ear canal by pulling on the outer ear.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Insert the otoscope into the ear canal to view the canal and tympanic membrane.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Adjust the focus wheel during the examination as needed.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:38"
+    }
+  ],
+  "video_length": 134
+}

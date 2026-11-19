@@ -1,0 +1,30 @@
+{
+  "sample_id": 63547,
+  "video_id": "8YsGI2BOsl0",
+  "question": "how to perform chest compressions?",
+  "segment_start": "00:39",
+  "segment_end": "01:05",
+  "steps_list": [
+    {
+      "step_caption": "Position the heel of one hand on the center of the adult's chest.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Place your other hand on top.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Lock your elbows, keep your arms straight, and lean over the adult.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Compress the chest 2 inches deep 30 times.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:05"
+    }
+  ],
+  "video_length": 146
+}

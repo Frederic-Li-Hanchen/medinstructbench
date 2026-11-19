@@ -1,0 +1,30 @@
+{
+  "sample_id": 9424,
+  "video_id": "9cLkHrSbn2E",
+  "question": "how to meditate by shaking a glitter jar",
+  "segment_start": "03:42",
+  "segment_end": "04:05",
+  "steps_list": [
+    {
+      "step_caption": "Shake a glitter jar.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "03:44"
+    },
+    {
+      "step_caption": "Watch the glitter float around in the jar.",
+      "step_caption_start": "03:44",
+      "step_caption_end": "03:54"
+    },
+    {
+      "step_caption": "Shake another glitter jar.",
+      "step_caption_start": "03:54",
+      "step_caption_end": "04:00"
+    },
+    {
+      "step_caption": "Watch the glitter float around in the jar.",
+      "step_caption_start": "04:00",
+      "step_caption_end": "04:05"
+    }
+  ],
+  "video_length": 334
+}

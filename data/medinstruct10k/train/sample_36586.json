@@ -1,0 +1,30 @@
+{
+  "sample_id": 36586,
+  "video_id": "sHuXb1Uhckw",
+  "question": "how to insert a rectal catheter for an enema?",
+  "segment_start": "02:28",
+  "segment_end": "03:25",
+  "steps_list": [
+    {
+      "step_caption": "Apply oil to the tip of the catheter.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Insert the catheter into the rectum.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Feed the tube in until it stops.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "03:20"
+    },
+    {
+      "step_caption": "Unclamp the tube.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:25"
+    }
+  ],
+  "video_length": 669
+}

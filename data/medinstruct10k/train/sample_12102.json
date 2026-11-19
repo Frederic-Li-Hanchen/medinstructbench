@@ -1,0 +1,20 @@
+{
+  "sample_id": 12102,
+  "video_id": "O0NXYDBwNdg",
+  "question": "how to pace a patient?",
+  "segment_start": "01:39",
+  "segment_end": "01:50",
+  "steps_list": [
+    {
+      "step_caption": "Increase power output by 10 mA above capture.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Press start pacing.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:50"
+    }
+  ],
+  "video_length": 111
+}

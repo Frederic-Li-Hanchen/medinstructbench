@@ -1,0 +1,25 @@
+{
+  "sample_id": 20663,
+  "video_id": "Qy4boDKIIzg",
+  "question": "how to convert 12-hour PM time to 24-hour military time for medical documentation",
+  "segment_start": "06:10",
+  "segment_end": "06:36",
+  "steps_list": [
+    {
+      "step_caption": "Write down 1200 to represent noon.",
+      "step_caption_start": "06:10",
+      "step_caption_end": "06:21"
+    },
+    {
+      "step_caption": "Write down the time in PM that you want to convert below the 1200.",
+      "step_caption_start": "06:21",
+      "step_caption_end": "06:27"
+    },
+    {
+      "step_caption": "Add the two numbers together to get the military time.",
+      "step_caption_start": "06:27",
+      "step_caption_end": "06:36"
+    }
+  ],
+  "video_length": 469
+}

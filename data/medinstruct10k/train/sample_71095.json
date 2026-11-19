@@ -1,0 +1,30 @@
+{
+  "sample_id": 71095,
+  "video_id": "9i7Dug2hfeM",
+  "question": "how to put on a diaper in an institution?",
+  "segment_start": "00:21",
+  "segment_end": "02:08",
+  "steps_list": [
+    {
+      "step_caption": "Take the diaper and liner and put them together.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Have the client put a leg up, go underneath their legs with the diaper and wrap one side.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Swap the leg and tuck the diaper on the other side.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Pull up the underwear to make sure everything is secured.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "02:08"
+    }
+  ],
+  "video_length": 130
+}

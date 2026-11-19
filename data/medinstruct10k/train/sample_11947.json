@@ -1,0 +1,30 @@
+{
+  "sample_id": 11947,
+  "video_id": "X3L6qLdtUfA",
+  "question": "how to use a defibrillator in an unresponsive patient?",
+  "segment_start": "00:33",
+  "segment_end": "01:08",
+  "steps_list": [
+    {
+      "step_caption": "Verify the patient is unresponsive, is not breathing normally, and has no pulse.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Turn on the defibrillator and bare the patient's chest.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Place the first electrode pad on the upper right side of the chest.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Place the second electrode pad on the lower left side of the chest, ensuring full adhesion to the skin.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:08"
+    }
+  ],
+  "video_length": 348
+}

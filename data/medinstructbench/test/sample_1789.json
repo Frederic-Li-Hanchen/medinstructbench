@@ -1,0 +1,27 @@
+{
+  "sample_id": 1789,
+  "question": "How to shake and stretch the arms to fix a pinched nerve in the shoulder blades?",
+  "video_id": "9kIPPMbuKfA",
+  "segment_start": "02:32",
+  "segment_end": "03:19",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Raise both hands with palms facing forward and shake them from the wrists as fast as you can.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:49"
+    },
+    {
+      "step_caption": "Stretch both arms back repeatedly to the tension point.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Extend both arms fully back and hold for five seconds.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:19"
+    }
+  ],
+  "video_length": 215
+}

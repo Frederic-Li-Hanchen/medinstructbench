@@ -1,0 +1,45 @@
+{
+  "sample_id": 67474,
+  "video_id": "vaTFd5EDKEY",
+  "question": "how to dress a skin tear?",
+  "segment_start": "00:11",
+  "segment_end": "00:48",
+  "steps_list": [
+    {
+      "step_caption": "Clean the wound.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Realign the skin flap.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Assess the degree of tissue loss and skin condition.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Take a photograph of the wound.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Apply the dressing in the direction of the skin tear.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Draw an arrow on the dressing to indicate the direction of the skin tear.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Apply a bandage over the dressing.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:48"
+    }
+  ],
+  "video_length": 74
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 65992,
+  "video_id": "1T4C0VnrFIM",
+  "question": "how to measure the range of motion in hip flexion?",
+  "segment_start": "01:32",
+  "segment_end": "02:38",
+  "steps_list": [
+    {
+      "step_caption": "Identify the goniometric landmarks, including the femoral condyle and greater trochanter, for measuring hip flexion.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Instruct the patient to actively flex their hip while palpating the anterior superior iliac spine (ASIS) and posterior superior iliac spine (PSIS) to detect pelvic movement.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Position the patient supine to begin measuring passive range of motion in hip flexion.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Passively flex the patient's hip while allowing the knee to flex, maintaining neutral alignment until pelvic tilt is felt.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:38"
+    }
+  ],
+  "video_length": 340
+}

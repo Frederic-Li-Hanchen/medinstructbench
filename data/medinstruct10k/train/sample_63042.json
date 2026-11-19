@@ -1,0 +1,30 @@
+{
+  "sample_id": 63042,
+  "video_id": "rj4-e1BC4qU",
+  "question": "how to perform adult cpr?",
+  "segment_start": "02:09",
+  "segment_end": "03:10",
+  "steps_list": [
+    {
+      "step_caption": "Perform 30 chest compressions.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Open the airway and provide two rescue breaths.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Repeat the sequence of 30 compressions and two breaths.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Check for a pulse and continue CPR if necessary.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:10"
+    }
+  ],
+  "video_length": 190
+}

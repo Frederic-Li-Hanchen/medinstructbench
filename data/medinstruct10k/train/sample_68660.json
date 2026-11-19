@@ -1,0 +1,45 @@
+{
+  "sample_id": 68660,
+  "video_id": "UxxfjxFAcAQ",
+  "question": "how to use an aed?",
+  "segment_start": "02:08",
+  "segment_end": "04:15",
+  "steps_list": [
+    {
+      "step_caption": "Expose the patient's chest.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Place the first pad on the upper chest.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Place the second pad on the lower chest.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Allow the AED to analyze the patient's heart rhythm.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "03:16"
+    },
+    {
+      "step_caption": "Deliver a shock if advised by the AED.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:22"
+    },
+    {
+      "step_caption": "Allow the AED to analyze the patient's heart rhythm again.",
+      "step_caption_start": "03:22",
+      "step_caption_end": "04:12"
+    },
+    {
+      "step_caption": "Deliver a shock again if advised by the AED.",
+      "step_caption_start": "04:12",
+      "step_caption_end": "04:15"
+    }
+  ],
+  "video_length": 263
+}

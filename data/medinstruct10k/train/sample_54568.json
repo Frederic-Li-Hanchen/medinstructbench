@@ -1,0 +1,25 @@
+{
+  "sample_id": 54568,
+  "video_id": "cSErLKCISWg",
+  "question": "how to test if you have asthma?",
+  "segment_start": "01:33",
+  "segment_end": "02:50",
+  "steps_list": [
+    {
+      "step_caption": "Prepare a timer to record how long you hold your breath for.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Pinch your nose, close your mouth, and stop breathing.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Release your nose and return to normal breathing, and check your time to see if you have asthma.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:50"
+    }
+  ],
+  "video_length": 242
+}

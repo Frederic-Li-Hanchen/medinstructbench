@@ -1,0 +1,40 @@
+{
+  "sample_id": 23663,
+  "video_id": "KEGpO6iySsw",
+  "question": "how to treat a burn with aloe vera gel?",
+  "segment_start": "00:23",
+  "segment_end": "01:44",
+  "steps_list": [
+    {
+      "step_caption": "Apply a cold, wet washcloth to the burn to help it cool down.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Apply aloe vera gel to the burn to soothe the area.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Take a pain reliever like ibuprofen to help reduce inflammation.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Apply a hydrocortisone cream to ease pain and inflammation.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Apply a moisturizer to keep the skin hydrated.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Apply honey to fresh burns to aid the healing process.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 177
+}

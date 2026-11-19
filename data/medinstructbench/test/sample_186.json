@@ -1,0 +1,42 @@
+{
+  "sample_id": 186,
+  "question": "How one can improve overhead mobility by lying on their front?",
+  "video_id": "YP-QZTenli4",
+  "segment_start": "11:43",
+  "segment_end": "12:55",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie face down on your stomach.",
+      "step_caption_start": "11:43",
+      "step_caption_end": "11:53"
+    },
+    {
+      "step_caption": "Place a towel under the forehead.",
+      "step_caption_start": "11:53",
+      "step_caption_end": "11:59"
+    },
+    {
+      "step_caption": "Reach both arms fully overhead with the forehead resting down.",
+      "step_caption_start": "11:59",
+      "step_caption_end": "12:05"
+    },
+    {
+      "step_caption": "Turn the thumbs up and rotate the arms outward.",
+      "step_caption_start": "12:05",
+      "step_caption_end": "12:09"
+    },
+    {
+      "step_caption": "Lift the arms off the floor repeatedly, keeping the rest of the body still.",
+      "step_caption_start": "12:09",
+      "step_caption_end": "12:52"
+    },
+    {
+      "step_caption": "Come up into a half-kneeling position.",
+      "step_caption_start": "12:52",
+      "step_caption_end": "12:55"
+    }
+  ],
+  "video_length": 876
+}

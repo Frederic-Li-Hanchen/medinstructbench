@@ -1,0 +1,35 @@
+{
+  "sample_id": 54394,
+  "video_id": "Tz6yCrcT2ek",
+  "question": "how to measure the shoulder with a goniometer?",
+  "segment_start": "00:00",
+  "segment_end": "02:48",
+  "steps_list": [
+    {
+      "step_caption": "Position the goniometer in the sagittal plane",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Raise the arm to align the goniometer along the humerus",
+      "step_caption_start": "00:23",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Read the goniometer for shoulder flexion",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Measure the shoulder extension with a goniometer",
+      "step_caption_start": "01:34",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Measure the shoulder abduction with a goniometer",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:48"
+    }
+  ],
+  "video_length": 170
+}

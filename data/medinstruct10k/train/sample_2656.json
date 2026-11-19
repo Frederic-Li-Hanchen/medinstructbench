@@ -1,0 +1,25 @@
+{
+  "sample_id": 2656,
+  "video_id": "RFncdUfaJNg",
+  "question": "how to use a non-latex tourniquet?",
+  "segment_start": "01:03",
+  "segment_end": "02:15",
+  "steps_list": [
+    {
+      "step_caption": "Stretch the tourniquet and check for any rips, tears, or signs of soil before use.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Place the tourniquet around the patient's arm, ensuring it remains flat and smooth in the back without rolling.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Tie the tourniquet by pulling the straps and tucking one end under, leaving a release tab with the ends pointing up.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "02:15"
+    }
+  ],
+  "video_length": 187
+}

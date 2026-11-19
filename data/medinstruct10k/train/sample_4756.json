@@ -1,0 +1,30 @@
+{
+  "sample_id": 4756,
+  "video_id": "jUc-6-RH82w",
+  "question": "how to prepare a saline solution for a neti pot?",
+  "segment_start": "02:40",
+  "segment_end": "03:40",
+  "steps_list": [
+    {
+      "step_caption": "Fill the neti pot three-quarters full of water.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Add a large pinch of salt to the water.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Stir the mixture until the salt is dissolved.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Taste the solution to check if it has the saltiness of tears.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:40"
+    }
+  ],
+  "video_length": 534
+}

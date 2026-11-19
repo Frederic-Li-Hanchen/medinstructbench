@@ -1,0 +1,25 @@
+{
+  "sample_id": 54048,
+  "video_id": "TUpk8dbIVBM",
+  "question": "how to properly brush your teeth with an electric toothbrush?",
+  "segment_start": "00:45",
+  "segment_end": "01:31",
+  "steps_list": [
+    {
+      "step_caption": "Center the brush on the gumline and angle the bristles.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Turn the toothbrush on and hold it gently against each tooth before moving to the next.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Brush the insides, outsides, and chewing surfaces of all teeth.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:31"
+    }
+  ],
+  "video_length": 93
+}

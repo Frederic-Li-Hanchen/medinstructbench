@@ -1,0 +1,27 @@
+{
+  "sample_id": 1961,
+  "question": "How to perform forearm wall slides to fix rounded shoulders?",
+  "video_id": "_HK_Kf-4wxU",
+  "segment_start": "05:45",
+  "segment_end": "06:49",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand facing the wall with one leg in front of the other.",
+      "step_caption_start": "05:45",
+      "step_caption_end": "06:06"
+    },
+    {
+      "step_caption": "Place your forearms on the wall with elbows bent at about 90 degrees.",
+      "step_caption_start": "06:06",
+      "step_caption_end": "06:12"
+    },
+    {
+      "step_caption": "Slide your forearms up and down the wall, leaning slightly forward on the way up without shrugging your shoulders.",
+      "step_caption_start": "06:12",
+      "step_caption_end": "06:49"
+    }
+  ],
+  "video_length": 630
+}

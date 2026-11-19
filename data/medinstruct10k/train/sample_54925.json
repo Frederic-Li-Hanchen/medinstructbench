@@ -1,0 +1,40 @@
+{
+  "sample_id": 54925,
+  "video_id": "pMDFkrK0KRc",
+  "question": "how to insert the contact lens into the eye?",
+  "segment_start": "00:40",
+  "segment_end": "03:00",
+  "steps_list": [
+    {
+      "step_caption": "Scoop out the contact lens on the top part of your index finger.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Check to make sure the lens isn't inside out.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Pull down the lower eyelid and pull up the upper eyelid to place the lens.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Check to make sure the second lens isn't inside out.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Use your fingers to open the eyelid and place the second lens.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Remove the contact lenses from your eyes.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "03:00"
+    }
+  ],
+  "video_length": 185
+}

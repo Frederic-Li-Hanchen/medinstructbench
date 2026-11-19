@@ -1,0 +1,60 @@
+{
+  "sample_id": 62703,
+  "video_id": "ziaYBkgEZNU",
+  "question": "how to test the thyroid gland?",
+  "segment_start": "03:00",
+  "segment_end": "05:06",
+  "steps_list": [
+    {
+      "step_caption": "Inspect the neck for any skin changes, scars, or masses.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Observe the neck while the patient drinks and swallows water.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Observe the neck while the patient protrudes their tongue.",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:32"
+    },
+    {
+      "step_caption": "Palpate the thyroid gland, including the isthmus and each lobe.",
+      "step_caption_start": "03:32",
+      "step_caption_end": "03:54"
+    },
+    {
+      "step_caption": "Assess the thyroid gland while the patient protrudes their tongue.",
+      "step_caption_start": "03:54",
+      "step_caption_end": "04:00"
+    },
+    {
+      "step_caption": "Assess the symmetry of the thyroid lobes while the patient swallows water.",
+      "step_caption_start": "04:00",
+      "step_caption_end": "04:09"
+    },
+    {
+      "step_caption": "Palpate the local lymph nodes for lymphadenopathy.",
+      "step_caption_start": "04:09",
+      "step_caption_end": "04:24"
+    },
+    {
+      "step_caption": "Assess for tracheal deviation by feeling the windpipe.",
+      "step_caption_start": "04:24",
+      "step_caption_end": "04:32"
+    },
+    {
+      "step_caption": "Percuss the chest to detect any retrosternal dullness.",
+      "step_caption_start": "04:32",
+      "step_caption_end": "04:40"
+    },
+    {
+      "step_caption": "Auscultate each lobe of the thyroid to listen for a bruit.",
+      "step_caption_start": "04:40",
+      "step_caption_end": "05:06"
+    }
+  ],
+  "video_length": 389
+}

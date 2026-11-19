@@ -1,0 +1,25 @@
+{
+  "sample_id": 21854,
+  "video_id": "cHmdBMJe1Pg",
+  "question": "how to prime an insulin pen and set the dose?",
+  "segment_start": "03:00",
+  "segment_end": "03:38",
+  "steps_list": [
+    {
+      "step_caption": "Dial two units, hold the pen up, and press the injection button.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:09"
+    },
+    {
+      "step_caption": "Look for a drop of insulin at the needle tip to confirm the pen is primed.",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:20"
+    },
+    {
+      "step_caption": "Turn the dial to set the required dose.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:38"
+    }
+  ],
+  "video_length": 458
+}

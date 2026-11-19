@@ -1,0 +1,25 @@
+{
+  "sample_id": 7635,
+  "video_id": "EYd7OnCt7ug",
+  "question": "how to locate and mark the upper iliac crest for a biopsy",
+  "segment_start": "00:05",
+  "segment_end": "00:25",
+  "steps_list": [
+    {
+      "step_caption": "Find the correct level for the biopsy.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:10"
+    },
+    {
+      "step_caption": "Note that biopsies are taken from the upper iliac crest with access via the ventral spine.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:17"
+    },
+    {
+      "step_caption": "Identify the midline of the spinous process and locate the iliac crest by palpation.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:25"
+    }
+  ],
+  "video_length": 276
+}

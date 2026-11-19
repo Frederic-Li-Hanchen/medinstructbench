@@ -1,0 +1,35 @@
+{
+  "sample_id": 54764,
+  "video_id": "nv2BUxZMWAI",
+  "question": "how to treat a wasp sting?",
+  "segment_start": "00:35",
+  "segment_end": "02:20",
+  "steps_list": [
+    {
+      "step_caption": "Avoid using ineffective home remedies like baking soda or an onion.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Rub the stung area with water or grass to remove alarm pheromones.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Apply a cold compress or an ice pack to slow the spread of venom.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Take antihistamines to prevent swelling or mild allergic reactions.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Use an EpiPen if you have a severe allergy or experience symptoms of anaphylactic shock.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:20"
+    }
+  ],
+  "video_length": 175
+}

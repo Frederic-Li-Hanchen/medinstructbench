@@ -1,0 +1,27 @@
+{
+  "sample_id": 901,
+  "question": "How to give a rescue breath to an unconscious choking infant?",
+  "video_id": "LRRmKki-23I",
+  "segment_start": "01:44",
+  "segment_end": "01:51",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Attempt a rescue breath through a CPR mask sealed over the infant's mouth and nose.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Reposition the infant's head to open the airway.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Attempt a second rescue breath through the mask.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "01:51"
+    }
+  ],
+  "video_length": 245
+}

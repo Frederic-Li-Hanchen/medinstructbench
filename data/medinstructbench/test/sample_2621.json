@@ -1,0 +1,42 @@
+{
+  "sample_id": 2621,
+  "question": "How to properly align the spine while squatting?",
+  "video_id": "eU-oa6NePl0",
+  "segment_start": "02:26",
+  "segment_end": "03:17",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place one hand on your chest.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Place the other hand on your abdomen.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Perform a small squat while keeping the chest and abdomen aligned.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Turn to the side and place one hand on your chest.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Place the other hand on your abdomen.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:02"
+    },
+    {
+      "step_caption": "Squat by staying long through your spine, sitting back into your hips, and returning to standing.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:17"
+    }
+  ],
+  "video_length": 279
+}

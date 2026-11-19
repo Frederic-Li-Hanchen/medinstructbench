@@ -1,0 +1,45 @@
+{
+  "sample_id": 58302,
+  "video_id": "wAIgw9ZVxrU",
+  "question": "how to perform cardiopulmonary resuscitation (CPR)?",
+  "segment_start": "00:16",
+  "segment_end": "02:54",
+  "steps_list": [
+    {
+      "step_caption": "Ensure safety",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Check for responsiveness",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Call for help",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Perform chest compressions",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Give rescue breaths",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Perform chest compressions",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Give rescue breaths",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:54"
+    }
+  ],
+  "video_length": 177
+}

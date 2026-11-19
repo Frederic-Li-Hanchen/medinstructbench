@@ -1,0 +1,25 @@
+{
+  "sample_id": 24190,
+  "video_id": "at7BK38ujAE",
+  "question": "how to put on sterile gloves",
+  "segment_start": "03:26",
+  "segment_end": "04:08",
+  "steps_list": [
+    {
+      "step_caption": "Open the sterile package by grabbing the outer edges.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:40"
+    },
+    {
+      "step_caption": "Grab the inside of the cuff and pull on the first glove.",
+      "step_caption_start": "03:40",
+      "step_caption_end": "03:56"
+    },
+    {
+      "step_caption": "Place fingers under the cuff of the second glove and pull it on.",
+      "step_caption_start": "03:56",
+      "step_caption_end": "04:08"
+    }
+  ],
+  "video_length": 680
+}

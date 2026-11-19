@@ -1,0 +1,25 @@
+{
+  "sample_id": 62385,
+  "video_id": "b77oDzW4aFg",
+  "question": "how to heal a wound with plants?",
+  "segment_start": "00:23",
+  "segment_end": "01:17",
+  "steps_list": [
+    {
+      "step_caption": "Gather some plants with healing properties.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Chew the leaves of the plant.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Apply the chewed leaves on your wound and wrap it with long grass.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:17"
+    }
+  ],
+  "video_length": 78
+}

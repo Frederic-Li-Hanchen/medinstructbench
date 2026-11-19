@@ -1,0 +1,25 @@
+{
+  "sample_id": 55092,
+  "video_id": "SLVommmREAM",
+  "question": "how to administer a resto suppository to a child?",
+  "segment_start": "00:00",
+  "segment_end": "00:37",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:21"
+    },
+    {
+      "step_caption": "Put on gloves.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Place an infant face down across an adult's lap.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:37"
+    }
+  ],
+  "video_length": 92
+}

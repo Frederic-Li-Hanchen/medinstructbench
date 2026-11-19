@@ -1,0 +1,30 @@
+{
+  "sample_id": 72215,
+  "video_id": "cGivXGlQnbU",
+  "question": "how to identify and treat dry eye disease and conjunctivochalasis",
+  "segment_start": "00:05",
+  "segment_end": "02:01",
+  "steps_list": [
+    {
+      "step_caption": "Identify dry eye disease by checking for dry spots on the eye's surface.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Examine the eye for conjunctivochalasis to find redundant tissue trapping tears.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Treat conjunctivochalasis by removing redundant tissue using cautery.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Observe the resolution of redundant tissue and normal tear distribution post-treatment.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:01"
+    }
+  ],
+  "video_length": 204
+}

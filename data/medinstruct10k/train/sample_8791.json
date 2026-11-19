@@ -1,0 +1,25 @@
+{
+  "sample_id": 8791,
+  "video_id": "RPs73GOWck0",
+  "question": "how to prepare a coffee enema?",
+  "segment_start": "00:26",
+  "segment_end": "02:08",
+  "steps_list": [
+    {
+      "step_caption": "Pour distilled water into a pan and bring it to a boil.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Disinfect the enema bucket with hydrogen peroxide.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "Add three tablespoons of coffee to the boiling water.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:08"
+    }
+  ],
+  "video_length": 528
+}

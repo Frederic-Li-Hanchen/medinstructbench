@@ -1,0 +1,30 @@
+{
+  "sample_id": 60566,
+  "video_id": "YJI_qsoDyC0",
+  "question": "how to walk with crutches?",
+  "segment_start": "01:52",
+  "segment_end": "02:30",
+  "steps_list": [
+    {
+      "step_caption": "Place your uninjured foot on the first step while keeping the crutches on the floor.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Continue walking up the steps, keeping your injured knee bent to prevent it from touching the stairs.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "To walk down stairs, shift your weight to your uninjured leg and extend your injured leg in front of you.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Lower the crutches to the next step down and rest your weight on them.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:30"
+    }
+  ],
+  "video_length": 178
+}

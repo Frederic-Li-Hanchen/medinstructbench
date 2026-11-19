@@ -1,0 +1,55 @@
+{
+  "sample_id": 12855,
+  "video_id": "4oVakQjFNFM",
+  "question": "how to administer liquids via a gastrostomy tube?",
+  "segment_start": "00:49",
+  "segment_end": "02:05",
+  "steps_list": [
+    {
+      "step_caption": "Check for the five rights of medication administration.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Ensure that the medication has not expired.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Explain the procedure to the student.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Wash hands.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Gather equipment and place it on a clean surface.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Position the child either sitting or supine with their head elevated at least 30 degrees.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Put on gloves.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Place a towel or washcloth under the student's gastrostomy tube.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Observe the abdomen for signs of malposition or obstruction of the gastrostomy tube.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:05"
+    }
+  ],
+  "video_length": 271
+}

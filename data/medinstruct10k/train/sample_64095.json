@@ -1,0 +1,35 @@
+{
+  "sample_id": 64095,
+  "video_id": "5Ukn3_dGRNk",
+  "question": "how to tape the foot to treat heel pain from plantar fasciitis?",
+  "segment_start": "00:06",
+  "segment_end": "02:30",
+  "steps_list": [
+    {
+      "step_caption": "Place a piece of tape around the bottom of the foot to serve as an anchor strip.",
+      "step_caption_start": "00:06",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Attach a strip of tape to the anchor strip, loop it around the heel, and attach it to the other side of the anchor strip.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Repeat the previous step with a second strip of tape, slightly overlapping the first strip.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Repeat the process with a third strip of tape.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Lock the ends of the black tape strips in place with another anchor strip around the bottom of the foot.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:30"
+    }
+  ],
+  "video_length": 157
+}

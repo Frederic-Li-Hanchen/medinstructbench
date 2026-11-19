@@ -1,0 +1,35 @@
+{
+  "sample_id": 55210,
+  "video_id": "QzxNQQE6EeQ",
+  "question": "how to make an improvised stretcher for first aid",
+  "segment_start": "00:00",
+  "segment_end": "01:57",
+  "steps_list": [
+    {
+      "step_caption": "Lay out a large, clean cloth flat on the ground.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Place a long stick in the middle of the cloth.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Fold one half of the cloth over the stick.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Place the second stick on the folded edge of the cloth.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Fold the remaining cloth over the second stick to complete the improvised stretcher.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:57"
+    }
+  ],
+  "video_length": 178
+}

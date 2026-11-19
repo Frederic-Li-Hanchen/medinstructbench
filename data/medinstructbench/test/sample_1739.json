@@ -1,0 +1,27 @@
+{
+  "sample_id": 1739,
+  "question": "How can i warm up for the stretches that relieve ankle pain? ",
+  "video_id": "Br8bPmeP5HM",
+  "segment_start": "01:00",
+  "segment_end": "01:40",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Perform ankle pumps by moving the extended foot up and down at the ankle.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Move the foot side to side at the ankle, keeping the leg still.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Make ankle circles a few times in one direction, then the other.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:40"
+    }
+  ],
+  "video_length": 462
+}

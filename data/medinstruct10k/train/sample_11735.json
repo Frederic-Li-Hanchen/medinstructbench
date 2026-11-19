@@ -1,0 +1,50 @@
+{
+  "sample_id": 11735,
+  "video_id": "ISgmfutvdco",
+  "question": "how to use a defibrillator?",
+  "segment_start": "01:47",
+  "segment_end": "03:34",
+  "steps_list": [
+    {
+      "step_caption": "Start CPR by giving 30 chest compressions.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Give two breaths to the patient.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Give another set of 30 chest compressions.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Give another two breaths to the patient.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Continue CPR with 30 chest compressions.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Give another two breaths.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:04"
+    },
+    {
+      "step_caption": "Give another set of 30 chest compressions.",
+      "step_caption_start": "03:04",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Give two more breaths to the patient and check the defibrillator display.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:34"
+    }
+  ],
+  "video_length": 308
+}

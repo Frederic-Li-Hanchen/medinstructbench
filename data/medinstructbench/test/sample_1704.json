@@ -1,0 +1,37 @@
+{
+  "sample_id": 1704,
+  "question": "How to reduce snoring by strengthening our muscles?",
+  "video_id": "8OWQIwOQRes",
+  "segment_start": "01:36",
+  "segment_end": "02:56",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Press your tongue up against the hard palate on the roof of your mouth.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Slide your tongue backwards along the palate.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Push your tongue down with its tip forward to stretch the tongue.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Open your mouth wide.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Lift the uvula upward while saying \"ah\".",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:56"
+    }
+  ],
+  "video_length": 188
+}

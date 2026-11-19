@@ -1,0 +1,20 @@
+{
+  "sample_id": 11856,
+  "video_id": "5s6DE3J35eA",
+  "question": "how to check the sync before shock?",
+  "segment_start": "03:12",
+  "segment_end": "03:18",
+  "steps_list": [
+    {
+      "step_caption": "Locate the shock button on the defibrillator.",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Check the screen to ensure the sync indicator has appeared.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:18"
+    }
+  ],
+  "video_length": 226
+}

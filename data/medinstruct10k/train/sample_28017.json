@@ -1,0 +1,35 @@
+{
+  "sample_id": 28017,
+  "video_id": "EJB5utQN39s",
+  "question": "how to clean the hearing aid?",
+  "segment_start": "00:17",
+  "segment_end": "01:39",
+  "steps_list": [
+    {
+      "step_caption": "Wipe the hearing aid with a dry cloth.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Remove the tube from the hearing aid.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Wipe the open tube and dome with the dry cloth.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Use the cleaning brush to clean the dome.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Thread the cleaning wire through the open tube.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:39"
+    }
+  ],
+  "video_length": 133
+}

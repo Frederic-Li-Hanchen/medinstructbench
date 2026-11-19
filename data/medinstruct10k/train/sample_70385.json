@@ -1,0 +1,30 @@
+{
+  "sample_id": 70385,
+  "video_id": "iZ6C1TQ0RNY",
+  "question": "how to use a peppermint cold pack?",
+  "segment_start": "02:31",
+  "segment_end": "02:59",
+  "steps_list": [
+    {
+      "step_caption": "Put the cold pack on your head.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Put the cold pack behind your neck.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Put the cold pack on your chest.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Put the cold pack anywhere you feel you would benefit from it.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:59"
+    }
+  ],
+  "video_length": 204
+}

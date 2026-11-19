@@ -1,0 +1,30 @@
+{
+  "sample_id": 14561,
+  "video_id": "kTAtUqrgjoQ",
+  "question": "how to observe legally defensible urine specimen collection?",
+  "segment_start": "00:01",
+  "segment_end": "01:00",
+  "steps_list": [
+    {
+      "step_caption": "Ensure a completed, legible, and signed Chain of Custody.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Perform direct observation of the specimen being produced.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Check the sealed specimen for the donor's initials, date, and matching barcode number.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Place the seal in a manner that would make any tampering evident.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:00"
+    }
+  ],
+  "video_length": 538
+}

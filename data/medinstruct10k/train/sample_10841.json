@@ -1,0 +1,30 @@
+{
+  "sample_id": 10841,
+  "video_id": "nnX_4OBZBsg",
+  "question": "how to make a waterproof ice pack from an infant diaper?",
+  "segment_start": "00:13",
+  "segment_end": "02:00",
+  "steps_list": [
+    {
+      "step_caption": "Cut the top edge off a clean diaper.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Separate the inner layers of the diaper to create a pocket.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Fill the diaper pocket with crushed ice.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Fold down the top edge and use the diaper tabs to secure it.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "02:00"
+    }
+  ],
+  "video_length": 120
+}

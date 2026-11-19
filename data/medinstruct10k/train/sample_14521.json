@@ -1,0 +1,25 @@
+{
+  "sample_id": 14521,
+  "video_id": "XGRzcpMSGKU",
+  "question": "how to perform chest compressions?",
+  "segment_start": "00:41",
+  "segment_end": "00:59",
+  "steps_list": [
+    {
+      "step_caption": "Determine the correct position on the chest.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Place one hand on the chest and interlace the other hand over it.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Keep arms straight and perform compressions at the correct depth and rate.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:59"
+    }
+  ],
+  "video_length": 148
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 1950,
+  "question": "How to perform a shoulder exercise with a chair or stick to fix shoulder pain?",
+  "video_id": "D0Ll6aDOMkU",
+  "segment_start": "04:35",
+  "segment_end": "06:39",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place your hand on the back of a chair to set up the Mulligan shoulder technique.",
+      "step_caption_start": "04:35",
+      "step_caption_end": "05:03"
+    },
+    {
+      "step_caption": "Push down into the chair, down and toward your toes, while walking away from it to stretch the shoulder.",
+      "step_caption_start": "05:03",
+      "step_caption_end": "06:02"
+    },
+    {
+      "step_caption": "Alternatively, hold a stick planted on the floor and push down on it while walking away or moving it away.",
+      "step_caption_start": "06:02",
+      "step_caption_end": "06:39"
+    }
+  ],
+  "video_length": 724
+}

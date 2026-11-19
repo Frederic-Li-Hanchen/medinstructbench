@@ -1,0 +1,45 @@
+{
+  "sample_id": 58764,
+  "video_id": "yvIBNYz3nUY",
+  "question": "how to prepare and inject glucagon?",
+  "segment_start": "00:30",
+  "segment_end": "01:46",
+  "steps_list": [
+    {
+      "step_caption": "Identify the components of the glucagon kit.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Remove the seal from the vial containing the powder.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Remove the needle cover from the syringe.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Insert the needle into the vial and inject all the liquid from the syringe.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Remove the syringe and gently shake the vial until the liquid becomes clear.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Withdraw all the liquid from the vial back into the same syringe.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Inject the glucagon quickly into the arm, thigh, or buttock.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:46"
+    }
+  ],
+  "video_length": 111
+}

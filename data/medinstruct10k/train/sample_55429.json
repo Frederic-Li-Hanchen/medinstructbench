@@ -1,0 +1,35 @@
+{
+  "sample_id": 55429,
+  "video_id": "5a7FUHtwKpo",
+  "question": "how to perform passive range of motion exercises for the shoulder",
+  "segment_start": "00:30",
+  "segment_end": "02:24",
+  "steps_list": [
+    {
+      "step_caption": "Perform shoulder flexion.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Perform shoulder extension.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Perform shoulder abduction.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Perform shoulder adduction.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Take the patient's heart rate.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:24"
+    }
+  ],
+  "video_length": 244
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": 2219,
+  "question": "How to check if an unconscious person has good blood circulation?",
+  "video_id": "6yMqkqonvQ8",
+  "segment_start": "02:45",
+  "segment_end": "03:09",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Press firmly on the skin of the forehead for two seconds to check capillary refill.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Release the pressure and watch whether the pinkness returns within two seconds.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:09"
+    }
+  ],
+  "video_length": 203
+}

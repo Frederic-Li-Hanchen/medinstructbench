@@ -1,0 +1,45 @@
+{
+  "sample_id": 56807,
+  "video_id": "elGPkPwXYLs",
+  "question": "how to go down with the crutches?",
+  "segment_start": "02:13",
+  "segment_end": "02:41",
+  "steps_list": [
+    {
+      "step_caption": "Lower the crutches to the step below.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Step down with the affected leg while supporting your weight on the crutches.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Step down with the unaffected leg.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Lower the crutches to the next step.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Step down with the affected leg.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Step down with the unaffected leg.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Free one hand to hold a handrail if one is available.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:41"
+    }
+  ],
+  "video_length": 354
+}

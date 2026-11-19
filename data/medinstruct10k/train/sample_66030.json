@@ -1,0 +1,30 @@
+{
+  "sample_id": 66030,
+  "video_id": "9ZSrk-lVkSg",
+  "question": "how to make a paste from DMSO and turmeric?",
+  "segment_start": "00:12",
+  "segment_end": "02:58",
+  "steps_list": [
+    {
+      "step_caption": "Pour a third of a teaspoon of water into a glass with one teaspoon of DMSO and swirl to mix.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Add two teaspoons of turmeric to the liquid and stir it well until it forms a paste.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Apply the turmeric paste to the affected area.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Wrap the area with plastic wrap to retain the heat.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:58"
+    }
+  ],
+  "video_length": 242
+}

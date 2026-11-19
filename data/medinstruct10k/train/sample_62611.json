@@ -1,0 +1,35 @@
+{
+  "sample_id": 62611,
+  "video_id": "cHmdBMJe1Pg",
+  "question": "how to inject insulin into the body?",
+  "segment_start": "02:49",
+  "segment_end": "04:42",
+  "steps_list": [
+    {
+      "step_caption": "Prime the insulin pen to remove any air",
+      "step_caption_start": "02:49",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Set the required insulin dose using the dial",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Identify suitable areas on the body for injection",
+      "step_caption_start": "03:45",
+      "step_caption_end": "04:15"
+    },
+    {
+      "step_caption": "Measure and select a specific injection spot to ensure site rotation",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:33"
+    },
+    {
+      "step_caption": "Grip the insulin pen properly in the palm of your hand",
+      "step_caption_start": "04:33",
+      "step_caption_end": "04:42"
+    }
+  ],
+  "video_length": 458
+}

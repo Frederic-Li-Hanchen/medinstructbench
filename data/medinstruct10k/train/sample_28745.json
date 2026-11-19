@@ -1,0 +1,25 @@
+{
+  "sample_id": 28745,
+  "video_id": "uGN1ytGU8bw",
+  "question": "how to attach a non-chill rim to a stethoscope bell",
+  "segment_start": "04:58",
+  "segment_end": "05:27",
+  "steps_list": [
+    {
+      "step_caption": "Remove the pediatric diaphragm from the bell.",
+      "step_caption_start": "04:58",
+      "step_caption_end": "05:07"
+    },
+    {
+      "step_caption": "Place the non-chill rim over the bell.",
+      "step_caption_start": "05:07",
+      "step_caption_end": "05:13"
+    },
+    {
+      "step_caption": "Stretch the rim to secure it in place.",
+      "step_caption_start": "05:13",
+      "step_caption_end": "05:27"
+    }
+  ],
+  "video_length": 476
+}

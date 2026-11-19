@@ -1,0 +1,27 @@
+{
+  "sample_id": 255,
+  "question": "How to perform chin tucks with extension and a towel to relieve pain from a pinched nerve?",
+  "video_id": "q5SsM9PWWYc",
+  "segment_start": "07:32",
+  "segment_end": "08:35",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Grab a towel and drape it behind your neck.",
+      "step_caption_start": "07:32",
+      "step_caption_end": "07:39"
+    },
+    {
+      "step_caption": "Hold the towel ends low at your chest, tuck your chin, and extend your head backward over the chair.",
+      "step_caption_start": "07:39",
+      "step_caption_end": "08:06"
+    },
+    {
+      "step_caption": "Tuck your chin and extend back over the chair while raising the towel with your arms, hold 3-5 seconds, and return for 10-20 repetitions.",
+      "step_caption_start": "08:06",
+      "step_caption_end": "08:35"
+    }
+  ],
+  "video_length": 797
+}

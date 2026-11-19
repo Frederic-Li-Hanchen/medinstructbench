@@ -1,0 +1,20 @@
+{
+  "sample_id": 6987,
+  "video_id": "5b56zDs9jaI",
+  "question": "how to tell when a nebulizer treatment is finished?",
+  "segment_start": "02:21",
+  "segment_end": "02:43",
+  "steps_list": [
+    {
+      "step_caption": "Observe the visible mist being produced by the nebulizer.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Conclude the treatment when the mist stops appearing.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:43"
+    }
+  ],
+  "video_length": 275
+}

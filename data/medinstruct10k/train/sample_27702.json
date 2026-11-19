@@ -1,0 +1,35 @@
+{
+  "sample_id": 27702,
+  "video_id": "BtJ7TgY9DSU",
+  "question": "how to check if an unconscious person is breathing?",
+  "segment_start": "00:21",
+  "segment_end": "00:57",
+  "steps_list": [
+    {
+      "step_caption": "Check for danger and assess the person's response.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Open the airway by tilting the head and lifting the chin.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Place your cheek above their mouth and nose to feel for breathing.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Look down the body to observe any chest movements.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Look, listen, and feel for breathing for up to 10 seconds.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:57"
+    }
+  ],
+  "video_length": 251
+}

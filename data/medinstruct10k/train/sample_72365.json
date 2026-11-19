@@ -1,0 +1,35 @@
+{
+  "sample_id": 72365,
+  "video_id": "WjXhnSufLBo",
+  "question": "how to treat a dog bite?",
+  "segment_start": "00:23",
+  "segment_end": "03:02",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands thoroughly and control the bleeding by washing the wound with soap and water.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Put probiotic or antibiotic ointment on the wound itself.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Take some pre-wrapped gauze and wrap the wound firmly with some pressure.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:50"
+    },
+    {
+      "step_caption": "Watch the patient for symptoms of infection.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Advise the medical staff if the dog has rabies and give them a description of the dog.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "03:02"
+    }
+  ],
+  "video_length": 196
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 61676,
+  "video_id": "DEbh3atxrd4",
+  "question": "how to apply an ice pack to a leg hematoma?",
+  "segment_start": "00:12",
+  "segment_end": "01:35",
+  "steps_list": [
+    {
+      "step_caption": "Locate the hematoma on the leg.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Activate the ice pack.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Place the ice pack on the hematoma.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Secure the ice pack with a cohesive bandage.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:35"
+    }
+  ],
+  "video_length": 95
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 24296,
+  "video_id": "wGoHiesVm5o",
+  "question": "how to prepare the equipment for a Foley catheter insertion?",
+  "segment_start": "06:59",
+  "segment_end": "08:57",
+  "steps_list": [
+    {
+      "step_caption": "Remove the plastic covering from the catheter.",
+      "step_caption_start": "06:59",
+      "step_caption_end": "07:41"
+    },
+    {
+      "step_caption": "Attach the syringe to the port.",
+      "step_caption_start": "07:41",
+      "step_caption_end": "07:57"
+    },
+    {
+      "step_caption": "Open the swabsticks.",
+      "step_caption_start": "07:57",
+      "step_caption_end": "08:27"
+    },
+    {
+      "step_caption": "Open the lubricant and squirt it into the tray.",
+      "step_caption_start": "08:27",
+      "step_caption_end": "08:57"
+    }
+  ],
+  "video_length": 905
+}

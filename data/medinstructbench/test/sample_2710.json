@@ -1,0 +1,22 @@
+{
+  "sample_id": 2710,
+  "question": "How can I do exercise to reset the SI joints?",
+  "video_id": "3J6kLCBQbBA",
+  "segment_start": "03:10",
+  "segment_end": "03:41",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lying on your back with hips and knees bent, place your hands on your knees and resist one leg pushing and the other pulling in short alternating bursts.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Resume the resisted alternating push-pull bursts while counting.",
+      "step_caption_start": "03:37",
+      "step_caption_end": "03:41"
+    }
+  ],
+  "video_length": 238
+}

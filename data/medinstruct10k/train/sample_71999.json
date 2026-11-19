@@ -1,0 +1,50 @@
+{
+  "sample_id": 71999,
+  "video_id": "cY5N8cks0Vw",
+  "question": "how to perform two-rescuer CPR in case of cardiac arrest?",
+  "segment_start": "00:02",
+  "segment_end": "02:33",
+  "steps_list": [
+    {
+      "step_caption": "Prepare personal protective equipment and check for scene safety.",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Check the infant for signs of breathing and a pulse.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Instruct the second rescuer to activate the emergency medical response system.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Begin one-rescuer CPR while waiting for the second rescuer to return.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Position your hands using the two-thumb encircling hands technique for two-rescuer CPR.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:27"
+    },
+    {
+      "step_caption": "Apply the two-finger technique on the center of the sternum as an alternative hand position.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Maintain the two-thumb CPR position without emphasizing a circumferential squeeze.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Switch to a ratio of 15 chest compressions to 2 rescue breaths for two-rescuer CPR.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:33"
+    }
+  ],
+  "video_length": 371
+}

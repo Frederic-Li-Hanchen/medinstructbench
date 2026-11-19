@@ -1,0 +1,30 @@
+{
+  "sample_id": 19804,
+  "video_id": "VS5e-CYyy4Q",
+  "question": "how to align the ring with the material?",
+  "segment_start": "04:02",
+  "segment_end": "04:57",
+  "steps_list": [
+    {
+      "step_caption": "Place the clear plate into the base ring.",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:13"
+    },
+    {
+      "step_caption": "Place the thermoforming blank onto the clear plate with the logo side facing down.",
+      "step_caption_start": "04:13",
+      "step_caption_end": "04:34"
+    },
+    {
+      "step_caption": "Place the clamping ring over the thermoforming blank and align it.",
+      "step_caption_start": "04:34",
+      "step_caption_end": "04:46"
+    },
+    {
+      "step_caption": "Position the dental model on the Drufomat platform and swing the material assembly over the model.",
+      "step_caption_start": "04:46",
+      "step_caption_end": "04:57"
+    }
+  ],
+  "video_length": 524
+}

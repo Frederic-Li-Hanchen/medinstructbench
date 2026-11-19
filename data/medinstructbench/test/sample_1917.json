@@ -1,0 +1,22 @@
+{
+  "sample_id": 1917,
+  "question": "How to perform a bridge to strengthen the hip and prevent arthritis?",
+  "video_id": "lZrZGmMsAMw",
+  "segment_start": "08:44",
+  "segment_end": "09:12",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back with knees bent and repeatedly lift your hips into a bridge and lower them.",
+      "step_caption_start": "08:44",
+      "step_caption_end": "09:04"
+    },
+    {
+      "step_caption": "Extend one leg and perform a single-leg bridge.",
+      "step_caption_start": "09:04",
+      "step_caption_end": "09:12"
+    }
+  ],
+  "video_length": 630
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 30965,
+  "video_id": "GAOCDMbDvRQ",
+  "question": "how to label a surgical instrument sterilization pouch?",
+  "segment_start": "07:20",
+  "segment_end": "07:31",
+  "steps_list": [
+    {
+      "step_caption": "Sign your initials on the chemical indicator tape.",
+      "step_caption_start": "07:20",
+      "step_caption_end": "07:27"
+    },
+    {
+      "step_caption": "Remove the pouch.",
+      "step_caption_start": "07:27",
+      "step_caption_end": "07:31"
+    }
+  ],
+  "video_length": 733
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 64487,
+  "video_id": "BVTWvHiSSR4",
+  "question": "how to do a nasal irrigation with a neti pot?",
+  "segment_start": "01:51",
+  "segment_end": "03:04",
+  "steps_list": [
+    {
+      "step_caption": "Tilt your head to the side and insert the spout of the neti pot into the higher nostril.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Pour the water into the nostril, breathing through your mouth, and let it run out the other side.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Blow your nose to clear out any remaining water.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Repeat the nasal irrigation process on the other side.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "03:04"
+    }
+  ],
+  "video_length": 226
+}

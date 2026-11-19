@@ -1,0 +1,25 @@
+{
+  "sample_id": 28658,
+  "video_id": "rv6Fhkgb9bo",
+  "question": "how to measure the heart rate?",
+  "segment_start": "01:26",
+  "segment_end": "01:43",
+  "steps_list": [
+    {
+      "step_caption": "Count the number of pulsations.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Multiply the number of pulsations by two.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Check the patient's respiration rate.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:43"
+    }
+  ],
+  "video_length": 460
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 61381,
+  "video_id": "SZDSvs-1dp0",
+  "question": "how to use a neti pot to irrigate the sinuses?",
+  "segment_start": "00:45",
+  "segment_end": "02:24",
+  "steps_list": [
+    {
+      "step_caption": "Put warm water into the neti pot.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Put salt into the neti pot.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Stir the pot so the salt dissolves.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Hold the neti pot up to your nose, tilt your head, let water come out the other nostril, and then repeat on the other side.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "02:24"
+    }
+  ],
+  "video_length": 143
+}

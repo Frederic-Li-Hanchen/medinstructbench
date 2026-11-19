@@ -1,0 +1,35 @@
+{
+  "sample_id": 55835,
+  "video_id": "QCP4JkDWMCc",
+  "question": "how to remove tartar from teeth using baking soda?",
+  "segment_start": "00:50",
+  "segment_end": "01:50",
+  "steps_list": [
+    {
+      "step_caption": "Pour baking soda into a cup.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Pour water into the cup.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Add toothpaste to the mixture.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Mix the ingredients together.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Brush your teeth with the mixture.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:50"
+    }
+  ],
+  "video_length": 143
+}

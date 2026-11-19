@@ -1,0 +1,40 @@
+{
+  "sample_id": 4702,
+  "video_id": "V7mqV1lo6PU",
+  "question": "how to use a nasal rinse?",
+  "segment_start": "00:16",
+  "segment_end": "01:43",
+  "steps_list": [
+    {
+      "step_caption": "Tighten the lid and shake the pot gently to dissolve the mixture.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Bend forward over the sink, place the spout snugly against your nostril, and allow the solution to flow.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Blow your nose gently without pinching your nostrils completely.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Repeat the rinsing process for the other nasal passage.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Blow your nose again to clear out any residual solution.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Discard any leftover solution remaining in the pot.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:43"
+    }
+  ],
+  "video_length": 216
+}

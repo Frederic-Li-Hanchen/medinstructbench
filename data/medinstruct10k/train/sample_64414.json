@@ -1,0 +1,25 @@
+{
+  "sample_id": 64414,
+  "video_id": "naURIiD1G_0",
+  "question": "how to inject subcutaneously?",
+  "segment_start": "04:30",
+  "segment_end": "05:38",
+  "steps_list": [
+    {
+      "step_caption": "Identify different sites for subcutaneous injection.",
+      "step_caption_start": "04:30",
+      "step_caption_end": "05:16"
+    },
+    {
+      "step_caption": "Open an alcohol pad.",
+      "step_caption_start": "05:16",
+      "step_caption_end": "05:21"
+    },
+    {
+      "step_caption": "Cleanse the injection site using the alcohol pad.",
+      "step_caption_start": "05:21",
+      "step_caption_end": "05:38"
+    }
+  ],
+  "video_length": 430
+}

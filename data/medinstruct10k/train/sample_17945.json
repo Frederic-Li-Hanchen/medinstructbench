@@ -1,0 +1,30 @@
+{
+  "sample_id": 17945,
+  "video_id": "TyraK2yphlw",
+  "question": "how to hold a needle holder",
+  "segment_start": "02:18",
+  "segment_end": "02:42",
+  "steps_list": [
+    {
+      "step_caption": "Put the ring finger in the lower loop.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Put the thumb in the upper loop.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Support the needle holder with the middle finger.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Support the side of the needle holder with the index finger.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:42"
+    }
+  ],
+  "video_length": 530
+}

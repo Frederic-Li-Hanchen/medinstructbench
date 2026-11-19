@@ -1,0 +1,35 @@
+{
+  "sample_id": 55365,
+  "video_id": "87Z5r3fU6p4",
+  "question": "how to make an arm sling?",
+  "segment_start": "00:05",
+  "segment_end": "01:25",
+  "steps_list": [
+    {
+      "step_caption": "Position the bandage under the injured arm and pull it around the neck.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Fold the lower end of the bandage up over the forearm and bring it to the shoulder.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Tie a reef knot on the injured side and adjust the sling.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Twist the bandage at the elbow and tuck it in.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Check the circulation in the fingers and recheck every ten minutes.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:25"
+    }
+  ],
+  "video_length": 92
+}

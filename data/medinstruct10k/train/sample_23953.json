@@ -1,0 +1,40 @@
+{
+  "sample_id": 23953,
+  "video_id": "5Y9G3dIOmpY",
+  "question": "how to prepare a syringe for injection?",
+  "segment_start": "01:18",
+  "segment_end": "02:25",
+  "steps_list": [
+    {
+      "step_caption": "Remove the vial cap and needle cover.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Inject the fluid into the vial.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Swirl the vial to mix the contents.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Withdraw the mixed solution into the syringe.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Remove air bubbles from the syringe.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Expose the injection site.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:25"
+    }
+  ],
+  "video_length": 222
+}

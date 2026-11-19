@@ -1,0 +1,30 @@
+{
+  "sample_id": 72008,
+  "video_id": "jmYHMvps5b0",
+  "question": "how to store food in a thermos bag?",
+  "segment_start": "03:00",
+  "segment_end": "04:38",
+  "steps_list": [
+    {
+      "step_caption": "Open the thermos bag.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:20"
+    },
+    {
+      "step_caption": "Put the ice pack into the bag.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Zip up the bag to stay cold.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Put the food into the bag.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "04:38"
+    }
+  ],
+  "video_length": 522
+}

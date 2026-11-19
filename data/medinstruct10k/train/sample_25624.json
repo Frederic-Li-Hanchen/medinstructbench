@@ -1,0 +1,40 @@
+{
+  "sample_id": 25624,
+  "video_id": "cOnlpTPWJGI",
+  "question": "how to use a sonic toothbrush?",
+  "segment_start": "00:54",
+  "segment_end": "03:24",
+  "steps_list": [
+    {
+      "step_caption": "Place the toothbrush right at the gumline.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Apply toothpaste and close your mouth over the brush before turning it on.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Turn the toothbrush on and hold it at the gumline.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Brush the lower right and lower left areas of the mouth.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Hold the toothbrush vertically to clean the lower front teeth.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Brush each quadrant of the mouth for 30 seconds.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "03:24"
+    }
+  ],
+  "video_length": 293
+}

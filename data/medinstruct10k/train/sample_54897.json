@@ -1,0 +1,25 @@
+{
+  "sample_id": 54897,
+  "video_id": "yFWWSIGB6-0",
+  "question": "how to listen for breath sounds in the chest?",
+  "segment_start": "00:00",
+  "segment_end": "01:57",
+  "steps_list": [
+    {
+      "step_caption": "Auscultate the anterior chest using a systematic approach",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Listen to the duration, pitch, and intensity of the inspiratory and expiratory sounds",
+      "step_caption_start": "00:15",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Listen for transmitted voice sounds",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:57"
+    }
+  ],
+  "video_length": 116
+}

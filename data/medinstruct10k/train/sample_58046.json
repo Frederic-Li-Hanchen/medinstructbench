@@ -1,0 +1,45 @@
+{
+  "sample_id": 58046,
+  "video_id": "zS9vVHxG1ac",
+  "question": "how to insert a g-tube into a child?",
+  "segment_start": "00:42",
+  "segment_end": "02:37",
+  "steps_list": [
+    {
+      "step_caption": "Get the necessary supplies out of the box.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Plug the syringe into the balloon port and pull out the water.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Pull out the old g-tube.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Put a little bit of lubricant on the new g-tube.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Carefully slide the new g-tube into the stoma.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Pull up the recommended amount of water and squirt it into the balloon port.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Plug in an extension tube and stabilize it with tape.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:37"
+    }
+  ],
+  "video_length": 173
+}

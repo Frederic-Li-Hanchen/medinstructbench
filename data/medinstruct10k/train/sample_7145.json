@@ -1,0 +1,45 @@
+{
+  "sample_id": 7145,
+  "video_id": "jT-kM1nXCVE",
+  "question": "how to use a nebulizer?",
+  "segment_start": "00:00",
+  "segment_end": "01:22",
+  "steps_list": [
+    {
+      "step_caption": "Pour medication into nebulizer",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:10"
+    },
+    {
+      "step_caption": "Screw lid securely onto nebulizer",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:16"
+    },
+    {
+      "step_caption": "Attach T-connector to top of nebulizer lid",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Attach mouthpiece to T-connector",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Attach mask to top of nebulizer instead of mouthpiece",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Connect tubing to back of compressor and bottom of nebulizer",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Plug nebulizer in and press on switch",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:22"
+    }
+  ],
+  "video_length": 88
+}

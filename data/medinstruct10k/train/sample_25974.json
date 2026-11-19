@@ -1,0 +1,25 @@
+{
+  "sample_id": 25974,
+  "video_id": "_D7khergri4",
+  "question": "how to tighten the clamp on a forearm crutch",
+  "segment_start": "06:02",
+  "segment_end": "06:33",
+  "steps_list": [
+    {
+      "step_caption": "Finish assembling the forearm piece.",
+      "step_caption_start": "06:02",
+      "step_caption_end": "06:09"
+    },
+    {
+      "step_caption": "Insert the lower tube into the forearm assembly.",
+      "step_caption_start": "06:09",
+      "step_caption_end": "06:15"
+    },
+    {
+      "step_caption": "Tighten the clamp on the crutch using a wrench.",
+      "step_caption_start": "06:15",
+      "step_caption_end": "06:33"
+    }
+  ],
+  "video_length": 400
+}

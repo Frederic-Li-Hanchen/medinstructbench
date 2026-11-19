@@ -1,0 +1,27 @@
+{
+  "sample_id": 625,
+  "question": "How one can do a shoulder tap's exercise?",
+  "video_id": "RogD_jjARi0",
+  "segment_start": "04:19",
+  "segment_end": "05:12",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Get into a high plank with the scapulae engaged, pushing the shoulder blades apart.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:25"
+    },
+    {
+      "step_caption": "Slowly lift one hand and tap the opposite shoulder.",
+      "step_caption_start": "04:25",
+      "step_caption_end": "04:27"
+    },
+    {
+      "step_caption": "Tap the other shoulder and keep alternating with control, holding the body straight without rotating, for 3 sets of 10 reps.",
+      "step_caption_start": "04:27",
+      "step_caption_end": "05:12"
+    }
+  ],
+  "video_length": 370
+}

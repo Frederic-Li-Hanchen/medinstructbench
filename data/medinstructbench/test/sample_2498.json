@@ -1,0 +1,22 @@
+{
+  "sample_id": 2498,
+  "question": "How to massage the salivary gland?",
+  "video_id": "ljM2JolMLA4",
+  "segment_start": "01:38",
+  "segment_end": "02:04",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Massage the parotid gland by stroking the cheek from in front of the ear forward toward the lip.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Massage the submandibular gland by stroking from below the ear along the jaw toward the chin.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:04"
+    }
+  ],
+  "video_length": 182
+}

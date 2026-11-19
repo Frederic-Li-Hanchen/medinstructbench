@@ -1,0 +1,35 @@
+{
+  "sample_id": 1246,
+  "video_id": "n15R2T7k76M",
+  "question": "how to apply a cold compression elbow brace",
+  "segment_start": "00:11",
+  "segment_end": "00:53",
+  "steps_list": [
+    {
+      "step_caption": "Open the brace to reveal the gel pack",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:22"
+    },
+    {
+      "step_caption": "Loop the velcro straps to create a sleeve",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Slide your arm into the brace and pull it up over your elbow",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Tighten and fasten the velcro straps",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Locate the air pump for added compression",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:53"
+    }
+  ],
+  "video_length": 112
+}

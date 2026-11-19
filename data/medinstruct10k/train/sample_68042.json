@@ -1,0 +1,30 @@
+{
+  "sample_id": 68042,
+  "video_id": "5s6DE3J35eA",
+  "question": "how to perform synchronized cardioversion with a defibrillator monitor",
+  "segment_start": "01:16",
+  "segment_end": "02:16",
+  "steps_list": [
+    {
+      "step_caption": "Turn the dial to select the energy level.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Check the heart rate on the monitor.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Press the sync button.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Check for the sync markers on the monitor.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:16"
+    }
+  ],
+  "video_length": 226
+}

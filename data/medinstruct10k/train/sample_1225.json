@@ -1,0 +1,25 @@
+{
+  "sample_id": 1225,
+  "video_id": "Iknz3cayOxs",
+  "question": "how to use a towel to treat congestion and headaches?",
+  "segment_start": "00:00",
+  "segment_end": "01:13",
+  "steps_list": [
+    {
+      "step_caption": "Take a towel and soak it in cold water",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Wring out the towel",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Place the towel at the base of the skull, wrap it along the hairline, and hold it until it warms up",
+      "step_caption_start": "00:29",
+      "step_caption_end": "01:13"
+    }
+  ],
+  "video_length": 73
+}

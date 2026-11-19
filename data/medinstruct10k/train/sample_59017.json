@@ -1,0 +1,30 @@
+{
+  "sample_id": 59017,
+  "video_id": "9DMmfWuvxgI",
+  "question": "how to use a steripen to treat contaminated water?",
+  "segment_start": "05:40",
+  "segment_end": "08:12",
+  "steps_list": [
+    {
+      "step_caption": "Remove the pre-filter and set the SteriPEN for the amount of water",
+      "step_caption_start": "05:40",
+      "step_caption_end": "06:06"
+    },
+    {
+      "step_caption": "Insert the SteriPEN into the bottle and turn it on",
+      "step_caption_start": "06:06",
+      "step_caption_end": "06:31"
+    },
+    {
+      "step_caption": "Agitate the bottle until the SteriPEN turns off",
+      "step_caption_start": "06:31",
+      "step_caption_end": "07:45"
+    },
+    {
+      "step_caption": "Remove the SteriPEN and replace the cap",
+      "step_caption_start": "07:45",
+      "step_caption_end": "08:12"
+    }
+  ],
+  "video_length": 525
+}

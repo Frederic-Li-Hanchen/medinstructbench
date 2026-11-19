@@ -1,0 +1,25 @@
+{
+  "sample_id": 15982,
+  "video_id": "02SJ_JpqoVE",
+  "question": "how to use a digital inclinometer to measure range of motion?",
+  "segment_start": "00:12",
+  "segment_end": "00:39",
+  "steps_list": [
+    {
+      "step_caption": "Establish the neutral position.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Press the zero button.",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Perform the movement and press the hold button.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:39"
+    }
+  ],
+  "video_length": 146
+}

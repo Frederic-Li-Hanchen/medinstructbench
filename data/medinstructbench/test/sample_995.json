@@ -1,0 +1,27 @@
+{
+  "sample_id": 995,
+  "question": "How to perform lunges with a chair to treat osteoporosis?",
+  "video_id": "gv_0UT_bIXw",
+  "segment_start": "07:10",
+  "segment_end": "08:08",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Stand beside a chair and hold it with one hand (cane in the other) for balance.",
+      "step_caption_start": "07:10",
+      "step_caption_end": "07:16"
+    },
+    {
+      "step_caption": "Step one foot forward and dip down into a lunge, keeping the front knee behind the toes and the posture upright.",
+      "step_caption_start": "07:16",
+      "step_caption_end": "07:45"
+    },
+    {
+      "step_caption": "Alternate legs with each lunge, gradually taking a wider, deeper step as you get stronger.",
+      "step_caption_start": "07:45",
+      "step_caption_end": "08:08"
+    }
+  ],
+  "video_length": 733
+}

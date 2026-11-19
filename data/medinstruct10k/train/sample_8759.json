@@ -1,0 +1,25 @@
+{
+  "sample_id": 8759,
+  "video_id": "sabAU4_Obic",
+  "question": "how to remove a contact lens from the eye",
+  "segment_start": "07:59",
+  "segment_end": "08:57",
+  "steps_list": [
+    {
+      "step_caption": "Open the contact lens case.",
+      "step_caption_start": "07:59",
+      "step_caption_end": "08:11"
+    },
+    {
+      "step_caption": "Fill the lens case with multi-purpose solution.",
+      "step_caption_start": "08:11",
+      "step_caption_end": "08:28"
+    },
+    {
+      "step_caption": "Look in the mirror, pull down the lower eyelid, and remove the lens.",
+      "step_caption_start": "08:28",
+      "step_caption_end": "08:57"
+    }
+  ],
+  "video_length": 730
+}

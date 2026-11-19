@@ -1,0 +1,30 @@
+{
+  "sample_id": 69141,
+  "video_id": "wNOJ6RM-tts",
+  "question": "how to clean a contact lens properly?",
+  "segment_start": "00:15",
+  "segment_end": "02:06",
+  "steps_list": [
+    {
+      "step_caption": "Wash hands with soap and water.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Place the contact in the palm, apply lens solution, and rub the contact.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Place the contact in the case, fill with solution, and securely close.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Soak the contact in the solution.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "02:06"
+    }
+  ],
+  "video_length": 128
+}

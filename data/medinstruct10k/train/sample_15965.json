@@ -1,0 +1,30 @@
+{
+  "sample_id": 15965,
+  "video_id": "JqbvQnNw2lc",
+  "question": "how to measure thumb metacarpophalangeal extension range of motion with a goniometer",
+  "segment_start": "04:14",
+  "segment_end": "05:13",
+  "steps_list": [
+    {
+      "step_caption": "Identify the moving arm and fulcrum landmarks and note the expected range of motion.",
+      "step_caption_start": "04:14",
+      "step_caption_end": "04:32"
+    },
+    {
+      "step_caption": "Position the patient's forearm and hand on a supporting surface with the wrist and thumb joints in neutral.",
+      "step_caption_start": "04:32",
+      "step_caption_end": "04:55"
+    },
+    {
+      "step_caption": "Stabilize the first metacarpal to prevent unwanted wrist and carpometacarpal joint motion.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "05:05"
+    },
+    {
+      "step_caption": "Identify the alignment landmarks for the stationary and moving arms.",
+      "step_caption_start": "05:05",
+      "step_caption_end": "05:13"
+    }
+  ],
+  "video_length": 457
+}

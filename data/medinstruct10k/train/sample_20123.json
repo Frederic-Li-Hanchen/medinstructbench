@@ -1,0 +1,30 @@
+{
+  "sample_id": 20123,
+  "video_id": "mhKVBYN8Fhg",
+  "question": "how to perform a retrograde thread filler injection with a cannula?",
+  "segment_start": "02:17",
+  "segment_end": "03:56",
+  "steps_list": [
+    {
+      "step_caption": "Perform retrograde thread filler injections in the under-eye area",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Pull the cannula back to the initial insertion point to redirect its angle",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Advance the redirected blunt tip cannula into the cheek hollow and perform short retrograde injections",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:46"
+    },
+    {
+      "step_caption": "Remove the cannula completely and wipe the injection site with gauze",
+      "step_caption_start": "03:46",
+      "step_caption_end": "03:56"
+    }
+  ],
+  "video_length": 248
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 6525,
+  "video_id": "2m9wjWsrML0",
+  "question": "how to make a poultice using dried herbal materials?",
+  "segment_start": "04:35",
+  "segment_end": "06:10",
+  "steps_list": [
+    {
+      "step_caption": "Pour the dried herbal mixture into a mixing bowl.",
+      "step_caption_start": "04:35",
+      "step_caption_end": "05:01"
+    },
+    {
+      "step_caption": "Add the liquid mixture to the bowl and stir well to create a paste.",
+      "step_caption_start": "05:01",
+      "step_caption_end": "05:19"
+    },
+    {
+      "step_caption": "Apply the poultice paste onto a piece of gauze or cotton.",
+      "step_caption_start": "05:19",
+      "step_caption_end": "05:30"
+    },
+    {
+      "step_caption": "Place the prepared gauze with the poultice onto the affected area.",
+      "step_caption_start": "05:30",
+      "step_caption_end": "05:37"
+    },
+    {
+      "step_caption": "Loosely wrap the poultice with plastic wrap to secure it in place.",
+      "step_caption_start": "05:37",
+      "step_caption_end": "06:10"
+    }
+  ],
+  "video_length": 464
+}

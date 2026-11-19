@@ -1,0 +1,47 @@
+{
+  "sample_id": 623,
+  "question": "How one can do a bench press exercise by narrowing your grip?",
+  "video_id": "RogD_jjARi0",
+  "segment_start": "01:50",
+  "segment_end": "03:28",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Narrow the grip on the bar to about shoulder width to bias the triceps and reduce shoulder stress.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Lift the barbell off the rack to full arm extension using the narrow grip.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Lower and press the bar with the elbows tucked close to the torso rather than flared out.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Place a foam pad on the chest to limit the range of motion.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Set up for the bench press with the shoulders out and hands straight, and find the correct grip width.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Perform the bench press, lowering the bar toward just below the nipple line until it touches the pad.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:20"
+    },
+    {
+      "step_caption": "Gradually reintroduce the full range of motion once the modifications help.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:28"
+    }
+  ],
+  "video_length": 370
+}

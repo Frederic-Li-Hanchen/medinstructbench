@@ -1,0 +1,40 @@
+{
+  "sample_id": 63052,
+  "video_id": "DluaXab9PD0",
+  "question": "how to put on a tourniquet?",
+  "segment_start": "00:07",
+  "segment_end": "01:40",
+  "steps_list": [
+    {
+      "step_caption": "Unwrap the tourniquet",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Wrap it around the limb and thread the strap through the buckle",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:34"
+    },
+    {
+      "step_caption": "Cinch it down hard to help stop the bleeding and velcro it in place",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Twist the turnstile two to three times to stop the bleeding",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Pop the turnstile underneath the clip, secure down the velcro overlying it, and secure the time stamp",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Check distally to make sure there is no more bleeding",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:40"
+    }
+  ],
+  "video_length": 123
+}

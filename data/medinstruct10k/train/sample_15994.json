@@ -1,0 +1,30 @@
+{
+  "sample_id": 15994,
+  "video_id": "EAhhrkvrmjk",
+  "question": "how to test hip range of motion?",
+  "segment_start": "06:15",
+  "segment_end": "07:13",
+  "steps_list": [
+    {
+      "step_caption": "Demonstrate the hip internal rotation movement to the patient.",
+      "step_caption_start": "06:15",
+      "step_caption_end": "06:23"
+    },
+    {
+      "step_caption": "Instruct the patient to perform active hip internal rotation while maintaining proper pelvic alignment.",
+      "step_caption_start": "06:23",
+      "step_caption_end": "06:38"
+    },
+    {
+      "step_caption": "Measure the active range of motion for hip internal rotation using a goniometer.",
+      "step_caption_start": "06:38",
+      "step_caption_end": "06:59"
+    },
+    {
+      "step_caption": "Assess the patient's passive hip internal rotation range of motion.",
+      "step_caption_start": "06:59",
+      "step_caption_end": "07:13"
+    }
+  ],
+  "video_length": 478
+}

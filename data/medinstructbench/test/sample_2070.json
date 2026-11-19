@@ -1,0 +1,27 @@
+{
+  "sample_id": 2070,
+  "question": "How to stretch the lower back for sciatica pain relief?",
+  "video_id": "QbFcwpVo2yE",
+  "segment_start": "05:54",
+  "segment_end": "06:45",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie prone, propped up on your elbows in the book-reading position.",
+      "step_caption_start": "05:54",
+      "step_caption_end": "05:59"
+    },
+    {
+      "step_caption": "Rock back from the prone position into a child's (frog) pose with forearms on the floor.",
+      "step_caption_start": "05:59",
+      "step_caption_end": "06:24"
+    },
+    {
+      "step_caption": "Breathe in through the nose for three counts and out through the mouth for six counts, sinking into the thighs, for about five reps.",
+      "step_caption_start": "06:24",
+      "step_caption_end": "06:45"
+    }
+  ],
+  "video_length": 546
+}

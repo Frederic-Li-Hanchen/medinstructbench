@@ -1,0 +1,35 @@
+{
+  "sample_id": 59635,
+  "video_id": "4bxHV5u3DA4",
+  "question": "how to wrap a surgical tray using the envelope folding method for sterilization",
+  "segment_start": "01:19",
+  "segment_end": "04:32",
+  "steps_list": [
+    {
+      "step_caption": "Place the inner and outer wrap on the table and place the tray on them",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Fold the inner wrap using the envelope folding method",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Fold the outer wrap over the inner wrapped tray using the envelope folding method",
+      "step_caption_start": "02:42",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Apply an adhesive tape over the fold and attach a traceability label",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:43"
+    },
+    {
+      "step_caption": "Keep the wrapped tray in a sterilizer",
+      "step_caption_start": "03:43",
+      "step_caption_end": "04:32"
+    }
+  ],
+  "video_length": 424
+}

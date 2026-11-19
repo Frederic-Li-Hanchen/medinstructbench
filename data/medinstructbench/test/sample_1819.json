@@ -1,0 +1,22 @@
+{
+  "sample_id": 1819,
+  "question": "How to do belly expansion to restore lung functions?",
+  "video_id": "Ji30UiIW6rs",
+  "segment_start": "00:57",
+  "segment_end": "01:13",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Breathe in through the nose while letting the belly expand forward so the diaphragm moves down.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Breathe out while drawing the belly in so the diaphragm moves up.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:13"
+    }
+  ],
+  "video_length": 602
+}

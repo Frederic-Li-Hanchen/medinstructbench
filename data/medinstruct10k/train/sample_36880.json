@@ -1,0 +1,25 @@
+{
+  "sample_id": 36880,
+  "video_id": "X7YFL5FmFb8",
+  "question": "how to perform a salt flush for constipation?",
+  "segment_start": "01:28",
+  "segment_end": "02:50",
+  "steps_list": [
+    {
+      "step_caption": "Measure salt and add it to a glass jar.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Pour hot water into the jar.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Secure the lid on the jar and shake well.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:50"
+    }
+  ],
+  "video_length": 298
+}

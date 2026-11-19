@@ -1,0 +1,30 @@
+{
+  "sample_id": 49382,
+  "video_id": "HH0eBUI25LQ",
+  "question": "how to identify bad form in lunges?",
+  "segment_start": "01:28",
+  "segment_end": "02:44",
+  "steps_list": [
+    {
+      "step_caption": "Perform a proper lunge.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Identify leaning forward as bad form.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Keep shoulders behind the knee.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Check knee tracking and weight distribution.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:44"
+    }
+  ],
+  "video_length": 570
+}

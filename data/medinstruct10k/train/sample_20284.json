@@ -1,0 +1,25 @@
+{
+  "sample_id": 20284,
+  "video_id": "_pZumbBhIEw",
+  "question": "how to apply compression on the chest?",
+  "segment_start": "02:53",
+  "segment_end": "03:59",
+  "steps_list": [
+    {
+      "step_caption": "Open the airway and deliver two full ventilations",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Place the base of your strongest hand on the center of the chest",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Straighten your arms, interlock your fingers, and compress straight down on the chest",
+      "step_caption_start": "03:45",
+      "step_caption_end": "03:59"
+    }
+  ],
+  "video_length": 346
+}

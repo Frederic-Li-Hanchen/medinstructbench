@@ -1,0 +1,30 @@
+{
+  "sample_id": 14726,
+  "video_id": "UkR8lSqJOJ4",
+  "question": "how to send a urine sample to the lab?",
+  "segment_start": "05:59",
+  "segment_end": "06:31",
+  "steps_list": [
+    {
+      "step_caption": "Transfer the urine specimen into the vacutainer tube.",
+      "step_caption_start": "05:59",
+      "step_caption_end": "06:07"
+    },
+    {
+      "step_caption": "Wrap the absorbent pad around the tube containing the sample.",
+      "step_caption_start": "06:07",
+      "step_caption_end": "06:15"
+    },
+    {
+      "step_caption": "Place the specimen tube wrapped in the absorbent pad into the labeled biohazard bag.",
+      "step_caption_start": "06:15",
+      "step_caption_end": "06:24"
+    },
+    {
+      "step_caption": "Insert the biohazard bag containing the urine sample tube into the return mailer envelope.",
+      "step_caption_start": "06:24",
+      "step_caption_end": "06:31"
+    }
+  ],
+  "video_length": 451
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 57653,
+  "video_id": "1ya9Od6T5NM",
+  "question": "how to walk with the crutches?",
+  "segment_start": "02:18",
+  "segment_end": "02:44",
+  "steps_list": [
+    {
+      "step_caption": "Bring the crutches and the affected leg forward.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Step with the good leg.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Walk closer to the staircase.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:44"
+    }
+  ],
+  "video_length": 268
+}

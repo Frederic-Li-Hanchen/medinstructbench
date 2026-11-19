@@ -1,0 +1,27 @@
+{
+  "sample_id": 2596,
+  "question": "How to stretch the nerve using the string to restore maximum function after carpal tunnel surgery?",
+  "video_id": "-AH8Pjgdwko",
+  "segment_start": "10:21",
+  "segment_end": "11:25",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Extend the arm out to the side with the palm up.",
+      "step_caption_start": "10:21",
+      "step_caption_end": "10:43"
+    },
+    {
+      "step_caption": "Tilt the head away from the outstretched arm while letting the wrist bend upward.",
+      "step_caption_start": "10:43",
+      "step_caption_end": "10:49"
+    },
+    {
+      "step_caption": "Straighten the wrist and tilt the head toward the arm, alternating the two movements back and forth to floss the median nerve.",
+      "step_caption_start": "10:49",
+      "step_caption_end": "11:25"
+    }
+  ],
+  "video_length": 1015
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 69484,
+  "video_id": "uDYVIfvKIK4",
+  "question": "how to measure opposition lag in the thumb?",
+  "segment_start": "02:13",
+  "segment_end": "04:41",
+  "steps_list": [
+    {
+      "step_caption": "Have the patient attempt to touch their thumb pad to their small finger pad.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:57"
+    },
+    {
+      "step_caption": "Measure the distance between the two pads with a ruler to record the opposition lag.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:34"
+    },
+    {
+      "step_caption": "Use a goniometer to measure the metacarpophalangeal joint angle in a tabletop position.",
+      "step_caption_start": "03:34",
+      "step_caption_end": "04:41"
+    }
+  ],
+  "video_length": 377
+}

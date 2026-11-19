@@ -1,0 +1,30 @@
+{
+  "sample_id": 34519,
+  "video_id": "FmyoRYB1cE8",
+  "question": "how to remove a vacuum-formed dental appliance from a dental model?",
+  "segment_start": "24:44",
+  "segment_end": "26:14",
+  "steps_list": [
+    {
+      "step_caption": "Open the frame of the machine.",
+      "step_caption_start": "24:44",
+      "step_caption_end": "25:11"
+    },
+    {
+      "step_caption": "Take out the appliance and brush off any beads.",
+      "step_caption_start": "25:11",
+      "step_caption_end": "25:56"
+    },
+    {
+      "step_caption": "Peel the plastic appliance off the dental model.",
+      "step_caption_start": "25:56",
+      "step_caption_end": "26:05"
+    },
+    {
+      "step_caption": "Separate the appliance and the model.",
+      "step_caption_start": "26:05",
+      "step_caption_end": "26:14"
+    }
+  ],
+  "video_length": 1916
+}

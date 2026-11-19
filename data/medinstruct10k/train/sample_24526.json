@@ -1,0 +1,30 @@
+{
+  "sample_id": 24526,
+  "video_id": "vDLrxILRwfA",
+  "question": "how to glue the wound edges back together?",
+  "segment_start": "04:23",
+  "segment_end": "05:08",
+  "steps_list": [
+    {
+      "step_caption": "Apply gentle pressure to bring the wound edges back together.",
+      "step_caption_start": "04:23",
+      "step_caption_end": "04:31"
+    },
+    {
+      "step_caption": "Crush the middle of the glue vial.",
+      "step_caption_start": "04:31",
+      "step_caption_end": "04:43"
+    },
+    {
+      "step_caption": "Apply a single layer of glue over the laceration.",
+      "step_caption_start": "04:43",
+      "step_caption_end": "04:51"
+    },
+    {
+      "step_caption": "Hold the wound together with gentle pressure while the glue dries.",
+      "step_caption_start": "04:51",
+      "step_caption_end": "05:08"
+    }
+  ],
+  "video_length": 358
+}

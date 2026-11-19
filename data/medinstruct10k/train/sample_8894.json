@@ -1,0 +1,35 @@
+{
+  "sample_id": 8894,
+  "video_id": "59ACOaStdYA",
+  "question": "how to prepare a coffee enema solution",
+  "segment_start": "00:04",
+  "segment_end": "01:39",
+  "steps_list": [
+    {
+      "step_caption": "Take a stainless steel, non-aluminum pot.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Pour 4 cups of distilled or purified water into the pot.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Add 3 tablespoons of enema coffee to the water.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Stir the mixture to blend the coffee well.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Place the pot on the stove and bring the solution to a high boil for 5 minutes.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:39"
+    }
+  ],
+  "video_length": 308
+}

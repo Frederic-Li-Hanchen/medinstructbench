@@ -1,0 +1,20 @@
+{
+  "sample_id": 12070,
+  "video_id": "g88dmDWZSec",
+  "question": "how to check an unconscious person's airway?",
+  "segment_start": "01:34",
+  "segment_end": "01:54",
+  "steps_list": [
+    {
+      "step_caption": "Look into the mouth for any blockages",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Perform a head tilt chin lift",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:54"
+    }
+  ],
+  "video_length": 305
+}

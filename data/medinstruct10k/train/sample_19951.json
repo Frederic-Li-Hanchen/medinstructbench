@@ -1,0 +1,30 @@
+{
+  "sample_id": 19951,
+  "video_id": "sS7cYp4Z2kk",
+  "question": "how to identify a medially rotated femur and laterally rotated foot",
+  "segment_start": "01:12",
+  "segment_end": "01:32",
+  "steps_list": [
+    {
+      "step_caption": "Twist your lower leg outward.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Twist your upper leg inward.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Identify the medially rotated femur.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Identify the laterally rotated foot.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:32"
+    }
+  ],
+  "video_length": 321
+}

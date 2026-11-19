@@ -1,0 +1,30 @@
+{
+  "sample_id": 8003,
+  "video_id": "KtFiMMl6laU",
+  "question": "how to go up and down stairs with crutches?",
+  "segment_start": "03:23",
+  "segment_end": "04:51",
+  "steps_list": [
+    {
+      "step_caption": "Go upstairs without handrails by placing your uninjured leg on the step first and bringing the crutches up.",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:58"
+    },
+    {
+      "step_caption": "Go downstairs without handrails by placing the crutches on the lower step and bringing your uninjured leg down.",
+      "step_caption_start": "03:58",
+      "step_caption_end": "04:13"
+    },
+    {
+      "step_caption": "Place both crutches under the opposite arm and use the handrail for support while going up or down stairs.",
+      "step_caption_start": "04:13",
+      "step_caption_end": "04:34"
+    },
+    {
+      "step_caption": "Sit on the stairs with your injured leg lifted and slowly move up or down each step for increased security.",
+      "step_caption_start": "04:34",
+      "step_caption_end": "04:51"
+    }
+  ],
+  "video_length": 407
+}

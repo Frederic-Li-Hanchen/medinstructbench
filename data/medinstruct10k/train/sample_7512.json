@@ -1,0 +1,25 @@
+{
+  "sample_id": 7512,
+  "video_id": "xbFzzhd5F-g",
+  "question": "how to cut a blank from a forming machine?",
+  "segment_start": "04:15",
+  "segment_end": "05:15",
+  "steps_list": [
+    {
+      "step_caption": "Trim the blank",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:38"
+    },
+    {
+      "step_caption": "Cut away excess material",
+      "step_caption_start": "04:38",
+      "step_caption_end": "05:01"
+    },
+    {
+      "step_caption": "Peel the blank off",
+      "step_caption_start": "05:01",
+      "step_caption_end": "05:15"
+    }
+  ],
+  "video_length": 402
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 8581,
+  "video_id": "w4ad2YQOxRU",
+  "question": "how to put on contact lenses?",
+  "segment_start": "00:50",
+  "segment_end": "03:15",
+  "steps_list": [
+    {
+      "step_caption": "Open the contact lens bottle by removing the metallic strip and rubber cap.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Pour fresh contact lens solution into a clean lens case.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Use a clean cotton swab to transfer the contact lens from the bottle into the lens case.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Place the contact lens on your index finger and check that it forms a perfect bowl shape.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Pull down your lower lash line, look away, place the lens on the white of your eye, and blink to let it settle.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "03:15"
+    }
+  ],
+  "video_length": 267
+}

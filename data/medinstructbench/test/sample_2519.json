@@ -1,0 +1,42 @@
+{
+  "sample_id": 2519,
+  "question": "How to apply pressure on arterial bleeding?",
+  "video_id": "SN-0a_48Tlc",
+  "segment_start": "01:57",
+  "segment_end": "02:27",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Apply tight finger pressure directly on the bleed point with a gloved finger.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Place a few gauze squares on the bleed point.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Apply hand pressure over the gauze on the bleed point.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Assess the amount of residual bleeding.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Close the IV tube roller clamp.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Remove the gauze squares.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:27"
+    }
+  ],
+  "video_length": 159
+}

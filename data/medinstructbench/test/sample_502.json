@@ -1,0 +1,22 @@
+{
+  "sample_id": 502,
+  "question": "How to self-massage the leg to cope with Osgood Schlatter disease or syndrome?",
+  "video_id": "fXFRuZz_qoI",
+  "segment_start": "01:55",
+  "segment_end": "03:04",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Locate the patellar tendon just below the kneecap before massaging it ahead of practice or competition.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Place one finger on top of another and rub firmly across the patellar tendon for a couple of minutes.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "03:04"
+    }
+  ],
+  "video_length": 597
+}

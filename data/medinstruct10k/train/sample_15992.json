@@ -1,0 +1,40 @@
+{
+  "sample_id": 15992,
+  "video_id": "EAhhrkvrmjk",
+  "question": "how to measure hip internal rotation?",
+  "segment_start": "03:06",
+  "segment_end": "05:18",
+  "steps_list": [
+    {
+      "step_caption": "Identify the goniometer parts and adjust the table height.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:38"
+    },
+    {
+      "step_caption": "Position the goniometer axis on the patella and align the arms.",
+      "step_caption_start": "03:38",
+      "step_caption_end": "04:00"
+    },
+    {
+      "step_caption": "Observe the patient for compensatory movements like leaning or tilting.",
+      "step_caption_start": "04:00",
+      "step_caption_end": "04:13"
+    },
+    {
+      "step_caption": "Check the patient's range of motion before taking a measurement.",
+      "step_caption_start": "04:13",
+      "step_caption_end": "04:38"
+    },
+    {
+      "step_caption": "Stabilize the distal femur and guide the leg into internal rotation.",
+      "step_caption_start": "04:38",
+      "step_caption_end": "04:55"
+    },
+    {
+      "step_caption": "Measure hip internal rotation with the patient in a prone position.",
+      "step_caption_start": "04:55",
+      "step_caption_end": "05:18"
+    }
+  ],
+  "video_length": 478
+}

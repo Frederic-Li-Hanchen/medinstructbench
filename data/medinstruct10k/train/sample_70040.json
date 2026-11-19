@@ -1,0 +1,40 @@
+{
+  "sample_id": 70040,
+  "video_id": "0dlDf8HiiQw",
+  "question": "how to sterilize empty bottles in an autoclave?",
+  "segment_start": "01:58",
+  "segment_end": "03:03",
+  "steps_list": [
+    {
+      "step_caption": "Wait for the culture media to cool to about 45 degrees Celsius and pour it into petri dishes.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Tighten the cap of the empty bottle and loosen it about halfway.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Place the autoclave tape over the lid and put the bottles into the basket.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Set the autoclave to 121 degrees Celsius, 15 psi, and a 20-minute run time, then select the fast exhaust mode.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Complete and initial the log.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Once the cycle ends and the pressure gauge reads 0 PSI, slowly open the door and remove the basket.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "03:03"
+    }
+  ],
+  "video_length": 197
+}

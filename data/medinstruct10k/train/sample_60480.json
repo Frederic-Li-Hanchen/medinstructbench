@@ -1,0 +1,25 @@
+{
+  "sample_id": 60480,
+  "video_id": "RSVujTbszKg",
+  "question": "how to use a defibrillator?",
+  "segment_start": "01:00",
+  "segment_end": "01:15",
+  "steps_list": [
+    {
+      "step_caption": "Identify the monitor and pacer functions on the defibrillator dial.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Locate the automated external defibrillator (AED) function on the dial.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Check the system status indicator to ensure device readiness.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:15"
+    }
+  ],
+  "video_length": 340
+}

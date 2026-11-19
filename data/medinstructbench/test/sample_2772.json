@@ -1,0 +1,32 @@
+{
+  "sample_id": 2772,
+  "question": "How to improve blood circulation by putting your legs against a wall?",
+  "video_id": "x3YFqBzO5Uw",
+  "segment_start": "01:59",
+  "segment_end": "02:24",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit beside the wall and place your buttocks as close to the wall as possible.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Lie down comfortably on your back.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Raise both legs straight up against the wall.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Shift your body closer to the wall so your buttocks touch it.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:24"
+    }
+  ],
+  "video_length": 149
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 7957,
+  "video_id": "yppNkMrKQb4",
+  "question": "how to use crutches and a walker?",
+  "segment_start": "00:04",
+  "segment_end": "01:53",
+  "steps_list": [
+    {
+      "step_caption": "Place both crutches on the injured side and push up from the chair to stand.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Grab the other crutch and position them on both sides to walk.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Place both crutches on the injured side, reach back for the armrest, and slowly sit down.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Slide to the edge of the chair, push off the armrests to stand, and grasp the walker.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Back up to the chair, reach back for the armrests, and slowly lower yourself down.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:53"
+    }
+  ],
+  "video_length": 115
+}

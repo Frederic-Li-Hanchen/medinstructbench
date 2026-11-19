@@ -1,0 +1,25 @@
+{
+  "sample_id": 60856,
+  "video_id": "DV_9dbCmeFs",
+  "question": "how to walk with crutches?",
+  "segment_start": "01:46",
+  "segment_end": "02:55",
+  "steps_list": [
+    {
+      "step_caption": "Support yourself with crutches and stretch your legs.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Place your crutches in front of you, take three steps, and move the crutches forward on the third step.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Alternate the foot you step forward with each time you place the crutches down.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:55"
+    }
+  ],
+  "video_length": 537
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 54297,
+  "video_id": "gdsN25LJGqE",
+  "question": "how to apply gauze around the button?",
+  "segment_start": "00:00",
+  "segment_end": "02:03",
+  "steps_list": [
+    {
+      "step_caption": "Clean around the area of the button.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Place a split gauze onto the button.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Peel a piece of tape and apply it horizontally across the button.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Apply a piece of tape over the split part of the gauze.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Peel a piece of tape and apply it vertically on one side of the gauze.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Peel another piece of tape and apply it vertically on the other side of the gauze.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "02:03"
+    }
+  ],
+  "video_length": 122
+}

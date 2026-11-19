@@ -1,0 +1,40 @@
+{
+  "sample_id": 54962,
+  "video_id": "L4J1YCR9pAc",
+  "question": "how to use an aed?",
+  "segment_start": "03:51",
+  "segment_end": "05:26",
+  "steps_list": [
+    {
+      "step_caption": "Call 9-1-1 or your local emergency number and start CPR.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "04:01"
+    },
+    {
+      "step_caption": "Open the airway by tilting the head back and lifting the chin, and check for normal breathing.",
+      "step_caption_start": "04:01",
+      "step_caption_end": "04:29"
+    },
+    {
+      "step_caption": "Review the quick overview of how to use the LIFEPAK AED.",
+      "step_caption_start": "04:29",
+      "step_caption_end": "05:06"
+    },
+    {
+      "step_caption": "Set the AED on the same side of the patient as you.",
+      "step_caption_start": "05:06",
+      "step_caption_end": "05:12"
+    },
+    {
+      "step_caption": "Press the ON/OFF button to turn on the AED.",
+      "step_caption_start": "05:12",
+      "step_caption_end": "05:18"
+    },
+    {
+      "step_caption": "Remove all clothing from the patient's chest as instructed by the voice prompts.",
+      "step_caption_start": "05:18",
+      "step_caption_end": "05:26"
+    }
+  ],
+  "video_length": 818
+}

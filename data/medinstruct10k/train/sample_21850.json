@@ -1,0 +1,20 @@
+{
+  "sample_id": 21850,
+  "video_id": "P5h6g5x9iW8",
+  "question": "how to use an insulin syringe?",
+  "segment_start": "06:39",
+  "segment_end": "07:07",
+  "steps_list": [
+    {
+      "step_caption": "Pull back the syringe plunger to draw an amount of air equal to the required insulin dose.",
+      "step_caption_start": "06:39",
+      "step_caption_end": "06:55"
+    },
+    {
+      "step_caption": "Insert the needle into the insulin vial and push the plunger down to inject the air into the vial.",
+      "step_caption_start": "06:55",
+      "step_caption_end": "07:07"
+    }
+  ],
+  "video_length": 538
+}

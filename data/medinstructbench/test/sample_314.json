@@ -1,0 +1,27 @@
+{
+  "sample_id": 314,
+  "question": "How to find the round ligament?",
+  "video_id": "Pot1DfajUdA",
+  "segment_start": "00:50",
+  "segment_end": "01:10",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Find your pubic bone as the first corner of the triangle.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Find your belly button.",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Find the sharp bony point of your hip, the hip pointer.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:10"
+    }
+  ],
+  "video_length": 121
+}

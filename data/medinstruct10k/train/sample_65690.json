@@ -1,0 +1,55 @@
+{
+  "sample_id": 65690,
+  "video_id": "dkv2BrgLKa4",
+  "question": "how to use an automated external defibrillator (aed)",
+  "segment_start": "00:24",
+  "segment_end": "02:03",
+  "steps_list": [
+    {
+      "step_caption": "Set the AED on the same side of the patient as you.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Press the ON button to turn on the AED.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Remove clothing from the patient's chest to expose bare skin.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Open the pad case and review the placement pictures on the pads.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Peel off the first pad and place it firmly on the patient's upper right chest.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Peel off the second pad and place it firmly on the patient's lower left side.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Wait for the AED to begin evaluating the patient's heart rhythm.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Make sure no one is touching the patient while the AED is analyzing.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:49"
+    },
+    {
+      "step_caption": "If the AED advises a shock, press the flashing button to deliver it.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "02:03"
+    }
+  ],
+  "video_length": 259
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 69781,
+  "video_id": "HLNTu4xBOWA",
+  "question": "how to assemble and use a syringe dispenser",
+  "segment_start": "00:22",
+  "segment_end": "01:19",
+  "steps_list": [
+    {
+      "step_caption": "Remove the tip from the syringe.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Attach a needle to the syringe.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Put the plunger in the back of the syringe and dispense the product.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Remove the plunger and needle from the syringe.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Put the cap back on the syringe.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:19"
+    }
+  ],
+  "video_length": 96
+}

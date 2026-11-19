@@ -1,0 +1,22 @@
+{
+  "sample_id": 2403,
+  "question": "How to perform leg kicks while seated to prevent pain when standing?",
+  "video_id": "atsK-VOq7Qo",
+  "segment_start": "04:13",
+  "segment_end": "04:57",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit in a chair and perform slow seated knee extensions (long arc quads), kicking the leg up, holding, and lowering it, about ten times.",
+      "step_caption_start": "04:13",
+      "step_caption_end": "04:50"
+    },
+    {
+      "step_caption": "Repeat the seated kicks on the other leg.",
+      "step_caption_start": "04:50",
+      "step_caption_end": "04:57"
+    }
+  ],
+  "video_length": 432
+}

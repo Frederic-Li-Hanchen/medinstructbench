@@ -1,0 +1,47 @@
+{
+  "sample_id": 2365,
+  "question": "How to give rescue breaths to an unconscious child?",
+  "video_id": "0SmCUo7qPuQ",
+  "segment_start": "03:05",
+  "segment_end": "03:34",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Open the child's airway with a head tilt, chin lift.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Place the face shield with the one-way valve over the child's mouth.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:09"
+    },
+    {
+      "step_caption": "Pinch the child's nose.",
+      "step_caption_start": "03:09",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Open the child's mouth.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:12"
+    },
+    {
+      "step_caption": "Give two rescue breaths through the face shield.",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:19"
+    },
+    {
+      "step_caption": "Resume 30 chest compressions.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:28"
+    },
+    {
+      "step_caption": "Give two more rescue breaths and continue cycles of 30 compressions to 2 breaths until help arrives.",
+      "step_caption_start": "03:28",
+      "step_caption_end": "03:34"
+    }
+  ],
+  "video_length": 225
+}

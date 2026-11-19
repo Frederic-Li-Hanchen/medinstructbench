@@ -1,0 +1,37 @@
+{
+  "sample_id": 2743,
+  "question": "How to treat patellofemoral pain by taping the knee cap?",
+  "video_id": "9s3geiwg1AA",
+  "segment_start": "06:32",
+  "segment_end": "09:46",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Prepare the knee skin with a pre-wipe before McConnell taping, removing the tape within about 24 to 48 hours.",
+      "step_caption_start": "06:32",
+      "step_caption_end": "08:20"
+    },
+    {
+      "step_caption": "Apply a strip of hypoallergenic underlayment tape across the kneecap.",
+      "step_caption_start": "08:20",
+      "step_caption_end": "08:43"
+    },
+    {
+      "step_caption": "Push the kneecap toward the other knee and apply corrective tape from its outer edge, pulling the tape across while pushing.",
+      "step_caption_start": "08:43",
+      "step_caption_end": "09:03"
+    },
+    {
+      "step_caption": "Apply a second, longer corrective strip the same way, pushing the kneecap over and pulling the tape around.",
+      "step_caption_start": "09:03",
+      "step_caption_end": "09:24"
+    },
+    {
+      "step_caption": "Test the taping by having the patient climb stairs and compare pain with and without the tape.",
+      "step_caption_start": "09:24",
+      "step_caption_end": "09:46"
+    }
+  ],
+  "video_length": 714
+}

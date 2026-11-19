@@ -1,0 +1,27 @@
+{
+  "sample_id": 812,
+  "question": "How to give the back thrust to clear airways?",
+  "video_id": "3o9EznOPZrE",
+  "segment_start": "01:05",
+  "segment_end": "01:10",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Stand behind the choking person and support their chest with one hand.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Bend the person forward at the waist.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Give five firm back blows between the shoulder blades with the heel of the hand.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:10"
+    }
+  ],
+  "video_length": 121
+}

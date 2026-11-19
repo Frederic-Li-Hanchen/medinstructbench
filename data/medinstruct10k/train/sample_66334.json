@@ -1,0 +1,40 @@
+{
+  "sample_id": 66334,
+  "video_id": "pbJodX3GNLM",
+  "question": "how to administer glucagon to an adult?",
+  "segment_start": "00:49",
+  "segment_end": "03:25",
+  "steps_list": [
+    {
+      "step_caption": "Open the glucagon emergency kit, remove the vial, and sanitize its top with an alcohol wipe.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Inject the liquid from the syringe into the vial and swirl gently to dissolve the powder without shaking.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Invert the vial to withdraw the solution, tap the syringe to remove air bubbles, and push out excess liquid to measure a 1 milliliter dose.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Roll up the patient's sleeve and clean the injection site on their arm with an alcohol wipe.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Pinch the skin at the injection site, insert the needle, and hold it in place for three seconds while delivering the dose.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Roll the patient onto their side to prevent choking in case of vomiting, and seek immediate medical assistance.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "03:25"
+    }
+  ],
+  "video_length": 268
+}

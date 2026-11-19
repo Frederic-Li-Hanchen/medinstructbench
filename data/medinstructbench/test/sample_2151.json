@@ -1,0 +1,57 @@
+{
+  "sample_id": 2151,
+  "question": "How to position yourself for a bone density scan?",
+  "video_id": "heTObdmOU8o",
+  "segment_start": "02:08",
+  "segment_end": "03:22",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lift the feet slightly, spread them apart and place them in the foot positioner for the hip scan.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Scan the hip.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Place the patient's legs on the positioning block for the lumbar spine scan.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Stay still while the lumbar spine is scanned.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Lift your arms behind your head.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Take an additional lateral image of the spine to detect potential vertebral fractures.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Help the patient get down from the table once the exam is over.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Sit beside the table with the forearm resting on it for the distal forearm scan.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:08"
+    },
+    {
+      "step_caption": "Lie flat on the table for a whole-body scan if required.",
+      "step_caption_start": "03:08",
+      "step_caption_end": "03:22"
+    }
+  ],
+  "video_length": 254
+}

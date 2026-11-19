@@ -1,0 +1,25 @@
+{
+  "sample_id": 7545,
+  "video_id": "HgT_zlvBo0A",
+  "question": "how to treat a shoulder laceration?",
+  "segment_start": "00:31",
+  "segment_end": "00:57",
+  "steps_list": [
+    {
+      "step_caption": "Pull down the clothing to expose the shoulder laceration",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Place a gauze pad on the wound and apply direct pressure",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Maintain pressure on the wound and monitor the patient's condition",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:57"
+    }
+  ],
+  "video_length": 82
+}

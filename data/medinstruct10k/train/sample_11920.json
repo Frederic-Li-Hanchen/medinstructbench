@@ -1,0 +1,25 @@
+{
+  "sample_id": 11920,
+  "video_id": "Fs5-EF9PQb4",
+  "question": "how to perform chest compressions with guidance from an AED?",
+  "segment_start": "01:49",
+  "segment_end": "02:08",
+  "steps_list": [
+    {
+      "step_caption": "Press the flashing blue button on the AED for CPR assistance.",
+      "step_caption_start": "01:49",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Place the heel of one hand in the center of the chest and put your other hand on top.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Push the chest down firmly to begin chest compressions.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:08"
+    }
+  ],
+  "video_length": 199
+}

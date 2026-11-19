@@ -1,0 +1,25 @@
+{
+  "sample_id": 24194,
+  "video_id": "nAFQDMBnDs4",
+  "question": "how to put on sterile gloves before inserting a foley catheter?",
+  "segment_start": "01:38",
+  "segment_end": "02:39",
+  "steps_list": [
+    {
+      "step_caption": "Open the flaps of the sterile wrapper.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Pick up the first glove by touching only the inside of the cuff and put it on.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:18"
+    },
+    {
+      "step_caption": "Slip your gloved fingers under the cuff of the second glove and put it on.",
+      "step_caption_start": "02:18",
+      "step_caption_end": "02:39"
+    }
+  ],
+  "video_length": 570
+}

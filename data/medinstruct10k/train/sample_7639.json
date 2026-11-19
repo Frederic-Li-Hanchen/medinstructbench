@@ -1,0 +1,50 @@
+{
+  "sample_id": 7639,
+  "video_id": "EYd7OnCt7ug",
+  "question": "how to take a bone marrow biopsy?",
+  "segment_start": "03:19",
+  "segment_end": "04:26",
+  "steps_list": [
+    {
+      "step_caption": "Ensure the needle does not slide into an unanesthetized area.",
+      "step_caption_start": "03:19",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Remove the trocar from the needle.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:31"
+    },
+    {
+      "step_caption": "Rotate the needle to penetrate deeply into the bone marrow.",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Insert the spoon into the needle.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:47"
+    },
+    {
+      "step_caption": "Rotate the biopsy needle in both directions to cut the biopsy loose.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "03:59"
+    },
+    {
+      "step_caption": "Pull out the needle containing the spoon and biopsy.",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:09"
+    },
+    {
+      "step_caption": "Remove the spoon from the needle and push the biopsy into fixation fluid.",
+      "step_caption_start": "04:09",
+      "step_caption_end": "04:19"
+    },
+    {
+      "step_caption": "Close the incision with strips.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:26"
+    }
+  ],
+  "video_length": 276
+}

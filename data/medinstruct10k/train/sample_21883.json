@@ -1,0 +1,45 @@
+{
+  "sample_id": 21883,
+  "video_id": "LSrD38iDPPQ",
+  "question": "how to inject insulin into the body?",
+  "segment_start": "00:25",
+  "segment_end": "01:18",
+  "steps_list": [
+    {
+      "step_caption": "Wash hands thoroughly.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Set up supplies on a flat table.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Clean the skin using an alcohol pad.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Remove the needle cap and check the syringe.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Inject the insulin into the skin.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "Remove the needle at the same angle.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Discard the used syringe.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:18"
+    }
+  ],
+  "video_length": 104
+}

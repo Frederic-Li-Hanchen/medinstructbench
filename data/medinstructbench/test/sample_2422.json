@@ -1,0 +1,32 @@
+{
+  "sample_id": 2422,
+  "question": "How to massage the elbow using a lacrosse ball to relieve wrist pain?",
+  "video_id": "T1k2Sy1k8xc",
+  "segment_start": "02:35",
+  "segment_end": "03:06",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Locate the inflamed area around the medial elbow, where the forearm muscles attach to the medial epicondyle.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Place the lacrosse ball on the medial elbow over the aponeurosis.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Lean the elbow onto the ball against the table and strum it side to side across the fibers for about two minutes.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "03:03"
+    },
+    {
+      "step_caption": "Apply ice to the elbow if it becomes heated, then repeat the massage.",
+      "step_caption_start": "03:03",
+      "step_caption_end": "03:06"
+    }
+  ],
+  "video_length": 254
+}

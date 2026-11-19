@@ -1,0 +1,35 @@
+{
+  "sample_id": 66478,
+  "video_id": "XOefpxm38bc",
+  "question": "how to perform a physical examination of the head, neck, and chest to identify clinical signs?",
+  "segment_start": "01:38",
+  "segment_end": "02:54",
+  "steps_list": [
+    {
+      "step_caption": "Examine the axilla for acanthosis nigricans.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Inspect the eyes for conjunctival pallor and jaundice.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Assess the mouth and tongue for stomatitis, glossitis, and ulcers.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Palpate the neck for lymphadenopathy, including Virchow's node.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Inspect the chest for signs such as spider naevi or gynaecomastia.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:54"
+    }
+  ],
+  "video_length": 416
+}

@@ -1,0 +1,37 @@
+{
+  "sample_id": 341,
+  "question": "How should you do work on your hamstring at home using a towel?",
+  "video_id": "N088fFpNoUM",
+  "segment_start": "05:19",
+  "segment_end": "06:07",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Lay a towel on a smooth floor surface where it can slide easily and lie on your back.",
+      "step_caption_start": "05:19",
+      "step_caption_end": "05:32"
+    },
+    {
+      "step_caption": "Dig your heels into the towel and keep your back flat against the floor.",
+      "step_caption_start": "05:32",
+      "step_caption_end": "05:36"
+    },
+    {
+      "step_caption": "Slide the towel away with your heels as far as you can still pull it back toward your buttocks.",
+      "step_caption_start": "05:36",
+      "step_caption_end": "05:41"
+    },
+    {
+      "step_caption": "Press your heels into the floor until your back almost lifts off the floor, then perform the sliding movement.",
+      "step_caption_start": "05:41",
+      "step_caption_end": "05:46"
+    },
+    {
+      "step_caption": "Repeat the towel slides for 8 to 15 repetitions in 3 to 4 sets.",
+      "step_caption_start": "05:46",
+      "step_caption_end": "06:07"
+    }
+  ],
+  "video_length": 588
+}

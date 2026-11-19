@@ -1,0 +1,30 @@
+{
+  "sample_id": 25619,
+  "video_id": "2aebGSKedFs",
+  "question": "how to set up and pair the Oral-B Genius toothbrush with the smartphone app?",
+  "segment_start": "00:03",
+  "segment_end": "01:15",
+  "steps_list": [
+    {
+      "step_caption": "Open the Oral-B app and connect your Genius toothbrush via Bluetooth.",
+      "step_caption_start": "00:03",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Attach the smartphone holder to your mirror and place your phone inside.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Select 'Position Detection' in the app and align your phone's camera with your face.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Begin brushing while the app tracks your progress across the six zones of your mouth.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:15"
+    }
+  ],
+  "video_length": 125
+}

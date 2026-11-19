@@ -1,0 +1,25 @@
+{
+  "sample_id": 12879,
+  "video_id": "FWBvyHhmopA",
+  "question": "how to use a G-tube belt for a baby?",
+  "segment_start": "02:03",
+  "segment_end": "02:23",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the belt around the baby.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Fasten the velcro ends together.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Secure the G-tube cord inside the belt to keep it out of reach.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:23"
+    }
+  ],
+  "video_length": 313
+}

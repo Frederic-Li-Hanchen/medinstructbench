@@ -1,0 +1,37 @@
+{
+  "sample_id": 2313,
+  "question": "How to relieve neck pain by performing chin tucks?",
+  "video_id": "p0PcmXJai2A",
+  "segment_start": "02:41",
+  "segment_end": "03:55",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Perform chin tucks in a sitting position without an elastic band.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Perform chin tucks in sitting against an elastic band placed around the back of the head.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Position the patient in quadruped.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:20"
+    },
+    {
+      "step_caption": "Initiate a chin tuck in the quadruped position.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Flex the lower cervical spine while keeping the chin tuck, then extend the lower and mid cervical spine without losing it, and repeat.",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:55"
+    }
+  ],
+  "video_length": 282
+}

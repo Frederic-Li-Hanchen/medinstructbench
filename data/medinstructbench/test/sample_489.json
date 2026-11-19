@@ -1,0 +1,27 @@
+{
+  "sample_id": 489,
+  "question": "How to press the hand with the thumb to fix trigger finger?",
+  "video_id": "bXGFI5s0bOY",
+  "segment_start": "05:31",
+  "segment_end": "07:16",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Locate the tender spot over the finger's pulley at the base of the affected finger.",
+      "step_caption_start": "05:31",
+      "step_caption_end": "05:52"
+    },
+    {
+      "step_caption": "Support the back of the hand and massage the tender spot firmly with the thumb in all directions.",
+      "step_caption_start": "05:52",
+      "step_caption_end": "06:45"
+    },
+    {
+      "step_caption": "Press on the tender spot while moving the finger through its range of motion.",
+      "step_caption_start": "06:45",
+      "step_caption_end": "07:16"
+    }
+  ],
+  "video_length": 590
+}

@@ -1,0 +1,37 @@
+{
+  "sample_id": 1721,
+  "question": "How you can do supine pec stretch by laying on your back?",
+  "video_id": "E_FQEVq3mgQ",
+  "segment_start": "06:02",
+  "segment_end": "06:40",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie down on your back on the mat.",
+      "step_caption_start": "06:02",
+      "step_caption_end": "06:07"
+    },
+    {
+      "step_caption": "Bend your knees with feet flat so your body is supported.",
+      "step_caption_start": "06:07",
+      "step_caption_end": "06:09"
+    },
+    {
+      "step_caption": "Place your arms out to the sides with the backs of the hands on the ground.",
+      "step_caption_start": "06:09",
+      "step_caption_end": "06:11"
+    },
+    {
+      "step_caption": "Perform snow angels by sliding your arms up and down along the floor for three to five minutes.",
+      "step_caption_start": "06:11",
+      "step_caption_end": "06:39"
+    },
+    {
+      "step_caption": "Swing your arms up and lift your legs off the mat to rock up from lying on your back.",
+      "step_caption_start": "06:39",
+      "step_caption_end": "06:40"
+    }
+  ],
+  "video_length": 420
+}

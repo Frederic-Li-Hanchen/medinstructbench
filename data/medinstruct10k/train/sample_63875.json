@@ -1,0 +1,40 @@
+{
+  "sample_id": 63875,
+  "video_id": "pwyOCAt5FNc",
+  "question": "how to use an automated external defibrillator (AED) to deliver a shock?",
+  "segment_start": "00:39",
+  "segment_end": "01:31",
+  "steps_list": [
+    {
+      "step_caption": "Call for help when prompted by the AED",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Remove all clothing from the patient's chest and retrieve the AED pad package from its wrapper",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Pull the red handle on the package to open the pad bag",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Look at the pictures on the pads, peel them off the plastic backing, and apply them to the patient's bare skin",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Avoid touching the patient while the AED analyzes the rhythm, and check the pads for good contact",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Ensure everyone is clear of the patient and press the flashing shock button to deliver a shock",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:31"
+    }
+  ],
+  "video_length": 118
+}

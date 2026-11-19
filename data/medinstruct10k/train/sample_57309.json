@@ -1,0 +1,30 @@
+{
+  "sample_id": 57309,
+  "video_id": "NlKLVRsaKOs",
+  "question": "how to measure blood pressure using a manometer?",
+  "segment_start": "01:32",
+  "segment_end": "02:28",
+  "steps_list": [
+    {
+      "step_caption": "Place the cuff of the sphygmomanometer on the upper arm.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Place two fingers on the radial pulse and inflate the cuff until the pulse is no longer felt to get a baseline measurement.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Deflate the cuff, place the stethoscope over the brachial artery, and inflate the cuff 30mm Hg above the baseline measurement.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Slowly loosen the valve to deflate the cuff and note the systolic reading when the first clear sound is heard.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:28"
+    }
+  ],
+  "video_length": 164
+}

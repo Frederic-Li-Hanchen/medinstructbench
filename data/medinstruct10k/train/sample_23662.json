@@ -1,0 +1,20 @@
+{
+  "sample_id": 23662,
+  "video_id": "KEGpO6iySsw",
+  "question": "how to treat minor burns at home?",
+  "segment_start": "00:11",
+  "segment_end": "00:25",
+  "steps_list": [
+    {
+      "step_caption": "Assess the burn's severity and see a doctor if it is severe, blistering, or oozing pus.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:21"
+    },
+    {
+      "step_caption": "Soak a washcloth under cold running water to make a cold compress.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:25"
+    }
+  ],
+  "video_length": 177
+}

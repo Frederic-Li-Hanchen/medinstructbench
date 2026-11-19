@@ -1,0 +1,35 @@
+{
+  "sample_id": 64898,
+  "video_id": "kX8HyjZsq_o",
+  "question": "how to use the neal med neti pot?",
+  "segment_start": "01:27",
+  "segment_end": "02:33",
+  "steps_list": [
+    {
+      "step_caption": "Rinse one nostril.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Blow your nose gently.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Repeat the process for the other nostril.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Get out all residual solution.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Throw away any remaining solution and make a fresh one next time.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:33"
+    }
+  ],
+  "video_length": 165
+}

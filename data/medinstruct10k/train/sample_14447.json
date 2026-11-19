@@ -1,0 +1,30 @@
+{
+  "sample_id": 14447,
+  "video_id": "7Wq5Mup29JQ",
+  "question": "how to assess breathing and provide rescue breaths using a CPR mask?",
+  "segment_start": "00:49",
+  "segment_end": "01:29",
+  "steps_list": [
+    {
+      "step_caption": "Perform a head-tilt, chin-lift to open the victim's airway.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Look, listen, and feel for breathing for up to 10 seconds.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:09"
+    },
+    {
+      "step_caption": "If the victim is not breathing, cover their nose and mouth with a CPR mask and give two slow breaths, approximately one second each.",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Check the carotid pulse on the side closest to you.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:29"
+    }
+  ],
+  "video_length": 141
+}

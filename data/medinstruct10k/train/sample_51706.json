@@ -1,0 +1,30 @@
+{
+  "sample_id": 51706,
+  "video_id": "g0w7Q2aQCpo",
+  "question": "how to flush the sinuses with salt water?",
+  "segment_start": "05:07",
+  "segment_end": "06:16",
+  "steps_list": [
+    {
+      "step_caption": "Mix salt into the water inside the neti pot to create a saline solution.",
+      "step_caption_start": "05:07",
+      "step_caption_end": "05:17"
+    },
+    {
+      "step_caption": "Taste the saline solution to check its salinity.",
+      "step_caption_start": "05:17",
+      "step_caption_end": "05:30"
+    },
+    {
+      "step_caption": "Add a pinch more salt to adjust the salinity and mix the solution.",
+      "step_caption_start": "05:30",
+      "step_caption_end": "05:39"
+    },
+    {
+      "step_caption": "Flush the sinuses by pouring the saline solution into one nostril.",
+      "step_caption_start": "05:39",
+      "step_caption_end": "06:16"
+    }
+  ],
+  "video_length": 1288
+}

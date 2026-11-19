@@ -1,0 +1,57 @@
+{
+  "sample_id": 2194,
+  "question": "How to make an elevation sling to support the forearm and hand? ",
+  "video_id": "126d8vXyEEA",
+  "segment_start": "00:42",
+  "segment_end": "01:35",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Ask the casualty to support the injured arm across the chest.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Pass the triangular bandage gently under the injured arm and place the upper end over the shoulder.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Leave the lower end of the bandage hanging down loosely.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Bring the top end of the bandage around the back of the neck to the injured side's shoulder.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Bring the loose lower end up over the forearm to meet the top end at the shoulder.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Tie the two ends together with a reef knot.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Tuck the free ends of the knot down.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Check that the sling supports the arm from the elbow to the little finger.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Twist the corner at the elbow and tuck it in so the elbow is fully enclosed.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:35"
+    }
+  ],
+  "video_length": 180
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": 70442,
+  "video_id": "GQbG9gGCdcg",
+  "question": "how to clean a nebulizer?",
+  "segment_start": "00:36",
+  "segment_end": "01:40",
+  "steps_list": [
+    {
+      "step_caption": "Fill a bowl with hot water and add a squeeze of detergent.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Wash all the nebulizer parts in the hot soapy water for five minutes.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Rinse the parts in clean hot water.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Shake off excess water and leave the parts to dry on a clean surface.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Connect the tubing to the pump and run air through it to remove condensation.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Store the dry parts in a clean container for the next use.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:40"
+    }
+  ],
+  "video_length": 169
+}

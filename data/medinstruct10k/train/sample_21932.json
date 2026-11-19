@@ -1,0 +1,25 @@
+{
+  "sample_id": 21932,
+  "video_id": "08IbfaAILhs",
+  "question": "how to self-administer a subcutaneous injection using an injection pen",
+  "segment_start": "04:52",
+  "segment_end": "05:44",
+  "steps_list": [
+    {
+      "step_caption": "Pinch the skin on your abdomen and tap it to identify a painless injection site.",
+      "step_caption_start": "04:52",
+      "step_caption_end": "05:31"
+    },
+    {
+      "step_caption": "Hold the injection pen at a 90-degree angle and push the needle into the pinched skin.",
+      "step_caption_start": "05:31",
+      "step_caption_end": "05:38"
+    },
+    {
+      "step_caption": "Click the button on the pen to inject the medication.",
+      "step_caption_start": "05:38",
+      "step_caption_end": "05:44"
+    }
+  ],
+  "video_length": 511
+}

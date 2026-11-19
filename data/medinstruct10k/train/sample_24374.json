@@ -1,0 +1,25 @@
+{
+  "sample_id": 24374,
+  "video_id": "P58QkN4nzkE",
+  "question": "how to prepare for a catheter insertion?",
+  "segment_start": "02:11",
+  "segment_end": "03:40",
+  "steps_list": [
+    {
+      "step_caption": "Drape the patient to keep the bed dry.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:34"
+    },
+    {
+      "step_caption": "Place the band on the patient's leg.",
+      "step_caption_start": "02:34",
+      "step_caption_end": "02:57"
+    },
+    {
+      "step_caption": "Wash and dry the patient's area.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:40"
+    }
+  ],
+  "video_length": 619
+}

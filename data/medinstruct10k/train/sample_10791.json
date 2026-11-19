@@ -1,0 +1,25 @@
+{
+  "sample_id": 10791,
+  "video_id": "mP4CXCP3c-s",
+  "question": "how to configure an L0637 back brace?",
+  "segment_start": "02:41",
+  "segment_end": "03:59",
+  "steps_list": [
+    {
+      "step_caption": "Extend the belt length by attaching the front panel to the inside.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "03:16"
+    },
+    {
+      "step_caption": "Place the side panels onto the velcro runners.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:33"
+    },
+    {
+      "step_caption": "Secure the side panels by folding the belt ends over them.",
+      "step_caption_start": "03:33",
+      "step_caption_end": "03:59"
+    }
+  ],
+  "video_length": 239
+}

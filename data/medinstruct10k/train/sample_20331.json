@@ -1,0 +1,20 @@
+{
+  "sample_id": 20331,
+  "video_id": "sPRbnJzKEys",
+  "question": "how to perform an initial emergency assessment and call for help",
+  "segment_start": "01:15",
+  "segment_end": "01:30",
+  "steps_list": [
+    {
+      "step_caption": "Check responsiveness and breathing.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Point to a specific person and instruct them to call 911.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:30"
+    }
+  ],
+  "video_length": 438
+}

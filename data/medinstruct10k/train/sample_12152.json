@@ -1,0 +1,25 @@
+{
+  "sample_id": 12152,
+  "video_id": "fpux8j5JQkU",
+  "question": "how to perform a cardiac massage?",
+  "segment_start": "01:42",
+  "segment_end": "02:02",
+  "steps_list": [
+    {
+      "step_caption": "Alert the rescue service.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Bare the chest of the patient.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Start cardiac massage.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:02"
+    }
+  ],
+  "video_length": 307
+}

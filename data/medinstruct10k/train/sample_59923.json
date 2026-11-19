@@ -1,0 +1,25 @@
+{
+  "sample_id": 59923,
+  "video_id": "jCAefFpgySU",
+  "question": "how to use a saline solution in a neti pot?",
+  "segment_start": "00:35",
+  "segment_end": "01:20",
+  "steps_list": [
+    {
+      "step_caption": "Control the water flow by placing a finger over the hole on top of the neti pot.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Boil water for at least five minutes, let it cool to lukewarm, and pour it into the neti pot.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Add a pre-measured saline packet to the neti pot, ensuring the water is not too hot or too cold.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:20"
+    }
+  ],
+  "video_length": 376
+}

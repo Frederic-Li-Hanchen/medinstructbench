@@ -1,0 +1,35 @@
+{
+  "sample_id": 72128,
+  "video_id": "NxGDAyQmSDo",
+  "question": "how to clean the nebulizer mask?",
+  "segment_start": "03:26",
+  "segment_end": "03:45",
+  "steps_list": [
+    {
+      "step_caption": "Take the nebulizer apart and remove the mask.",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:32"
+    },
+    {
+      "step_caption": "Remove any mucus from the mask and clean it with hot soapy water.",
+      "step_caption_start": "03:32",
+      "step_caption_end": "03:37"
+    },
+    {
+      "step_caption": "Rinse.",
+      "step_caption_start": "03:37",
+      "step_caption_end": "03:40"
+    },
+    {
+      "step_caption": "Allow it to air dry.",
+      "step_caption_start": "03:40",
+      "step_caption_end": "03:42"
+    },
+    {
+      "step_caption": "Rinse the medicine out of the nebulizer with sterile water.",
+      "step_caption_start": "03:42",
+      "step_caption_end": "03:45"
+    }
+  ],
+  "video_length": 277
+}

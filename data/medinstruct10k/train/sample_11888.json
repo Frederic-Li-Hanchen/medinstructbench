@@ -1,0 +1,30 @@
+{
+  "sample_id": 11888,
+  "video_id": "MBINXunrse8",
+  "question": "how to place the electrode pads in the middle of the chest?",
+  "segment_start": "02:10",
+  "segment_end": "02:30",
+  "steps_list": [
+    {
+      "step_caption": "Identify the red crosshair placement landmark.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Place the red crosshair in the middle of the chest directly between the nipples.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Allow the two electrode pads to fall into place naturally.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Pull the tab to uncover the gel on the pad.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:30"
+    }
+  ],
+  "video_length": 896
+}

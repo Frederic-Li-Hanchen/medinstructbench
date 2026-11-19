@@ -1,0 +1,50 @@
+{
+  "sample_id": 53658,
+  "video_id": "SjrIit0fYgo",
+  "question": "how to draw air into the syringe?",
+  "segment_start": "01:19",
+  "segment_end": "03:12",
+  "steps_list": [
+    {
+      "step_caption": "Remove the cap from the plunger on the syringe.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Clean the rubber stopper with an alcohol swab.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Pull back the plunger and draw air into the syringe.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Pull the cap off the needle, insert the needle into the vial, and turn it upside down.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Push the plunger down to insert air into the vial.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Pull back on the plunger to withdraw the medication.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Tap the syringe and push the plunger up to remove air bubbles.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Put the cap back on the needle.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:12"
+    }
+  ],
+  "video_length": 293
+}

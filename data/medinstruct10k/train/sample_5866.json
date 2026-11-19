@@ -1,0 +1,30 @@
+{
+  "sample_id": 5866,
+  "video_id": "GO1yRhvzdac",
+  "question": "how to apply a sling and swathe for an arm injury",
+  "segment_start": "00:17",
+  "segment_end": "01:48",
+  "steps_list": [
+    {
+      "step_caption": "Place the pocket of the sling on the elbow and cross the ends apart.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Tie the ends of the sling tightly at the back of the neck and add a gauze pad underneath the knot.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Wrap the binder swathe around the arm and body and tie it tightly on the opposite side.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Check that the circulation is not cut off by ensuring the end of the swathe is not cutting into the patient.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:48"
+    }
+  ],
+  "video_length": 107
+}

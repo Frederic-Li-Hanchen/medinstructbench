@@ -1,0 +1,25 @@
+{
+  "sample_id": 11951,
+  "video_id": "MIysr5KsphY",
+  "question": "how to use an automated external defibrillator (AED) and perform CPR",
+  "segment_start": "01:42",
+  "segment_end": "02:39",
+  "steps_list": [
+    {
+      "step_caption": "Press the shock button.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Perform chest compressions.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Switch rescuers.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:39"
+    }
+  ],
+  "video_length": 308
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 2543,
+  "question": "How to add pelvic tilt for pain relief while leg is on a chair?",
+  "video_id": "F_oVq75vL1s",
+  "segment_start": "05:24",
+  "segment_end": "05:40",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Position a chair in front of you.",
+      "step_caption_start": "05:24",
+      "step_caption_end": "05:28"
+    },
+    {
+      "step_caption": "Place the other foot up on the chair.",
+      "step_caption_start": "05:28",
+      "step_caption_end": "05:30"
+    },
+    {
+      "step_caption": "Add a posterior pelvic tilt with the foot on the chair and hold the stretch.",
+      "step_caption_start": "05:30",
+      "step_caption_end": "05:40"
+    }
+  ],
+  "video_length": 386
+}

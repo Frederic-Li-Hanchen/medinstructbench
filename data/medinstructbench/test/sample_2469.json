@@ -1,0 +1,47 @@
+{
+  "sample_id": 2469,
+  "question": "How do I know if my finger is sprained?",
+  "video_id": "p0g5CHL3IUs",
+  "segment_start": "00:02",
+  "segment_end": "03:44",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Look for swelling on the sides of the finger if it was bent sideways.",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Inspect the underside of the finger for puffiness if it was bent backwards.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Check the finger for red discoloration.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Try to use the finger normally for a day or two after the injury.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Watch for cramping or spasms in the finger muscles.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Note how much pain you feel in the injured finger.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "03:16"
+    },
+    {
+      "step_caption": "Straighten the finger and check whether the tip stays bent.",
+      "step_caption_start": "03:16",
+      "step_caption_end": "03:44"
+    }
+  ],
+  "video_length": 342
+}

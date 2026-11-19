@@ -1,0 +1,35 @@
+{
+  "sample_id": 25549,
+  "video_id": "L-Jg_ZyzHQE",
+  "question": "how to use a sonicare toothbrush to clean your teeth?",
+  "segment_start": "01:07",
+  "segment_end": "01:57",
+  "steps_list": [
+    {
+      "step_caption": "Brush the front of the lower teeth using a sweeping motion.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Point the bristles upward and brush the outer surfaces of the upper teeth.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Clean the chewing surfaces of the upper teeth.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Brush the inside surfaces of the upper back teeth.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Hold the toothbrush vertically to clean the inside of the upper front teeth and use the clean mode for two minutes.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:57"
+    }
+  ],
+  "video_length": 183
+}

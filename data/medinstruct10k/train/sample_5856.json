@@ -1,0 +1,30 @@
+{
+  "sample_id": 5856,
+  "video_id": "AhcL-I4peec",
+  "question": "how to tie a tubular sling around the arm?",
+  "segment_start": "00:12",
+  "segment_end": "00:56",
+  "steps_list": [
+    {
+      "step_caption": "Place the triangular bandage over the arm.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Tuck the hanging material under the hand and arm.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Twist the material at the elbow towards the back.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Bring the material up and tie it off on the opposite side.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:56"
+    }
+  ],
+  "video_length": 62
+}

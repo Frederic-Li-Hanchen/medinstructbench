@@ -1,0 +1,57 @@
+{
+  "sample_id": 1032,
+  "question": "How to use an epi pen?",
+  "video_id": "zT5knrcfKug",
+  "segment_start": "00:36",
+  "segment_end": "02:01",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Remove the auto-injector from its tube-like carrying case.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Hold the auto-injector in your fist without covering either end.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Position the orange end near the middle of the outer thigh.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Remove the blue safety cap by pulling it straight up.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Swing and push the auto-injector firmly into the outer thigh until it clicks.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Hold the auto-injector firmly in place for three seconds.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Remove the auto-injector from the thigh.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:53"
+    },
+    {
+      "step_caption": "Massage the injection area for 10 seconds.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Call 911.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:01"
+    }
+  ],
+  "video_length": 122
+}

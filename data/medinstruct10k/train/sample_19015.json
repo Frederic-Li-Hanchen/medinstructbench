@@ -1,0 +1,35 @@
+{
+  "sample_id": 19015,
+  "video_id": "HdBD268zoY0",
+  "question": "how to split the tape to reduce swelling around the knee?",
+  "segment_start": "01:24",
+  "segment_end": "02:32",
+  "steps_list": [
+    {
+      "step_caption": "Split the tape to prepare it for application.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Apply the first strip of tape around the lateral side of the knee without stretch.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Apply the second strip of tape around the medial side of the knee.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Rub the applied tape to warm it up and secure the adhesive.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Slowly straighten the leg to ensure the tape creases correctly.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:32"
+    }
+  ],
+  "video_length": 151
+}

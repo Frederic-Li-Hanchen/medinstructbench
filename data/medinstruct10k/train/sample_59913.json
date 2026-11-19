@@ -1,0 +1,35 @@
+{
+  "sample_id": 59913,
+  "video_id": "lRCtvr79trU",
+  "question": "how to remove a catheter and prepare for replacement?",
+  "segment_start": "00:41",
+  "segment_end": "01:36",
+  "steps_list": [
+    {
+      "step_caption": "Explain the procedure, gain consent, and position the patient.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Clean hands, gather equipment, apply an apron, and clean hands again.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Open the catheter pack and prepare the equipment on an aseptic field.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Apply non-sterile gloves, withdraw water from the balloon, and remove the old catheter.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Discard non-sterile gloves, clean hands, and apply sterile gloves.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:36"
+    }
+  ],
+  "video_length": 227
+}

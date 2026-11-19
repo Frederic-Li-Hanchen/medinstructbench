@@ -1,0 +1,22 @@
+{
+  "sample_id": 1322,
+  "question": "How to give rescue breathing to an unconscious child?",
+  "video_id": "E-G4rcey-mM",
+  "segment_start": "01:56",
+  "segment_end": "02:03",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Seal the pocket mask over the child's mouth and nose with both hands.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "01:57"
+    },
+    {
+      "step_caption": "Give rescue breaths through the mask's one-way valve, watching for chest rise.",
+      "step_caption_start": "01:57",
+      "step_caption_end": "02:03"
+    }
+  ],
+  "video_length": 258
+}

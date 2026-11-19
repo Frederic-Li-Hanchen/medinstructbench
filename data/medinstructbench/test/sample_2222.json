@@ -1,0 +1,47 @@
+{
+  "sample_id": 2222,
+  "question": "How to identify precancerous skin and sun damaged skin on the legs?",
+  "video_id": "6Mvag5-TrQI",
+  "segment_start": "05:18",
+  "segment_end": "06:24",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Move down to the legs and inspect the thighs for the extent of sun damage.",
+      "step_caption_start": "05:18",
+      "step_caption_end": "05:24"
+    },
+    {
+      "step_caption": "Identify the split-thickness skin graft site on the thigh.",
+      "step_caption_start": "05:24",
+      "step_caption_end": "05:27"
+    },
+    {
+      "step_caption": "Identify the second graft site on the thigh.",
+      "step_caption_start": "05:27",
+      "step_caption_end": "05:31"
+    },
+    {
+      "step_caption": "Identify the precancerous areas running down the leg.",
+      "step_caption_start": "05:31",
+      "step_caption_end": "05:52"
+    },
+    {
+      "step_caption": "Locate the sharp cut-off line where sun damage stops above the ankle and compare with the feet.",
+      "step_caption_start": "05:52",
+      "step_caption_end": "06:08"
+    },
+    {
+      "step_caption": "Point out the previous excision scars on the calf.",
+      "step_caption_start": "06:08",
+      "step_caption_end": "06:12"
+    },
+    {
+      "step_caption": "Point out the excision with the Z-flap repair scar.",
+      "step_caption_start": "06:12",
+      "step_caption_end": "06:24"
+    }
+  ],
+  "video_length": 558
+}

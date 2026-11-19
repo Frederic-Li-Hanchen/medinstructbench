@@ -1,0 +1,37 @@
+{
+  "sample_id": 2308,
+  "question": "How can I do dynamic arms across body exercise for improving upper body dynamics?",
+  "video_id": "lIingaUTg6I",
+  "segment_start": "15:35",
+  "segment_end": "18:10",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit upright and dynamically cross your arms across your body at shoulder height, then open them back out wide, alternating which arm is on top.",
+      "step_caption_start": "15:35",
+      "step_caption_end": "16:14"
+    },
+    {
+      "step_caption": "Modify the movement by keeping your arms below the 90-degree level while crossing them across your body and opening them out.",
+      "step_caption_start": "16:14",
+      "step_caption_end": "16:52"
+    },
+    {
+      "step_caption": "Relax with your hands on your thighs and take a short break between sets.",
+      "step_caption_start": "16:52",
+      "step_caption_end": "17:02"
+    },
+    {
+      "step_caption": "Cross your arms in front of you without opening them all the way back out.",
+      "step_caption_start": "17:02",
+      "step_caption_end": "17:42"
+    },
+    {
+      "step_caption": "Perform the full movement, opening your arms wide and crossing them in toward your shoulders each time.",
+      "step_caption_start": "17:42",
+      "step_caption_end": "18:10"
+    }
+  ],
+  "video_length": 1282
+}

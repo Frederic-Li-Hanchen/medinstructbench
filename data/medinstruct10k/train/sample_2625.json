@@ -1,0 +1,40 @@
+{
+  "sample_id": 2625,
+  "video_id": "y81aJ81ln5Q",
+  "question": "how to apply a self-adhering band to the injured extremity?",
+  "segment_start": "01:03",
+  "segment_end": "01:44",
+  "steps_list": [
+    {
+      "step_caption": "Slide the injured extremity through the loop of the self-adhering band.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Pull the free running end of the self-adhering band tight and securely fasten it back on itself.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Twist the windlass until the bleeding stops.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Lock the windlass in place with the clip.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Ensure the distal pulse is no longer palpable.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Secure the strap and note the time on the strap.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:44"
+    }
+  ],
+  "video_length": 156
+}

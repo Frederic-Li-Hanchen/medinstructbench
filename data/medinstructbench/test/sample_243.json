@@ -1,0 +1,82 @@
+{
+  "sample_id": 243,
+  "question": "How to properly remove a splinter?",
+  "video_id": "21lK38lr7L0",
+  "segment_start": "00:11",
+  "segment_end": "01:31",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands and the affected area with soap and water to prevent infection.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:21"
+    },
+    {
+      "step_caption": "Pat the skin dry.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Inspect the splinter with a magnifying glass to see its size and entry direction.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "If part of the splinter sticks out, use tweezers to remove it.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Sterilize the tip of the tweezers with rubbing alcohol.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Pull out the splinter with the tweezers in the same direction it entered the skin, without squeezing it.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "If the splinter is fully embedded, use a small needle to remove it.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Sterilize the needle and tweezers with rubbing alcohol.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Using a magnifying glass, gently pierce the skin surface at one end of the splinter with the needle.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Carefully push out part of the splinter with the needle.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Gently pull out the exposed splinter with the tweezers.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Clean the area with soap and water.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Apply petroleum jelly to the wound.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Cover the area with a bandage until it heals.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:31"
+    }
+  ],
+  "video_length": 124
+}

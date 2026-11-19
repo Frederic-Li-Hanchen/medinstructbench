@@ -1,0 +1,30 @@
+{
+  "sample_id": 54163,
+  "video_id": "Ee0LJutWV7o",
+  "question": "how to use ultra?",
+  "segment_start": "00:30",
+  "segment_end": "01:29",
+  "steps_list": [
+    {
+      "step_caption": "Press the button once to treat one liter of water or twice to treat half a liter.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Submerge the lamp and sensor pins in water to activate the UV light and start the countdown timer.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Keep the device submerged until the countdown finishes, the UV lamp turns off, and a smiley face appears on the display.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Recharge the device by connecting it to a computer, wall adapter, or portable solar panel.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:29"
+    }
+  ],
+  "video_length": 106
+}

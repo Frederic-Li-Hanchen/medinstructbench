@@ -1,0 +1,30 @@
+{
+  "sample_id": 13574,
+  "video_id": "AHUeALzvmt4",
+  "question": "how to floss with a fixed dental retainer?",
+  "segment_start": "00:25",
+  "segment_end": "01:30",
+  "steps_list": [
+    {
+      "step_caption": "Thread the floss through the loop of the floss threader.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Wiggle the floss threader between the teeth at the gumline and pull it through.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Floss each tooth efficiently using a C-curve.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Hold one finger in place and slide the floss out gently.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:30"
+    }
+  ],
+  "video_length": 170
+}

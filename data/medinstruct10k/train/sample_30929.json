@@ -1,0 +1,35 @@
+{
+  "sample_id": 30929,
+  "video_id": "QQuyzOlG3Bk",
+  "question": "how to perform a monofilament sensory test on the foot",
+  "segment_start": "21:50",
+  "segment_end": "24:44",
+  "steps_list": [
+    {
+      "step_caption": "Identify the nine testing areas on the plantar and dorsal aspects of the foot.",
+      "step_caption_start": "21:50",
+      "step_caption_end": "22:12"
+    },
+    {
+      "step_caption": "Perform the nine-point monofilament sensory test on the foot.",
+      "step_caption_start": "22:12",
+      "step_caption_end": "22:50"
+    },
+    {
+      "step_caption": "Locate any calluses on the foot and avoid testing over them.",
+      "step_caption_start": "22:50",
+      "step_caption_end": "23:03"
+    },
+    {
+      "step_caption": "Test the sensory response on the distal phalanx of the great toe.",
+      "step_caption_start": "23:03",
+      "step_caption_end": "23:34"
+    },
+    {
+      "step_caption": "Perform the test asynchronously on both great toes and evaluate the sensory score.",
+      "step_caption_start": "23:34",
+      "step_caption_end": "24:44"
+    }
+  ],
+  "video_length": 1626
+}

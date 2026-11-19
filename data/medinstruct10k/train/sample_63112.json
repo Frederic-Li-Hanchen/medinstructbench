@@ -1,0 +1,25 @@
+{
+  "sample_id": 63112,
+  "video_id": "1Ef_zlW8nGc",
+  "question": "how to measure the height of the crutch handpiece?",
+  "segment_start": "02:05",
+  "segment_end": "02:51",
+  "steps_list": [
+    {
+      "step_caption": "Measure from the floor of the axilla down to the wrist crease.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:29"
+    },
+    {
+      "step_caption": "Measure from the heel of the foot up to the wrist crease.",
+      "step_caption_start": "02:29",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Position the crutches to check the fit.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:51"
+    }
+  ],
+  "video_length": 266
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 56778,
+  "video_id": "lcU_AqHzp_4",
+  "question": "how to use a tourniquet?",
+  "segment_start": "00:40",
+  "segment_end": "02:26",
+  "steps_list": [
+    {
+      "step_caption": "Place the tourniquet about a hand space above the wound.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Ensure the tourniquet is not placed over a joint.",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Remove any items from pockets that are beneath the tourniquet.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Place the tourniquet on the limb, either by threading it directly over or undoing and rerouting it.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:26"
+    }
+  ],
+  "video_length": 223
+}

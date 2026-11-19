@@ -1,0 +1,22 @@
+{
+  "sample_id": 2476,
+  "question": "How to ensure your taping is not tight on the finger?",
+  "video_id": "W4cKd3Glx_4",
+  "segment_start": "06:03",
+  "segment_end": "06:14",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Hold up the taped fingers and check that the fingertips are pink.",
+      "step_caption_start": "06:03",
+      "step_caption_end": "06:05"
+    },
+    {
+      "step_caption": "Squeeze a taped fingertip to blanch it, release it and confirm it quickly returns to pink (capillary refill).",
+      "step_caption_start": "06:05",
+      "step_caption_end": "06:14"
+    }
+  ],
+  "video_length": 445
+}

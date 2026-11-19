@@ -1,0 +1,25 @@
+{
+  "sample_id": 4924,
+  "video_id": "WKNo_VoRLNE",
+  "question": "how to use a medical autoinjector pen for self-injection",
+  "segment_start": "02:06",
+  "segment_end": "02:25",
+  "steps_list": [
+    {
+      "step_caption": "Press the pen against the skin and click the button to start the injection.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Hold the pen in place for 5 seconds.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:19"
+    },
+    {
+      "step_caption": "Remove the pen from the injection site.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:25"
+    }
+  ],
+  "video_length": 194
+}

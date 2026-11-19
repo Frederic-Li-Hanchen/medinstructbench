@@ -1,0 +1,57 @@
+{
+  "sample_id": 62,
+  "question": "How to use a towel to restore the proper neck curve?",
+  "video_id": "V0f7Zk2UEMc",
+  "segment_start": "06:40",
+  "segment_end": "09:08",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Hold the towel by its selvage (finished) edge.",
+      "step_caption_start": "06:40",
+      "step_caption_end": "06:57"
+    },
+    {
+      "step_caption": "Place the towel's selvage edge behind the neck right underneath the ears.",
+      "step_caption_start": "06:57",
+      "step_caption_end": "07:05"
+    },
+    {
+      "step_caption": "Take the towel by the corners and roll it up for more padding.",
+      "step_caption_start": "07:05",
+      "step_caption_end": "07:17"
+    },
+    {
+      "step_caption": "Wrap the rolled towel behind your neck while sitting against a chair back.",
+      "step_caption_start": "07:17",
+      "step_caption_end": "07:42"
+    },
+    {
+      "step_caption": "Tilt the head back while letting the hands rise with the towel ends.",
+      "step_caption_start": "07:42",
+      "step_caption_end": "08:07"
+    },
+    {
+      "step_caption": "Tilt the head back to restore the curve while gently pulling the towel ends down.",
+      "step_caption_start": "08:07",
+      "step_caption_end": "08:20"
+    },
+    {
+      "step_caption": "Tilt the head back while gently pulling the towel ends up toward the ceiling.",
+      "step_caption_start": "08:20",
+      "step_caption_end": "08:44"
+    },
+    {
+      "step_caption": "Move the towel lower on the neck.",
+      "step_caption_start": "08:44",
+      "step_caption_end": "08:50"
+    },
+    {
+      "step_caption": "Tilt the head back again with the towel in the lower position.",
+      "step_caption_start": "08:50",
+      "step_caption_end": "09:08"
+    }
+  ],
+  "video_length": 680
+}

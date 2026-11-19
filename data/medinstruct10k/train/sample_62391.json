@@ -1,0 +1,30 @@
+{
+  "sample_id": 62391,
+  "video_id": "cykm9SIXgXg",
+  "question": "how to prepare for self-catheterization in a wheelchair?",
+  "segment_start": "00:43",
+  "segment_end": "03:34",
+  "steps_list": [
+    {
+      "step_caption": "Undo and pull down clothing with a zipper.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Pull down other clothing options.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Open the catheter kit packaging.",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Remove contents of the bag.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:34"
+    }
+  ],
+  "video_length": 1141
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 56748,
+  "video_id": "JzNDRVIZLcs",
+  "question": "how to transfer a patient with a spinal cord injury?",
+  "segment_start": "02:22",
+  "segment_end": "03:37",
+  "steps_list": [
+    {
+      "step_caption": "Keep the cervical spine stable",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Transfer the stabilization to a second person",
+      "step_caption_start": "02:32",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Get additional responders into position to roll the patient",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:37"
+    }
+  ],
+  "video_length": 564
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 68777,
+  "video_id": "1xxXRbBHvBM",
+  "question": "how to sort surgical instruments on a sterile field",
+  "segment_start": "03:13",
+  "segment_end": "03:41",
+  "steps_list": [
+    {
+      "step_caption": "Drop the surgical instruments onto the sterile field.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Separate the mixed surgical instruments.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:27"
+    },
+    {
+      "step_caption": "Arrange the instruments in a row on the sterile disposable cover.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:35"
+    },
+    {
+      "step_caption": "Unfold a washable linen cloth to use as an alternative sterile padding.",
+      "step_caption_start": "03:35",
+      "step_caption_end": "03:41"
+    }
+  ],
+  "video_length": 294
+}

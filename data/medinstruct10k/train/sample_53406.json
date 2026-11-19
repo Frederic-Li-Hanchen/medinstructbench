@@ -1,0 +1,25 @@
+{
+  "sample_id": 53406,
+  "video_id": "ujVE4R5vXtA",
+  "question": "how to transfer an instrument to the sterile field?",
+  "segment_start": "02:32",
+  "segment_end": "03:59",
+  "steps_list": [
+    {
+      "step_caption": "Open the package of sterile drape and spread it on the table",
+      "step_caption_start": "02:32",
+      "step_caption_end": "03:26"
+    },
+    {
+      "step_caption": "Pick up the required instrument using a transfer forceps and place it in the sterile container",
+      "step_caption_start": "03:26",
+      "step_caption_end": "03:47"
+    },
+    {
+      "step_caption": "Clean the instrument with water and hold it carefully",
+      "step_caption_start": "03:47",
+      "step_caption_end": "03:59"
+    }
+  ],
+  "video_length": 256
+}

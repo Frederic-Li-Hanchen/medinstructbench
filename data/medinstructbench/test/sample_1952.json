@@ -1,0 +1,27 @@
+{
+  "sample_id": 1952,
+  "question": "How to perform shoulder stretches with a belt to fix shoulder pain?",
+  "video_id": "D0Ll6aDOMkU",
+  "segment_start": "08:44",
+  "segment_end": "09:57",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Set up a smooth belt behind your back, draping it over the shoulder of the free arm and holding the lower end with the hand of the tight arm behind your back.",
+      "step_caption_start": "08:44",
+      "step_caption_end": "09:04"
+    },
+    {
+      "step_caption": "Keep the tight arm relaxed behind your back and compare its position with how high the other arm can reach up behind you.",
+      "step_caption_start": "09:04",
+      "step_caption_end": "09:19"
+    },
+    {
+      "step_caption": "Pull the front end of the belt downward with the front hand to draw the tight arm up behind your back, alternating pressure on and pressure off.",
+      "step_caption_start": "09:19",
+      "step_caption_end": "09:57"
+    }
+  ],
+  "video_length": 724
+}

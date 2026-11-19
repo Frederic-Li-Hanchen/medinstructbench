@@ -1,0 +1,22 @@
+{
+  "sample_id": 2148,
+  "question": "How should you strengthen all your muscles used for throwing the object?",
+  "video_id": "17skP0jRy5U",
+  "segment_start": "01:03",
+  "segment_end": "01:22",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get into a pushup position.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "With the arms, core, hips, and legs engaged, rotate the body side to side, reaching one arm toward the ceiling.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:22"
+    }
+  ],
+  "video_length": 120
+}

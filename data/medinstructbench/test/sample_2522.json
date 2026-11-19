@@ -1,0 +1,57 @@
+{
+  "sample_id": 2522,
+  "question": "How to prevent the toes from dropping while walking if you suffered a stroke?",
+  "video_id": "GSbjwzyuUoo",
+  "segment_start": "06:40",
+  "segment_end": "10:04",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Obtain a TheraBand about two to three yards long in orange or red resistance.",
+      "step_caption_start": "06:40",
+      "step_caption_end": "07:43"
+    },
+    {
+      "step_caption": "Double the band and check that it reaches at least shoulder or chin height.",
+      "step_caption_start": "07:43",
+      "step_caption_end": "07:53"
+    },
+    {
+      "step_caption": "Step on the middle of the band with the affected foot.",
+      "step_caption_start": "07:53",
+      "step_caption_end": "07:58"
+    },
+    {
+      "step_caption": "Cross the band twice over the top of the foot near the toes.",
+      "step_caption_start": "07:58",
+      "step_caption_end": "08:05"
+    },
+    {
+      "step_caption": "Bring the band ends behind the knee so they cross behind it.",
+      "step_caption_start": "08:05",
+      "step_caption_end": "08:15"
+    },
+    {
+      "step_caption": "Cross the band over the front of the thigh.",
+      "step_caption_start": "08:15",
+      "step_caption_end": "08:19"
+    },
+    {
+      "step_caption": "Wrap the band ends around the waist and tie them at the back or front.",
+      "step_caption_start": "08:19",
+      "step_caption_end": "09:31"
+    },
+    {
+      "step_caption": "Walk with the cane while the band lifts the toes during swing-through.",
+      "step_caption_start": "09:31",
+      "step_caption_end": "09:43"
+    },
+    {
+      "step_caption": "Remove the band from the leg.",
+      "step_caption_start": "09:43",
+      "step_caption_end": "10:04"
+    }
+  ],
+  "video_length": 864
+}

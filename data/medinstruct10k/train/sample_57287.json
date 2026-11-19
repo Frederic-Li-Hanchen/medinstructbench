@@ -1,0 +1,25 @@
+{
+  "sample_id": 57287,
+  "video_id": "2W1j5VFLQ7s",
+  "question": "how to weigh ingredients before using them?",
+  "segment_start": "01:00",
+  "segment_end": "02:41",
+  "steps_list": [
+    {
+      "step_caption": "Place an empty container on the scale and press tare.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Add the ingredient to the container to reach the desired weight.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "02:21"
+    },
+    {
+      "step_caption": "Remove the container and wipe off any drips from the scale.",
+      "step_caption_start": "02:21",
+      "step_caption_end": "02:41"
+    }
+  ],
+  "video_length": 168
+}

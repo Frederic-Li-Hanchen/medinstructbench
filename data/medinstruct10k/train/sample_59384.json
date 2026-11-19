@@ -1,0 +1,55 @@
+{
+  "sample_id": 59384,
+  "video_id": "B74iB7VMQeU",
+  "question": "how to measure blood pressure, body temperature, and pulse rate",
+  "segment_start": "00:13",
+  "segment_end": "03:17",
+  "steps_list": [
+    {
+      "step_caption": "Ensure that the examining room is quiet and comfortably warm, and ask the patient to sit quietly for at least 5 minutes in a chair.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Palpate the brachial artery to confirm a viable pulse.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Rest the patient's arm on a table a little above the waist and position it so that it is slightly flexed at the elbow, and choose the appropriate blood pressure cuff.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "01:17"
+    },
+    {
+      "step_caption": "Determine how high to raise the cuff pressure by first estimating the systolic pressure by palpation.",
+      "step_caption_start": "01:17",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Deflate the cuff promptly and completely, and wait for 15 to 30 seconds.",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Place the bell of a stethoscope lightly over the brachial artery, and inflate the cuff rapidly again.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Lower the pressure slowly, note the level at which the sounds disappear, and then deflate the cuff rapidly to zero.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Get the temperature of the patient.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "03:05"
+    },
+    {
+      "step_caption": "Take the pulse rate of the patient.",
+      "step_caption_start": "03:05",
+      "step_caption_end": "03:17"
+    }
+  ],
+  "video_length": 396
+}

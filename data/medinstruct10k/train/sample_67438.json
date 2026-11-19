@@ -1,0 +1,35 @@
+{
+  "sample_id": 67438,
+  "video_id": "r-9OxwOQX9c",
+  "question": "how to walk with a walker?",
+  "segment_start": "10:09",
+  "segment_end": "10:38",
+  "steps_list": [
+    {
+      "step_caption": "Move the walker forward and place all four legs on the ground.",
+      "step_caption_start": "10:09",
+      "step_caption_end": "10:14"
+    },
+    {
+      "step_caption": "Step forward with the sore foot halfway.",
+      "step_caption_start": "10:14",
+      "step_caption_end": "10:17"
+    },
+    {
+      "step_caption": "Step the rest of the way with the good foot.",
+      "step_caption_start": "10:17",
+      "step_caption_end": "10:28"
+    },
+    {
+      "step_caption": "Place the walker forward for a toe-touch weight-bearing walk.",
+      "step_caption_start": "10:28",
+      "step_caption_end": "10:35"
+    },
+    {
+      "step_caption": "Step forward halfway with the ball of the sore foot.",
+      "step_caption_start": "10:35",
+      "step_caption_end": "10:38"
+    }
+  ],
+  "video_length": 730
+}

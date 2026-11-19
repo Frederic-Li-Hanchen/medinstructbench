@@ -1,0 +1,25 @@
+{
+  "sample_id": 12924,
+  "video_id": "QXivmf7Evgw",
+  "question": "how to put on medical gloves for patient care?",
+  "segment_start": "05:24",
+  "segment_end": "05:48",
+  "steps_list": [
+    {
+      "step_caption": "Take a pair of medical gloves",
+      "step_caption_start": "05:24",
+      "step_caption_end": "05:30"
+    },
+    {
+      "step_caption": "Put a glove on the right hand",
+      "step_caption_start": "05:30",
+      "step_caption_end": "05:35"
+    },
+    {
+      "step_caption": "Put a glove on the left hand",
+      "step_caption_start": "05:35",
+      "step_caption_end": "05:48"
+    }
+  ],
+  "video_length": 601
+}

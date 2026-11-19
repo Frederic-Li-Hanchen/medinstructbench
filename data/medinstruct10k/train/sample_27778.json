@@ -1,0 +1,65 @@
+{
+  "sample_id": 27778,
+  "video_id": "d63RJ2m_vVo",
+  "question": "how to use an automated external defibrillator?",
+  "segment_start": "02:24",
+  "segment_end": "04:32",
+  "steps_list": [
+    {
+      "step_caption": "Give rescue breaths using a face shield",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Open the airway and pinch the nose",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Seal your lips around their mouth and blow until the chest rises",
+      "step_caption_start": "02:45",
+      "step_caption_end": "02:59"
+    },
+    {
+      "step_caption": "Remove your mouth and let the chest fall",
+      "step_caption_start": "02:59",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Continue the CPR cycle",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Switch on the AED",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:22"
+    },
+    {
+      "step_caption": "Expose the casualty's bare chest",
+      "step_caption_start": "03:22",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Apply the AED pads to the bare chest",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:52"
+    },
+    {
+      "step_caption": "Stop CPR while the AED analyzes the heart rhythm",
+      "step_caption_start": "03:52",
+      "step_caption_end": "04:02"
+    },
+    {
+      "step_caption": "Deliver a shock if indicated",
+      "step_caption_start": "04:02",
+      "step_caption_end": "04:20"
+    },
+    {
+      "step_caption": "Follow the AED instructions and restart CPR",
+      "step_caption_start": "04:20",
+      "step_caption_end": "04:32"
+    }
+  ],
+  "video_length": 332
+}

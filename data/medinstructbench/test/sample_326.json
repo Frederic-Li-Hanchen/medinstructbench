@@ -1,0 +1,27 @@
+{
+  "sample_id": 326,
+  "question": "How to pointing and extending exercise using foam roller for safe and effective knee stablization?",
+  "video_id": "ozd0UcBUzpE",
+  "segment_start": "02:19",
+  "segment_end": "03:16",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "While lying supine with the foam roller under one knee and that leg straight, repeatedly point and dorsiflex your foot.",
+      "step_caption_start": "02:19",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Switch legs and repeatedly point and dorsiflex your foot.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "03:06"
+    },
+    {
+      "step_caption": "Keep the leg straight and continue pointing your toes and pulling them back toward you while keeping your chest up.",
+      "step_caption_start": "03:06",
+      "step_caption_end": "03:16"
+    }
+  ],
+  "video_length": 1353
+}

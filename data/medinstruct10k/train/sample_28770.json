@@ -1,0 +1,30 @@
+{
+  "sample_id": 28770,
+  "video_id": "52pb91V5VuY",
+  "question": "how to listen to the heart with the diaphragm?",
+  "segment_start": "00:50",
+  "segment_end": "02:13",
+  "steps_list": [
+    {
+      "step_caption": "Trace the acoustic path from the eartips, through the binaurals and tubing, to the chest piece.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Examine the diaphragm on the chest piece to understand its role in detecting pressure waves.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Place the diaphragm on the chest, such as at the second intercostal space, to auscultate the heart.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Observe how the diaphragm vibrates to transfer sound waves into the flexible tubing.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "02:13"
+    }
+  ],
+  "video_length": 455
+}

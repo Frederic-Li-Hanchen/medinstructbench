@@ -1,0 +1,32 @@
+{
+  "sample_id": 633,
+  "question": "How to do sitting exercise for ankle sprain?",
+  "video_id": "377TGNXS4sI",
+  "segment_start": "01:23",
+  "segment_end": "02:00",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit down on the chair or bench.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Cross the injured leg over the other knee.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Grab the outside of the foot with your hand.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Gently pull the foot up toward the ceiling and hold the stretch on the outside of the ankle for 30 seconds to a minute.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "02:00"
+    }
+  ],
+  "video_length": 303
+}

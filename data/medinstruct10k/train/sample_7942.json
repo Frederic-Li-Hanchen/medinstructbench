@@ -1,0 +1,30 @@
+{
+  "sample_id": 7942,
+  "video_id": "Jkmzk9KUhsk",
+  "question": "how to get crutches back up after acl reconstruction surgery?",
+  "segment_start": "02:35",
+  "segment_end": "02:57",
+  "steps_list": [
+    {
+      "step_caption": "Grab both crutches with one hand.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Place your other arm on the couch.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Push yourself up off the couch.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Position the crutches under your arms.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "02:57"
+    }
+  ],
+  "video_length": 335
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 52682,
+  "video_id": "7qM9oLrX-ZE",
+  "question": "how to use an automated external defibrillator?",
+  "segment_start": "02:22",
+  "segment_end": "03:08",
+  "steps_list": [
+    {
+      "step_caption": "Press the orange shock button when advised by the AED to deliver a shock.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Begin CPR and perform chest compressions when instructed.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Administer rescue breaths as appropriate.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Replace the used AED pad-pak with a new one and return the device to its storage position.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:08"
+    }
+  ],
+  "video_length": 215
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 59734,
+  "video_id": "ej7joAEBiKM",
+  "question": "how to identify if someone has a burn?",
+  "segment_start": "00:29",
+  "segment_end": "01:13",
+  "steps_list": [
+    {
+      "step_caption": "Look for five signs of a burn: red skin, swelling, blisters on the skin, peeling skin, or white/scorched skin.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Move the person away from the source of heat to stop the burn getting any worse.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Start cooling the burn as quickly as possible by running it under water for a minimum of ten minutes.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Do not use ice, gels or creams as these can damage the tissue and increase the risk of infection.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:13"
+    }
+  ],
+  "video_length": 148
+}

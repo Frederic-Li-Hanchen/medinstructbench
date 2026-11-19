@@ -1,0 +1,20 @@
+{
+  "sample_id": 14426,
+  "video_id": "0oHGivpnAEE",
+  "question": "how to perform mouth-to-mouth resuscitation and monitor the casualty's skin color for improvement",
+  "segment_start": "04:44",
+  "segment_end": "05:10",
+  "steps_list": [
+    {
+      "step_caption": "Observe the casualty's skin color change from bluish to a healthier pink after 10-12 breaths.",
+      "step_caption_start": "04:44",
+      "step_caption_end": "05:02"
+    },
+    {
+      "step_caption": "Continue breathing air into the casualty's mouth even after their skin color has improved.",
+      "step_caption_start": "05:02",
+      "step_caption_end": "05:10"
+    }
+  ],
+  "video_length": 587
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 1276,
+  "video_id": "sXbQ3uYXHkU",
+  "question": "how to screen a patient for contraindications before ice therapy",
+  "segment_start": "01:14",
+  "segment_end": "01:30",
+  "steps_list": [
+    {
+      "step_caption": "Ask the patient if they have ever had blood in their urine",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Ask the patient if they have had excess protein in their blood",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Ask the patient if they have ever had a rash form on their skin",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Ask the patient if they have had extreme pain after using ice",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:30"
+    }
+  ],
+  "video_length": 275
+}

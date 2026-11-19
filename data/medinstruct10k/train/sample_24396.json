@@ -1,0 +1,25 @@
+{
+  "sample_id": 24396,
+  "video_id": "jfSRoP5m5Wg",
+  "question": "how to access a vein?",
+  "segment_start": "08:07",
+  "segment_end": "08:34",
+  "steps_list": [
+    {
+      "step_caption": "Take your midline catheter",
+      "step_caption_start": "08:07",
+      "step_caption_end": "08:17"
+    },
+    {
+      "step_caption": "Enter in at a rather shallow angle",
+      "step_caption_start": "08:17",
+      "step_caption_end": "08:23"
+    },
+    {
+      "step_caption": "Access the vein",
+      "step_caption_start": "08:23",
+      "step_caption_end": "08:34"
+    }
+  ],
+  "video_length": 626
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 20068,
+  "video_id": "u5j1rcTA_uQ",
+  "question": "how to measure wrist tolerability using a non-digital scale?",
+  "segment_start": "00:04",
+  "segment_end": "01:54",
+  "steps_list": [
+    {
+      "step_caption": "Measure weight tolerance of uninjured wrist",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:25"
+    },
+    {
+      "step_caption": "Measure weight tolerance of injured wrist",
+      "step_caption_start": "00:25",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Apply sports tape and retest",
+      "step_caption_start": "00:38",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Apply wrist widget and retest",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:54"
+    }
+  ],
+  "video_length": 118
+}

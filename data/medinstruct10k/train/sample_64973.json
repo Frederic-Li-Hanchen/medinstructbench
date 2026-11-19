@@ -1,0 +1,30 @@
+{
+  "sample_id": 64973,
+  "video_id": "lmoDCU_4FHw",
+  "question": "how to check the prostate for cancer?",
+  "segment_start": "04:31",
+  "segment_end": "06:15",
+  "steps_list": [
+    {
+      "step_caption": "Inspect the perianal area for lesions and test the anal wink reflex.",
+      "step_caption_start": "04:31",
+      "step_caption_end": "05:03"
+    },
+    {
+      "step_caption": "Ask the patient to bear down, then gently insert a gloved finger into the rectum.",
+      "step_caption_start": "05:03",
+      "step_caption_end": "05:34"
+    },
+    {
+      "step_caption": "Palpate the prostate gland to assess its size, symmetry, and check for any nodules.",
+      "step_caption_start": "05:34",
+      "step_caption_end": "06:05"
+    },
+    {
+      "step_caption": "Withdraw the finger from the rectum to complete the examination.",
+      "step_caption_start": "06:05",
+      "step_caption_end": "06:15"
+    }
+  ],
+  "video_length": 441
+}

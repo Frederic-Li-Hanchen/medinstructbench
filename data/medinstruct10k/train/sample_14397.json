@@ -1,0 +1,25 @@
+{
+  "sample_id": 14397,
+  "video_id": "EcbgpiKyUbs",
+  "question": "how to perform chest compressions?",
+  "segment_start": "01:20",
+  "segment_end": "01:57",
+  "steps_list": [
+    {
+      "step_caption": "Position your shoulders over the center of the chest and push down about 2 inches.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Lift your hands slightly off the chest after each compression to allow for recoil.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Pump on the chest at a fast rate of 100 compressions per minute.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:57"
+    }
+  ],
+  "video_length": 359
+}

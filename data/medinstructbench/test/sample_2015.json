@@ -1,0 +1,27 @@
+{
+  "sample_id": 2015,
+  "question": "How to stand up using the crutches?",
+  "video_id": "Za2-OVjaTPc",
+  "segment_start": "02:41",
+  "segment_end": "02:49",
+  "tier": "D",
+  "n_annotators": 0,
+  "steps_list": [
+    {
+      "step_caption": "Hold both crutches by the hand grips in one hand.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Push up from the chair with the other hand to stand.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Place one crutch under each arm.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "02:49"
+    }
+  ],
+  "video_length": 409
+}

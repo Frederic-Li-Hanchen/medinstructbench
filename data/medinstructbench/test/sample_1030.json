@@ -1,0 +1,37 @@
+{
+  "sample_id": 1030,
+  "question": "How to identify a herniated disk while seated?",
+  "video_id": "hb4eiJFWqS8",
+  "segment_start": "03:11",
+  "segment_end": "04:02",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit on the edge of the treatment table for the seated slump test.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:29"
+    },
+    {
+      "step_caption": "Slump forward, rounding the back and sitting on the sacrum.",
+      "step_caption_start": "03:29",
+      "step_caption_end": "03:36"
+    },
+    {
+      "step_caption": "While holding the slumped position, straighten the leg out in front of you.",
+      "step_caption_start": "03:36",
+      "step_caption_end": "03:38"
+    },
+    {
+      "step_caption": "Pull the toes back toward you with the knee straight and note any pain in the back or down the leg.",
+      "step_caption_start": "03:38",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Bring the head down into neck flexion and note whether the pain worsens.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "04:02"
+    }
+  ],
+  "video_length": 378
+}

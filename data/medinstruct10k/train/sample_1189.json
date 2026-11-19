@@ -1,0 +1,40 @@
+{
+  "sample_id": 1189,
+  "video_id": "u6saTO8_o2g",
+  "question": "how to take a blood pressure reading using a stethoscope?",
+  "segment_start": "00:00",
+  "segment_end": "01:55",
+  "steps_list": [
+    {
+      "step_caption": "Put the blood pressure cuff around the patient's upper arm.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Palpate the patient's radial pulse.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Inflate the cuff until the radial pulse is no longer felt.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Place the stethoscope under the cuff over the brachial artery.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Release the pressure slowly and note the systolic and diastolic readings.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Deflate the cuff completely.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:55"
+    }
+  ],
+  "video_length": 206
+}

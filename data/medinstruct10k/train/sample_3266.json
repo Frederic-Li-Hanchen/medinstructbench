@@ -1,0 +1,30 @@
+{
+  "sample_id": 3266,
+  "video_id": "9CBh6cAKapA",
+  "question": "how to remove and clean a menstrual cup",
+  "segment_start": "05:38",
+  "segment_end": "07:45",
+  "steps_list": [
+    {
+      "step_caption": "Pinch the base of the cup to release the seal and pull it out.",
+      "step_caption_start": "05:38",
+      "step_caption_end": "06:07"
+    },
+    {
+      "step_caption": "Dump the contents in the toilet.",
+      "step_caption_start": "06:07",
+      "step_caption_end": "06:26"
+    },
+    {
+      "step_caption": "Wipe out the inside and outside of the cup with toilet paper.",
+      "step_caption_start": "06:26",
+      "step_caption_end": "07:04"
+    },
+    {
+      "step_caption": "Wash the cup with hot water and cup wash.",
+      "step_caption_start": "07:04",
+      "step_caption_end": "07:45"
+    }
+  ],
+  "video_length": 555
+}

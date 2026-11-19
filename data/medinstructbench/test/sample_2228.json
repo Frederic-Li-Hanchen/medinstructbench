@@ -1,0 +1,37 @@
+{
+  "sample_id": 2228,
+  "question": "How to get rid of knots in the upper back by performing isometric contractions?",
+  "video_id": "23ZSv7p8xkc",
+  "segment_start": "02:00",
+  "segment_end": "03:00",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Tilt your head as far as you can toward the restricted side without pain.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Place your hand on your head and gently push your head against your hand for about five seconds without moving.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:36"
+    },
+    {
+      "step_caption": "Release the push and check whether you can tilt your head a little further.",
+      "step_caption_start": "02:36",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Push your head against your hand again, holding and breathing.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:47"
+    },
+    {
+      "step_caption": "Release again and check for more range of motion, staying within a pain-free range.",
+      "step_caption_start": "02:47",
+      "step_caption_end": "03:00"
+    }
+  ],
+  "video_length": 382
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 16063,
+  "video_id": "pOk4LNxdMiA",
+  "question": "how to measure knee range of motion using a goniometer",
+  "segment_start": "00:23",
+  "segment_end": "02:09",
+  "steps_list": [
+    {
+      "step_caption": "Place towel rolls under the patient's ankle and foot.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Align the goniometer on the extended leg and record the measurement.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Remove the towel rolls and instruct the patient to slide their heel toward their bottom.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Align the goniometer on the flexed leg and record the measurement.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "02:09"
+    }
+  ],
+  "video_length": 135
+}

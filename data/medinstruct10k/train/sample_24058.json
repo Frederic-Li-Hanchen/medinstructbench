@@ -1,0 +1,45 @@
+{
+  "sample_id": 24058,
+  "video_id": "yvIBNYz3nUY",
+  "question": "how to prepare glucagon injection?",
+  "segment_start": "00:30",
+  "segment_end": "01:13",
+  "steps_list": [
+    {
+      "step_caption": "Open your glucagon kit to see a syringe filled with a clear liquid solution, and a vial with a powder in it.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Remove the seal from the vial containing the powder.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Remove the needle cover from the syringe.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Insert the needle into the vial and inject all the liquid from the syringe.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Remove the syringe from the vial and gently shake the vial until the liquid becomes clear.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Withdraw all of the liquid from the vial with the syringe.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:07"
+    },
+    {
+      "step_caption": "Inject the glucagon as quickly as possible.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:13"
+    }
+  ],
+  "video_length": 111
+}

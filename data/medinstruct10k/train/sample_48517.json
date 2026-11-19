@@ -1,0 +1,30 @@
+{
+  "sample_id": 48517,
+  "video_id": "CjVugXXE47E",
+  "question": "how to prepare and apply an aromatherapy compress?",
+  "segment_start": "00:30",
+  "segment_end": "01:24",
+  "steps_list": [
+    {
+      "step_caption": "Mix essential oil with salt.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:36"
+    },
+    {
+      "step_caption": "Add hot water to the bowl.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Soak a washcloth and wring out excess water.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Apply the compress to the needed area.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:24"
+    }
+  ],
+  "video_length": 87
+}

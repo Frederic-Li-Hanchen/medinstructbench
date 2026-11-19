@@ -1,0 +1,25 @@
+{
+  "sample_id": 5994,
+  "video_id": "2-0U3cpspzQ",
+  "question": "how to identify head lice?",
+  "segment_start": "00:01",
+  "segment_end": "00:22",
+  "steps_list": [
+    {
+      "step_caption": "Inspect the head for head lice.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:06"
+    },
+    {
+      "step_caption": "Separate the hair at its roots and look for the tiny nits or eggs of the louse.",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:16"
+    },
+    {
+      "step_caption": "Start by looking behind the ears and check the nape of the neck.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:22"
+    }
+  ],
+  "video_length": 68
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": 2850,
+  "question": "How can I do sleeper internal rotation stretch to help improve mobility in my shoulder?",
+  "video_id": "1PdyCdtkcGk",
+  "segment_start": "06:38",
+  "segment_end": "07:04",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your side on the affected shoulder with the elbow bent to 90 degrees.",
+      "step_caption_start": "06:38",
+      "step_caption_end": "06:40"
+    },
+    {
+      "step_caption": "Raise the bottom arm to shoulder height, keeping the elbow bent at 90 degrees.",
+      "step_caption_start": "06:40",
+      "step_caption_end": "06:47"
+    },
+    {
+      "step_caption": "Place the opposite hand on the back of the wrist and push the forearm down toward the table into internal rotation, holding the stretch.",
+      "step_caption_start": "06:47",
+      "step_caption_end": "07:04"
+    }
+  ],
+  "video_length": 824
+}

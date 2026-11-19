@@ -1,0 +1,20 @@
+{
+  "sample_id": 65316,
+  "video_id": "mvjLvCs8PAc",
+  "question": "how to shake a thermometer before using it?",
+  "segment_start": "00:32",
+  "segment_end": "01:02",
+  "steps_list": [
+    {
+      "step_caption": "Shake the thermometer down with a flick of the wrist.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Check that the thermometer is shaken down below 97 degrees.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:02"
+    }
+  ],
+  "video_length": 179
+}

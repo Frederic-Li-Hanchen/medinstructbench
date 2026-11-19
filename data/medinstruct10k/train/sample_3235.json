@@ -1,0 +1,20 @@
+{
+  "sample_id": 3235,
+  "video_id": "bK1GTLpL_F8",
+  "question": "how to introduce yourself and confirm patient identity for a clinical examination?",
+  "segment_start": "00:08",
+  "segment_end": "00:19",
+  "steps_list": [
+    {
+      "step_caption": "Introduce yourself to the patient.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:12"
+    },
+    {
+      "step_caption": "Confirm the patient's name and date of birth.",
+      "step_caption_start": "00:12",
+      "step_caption_end": "00:19"
+    }
+  ],
+  "video_length": 218
+}

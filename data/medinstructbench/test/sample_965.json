@@ -1,0 +1,32 @@
+{
+  "sample_id": 965,
+  "question": "How to do circles around your face?",
+  "video_id": "2J8Ue5i5wDI",
+  "segment_start": "01:12",
+  "segment_end": "01:37",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Massage small circles around your temples with your fingertips.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Move the circular massage down past your ears.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Massage along your jawline, going back and forth across any bumps.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Massage little circles with your fingertips around your nose and cheeks.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:37"
+    }
+  ],
+  "video_length": 119
+}

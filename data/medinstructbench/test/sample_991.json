@@ -1,0 +1,27 @@
+{
+  "sample_id": 991,
+  "question": "How to relieve sacroiliac joint pain by using a special SI belt?",
+  "video_id": "iUVY4CpI7vI",
+  "segment_start": "09:38",
+  "segment_end": "11:10",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Test whether an SI belt will help by pushing the pelvis together from behind while the person walks, and check for relief.",
+      "step_caption_start": "09:38",
+      "step_caption_end": "10:37"
+    },
+    {
+      "step_caption": "Wrap the SI belt around the pelvis, below the waistline.",
+      "step_caption_start": "10:37",
+      "step_caption_end": "10:51"
+    },
+    {
+      "step_caption": "Tighten the belt from both sides until it is snug, then wear it throughout the day.",
+      "step_caption_start": "10:51",
+      "step_caption_end": "11:10"
+    }
+  ],
+  "video_length": 701
+}

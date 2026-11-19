@@ -1,0 +1,22 @@
+{
+  "sample_id": 1325,
+  "question": "How to get pain relief from ischial bursitis while sitting?",
+  "video_id": "j0_-jkRbZEs",
+  "segment_start": "04:28",
+  "segment_end": "05:06",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Take a pillow and fold it in half.",
+      "step_caption_start": "04:28",
+      "step_caption_end": "04:37"
+    },
+    {
+      "step_caption": "Sit with the folded pillow under the meaty part of your thighs so the sitz bones hang off it.",
+      "step_caption_start": "04:37",
+      "step_caption_end": "05:06"
+    }
+  ],
+  "video_length": 675
+}

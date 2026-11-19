@@ -1,0 +1,25 @@
+{
+  "sample_id": 58772,
+  "video_id": "lxA_gWgsf4I",
+  "question": "how to perform huffing and coughing to treat bronchitis?",
+  "segment_start": "06:45",
+  "segment_end": "08:25",
+  "steps_list": [
+    {
+      "step_caption": "Take a deep breath and quickly huff out your breath.",
+      "step_caption_start": "06:45",
+      "step_caption_end": "07:15"
+    },
+    {
+      "step_caption": "Repeat the fast huffs, for a maximum of 3 times.",
+      "step_caption_start": "07:15",
+      "step_caption_end": "07:30"
+    },
+    {
+      "step_caption": "End the sequence with a strong cough to clear the lungs.",
+      "step_caption_start": "07:30",
+      "step_caption_end": "08:25"
+    }
+  ],
+  "video_length": 512
+}

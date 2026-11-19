@@ -1,0 +1,35 @@
+{
+  "sample_id": 18056,
+  "video_id": "NIfsC7qLd9Y",
+  "question": "how to perform gross decontamination of submersible surgical instruments?",
+  "segment_start": "04:46",
+  "segment_end": "06:28",
+  "steps_list": [
+    {
+      "step_caption": "Rinse the instrument with clean water, dry it using forced air, and place it in the pass-through window.",
+      "step_caption_start": "04:46",
+      "step_caption_end": "05:30"
+    },
+    {
+      "step_caption": "Inspect for gross contaminants, choose the appropriate cleaning tool, and brush the lumens.",
+      "step_caption_start": "05:30",
+      "step_caption_end": "06:00"
+    },
+    {
+      "step_caption": "Scrub the exterior of the submersible instruments to remove bioburden and gross debris.",
+      "step_caption_start": "06:00",
+      "step_caption_end": "06:11"
+    },
+    {
+      "step_caption": "Flush all lumens and ports, and reinspect to ensure they are clean and clear.",
+      "step_caption_start": "06:11",
+      "step_caption_end": "06:20"
+    },
+    {
+      "step_caption": "Place the cleaned submersible instruments in a wash pan or basket.",
+      "step_caption_start": "06:20",
+      "step_caption_end": "06:28"
+    }
+  ],
+  "video_length": 480
+}

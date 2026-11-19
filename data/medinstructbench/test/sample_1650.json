@@ -1,0 +1,22 @@
+{
+  "sample_id": 1650,
+  "question": "How should you chest pass wall ball exercise to improve shoulder range of motion?",
+  "video_id": "uEZq0VH9yHA",
+  "segment_start": "02:26",
+  "segment_end": "02:42",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Kneel facing the wall and explosively chest-pass the medicine ball into the wall, catching it on the rebound.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Raise the ball overhead and throw it against the wall from the kneeling position through full range of motion.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:42"
+    }
+  ],
+  "video_length": 336
+}

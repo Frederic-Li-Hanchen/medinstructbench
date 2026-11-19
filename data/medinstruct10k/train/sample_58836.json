@@ -1,0 +1,20 @@
+{
+  "sample_id": 58836,
+  "video_id": "lmoDCU_4FHw",
+  "question": "how to position a patient on their side for a medical procedure?",
+  "segment_start": "03:13",
+  "segment_end": "03:36",
+  "steps_list": [
+    {
+      "step_caption": "Indicate where the patient's head should be positioned on the examination table.",
+      "step_caption_start": "03:13",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Instruct the patient to lie down on their side.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:36"
+    }
+  ],
+  "video_length": 441
+}

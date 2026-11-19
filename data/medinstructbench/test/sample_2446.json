@@ -1,0 +1,37 @@
+{
+  "sample_id": 2446,
+  "question": "How to remove phlegm and sputum with a breathing exercise?",
+  "video_id": "m_4CGZzTTCo",
+  "segment_start": "01:07",
+  "segment_end": "04:41",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Take five small breaths into the base of the lungs, inhaling to about 50%, holding for five seconds and breathing out slowly through an O-shaped mouth.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "After completing the five small breaths, prepare to take another five deep breaths.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "With one hand on your belly and the other on your lower ribs, take deep breaths that expand the ribs, holding each for about five seconds before breathing out slowly.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:50"
+    },
+    {
+      "step_caption": "Perform small huffs: take a small belly breath, hold briefly and breathe out slowly and firmly through an O-shaped mouth, two to three times.",
+      "step_caption_start": "02:50",
+      "step_caption_end": "03:35"
+    },
+    {
+      "step_caption": "Perform strong huffs by taking a deep breath and exhaling forcefully for one second, two to three times, without swallowing the phlegm.",
+      "step_caption_start": "03:35",
+      "step_caption_end": "04:41"
+    }
+  ],
+  "video_length": 340
+}

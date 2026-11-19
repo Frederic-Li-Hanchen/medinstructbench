@@ -1,0 +1,25 @@
+{
+  "sample_id": 28463,
+  "video_id": "NlKLVRsaKOs",
+  "question": "how to inflate a blood pressure cuff while palpating the radial pulse",
+  "segment_start": "01:41",
+  "segment_end": "01:49",
+  "steps_list": [
+    {
+      "step_caption": "Palpate the radial pulse.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Close the valve on the bulb.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Inflate the cuff until the radial pulse is no longer felt.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:49"
+    }
+  ],
+  "video_length": 164
+}

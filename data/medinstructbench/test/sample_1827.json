@@ -1,0 +1,27 @@
+{
+  "sample_id": 1827,
+  "question": "How to treat stiff shoulders with a pulley exercise?",
+  "video_id": "TIvREhFgho0",
+  "segment_start": "02:15",
+  "segment_end": "03:40",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Set up an overhead pulley, or a jump rope looped over something, to use for the stiff shoulder.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:41"
+    },
+    {
+      "step_caption": "Hold both pulley handles and pull down with the good arm to raise the relaxed stiff arm forward overhead, repeating for 30 seconds to a minute.",
+      "step_caption_start": "02:41",
+      "step_caption_end": "03:27"
+    },
+    {
+      "step_caption": "Turn the hand out and use the pulley to raise the stiff arm out to the side into abduction.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:40"
+    }
+  ],
+  "video_length": 714
+}

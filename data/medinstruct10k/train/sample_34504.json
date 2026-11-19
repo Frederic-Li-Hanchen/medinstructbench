@@ -1,0 +1,25 @@
+{
+  "sample_id": 34504,
+  "video_id": "FmyoRYB1cE8",
+  "question": "how to identify top and bottom dental impression trays",
+  "segment_start": "02:23",
+  "segment_end": "03:14",
+  "steps_list": [
+    {
+      "step_caption": "Take the dental impression trays out of the plastic bag.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:49"
+    },
+    {
+      "step_caption": "Look for the tray without a cutout to identify the top impression tray.",
+      "step_caption_start": "02:49",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Find the tray with a space for the tongue to identify the bottom impression tray.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:14"
+    }
+  ],
+  "video_length": 1916
+}

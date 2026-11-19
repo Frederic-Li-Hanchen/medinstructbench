@@ -1,0 +1,27 @@
+{
+  "sample_id": 2364,
+  "question": "How to administer CPR in an unconscious child?",
+  "video_id": "0SmCUo7qPuQ",
+  "segment_start": "02:14",
+  "segment_end": "03:04",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Choose one-handed compressions for a small child, using two hands only for a large child near adult size.",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Place one palm on the center of the chest over the lower third of the sternum, between the nipples.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Deliver 30 chest compressions to one-third the depth of the chest at 100\u2013120 per minute.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "03:04"
+    }
+  ],
+  "video_length": 225
+}

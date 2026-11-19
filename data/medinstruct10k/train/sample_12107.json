@@ -1,0 +1,25 @@
+{
+  "sample_id": 12107,
+  "video_id": "wAa_C0SIqiE",
+  "question": "how to check if someone is in cardiac arrest?",
+  "segment_start": "00:33",
+  "segment_end": "00:48",
+  "steps_list": [
+    {
+      "step_caption": "Tap the person on the shoulder and ask if they are okay to check for signs of life.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Check for signs of breathing to determine if the person's heart is functioning properly.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Direct someone to call 911 if there are no signs of breathing.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:48"
+    }
+  ],
+  "video_length": 161
+}

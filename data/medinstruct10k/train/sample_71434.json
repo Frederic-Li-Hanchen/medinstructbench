@@ -1,0 +1,35 @@
+{
+  "sample_id": 71434,
+  "video_id": "gh9mmCxwIt0",
+  "question": "how to apply a waterproof kroeger adhesive bandage?",
+  "segment_start": "03:21",
+  "segment_end": "04:18",
+  "steps_list": [
+    {
+      "step_caption": "Clean the wound with an antiseptic wipe.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Apply antibiotic ointment to the wound.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:57"
+    },
+    {
+      "step_caption": "Peel off the paper backing.",
+      "step_caption_start": "03:57",
+      "step_caption_end": "04:04"
+    },
+    {
+      "step_caption": "Apply the bandage to the wound.",
+      "step_caption_start": "04:04",
+      "step_caption_end": "04:13"
+    },
+    {
+      "step_caption": "Peel off the other layer of paper backing.",
+      "step_caption_start": "04:13",
+      "step_caption_end": "04:18"
+    }
+  ],
+  "video_length": 277
+}

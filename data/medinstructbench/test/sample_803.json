@@ -1,0 +1,27 @@
+{
+  "sample_id": 803,
+  "question": "How can I do exercise to strengthen my glute?",
+  "video_id": "bLoQdbjJims",
+  "segment_start": "10:15",
+  "segment_end": "11:31",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get into a quadruped position on the mat with your hands under your shoulders and your knees under your hips.",
+      "step_caption_start": "10:15",
+      "step_caption_end": "10:23"
+    },
+    {
+      "step_caption": "Kick one leg straight back into hip extension while keeping your core engaged, repeating for 3 sets of 10.",
+      "step_caption_start": "10:23",
+      "step_caption_end": "11:05"
+    },
+    {
+      "step_caption": "Repeat the kickback with the other leg for 10 repetitions.",
+      "step_caption_start": "11:05",
+      "step_caption_end": "11:31"
+    }
+  ],
+  "video_length": 815
+}

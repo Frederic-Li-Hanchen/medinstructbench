@@ -1,0 +1,30 @@
+{
+  "sample_id": 8993,
+  "video_id": "qpcaZvBckqk",
+  "question": "how to prepare for enema administration?",
+  "segment_start": "01:56",
+  "segment_end": "02:17",
+  "steps_list": [
+    {
+      "step_caption": "Lower the bed",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Gather necessary equipment",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Fill the enema bag with the appropriate amount of warm water",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:14"
+    },
+    {
+      "step_caption": "Lower the patient's head",
+      "step_caption_start": "02:14",
+      "step_caption_end": "02:17"
+    }
+  ],
+  "video_length": 372
+}

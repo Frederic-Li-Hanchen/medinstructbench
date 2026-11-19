@@ -1,0 +1,42 @@
+{
+  "sample_id": 1992,
+  "question": "How to use the Spurling test to test if you have a pinched nerve near the neck?",
+  "video_id": "AG65mK_gElI",
+  "segment_start": "06:09",
+  "segment_end": "07:03",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Extend the head backward to begin the Spurling neck compression test.",
+      "step_caption_start": "06:09",
+      "step_caption_end": "06:22"
+    },
+    {
+      "step_caption": "Tilt the head toward the painful side.",
+      "step_caption_start": "06:22",
+      "step_caption_end": "06:24"
+    },
+    {
+      "step_caption": "Apply gentle downward pressure on top of the head to compress the neck.",
+      "step_caption_start": "06:24",
+      "step_caption_end": "06:48"
+    },
+    {
+      "step_caption": "Extend the head backward to test the other side.",
+      "step_caption_start": "06:48",
+      "step_caption_end": "06:52"
+    },
+    {
+      "step_caption": "Tilt the head toward that other side.",
+      "step_caption_start": "06:52",
+      "step_caption_end": "06:54"
+    },
+    {
+      "step_caption": "Apply gentle downward pressure on the head on that side.",
+      "step_caption_start": "06:54",
+      "step_caption_end": "07:03"
+    }
+  ],
+  "video_length": 559
+}

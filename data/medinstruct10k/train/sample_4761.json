@@ -1,0 +1,30 @@
+{
+  "sample_id": 4761,
+  "video_id": "BVTWvHiSSR4",
+  "question": "how to use a neti pot to clean your sinuses?",
+  "segment_start": "01:30",
+  "segment_end": "02:57",
+  "steps_list": [
+    {
+      "step_caption": "Add salt to the neti pot.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Fill the neti pot with warm water.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Tilt your head sideways, insert the spout into your upper nostril, and pour the water through.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Blow your nose to clear the water, then repeat the process on the other nostril.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:57"
+    }
+  ],
+  "video_length": 226
+}

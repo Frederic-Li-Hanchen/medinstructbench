@@ -1,0 +1,35 @@
+{
+  "sample_id": 44120,
+  "video_id": "bw__wWpHg-E",
+  "question": "how to identify a mallet finger injury?",
+  "segment_start": "00:25",
+  "segment_end": "02:00",
+  "steps_list": [
+    {
+      "step_caption": "Point to the location of the mallet finger injury.",
+      "step_caption_start": "00:25",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Bend the tip of the finger to identify the mallet finger injury.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:35"
+    },
+    {
+      "step_caption": "Extend the finger to identify the mallet finger injury.",
+      "step_caption_start": "01:35",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Keep the extended finger on the table.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:54"
+    },
+    {
+      "step_caption": "Select a mallet splint for the finger.",
+      "step_caption_start": "01:54",
+      "step_caption_end": "02:00"
+    }
+  ],
+  "video_length": 627
+}

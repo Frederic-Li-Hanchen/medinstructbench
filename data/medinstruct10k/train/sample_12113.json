@@ -1,0 +1,20 @@
+{
+  "sample_id": 12113,
+  "video_id": "8TPgS9fNMhk",
+  "question": "how to check the readiness indicator on a Philips defibrillator?",
+  "segment_start": "00:27",
+  "segment_end": "00:41",
+  "steps_list": [
+    {
+      "step_caption": "Plug in the test load",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Check the readiness indicator on the defibrillator",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:41"
+    }
+  ],
+  "video_length": 121
+}

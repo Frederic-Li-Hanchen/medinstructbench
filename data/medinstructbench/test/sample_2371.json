@@ -1,0 +1,57 @@
+{
+  "sample_id": 2371,
+  "question": "How to use eye drops properly in the standing position?",
+  "video_id": "SQ7NXQcUomM",
+  "segment_start": "01:07",
+  "segment_end": "02:29",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands thoroughly with soap and water.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Check the bottle or box for the expiration date.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Shake the bottle for about 10 seconds.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Remove the cap from the eye drop bottle.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Place the cap on a clean surface, such as a clean tissue or paper towel.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Inspect the bottle tip for any discoloration indicating contamination.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Pull down the lower eyelid with your fingertips to form a pocket.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "While holding the eyelid down, tilt your chin up and look toward the ceiling.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:23"
+    },
+    {
+      "step_caption": "Place a single eye drop into the lower eyelid pocket with your dominant hand.",
+      "step_caption_start": "02:23",
+      "step_caption_end": "02:29"
+    }
+  ],
+  "video_length": 430
+}

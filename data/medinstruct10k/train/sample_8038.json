@@ -1,0 +1,35 @@
+{
+  "sample_id": 8038,
+  "video_id": "edymO-HlRo4",
+  "question": "how to fit and walk with crutches?",
+  "segment_start": "00:09",
+  "segment_end": "02:19",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the height of the crutches",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Adjust the hand grip",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Walk forward with the crutches",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Navigate up steps with crutches",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Navigate down steps with crutches",
+      "step_caption_start": "01:42",
+      "step_caption_end": "02:19"
+    }
+  ],
+  "video_length": 143
+}

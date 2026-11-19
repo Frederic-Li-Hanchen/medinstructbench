@@ -1,0 +1,30 @@
+{
+  "sample_id": 64400,
+  "video_id": "CYeGdqH9trM",
+  "question": "how to give two breaths to an unconscious person?",
+  "segment_start": "03:31",
+  "segment_end": "04:58",
+  "steps_list": [
+    {
+      "step_caption": "Prepare the breathing barrier",
+      "step_caption_start": "03:31",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "Open the airway of the victim",
+      "step_caption_start": "03:41",
+      "step_caption_end": "03:54"
+    },
+    {
+      "step_caption": "Give two breaths to the victim",
+      "step_caption_start": "03:54",
+      "step_caption_end": "04:22"
+    },
+    {
+      "step_caption": "Resume chest compressions",
+      "step_caption_start": "04:22",
+      "step_caption_end": "04:58"
+    }
+  ],
+  "video_length": 300
+}

@@ -1,0 +1,45 @@
+{
+  "sample_id": 2873,
+  "video_id": "eOmBj84IDc4",
+  "question": "how to use the mechanical advantage tourniquet mat?",
+  "segment_start": "01:38",
+  "segment_end": "03:31",
+  "steps_list": [
+    {
+      "step_caption": "Place the C-Cuff of the MAT around the limb.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Connect the belt to the C-Cuff buckle.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Cinch the strap down firmly around the limb.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:20"
+    },
+    {
+      "step_caption": "Turn the tightening mechanism dial to secure the MAT.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Release the MAT using one of the fast unhooking methods.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Re-apply the MAT to the limb by re-engaging the belt.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:07"
+    },
+    {
+      "step_caption": "Press the release button and pull the strap out to reset the MAT.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:31"
+    }
+  ],
+  "video_length": 324
+}

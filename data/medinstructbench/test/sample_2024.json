@@ -1,0 +1,32 @@
+{
+  "sample_id": 2024,
+  "question": "How to perform hip flexion to treat spondylolysis and spondylolisthesis?",
+  "video_id": "7TjXTMkQewE",
+  "segment_start": "08:05",
+  "segment_end": "08:40",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Lie on your back on the table with both knees bent and feet flat.",
+      "step_caption_start": "08:05",
+      "step_caption_end": "08:10"
+    },
+    {
+      "step_caption": "Pull both knees to your chest.",
+      "step_caption_start": "08:10",
+      "step_caption_end": "08:14"
+    },
+    {
+      "step_caption": "Warm up by pulling one knee at a time to your chest, up to 10 times.",
+      "step_caption_start": "08:14",
+      "step_caption_end": "08:25"
+    },
+    {
+      "step_caption": "Pull both knees to your chest and hold for 20 to 30 seconds.",
+      "step_caption_start": "08:25",
+      "step_caption_end": "08:40"
+    }
+  ],
+  "video_length": 682
+}

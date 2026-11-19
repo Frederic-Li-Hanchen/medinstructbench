@@ -1,0 +1,22 @@
+{
+  "sample_id": 2224,
+  "question": "How to get rid of knots in the upper back by performing chin tucks?",
+  "video_id": "23ZSv7p8xkc",
+  "segment_start": "00:19",
+  "segment_end": "00:39",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Sit upright on a chair, or stand, to prepare for chin tucks.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Tuck the chin straight back, repeating several times throughout the day.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:39"
+    }
+  ],
+  "video_length": 382
+}

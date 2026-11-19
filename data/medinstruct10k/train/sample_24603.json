@@ -1,0 +1,50 @@
+{
+  "sample_id": 24603,
+  "video_id": "l0iuNjZ0SmQ",
+  "question": "how to apply a bandage on the foot?",
+  "segment_start": "01:03",
+  "segment_end": "05:36",
+  "steps_list": [
+    {
+      "step_caption": "Discuss optional treatments and instruct the patient to flex their ankle.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Apply the first layer around the foot and heel, then spiral it up the leg.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "02:26"
+    },
+    {
+      "step_caption": "Tear off the excess first layer and secure it below the knee.",
+      "step_caption_start": "02:26",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Apply the second layer over the foot and spiral it up the leg.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "03:18"
+    },
+    {
+      "step_caption": "Cut the excess second layer and secure it with tape.",
+      "step_caption_start": "03:18",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Explain the required tension and wrap the third layer around the foot and heel.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "04:28"
+    },
+    {
+      "step_caption": "Wrap the third layer up the leg using a figure-eight pattern.",
+      "step_caption_start": "04:28",
+      "step_caption_end": "05:12"
+    },
+    {
+      "step_caption": "Cut the excess third layer and secure it with tape.",
+      "step_caption_start": "05:12",
+      "step_caption_end": "05:36"
+    }
+  ],
+  "video_length": 511
+}

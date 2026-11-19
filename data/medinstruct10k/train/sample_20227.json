@@ -1,0 +1,25 @@
+{
+  "sample_id": 20227,
+  "video_id": "9bJLK3LK5OA",
+  "question": "how to determine if a person is unconscious?",
+  "segment_start": "00:45",
+  "segment_end": "01:25",
+  "steps_list": [
+    {
+      "step_caption": "Assess the scene for safety and put on protective gloves.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Determine if the victim is unconscious by tapping their shoulder and shouting to check for responsiveness.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Direct a bystander to call 911 if the victim is found to be unconscious.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:25"
+    }
+  ],
+  "video_length": 306
+}

@@ -1,0 +1,37 @@
+{
+  "sample_id": 2075,
+  "question": "How to determine if you have shoulder pain from an AC joint injury?",
+  "video_id": "hPlmEFOeK0s",
+  "segment_start": "05:39",
+  "segment_end": "07:13",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Perform the crossover test by bringing the arm across the body and pulling it across to check for point pain at the AC joint.",
+      "step_caption_start": "05:39",
+      "step_caption_end": "06:37"
+    },
+    {
+      "step_caption": "Place the hand of the affected arm on the opposite shoulder.",
+      "step_caption_start": "06:37",
+      "step_caption_end": "06:38"
+    },
+    {
+      "step_caption": "Push the elbow upward with the other hand to check for pain at the AC joint.",
+      "step_caption_start": "06:38",
+      "step_caption_end": "06:45"
+    },
+    {
+      "step_caption": "Hook the fingers of both hands together in front of the chest for the pull-apart test.",
+      "step_caption_start": "06:45",
+      "step_caption_end": "06:46"
+    },
+    {
+      "step_caption": "Pull the arms apart against each other and note any pain at the AC joint.",
+      "step_caption_start": "06:46",
+      "step_caption_end": "07:13"
+    }
+  ],
+  "video_length": 684
+}

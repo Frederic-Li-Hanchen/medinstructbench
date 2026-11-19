@@ -1,0 +1,35 @@
+{
+  "sample_id": 64580,
+  "video_id": "JIrJGjxh2VY",
+  "question": "how to adjust the crutches?",
+  "segment_start": "08:51",
+  "segment_end": "09:37",
+  "steps_list": [
+    {
+      "step_caption": "Identify the wing nut and push button",
+      "step_caption_start": "08:51",
+      "step_caption_end": "08:59"
+    },
+    {
+      "step_caption": "Grasp the universal style crutch",
+      "step_caption_start": "08:59",
+      "step_caption_end": "09:14"
+    },
+    {
+      "step_caption": "Adjust the multiple layers of adjustability",
+      "step_caption_start": "09:14",
+      "step_caption_end": "09:23"
+    },
+    {
+      "step_caption": "Adjust the hand grips",
+      "step_caption_start": "09:23",
+      "step_caption_end": "09:31"
+    },
+    {
+      "step_caption": "Check the size matrix",
+      "step_caption_start": "09:31",
+      "step_caption_end": "09:37"
+    }
+  ],
+  "video_length": 903
+}

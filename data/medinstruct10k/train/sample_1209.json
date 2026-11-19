@@ -1,0 +1,55 @@
+{
+  "sample_id": 1209,
+  "video_id": "GCBTqFG2_LA",
+  "question": "how to apply a cold compress",
+  "segment_start": "00:34",
+  "segment_end": "01:54",
+  "steps_list": [
+    {
+      "step_caption": "Wrap the cold pack in a protective cover.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:42"
+    },
+    {
+      "step_caption": "Apply the covered cold pack to the patient's arm.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Open the top of the ice bag to prepare for filling.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Fill the ice bag three-fourths full and close it securely.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Place the filled ice bag onto the patient's arm.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Monitor the skin integrity and temperature under the compress.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Check the patient's pulse distal to the compress.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Assess capillary refill on the patient's fingers.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Verify the patient's ability to move their hand and feel sensation.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:54"
+    }
+  ],
+  "video_length": 335
+}

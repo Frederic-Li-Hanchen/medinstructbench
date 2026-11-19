@@ -1,0 +1,37 @@
+{
+  "sample_id": 1463,
+  "question": "How to stretch the muscles with a bear hug rotation?",
+  "video_id": "QBzwQRcTRIA",
+  "segment_start": "06:21",
+  "segment_end": "07:24",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Sit in a chair with good upright posture.",
+      "step_caption_start": "06:21",
+      "step_caption_end": "06:34"
+    },
+    {
+      "step_caption": "Place a rolled-up towel between your knees.",
+      "step_caption_start": "06:34",
+      "step_caption_end": "06:42"
+    },
+    {
+      "step_caption": "Squeeze your knees together against the towel.",
+      "step_caption_start": "06:42",
+      "step_caption_end": "06:43"
+    },
+    {
+      "step_caption": "Give yourself a tight bear hug, gripping your sides to stretch the upper back.",
+      "step_caption_start": "06:43",
+      "step_caption_end": "07:15"
+    },
+    {
+      "step_caption": "Rotate your trunk toward one side and hold the stretch for about five seconds.",
+      "step_caption_start": "07:15",
+      "step_caption_end": "07:24"
+    }
+  ],
+  "video_length": 652
+}

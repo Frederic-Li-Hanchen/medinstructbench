@@ -1,0 +1,35 @@
+{
+  "sample_id": 16151,
+  "video_id": "784-9G9cdNQ",
+  "question": "how to measure cervical rotation range of motion?",
+  "segment_start": "03:51",
+  "segment_end": "05:58",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient and explain the cervical rotation movement.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "04:18"
+    },
+    {
+      "step_caption": "Perform passive and active cervical rotation to the right while assessing for pain.",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:41"
+    },
+    {
+      "step_caption": "Align the goniometer and measure the cervical rotation to the right.",
+      "step_caption_start": "04:41",
+      "step_caption_end": "05:14"
+    },
+    {
+      "step_caption": "Perform passive and active cervical rotation to the left while assessing for pain.",
+      "step_caption_start": "05:14",
+      "step_caption_end": "05:31"
+    },
+    {
+      "step_caption": "Align the goniometer and measure the cervical rotation to the left.",
+      "step_caption_start": "05:31",
+      "step_caption_end": "05:58"
+    }
+  ],
+  "video_length": 366
+}

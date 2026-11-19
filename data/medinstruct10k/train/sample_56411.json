@@ -1,0 +1,40 @@
+{
+  "sample_id": 56411,
+  "video_id": "FqzjmX7gyWw",
+  "question": "how to perform chest compressions to maximize the effectiveness of cardiopulmonary resuscitation",
+  "segment_start": "00:36",
+  "segment_end": "04:11",
+  "steps_list": [
+    {
+      "step_caption": "Press down firmly on the patient's chest to compress the heart and force blood out to the body",
+      "step_caption_start": "00:36",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Release the pressure to let the chest wall fully recoil, which creates a vacuum to draw blood back into the heart",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Alternate compressions and decompressions steadily to continuously circulate blood and refill the heart",
+      "step_caption_start": "01:33",
+      "step_caption_end": "02:04"
+    },
+    {
+      "step_caption": "Recognize that during standard CPR, air drawn into the lungs can reduce the vacuum needed to optimally refill the heart",
+      "step_caption_start": "02:04",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Avoid common CPR mistakes like giving too many breaths, compressing at the wrong speed, and failing to let the chest recoil fully",
+      "step_caption_start": "02:39",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Provide high-quality CPR by minimizing interruptions, compressing 100 to 120 times per minute at a depth of at least 2 inches, and giving correct rescue breaths",
+      "step_caption_start": "03:23",
+      "step_caption_end": "04:11"
+    }
+  ],
+  "video_length": 257
+}

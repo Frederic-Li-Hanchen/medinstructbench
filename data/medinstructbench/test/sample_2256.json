@@ -1,0 +1,27 @@
+{
+  "sample_id": 2256,
+  "question": "How to wrap the wet with a clean roll?",
+  "video_id": "TlXRi331uQI",
+  "segment_start": "03:17",
+  "segment_end": "04:08",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the wet burn dressing over the burn on the palm.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:40"
+    },
+    {
+      "step_caption": "Take the rolled gauze and unwrap it from its packaging.",
+      "step_caption_start": "03:40",
+      "step_caption_end": "03:47"
+    },
+    {
+      "step_caption": "Wrap the gauze loosely around the hand to hold the dressing in place.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "04:08"
+    }
+  ],
+  "video_length": 270
+}

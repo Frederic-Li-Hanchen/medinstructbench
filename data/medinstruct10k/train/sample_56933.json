@@ -1,0 +1,20 @@
+{
+  "sample_id": 56933,
+  "video_id": "Q82jw5VYezo",
+  "question": "how to treat a sprain wrist?",
+  "segment_start": "00:16",
+  "segment_end": "00:45",
+  "steps_list": [
+    {
+      "step_caption": "Raise the sprained wrist above the patient's heart.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:29"
+    },
+    {
+      "step_caption": "Apply a cold pack or ice wrapped in a towel to the sprained wrist.",
+      "step_caption_start": "00:29",
+      "step_caption_end": "00:45"
+    }
+  ],
+  "video_length": 127
+}

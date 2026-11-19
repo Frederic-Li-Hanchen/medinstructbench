@@ -1,0 +1,20 @@
+{
+  "sample_id": 27773,
+  "video_id": "MWOGI2mXuG4",
+  "question": "how to perform chest compressions?",
+  "segment_start": "01:53",
+  "segment_end": "02:18",
+  "steps_list": [
+    {
+      "step_caption": "Place hands on the lower third of the sternum, between the breasts.",
+      "step_caption_start": "01:53",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Compress the chest 2 to 2.4 inches deep at a rate of 100 to 120 compressions per minute.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:18"
+    }
+  ],
+  "video_length": 246
+}

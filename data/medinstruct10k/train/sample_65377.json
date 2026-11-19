@@ -1,0 +1,25 @@
+{
+  "sample_id": 65377,
+  "video_id": "wZyuCRQ-OxU",
+  "question": "how to perform post-nasal irrigation care",
+  "segment_start": "01:48",
+  "segment_end": "02:21",
+  "steps_list": [
+    {
+      "step_caption": "Blow your nose gently over the sink.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Do not pinch your nose while blowing.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Use a tissue to remove excess water.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:21"
+    }
+  ],
+  "video_length": 145
+}

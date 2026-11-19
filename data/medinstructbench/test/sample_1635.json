@@ -1,0 +1,37 @@
+{
+  "sample_id": 1635,
+  "question": "How to clean up after a blood draw?",
+  "video_id": "RKuUPO6NNcU",
+  "segment_start": "05:48",
+  "segment_end": "06:17",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Apply the patient ID label to the filled evacuated tube.",
+      "step_caption_start": "05:48",
+      "step_caption_end": "05:52"
+    },
+    {
+      "step_caption": "Store the labeled tube for transport to the lab.",
+      "step_caption_start": "05:52",
+      "step_caption_end": "06:02"
+    },
+    {
+      "step_caption": "Dispose of needles in a sharps container using standard precautions.",
+      "step_caption_start": "06:02",
+      "step_caption_end": "06:06"
+    },
+    {
+      "step_caption": "Discard used gloves, gauze pads and other non-sharp materials in an approved trash receptacle.",
+      "step_caption_start": "06:06",
+      "step_caption_end": "06:15"
+    },
+    {
+      "step_caption": "Disinfect all contaminated surfaces.",
+      "step_caption_start": "06:15",
+      "step_caption_end": "06:17"
+    }
+  ],
+  "video_length": 786
+}

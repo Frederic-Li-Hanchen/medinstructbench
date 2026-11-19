@@ -1,0 +1,40 @@
+{
+  "sample_id": 68369,
+  "video_id": "5KlQN_p3upM",
+  "question": "how to bandage an injured arm?",
+  "segment_start": "00:14",
+  "segment_end": "01:55",
+  "steps_list": [
+    {
+      "step_caption": "Place the tail end of the bandage on the inside of the arm just below the elbow and wrap it around the arm twice to secure the bandage.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Wrap upward, winding the bandage diagonally from the elbow toward the bicep.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Wrap a figure-eight pattern around the elbow.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Finish the bandage by completing two turns directly over one another.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Use the binding clips or adhesive tape to keep the bandage in place.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Check for circulation by squeezing the tip of one of the fingers on the injured arm.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:55"
+    }
+  ],
+  "video_length": 125
+}

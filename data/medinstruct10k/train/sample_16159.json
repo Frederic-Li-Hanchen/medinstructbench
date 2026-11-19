@@ -1,0 +1,35 @@
+{
+  "sample_id": 16159,
+  "video_id": "CjotehYttpE",
+  "question": "how to measure hip abduction and adduction range of motion with a goniometer?",
+  "segment_start": "00:15",
+  "segment_end": "03:18",
+  "steps_list": [
+    {
+      "step_caption": "Locate the patient's anterior superior iliac spine (ASIS).",
+      "step_caption_start": "00:15",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Align the goniometer.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Measure hip abduction.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Position the patient for hip adduction.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Measure hip adduction.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "03:18"
+    }
+  ],
+  "video_length": 197
+}

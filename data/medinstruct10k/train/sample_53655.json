@@ -1,0 +1,25 @@
+{
+  "sample_id": 53655,
+  "video_id": "wGoHiesVm5o",
+  "question": "how to prepare for the removal of a foley catheter?",
+  "segment_start": "12:44",
+  "segment_end": "13:29",
+  "steps_list": [
+    {
+      "step_caption": "Perform hand hygiene.",
+      "step_caption_start": "12:44",
+      "step_caption_end": "13:07"
+    },
+    {
+      "step_caption": "Gather equipment.",
+      "step_caption_start": "13:07",
+      "step_caption_end": "13:16"
+    },
+    {
+      "step_caption": "Put on a pair of clean gloves.",
+      "step_caption_start": "13:16",
+      "step_caption_end": "13:29"
+    }
+  ],
+  "video_length": 905
+}

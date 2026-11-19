@@ -1,0 +1,25 @@
+{
+  "sample_id": 14544,
+  "video_id": "YSmr8KRNyUU",
+  "question": "how to perform cpr",
+  "segment_start": "01:09",
+  "segment_end": "01:55",
+  "steps_list": [
+    {
+      "step_caption": "Check for breathing",
+      "step_caption_start": "01:09",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Put on a CPR mask",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:39"
+    },
+    {
+      "step_caption": "Perform chest compressions",
+      "step_caption_start": "01:39",
+      "step_caption_end": "01:55"
+    }
+  ],
+  "video_length": 154
+}

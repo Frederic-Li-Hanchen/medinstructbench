@@ -1,0 +1,25 @@
+{
+  "sample_id": 56369,
+  "video_id": "3U79yRLzJwQ",
+  "question": "how to perform chest compressions?",
+  "segment_start": "00:59",
+  "segment_end": "01:10",
+  "steps_list": [
+    {
+      "step_caption": "Place the palm of your hand on the center of the chest.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Place your other hand on top and interlock your fingers.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Push down on the chest to perform compressions.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:10"
+    }
+  ],
+  "video_length": 323
+}

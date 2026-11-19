@@ -1,0 +1,25 @@
+{
+  "sample_id": 24377,
+  "video_id": "dcTvagIYcuA",
+  "question": "how to position the patient for pleural effusion removal?",
+  "segment_start": "00:49",
+  "segment_end": "01:33",
+  "steps_list": [
+    {
+      "step_caption": "Place the patient supine at a 45-degree incline and locate the mid-axillary line.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Position the patient in the lateral decubitus position to mark the insertion site.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Determine the tunneling path towards the umbilicus or five centimeters down.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:33"
+    }
+  ],
+  "video_length": 889
+}

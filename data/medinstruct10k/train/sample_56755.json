@@ -1,0 +1,30 @@
+{
+  "sample_id": 56755,
+  "video_id": "nqJ3ZM_EbyU",
+  "question": "how to identify if a child is ill?",
+  "segment_start": "00:35",
+  "segment_end": "01:40",
+  "steps_list": [
+    {
+      "step_caption": "Observe if the child acts unusually or refuses to be put down.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Test the child's responsiveness to their environment by offering a favorite toy.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Administer medication and observe if the child's mood improves.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Monitor the child's activity levels and happiness the next day.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:40"
+    }
+  ],
+  "video_length": 102
+}

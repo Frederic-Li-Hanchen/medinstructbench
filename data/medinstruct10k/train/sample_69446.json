@@ -1,0 +1,40 @@
+{
+  "sample_id": 69446,
+  "video_id": "J-vut8Wwx1c",
+  "question": "how to prepare a mold for a retainer?",
+  "segment_start": "20:22",
+  "segment_end": "24:40",
+  "steps_list": [
+    {
+      "step_caption": "Sand the base of the dental cast flat against a hard surface to prevent rocking.",
+      "step_caption_start": "20:22",
+      "step_caption_end": "21:24"
+    },
+    {
+      "step_caption": "Position the dental cast centrally in the vacuum former and review the splint material setup.",
+      "step_caption_start": "21:24",
+      "step_caption_end": "22:22"
+    },
+    {
+      "step_caption": "Apply heat evenly to the thermoplastic splint material with a heat gun until it becomes highly pliable.",
+      "step_caption_start": "22:22",
+      "step_caption_end": "23:07"
+    },
+    {
+      "step_caption": "Activate the vacuum pump to draw down the material and apply targeted heat to the edges using a heat shield.",
+      "step_caption_start": "23:07",
+      "step_caption_end": "23:38"
+    },
+    {
+      "step_caption": "Remove the heat source and allow the vacuum-formed material to cool while the pump continues running.",
+      "step_caption_start": "23:38",
+      "step_caption_end": "23:54"
+    },
+    {
+      "step_caption": "Turn off the vacuum pump, unclamp the frame, and retrieve the completed vacuum-formed retainer.",
+      "step_caption_start": "23:54",
+      "step_caption_end": "24:40"
+    }
+  ],
+  "video_length": 1800
+}

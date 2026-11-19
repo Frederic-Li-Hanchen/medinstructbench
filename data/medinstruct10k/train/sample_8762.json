@@ -1,0 +1,20 @@
+{
+  "sample_id": 8762,
+  "video_id": "PuXn02aIPcQ",
+  "question": "how to wash and dry your hands before handling contact lenses?",
+  "segment_start": "00:42",
+  "segment_end": "01:01",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands thoroughly with a mild soap that doesn't contain moisturizers.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Dry your hands completely with a clean, lint-free towel.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:01"
+    }
+  ],
+  "video_length": 504
+}

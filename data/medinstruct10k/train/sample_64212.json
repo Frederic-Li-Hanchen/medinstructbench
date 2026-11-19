@@ -1,0 +1,25 @@
+{
+  "sample_id": 64212,
+  "video_id": "DLglcYzn_DI",
+  "question": "how to walk with crutches?",
+  "segment_start": "00:52",
+  "segment_end": "01:28",
+  "steps_list": [
+    {
+      "step_caption": "Familiarize yourself with the different parts of the crutches.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Adjust the height of the crutches to fit your body.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Ensure you are wearing appropriate footwear with a rubber sole.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:28"
+    }
+  ],
+  "video_length": 356
+}

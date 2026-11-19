@@ -1,0 +1,30 @@
+{
+  "sample_id": 6430,
+  "video_id": "zm87KKcZ_4Q",
+  "question": "how to make a herbal tea for a cough",
+  "segment_start": "00:16",
+  "segment_end": "01:18",
+  "steps_list": [
+    {
+      "step_caption": "Chop the ginger into small pieces",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Add peppermint and wild catmint leaves to a glass jar",
+      "step_caption_start": "00:35",
+      "step_caption_end": "01:02"
+    },
+    {
+      "step_caption": "Pour honey into the jar",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Cut a sprig of thyme",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:18"
+    }
+  ],
+  "video_length": 163
+}

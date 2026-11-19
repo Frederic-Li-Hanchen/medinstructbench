@@ -1,0 +1,30 @@
+{
+  "sample_id": 64654,
+  "video_id": "EDXAkr5haA0",
+  "question": "how to properly fit a crutch?",
+  "segment_start": "00:00",
+  "segment_end": "02:22",
+  "steps_list": [
+    {
+      "step_caption": "Adjust the length of the crutch to your height.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Check that there is a four-finger width between the crutch and your armpit.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Align the crutch handle with the ulnar styloid process on your wrist.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Adjust the handle height by moving the bolt to the appropriate notch.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "02:22"
+    }
+  ],
+  "video_length": 142
+}

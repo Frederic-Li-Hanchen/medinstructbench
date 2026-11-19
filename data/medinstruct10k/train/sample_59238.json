@@ -1,0 +1,25 @@
+{
+  "sample_id": 59238,
+  "video_id": "iddY2Ybhf5E",
+  "question": "how to remove wax from the ear?",
+  "segment_start": "01:36",
+  "segment_end": "02:27",
+  "steps_list": [
+    {
+      "step_caption": "Instill a medication into the ear to soften the wax.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Remove the wax using ear curets.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Wash out the ear with water using a syringe.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:27"
+    }
+  ],
+  "video_length": 195
+}

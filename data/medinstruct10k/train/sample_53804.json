@@ -1,0 +1,35 @@
+{
+  "sample_id": 53804,
+  "video_id": "QbgsMTUWKKs",
+  "question": "how to apply a tourniquet?",
+  "segment_start": "00:42",
+  "segment_end": "02:42",
+  "steps_list": [
+    {
+      "step_caption": "Familiarize yourself with the components of the tourniquet.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Position the tourniquet about five centimeters above the joint.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Pull the strap tight around the arm and secure the velcro.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Twist the rod to apply tension and lock it in place.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Secure the white tab over the clip and record the time of application.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:42"
+    }
+  ],
+  "video_length": 342
+}

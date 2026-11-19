@@ -1,0 +1,45 @@
+{
+  "sample_id": 55319,
+  "video_id": "ZRVFvtoLkRM",
+  "question": "how to use an automated external defibrillator?",
+  "segment_start": "01:08",
+  "segment_end": "02:24",
+  "steps_list": [
+    {
+      "step_caption": "Turn on the automated external defibrillator",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Remove clothing from the patient's chest",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Take out the AED pads",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Place the pads on the patient's chest",
+      "step_caption_start": "01:40",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Wait for the AED to analyze the patient's heart rhythm",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Press the flashing button to deliver a shock",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Resume chest compressions",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:24"
+    }
+  ],
+  "video_length": 290
+}

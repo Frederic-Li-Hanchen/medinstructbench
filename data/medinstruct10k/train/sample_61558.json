@@ -1,0 +1,30 @@
+{
+  "sample_id": 61558,
+  "video_id": "lHz5OaPyqS0",
+  "question": "how to insert a coudé catheter?",
+  "segment_start": "00:47",
+  "segment_end": "02:35",
+  "steps_list": [
+    {
+      "step_caption": "Apply lidocaine jelly into the meatus and wait for the anesthetic effect.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:26"
+    },
+    {
+      "step_caption": "Hold the coudé catheter with the J-point tip at 12 o'clock.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Ensure the balloon port is upright.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Insert the catheter all the way to the hub while the patient relaxes and takes deep breaths.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:35"
+    }
+  ],
+  "video_length": 259
+}

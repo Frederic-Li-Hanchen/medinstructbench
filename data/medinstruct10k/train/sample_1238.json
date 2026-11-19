@@ -1,0 +1,25 @@
+{
+  "sample_id": 1238,
+  "video_id": "OqDdLUi7kkA",
+  "question": "how to help a child who has been hit by a bar?",
+  "segment_start": "00:09",
+  "segment_end": "00:30",
+  "steps_list": [
+    {
+      "step_caption": "Observe the incident where the child is hit by a bar.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:18"
+    },
+    {
+      "step_caption": "Quickly approach the child to assess the situation.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Ask them to rest and examine the injury.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:30"
+    }
+  ],
+  "video_length": 107
+}

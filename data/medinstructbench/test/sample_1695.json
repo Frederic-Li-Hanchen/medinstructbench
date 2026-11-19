@@ -1,0 +1,67 @@
+{
+  "sample_id": 1695,
+  "question": "How do i apply a Combat Application Tourniquet using  one hand?",
+  "video_id": "PMfEls2LC8c",
+  "segment_start": "02:20",
+  "segment_end": "03:37",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Slide the injured arm through the loop in the band.",
+      "step_caption_start": "02:20",
+      "step_caption_end": "02:22"
+    },
+    {
+      "step_caption": "Position the tourniquet 2 to 3 inches above the bleeding site, directly on the skin.",
+      "step_caption_start": "02:22",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Pull the band tightly.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:30"
+    },
+    {
+      "step_caption": "Fasten the band back onto itself all the way around the limb, avoiding the rod clips.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:38"
+    },
+    {
+      "step_caption": "Check that three fingertips cannot slide between the band and the limb.",
+      "step_caption_start": "02:38",
+      "step_caption_end": "02:51"
+    },
+    {
+      "step_caption": "Twist the rod until the bleeding stops.",
+      "step_caption_start": "02:51",
+      "step_caption_end": "02:55"
+    },
+    {
+      "step_caption": "Lock the rod in place inside a clip.",
+      "step_caption_start": "02:55",
+      "step_caption_end": "03:00"
+    },
+    {
+      "step_caption": "Check for bleeding and a distal pulse, and tighten further or apply a second tourniquet if needed.",
+      "step_caption_start": "03:00",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Route the remaining band between the clips and over the rod.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Secure the rod and band with the time strap.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:30"
+    },
+    {
+      "step_caption": "Record the time of application on the time strap with the permanent marker.",
+      "step_caption_start": "03:30",
+      "step_caption_end": "03:37"
+    }
+  ],
+  "video_length": 359
+}

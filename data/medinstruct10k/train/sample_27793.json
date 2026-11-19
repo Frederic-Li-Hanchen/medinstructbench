@@ -1,0 +1,40 @@
+{
+  "sample_id": 27793,
+  "video_id": "CB86Cj3FYus",
+  "question": "how to perform chest compressions?",
+  "segment_start": "03:24",
+  "segment_end": "04:34",
+  "steps_list": [
+    {
+      "step_caption": "Identify the correct compression location at the center of the chest.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:39"
+    },
+    {
+      "step_caption": "Place the palm of one hand on the center of the chest and align your shoulders over the casualty.",
+      "step_caption_start": "03:39",
+      "step_caption_end": "03:47"
+    },
+    {
+      "step_caption": "Place your second hand on top of the first and interlock your fingers.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "03:51"
+    },
+    {
+      "step_caption": "Execute 30 chest compressions, pushing hard and fast.",
+      "step_caption_start": "03:51",
+      "step_caption_end": "04:14"
+    },
+    {
+      "step_caption": "Retrieve a barrier device to protect against fluids during ventilation.",
+      "step_caption_start": "04:14",
+      "step_caption_end": "04:25"
+    },
+    {
+      "step_caption": "Place the barrier device over the mouth, pinch the nose, and tilt the head back to open the airway.",
+      "step_caption_start": "04:25",
+      "step_caption_end": "04:34"
+    }
+  ],
+  "video_length": 401
+}

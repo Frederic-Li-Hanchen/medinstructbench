@@ -1,0 +1,25 @@
+{
+  "sample_id": 72420,
+  "video_id": "P_JqIZ-dHWw",
+  "question": "how to remove the compress after 20 minutes?",
+  "segment_start": "21:33",
+  "segment_end": "21:55",
+  "steps_list": [
+    {
+      "step_caption": "Remove the compress after 20 minutes or as directed by the nurse.",
+      "step_caption_start": "21:33",
+      "step_caption_end": "21:41"
+    },
+    {
+      "step_caption": "Pat the area dry with a towel and assist the patient to a comfortable position.",
+      "step_caption_start": "21:41",
+      "step_caption_end": "21:48"
+    },
+    {
+      "step_caption": "Return the equipment to its appropriate area and wash your hands.",
+      "step_caption_start": "21:48",
+      "step_caption_end": "21:55"
+    }
+  ],
+  "video_length": 1336
+}

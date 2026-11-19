@@ -1,0 +1,30 @@
+{
+  "sample_id": 8730,
+  "video_id": "oz8E2CK77uY",
+  "question": "how to rinse and insert contact lenses",
+  "segment_start": "02:17",
+  "segment_end": "03:53",
+  "steps_list": [
+    {
+      "step_caption": "Place the contact lens in the palm of your hand.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:32"
+    },
+    {
+      "step_caption": "Rinse the contact lens with saline solution.",
+      "step_caption_start": "02:32",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Put the contact lens on your index finger right side up.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "03:27"
+    },
+    {
+      "step_caption": "Pull down your lower eyelid and put the contact lens on your eye.",
+      "step_caption_start": "03:27",
+      "step_caption_end": "03:53"
+    }
+  ],
+  "video_length": 328
+}

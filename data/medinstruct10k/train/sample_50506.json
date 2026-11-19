@@ -1,0 +1,40 @@
+{
+  "sample_id": 50506,
+  "video_id": "evD9cklswwc",
+  "question": "how to clean a wound?",
+  "segment_start": "03:47",
+  "segment_end": "06:23",
+  "steps_list": [
+    {
+      "step_caption": "Prepare wound cleansing equipment.",
+      "step_caption_start": "03:47",
+      "step_caption_end": "04:07"
+    },
+    {
+      "step_caption": "Consider cleansing with tap water.",
+      "step_caption_start": "04:07",
+      "step_caption_end": "04:37"
+    },
+    {
+      "step_caption": "Decontaminate hands with alcohol gel.",
+      "step_caption_start": "04:37",
+      "step_caption_end": "04:52"
+    },
+    {
+      "step_caption": "Remove the old dressing.",
+      "step_caption_start": "04:52",
+      "step_caption_end": "05:37"
+    },
+    {
+      "step_caption": "Cleanse the wound.",
+      "step_caption_start": "05:37",
+      "step_caption_end": "06:17"
+    },
+    {
+      "step_caption": "Remove used gloves.",
+      "step_caption_start": "06:17",
+      "step_caption_end": "06:23"
+    }
+  ],
+  "video_length": 625
+}

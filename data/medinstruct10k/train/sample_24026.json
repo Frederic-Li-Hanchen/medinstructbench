@@ -1,0 +1,40 @@
+{
+  "sample_id": 24026,
+  "video_id": "M9F7GucIZts",
+  "question": "how to administer intranasal midazolam?",
+  "segment_start": "00:00",
+  "segment_end": "00:50",
+  "steps_list": [
+    {
+      "step_caption": "Get into a comfortable position next to the patient.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:11"
+    },
+    {
+      "step_caption": "Remove the top of the ampule by twisting it.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:16"
+    },
+    {
+      "step_caption": "Turn the ampule upside down and hold it between your thumb and forefinger.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:21"
+    },
+    {
+      "step_caption": "Tilt the person's head back slightly.",
+      "step_caption_start": "00:21",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Squeeze the ampule to administer one to three drops into each nostril until empty.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:35"
+    },
+    {
+      "step_caption": "Turn the person onto their side into the recovery position.",
+      "step_caption_start": "00:35",
+      "step_caption_end": "00:50"
+    }
+  ],
+  "video_length": 51
+}

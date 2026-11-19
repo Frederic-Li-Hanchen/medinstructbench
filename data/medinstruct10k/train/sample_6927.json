@@ -1,0 +1,25 @@
+{
+  "sample_id": 6927,
+  "video_id": "Nfuc1lPY5cA",
+  "question": "how to attach the tubing to the dosing cup?",
+  "segment_start": "15:17",
+  "segment_end": "16:04",
+  "steps_list": [
+    {
+      "step_caption": "Turn the nebulizer on to test that it is in proper working condition.",
+      "step_caption_start": "15:17",
+      "step_caption_end": "15:25"
+    },
+    {
+      "step_caption": "Attach the tubing to the nebulizer port and push in tightly.",
+      "step_caption_start": "15:25",
+      "step_caption_end": "15:46"
+    },
+    {
+      "step_caption": "Attach the other end of the tubing to the dosing cup and push until properly fit.",
+      "step_caption_start": "15:46",
+      "step_caption_end": "16:04"
+    }
+  ],
+  "video_length": 1481
+}

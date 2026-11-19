@@ -1,0 +1,30 @@
+{
+  "sample_id": 8379,
+  "video_id": "h9GqGRyJ9gA",
+  "question": "how to put on contact lenses?",
+  "segment_start": "01:25",
+  "segment_end": "02:17",
+  "steps_list": [
+    {
+      "step_caption": "Hold the contact lens between your thumb and pointer finger.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Pull down your lower eyelid.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Place the contact lens onto your eye.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:58"
+    },
+    {
+      "step_caption": "Roll your eyes to settle the lens and pat out any air bubbles.",
+      "step_caption_start": "01:58",
+      "step_caption_end": "02:17"
+    }
+  ],
+  "video_length": 279
+}

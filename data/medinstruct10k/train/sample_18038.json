@@ -1,0 +1,35 @@
+{
+  "sample_id": 18038,
+  "video_id": "pJU5IRwpMb4",
+  "question": "how to wrap medical instruments for sterilization using the envelope fold technique",
+  "segment_start": "00:00",
+  "segment_end": "01:03",
+  "steps_list": [
+    {
+      "step_caption": "Lay the sterilization wrap flat on the tray",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:09"
+    },
+    {
+      "step_caption": "Fold the bottom corner up over the center and fold the tip back down",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:26"
+    },
+    {
+      "step_caption": "Fold the left corner across the center and fold its tip back",
+      "step_caption_start": "00:26",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Fold the right corner across the center and fold its tip back",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:52"
+    },
+    {
+      "step_caption": "Fold in the excess side material and fold the top corner down to close the pack",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:03"
+    }
+  ],
+  "video_length": 213
+}

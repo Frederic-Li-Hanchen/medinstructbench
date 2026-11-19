@@ -1,0 +1,30 @@
+{
+  "sample_id": 52766,
+  "video_id": "YACtesAiLlU",
+  "question": "how to secure a foley catheter and position the drainage bag",
+  "segment_start": "06:42",
+  "segment_end": "07:47",
+  "steps_list": [
+    {
+      "step_caption": "Change gloves and cover the patient",
+      "step_caption_start": "06:42",
+      "step_caption_end": "07:08"
+    },
+    {
+      "step_caption": "Secure the Foley catheter to the patient's leg",
+      "step_caption_start": "07:08",
+      "step_caption_end": "07:23"
+    },
+    {
+      "step_caption": "Hang the drainage bag on a non-movable portion of the bed",
+      "step_caption_start": "07:23",
+      "step_caption_end": "07:32"
+    },
+    {
+      "step_caption": "Loop the excess Foley catheter tubing on the bed",
+      "step_caption_start": "07:32",
+      "step_caption_end": "07:47"
+    }
+  ],
+  "video_length": 533
+}

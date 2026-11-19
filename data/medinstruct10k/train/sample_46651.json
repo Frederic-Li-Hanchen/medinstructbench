@@ -1,0 +1,45 @@
+{
+  "sample_id": 46651,
+  "video_id": "4NLOEK1_Bbs",
+  "question": "how to prepare a Foley catheter kit for insertion",
+  "segment_start": "06:00",
+  "segment_end": "08:24",
+  "steps_list": [
+    {
+      "step_caption": "Place drape over patient's genital area",
+      "step_caption_start": "06:00",
+      "step_caption_end": "06:15"
+    },
+    {
+      "step_caption": "Position the Foley catheter kit between the patient's legs",
+      "step_caption_start": "06:15",
+      "step_caption_end": "06:25"
+    },
+    {
+      "step_caption": "Pour iodine onto the cotton balls",
+      "step_caption_start": "06:25",
+      "step_caption_end": "06:43"
+    },
+    {
+      "step_caption": "Dispense the lubrication jelly into the tray",
+      "step_caption_start": "06:43",
+      "step_caption_end": "06:54"
+    },
+    {
+      "step_caption": "Take the Foley catheter out of its plastic sleeve",
+      "step_caption_start": "06:54",
+      "step_caption_end": "07:37"
+    },
+    {
+      "step_caption": "Connect the water syringe to the catheter port",
+      "step_caption_start": "07:37",
+      "step_caption_end": "07:58"
+    },
+    {
+      "step_caption": "Dip the tip of the catheter into the lubrication jelly",
+      "step_caption_start": "07:58",
+      "step_caption_end": "08:24"
+    }
+  ],
+  "video_length": 1259
+}

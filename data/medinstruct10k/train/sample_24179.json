@@ -1,0 +1,25 @@
+{
+  "sample_id": 24179,
+  "video_id": "RDtgzNWmYBw",
+  "question": "how to perform skin preparation and sterile draping for a medical procedure",
+  "segment_start": "08:41",
+  "segment_end": "09:05",
+  "steps_list": [
+    {
+      "step_caption": "Cleanse the skin with a chlorhexidine applicator.",
+      "step_caption_start": "08:41",
+      "step_caption_end": "08:51"
+    },
+    {
+      "step_caption": "Place the sterile fenestrated drape over the procedure area.",
+      "step_caption_start": "08:51",
+      "step_caption_end": "08:56"
+    },
+    {
+      "step_caption": "Place a full-body drape over the patient.",
+      "step_caption_start": "08:56",
+      "step_caption_end": "09:05"
+    }
+  ],
+  "video_length": 862
+}

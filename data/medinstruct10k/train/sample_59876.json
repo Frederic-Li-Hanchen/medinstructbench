@@ -1,0 +1,40 @@
+{
+  "sample_id": 59876,
+  "video_id": "f0FsjQElvvM",
+  "question": "how to vent a child's stomach using a syringe",
+  "segment_start": "00:06",
+  "segment_end": "02:16",
+  "steps_list": [
+    {
+      "step_caption": "Pull the plunger of an empty 60ml syringe back to the 10ml mark.",
+      "step_caption_start": "00:06",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Insert the tip of the syringe into the Mickey button on the child's stomach.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Pull the plunger back to the 30ml mark to check for air in the stomach, stopping if there is resistance.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Gently push any drawn stomach fluid back into the stomach.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "If air is drawn out, continue pulling up, then close off the line and push the plunger down to expel the air, repeating as needed.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:08"
+    },
+    {
+      "step_caption": "Remove the venting syringe and prepare a water-filled syringe to flush the line.",
+      "step_caption_start": "02:08",
+      "step_caption_end": "02:16"
+    }
+  ],
+  "video_length": 158
+}

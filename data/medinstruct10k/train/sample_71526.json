@@ -1,0 +1,45 @@
+{
+  "sample_id": 71526,
+  "video_id": "4yw3BX_Pg6s",
+  "question": "how to disconnect the ozone generator from the nasal cannula?",
+  "segment_start": "09:35",
+  "segment_end": "10:34",
+  "steps_list": [
+    {
+      "step_caption": "Turn the oxygen regulator to zero.",
+      "step_caption_start": "09:35",
+      "step_caption_end": "09:40"
+    },
+    {
+      "step_caption": "Close the oxygen tank valve.",
+      "step_caption_start": "09:40",
+      "step_caption_end": "09:44"
+    },
+    {
+      "step_caption": "Power off the ozone generator.",
+      "step_caption_start": "09:44",
+      "step_caption_end": "09:50"
+    },
+    {
+      "step_caption": "Disconnect the bubbler from the glass trap.",
+      "step_caption_start": "09:50",
+      "step_caption_end": "09:58"
+    },
+    {
+      "step_caption": "Disconnect the bubbler from the nasal cannula.",
+      "step_caption_start": "09:58",
+      "step_caption_end": "10:04"
+    },
+    {
+      "step_caption": "Disconnect the glass trap from the ozone generator.",
+      "step_caption_start": "10:04",
+      "step_caption_end": "10:10"
+    },
+    {
+      "step_caption": "Disconnect the clear oxygen line from the oxygen regulator.",
+      "step_caption_start": "10:10",
+      "step_caption_end": "10:34"
+    }
+  ],
+  "video_length": 657
+}

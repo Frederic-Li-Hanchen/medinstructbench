@@ -1,0 +1,35 @@
+{
+  "sample_id": 67314,
+  "video_id": "mCvD6Bw3yG4",
+  "question": "how to check for signs of life in an unconscious person?",
+  "segment_start": "00:08",
+  "segment_end": "02:05",
+  "steps_list": [
+    {
+      "step_caption": "Check for a response from the person to determine if they need help.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Tell someone nearby to call 911.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Open the person's airway using the head tilt and chin lift method.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Check if the person is breathing and give two rescue breaths if they are not.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Look for signs of life such as movement, coughing, or breathing.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:05"
+    }
+  ],
+  "video_length": 222
+}

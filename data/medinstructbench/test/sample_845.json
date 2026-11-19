@@ -1,0 +1,32 @@
+{
+  "sample_id": 845,
+  "question": "How to push the finger bones to aid jammed fingers?",
+  "video_id": "-UtPZqNQuHU",
+  "segment_start": "03:53",
+  "segment_end": "06:05",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Identify the painful finger joint and the bones above and below it.",
+      "step_caption_start": "03:53",
+      "step_caption_end": "04:17"
+    },
+    {
+      "step_caption": "Push the bone above the joint in one direction and the bone below it in the opposite direction with your thumb and finger.",
+      "step_caption_start": "04:17",
+      "step_caption_end": "04:49"
+    },
+    {
+      "step_caption": "Bend the finger while holding the opposing pressure on the bones.",
+      "step_caption_start": "04:49",
+      "step_caption_end": "04:53"
+    },
+    {
+      "step_caption": "If it hurts, reverse the push directions on the two bones and bend the finger again.",
+      "step_caption_start": "04:53",
+      "step_caption_end": "06:05"
+    }
+  ],
+  "video_length": 690
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 7607,
+  "video_id": "WNcUczo91Eo",
+  "question": "how to remove a fishing hook from the body?",
+  "segment_start": "01:51",
+  "segment_end": "02:50",
+  "steps_list": [
+    {
+      "step_caption": "Cut the fishing line.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Push the hook farther through so the barb pokes out of the skin.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Clip the end of the barb off using pliers or wire snippers.",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Pull the barbless shank of the hook out through the entry hole and treat the wound.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:25"
+    },
+    {
+      "step_caption": "Identify and treat other injuries such as burns and heat exhaustion.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:50"
+    }
+  ],
+  "video_length": 343
+}

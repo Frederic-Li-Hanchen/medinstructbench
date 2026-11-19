@@ -1,0 +1,25 @@
+{
+  "sample_id": 28065,
+  "video_id": "HE4m2gzH8J8",
+  "question": "how to clean the hearing aid?",
+  "segment_start": "01:20",
+  "segment_end": "02:11",
+  "steps_list": [
+    {
+      "step_caption": "Insert the vent cleaning tool through the vent hole of the hearing aid to remove wax.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:42"
+    },
+    {
+      "step_caption": "Clean the receiver tubing by inserting and rotating the wire loop tool to extract wax.",
+      "step_caption_start": "01:42",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Inspect the hearing aid to check for an extended receiver tubing or a wax guard.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:11"
+    }
+  ],
+  "video_length": 206
+}

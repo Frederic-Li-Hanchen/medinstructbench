@@ -1,0 +1,25 @@
+{
+  "sample_id": 11174,
+  "video_id": "pjd-1PHcYLo",
+  "question": "how to apply heel lock tape to treat heel pain?",
+  "segment_start": "00:00",
+  "segment_end": "01:19",
+  "steps_list": [
+    {
+      "step_caption": "Identify the starting position between the lateral malleolus and styloid process.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Angle the tape back towards the heel at 45 degrees keeping constant tension.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Wrap the tape under the heel and bring it back to the starting position.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:19"
+    }
+  ],
+  "video_length": 79
+}

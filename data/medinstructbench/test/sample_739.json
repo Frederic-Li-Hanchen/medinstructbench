@@ -1,0 +1,52 @@
+{
+  "sample_id": 739,
+  "question": "How should you properly use nebulizer?",
+  "video_id": "pEKFKZiLNaA",
+  "segment_start": "01:08",
+  "segment_end": "01:59",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Pour the prescribed medicine into the nebulizer medicine cup.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Attach the top piece to the medicine cup.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Attach the mouthpiece or mask to the top piece.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Connect the tubing from the compressor to the medicine cup.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:28"
+    },
+    {
+      "step_caption": "Put the mask over your face, or place the mouthpiece between your teeth and seal your lips around it.",
+      "step_caption_start": "01:28",
+      "step_caption_end": "01:37"
+    },
+    {
+      "step_caption": "Turn on the compressor.",
+      "step_caption_start": "01:37",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Hold the nebulizer upright.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Breathe normally through your mouth until all the medicine is gone from the cup.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "01:59"
+    }
+  ],
+  "video_length": 136
+}

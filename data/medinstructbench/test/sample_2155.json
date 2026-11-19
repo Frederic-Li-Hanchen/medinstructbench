@@ -1,0 +1,42 @@
+{
+  "sample_id": 2155,
+  "question": "How to use a nasal spray to treat sinus infections?",
+  "video_id": "FpYxC-uouQM",
+  "segment_start": "07:43",
+  "segment_end": "08:13",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Take the nasal spray medication bottle in your hand.",
+      "step_caption_start": "07:43",
+      "step_caption_end": "07:44"
+    },
+    {
+      "step_caption": "Tuck your chin down toward your chest.",
+      "step_caption_start": "07:44",
+      "step_caption_end": "07:46"
+    },
+    {
+      "step_caption": "Insert the nasal spray nozzle into the nostril, pointing it toward the back of the head.",
+      "step_caption_start": "07:46",
+      "step_caption_end": "07:53"
+    },
+    {
+      "step_caption": "Angle the nozzle slightly outward toward the ear on the side being sprayed.",
+      "step_caption_start": "07:53",
+      "step_caption_end": "08:08"
+    },
+    {
+      "step_caption": "Plug the opposite nostril with a finger.",
+      "step_caption_start": "08:08",
+      "step_caption_end": "08:09"
+    },
+    {
+      "step_caption": "Sniff gently while pressing the pump to spray the medication.",
+      "step_caption_start": "08:09",
+      "step_caption_end": "08:13"
+    }
+  ],
+  "video_length": 663
+}

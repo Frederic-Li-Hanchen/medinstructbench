@@ -1,0 +1,27 @@
+{
+  "sample_id": 3150,
+  "question": "How to do simple posterior pelvic tilt to treat sciatic nerve pain?",
+  "video_id": "bgY7uWPOlRA",
+  "segment_start": "09:47",
+  "segment_end": "10:47",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Rock the hips backward into a posterior pelvic tilt to flatten the lower back against the table.",
+      "step_caption_start": "09:47",
+      "step_caption_end": "10:18"
+    },
+    {
+      "step_caption": "Contract the abdominal muscles, hold for a five-second count, then relax.",
+      "step_caption_start": "10:18",
+      "step_caption_end": "10:32"
+    },
+    {
+      "step_caption": "Repeat the posterior pelvic tilt with abdominal contraction and hold for five seconds.",
+      "step_caption_start": "10:32",
+      "step_caption_end": "10:47"
+    }
+  ],
+  "video_length": 841
+}

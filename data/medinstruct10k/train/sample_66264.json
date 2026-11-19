@@ -1,0 +1,30 @@
+{
+  "sample_id": 66264,
+  "video_id": "0eWUi8sWjvY",
+  "question": "how to measure shoulder internal and external rotation range of motion using a goniometer?",
+  "segment_start": "00:27",
+  "segment_end": "01:49",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient supine and place a towel roll under the distal humerus to keep it parallel with the ground.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Instruct the patient to perform active external rotation by bringing their hand back toward the floor.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "01:13"
+    },
+    {
+      "step_caption": "Place the goniometer's fulcrum over the olecranon, the stationary arm perpendicular to the floor, and the moving arm aligned with the ulnar styloid process.",
+      "step_caption_start": "01:13",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Instruct the patient to perform active internal rotation by bringing their hand forward toward the floor.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:49"
+    }
+  ],
+  "video_length": 157
+}

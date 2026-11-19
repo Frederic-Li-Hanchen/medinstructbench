@@ -1,0 +1,40 @@
+{
+  "sample_id": 15777,
+  "video_id": "XfWBKEETjdo",
+  "question": "how to measure an angle using a goniometer?",
+  "segment_start": "04:01",
+  "segment_end": "04:21",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient's arm into elbow flexion to set the angle.",
+      "step_caption_start": "04:01",
+      "step_caption_end": "04:05"
+    },
+    {
+      "step_caption": "Align the goniometer's fulcrum and arms with the elbow joint to capture the measurement.",
+      "step_caption_start": "04:05",
+      "step_caption_end": "04:08"
+    },
+    {
+      "step_caption": "Remove the goniometer and read the recorded angle.",
+      "step_caption_start": "04:08",
+      "step_caption_end": "04:11"
+    },
+    {
+      "step_caption": "Select a worn-out goniometer to demonstrate the importance of instrument tension.",
+      "step_caption_start": "04:11",
+      "step_caption_end": "04:15"
+    },
+    {
+      "step_caption": "Align the worn-out goniometer with the patient's elbow joint.",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:19"
+    },
+    {
+      "step_caption": "Release the worn-out goniometer to demonstrate its failure to maintain the measured angle.",
+      "step_caption_start": "04:19",
+      "step_caption_end": "04:21"
+    }
+  ],
+  "video_length": 325
+}

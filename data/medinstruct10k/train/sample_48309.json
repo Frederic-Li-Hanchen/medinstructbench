@@ -1,0 +1,25 @@
+{
+  "sample_id": 48309,
+  "video_id": "T17Q6qCt00Q",
+  "question": "how to select the feeding mode on the Kangaroo Joey enteral feeding pump",
+  "segment_start": "05:16",
+  "segment_end": "05:47",
+  "steps_list": [
+    {
+      "step_caption": "Select the desired continuous or intermittent enteral feeding mode by pressing the corresponding arrow button.",
+      "step_caption_start": "05:16",
+      "step_caption_end": "05:42"
+    },
+    {
+      "step_caption": "Press the \"Done\" button to confirm the enteral feeding mode selection.",
+      "step_caption_start": "05:42",
+      "step_caption_end": "05:44"
+    },
+    {
+      "step_caption": "Press the \"Done\" button a second time to exit the options menu and return to the prior screen.",
+      "step_caption_start": "05:44",
+      "step_caption_end": "05:47"
+    }
+  ],
+  "video_length": 835
+}

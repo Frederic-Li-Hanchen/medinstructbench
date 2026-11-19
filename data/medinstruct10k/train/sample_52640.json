@@ -1,0 +1,30 @@
+{
+  "sample_id": 52640,
+  "video_id": "P_JqIZ-dHWw",
+  "question": "how to follow safety precautions when applying heat or warmth treatments?",
+  "segment_start": "14:50",
+  "segment_end": "16:17",
+  "steps_list": [
+    {
+      "step_caption": "Check the water temperature with a bath thermometer",
+      "step_caption_start": "14:50",
+      "step_caption_end": "15:28"
+    },
+    {
+      "step_caption": "Remove the body part before adding fresh warm water",
+      "step_caption_start": "15:28",
+      "step_caption_end": "15:42"
+    },
+    {
+      "step_caption": "Do not apply heat to the head",
+      "step_caption_start": "15:42",
+      "step_caption_end": "15:53"
+    },
+    {
+      "step_caption": "Cover rubber or plastic applications with cloth and observe the skin for any complications",
+      "step_caption_start": "15:53",
+      "step_caption_end": "16:17"
+    }
+  ],
+  "video_length": 1336
+}

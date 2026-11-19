@@ -1,0 +1,25 @@
+{
+  "sample_id": 11867,
+  "video_id": "PHcTvfYu5pg",
+  "question": "how to set up a defibrillator?",
+  "segment_start": "01:02",
+  "segment_end": "01:16",
+  "steps_list": [
+    {
+      "step_caption": "Connect the adult defibrillation pads to the automated external defibrillator (AED).",
+      "step_caption_start": "01:02",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Store the connected defibrillation pads package inside the accessory pouch and secure the flap.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Mount the ready-to-use AED on the wall for easy access.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:16"
+    }
+  ],
+  "video_length": 175
+}

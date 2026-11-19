@@ -1,0 +1,20 @@
+{
+  "sample_id": 4887,
+  "video_id": "e22Ta7iRgks",
+  "question": "how to do a nose bidet?",
+  "segment_start": "00:14",
+  "segment_end": "00:57",
+  "steps_list": [
+    {
+      "step_caption": "Lean forward, tilt your head to one side, and pour the liquid into your nostril.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Switch sides, tilt your head the other way, and repeat the pouring process for your other nostril.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:57"
+    }
+  ],
+  "video_length": 229
+}

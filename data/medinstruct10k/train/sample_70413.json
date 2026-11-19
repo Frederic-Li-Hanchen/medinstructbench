@@ -1,0 +1,35 @@
+{
+  "sample_id": 70413,
+  "video_id": "m_QVCsIvgSM",
+  "question": "how to properly store and use contact lens solution?",
+  "segment_start": "02:12",
+  "segment_end": "03:17",
+  "steps_list": [
+    {
+      "step_caption": "Wash and dry your hands thoroughly before handling your lenses.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Remove each lens in turn, starting with the same lens each time.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Rinse the lens with fresh solution prior to application.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Empty the used solution from the case and clean and rinse the case and caps with fresh solution.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:11"
+    },
+    {
+      "step_caption": "Allow the lens case and caps to air dry.",
+      "step_caption_start": "03:11",
+      "step_caption_end": "03:17"
+    }
+  ],
+  "video_length": 217
+}

@@ -1,0 +1,45 @@
+{
+  "sample_id": 12716,
+  "video_id": "01zs8673HyY",
+  "question": "how to treat a fever?",
+  "segment_start": "00:27",
+  "segment_end": "01:42",
+  "steps_list": [
+    {
+      "step_caption": "Get plenty of rest.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Drink a lot of water.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Take a lukewarm bath.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Place cool washcloths on the wrists, under the arms, on the forehead, and over the groin.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Put on cool damp socks with a dry pair over the top.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Set thermostat to moderate temperature.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Wear light clothing.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:42"
+    }
+  ],
+  "video_length": 122
+}

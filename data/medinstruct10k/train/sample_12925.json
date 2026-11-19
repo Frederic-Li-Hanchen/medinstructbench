@@ -1,0 +1,25 @@
+{
+  "sample_id": 12925,
+  "video_id": "QXivmf7Evgw",
+  "question": "how to clean a feeding tube insertion site with a washcloth and bacitracin?",
+  "segment_start": "06:02",
+  "segment_end": "07:24",
+  "steps_list": [
+    {
+      "step_caption": "Apply a cleaning solution to the insertion site.",
+      "step_caption_start": "06:02",
+      "step_caption_end": "06:15"
+    },
+    {
+      "step_caption": "Wipe the insertion site clean with a washcloth.",
+      "step_caption_start": "06:15",
+      "step_caption_end": "06:53"
+    },
+    {
+      "step_caption": "Apply bacitracin ointment to a q-tip and scrub around the site.",
+      "step_caption_start": "06:53",
+      "step_caption_end": "07:24"
+    }
+  ],
+  "video_length": 601
+}

@@ -1,0 +1,37 @@
+{
+  "sample_id": 2555,
+  "question": "How to perform a pendulum exercise to treat shoulder pain?",
+  "video_id": "24fh6lUG0yg",
+  "segment_start": "02:30",
+  "segment_end": "04:39",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Bend forward and lean on a table or chair with one hand, letting the affected arm hang down.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:57"
+    },
+    {
+      "step_caption": "Swing the hanging arm forward and back by rocking the body, keeping the arm relaxed.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:10"
+    },
+    {
+      "step_caption": "Swing the arm side to side using body motion.",
+      "step_caption_start": "03:10",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Circle the relaxed arm in one direction and then the other by moving your body, for up to one to two minutes.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "04:00"
+    },
+    {
+      "step_caption": "Begin with a slight forward bend and work your way down to a deeper angle.",
+      "step_caption_start": "04:00",
+      "step_caption_end": "04:39"
+    }
+  ],
+  "video_length": 683
+}

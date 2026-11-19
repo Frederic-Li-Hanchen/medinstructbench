@@ -1,0 +1,42 @@
+{
+  "sample_id": 2704,
+  "question": "How do treat a choking adult?",
+  "video_id": "-9lL22o4DZg",
+  "segment_start": "01:27",
+  "segment_end": "02:07",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Get the choking victim out of the booth.",
+      "step_caption_start": "01:27",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Tell the victim you know the Heimlich maneuver and are going to help them.",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:45"
+    },
+    {
+      "step_caption": "Position yourself behind the patient.",
+      "step_caption_start": "01:45",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Locate the hand position at the navel or about three fingers below the xiphoid process.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Make a fist and place its thumb side against the abdomen.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:00"
+    },
+    {
+      "step_caption": "Thrust inward and upward beneath the diaphragm toward the back of the neck.",
+      "step_caption_start": "02:00",
+      "step_caption_end": "02:07"
+    }
+  ],
+  "video_length": 266
+}

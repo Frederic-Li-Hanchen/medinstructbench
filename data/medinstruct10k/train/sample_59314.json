@@ -1,0 +1,25 @@
+{
+  "sample_id": 59314,
+  "video_id": "IVBZVQGD9GE",
+  "question": "how to disinfect medical devices?",
+  "segment_start": "03:52",
+  "segment_end": "04:15",
+  "steps_list": [
+    {
+      "step_caption": "Rinse the articles in hot running tap water and do not submerge them in boiling water.",
+      "step_caption_start": "03:52",
+      "step_caption_end": "04:01"
+    },
+    {
+      "step_caption": "Submerge the articles in a solution containing one part of white distilled vinegar and three parts of water.",
+      "step_caption_start": "04:01",
+      "step_caption_end": "04:11"
+    },
+    {
+      "step_caption": "Rinse the articles in hot tap water.",
+      "step_caption_start": "04:11",
+      "step_caption_end": "04:15"
+    }
+  ],
+  "video_length": 400
+}

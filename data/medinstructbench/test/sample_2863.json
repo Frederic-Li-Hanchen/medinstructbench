@@ -1,0 +1,57 @@
+{
+  "sample_id": 2863,
+  "question": "How one can stretch the arms and breathe to relax the body?",
+  "video_id": "M6UBlnV1Cyk",
+  "segment_start": "03:36",
+  "segment_end": "04:45",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Cross your arms and give yourself a tight hug.",
+      "step_caption_start": "03:36",
+      "step_caption_end": "03:40"
+    },
+    {
+      "step_caption": "While hugging, lean to the right and breathe deeply into the side of your body.",
+      "step_caption_start": "03:40",
+      "step_caption_end": "03:59"
+    },
+    {
+      "step_caption": "Lean to the left side and take big breaths into the ribs.",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:15"
+    },
+    {
+      "step_caption": "Come back to center to begin a rhythmic side-to-side movement.",
+      "step_caption_start": "04:15",
+      "step_caption_end": "04:18"
+    },
+    {
+      "step_caption": "Lean to the right while breathing in, then breathe out and come back up.",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:24"
+    },
+    {
+      "step_caption": "Lean to the left while breathing into that side.",
+      "step_caption_start": "04:24",
+      "step_caption_end": "04:30"
+    },
+    {
+      "step_caption": "Lean to the right again with a big breath.",
+      "step_caption_start": "04:30",
+      "step_caption_end": "04:35"
+    },
+    {
+      "step_caption": "Lean to the left again with a big breath in.",
+      "step_caption_start": "04:35",
+      "step_caption_end": "04:40"
+    },
+    {
+      "step_caption": "Lean to the right once more while breathing.",
+      "step_caption_start": "04:40",
+      "step_caption_end": "04:45"
+    }
+  ],
+  "video_length": 406
+}

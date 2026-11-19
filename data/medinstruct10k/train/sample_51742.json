@@ -1,0 +1,25 @@
+{
+  "sample_id": 51742,
+  "video_id": "hLbbwq9bchw",
+  "question": "how to perform chest compressions during CPR",
+  "segment_start": "00:38",
+  "segment_end": "01:08",
+  "steps_list": [
+    {
+      "step_caption": "Place the heel of one hand on the lower half of the sternum and the other hand on top.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Interlace your fingers and keep them lifted off the chest.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "Square your shoulders perpendicularly over the victim's chest and use your body weight to compress, pivoting from your hips.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:08"
+    }
+  ],
+  "video_length": 768
+}

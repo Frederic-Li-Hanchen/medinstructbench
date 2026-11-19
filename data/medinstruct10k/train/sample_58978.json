@@ -1,0 +1,45 @@
+{
+  "sample_id": 58978,
+  "video_id": "httAKtRxGqY",
+  "question": "how to perform a sterile wound dressing change",
+  "segment_start": "05:49",
+  "segment_end": "09:36",
+  "steps_list": [
+    {
+      "step_caption": "Open the sterile dressing pack",
+      "step_caption_start": "05:49",
+      "step_caption_end": "05:58"
+    },
+    {
+      "step_caption": "Put on disposable gloves",
+      "step_caption_start": "05:58",
+      "step_caption_end": "06:21"
+    },
+    {
+      "step_caption": "Unfold and place the sterile field using forceps",
+      "step_caption_start": "06:21",
+      "step_caption_end": "06:47"
+    },
+    {
+      "step_caption": "Remove the old dressing with forceps",
+      "step_caption_start": "06:47",
+      "step_caption_end": "07:10"
+    },
+    {
+      "step_caption": "Clean the wound with saline-soaked cotton balls",
+      "step_caption_start": "07:10",
+      "step_caption_end": "08:18"
+    },
+    {
+      "step_caption": "Apply a new sterile dressing pad",
+      "step_caption_start": "08:18",
+      "step_caption_end": "08:43"
+    },
+    {
+      "step_caption": "Secure the pad with an adhesive film dressing",
+      "step_caption_start": "08:43",
+      "step_caption_end": "09:36"
+    }
+  ],
+  "video_length": 578
+}

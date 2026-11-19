@@ -1,0 +1,30 @@
+{
+  "sample_id": 62324,
+  "video_id": "OWjVdrT0qDY",
+  "question": "how to clean your teeth with salt and baking soda?",
+  "segment_start": "06:45",
+  "segment_end": "07:59",
+  "steps_list": [
+    {
+      "step_caption": "Get your toothbrush wet.",
+      "step_caption_start": "06:45",
+      "step_caption_end": "07:00"
+    },
+    {
+      "step_caption": "Pour the mixture onto your toothbrush.",
+      "step_caption_start": "07:00",
+      "step_caption_end": "07:12"
+    },
+    {
+      "step_caption": "Brush your teeth in circles.",
+      "step_caption_start": "07:12",
+      "step_caption_end": "07:45"
+    },
+    {
+      "step_caption": "Spit out the mixture and brush your teeth with toothpaste.",
+      "step_caption_start": "07:45",
+      "step_caption_end": "07:59"
+    }
+  ],
+  "video_length": 765
+}

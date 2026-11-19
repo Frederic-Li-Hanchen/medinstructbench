@@ -1,0 +1,27 @@
+{
+  "sample_id": 60,
+  "question": "How to clean your ear using a magnetic cap?",
+  "video_id": "OP7qcFripvs",
+  "segment_start": "05:28",
+  "segment_end": "05:48",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Attach the magnetic cap to the camera-equipped ear-cleaning tool.",
+      "step_caption_start": "05:28",
+      "step_caption_end": "05:34"
+    },
+    {
+      "step_caption": "Insert the camera tip gently into the ear canal while viewing the live image on your phone.",
+      "step_caption_start": "05:34",
+      "step_caption_end": "05:38"
+    },
+    {
+      "step_caption": "Scoop out the earwax carefully with the spade tip, keeping in mind the ear canal is only about an inch long.",
+      "step_caption_start": "05:38",
+      "step_caption_end": "05:48"
+    }
+  ],
+  "video_length": 433
+}

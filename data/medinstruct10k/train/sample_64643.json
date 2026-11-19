@@ -1,0 +1,35 @@
+{
+  "sample_id": 64643,
+  "video_id": "OSRvlEQBER8",
+  "question": "how to connect a stethoscope to your hearing aids?",
+  "segment_start": "05:58",
+  "segment_end": "09:16",
+  "steps_list": [
+    {
+      "step_caption": "Connect the stethoscope to hearing aid using an audio plug.",
+      "step_caption_start": "05:58",
+      "step_caption_end": "06:32"
+    },
+    {
+      "step_caption": "Attach the audio plug to the stethoscope.",
+      "step_caption_start": "06:32",
+      "step_caption_end": "07:25"
+    },
+    {
+      "step_caption": "Use a streamer from Oticon.",
+      "step_caption_start": "07:25",
+      "step_caption_end": "07:58"
+    },
+    {
+      "step_caption": "Wear the streamer around the neck.",
+      "step_caption_start": "07:58",
+      "step_caption_end": "08:35"
+    },
+    {
+      "step_caption": "Plug the stethoscope into the streamer.",
+      "step_caption_start": "08:35",
+      "step_caption_end": "09:16"
+    }
+  ],
+  "video_length": 865
+}

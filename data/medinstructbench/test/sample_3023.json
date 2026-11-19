@@ -1,0 +1,47 @@
+{
+  "sample_id": 3023,
+  "question": "How to relieve shoulder stress in 60 seconds?",
+  "video_id": "CvW-Zq3NlkU",
+  "segment_start": "00:05",
+  "segment_end": "01:17",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Sit up straight and tall in your chair.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:11"
+    },
+    {
+      "step_caption": "Bring your fingertips to your shoulders.",
+      "step_caption_start": "00:11",
+      "step_caption_end": "00:14"
+    },
+    {
+      "step_caption": "Take a deep breath in.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:16"
+    },
+    {
+      "step_caption": "Exhale and roll your shoulders forward, drawing circles with your elbows.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:28"
+    },
+    {
+      "step_caption": "Reverse direction and roll your elbows backward in circles.",
+      "step_caption_start": "00:28",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Slowly lower your arms and focus on your breathing.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:49"
+    },
+    {
+      "step_caption": "Inhale while shrugging your shoulders up high, then exhale forcefully as you drop them, repeating several times.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:17"
+    }
+  ],
+  "video_length": 83
+}

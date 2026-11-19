@@ -1,0 +1,27 @@
+{
+  "sample_id": 283,
+  "question": "How to stretching exercise to heal a tennis elbow?",
+  "video_id": "OfMZ3mm-334",
+  "segment_start": "09:44",
+  "segment_end": "10:17",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Bend the elbow fully into flexion.",
+      "step_caption_start": "09:44",
+      "step_caption_end": "09:48"
+    },
+    {
+      "step_caption": "With the elbow flexed, grip the wrist with the other hand and stretch the forearm into pronation.",
+      "step_caption_start": "09:48",
+      "step_caption_end": "09:53"
+    },
+    {
+      "step_caption": "Stretch the forearm into supination, alternating both directions 10 times while gripping the wrist bone firmly and applying gentle pressure.",
+      "step_caption_start": "09:53",
+      "step_caption_end": "10:17"
+    }
+  ],
+  "video_length": 747
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 2910,
+  "video_id": "dVhLOD3BJSw",
+  "question": "how to select materials for an improvised tourniquet based on width",
+  "segment_start": "00:00",
+  "segment_end": "00:54",
+  "steps_list": [
+    {
+      "step_caption": "Choose a fairly flat piece of fabric for your tourniquet.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Examine a tie to determine if it is wide enough.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Select a wider tie if the first one is too narrow.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:54"
+    }
+  ],
+  "video_length": 148
+}

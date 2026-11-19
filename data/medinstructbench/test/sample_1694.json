@@ -1,0 +1,82 @@
+{
+  "sample_id": 1694,
+  "question": "How do i apply a Combat Application Tourniquet using both hands?",
+  "video_id": "PMfEls2LC8c",
+  "segment_start": "00:37",
+  "segment_end": "02:06",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Wear gloves during the tourniquet application.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:41"
+    },
+    {
+      "step_caption": "Remove the CAT from the bleeding control kit.",
+      "step_caption_start": "00:41",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Expose the skin where the wound is located.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:48"
+    },
+    {
+      "step_caption": "Pull the band out of the CAT buckle.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Route the band around the limb.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Position the CAT 2 to 3 inches above the bleeding site, directly on the skin.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Pass the red tip through the slit of the buckle.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Pull the band tight and fasten it back on itself around the limb, avoiding the rod clips.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Re-tighten the band if the tips of three fingers can slide between the band and the limb.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Twist the windlass rod until the bleeding stops.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Secure the rod inside a clip to lock it in place.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Check for bleeding and a distal pulse, then reassess.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Secure the rod and band with the time strap.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Record the time of application on the time strap with the permanent marker.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:06"
+    }
+  ],
+  "video_length": 359
+}

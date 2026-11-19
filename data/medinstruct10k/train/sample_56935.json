@@ -1,0 +1,25 @@
+{
+  "sample_id": 56935,
+  "video_id": "NzKgV2v3IK8",
+  "question": "how to sit and stand using crutches",
+  "segment_start": "01:21",
+  "segment_end": "02:06",
+  "steps_list": [
+    {
+      "step_caption": "Sit down using crutches.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:41"
+    },
+    {
+      "step_caption": "Do not sit down like this.",
+      "step_caption_start": "01:41",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Stand up from a chair.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:06"
+    }
+  ],
+  "video_length": 216
+}

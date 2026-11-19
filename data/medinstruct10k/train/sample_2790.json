@@ -1,0 +1,30 @@
+{
+  "sample_id": 2790,
+  "video_id": "bAG84aOtVEw",
+  "question": "how to use a pre-manufactured military-type cat5 tournique",
+  "segment_start": "00:00",
+  "segment_end": "00:39",
+  "steps_list": [
+    {
+      "step_caption": "Place the tourniquet 2 inches above the laceration.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:09"
+    },
+    {
+      "step_caption": "Tighten down the velcro strap.",
+      "step_caption_start": "00:09",
+      "step_caption_end": "00:13"
+    },
+    {
+      "step_caption": "Turn the windlass to slow the flow of blood.",
+      "step_caption_start": "00:13",
+      "step_caption_end": "00:23"
+    },
+    {
+      "step_caption": "Place the windlass in the clip and document the time.",
+      "step_caption_start": "00:23",
+      "step_caption_end": "00:39"
+    }
+  ],
+  "video_length": 40
+}

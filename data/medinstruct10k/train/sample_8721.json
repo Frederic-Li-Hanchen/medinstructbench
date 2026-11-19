@@ -1,0 +1,30 @@
+{
+  "sample_id": 8721,
+  "video_id": "YUz1HHkVvhk",
+  "question": "how to put the contact lens in the eye?",
+  "segment_start": "03:02",
+  "segment_end": "03:59",
+  "steps_list": [
+    {
+      "step_caption": "Take the contact lens out of the storage case.",
+      "step_caption_start": "03:02",
+      "step_caption_end": "03:15"
+    },
+    {
+      "step_caption": "Place the contact lens on the tip of your index finger.",
+      "step_caption_start": "03:15",
+      "step_caption_end": "03:25"
+    },
+    {
+      "step_caption": "Apply a drop of contact lens solution into the lens.",
+      "step_caption_start": "03:25",
+      "step_caption_end": "03:45"
+    },
+    {
+      "step_caption": "Hold your upper and lower eyelids open with your fingers.",
+      "step_caption_start": "03:45",
+      "step_caption_end": "03:59"
+    }
+  ],
+  "video_length": 441
+}

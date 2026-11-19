@@ -1,0 +1,25 @@
+{
+  "sample_id": 65055,
+  "video_id": "WO65L6H2JHs",
+  "question": "how to tilt the head for rescue breaths?",
+  "segment_start": "00:52",
+  "segment_end": "01:24",
+  "steps_list": [
+    {
+      "step_caption": "Count out loud and perform 30 chest compressions.",
+      "step_caption_start": "00:52",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Prepare to begin rescue breaths.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:19"
+    },
+    {
+      "step_caption": "Tilt the head back and pinch the nose.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:24"
+    }
+  ],
+  "video_length": 132
+}

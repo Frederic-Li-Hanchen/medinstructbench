@@ -1,0 +1,40 @@
+{
+  "sample_id": 3716,
+  "video_id": "_jIHEYYERdQ",
+  "question": "how to tell if a contact lens is right or wrong way around?",
+  "segment_start": "01:50",
+  "segment_end": "02:49",
+  "steps_list": [
+    {
+      "step_caption": "Dry your index finger on a clean tissue to prepare for handling the lens.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Place the contact lens onto the tip of your dry index finger.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Inspect the side profile of the lens to ensure the edges form a smooth bowl shape, indicating correct orientation.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Flip the contact lens inside out to observe the flared edges characteristic of incorrect orientation.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Wet the contact lens with solution if it becomes dry and difficult to handle.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:44"
+    },
+    {
+      "step_caption": "Re-examine the lens on your finger to confirm it displays the correct bowl shape.",
+      "step_caption_start": "02:44",
+      "step_caption_end": "02:49"
+    }
+  ],
+  "video_length": 504
+}

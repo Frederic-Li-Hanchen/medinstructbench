@@ -1,0 +1,25 @@
+{
+  "sample_id": 14709,
+  "video_id": "zl7pmGXC27k",
+  "question": "how to collect and transfer a urine specimen using a collection hat",
+  "segment_start": "01:50",
+  "segment_end": "02:44",
+  "steps_list": [
+    {
+      "step_caption": "Collect urine in the collection hat.",
+      "step_caption_start": "01:50",
+      "step_caption_end": "02:17"
+    },
+    {
+      "step_caption": "Unscrew the cap of the orange jug.",
+      "step_caption_start": "02:17",
+      "step_caption_end": "02:28"
+    },
+    {
+      "step_caption": "Carefully pick up the hat and pour the urine into the orange jug.",
+      "step_caption_start": "02:28",
+      "step_caption_end": "02:44"
+    }
+  ],
+  "video_length": 360
+}

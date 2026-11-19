@@ -1,0 +1,37 @@
+{
+  "sample_id": 1094,
+  "question": "How to treat a stiff neck by performing extensions with a towel?",
+  "video_id": "oM36CrMj7QE",
+  "segment_start": "09:03",
+  "segment_end": "10:11",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Place the towel or strap behind the neck, hold the ends in front, and perform five to ten chin tucks.",
+      "step_caption_start": "09:03",
+      "step_caption_end": "09:15"
+    },
+    {
+      "step_caption": "Extend the neck fully backward over the towel, using it as support at the lower neck.",
+      "step_caption_start": "09:15",
+      "step_caption_end": "09:45"
+    },
+    {
+      "step_caption": "Move the strap higher up the neck and repeat the extension.",
+      "step_caption_start": "09:45",
+      "step_caption_end": "09:49"
+    },
+    {
+      "step_caption": "Move the strap back down the neck and extend at each level.",
+      "step_caption_start": "09:49",
+      "step_caption_end": "09:53"
+    },
+    {
+      "step_caption": "Follow the thumbs with your eyes as you extend the neck back.",
+      "step_caption_start": "09:53",
+      "step_caption_end": "10:11"
+    }
+  ],
+  "video_length": 742
+}

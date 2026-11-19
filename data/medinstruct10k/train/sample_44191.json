@@ -1,0 +1,25 @@
+{
+  "sample_id": 44191,
+  "video_id": "tUsZ-_Cssdc",
+  "question": "how to apply a wrist splint",
+  "segment_start": "02:31",
+  "segment_end": "03:47",
+  "steps_list": [
+    {
+      "step_caption": "Hold the hand in place until the splint dries",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Position the hand and contour the splint",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:23"
+    },
+    {
+      "step_caption": "Mold the splint on the arm",
+      "step_caption_start": "03:23",
+      "step_caption_end": "03:47"
+    }
+  ],
+  "video_length": 655
+}

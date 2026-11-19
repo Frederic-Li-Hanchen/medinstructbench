@@ -1,0 +1,20 @@
+{
+  "sample_id": 23604,
+  "video_id": "6f0qDmsVrHk",
+  "question": "how to treat a burn",
+  "segment_start": "02:06",
+  "segment_end": "02:40",
+  "steps_list": [
+    {
+      "step_caption": "Cool the burn under cold running water for at least 10 minutes.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:33"
+    },
+    {
+      "step_caption": "Cover the burn with kitchen film or a plastic bag to prevent infection.",
+      "step_caption_start": "02:33",
+      "step_caption_end": "02:40"
+    }
+  ],
+  "video_length": 204
+}

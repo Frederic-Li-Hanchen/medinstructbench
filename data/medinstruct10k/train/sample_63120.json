@@ -1,0 +1,40 @@
+{
+  "sample_id": 63120,
+  "video_id": "CM7NitURG-Q",
+  "question": "how to perform basic life support (CPR)?",
+  "segment_start": "00:01",
+  "segment_end": "00:58",
+  "steps_list": [
+    {
+      "step_caption": "Check for danger before approaching the casualty.",
+      "step_caption_start": "00:01",
+      "step_caption_end": "00:05"
+    },
+    {
+      "step_caption": "Gently shake the casualty's shoulders and speak to them to check for responsiveness.",
+      "step_caption_start": "00:05",
+      "step_caption_end": "00:14"
+    },
+    {
+      "step_caption": "Check if the casualty is breathing normally.",
+      "step_caption_start": "00:14",
+      "step_caption_end": "00:17"
+    },
+    {
+      "step_caption": "Open the casualty's airway by tilting their head back and lifting their chin.",
+      "step_caption_start": "00:17",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Look, listen, and feel for breathing for up to 10 seconds.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:44"
+    },
+    {
+      "step_caption": "Begin chest compressions and instruct someone to call an ambulance and get a defibrillator.",
+      "step_caption_start": "00:44",
+      "step_caption_end": "00:58"
+    }
+  ],
+  "video_length": 99
+}

@@ -1,0 +1,20 @@
+{
+  "sample_id": 63854,
+  "video_id": "ZXpuMUmRp_4",
+  "question": "how to attach a catheter to a bucket?",
+  "segment_start": "01:07",
+  "segment_end": "01:37",
+  "steps_list": [
+    {
+      "step_caption": "Hang the bucket on a hook.",
+      "step_caption_start": "01:07",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Connect the catheter to the tube.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:37"
+    }
+  ],
+  "video_length": 213
+}

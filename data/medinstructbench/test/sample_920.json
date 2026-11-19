@@ -1,0 +1,32 @@
+{
+  "sample_id": 920,
+  "question": "How to perform wall angels to treat muscle knots?",
+  "video_id": "9PC9Mn0VO00",
+  "segment_start": "09:32",
+  "segment_end": "10:38",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Help the patient get up off the table.",
+      "step_caption_start": "09:32",
+      "step_caption_end": "09:38"
+    },
+    {
+      "step_caption": "Have the patient walk over and stand at the wall.",
+      "step_caption_start": "09:38",
+      "step_caption_end": "09:45"
+    },
+    {
+      "step_caption": "Position the buttocks, shoulders, back of the head and knuckles against the wall, with the feet slightly away from it.",
+      "step_caption_start": "09:45",
+      "step_caption_end": "09:56"
+    },
+    {
+      "step_caption": "Slide the arms up overhead and back down, keeping the knuckles on the wall, for about 10 reps and 3 sets.",
+      "step_caption_start": "09:56",
+      "step_caption_end": "10:38"
+    }
+  ],
+  "video_length": 922
+}

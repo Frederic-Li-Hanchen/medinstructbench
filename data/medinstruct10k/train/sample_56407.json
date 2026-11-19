@@ -1,0 +1,25 @@
+{
+  "sample_id": 56407,
+  "video_id": "f7F1_by7JkQ",
+  "question": "how to examine your child's mouth?",
+  "segment_start": "11:09",
+  "segment_end": "12:52",
+  "steps_list": [
+    {
+      "step_caption": "Hold your child face to face, and sit with your knees facing the dentist.",
+      "step_caption_start": "11:09",
+      "step_caption_end": "11:35"
+    },
+    {
+      "step_caption": "Position your child's legs on each side of your waist and lay their head on the dentist's lap while holding their hands.",
+      "step_caption_start": "11:35",
+      "step_caption_end": "11:48"
+    },
+    {
+      "step_caption": "Examine your child's mouth.",
+      "step_caption_start": "11:48",
+      "step_caption_end": "12:52"
+    }
+  ],
+  "video_length": 906
+}

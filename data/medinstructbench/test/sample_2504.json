@@ -1,0 +1,32 @@
+{
+  "sample_id": 2504,
+  "question": "How to give CPR to an unconscious adult?",
+  "video_id": "nT-P3rgI3Gg",
+  "segment_start": "02:07",
+  "segment_end": "02:20",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Begin chest compressions on the center of the chest, counting aloud.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:12"
+    },
+    {
+      "step_caption": "Expose the patient's chest by pulling the shirt away.",
+      "step_caption_start": "02:12",
+      "step_caption_end": "02:13"
+    },
+    {
+      "step_caption": "Resume chest compressions on the bare chest, counting aloud.",
+      "step_caption_start": "02:13",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Have the second rescuer prepare the AED pads while compressions continue.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:20"
+    }
+  ],
+  "video_length": 318
+}

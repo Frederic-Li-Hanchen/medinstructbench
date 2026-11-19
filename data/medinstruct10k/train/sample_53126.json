@@ -1,0 +1,30 @@
+{
+  "sample_id": 53126,
+  "video_id": "SL2eMFka_ag",
+  "question": "how to document physical exam findings using templates and custom notes in an EHR system",
+  "segment_start": "11:51",
+  "segment_end": "14:01",
+  "steps_list": [
+    {
+      "step_caption": "Select \"Merge Default\" to apply a standard physical exam template.",
+      "step_caption_start": "11:51",
+      "step_caption_end": "12:14"
+    },
+    {
+      "step_caption": "Use the \"Categories\" section to quickly input normal findings by clicking the green arrows.",
+      "step_caption_start": "12:14",
+      "step_caption_end": "12:58"
+    },
+    {
+      "step_caption": "Open a specific category to enter custom free-form text for abnormal findings.",
+      "step_caption_start": "12:58",
+      "step_caption_end": "13:25"
+    },
+    {
+      "step_caption": "Highlight and bold the abnormal findings to ensure they stand out in the final note.",
+      "step_caption_start": "13:25",
+      "step_caption_end": "14:01"
+    }
+  ],
+  "video_length": 1870
+}

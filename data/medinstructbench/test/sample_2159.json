@@ -1,0 +1,32 @@
+{
+  "sample_id": 2159,
+  "question": "How to take effective precaution in case of spinal injury?",
+  "video_id": "LUP8x7OccsI",
+  "segment_start": "00:40",
+  "segment_end": "01:05",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Have two bystanders assist you in performing a log roll.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Position the first bystander at the casualty's feet to hold the ankles and hips.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Position the second bystander to hold the casualty's hip and shoulder.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "00:53"
+    },
+    {
+      "step_caption": "On a count of three, roll the casualty in unison onto their side, keeping the body straight.",
+      "step_caption_start": "00:53",
+      "step_caption_end": "01:05"
+    }
+  ],
+  "video_length": 67
+}

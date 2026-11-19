@@ -1,0 +1,25 @@
+{
+  "sample_id": 21961,
+  "video_id": "xyD0ykxm_9U",
+  "question": "how to draw insulin from a bottle?",
+  "segment_start": "00:34",
+  "segment_end": "01:00",
+  "steps_list": [
+    {
+      "step_caption": "Sanitize the top of the insulin bottle with an alcohol swab.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Remove the plastic cover from the needle.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "00:56"
+    },
+    {
+      "step_caption": "Draw up the number of units needed in air.",
+      "step_caption_start": "00:56",
+      "step_caption_end": "01:00"
+    }
+  ],
+  "video_length": 233
+}

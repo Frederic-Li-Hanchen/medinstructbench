@@ -1,0 +1,27 @@
+{
+  "sample_id": 2802,
+  "question": "How do I treat a minor burn?",
+  "video_id": "ZNWjfe-84Ig",
+  "segment_start": "00:43",
+  "segment_end": "01:15",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Cool the burn under cool running tap water or with cool wet compresses for about 10 minutes.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Cover the burn with a non-stick sterile bandage.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Take over-the-counter pain medication such as acetaminophen or ibuprofen.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:15"
+    }
+  ],
+  "video_length": 110
+}

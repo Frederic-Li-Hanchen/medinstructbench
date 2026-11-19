@@ -1,0 +1,35 @@
+{
+  "sample_id": 57741,
+  "video_id": "YXbsujadP8Y",
+  "question": "how to cover a wound with a roller gauze?",
+  "segment_start": "07:16",
+  "segment_end": "08:40",
+  "steps_list": [
+    {
+      "step_caption": "Prepare a roller gauze to apply over the wound.",
+      "step_caption_start": "07:16",
+      "step_caption_end": "07:22"
+    },
+    {
+      "step_caption": "Begin rolling the gauze around the arm to cover the wound.",
+      "step_caption_start": "07:22",
+      "step_caption_end": "07:36"
+    },
+    {
+      "step_caption": "Wrap the gauze slightly above the injury site.",
+      "step_caption_start": "07:36",
+      "step_caption_end": "07:50"
+    },
+    {
+      "step_caption": "Wrap the gauze slightly below the injury site.",
+      "step_caption_start": "07:50",
+      "step_caption_end": "08:00"
+    },
+    {
+      "step_caption": "Secure the dressing and follow instructions for changing it daily.",
+      "step_caption_start": "08:00",
+      "step_caption_end": "08:40"
+    }
+  ],
+  "video_length": 542
+}

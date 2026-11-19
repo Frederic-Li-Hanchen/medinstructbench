@@ -1,0 +1,62 @@
+{
+  "sample_id": 2778,
+  "question": "How to take a spirometry test?",
+  "video_id": "Zs8Fs5HaJHs",
+  "segment_start": "00:49",
+  "segment_end": "03:03",
+  "tier": "C",
+  "n_annotators": 1,
+  "steps_list": [
+    {
+      "step_caption": "Remove any restrictive clothing, such as a jacket, and make yourself comfortable.",
+      "step_caption_start": "00:49",
+      "step_caption_end": "01:12"
+    },
+    {
+      "step_caption": "Sit down in the chair at the spirometer.",
+      "step_caption_start": "01:12",
+      "step_caption_end": "01:59"
+    },
+    {
+      "step_caption": "Put the nose clips on.",
+      "step_caption_start": "01:59",
+      "step_caption_end": "02:06"
+    },
+    {
+      "step_caption": "Seal your lips around the mouthpiece, with your teeth biting the tabs and your tongue clear of the opening.",
+      "step_caption_start": "02:06",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Breathe normally through the mouthpiece.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:27"
+    },
+    {
+      "step_caption": "Take a fast, deep breath all the way in.",
+      "step_caption_start": "02:27",
+      "step_caption_end": "02:31"
+    },
+    {
+      "step_caption": "Blast the air out as hard and fast as you can, and keep blowing until fully empty.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:48"
+    },
+    {
+      "step_caption": "Take a fast, deep breath all the way back in.",
+      "step_caption_start": "02:48",
+      "step_caption_end": "02:52"
+    },
+    {
+      "step_caption": "Come off the mouthpiece.",
+      "step_caption_start": "02:52",
+      "step_caption_end": "02:54"
+    },
+    {
+      "step_caption": "Remove the nose clips.",
+      "step_caption_start": "02:54",
+      "step_caption_end": "03:03"
+    }
+  ],
+  "video_length": 191
+}

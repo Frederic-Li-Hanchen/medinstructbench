@@ -1,0 +1,25 @@
+{
+  "sample_id": 48350,
+  "video_id": "EbNOZt5VQdY",
+  "question": "how to use a feeding tube with a cap?",
+  "segment_start": "06:01",
+  "segment_end": "06:42",
+  "steps_list": [
+    {
+      "step_caption": "Open the first cap.",
+      "step_caption_start": "06:01",
+      "step_caption_end": "06:24"
+    },
+    {
+      "step_caption": "Close the second cap.",
+      "step_caption_start": "06:24",
+      "step_caption_end": "06:31"
+    },
+    {
+      "step_caption": "Insert the wire into the tube.",
+      "step_caption_start": "06:31",
+      "step_caption_end": "06:42"
+    }
+  ],
+  "video_length": 1115
+}

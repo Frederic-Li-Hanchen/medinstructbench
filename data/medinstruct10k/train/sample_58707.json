@@ -1,0 +1,40 @@
+{
+  "sample_id": 58707,
+  "video_id": "9DMmfWuvxgI",
+  "question": "how to use the steri pen?",
+  "segment_start": "03:55",
+  "segment_end": "05:10",
+  "steps_list": [
+    {
+      "step_caption": "Fill the water bottle directly from the stream.",
+      "step_caption_start": "03:55",
+      "step_caption_end": "04:11"
+    },
+    {
+      "step_caption": "Wipe the threads of the water bottle dry.",
+      "step_caption_start": "04:11",
+      "step_caption_end": "04:18"
+    },
+    {
+      "step_caption": "Insert the SteriPEN into the water bottle for the required duration.",
+      "step_caption_start": "04:18",
+      "step_caption_end": "04:29"
+    },
+    {
+      "step_caption": "Remove the SteriPEN from the water bottle.",
+      "step_caption_start": "04:29",
+      "step_caption_end": "04:34"
+    },
+    {
+      "step_caption": "Screw the pre-filtering system onto an empty water bottle.",
+      "step_caption_start": "04:34",
+      "step_caption_end": "04:53"
+    },
+    {
+      "step_caption": "Insert the macro filter into the pre-filtering system.",
+      "step_caption_start": "04:53",
+      "step_caption_end": "05:10"
+    }
+  ],
+  "video_length": 525
+}

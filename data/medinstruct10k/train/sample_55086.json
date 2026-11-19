@@ -1,0 +1,30 @@
+{
+  "sample_id": 55086,
+  "video_id": "hqDj7sSCjJ0",
+  "question": "how to make a bed warmer out of a black sock?",
+  "segment_start": "00:50",
+  "segment_end": "03:46",
+  "steps_list": [
+    {
+      "step_caption": "Place a funnel into the opening of the sock",
+      "step_caption_start": "00:50",
+      "step_caption_end": "02:11"
+    },
+    {
+      "step_caption": "Pour rice into the funnel",
+      "step_caption_start": "02:11",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Tie the open end of the sock",
+      "step_caption_start": "02:37",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Microwave the bed warmer",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:46"
+    }
+  ],
+  "video_length": 320
+}

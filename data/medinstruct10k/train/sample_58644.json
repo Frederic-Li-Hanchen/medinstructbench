@@ -1,0 +1,20 @@
+{
+  "sample_id": 58644,
+  "video_id": "WjWpQHzGgv8",
+  "question": "how to treat splinters?",
+  "segment_start": "00:16",
+  "segment_end": "00:37",
+  "steps_list": [
+    {
+      "step_caption": "Wash your hands with soap and water.",
+      "step_caption_start": "00:16",
+      "step_caption_end": "00:32"
+    },
+    {
+      "step_caption": "Wash the affected area with soap and water.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:37"
+    }
+  ],
+  "video_length": 83
+}

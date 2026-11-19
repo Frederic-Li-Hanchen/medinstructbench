@@ -1,0 +1,25 @@
+{
+  "sample_id": 7356,
+  "video_id": "WSnm7WnrAr0",
+  "question": "how to brush your teeth while wearing braces?",
+  "segment_start": "01:22",
+  "segment_end": "01:55",
+  "steps_list": [
+    {
+      "step_caption": "Brush the top teeth just above the gum margin by angling the toothbrush towards the gums and sweeping downwards.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Brush all around the braces in a circular motion.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Brush the bottom teeth by angling the toothbrush towards the gums and sweeping upwards.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "01:55"
+    }
+  ],
+  "video_length": 256
+}

@@ -1,0 +1,30 @@
+{
+  "sample_id": 16439,
+  "video_id": "CJ8ac11s1n4",
+  "question": "how to provide first aid for a burn",
+  "segment_start": "00:42",
+  "segment_end": "01:37",
+  "steps_list": [
+    {
+      "step_caption": "Cool the burn under cool running water",
+      "step_caption_start": "00:42",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Cover the burn with a gauze bandage",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:24"
+    },
+    {
+      "step_caption": "Do not apply oil, butter, or ice to the burn",
+      "step_caption_start": "01:24",
+      "step_caption_end": "01:30"
+    },
+    {
+      "step_caption": "Seek medical attention for serious burns",
+      "step_caption_start": "01:30",
+      "step_caption_end": "01:37"
+    }
+  ],
+  "video_length": 101
+}

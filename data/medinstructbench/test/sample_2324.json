@@ -1,0 +1,22 @@
+{
+  "sample_id": 2324,
+  "question": "How to perform pelvic tilts while lying down to aid constipation?",
+  "video_id": "Hp-bXOTuQck",
+  "segment_start": "06:13",
+  "segment_end": "06:35",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Come up from child's pose onto your hands and knees.",
+      "step_caption_start": "06:13",
+      "step_caption_end": "06:16"
+    },
+    {
+      "step_caption": "Perform gentle pelvic tilts on all fours, rounding your back and hollowing your belly, then relaxing.",
+      "step_caption_start": "06:16",
+      "step_caption_end": "06:35"
+    }
+  ],
+  "video_length": 598
+}

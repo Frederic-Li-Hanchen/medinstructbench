@@ -1,0 +1,65 @@
+{
+  "sample_id": 64204,
+  "video_id": "r3xyC-vqMBE",
+  "question": "how to perform the basic life support (bls) steps in an unconscious patient?",
+  "segment_start": "00:02",
+  "segment_end": "02:28",
+  "steps_list": [
+    {
+      "step_caption": "Check the patient for responsiveness by tapping their shoulders and shouting.",
+      "step_caption_start": "00:02",
+      "step_caption_end": "00:10"
+    },
+    {
+      "step_caption": "Activate the emergency response system and get an AED.",
+      "step_caption_start": "00:10",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Check the carotid pulse for no more than ten seconds.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Provide thirty chest compressions and two rescue breaths.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:38"
+    },
+    {
+      "step_caption": "Prepare for defibrillation by connecting an AED as soon as possible.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "01:05"
+    },
+    {
+      "step_caption": "Check the patient for responsiveness by shouting and scanning the chest for movement.",
+      "step_caption_start": "01:05",
+      "step_caption_end": "01:11"
+    },
+    {
+      "step_caption": "Ask a helper to call a code and bring an AED.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Check the patient's carotid pulse.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Perform thirty chest compressions and give two rescue breaths.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Apply the AED pads to the patient's bare chest.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "02:09"
+    },
+    {
+      "step_caption": "Stand clear while the AED analyzes the heart rhythm and delivers a shock if advised.",
+      "step_caption_start": "02:09",
+      "step_caption_end": "02:28"
+    }
+  ],
+  "video_length": 151
+}

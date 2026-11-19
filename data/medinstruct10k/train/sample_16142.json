@@ -1,0 +1,30 @@
+{
+  "sample_id": 16142,
+  "video_id": "yzFa-A5oZ6g",
+  "question": "how to assess the active range of motion of the distal interphalangeal joint?",
+  "segment_start": "04:29",
+  "segment_end": "04:52",
+  "steps_list": [
+    {
+      "step_caption": "Place the goniometer for the distal interphalangeal joint for extension",
+      "step_caption_start": "04:29",
+      "step_caption_end": "04:37"
+    },
+    {
+      "step_caption": "Recognize the normal range of motion is zero degrees",
+      "step_caption_start": "04:37",
+      "step_caption_end": "04:40"
+    },
+    {
+      "step_caption": "Place the axis at the distal interphalangeal joint",
+      "step_caption_start": "04:40",
+      "step_caption_end": "04:46"
+    },
+    {
+      "step_caption": "Place the stationary arm at the dorsal midline middle phalange",
+      "step_caption_start": "04:46",
+      "step_caption_end": "04:52"
+    }
+  ],
+  "video_length": 318
+}

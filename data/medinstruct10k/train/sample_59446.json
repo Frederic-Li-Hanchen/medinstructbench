@@ -1,0 +1,45 @@
+{
+  "sample_id": 59446,
+  "video_id": "yzOlB3pl8wM",
+  "question": "how to remove wax from the ear?",
+  "segment_start": "00:00",
+  "segment_end": "01:57",
+  "steps_list": [
+    {
+      "step_caption": "Irrigate the ear canal with warm water.",
+      "step_caption_start": "00:00",
+      "step_caption_end": "00:30"
+    },
+    {
+      "step_caption": "Inspect the ear canal with an otoscope.",
+      "step_caption_start": "00:30",
+      "step_caption_end": "00:39"
+    },
+    {
+      "step_caption": "Use a curette to manually remove the ear wax.",
+      "step_caption_start": "00:39",
+      "step_caption_end": "01:10"
+    },
+    {
+      "step_caption": "Use the curette to remove any remaining pieces of wax.",
+      "step_caption_start": "01:10",
+      "step_caption_end": "01:23"
+    },
+    {
+      "step_caption": "Re-examine the ear canal with the otoscope.",
+      "step_caption_start": "01:23",
+      "step_caption_end": "01:36"
+    },
+    {
+      "step_caption": "Inspect the other ear canal with the otoscope.",
+      "step_caption_start": "01:36",
+      "step_caption_end": "01:40"
+    },
+    {
+      "step_caption": "Use a curette to manually remove wax from the other ear.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:57"
+    }
+  ],
+  "video_length": 261
+}

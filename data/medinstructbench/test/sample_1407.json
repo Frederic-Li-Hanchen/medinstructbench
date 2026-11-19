@@ -1,0 +1,27 @@
+{
+  "sample_id": 1407,
+  "question": "How to bandage a deep wound?",
+  "video_id": "krMnVJ_5ymM",
+  "segment_start": "02:30",
+  "segment_end": "02:49",
+  "tier": "B",
+  "n_annotators": 2,
+  "steps_list": [
+    {
+      "step_caption": "Build up padding, such as rolled bandages, on either side of the embedded object around the wound.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:39"
+    },
+    {
+      "step_caption": "Press down firmly around the wound to help stop the bleeding.",
+      "step_caption_start": "02:39",
+      "step_caption_end": "02:42"
+    },
+    {
+      "step_caption": "Tie a piece of fabric tightly over the padding to secure it.",
+      "step_caption_start": "02:42",
+      "step_caption_end": "02:49"
+    }
+  ],
+  "video_length": 249
+}

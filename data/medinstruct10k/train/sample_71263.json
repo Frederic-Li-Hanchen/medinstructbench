@@ -1,0 +1,30 @@
+{
+  "sample_id": 71263,
+  "video_id": "t8KOsNtpV8w",
+  "question": "how to use salt to clean the sinuses?",
+  "segment_start": "00:38",
+  "segment_end": "02:11",
+  "steps_list": [
+    {
+      "step_caption": "Put half a teaspoon of salt into a neti pot.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Fill the pot with 8 oz. of warm water.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Mix the salt and water.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:48"
+    },
+    {
+      "step_caption": "Tilt your head sideways and pour the water into one nostril.",
+      "step_caption_start": "01:48",
+      "step_caption_end": "02:11"
+    }
+  ],
+  "video_length": 183
+}

@@ -1,0 +1,15 @@
+{
+  "sample_id": 11926,
+  "video_id": "WJfNaEYui8Y",
+  "question": "how to identify ventricular fibrillation using a heart model",
+  "segment_start": "00:40",
+  "segment_end": "00:45",
+  "steps_list": [
+    {
+      "step_caption": "Hold the heart model to demonstrate ventricular fibrillation.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:45"
+    }
+  ],
+  "video_length": 407
+}

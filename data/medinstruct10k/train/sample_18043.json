@@ -1,0 +1,25 @@
+{
+  "sample_id": 18043,
+  "video_id": "JZqMnEvdNvs",
+  "question": "how to wash the instrument?",
+  "segment_start": "00:22",
+  "segment_end": "00:52",
+  "steps_list": [
+    {
+      "step_caption": "Place a wash bin in the bottom of the sink.",
+      "step_caption_start": "00:22",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Pour distilled water into the wash bin.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Pour wet wash into the measuring cup.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:52"
+    }
+  ],
+  "video_length": 179
+}

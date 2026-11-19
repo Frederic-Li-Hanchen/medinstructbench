@@ -1,0 +1,25 @@
+{
+  "sample_id": 17606,
+  "video_id": "wSraQyM8FPU",
+  "question": "how to use a tri stream bellow syringe?",
+  "segment_start": "01:11",
+  "segment_end": "01:36",
+  "steps_list": [
+    {
+      "step_caption": "Fill the supplied tub with body temperature water.",
+      "step_caption_start": "01:11",
+      "step_caption_end": "01:18"
+    },
+    {
+      "step_caption": "Compress the syringe and insert it into the water, then release pressure to draw water in.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:29"
+    },
+    {
+      "step_caption": "Hold the tub under the ear and place the syringe tip into the ear opening.",
+      "step_caption_start": "01:29",
+      "step_caption_end": "01:36"
+    }
+  ],
+  "video_length": 112
+}

@@ -1,0 +1,25 @@
+{
+  "sample_id": 69028,
+  "video_id": "vsYg7UTPqKM",
+  "question": "how to inject a needle into the body?",
+  "segment_start": "02:43",
+  "segment_end": "03:19",
+  "steps_list": [
+    {
+      "step_caption": "Insert the needle into the skin.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Push the plunger to inject the medication.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "02:58"
+    },
+    {
+      "step_caption": "Remove the syringe from the skin.",
+      "step_caption_start": "02:58",
+      "step_caption_end": "03:19"
+    }
+  ],
+  "video_length": 226
+}

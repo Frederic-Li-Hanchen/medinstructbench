@@ -1,0 +1,50 @@
+{
+  "sample_id": 21839,
+  "video_id": "e2dOdHx4f1s",
+  "question": "how to inject insulin into the body?",
+  "segment_start": "00:48",
+  "segment_end": "02:32",
+  "steps_list": [
+    {
+      "step_caption": "Choose site of injection and clean the site.",
+      "step_caption_start": "00:48",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Clean top of insulin bottle.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:14"
+    },
+    {
+      "step_caption": "Carefully remove cap off syringe.",
+      "step_caption_start": "01:14",
+      "step_caption_end": "01:20"
+    },
+    {
+      "step_caption": "Inject air into syringe and push air into insulin bottle.",
+      "step_caption_start": "01:20",
+      "step_caption_end": "01:32"
+    },
+    {
+      "step_caption": "Tilt upside down and draw insulin into syringe.",
+      "step_caption_start": "01:32",
+      "step_caption_end": "01:51"
+    },
+    {
+      "step_caption": "Pinch site, insert needle into skin, and inject all insulin.",
+      "step_caption_start": "01:51",
+      "step_caption_end": "02:10"
+    },
+    {
+      "step_caption": "Remove needle and apply pressure.",
+      "step_caption_start": "02:10",
+      "step_caption_end": "02:16"
+    },
+    {
+      "step_caption": "Dispose of the syringe safely.",
+      "step_caption_start": "02:16",
+      "step_caption_end": "02:32"
+    }
+  ],
+  "video_length": 159
+}

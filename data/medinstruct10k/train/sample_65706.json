@@ -1,0 +1,30 @@
+{
+  "sample_id": 65706,
+  "video_id": "KtFiMMl6laU",
+  "question": "how to walk with crutches?",
+  "segment_start": "02:30",
+  "segment_end": "02:58",
+  "steps_list": [
+    {
+      "step_caption": "Place the crutches one inch below the armpit while standing straight.",
+      "step_caption_start": "02:30",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Adjust the hand grips to be even with the top of the hips.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:40"
+    },
+    {
+      "step_caption": "Keep your elbows slightly bent while holding the crutches.",
+      "step_caption_start": "02:40",
+      "step_caption_end": "02:43"
+    },
+    {
+      "step_caption": "Keep the crutches close to the side of the body.",
+      "step_caption_start": "02:43",
+      "step_caption_end": "02:58"
+    }
+  ],
+  "video_length": 407
+}

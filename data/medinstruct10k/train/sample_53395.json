@@ -1,0 +1,30 @@
+{
+  "sample_id": 53395,
+  "video_id": "pnwkrSR7M9U",
+  "question": "how to treat a bee sting?",
+  "segment_start": "01:40",
+  "segment_end": "02:58",
+  "steps_list": [
+    {
+      "step_caption": "Relieve pain using toothpaste or a cold compress.",
+      "step_caption_start": "01:40",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Apply aloe vera gel, baking soda paste, or calamine lotion to the affected area.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Take an over-the-counter pain reliever.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:07"
+    },
+    {
+      "step_caption": "Monitor the bitten area for allergic reactions.",
+      "step_caption_start": "02:07",
+      "step_caption_end": "02:58"
+    }
+  ],
+  "video_length": 213
+}

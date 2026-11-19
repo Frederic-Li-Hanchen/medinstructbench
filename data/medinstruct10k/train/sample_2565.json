@@ -1,0 +1,30 @@
+{
+  "sample_id": 2565,
+  "video_id": "6_Ygyex9Pws",
+  "question": "how to apply a combat application tourniquet to the leg?",
+  "segment_start": "05:37",
+  "segment_end": "06:21",
+  "steps_list": [
+    {
+      "step_caption": "Route the tourniquet strap around your leg.",
+      "step_caption_start": "05:37",
+      "step_caption_end": "05:52"
+    },
+    {
+      "step_caption": "Feed the strap through the two loops in the buckle.",
+      "step_caption_start": "05:52",
+      "step_caption_end": "06:04"
+    },
+    {
+      "step_caption": "Twist the windlass until the bleeding stops.",
+      "step_caption_start": "06:04",
+      "step_caption_end": "06:11"
+    },
+    {
+      "step_caption": "Secure the windlass and write the time of application on the time strap.",
+      "step_caption_start": "06:11",
+      "step_caption_end": "06:21"
+    }
+  ],
+  "video_length": 415
+}

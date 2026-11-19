@@ -1,0 +1,30 @@
+{
+  "sample_id": 12194,
+  "video_id": "20x9k4cTdjY",
+  "question": "how to place the cpr device on the patient?",
+  "segment_start": "03:46",
+  "segment_end": "03:55",
+  "steps_list": [
+    {
+      "step_caption": "Place the CPR device in the center of the patient's chest between the nipples.",
+      "step_caption_start": "03:46",
+      "step_caption_end": "03:48"
+    },
+    {
+      "step_caption": "Place the heel of one hand on the CPR device.",
+      "step_caption_start": "03:48",
+      "step_caption_end": "03:50"
+    },
+    {
+      "step_caption": "Place the heel of the other hand directly on top of the first hand.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "03:53"
+    },
+    {
+      "step_caption": "Lean over the patient.",
+      "step_caption_start": "03:53",
+      "step_caption_end": "03:55"
+    }
+  ],
+  "video_length": 288
+}

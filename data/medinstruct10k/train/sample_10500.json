@@ -1,0 +1,20 @@
+{
+  "sample_id": 10500,
+  "video_id": "dh-sgPssMRc",
+  "question": "how to tell if a catheter tip is pointed up or down?",
+  "segment_start": "01:16",
+  "segment_end": "01:38",
+  "steps_list": [
+    {
+      "step_caption": "Note the function of the coude tip catheter.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:25"
+    },
+    {
+      "step_caption": "Look at the balloon port to see if the catheter tip is pointed up or down.",
+      "step_caption_start": "01:25",
+      "step_caption_end": "01:38"
+    }
+  ],
+  "video_length": 250
+}

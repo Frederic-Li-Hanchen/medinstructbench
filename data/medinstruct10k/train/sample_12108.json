@@ -1,0 +1,20 @@
+{
+  "sample_id": 12108,
+  "video_id": "wAa_C0SIqiE",
+  "question": "how to apply the pads to the person's bare dry chest?",
+  "segment_start": "01:19",
+  "segment_end": "01:30",
+  "steps_list": [
+    {
+      "step_caption": "Apply one pad on the upper right chest.",
+      "step_caption_start": "01:19",
+      "step_caption_end": "01:22"
+    },
+    {
+      "step_caption": "Apply the other pad on the lower left side.",
+      "step_caption_start": "01:22",
+      "step_caption_end": "01:30"
+    }
+  ],
+  "video_length": 161
+}

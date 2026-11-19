@@ -1,0 +1,45 @@
+{
+  "sample_id": 72432,
+  "video_id": "WIDZLY-zlW8",
+  "question": "how to use a nebulizer?",
+  "segment_start": "00:38",
+  "segment_end": "02:48",
+  "steps_list": [
+    {
+      "step_caption": "Snap off the top of the medication vial and pour it into the cup.",
+      "step_caption_start": "00:38",
+      "step_caption_end": "00:50"
+    },
+    {
+      "step_caption": "Place the lid on the cup.",
+      "step_caption_start": "00:50",
+      "step_caption_end": "00:55"
+    },
+    {
+      "step_caption": "Place the mouthpiece on the nebulizer cap.",
+      "step_caption_start": "00:55",
+      "step_caption_end": "01:01"
+    },
+    {
+      "step_caption": "Connect the loose end of the tubing to the bottom of the nebulizer cup.",
+      "step_caption_start": "01:01",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Turn the compressor on.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Place the mouthpiece in the mouth and breathe normally until the medication is gone.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:43"
+    },
+    {
+      "step_caption": "Rinse out the mouthpiece and nebulizer cup after use.",
+      "step_caption_start": "01:43",
+      "step_caption_end": "02:48"
+    }
+  ],
+  "video_length": 169
+}

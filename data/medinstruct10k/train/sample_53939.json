@@ -1,0 +1,40 @@
+{
+  "sample_id": 53939,
+  "video_id": "BLm4fCyj1CY",
+  "question": "how to prepare the specimens for transport to the CDP EG lab?",
+  "segment_start": "00:42",
+  "segment_end": "02:14",
+  "steps_list": [
+    {
+      "step_caption": "Put on the gloves.",
+      "step_caption_start": "00:42",
+      "step_caption_end": "01:08"
+    },
+    {
+      "step_caption": "Take the amies tube out of the packaging and ensure the label on the tube is filled out.",
+      "step_caption_start": "01:08",
+      "step_caption_end": "01:33"
+    },
+    {
+      "step_caption": "Fill out the test requisition form.",
+      "step_caption_start": "01:33",
+      "step_caption_end": "01:46"
+    },
+    {
+      "step_caption": "Remove the clear cap from the top of the tube and discard it.",
+      "step_caption_start": "01:46",
+      "step_caption_end": "01:55"
+    },
+    {
+      "step_caption": "Insert the swab into the collected stool to coat it, then insert it into the transport media in the tube.",
+      "step_caption_start": "01:55",
+      "step_caption_end": "02:05"
+    },
+    {
+      "step_caption": "Close the tube tightly.",
+      "step_caption_start": "02:05",
+      "step_caption_end": "02:14"
+    }
+  ],
+  "video_length": 288
+}

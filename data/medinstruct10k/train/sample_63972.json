@@ -1,0 +1,35 @@
+{
+  "sample_id": 63972,
+  "video_id": "pC4gLStThaU",
+  "question": "how to collect a sputum specimen?",
+  "segment_start": "00:04",
+  "segment_end": "01:30",
+  "steps_list": [
+    {
+      "step_caption": "Provide privacy, identify the patient, position him in a semi-Fowler's position, and assess his respiratory status.",
+      "step_caption_start": "00:04",
+      "step_caption_end": "00:24"
+    },
+    {
+      "step_caption": "Put on clean gloves and give the specimen container to the patient.",
+      "step_caption_start": "00:24",
+      "step_caption_end": "00:37"
+    },
+    {
+      "step_caption": "Instruct the patient to take three or four slow deep breaths.",
+      "step_caption_start": "00:37",
+      "step_caption_end": "00:58"
+    },
+    {
+      "step_caption": "Ask the patient to cough after the next full inhalation and expectorate the sputum into the container.",
+      "step_caption_start": "00:58",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Repeat the sequence until 2-10 mL of sputum is obtained, and securely close the container.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:30"
+    }
+  ],
+  "video_length": 257
+}

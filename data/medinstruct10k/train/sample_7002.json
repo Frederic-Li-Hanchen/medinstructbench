@@ -1,0 +1,25 @@
+{
+  "sample_id": 7002,
+  "video_id": "p3yBBNM3l4Y",
+  "question": "how to give the right medication to the right patient?",
+  "segment_start": "00:33",
+  "segment_end": "01:01",
+  "steps_list": [
+    {
+      "step_caption": "Identify the ordered medications.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Verify the six rights of medication administration.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:57"
+    },
+    {
+      "step_caption": "Prepare the medication for the patient.",
+      "step_caption_start": "00:57",
+      "step_caption_end": "01:01"
+    }
+  ],
+  "video_length": 602
+}

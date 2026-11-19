@@ -1,0 +1,30 @@
+{
+  "sample_id": 61658,
+  "video_id": "ahqv0XT4lHg",
+  "question": "how to calibrate a medical beam scale?",
+  "segment_start": "00:08",
+  "segment_end": "02:00",
+  "steps_list": [
+    {
+      "step_caption": "Locate the calibration screw on the left side of the scale.",
+      "step_caption_start": "00:08",
+      "step_caption_end": "00:46"
+    },
+    {
+      "step_caption": "Turn the calibration screw left or right to adjust the scale's balance.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "00:51"
+    },
+    {
+      "step_caption": "Check the indicator needle to ensure it balances perfectly in the center.",
+      "step_caption_start": "00:51",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Ensure both sliding weights are set exactly to zero.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "02:00"
+    }
+  ],
+  "video_length": 119
+}

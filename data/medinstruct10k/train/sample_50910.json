@@ -1,0 +1,35 @@
+{
+  "sample_id": 50910,
+  "video_id": "ehDGB6ctQ04",
+  "question": "how to make your own ice packs?",
+  "segment_start": "01:04",
+  "segment_end": "03:20",
+  "steps_list": [
+    {
+      "step_caption": "Soak a sponge in a bowl of water.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:47"
+    },
+    {
+      "step_caption": "Put the wet sponge into a ziplock bag.",
+      "step_caption_start": "01:47",
+      "step_caption_end": "02:01"
+    },
+    {
+      "step_caption": "Put the bag containing the sponge into a second bag to avoid leaks.",
+      "step_caption_start": "02:01",
+      "step_caption_end": "02:35"
+    },
+    {
+      "step_caption": "Pour a whole bottle of dish soap into a ziplock bag.",
+      "step_caption_start": "02:35",
+      "step_caption_end": "02:57"
+    },
+    {
+      "step_caption": "Put the bag containing dish soap into a second bag to prevent leaks.",
+      "step_caption_start": "02:57",
+      "step_caption_end": "03:20"
+    }
+  ],
+  "video_length": 652
+}

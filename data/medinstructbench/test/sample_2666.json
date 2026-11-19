@@ -1,0 +1,37 @@
+{
+  "sample_id": 2666,
+  "question": "How to apply bandage over the incision?",
+  "video_id": "paMq6S_LEG8",
+  "segment_start": "02:31",
+  "segment_end": "04:09",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Cut the non-stick dressing to the proper length and width to fit the incision site.",
+      "step_caption_start": "02:31",
+      "step_caption_end": "02:45"
+    },
+    {
+      "step_caption": "Peel the cut non-stick dressing free of its backing.",
+      "step_caption_start": "02:45",
+      "step_caption_end": "02:53"
+    },
+    {
+      "step_caption": "Place the non-stick dressing over the incision without touching the wound with your fingers.",
+      "step_caption_start": "02:53",
+      "step_caption_end": "03:14"
+    },
+    {
+      "step_caption": "Apply the first strip of tape over the dressing, securing it first on the stationary part of the nose and then pulling it across onto the other side.",
+      "step_caption_start": "03:14",
+      "step_caption_end": "03:52"
+    },
+    {
+      "step_caption": "Apply a second strip of tape across the dressing on the lower nose.",
+      "step_caption_start": "03:52",
+      "step_caption_end": "04:09"
+    }
+  ],
+  "video_length": 294
+}

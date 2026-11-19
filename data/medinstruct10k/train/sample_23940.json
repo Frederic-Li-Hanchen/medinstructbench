@@ -1,0 +1,20 @@
+{
+  "sample_id": 23940,
+  "video_id": "C5B2jVLffVs",
+  "question": "how to mix the powder into the liquid?",
+  "segment_start": "02:25",
+  "segment_end": "02:52",
+  "steps_list": [
+    {
+      "step_caption": "Leave the needle in and gently move your hand to mix while holding it together.",
+      "step_caption_start": "02:25",
+      "step_caption_end": "02:37"
+    },
+    {
+      "step_caption": "Pull the plunger to draw the liquid back into the syringe when the powder is completely dissolved.",
+      "step_caption_start": "02:37",
+      "step_caption_end": "02:52"
+    }
+  ],
+  "video_length": 341
+}

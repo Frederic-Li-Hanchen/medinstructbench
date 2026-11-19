@@ -1,0 +1,25 @@
+{
+  "sample_id": 44673,
+  "video_id": "xz0eGJF6kh4",
+  "question": "how to walk with crutches?",
+  "segment_start": "01:18",
+  "segment_end": "02:41",
+  "steps_list": [
+    {
+      "step_caption": "Walk with crutches without bearing weight on the injured leg.",
+      "step_caption_start": "01:18",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Walk with crutches bearing partial weight on the injured leg.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Walk with a single crutch.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:41"
+    }
+  ],
+  "video_length": 184
+}

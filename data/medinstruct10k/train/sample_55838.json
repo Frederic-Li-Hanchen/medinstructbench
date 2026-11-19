@@ -1,0 +1,25 @@
+{
+  "sample_id": 55838,
+  "video_id": "IraCzM84Qd8",
+  "question": "how to position a goniometer for cervical range of motion assessment?",
+  "segment_start": "00:32",
+  "segment_end": "00:57",
+  "steps_list": [
+    {
+      "step_caption": "Locate the C7 spinous process.",
+      "step_caption_start": "00:32",
+      "step_caption_end": "00:43"
+    },
+    {
+      "step_caption": "Center the fulcrum over the C7 spinous process.",
+      "step_caption_start": "00:43",
+      "step_caption_end": "00:47"
+    },
+    {
+      "step_caption": "Align the moving arm with the dorsal midline of the head.",
+      "step_caption_start": "00:47",
+      "step_caption_end": "00:57"
+    }
+  ],
+  "video_length": 254
+}

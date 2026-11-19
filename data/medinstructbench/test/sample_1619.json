@@ -1,0 +1,42 @@
+{
+  "sample_id": 1619,
+  "question": "How to prevent skin cancer by applying sunscreen properly?",
+  "video_id": "xGKV8CuPgjU",
+  "segment_start": "00:07",
+  "segment_end": "00:36",
+  "tier": "A",
+  "n_annotators": 3,
+  "steps_list": [
+    {
+      "step_caption": "Apply sunscreen every day to all skin not covered by clothing.",
+      "step_caption_start": "00:07",
+      "step_caption_end": "00:15"
+    },
+    {
+      "step_caption": "Reapply sunscreen about every two hours or after swimming or sweating.",
+      "step_caption_start": "00:15",
+      "step_caption_end": "00:19"
+    },
+    {
+      "step_caption": "Use a broad-spectrum sunscreen with an SPF of at least 30.",
+      "step_caption_start": "00:19",
+      "step_caption_end": "00:27"
+    },
+    {
+      "step_caption": "Dispense about one ounce of sunscreen, a palmful, into your hand.",
+      "step_caption_start": "00:27",
+      "step_caption_end": "00:31"
+    },
+    {
+      "step_caption": "Rub the sunscreen thoroughly into the skin.",
+      "step_caption_start": "00:31",
+      "step_caption_end": "00:33"
+    },
+    {
+      "step_caption": "Apply sunscreen to the tops of the feet, neck, ears, and top of the head.",
+      "step_caption_start": "00:33",
+      "step_caption_end": "00:36"
+    }
+  ],
+  "video_length": 126
+}

@@ -1,0 +1,35 @@
+{
+  "sample_id": 62909,
+  "video_id": "J4VKg0aZTgA",
+  "question": "how to treat a bleeding wound?",
+  "segment_start": "00:36",
+  "segment_end": "01:14",
+  "steps_list": [
+    {
+      "step_caption": "Apply pressure to the wound.",
+      "step_caption_start": "00:36",
+      "step_caption_end": "00:40"
+    },
+    {
+      "step_caption": "Apply an antiseptic solution to the wound.",
+      "step_caption_start": "00:40",
+      "step_caption_end": "00:45"
+    },
+    {
+      "step_caption": "Apply an antibiotic ointment and cover the wound with a sterile bandage.",
+      "step_caption_start": "00:45",
+      "step_caption_end": "00:54"
+    },
+    {
+      "step_caption": "Keep the injured area elevated to slow swelling and prevent infection.",
+      "step_caption_start": "00:54",
+      "step_caption_end": "01:00"
+    },
+    {
+      "step_caption": "Seek professional medical care if bleeding continues or if bitten by an animal.",
+      "step_caption_start": "01:00",
+      "step_caption_end": "01:14"
+    }
+  ],
+  "video_length": 84
+}

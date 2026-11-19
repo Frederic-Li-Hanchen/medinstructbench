@@ -1,0 +1,35 @@
+{
+  "sample_id": 61564,
+  "video_id": "f2x_zdty8Uc",
+  "question": "how to care for a g-tube?",
+  "segment_start": "00:34",
+  "segment_end": "02:36",
+  "steps_list": [
+    {
+      "step_caption": "Gather the necessary cleaning supplies.",
+      "step_caption_start": "00:34",
+      "step_caption_end": "01:34"
+    },
+    {
+      "step_caption": "Greet the patient and explain the procedure.",
+      "step_caption_start": "01:34",
+      "step_caption_end": "01:52"
+    },
+    {
+      "step_caption": "Check the patient's ID band to verify their identity.",
+      "step_caption_start": "01:52",
+      "step_caption_end": "01:56"
+    },
+    {
+      "step_caption": "Expose the G-tube site.",
+      "step_caption_start": "01:56",
+      "step_caption_end": "02:02"
+    },
+    {
+      "step_caption": "Assess the skin around the G-tube stoma.",
+      "step_caption_start": "02:02",
+      "step_caption_end": "02:36"
+    }
+  ],
+  "video_length": 398
+}

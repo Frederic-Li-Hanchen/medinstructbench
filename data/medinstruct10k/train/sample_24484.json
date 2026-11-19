@@ -1,0 +1,35 @@
+{
+  "sample_id": 24484,
+  "video_id": "ZOwAHjzH4_Y",
+  "question": "how to stabilize the catheter at the insertion site?",
+  "segment_start": "14:42",
+  "segment_end": "16:15",
+  "steps_list": [
+    {
+      "step_caption": "Hold the catheter with the sterile hand and let go of the penis.",
+      "step_caption_start": "14:42",
+      "step_caption_end": "15:05"
+    },
+    {
+      "step_caption": "Insert the balloon and hold pressure.",
+      "step_caption_start": "15:05",
+      "step_caption_end": "15:26"
+    },
+    {
+      "step_caption": "Pull down at the Y site to check if it is secure.",
+      "step_caption_start": "15:26",
+      "step_caption_end": "15:36"
+    },
+    {
+      "step_caption": "Twist off the sterile water syringe.",
+      "step_caption_start": "15:36",
+      "step_caption_end": "15:55"
+    },
+    {
+      "step_caption": "Clean up the area and rip off the drape.",
+      "step_caption_start": "15:55",
+      "step_caption_end": "16:15"
+    }
+  ],
+  "video_length": 1190
+}

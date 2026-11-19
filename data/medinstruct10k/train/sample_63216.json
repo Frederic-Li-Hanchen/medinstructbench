@@ -1,0 +1,30 @@
+{
+  "sample_id": 63216,
+  "video_id": "T17Q6qCt00Q",
+  "question": "how to program the kangaroo joey pump?",
+  "segment_start": "03:50",
+  "segment_end": "06:50",
+  "steps_list": [
+    {
+      "step_caption": "Prime the pump.",
+      "step_caption_start": "03:50",
+      "step_caption_end": "04:57"
+    },
+    {
+      "step_caption": "Select the continuous or intermittent feeding mode.",
+      "step_caption_start": "04:57",
+      "step_caption_end": "05:48"
+    },
+    {
+      "step_caption": "Adjust the feed rate.",
+      "step_caption_start": "05:48",
+      "step_caption_end": "06:30"
+    },
+    {
+      "step_caption": "Set the volume to be delivered.",
+      "step_caption_start": "06:30",
+      "step_caption_end": "06:50"
+    }
+  ],
+  "video_length": 835
+}

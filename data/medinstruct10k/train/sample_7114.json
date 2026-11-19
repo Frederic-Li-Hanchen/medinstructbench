@@ -1,0 +1,20 @@
+{
+  "sample_id": 7114,
+  "video_id": "hjdIyyC8T-E",
+  "question": "how to explain a procedure to a patient?",
+  "segment_start": "01:26",
+  "segment_end": "01:41",
+  "steps_list": [
+    {
+      "step_caption": "Introduce yourself, identify the patient, explain the procedure and gain consent.",
+      "step_caption_start": "01:26",
+      "step_caption_end": "01:31"
+    },
+    {
+      "step_caption": "Assess the patient's current understanding.",
+      "step_caption_start": "01:31",
+      "step_caption_end": "01:41"
+    }
+  ],
+  "video_length": 303
+}

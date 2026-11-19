@@ -1,0 +1,30 @@
+{
+  "sample_id": 72088,
+  "video_id": "0BXNf2SY0_Y",
+  "question": "how to use a three-point crutch gait?",
+  "segment_start": "00:18",
+  "segment_end": "01:11",
+  "steps_list": [
+    {
+      "step_caption": "Upload weight to the crutches while you stroll.",
+      "step_caption_start": "00:18",
+      "step_caption_end": "00:59"
+    },
+    {
+      "step_caption": "Stand straight.",
+      "step_caption_start": "00:59",
+      "step_caption_end": "01:03"
+    },
+    {
+      "step_caption": "Ensure crutches face forward.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:06"
+    },
+    {
+      "step_caption": "Place the strap on the forearm.",
+      "step_caption_start": "01:06",
+      "step_caption_end": "01:11"
+    }
+  ],
+  "video_length": 119
+}

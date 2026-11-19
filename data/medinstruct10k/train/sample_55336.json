@@ -1,0 +1,50 @@
+{
+  "sample_id": 55336,
+  "video_id": "_pZumbBhIEw",
+  "question": "how to check if a person is dead or dying?",
+  "segment_start": "01:03",
+  "segment_end": "03:20",
+  "steps_list": [
+    {
+      "step_caption": "Remove hazardous materials, identify yourself, and ask for consent.",
+      "step_caption_start": "01:03",
+      "step_caption_end": "01:16"
+    },
+    {
+      "step_caption": "Perform a head tilt-chin lift to check and open the airway.",
+      "step_caption_start": "01:16",
+      "step_caption_end": "01:21"
+    },
+    {
+      "step_caption": "Check for breathing for 10 seconds by listening at the mouth and feeling the abdomen.",
+      "step_caption_start": "01:21",
+      "step_caption_end": "01:38"
+    },
+    {
+      "step_caption": "Check for circulation by feeling the carotid pulse.",
+      "step_caption_start": "01:38",
+      "step_caption_end": "01:44"
+    },
+    {
+      "step_caption": "Check the patient's skin temperature.",
+      "step_caption_start": "01:44",
+      "step_caption_end": "02:03"
+    },
+    {
+      "step_caption": "Prepare the CPR face shield, taking care not to contaminate the mouthpiece.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:24"
+    },
+    {
+      "step_caption": "Position the face shield correctly and seal it over the mouth and nose.",
+      "step_caption_start": "02:24",
+      "step_caption_end": "03:01"
+    },
+    {
+      "step_caption": "Have an assistant maintain the open airway while you deliver two full rescue breaths.",
+      "step_caption_start": "03:01",
+      "step_caption_end": "03:20"
+    }
+  ],
+  "video_length": 346
+}

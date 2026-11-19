@@ -1,0 +1,30 @@
+{
+  "sample_id": 14699,
+  "video_id": "paL7IDBmlGw",
+  "question": "how to handle a sterile specimen cup for a urine sample",
+  "segment_start": "03:12",
+  "segment_end": "03:26",
+  "steps_list": [
+    {
+      "step_caption": "Remove the lid from the specimen cup.",
+      "step_caption_start": "03:12",
+      "step_caption_end": "03:17"
+    },
+    {
+      "step_caption": "Avoid touching the inside of the cup and the lid.",
+      "step_caption_start": "03:17",
+      "step_caption_end": "03:21"
+    },
+    {
+      "step_caption": "Screw the lid back onto the specimen cup.",
+      "step_caption_start": "03:21",
+      "step_caption_end": "03:24"
+    },
+    {
+      "step_caption": "Remove the lid again to prepare for the sample collection.",
+      "step_caption_start": "03:24",
+      "step_caption_end": "03:26"
+    }
+  ],
+  "video_length": 350
+}

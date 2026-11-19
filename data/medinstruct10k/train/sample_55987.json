@@ -1,0 +1,35 @@
+{
+  "sample_id": 55987,
+  "video_id": "S60aOwgztv0",
+  "question": "how to measure forearm supination",
+  "segment_start": "06:25",
+  "segment_end": "07:06",
+  "steps_list": [
+    {
+      "step_caption": "Position the patient.",
+      "step_caption_start": "06:25",
+      "step_caption_end": "06:34"
+    },
+    {
+      "step_caption": "Have the patient hold a pencil.",
+      "step_caption_start": "06:34",
+      "step_caption_end": "06:38"
+    },
+    {
+      "step_caption": "Place the goniometer and measure the starting position.",
+      "step_caption_start": "06:38",
+      "step_caption_end": "06:51"
+    },
+    {
+      "step_caption": "Ask the patient to turn their palm toward the ceiling as far as possible.",
+      "step_caption_start": "06:51",
+      "step_caption_end": "06:58"
+    },
+    {
+      "step_caption": "Measure and record the ending position.",
+      "step_caption_start": "06:58",
+      "step_caption_end": "07:06"
+    }
+  ],
+  "video_length": 786
+}

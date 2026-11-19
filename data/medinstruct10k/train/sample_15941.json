@@ -1,0 +1,20 @@
+{
+  "sample_id": 15941,
+  "video_id": "PkhSIDT2AWc",
+  "question": "how to use a small goniometer to measure joint angles",
+  "segment_start": "02:03",
+  "segment_end": "02:36",
+  "steps_list": [
+    {
+      "step_caption": "Set the part of the goniometer with graduations as the stationary arm.",
+      "step_caption_start": "02:03",
+      "step_caption_end": "02:15"
+    },
+    {
+      "step_caption": "Set the part without graduations as the moving arm.",
+      "step_caption_start": "02:15",
+      "step_caption_end": "02:36"
+    }
+  ],
+  "video_length": 157
+}

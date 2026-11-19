@@ -1,0 +1,25 @@
+{
+  "sample_id": 10002,
+  "video_id": "cJXBQXn0RvM",
+  "question": "how to identify bald spots on the head?",
+  "segment_start": "00:46",
+  "segment_end": "01:42",
+  "steps_list": [
+    {
+      "step_caption": "Recognize the bald spots.",
+      "step_caption_start": "00:46",
+      "step_caption_end": "01:04"
+    },
+    {
+      "step_caption": "Use two mirrors to locate the bald spots.",
+      "step_caption_start": "01:04",
+      "step_caption_end": "01:15"
+    },
+    {
+      "step_caption": "Take a picture with a smartphone to identify the bald spots.",
+      "step_caption_start": "01:15",
+      "step_caption_end": "01:42"
+    }
+  ],
+  "video_length": 234
+}

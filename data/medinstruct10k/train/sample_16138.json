@@ -1,0 +1,35 @@
+{
+  "sample_id": 16138,
+  "video_id": "pXv_jhViUVo",
+  "question": "how to perform internal and external rotation of the leg?",
+  "segment_start": "03:07",
+  "segment_end": "04:24",
+  "steps_list": [
+    {
+      "step_caption": "Measure the leg's full extension.",
+      "step_caption_start": "03:07",
+      "step_caption_end": "03:20"
+    },
+    {
+      "step_caption": "Have the patient sit on the edge of the bed and place a towel under their knee.",
+      "step_caption_start": "03:20",
+      "step_caption_end": "03:41"
+    },
+    {
+      "step_caption": "Align the goniometer to measure the rotation.",
+      "step_caption_start": "03:41",
+      "step_caption_end": "03:59"
+    },
+    {
+      "step_caption": "Internally rotate the leg and take the measurement.",
+      "step_caption_start": "03:59",
+      "step_caption_end": "04:11"
+    },
+    {
+      "step_caption": "Externally rotate the leg and take the measurement.",
+      "step_caption_start": "04:11",
+      "step_caption_end": "04:24"
+    }
+  ],
+  "video_length": 264
+}
