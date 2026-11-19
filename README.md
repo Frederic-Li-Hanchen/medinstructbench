@@ -21,8 +21,8 @@ starts at its first appearance in any of these modalities.
 | MedInstruct10K | training | 10,441 | HealthVidQA |
 
 The annotations are in [`data/`](data/README.md), one JSON file per question–clip pair. The videos
-are not redistributed; the list of YouTube video IDs and the scripts to download and prepare them
-are *(coming)*.
+are not redistributed: [`preprocessing/`](preprocessing/README.md) downloads them from YouTube and
+extracts the frames used by the models.
 
 ## Evaluation
 

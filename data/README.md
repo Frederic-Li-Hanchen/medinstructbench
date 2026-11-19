@@ -31,8 +31,9 @@ One JSON file per question–clip pair, `sample_<sample_id>.json`:
 | `video_id` | YouTube ID of the source video. |
 | `segment_start`, `segment_end` | Clip bounds, `MM:SS` in the time of the full video. |
 | `steps_list` | Ground-truth steps in temporal order: imperative caption, start and end (`MM:SS`, video time). |
-| `video_length` | Duration of the full video in seconds (missing for 3 test clips). |
+| `video_length` | Duration of the full video in seconds, as recorded at annotation time. |
 | `tier` | Test set only: annotation tier, A to D (see the supplementary material, Section B). |
 | `n_annotators` | Test set only: number of human annotations behind the clip. |
 
-The videos themselves are not redistributed.
+The videos themselves are not redistributed; [`preprocessing/`](../preprocessing/README.md)
+downloads and prepares them.
