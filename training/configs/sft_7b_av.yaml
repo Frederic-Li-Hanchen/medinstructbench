@@ -1,0 +1,39 @@
+# SFT of Qwen2.5-Omni-7B, input A+V (Suppl. Table E.2).
+# Run: torchrun --nproc_per_node=3 training/sft/train.py training/configs/sft_7b_av.yaml \
+#        --model_name_or_path <Qwen2.5-Omni-7B> --output_dir runs/sft_7b_av
+modal_type: av
+# LoRA on the audio encoder attention (Config B): rank 64, alpha 128, learning rate x 0.1
+audio_lora_rank: 64
+audio_lora_alpha: 128
+audio_lr_ratio: 0.1
+audio_proj_lora: false
+# Data
+train_gt_dir: data/medinstruct10k/train
+video_dirs: data/videos
+frames_dir: data/frames
+max_end_overshoot: 2.0
+max_prompt_len: 32768
+# LoRA on the LLM (rank 64, alpha 64, dropout 0.05)
+lora_rank: 64
+lora_alpha: 64
+lora_dropout: 0.05
+freeze_vision_encoder: true
+freeze_audio_encoder: true
+# Optimisation: AdamW, no weight decay, gradient clipping 1.0 (zero2.json)
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 5   # 3 GPUs x 5 = batch 15; keep GPUs x accumulation = 15
+num_train_epochs: 3
+learning_rate: 1.0e-4
+warmup_ratio: 0.05
+lr_scheduler_type: cosine
+bf16: true
+gradient_checkpointing: true
+attn_implementation: flash_attention_2
+deepspeed: training/configs/zero2.json
+seed: 42
+# The paper's runs logged a loss on a held-out set after each epoch; it does not affect
+# training (the last checkpoint is used), so evaluation is off here.
+eval_strategy: "no"
+save_strategy: epoch
+logging_steps: 1
+report_to: tensorboard

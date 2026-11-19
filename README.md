@@ -37,6 +37,13 @@ python eval/score.py --gt_dir data/medinstructbench/test --pred_dir <predictions
 The prediction format, the metrics and their settings are described in
 [`eval/README.md`](eval/README.md).
 
+## Training and inference
+
+- [`training/`](training/README.md): SFT and GRPO of Qwen2.5-Omni-7B with LoRA, one config file
+  per run of the paper, and the merge of the adapters.
+- [`inference/`](inference/README.md): inference of zero-shot and fine-tuned Qwen2.5-Omni models.
+- `scripts/train_and_evaluate.sh`: SFT, GRPO, inference and scoring for one input modality.
+
 ## Released results and models
 
 - [`results/`](results/README.md): the outputs of every evaluated model on the test set (one zip

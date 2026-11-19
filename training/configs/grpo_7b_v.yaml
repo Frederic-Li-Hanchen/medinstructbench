@@ -1,0 +1,50 @@
+# GRPO of the SFT model, input V (Suppl. Table E.3).
+# Run: torchrun --nproc_per_node=3 training/grpo/train.py training/configs/grpo_7b_v.yaml \
+#        --model_name_or_path runs/sft_7b_v_merged --output_dir runs/grpo_7b_v
+modal_type: v
+# Data
+train_gt_dir: data/medinstruct10k/train
+video_dirs: data/videos
+frames_dir: data/frames
+max_end_overshoot: 2.0
+min_gt_steps: 2               # single-step clips are not used
+max_segment_duration: 300       # seconds, 0 = no limit
+max_prompt_len: 12288         # longer inputs are skipped
+# Policy: new LoRA on the LLM of the merged SFT model, which is also the reference model
+lora_rank: 64
+lora_alpha: 128
+lora_dropout: 0.05
+freeze_vision_encoder: true
+freeze_audio_encoder: true
+# GRPO
+num_generations: 8
+max_completion_length: 2048
+temperature: 1.0
+beta: 0.04
+# Rewards: IoU with exponential boundary penalty (lambda 2), caption (ROUGE-L), step count (mu 1)
+iou_mode: v2_exp
+iou_lambda: 2.0
+matching: hungarian
+caption_metric: rouge_l
+count_reward_mu: 1.0
+format_weight: 0.0
+iou_weight: 0.7
+caption_weight: 0.2
+count_weight: 0.1
+boundary_weight: 0.0
+# Optimisation
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 5   # 3 GPUs x 5 = batch 15; keep GPUs x accumulation = 15
+num_train_epochs: 1
+learning_rate: 1.0e-5
+warmup_ratio: 0.05
+lr_scheduler_type: cosine
+bf16: true
+gradient_checkpointing: true
+attn_implementation: flash_attention_2
+deepspeed: training/configs/zero2.json
+seed: 42
+eval_strategy: "no"
+save_strategy: epoch
+logging_steps: 1
+report_to: tensorboard

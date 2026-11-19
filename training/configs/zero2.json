@@ -1,0 +1,26 @@
+{
+  "_comment": "DeepSpeed ZeRO-2 config for Qwen2.5-Omni GRPO training on H100 (4 x 80 GB).",
+  "_comment2": "ZeRO-2 shards optimizer states and gradients across GPUs but keeps the full",
+  "_comment3": "model on every GPU.  For 7B at bfloat16 (~14 GB) this is sufficient for 4x80GB.",
+
+  "zero_optimization": {
+    "stage": 2,
+    "allgather_partitions": true,
+    "allgather_bucket_size": 5e8,
+    "overlap_comm": false,
+    "reduce_scatter": true,
+    "reduce_bucket_size": 5e8,
+    "contiguous_gradients": false,
+    "ignore_unused_parameters": true
+  },
+
+  "bf16": {
+    "enabled": "auto"
+  },
+
+  "gradient_clipping": 1.0,
+  "train_micro_batch_size_per_gpu": "auto",
+  "gradient_accumulation_steps": "auto",
+  "steps_per_print": 10,
+  "wall_clock_breakdown": false
+}
