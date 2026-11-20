@@ -65,11 +65,16 @@ The prediction format, the metrics and their settings are described in
 | `inference/` | Qwen2.5-Omni inference |
 | `baselines/` | Wrappers and environments of the compared models |
 | `analysis/` | Scripts that rebuild the tables of the paper and the supplementary |
-| `docker/` | Container definitions of the training and transcription environments |
+| `docker/` | Container image of the training and inference environment |
 | `scripts/` | Launch scripts for each stage |
 | `tests/` | Unit tests |
 
-Folders appear as their content is added.
+## Environment
+
+[`docker/Dockerfile`](docker/Dockerfile) builds the environment of the paper's training and
+inference runs, with every Python package pinned to the version used. The scorer only needs the
+packages of `eval/requirements.txt`, and each baseline has its own environment
+([`baselines/`](baselines/README.md)).
 
 ## Licence
 

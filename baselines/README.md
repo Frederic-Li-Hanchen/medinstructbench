@@ -64,7 +64,8 @@ $UV venv --python 3.11 .venv-timechatcap && $UV pip install --python .venv-timec
   without setuptools.
 - If faster-whisper cannot find cuDNN (`libcudnn_ops.so.9`), add the environment's
   `site-packages/nvidia/cudnn/lib` and `site-packages/nvidia/cublas/lib` to `LD_LIBRARY_PATH`.
-- Stage 2 of the cascade runs in the environment of the training and inference code.
+- Stage 2 of the cascade runs in the environment of the training and inference code
+  ([`docker/Dockerfile`](../docker/Dockerfile)).
 
 ## 3. Model weights (`hf_weights/`)
 
@@ -73,7 +74,7 @@ The revisions used for the paper:
 | Model | Hugging Face repository | Revision |
 | --- | --- | --- |
 | Qwen2.5-7B-Instruct | `Qwen/Qwen2.5-7B-Instruct` | `a09a35458c702b33eeacc393d103063234e8bc28` |
-| Qwen3-32B | `Qwen/Qwen3-32B` | *(to be added)* |
+| Qwen3-32B | `Qwen/Qwen3-32B` | `9216db5781bf21249d130ec9da846c4624c16137` |
 | TRACE | `Yongxin-Guo/trace-ft-youcook2` | `cc37c15f8e1a1f974fb57270b2a7bff782f68bfd` |
 | CLIP vision encoder of TRACE | `openai/clip-vit-large-patch14-336` | `ce19dc912ca5cd21c8a653c79e251e808ccabcd1` |
 | ChronusOmni (includes its Whisper and BEATs encoders) | `mxxxxxxxxxxxxxxxxx/ChronusOmni` | `7ffb0916d49ae31d5d381d58dd7d0a40d6776d01` |

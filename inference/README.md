@@ -12,7 +12,7 @@ python eval/score.py --gt_dir data/medinstructbench/test --pred_dir output/grpo_
 ```
 
 - `--model_path`: a full checkpoint, either the base model (zero-shot runs) or a fine-tuned model
-  merged with its LoRA adapters *(merge script coming with the training code)*.
+  merged with its LoRA adapters ([`training/merge_lora.py`](../training/merge_lora.py)).
 - `--modality`: `av` (audio and video), `a` (audio only) or `v` (video only). It selects the
   prompt variant of [`training/prompts.py`](../training/prompts.py) and the model inputs.
 - `--frames_dir`: frames extracted at 0.2 fps with
