@@ -21,6 +21,16 @@ python eval/score.py --gt_dir data/medinstructbench/test --pred_dir /tmp/predict
 
 The result equals `metrics/grpo_7b_av.json` (apart from the recorded package versions).
 
+Inspect outputs clip by clip with `analysis/view_samples.py` (HTML page with the ground truth and
+predicted steps) or `analysis/plot_timelines.py` (vector figure of the ground truth and several
+models' steps on a timeline, as in the qualitative examples of the supplementary):
+
+```bash
+python analysis/plot_timelines.py --clips 1823 1632 2351 \
+    --rows Base=/tmp/predictions/base_7b_av SFT=/tmp/predictions/sft_7b_av \
+           SFT+GRPO=/tmp/predictions/grpo_7b_av --output timelines.pdf
+```
+
 ## Runs
 
 | Run | Model | Input | Prompt | Paper |
