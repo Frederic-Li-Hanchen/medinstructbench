@@ -36,4 +36,5 @@ One JSON file per question–clip pair, `sample_<sample_id>.json`:
 | `n_annotators` | Test set only: number of human annotations behind the clip. |
 
 The videos themselves are not redistributed; [`preprocessing/`](../preprocessing/README.md)
-downloads and prepares them.
+downloads and prepares them. `availability.csv` lists which videos were still public on YouTube
+on 2026-11-20 (13 of the 737 test videos and 68 of the 3,548 training videos were not).
