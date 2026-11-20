@@ -41,6 +41,14 @@ def merge(adapter_path: str, base_path: str, output_path: str) -> None:
     from peft import LoraConfig, get_peft_model, set_peft_model_state_dict
     from transformers import Qwen2_5OmniForConditionalGeneration, Qwen2_5OmniProcessor
 
+    # Qwen2.5-Omni's from_pretrained requires spk_dict.pt (speaker data of the speech output,
+    # unused here), which merged checkpoints do not contain: create an empty one, as
+    # training/grpo/train.py does for its model.
+    spk_dict = Path(base_path) / "spk_dict.pt"
+    if Path(base_path).is_dir() and not spk_dict.exists():
+        torch.save({}, spk_dict)
+        logger.info("Created an empty %s.", spk_dict)
+
     logger.info("Loading base model from %s …", base_path)
     model = Qwen2_5OmniForConditionalGeneration.from_pretrained(
         base_path,
