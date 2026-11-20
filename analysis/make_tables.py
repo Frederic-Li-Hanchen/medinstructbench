@@ -3,9 +3,10 @@
 Usage:
     python analysis/make_tables.py [--metrics_dir results/metrics] [--output tables.tex]
 
-Writes LaTeX for Table 2 (main results), the modality ablation (Suppl. F.1), the time-matched
-IoU (Suppl. D.3) and the granularity-weighted captioning metrics (Suppl. D.4). Runs whose metric
-file is missing are shown as "--". Best values are in bold (for Delta: closest to 0).
+Writes LaTeX for Table 2 (main results), the modality ablation (Suppl. F.1), the trivial
+baselines (Suppl. D.2; metric files from analysis/trivial_baselines.py), the time-matched IoU
+(Suppl. D.3) and the granularity-weighted captioning metrics (Suppl. D.4). Runs whose metric file
+is missing are shown as "--". Best values are in bold (for Delta: closest to 0).
 """
 
 import argparse
@@ -147,6 +148,37 @@ def ranked_table(groups, data, columns):
     return lines, vals
 
 
+TRIVIAL_ROWS = [
+    [("Single step", "trivial_single_step"), (r"Uniform, $k=4$", "trivial_uniform_k4"),
+     (r"Uniform, $k=m_v$ (oracle)", "trivial_uniform_oracle")],
+    [("Ours (SFT+GRPO 7B)", "grpo_7b_av")],
+]
+
+
+def trivial_table(data):
+    """Rows of Suppl. D.2: 3 decimals, 2 for Delta and Delta_a; means of the per-clip scores."""
+    runs = [run for grp in TRIVIAL_ROWS for _, run in grp]
+    vals = {r: {k: float(np.mean([s[k] for s in data[r]["samples"]])) for k, _, _ in COLUMNS}
+            if r in data else None for r in runs}
+    best = {k: best_value([vals[r][k] if vals[r] else None for r in runs], mode)
+            for k, _, mode in COLUMNS}
+    lines = [" & ".join(["Prediction"] + [h for _, h, _ in COLUMNS]) + r" \\", r"\midrule"]
+    for gi, grp in enumerate(TRIVIAL_ROWS):
+        if gi:
+            lines.append(r"\midrule")
+        for label, run in grp:
+            cells = []
+            for k, _, _ in COLUMNS:
+                v = vals[run][k] if vals[run] else None
+                digits = 2 if k in ("step_count_diff", "abs_step_count_diff") else 3
+                # compare at the printed precision, so that ties (e.g. 0.00) are all bold
+                bold = v is not None and round(v, digits) == round(best[k], digits)
+                cells.append(fmt(None if v is None else (0.0 if round(v, digits) == 0 else v),
+                                 digits, bold=bold))
+            lines.append(" & ".join([label] + cells) + r" \\")
+    return lines
+
+
 def wrap(caption_comment, spec, header_lines, body):
     return ([f"% {caption_comment}", rf"\begin{{tabular}}{{{spec}}}", r"\toprule"] + header_lines
             + body + [r"\bottomrule", r"\end{tabular}", ""])
@@ -158,7 +190,8 @@ def main() -> None:
     p.add_argument("--output", default=None, help="Also write the tables to this file.")
     args = p.parse_args()
     data = load(Path(args.metrics_dir))
-    known = {row[-1] for groups in (MAIN_ROWS, MODALITY_ROWS, SUPP_ROWS) for g in groups for row in g}
+    known = {row[-1] for groups in (MAIN_ROWS, MODALITY_ROWS, SUPP_ROWS, TRIVIAL_ROWS)
+             for g in groups for row in g}
     missing = sorted(known - set(data))
 
     out = []
@@ -179,6 +212,13 @@ def main() -> None:
         ("bert_score_w", r"BERTScore$^{(w)}$ $\uparrow$", 3, True)])
     out += wrap("Suppl. D.4: captioning metrics with granularity weighting (rank)",
                 "lc c cccc", [], d4)
+
+    out += wrap("Suppl. D.2: trivial baselines (analysis/trivial_baselines.py) and our model",
+                "l cccc cc ccc",
+                [r" & \multicolumn{4}{c}{Temporal grounding} & \multicolumn{2}{c}{Granularity} & "
+                 r"\multicolumn{3}{c}{Captioning} \\",
+                 r"\cmidrule(lr){2-5} \cmidrule(lr){6-7} \cmidrule(lr){8-10}"],
+                trivial_table(data))
 
     base = [r for _, _, r in SUPP_ROWS[0] if v3[r]]
     if len(base) > 2:

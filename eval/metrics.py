@@ -257,6 +257,13 @@ def score_clip(gt_steps: list, pred_steps, scorer, details: bool = False) -> Dic
     empty prediction, which scores 0 everywhere (Delta = -m)."""
     gt = steps_to_segments(gt_steps)
     pred = steps_to_segments(pred_steps if isinstance(pred_steps, list) else [])
+    return score_segments(gt, pred, scorer, details=details)
+
+
+def score_segments(gt: List[Segment], pred: List[Segment], scorer,
+                   details: bool = False) -> Dict[str, Any]:
+    """All metrics of one clip from segments {caption, t_start, t_end} (seconds, may be
+    fractional), e.g. synthetic predictions that are not written as MM:SS steps."""
     m, n = len(gt), len(pred)
     out: Dict[str, Any] = {"n_gt": m, "n_pred": n}
 
