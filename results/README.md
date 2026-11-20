@@ -41,5 +41,10 @@ The result equals `metrics/grpo_7b_av.json` (apart from the recorded package ver
 | `timechat-captioner` | TimeChat-Captioner-GRPO-7B | A+V | native | Table 2, D.3, D.4 |
 | `medgrpo` | MedGRPO (uAI-NEXUS-MedVLM-1.0a-7B-RL) | V | ours | Table 2, D.3, D.4 |
 
+The metric files `trivial_single_step`, `trivial_uniform_k4` and `trivial_uniform_oracle` hold the
+trivial baselines of Suppl. D.2 (one step per clip; 4 equal steps; as many equal steps as the
+ground truth, all with a generic caption), built by `analysis/trivial_baselines.py`; they have no
+prediction archive, since their boundaries are fractional seconds.
+
 Still to be added: the Qwen2.5-Omni-3B runs (zero-shot, SFT, SFT + GRPO) of Table 2 and the
 reward ablation (F.2). Their rows are shown as `--` until then.
