@@ -36,9 +36,36 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 
+_PEFT_META = {"peft_type", "base_model_name_or_path", "revision", "auto_mapping"}
+
+
+def lora_config_from_dict(adapter_cfg: dict):
+    """LoraConfig of an adapter_config.json, tolerant of newer PEFT versions: fields unknown to the
+    installed PEFT are dropped when unset (None, False or empty: the feature was not used, so the
+    LoRA computation is unchanged); an unknown field that is set is an error."""
+    import dataclasses
+    from peft import LoraConfig
+
+    known = {f.name for f in dataclasses.fields(LoraConfig)}
+    kwargs, dropped = {}, []
+    for k, v in adapter_cfg.items():
+        if k in _PEFT_META:
+            continue
+        if k in known:
+            kwargs[k] = v
+        elif v in (None, False, "", [], {}):
+            dropped.append(k)
+        else:
+            raise ValueError(f"adapter_config.json sets {k}={v!r}, which this PEFT version does not "
+                             f"support: install the PEFT version the adapter was trained with")
+    if dropped:
+        logger.info("Ignored unset fields of a newer PEFT version: %s", ", ".join(dropped))
+    return LoraConfig(**kwargs)
+
+
 def merge(adapter_path: str, base_path: str, output_path: str) -> None:
     """Load base model, apply LoRA adapter, merge, and save."""
-    from peft import LoraConfig, get_peft_model, set_peft_model_state_dict
+    from peft import get_peft_model, set_peft_model_state_dict
     from transformers import Qwen2_5OmniForConditionalGeneration, Qwen2_5OmniProcessor
 
     # Qwen2.5-Omni's from_pretrained requires spk_dict.pt (speaker data of the speech output,
@@ -78,8 +105,7 @@ def merge(adapter_path: str, base_path: str, output_path: str) -> None:
             base_path,
         )
 
-    _PEFT_META = {"peft_type", "base_model_name_or_path", "revision", "auto_mapping"}
-    lora_config = LoraConfig(**{k: v for k, v in adapter_cfg.items() if k not in _PEFT_META})
+    lora_config = lora_config_from_dict(adapter_cfg)
     model = get_peft_model(model, lora_config)
 
     safetensors_path = os.path.join(adapter_path, "adapter_model.safetensors")
