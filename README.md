@@ -3,8 +3,8 @@
 Code and data for **MedInstructBench: Vision-Audio-Language Benchmark Towards Procedural Step
 Segmentation and Captioning in Medical Instructional Videos**.
 
-> This repository is being assembled for the review of the paper. Sections marked *(coming)* are
-> not filled yet.
+> The outputs of the Qwen2.5-Omni-3B models and of the reward ablation (supplementary, F.2) will be
+> added to `results/` shortly.
 
 ## Task
 
@@ -51,7 +51,16 @@ The prediction format, the metrics and their settings are described in
   tables of the paper and the supplementary from the metric files.
 - `data/transcripts_whisperx.zip`: the WhisperX large-v3 transcripts of the 737 test videos, used
   by the ASR + LLM cascade baselines.
-- The fine-tuned Qwen2.5-Omni adapters will be published on Hugging Face *(coming)*.
+- The fine-tuned Qwen2.5-Omni-7B models, as LoRA adapters on Hugging Face. Each repository holds
+  the SFT adapter (`sft/`, to merge into Qwen2.5-Omni-7B) and the GRPO adapter (`grpo/`, to merge
+  into the merged SFT model); merged with `training/merge_lora.py`, they give exactly the models
+  evaluated in the paper. Usage is described in each model card.
+
+  | Input | Repository |
+  | --- | --- |
+  | A+V | [`medinstructbench/medinstructbench-omni-7b-av`](https://huggingface.co/medinstructbench/medinstructbench-omni-7b-av) |
+  | A | [`medinstructbench/medinstructbench-omni-7b-a`](https://huggingface.co/medinstructbench/medinstructbench-omni-7b-a) |
+  | V | [`medinstructbench/medinstructbench-omni-7b-v`](https://huggingface.co/medinstructbench/medinstructbench-omni-7b-v) |
 
 ## Repository layout
 
