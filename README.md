@@ -51,16 +51,17 @@ The prediction format, the metrics and their settings are described in
   tables of the paper and the supplementary from the metric files.
 - `data/transcripts_whisperx.zip`: the WhisperX large-v3 transcripts of the 737 test videos, used
   by the ASR + LLM cascade baselines.
-- The fine-tuned Qwen2.5-Omni-7B models, as LoRA adapters on Hugging Face. Each repository holds
-  the SFT adapter (`sft/`, to merge into Qwen2.5-Omni-7B) and the GRPO adapter (`grpo/`, to merge
-  into the merged SFT model); merged with `training/merge_lora.py`, they give exactly the models
-  evaluated in the paper. Usage is described in each model card.
+- The fine-tuned Qwen2.5-Omni models, as LoRA adapters on Hugging Face. Each repository holds the
+  SFT adapter (`sft/`, to merge into the base Qwen2.5-Omni model) and the GRPO adapter (`grpo/`, to
+  merge into the merged SFT model); merged with `training/merge_lora.py`, they give exactly the
+  models evaluated in the paper. Usage is described in each model card.
 
-  | Input | Repository |
-  | --- | --- |
-  | A+V | [`medinstructbench/medinstructbench-omni-7b-av`](https://huggingface.co/medinstructbench/medinstructbench-omni-7b-av) |
-  | A | [`medinstructbench/medinstructbench-omni-7b-a`](https://huggingface.co/medinstructbench/medinstructbench-omni-7b-a) |
-  | V | [`medinstructbench/medinstructbench-omni-7b-v`](https://huggingface.co/medinstructbench/medinstructbench-omni-7b-v) |
+  | Model | Input | Repository |
+  | --- | --- | --- |
+  | 7B | A+V | [`medinstructbench/medinstructbench-omni-7b-av`](https://huggingface.co/medinstructbench/medinstructbench-omni-7b-av) |
+  | 7B | A | [`medinstructbench/medinstructbench-omni-7b-a`](https://huggingface.co/medinstructbench/medinstructbench-omni-7b-a) |
+  | 7B | V | [`medinstructbench/medinstructbench-omni-7b-v`](https://huggingface.co/medinstructbench/medinstructbench-omni-7b-v) |
+  | 3B | A+V | [`medinstructbench/medinstructbench-omni-3b-av`](https://huggingface.co/medinstructbench/medinstructbench-omni-3b-av) |
 
 ## Repository layout
 
