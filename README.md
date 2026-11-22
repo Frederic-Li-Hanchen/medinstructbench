@@ -59,6 +59,7 @@ The prediction format, the metrics and their settings are described in
   | 7B | A | [`medinstructbench/medinstructbench-omni-7b-a`](https://huggingface.co/medinstructbench/medinstructbench-omni-7b-a) |
   | 7B | V | [`medinstructbench/medinstructbench-omni-7b-v`](https://huggingface.co/medinstructbench/medinstructbench-omni-7b-v) |
   | 3B | A+V | [`medinstructbench/medinstructbench-omni-3b-av`](https://huggingface.co/medinstructbench/medinstructbench-omni-3b-av) |
+  | 7B, temporal reward only (reward ablation) | A+V | [`medinstructbench/medinstructbench-omni-7b-av-iou-only`](https://huggingface.co/medinstructbench/medinstructbench-omni-7b-av-iou-only) |
 
 ## Repository layout
 
