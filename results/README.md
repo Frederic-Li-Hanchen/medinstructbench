@@ -50,11 +50,19 @@ python analysis/plot_timelines.py --clips 1823 1632 2351 \
 | `chronusomni` | ChronusOmni | A+V | native | Table 2, D.3, D.4 |
 | `timechat-captioner` | TimeChat-Captioner-GRPO-7B | A+V | native | Table 2, D.3, D.4 |
 | `medgrpo` | MedGRPO (uAI-NEXUS-MedVLM-1.0a-7B-RL) | V | ours | Table 2, D.3, D.4 |
+| `base_3b_av` | Qwen2.5-Omni-3B, zero-shot | A+V | ours | Table 2 |
+| `sft_3b_av` | Qwen2.5-Omni-3B, SFT | A+V | ours | Table 2 |
+| `grpo_3b_av` | Qwen2.5-Omni-3B, SFT + GRPO | A+V | ours | Table 2 |
 
 The metric files `trivial_single_step`, `trivial_uniform_k4` and `trivial_uniform_oracle` hold the
 trivial baselines of Suppl. D.2 (one step per clip; 4 equal steps; as many equal steps as the
 ground truth, all with a generic caption), built by `analysis/trivial_baselines.py`; they have no
 prediction archive, since their boundaries are fractional seconds.
 
-Still to be added: the Qwen2.5-Omni-3B runs (zero-shot, SFT, SFT + GRPO) of Table 2 and the
-reward ablation (F.2). Their rows are shown as `--` until then.
+The 3B rows of Table 2 in the submitted paper were scored with the standard BERTScore tokenization
+(`--tokenization standard`, see [`eval/README.md`](../eval/README.md)), the other rows with the
+default one. The metric files here all use the default, so their 3B values differ from the
+printed ones by up to 0.011 on IoU, BLEU-4, ROUGE-L and BERTScore; mIoU, J₁, J₃, Δ and Δa are
+identical. Rescoring with `--tokenization standard` reproduces the printed 3B values.
+
+Still to be added: the reward ablation (F.2).

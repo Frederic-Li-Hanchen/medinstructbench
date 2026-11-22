@@ -74,6 +74,8 @@ def main() -> int:
     p.add_argument("--output", default="timelines.pdf", help="PDF (a PNG preview is saved next to it).")
     p.add_argument("--width", type=float, default=6.9, help="Figure width in inches (6.9 = CVPR page).")
     p.add_argument("--no_scores", action="store_true", help="Do not compute and show the IoU.")
+    p.add_argument("--time_matched", action="store_true",
+                   help="Also show the time-matched IoU (IoU_t), next to the caption-matched IoU.")
     args = p.parse_args()
     if args.titles and len(args.titles) != len(args.clips):
         p.error("--titles needs one title per clip")
@@ -108,15 +110,19 @@ def main() -> int:
             y = (n - 1 - r) * (row_h + gap)
             ax.text(-0.012 * dur, y + row_h / 2, label, ha="right", va="center", fontsize=6.6,
                     fontweight="bold" if r in (0, n - 1) else "normal")
+            plural = lambda k: f"{k} step" + ("" if k == 1 else "s")
             if folder is None:
-                steps, right = gt_steps, f"{len(gt_steps)} steps"
+                steps, right = gt_steps, plural(len(gt_steps))
             else:
                 path = Path(folder) / f"sample_{sid}_output.json"
                 pred = json.load(open(path)).get("model_output", []) if path.exists() else []
                 steps = to_rel(pred, off)
-                right = f"{len(steps)} steps"
+                right = plural(len(steps))
                 if scorer is not None:
-                    right += f", IoU {score_clip(gt['steps_list'], pred, scorer)['iou']:.2f}"
+                    sc = score_clip(gt["steps_list"], pred, scorer)
+                    right += f", IoU {sc['iou']:.2f}"
+                    if args.time_matched:
+                        right += f", IoU$_t$ {sc['iou_time_matched']:.2f}"
             if not steps:
                 ax.text(dur / 2, y + row_h / 2, "(no valid output)", ha="center", va="center",
                         fontsize=fs, style="italic", color="#666666")
@@ -142,7 +148,8 @@ def main() -> int:
             ax.spines[side].set_visible(False)
         ax.tick_params(axis="x", labelsize=6, length=2, pad=1)
         ax.set_xlabel("Time from the clip start (s)", fontsize=6, labelpad=1)
-    fig.subplots_adjust(left=0.09, right=0.88, top=0.95, bottom=0.07, hspace=0.62)
+    fig.subplots_adjust(left=0.09, right=0.83 if args.time_matched else 0.88, top=0.95, bottom=0.07,
+                        hspace=0.62)
     Path(args.output).parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(args.output)
     fig.savefig(Path(args.output).with_suffix(".png"), dpi=200)

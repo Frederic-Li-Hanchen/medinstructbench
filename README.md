@@ -3,8 +3,7 @@
 Code and data for **MedInstructBench: Vision-Audio-Language Benchmark Towards Procedural Step
 Segmentation and Captioning in Medical Instructional Videos**.
 
-> The outputs of the Qwen2.5-Omni-3B models and of the reward ablation (supplementary, F.2) will be
-> added to `results/` shortly.
+> The outputs of the reward ablation (supplementary, F.2) will be added to `results/` shortly.
 
 ## Task
 
