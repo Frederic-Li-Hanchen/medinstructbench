@@ -44,6 +44,7 @@ python analysis/plot_timelines.py --clips 1823 1632 2351 \
 | `grpo_7b_av` | Qwen2.5-Omni-7B, SFT + GRPO | A+V | ours | Table 2, F.1, D.3, D.4 |
 | `grpo_7b_a` | Qwen2.5-Omni-7B, SFT + GRPO | A | ours (audio) | F.1 |
 | `grpo_7b_v` | Qwen2.5-Omni-7B, SFT + GRPO | V | ours (video) | F.1 |
+| `grpo_7b_av_iou-only` | Qwen2.5-Omni-7B, SFT + GRPO with the temporal reward only | A+V | ours | F.2 |
 | `cascade_qwen2.5-7b` | WhisperX large-v3 + Qwen2.5-7B-Instruct | T | ours (transcript) | Table 2, D.3, D.4 |
 | `cascade_qwen3-32b` | WhisperX large-v3 + Qwen3-32B | T | ours (transcript) | Table 2, D.3, D.4 |
 | `trace` | TRACE, checkpoint trace-ft-youcook2 | V | native + question | Table 2, D.3, D.4 |
@@ -64,5 +65,3 @@ The 3B rows of Table 2 in the submitted paper were scored with the standard BERT
 default one. The metric files here all use the default, so their 3B values differ from the
 printed ones by up to 0.011 on IoU, BLEU-4, ROUGE-L and BERTScore; mIoU, J₁, J₃, Δ and Δa are
 identical. Rescoring with `--tokenization standard` reproduces the printed 3B values.
-
-Still to be added: the reward ablation (F.2).

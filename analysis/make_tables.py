@@ -3,7 +3,8 @@
 Usage:
     python analysis/make_tables.py [--metrics_dir results/metrics] [--output tables.tex]
 
-Writes LaTeX for Table 2 (main results), the modality ablation (Suppl. F.1), the trivial
+Writes LaTeX for Table 2 (main results), the modality ablation (Suppl. F.1), the reward ablation
+(Suppl. F.2), the trivial
 baselines (Suppl. D.2; metric files from analysis/trivial_baselines.py), the time-matched IoU
 (Suppl. D.3) and the granularity-weighted captioning metrics (Suppl. D.4). Runs whose metric file
 is missing are shown as "--". Best values are in bold (for Delta: closest to 0).
@@ -35,6 +36,12 @@ MAIN_ROWS = [
 MODALITY_ROWS = [
     [(t, i, f"{r}_7b_{m}") for i, m in (("V", "v"), ("A", "a"), ("A+V", "av"))]
     for t, r in (("Base", "base"), ("SFT", "sft"), ("SFT+GRPO", "grpo"))
+]
+# Supplementary F.2 rows (Qwen2.5-Omni-7B, A+V): (training, rewards, run).
+REWARD_ROWS = [
+    [("SFT", "--", "sft_7b_av")],
+    [("SFT+GRPO", r"$r_{temp}$, $r_{sem}$, $r_{step}$", "grpo_7b_av"),
+     ("SFT+GRPO", r"$r_{temp}$ only", "grpo_7b_av_iou-only")],
 ]
 # Supplementary D.3 and D.4 rows: (label, input, run); "Ours" rows are not baselines.
 SUPP_ROWS = [
@@ -190,7 +197,7 @@ def main() -> None:
     p.add_argument("--output", default=None, help="Also write the tables to this file.")
     args = p.parse_args()
     data = load(Path(args.metrics_dir))
-    known = {row[-1] for groups in (MAIN_ROWS, MODALITY_ROWS, SUPP_ROWS, TRIVIAL_ROWS)
+    known = {row[-1] for groups in (MAIN_ROWS, MODALITY_ROWS, REWARD_ROWS, SUPP_ROWS, TRIVIAL_ROWS)
              for g in groups for row in g}
     missing = sorted(known - set(data))
 
@@ -202,6 +209,10 @@ def main() -> None:
                 [" &" + GROUP_HEADER, r"\cmidrule(lr){4-7} \cmidrule(lr){8-9} \cmidrule(lr){10-12}"],
                 metric_table([[(t, i, "", run) for t, i, run in g] for g in MODALITY_ROWS],
                              data, ["Training", "Input", ""], signed_delta=False))
+    out += wrap("Suppl. F.2: reward ablation, Qwen2.5-Omni-7B, A+V", "llc cccc cc ccc",
+                [" &" + GROUP_HEADER, r"\cmidrule(lr){4-7} \cmidrule(lr){8-9} \cmidrule(lr){10-12}"],
+                metric_table([[(t, r, "", run) for t, r, run in g] for g in REWARD_ROWS],
+                             data, ["Training", "Rewards", ""], signed_delta=True))
     d3, v3 = ranked_table(SUPP_ROWS, data, [("iou", r"IoU $\uparrow$", 3, True),
                                             ("iou_time_matched", r"IoU$_t$ $\uparrow$", 3, True)])
     out += wrap("Suppl. D.3: caption-matched and time-matched IoU (rank)", "lc cc", [], d3)

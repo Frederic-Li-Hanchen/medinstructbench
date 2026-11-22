@@ -3,8 +3,6 @@
 Code and data for **MedInstructBench: Vision-Audio-Language Benchmark Towards Procedural Step
 Segmentation and Captioning in Medical Instructional Videos**.
 
-> The outputs of the reward ablation (supplementary, F.2) will be added to `results/` shortly.
-
 ## Task
 
 Given a health question and its answer clip from a medical instructional video, a model segments
