@@ -19,7 +19,9 @@ starts at its first appearance in any of these modalities.
 
 The annotations are in [`data/`](data/README.md), one JSON file per question–clip pair. The videos
 are not redistributed: [`preprocessing/`](preprocessing/README.md) downloads them from YouTube and
-extracts the frames used by the models.
+extracts the frames used by the models. [`construction/`](construction/README.md) holds the code
+that built both sets: the human-anchored pipeline of the test set and the generation and judging
+of the training annotations.
 
 ## Evaluation
 
@@ -66,6 +68,7 @@ The prediction format, the metrics and their settings are described in
 | Folder | Content |
 | --- | --- |
 | `data/` | Annotations of MedInstructBench and MedInstruct10K, transcripts, video list |
+| `construction/` | Code that built the annotations of MedInstructBench and MedInstruct10K |
 | `results/` | Model outputs and metric files |
 | `eval/` | Standalone scorer |
 | `preprocessing/` | Video download, re-encoding, frame extraction, audio checks |
