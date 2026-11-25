@@ -1,7 +1,7 @@
 # MedInstructBench: data construction code
 
 Code used to build the MedInstructBench test set (the human-anchored pipeline of Fig. 2) and the MedInstruct10K
-training corpus. Videos, annotations and model outputs are not included.
+training corpus, with the human step annotations of the test set. Videos and model outputs are not included.
 
 ## Requirements
 
@@ -12,18 +12,40 @@ Qwen3-Omni-30B-A3B-Thinking), `whisperx`, `torch` + `transformers` (DINOv3, V-JE
 API keys are read from the environment: `ANTHROPIC_API_KEY`, `GEMINI_API_KEY`, `OPENAI_API_KEY`.
 Optional: `BATCH_ROOT` (where large batch request files are written).
 
+## Human annotations (included)
+
+Three annotators, trained on the step protocol (`benchmark/protocol/step_definition.md`), annotated the
+question–clip pairs: each watched the clip with its audio and marked the onset of every step. Not every pair was
+annotated by every annotator. All annotators agreed to the release of their annotations. Annotators are identified only as `annotator_1`, `annotator_2` and `annotator_3`, consistently across files.
+
+| File | Content |
+|---|---|
+| `benchmark/data/annotations/merged_unified_annotator_{1,2,3}.json` | the step onsets marked by each annotator on the same 2,904 question–clip pairs |
+| `benchmark/split_by_annotator_count/{3_annotators,2_annotators,1_annotator,0_annotators}/` | `sample_ids.txt` and `sample_ids_detail.json` (`annotated_by`): the pairs annotated by 3, 2, 1 or 0 annotators (tiers A–D: 2,011 / 365 / 325 / 203) |
+
+Each annotation file is a list of records, one per pair, sorted by `sample_id`:
+
+```
+{"sample_id": 1, "question": "How to perform epley maneuver for vertigo?", "video_id": "lbPbM8018CE",
+ "video_url": "https://www.youtube.com/watch?v=lbPbM8018CE", "video_length": 121,
+ "segment_start": "00:12", "segment_end": "01:48",
+ "steps_list": [{"step_caption_boundary": "00:18"}, {"step_caption_boundary": "00:40"}, ...]}
+```
+
+`segment_start` / `segment_end` delimit the answer clip in the full video (MM:SS) and each `step_caption_boundary` is
+the onset of a step (MM:SS, full-video time). An empty `steps_list` means that the annotator did not annotate the
+pair. The pairs were annotated in `sample_id` order, which the truth-discovery step relies on.
+
 ## Test set (`benchmark/`)
 
-Run every command from `benchmark/`. Expected inputs:
+Run every command from `benchmark/`. Besides the included annotations, the pipeline expects:
 
 - `data/MedVidQA/`: the MedVidQA videos and `medvidqa.json`;
-- `data/samples.json`: one record per question–clip pair (sample_id, video_id, video_url, question, answer segment);
-- `data/annotations/merged_unified_annotator_{1,2,3}.json`: the human step annotations;
-- `split_by_annotator_count/{0_annotators,1_annotator,2_annotators,3_annotators}/`: sample ids per tier.
+- `data/samples.json`: one record per question–clip pair (sample_id, video_id, video_url, question, answer segment).
 
-`truth_discovery/` merges the three annotations of each tier-A sample into one consensus (Supplementary Sec. B.1),
-written to `stable_gold_consensus.json`. `set_A/` holds the tier-A samples (three annotators) and `set_BCD/` the
-tier B–D samples.
+`truth_discovery/truth_discovery.py` merges the three annotations of each tier-A pair into one consensus
+(Supplementary Sec. B.1) and writes `stable_gold_consensus.json`; with no argument it reads the included annotation
+files. `set_A/` holds the tier-A pairs (three annotators) and `set_BCD/` the tier B–D pairs.
 
 | Stage (Fig. 2) | Scripts |
 |---|---|
