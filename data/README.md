@@ -54,4 +54,9 @@ on 2026-11-20 (13 of the 737 test videos and 68 of the 3,548 training videos wer
 - **Videos**: not redistributed. They are referenced by their YouTube identifiers and clip
   boundaries, and remain subject to the rights of their creators and the terms of YouTube.
 
+**Provenance.** The annotations were produced in part with commercial models, including Claude Opus
+5.5 and Gemini 3.1 Pro for the test set, and Gemini 3 Flash, Gemini 3.1 Pro and GPT-4o for the
+training set, and partly reviewed by humans. Users are responsible for complying with any provider
+terms that apply to them.
+
 Rights holders who want a video's transcript or annotations removed can open an issue in the repository.
