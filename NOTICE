@@ -1,0 +1,17 @@
+MedInstructBench
+Copyright 2026 The MedInstructBench authors
+
+The code of this repository is licensed under the Apache License, Version 2.0 (see LICENSE).
+The data folders are licensed separately (see data/README.md).
+
+This repository includes code adapted from the following projects:
+
+Time-R1 (https://github.com/xiaomi-research/time-r1)
+  Copyright 2025 Xiaomi Corporation and Renmin University of China
+  Licensed under the Apache License, Version 2.0.
+  Adapted and modified in: training/grpo/trainer.py, training/grpo/train.py, training/rewards.py
+  (Qwen2.5-Omni inputs with audio, multi-step outputs, other reward functions).
+
+TRACE (https://github.com/gyxxyg/TRACE)
+  Licensed under the Apache License, Version 2.0.
+  Output parser of trace/eval/evaluate.py, used in: baselines/trace/run_trace_inference.py.

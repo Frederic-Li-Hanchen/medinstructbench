@@ -38,3 +38,20 @@ One JSON file per question–clip pair, `sample_<sample_id>.json`:
 The videos themselves are not redistributed; [`preprocessing/`](../preprocessing/README.md)
 downloads and prepares them. `availability.csv` lists which videos were still public on YouTube
 on 2026-11-20 (13 of the 737 test videos and 68 of the 3,548 training videos were not).
+
+## Licence
+
+- **Annotations** (`medinstructbench/`, `medinstruct10k/`), `videos.csv` and `availability.csv`:
+  [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (full text in
+  [`LICENSE`](LICENSE)). The licence covers our own contribution. The questions and clip boundaries
+  originate from MedVidQA (test set) and HealthVidQA (training set); any rights of their authors
+  are not affected.
+- **Transcripts** (`transcripts_whisperx.zip`): automatic transcriptions of the speech of the
+  videos, provided for non-commercial research so that the cascade baselines can be reproduced.
+  CC BY-NC 4.0 applies only to our own contribution (e.g. the segmentation and the timestamps). The
+  transcribed speech remains the property of the creators of the videos, and no right to it is
+  granted here.
+- **Videos**: not redistributed. They are referenced by their YouTube identifiers and clip
+  boundaries, and remain subject to the rights of their creators and the terms of YouTube.
+
+Rights holders who want a video's transcript or annotations removed can open an issue in the repository.
