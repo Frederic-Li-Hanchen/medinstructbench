@@ -1,0 +1,2557 @@
+[
+  {
+    "sample_id": 8,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 13,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 22,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 26,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 35,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 41,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_2"
+    ]
+  },
+  {
+    "sample_id": 47,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 48,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 95,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_2"
+    ]
+  },
+  {
+    "sample_id": 104,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 112,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 116,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_2"
+    ]
+  },
+  {
+    "sample_id": 121,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 130,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 140,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 142,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 157,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 219,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 220,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 228,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 233,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 269,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 296,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 320,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 326,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 363,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 373,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 376,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 385,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 400,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 402,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 437,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 440,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_2"
+    ]
+  },
+  {
+    "sample_id": 444,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_2"
+    ]
+  },
+  {
+    "sample_id": 463,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 464,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 469,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 479,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 481,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 487,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 490,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 500,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 518,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_2"
+    ]
+  },
+  {
+    "sample_id": 529,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 534,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 558,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 562,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 563,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 565,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 576,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 594,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 598,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 601,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 607,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 617,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 657,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 659,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 660,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 661,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 662,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 666,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 692,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 697,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 698,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 706,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 715,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 736,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 738,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 748,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 778,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_2"
+    ]
+  },
+  {
+    "sample_id": 781,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 791,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 794,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 805,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 806,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 809,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 816,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 817,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 827,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 830,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 841,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 843,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 847,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 849,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 860,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 861,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 862,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 867,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 889,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 892,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 895,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 910,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 928,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 945,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 964,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 979,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 980,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 994,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 996,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 998,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1000,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1013,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1052,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1078,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1086,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1090,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1102,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1115,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1119,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1133,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1155,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1156,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1163,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1171,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1177,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1179,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1185,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_2"
+    ]
+  },
+  {
+    "sample_id": 1201,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1202,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1215,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1232,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1233,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1260,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1263,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1270,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1271,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1273,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1275,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1280,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1282,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1283,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1284,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1285,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1303,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1306,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1315,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1316,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1317,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1324,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1325,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1334,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1342,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1350,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1360,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1362,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1364,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1369,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1371,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1372,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1377,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1378,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1379,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1380,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1381,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1382,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1385,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1386,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1393,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1394,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1406,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1407,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1411,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1412,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1426,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1433,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1438,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1440,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1444,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1446,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1452,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1453,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1472,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1497,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1498,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1499,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1522,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1525,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1526,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1532,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1580,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_2"
+    ]
+  },
+  {
+    "sample_id": 1592,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1593,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1594,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1596,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1597,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_2"
+    ]
+  },
+  {
+    "sample_id": 1608,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1609,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1611,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1625,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1635,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_2"
+    ]
+  },
+  {
+    "sample_id": 1639,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1649,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1650,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1693,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1712,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1720,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1722,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1726,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1727,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1728,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1729,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1730,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1747,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1748,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1777,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1778,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1792,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1810,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1812,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1813,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1818,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1821,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1834,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1838,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1853,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1860,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1861,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1873,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1878,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1880,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1892,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1894,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1895,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1896,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1898,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1901,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1903,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1916,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1917,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1918,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1919,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1925,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1927,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_2"
+    ]
+  },
+  {
+    "sample_id": 1946,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1954,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1958,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1968,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1976,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1982,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1986,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1990,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1994,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 1999,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2016,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2018,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2019,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2020,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2021,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2029,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_2"
+    ]
+  },
+  {
+    "sample_id": 2044,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2078,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2090,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2107,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_2"
+    ]
+  },
+  {
+    "sample_id": 2114,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2115,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2116,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2117,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2127,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2129,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_2"
+    ]
+  },
+  {
+    "sample_id": 2130,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_2"
+    ]
+  },
+  {
+    "sample_id": 2132,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_2"
+    ]
+  },
+  {
+    "sample_id": 2133,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_2"
+    ]
+  },
+  {
+    "sample_id": 2153,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2160,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2163,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2168,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2178,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2205,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2206,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2209,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2211,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2216,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2219,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2222,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2223,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2224,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2235,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2244,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2251,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2276,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2323,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2324,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2327,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2346,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2347,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2348,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2360,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2381,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2404,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2413,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2443,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_2"
+    ]
+  },
+  {
+    "sample_id": 2447,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2461,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2471,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2476,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2489,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2491,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2498,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2501,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2522,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2529,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2543,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2554,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2562,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2565,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2566,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2590,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2615,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2618,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2620,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2624,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2627,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2638,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2639,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2664,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2665,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2670,
+    "annotated_by": [
+      "annotator_2",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2671,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2692,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2698,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2699,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2701,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2702,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2714,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2715,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2716,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2720,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2721,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2723,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2727,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_2"
+    ]
+  },
+  {
+    "sample_id": 2731,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2737,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2739,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2748,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2765,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2768,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2795,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2797,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2798,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2828,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2848,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2850,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2851,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2852,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2854,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 2855,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 3019,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 3025,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 3050,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 3057,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 3059,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 3060,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 3061,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 3063,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 3065,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 3066,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 3080,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 3082,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 3083,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 3084,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 3089,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 3117,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 3141,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 3155,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  },
+  {
+    "sample_id": 3159,
+    "annotated_by": [
+      "annotator_1",
+      "annotator_3"
+    ]
+  }
+]
