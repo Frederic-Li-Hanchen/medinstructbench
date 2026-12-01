@@ -26,24 +26,22 @@ opus_batch() {   # $1 = run name, rest = selection args
 }
 
 mark "opus recaption: start ($RUN)"
-opus_batch $RUN || { mark "opus recaption: FAILED to build/submit"; own; exit 1; }
+opus_batch $RUN || { mark "opus recaption: FAILED to build/submit"; exit 1; }
 RUNS=$RUN
 if [ -s opus_fusion/runs/$RUN/failed_ids.txt ]; then
   mark "opus recaption: retry $(tr ',' '\n' < opus_fusion/runs/$RUN/failed_ids.txt | wc -l) failed samples"
   opus_batch ${RUN}_retry --ids-file opus_fusion/runs/$RUN/failed_ids.txt && RUNS=$RUN,${RUN}_retry
 fi
-own
 mark "opus recaption: DONE ($RUNS)"
 
 mark "gemini judge: start ($JRUN)"
-python3 $JS build --run $JRUN --recap-runs $RUNS --workers 2 && python3 $JS submit --run $JRUN || { mark "gemini judge: FAILED to build/submit"; own; exit 1; }
+python3 $JS build --run $JRUN --recap-runs $RUNS --workers 2 && python3 $JS submit --run $JRUN || { mark "gemini judge: FAILED to build/submit"; exit 1; }
 while true; do
   out=$(python3 $JS poll --run $JRUN); echo "$(date +%H:%M) $out" | tr '\n' ' '; echo
   grep -q '^all ended' <<<"$out" && break
   sleep 300
 done
 python3 $JS fetch --run $JRUN
-own
 find opus_fusion gemini_judge -name __pycache__ -exec rm -rf {} + 2>/dev/null
 mark "gemini judge: DONE"
 echo ALL_DONE

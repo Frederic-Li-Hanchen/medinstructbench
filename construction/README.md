@@ -36,6 +36,8 @@ Each annotation file is a list of records, one per pair, sorted by `sample_id`:
 the onset of a step (MM:SS, full-video time). An empty `steps_list` means that the annotator did not annotate the
 pair. The pairs were annotated in `sample_id` order, which the truth-discovery step relies on.
 
+These annotation files are released under [CC BY-NC 4.0](../data/LICENSE); the code is under Apache 2.0.
+
 ## Test set (`benchmark/`)
 
 Run every command from `benchmark/`. Besides the included annotations, the pipeline expects:

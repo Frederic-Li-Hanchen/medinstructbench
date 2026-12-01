@@ -92,7 +92,7 @@ packages of `eval/requirements.txt`, and each baseline has its own environment
 | Content | Licence |
 | --- | --- |
 | Code | [Apache 2.0](LICENSE); adapted third-party code is listed in [`NOTICE`](NOTICE) |
-| Annotations (`data/`) and model outputs (`results/`) | [CC BY-NC 4.0](data/LICENSE) |
+| Annotations (`data/`), individual human annotations (`construction/benchmark/data/`, `construction/benchmark/split_by_annotator_count/`) and model outputs (`results/`) | [CC BY-NC 4.0](data/LICENSE) |
 | WhisperX transcripts (`data/transcripts_whisperx.zip`) | CC BY-NC 4.0 for our contribution only; the speech belongs to the creators of the videos (see [`data/README.md`](data/README.md#licence)) |
 | 7B model adapters (Hugging Face) | Apache 2.0, as Qwen2.5-Omni-7B |
 | 3B model adapters (Hugging Face) | [Qwen Research License](https://huggingface.co/Qwen/Qwen2.5-Omni-3B/blob/main/LICENSE) (non-commercial), as Qwen2.5-Omni-3B. Built with Qwen. |
