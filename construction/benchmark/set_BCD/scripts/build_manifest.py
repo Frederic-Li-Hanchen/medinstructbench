@@ -1,5 +1,5 @@
 """
-Build the set_BCD manifest: the 893 samples that do NOT have 3 full
+Build the set_BCD manifest: the 892 samples that do NOT have 3 full
 human annotations (0/1/2-annotator groups), joined with medvidqa.json
 metadata and resolved to local video paths.
 

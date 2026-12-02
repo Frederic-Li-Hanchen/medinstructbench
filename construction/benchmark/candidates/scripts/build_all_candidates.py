@@ -1,6 +1,6 @@
 """
-Build fusion candidates + support vectors for ALL 2904 samples
-(set_BCD 893 + set_A 2011), from the three locked-in sources:
+Build fusion candidates + support vectors for ALL 2903 samples
+(set_BCD 892 + set_A 2011), from the three locked-in sources:
 
   transcript : Qwen3.5-27B step boundaries
   dinov3     : DINOv3-L(300M,bf16) 2FPS -> ruptures KernelCPD(rbf) pen=2.0 smooth=3

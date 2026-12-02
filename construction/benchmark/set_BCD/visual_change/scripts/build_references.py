@@ -1,5 +1,5 @@
 """
-Build reference INTERIOR step-boundary sets for the 893 set_BCD samples,
+Build reference INTERIOR step-boundary sets for the 892 set_BCD samples,
 to evaluate visual change-point detection against.
 
 Two reference families:
@@ -31,7 +31,7 @@ BASE = "set_BCD"
 MANIFEST = f"{BASE}/manifest.json"
 # merged_unified_* is the clean, complete annotation source:
 # plain MM:SS boundaries, 0 malformed, coverage matches the manifest annotator
-# groups exactly (203/325/365 for 0/1/2 annotators).
+# groups exactly (202/325/365 for 0/1/2 annotators).
 ANN_DIR = "data/annotations"
 ANN_PATTERN = "merged_unified_{a}.json"
 ANNOTATORS = ["annotator_1", "annotator_2", "annotator_3"]

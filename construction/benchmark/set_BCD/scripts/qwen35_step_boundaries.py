@@ -1,5 +1,5 @@
 """
-Decide step boundaries for the set_BCD samples (893 samples lacking 3
+Decide step boundaries for the set_BCD samples (892 samples lacking 3
 full human annotations) by having Qwen3.5-27B reason over the WhisperX
 time-aligned transcript -- no video frames, text-only, using the model's
 thinking/reasoning mode.
@@ -10,7 +10,7 @@ Necessity), which is reworded because this pipeline has no visual signal:
 the model is told to use narration/pacing cues instead of frame content to
 judge whether a span is a real step vs. narration-only filler.
 
-Input : set_BCD/manifest.json (893 samples)
+Input : set_BCD/manifest.json (892 samples)
         set_BCD/transcripts/{video_id}.json (WhisperX aligned output)
 Output: set_BCD/qwen35_step_boundaries/sample_{sid}.json
           -- parsed steps_list

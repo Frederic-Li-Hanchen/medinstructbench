@@ -1,6 +1,6 @@
 """
 Time-aligned transcription with WhisperX for the set_BCD samples
-(the 412 unique videos backing the 893 samples without 3 full human
+(the 412 unique videos backing the 892 samples without 3 full human
 annotations).
 
 Transcribes the FULL video (more acoustic/linguistic context for the ASR

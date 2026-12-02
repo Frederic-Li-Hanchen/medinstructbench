@@ -20,8 +20,8 @@ annotated by every annotator. All annotators agreed to the release of their anno
 
 | File | Content |
 |---|---|
-| `benchmark/data/annotations/merged_unified_annotator_{1,2,3}.json` | the step onsets marked by each annotator on the same 2,904 question–clip pairs |
-| `benchmark/split_by_annotator_count/{3_annotators,2_annotators,1_annotator,0_annotators}/` | `sample_ids.txt` and `sample_ids_detail.json` (`annotated_by`): the pairs annotated by 3, 2, 1 or 0 annotators (tiers A–D: 2,011 / 365 / 325 / 203) |
+| `benchmark/data/annotations/merged_unified_annotator_{1,2,3}.json` | the step onsets marked by each annotator on the same 2,903 question–clip pairs |
+| `benchmark/split_by_annotator_count/{3_annotators,2_annotators,1_annotator,0_annotators}/` | `sample_ids.txt` and `sample_ids_detail.json` (`annotated_by`): the pairs annotated by 3, 2, 1 or 0 annotators (tiers A–D: 2,011 / 365 / 325 / 202) |
 
 Each annotation file is a list of records, one per pair, sorted by `sample_id`:
 
