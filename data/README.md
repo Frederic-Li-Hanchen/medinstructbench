@@ -39,6 +39,9 @@ The videos themselves are not redistributed; [`preprocessing/`](../preprocessing
 downloads and prepares them. `availability.csv` lists which videos were still public on YouTube
 on 2026-11-20 (13 of the 737 test videos and 68 of the 3,548 training videos were not).
 
+**Note:** GitHub's file browser shows only the first 1,000 files of a folder; clone the repository
+or download it as a ZIP to get all of them.
+
 ## Licence
 
 - **Annotations** (`medinstructbench/`, `medinstruct10k/`), `videos.csv` and `availability.csv`:

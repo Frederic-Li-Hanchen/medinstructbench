@@ -39,8 +39,8 @@ The scripts need the annotations, the videos in `data/videos/` and the frames ex
 
 | Config | Run | Supplementary |
 | --- | --- | --- |
-| `sft_7b_av.yaml`, `sft_7b_a.yaml`, `sft_7b_v.yaml` | SFT, input A+V, A, V | Table E.2 |
-| `grpo_7b_av.yaml`, `grpo_7b_a.yaml`, `grpo_7b_v.yaml` | GRPO, input A+V, A, V | Table E.3 |
+| `sft_7b_av.yaml`, `sft_7b_a.yaml`, `sft_7b_v.yaml` | SFT, input A+V, A, V | Section E.2 |
+| `grpo_7b_av.yaml`, `grpo_7b_a.yaml`, `grpo_7b_v.yaml` | GRPO, input A+V, A, V | Section E.3 |
 | `grpo_7b_av_iou-only.yaml` | GRPO A+V with the IoU reward only | Section F.2 |
 | `zero2.json` | DeepSpeed ZeRO-2, gradient clipping 1.0 | |
 
